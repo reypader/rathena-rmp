@@ -1,0 +1,77 @@
+# rAthena: metaling server
+
+A customized rAthena (renewal) server for the **metaling** client, a Korean `2026-02-19` Ragexe
+running under Wine with an English translation. The server runs in Docker (Podman) on this machine.
+
+## Branches
+- `master`: tracks upstream `rathena/rathena`. Never commit customizations here.
+- `metaling`: all of our work. Bring in upstream fixes with
+  `git switch master && git pull && git switch metaling && git rebase master`, or cherry-pick
+  specific upstream commits.
+- To keep rebases cheap, prefer override files over editing upstream files (see below). When an
+  upstream file must change, keep the edit small and add a `// metaling:` comment explaining it.
+
+## Where customizations live
+- **Server config** goes in `tools/docker/asset/*.txt`. docker-compose mounts each file over
+  `conf/import/<same name>` in every container. `conf/import/` itself is gitignored, so edits made
+  there are never committed.
+  - `battle_conf.txt`: rates, battle and skill settings (`conf/battle/*.conf` keys)
+  - `char_conf.txt`, `inter_conf.txt`, `map_conf.txt`: char, inter and map settings. These also
+    carry the Docker host names (`login`, `char`, `db`), so keep those lines.
+- **Compile-time switches** go in `src/custom/defines_post.hpp` (tracked, even though
+  `src/custom/` is gitignored, so new files there won't be committed). The `RENEWAL_EXP` and
+  `RENEWAL_DROP` level penalties are `#undef`'d there.
+- **`db/import/` and `npc/custom/`**: `db/import/` is gitignored. If a change belongs there, first
+  decide with the user whether to un-ignore that file on `metaling`.
+- This is a **renewal** build: the files that count are `db/re/` and `npc/re/`, in addition to
+  `db/` and `npc/`. `pre-re` files are not loaded.
+
+## Docker workflow (run from `tools/docker/`)
+- Compose project name is `rathena`; the database volume is the pre-existing `docker_rathenadb`.
+- Start: `docker compose up -d db login char map`. Logs: `docker compose logs -f map`.
+- Config-only change (`tools/docker/asset/`, `npc/`, `db/`): restart the affected server, e.g.
+  `docker compose restart map`.
+- Source change (`src/`): the builder only compiles when the binaries are missing. Run
+  `rm -f ../../login-server ../../char-server ../../map-server && docker compose up builder`,
+  then restart the servers. A full build takes about 10 minutes.
+- `docker` is Podman. Its storage is on `/run/media/charchar/internal_120gb_a/tools/.podman`.
+- Database: `docker exec rathena-db mariadb -uragnarok -pragnarok ragnarok`. Passwords are
+  stored as plain text (`use_MD5_passwords: no`).
+- The host has no MySQL headers, so a host `make` fails. Build inside Docker.
+
+## The client (source of truth for names)
+Game folder: `/run/media/charchar/internal_1tb_a/games/metaling/`. It is not a git repo.
+Read `SystemEN/CLAUDE.md` and `SystemEN/HANDOFF.md` there before touching client files.
+- The client reads `System/` directly. English builds come from `translation_kit/`
+  (`rebuild.sh` writes to `translation_kit/out/`).
+- Client strings are **CP949 bytes**. Decode with `iconv -f CP949 -t UTF-8` when reading; never
+  re-encode client files.
+- English item names: `translation_kit/out/built_names.tsv` (`<item id>\t<name>\t<name>`) and
+  `translation_kit/out/itemInfo_true.lua`.
+- Skill, job and monster names are inside the GRFs (`new.grf`, then `data.grf`;
+  `data\luafiles514\lua files\...`). They haven't been extracted or audited yet.
+- Quest text and navigation data: `System/OngoingQuestInfoList_True.lub`,
+  `RecommendedQuestInfoList*.lub`, `SystemEN/Navi_Data.lub`.
+
+## Current milestone
+Work through these in order:
+1. **Names match the client.** Item and skill names on the server (`db/re/item_db_*.yml`,
+   `db/re/skill_db.yml`, and the names used in NPC scripts) match the English client strings.
+   The client is authoritative.
+2. **Proofread NPC dialog.** Fix typos and inconsistent names of items, monsters, maps and other
+   NPCs in `npc/`.
+3. **Easier dialog navigation.** Add back options alongside next where possible, and allow
+   closing a dialog early, but only where that cannot break quest state. Never let an early close
+   skip a variable or item change that a later step depends on.
+4. **Quest guidance.**
+   - Every quest, especially older ones, points the player to the next NPC with `navigateto`.
+   - Kill-count and item-collection requirements show up in the client quest window, through
+     `db/re/quest_db.yml` `Targets` and the client quest files.
+   - rAthena's quest window objectives only cover monster kills. How to show item requirements
+     still needs investigating.
+
+## Conventions
+- NPC script reference: `doc/script_commands.txt`. Quest DB format: `doc/quest_db.txt`.
+- Verify script edits by restarting the map server and checking `docker compose logs map` for
+  `[Error]` and `[Warning]` lines mentioning the changed file.
+- Commit on `metaling` in small, topic-focused commits.
