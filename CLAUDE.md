@@ -39,15 +39,18 @@ running under Wine with an English translation. The server runs in Docker (Podma
   stored as plain text (`use_MD5_passwords: no`).
 - The host has no MySQL headers, so a host `make` fails. Build inside Docker.
 
-## The client (source of truth for names)
+## The client
 Game folder: `/run/media/charchar/internal_1tb_a/games/metaling/`. It is not a git repo.
 Read `SystemEN/CLAUDE.md` and `SystemEN/HANDOFF.md` there before touching client files.
 - The client reads `System/` directly. English builds come from `translation_kit/`
   (`rebuild.sh` writes to `translation_kit/out/`).
 - Client strings are **CP949 bytes**. Decode with `iconv -f CP949 -t UTF-8` when reading; never
   re-encode client files.
-- English item names: `translation_kit/out/built_names.tsv` (`<item id>\t<name>\t<name>`) and
-  `translation_kit/out/itemInfo_true.lua`.
+- English item names: `translation_kit/out/itemInfo_true.lua`. Since 2026-12-14 they are generated
+  from this repo's item DB: `translation_kit/gen_rathena_names.py` writes
+  `translation_kit/forced/itemInfo_true.lua`, which `rebuild.sh` applies on top of ROenglishRE. After
+  changing a `Name:` here, rerun the generator and `rebuild.sh`, then install the result
+  (see the client's `SystemEN/HANDOFF.md`).
 - Skill, job and monster names are inside the GRFs (`new.grf`, then `data.grf`;
   `data\luafiles514\lua files\...`). They haven't been extracted or audited yet.
 - Quest text and navigation data: `System/OngoingQuestInfoList_True.lub`,
@@ -55,9 +58,12 @@ Read `SystemEN/CLAUDE.md` and `SystemEN/HANDOFF.md` there before touching client
 
 ## Current milestone
 Work through these in order:
-1. **Names match the client.** Item and skill names on the server (`db/re/item_db_*.yml`,
-   `db/re/skill_db.yml`, and the names used in NPC scripts) match the English client strings.
-   The client is authoritative.
+1. **Names match between server and client.** Item and skill names on the server
+   (`db/re/item_db_*.yml`, `db/re/skill_db.yml`, and the names used in NPC scripts) match the English
+   client strings. **rAthena's names take precedence** (user's decision, 2026-12-14): where they
+   differ, the client is changed to match the server. Server names are only edited in place to fix
+   real errors (e.g. names cut off at the 49-character limit), and rebase conflicts are dealt with
+   when they happen. Item names: done on the client side (see `HANDOFF.md`).
 2. **Proofread NPC dialog.** Fix typos and inconsistent names of items, monsters, maps and other
    NPCs in `npc/`.
 3. **Easier dialog navigation.** Add back options alongside next where possible, and allow
