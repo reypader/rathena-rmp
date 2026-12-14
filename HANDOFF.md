@@ -32,9 +32,10 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
 ## Open
 - **44 server names cut off at 49 characters** (`ITEM_NAME_LENGTH` 50), listed with the client's
   full name in `translation_kit/out/rathena_names_skipped.tsv`. Most are Nyangvine Stone Box
-  packages, e.g. 200216 `Nyangdarae Costume Mileage Package III (Stone Box`. If the user wants, give
-  them a shorter complete name in place in `db/re/item_db_*.yml` (with a `# metaling:` comment),
-  then rerun the generator and `rebuild.sh`. These would be the only in-place server edits.
+  packages, e.g. 200216 `Nyangdarae Costume Mileage Package III (Stone Box`. **Parked by the user
+  (2026-12-14): leave them for now.** The client keeps its full names for these. If they're picked up
+  later: give them a shorter complete name in place in `db/re/item_db_*.yml` (with a `# metaling:`
+  comment), then rerun the generator and `rebuild.sh`.
 - **rAthena names that are only guesses:** 1,182 server names carry `# !todo check english name`.
   The client shows them as they are (e.g. 1002682 "Namungit", where ROenglishRE had
   "Feather Remains"). Worth a pass with the user later.
