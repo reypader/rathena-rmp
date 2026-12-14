@@ -1,4 +1,4 @@
-version: "3.7"
+name: rathena # own project name, avoids clashing with other compose projects in a "docker" folder
 
 services:
     db:
@@ -24,6 +24,7 @@ services:
             - "./asset/inter_conf.txt:/rathena/conf/import/inter_conf.txt" # load db connection
             - "./asset/char_conf.txt:/rathena/conf/import/char_conf.txt"   #localdev login-char relation
             - "./asset/map_conf.txt:/rathena/conf/import/map_conf.txt"     #localdev char-map relation
+            - "./asset/battle_conf.txt:/rathena/conf/import/battle_conf.txt" # custom rates / battle settings
         init: true # helps with signal forwarding and process reaping
         tty: true
         stdin_open: true
@@ -31,7 +32,7 @@ services:
             context: .
             dockerfile: Dockerfile
         environment:
-            BUILDER_CONFIGURE: "--enable-packetver=20211103"
+            BUILDER_CONFIGURE: "--enable-packetver=20260219"
 
     login:
         image: "rathena:local"
@@ -44,6 +45,7 @@ services:
             - "./asset/inter_conf.txt:/rathena/conf/import/inter_conf.txt" # load db connection
             - "./asset/char_conf.txt:/rathena/conf/import/char_conf.txt"   #localdev login-char relation
             - "./asset/map_conf.txt:/rathena/conf/import/map_conf.txt"     #localdev char-map relation
+            - "./asset/battle_conf.txt:/rathena/conf/import/battle_conf.txt" # custom rates / battle settings
         init: true # helps with signal forwarding and process reaping
         tty: true
         stdin_open: true
@@ -63,6 +65,7 @@ services:
             - "./asset/inter_conf.txt:/rathena/conf/import/inter_conf.txt" # load db connection
             - "./asset/char_conf.txt:/rathena/conf/import/char_conf.txt"   #localdev login-char relation
             - "./asset/map_conf.txt:/rathena/conf/import/map_conf.txt"     #localdev char-map relation
+            - "./asset/battle_conf.txt:/rathena/conf/import/battle_conf.txt" # custom rates / battle settings
         init: true # helps with signal forwarding and process reaping
         tty: true
         stdin_open: true
@@ -82,6 +85,7 @@ services:
             - "./asset/inter_conf.txt:/rathena/conf/import/inter_conf.txt" # load db connection
             - "./asset/char_conf.txt:/rathena/conf/import/char_conf.txt"   #localdev login-char relation
             - "./asset/map_conf.txt:/rathena/conf/import/map_conf.txt"     #localdev char-map relation
+            - "./asset/battle_conf.txt:/rathena/conf/import/battle_conf.txt" # custom rates / battle settings
         init: true # helps with signal forwarding and process reaping
         tty: true
         stdin_open: true
@@ -93,3 +97,4 @@ services:
 
 volumes:
     rathenadb:
+        name: docker_rathenadb # keep the existing database volume

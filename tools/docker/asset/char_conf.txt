@@ -1,2 +1,5 @@
 login_ip: login
 char_ip: 127.0.0.1
+
+// Disable the login PIN (pincode) window
+pincode_enabled: no

@@ -1,0 +1,36 @@
+// Custom battle config overrides (mounted to conf/import/battle_conf.txt)
+
+// --- EXP rates: 50x ---
+base_exp_rate: 5000
+job_exp_rate: 5000
+mvp_exp_rate: 5000
+
+// Allow multiple base/job level ups from a single EXP gain (no level cap on it)
+multi_level_up: yes
+multi_level_up_base: 0
+multi_level_up_job: 0
+
+// --- Drop rates: 100x ---
+item_rate_common: 10000
+item_rate_common_boss: 10000
+item_rate_common_mvp: 10000
+item_rate_heal: 10000
+item_rate_heal_boss: 10000
+item_rate_heal_mvp: 10000
+item_rate_use: 10000
+item_rate_use_boss: 10000
+item_rate_use_mvp: 10000
+item_rate_equip: 10000
+item_rate_equip_boss: 10000
+item_rate_equip_mvp: 10000
+item_rate_card: 10000
+item_rate_card_boss: 10000
+item_rate_card_mvp: 10000
+item_rate_mvp: 10000
+item_rate_adddrop: 10000
+item_rate_treasure: 10000
+
+// --- Bowling Bash: no gutter lines ---
+// Uses a 41x41 area around the caster instead of the 40x40 gutter grid.
+// (Gutter lines are a pre-renewal mechanic; renewal builds ignore this.)
+bowling_bash_area: 20
