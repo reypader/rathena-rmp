@@ -12325,7 +12325,7 @@ Body:
     Status: Spirit
   - Id: 457
     Name: SL_ASSASIN
-    Description: Spirit of the Assasin
+    Description: Spirit of the Assassin    # metaling: upstream has "Spirit of the Assasin"
     MaxLevel: 5
     Type: Magic
     TargetType: Support
@@ -15577,7 +15577,7 @@ Body:
           Amount: 100
   - Id: 572
     Name: SL_DEATHKNIGHT
-    Description: SL_DEATHKNIGHT
+    Description: Spirit of the Death Knight    # metaling: upstream has "SL_DEATHKNIGHT"
     MaxLevel: 5
     Duration1:
       - Level: 1
@@ -15593,7 +15593,7 @@ Body:
     FixedCastTime: 1000
   - Id: 573
     Name: SL_COLLECTOR
-    Description: SL_COLLECTOR
+    Description: Spirit of the Dark Collector    # metaling: upstream has "SL_COLLECTOR"
     MaxLevel: 5
     Duration1:
       - Level: 1
@@ -15609,7 +15609,7 @@ Body:
     FixedCastTime: 1000
   - Id: 574
     Name: SL_NINJA
-    Description: SL_NINJA
+    Description: Spirit of the Ninja    # metaling: upstream has "SL_NINJA"
     MaxLevel: 5
     Duration1:
       - Level: 1
@@ -15625,7 +15625,7 @@ Body:
     FixedCastTime: 1000
   - Id: 575
     Name: SL_GUNNER
-    Description: SL_GUNNER
+    Description: Spirit of the Gunslinger    # metaling: upstream has "SL_GUNNER"
     MaxLevel: 5
     Duration1:
       - Level: 1
@@ -48399,7 +48399,7 @@ Body:
         Huuma: true
   - Id: 8202
     Name: MS_MAGNUM
-    Description: Magnum_Break
+    Description: Magnum Break    # metaling: upstream has "Magnum_Break"
     MaxLevel: 10
     Type: Weapon
     TargetType: Self
@@ -48442,7 +48442,7 @@ Body:
     Status: Sub_Weaponproperty
   - Id: 8203
     Name: MS_BOWLINGBASH
-    Description: Bowling_Bash
+    Description: Bowling Bash    # metaling: upstream has "Bowling_Bash"
     MaxLevel: 10
     Type: Weapon
     TargetType: Attack
@@ -48518,7 +48518,7 @@ Body:
     Status: Parrying
   - Id: 8205
     Name: MS_REFLECTSHIELD
-    Description: Shield_Reflect
+    Description: Shield Reflect    # metaling: upstream has "Shield_Reflect"
     MaxLevel: 10
     Type: Weapon
     TargetType: Self
@@ -48567,7 +48567,7 @@ Body:
     Status: Berserk
   - Id: 8207
     Name: MA_DOUBLE
-    Description: Double_Strafe
+    Description: Double Strafe    # metaling: upstream has "Double_Strafe"
     MaxLevel: 10
     Type: Weapon
     TargetType: Attack
@@ -48586,7 +48586,7 @@ Body:
       AmmoAmount: 1
   - Id: 8208
     Name: MA_SHOWER
-    Description: Arrow_Shower
+    Description: Arrow Shower    # metaling: upstream has "Arrow_Shower"
     MaxLevel: 10
     Type: Weapon
     TargetType: Ground
@@ -48631,7 +48631,7 @@ Body:
       AmmoAmount: 1
   - Id: 8209
     Name: MA_SKIDTRAP
-    Description: Skid_Trap
+    Description: Skid Trap    # metaling: upstream has "Skid_Trap"
     MaxLevel: 5
     Type: Misc
     TargetType: Ground
@@ -48679,7 +48679,7 @@ Body:
         RemovedByFireRain: true
   - Id: 8210
     Name: MA_LANDMINE
-    Description: Land_Mine
+    Description: Land Mine    # metaling: upstream has "Land_Mine"
     MaxLevel: 5
     Type: Misc
     TargetType: Ground
@@ -48761,7 +48761,7 @@ Body:
     Status: Sleep
   - Id: 8212
     Name: MA_FREEZINGTRAP
-    Description: Freezing_Trap
+    Description: Freezing Trap    # metaling: upstream has "Freezing_Trap"
     MaxLevel: 5
     Type: Weapon
     TargetType: Ground
@@ -48814,7 +48814,7 @@ Body:
     Status: Freeze
   - Id: 8213
     Name: MA_REMOVETRAP
-    Description: Remove_Trap
+    Description: Remove Trap    # metaling: upstream has "Remove_Trap"
     MaxLevel: 1
     Type: Misc
     TargetType: Trap
@@ -48829,7 +48829,7 @@ Body:
       SpCost: 5
   - Id: 8214
     Name: MA_CHARGEARROW
-    Description: Arrow_Repel
+    Description: Arrow Repel    # metaling: upstream has "Arrow_Repel"
     MaxLevel: 1
     Type: Weapon
     TargetType: Attack
@@ -48858,7 +48858,7 @@ Body:
     CastCancel: false
   - Id: 8215
     Name: MA_SHARPSHOOTING
-    Description: Focused_Arrow_Strike
+    Description: Focused Arrow Strike    # metaling: upstream has "Focused_Arrow_Strike"
     MaxLevel: 5
     Type: Weapon
     TargetType: Attack
@@ -48909,7 +48909,7 @@ Body:
       SpCost: 7
   - Id: 8217
     Name: ML_BRANDISH
-    Description: Brandish_Spear
+    Description: Brandish Spear    # metaling: upstream has "Brandish_Spear"
     MaxLevel: 10
     Type: Weapon
     TargetType: Attack
@@ -48934,7 +48934,7 @@ Body:
     CastCancel: false
   - Id: 8218
     Name: ML_SPIRALPIERCE
-    Description: Spiral_Pierce
+    Description: Spiral Pierce    # metaling: upstream has "Spiral_Pierce"
     MaxLevel: 5
     Type: Weapon
     TargetType: Attack
@@ -48988,7 +48988,7 @@ Body:
     CastCancel: false
   - Id: 8219
     Name: ML_DEFENDER
-    Description: Defending_Aura
+    Description: Defending Aura    # metaling: upstream has "Defending_Aura"
     MaxLevel: 5
     Type: Weapon
     TargetType: Self
@@ -49118,7 +49118,7 @@ Body:
     Status: Magnificat
   - Id: 8223
     Name: MER_QUICKEN
-    Description: Two-Hand_Quicken
+    Description: Two-Hand Quicken    # metaling: upstream has "Two-Hand_Quicken"
     MaxLevel: 10
     Type: Weapon
     TargetType: Self
@@ -49269,7 +49269,7 @@ Body:
       SpCost: 10
   - Id: 8230
     Name: MER_MENTALCURE
-    Description: Mental_Cure
+    Description: Mental Cure    # metaling: upstream has "Mental_Cure"
     MaxLevel: 1
     Type: Magic
     TargetType: Support
@@ -49347,7 +49347,7 @@ Body:
     Status: AutoBerserk
   - Id: 8234
     Name: MER_DECAGI
-    Description: Decrease_AGI
+    Description: Decrease AGI    # metaling: upstream has "Decrease_AGI"
     MaxLevel: 10
     Type: Magic
     TargetType: Attack
@@ -49425,7 +49425,7 @@ Body:
       SpCost: 5
   - Id: 8236
     Name: MER_LEXDIVINA
-    Description: Lex_Divina
+    Description: Lex Divina    # metaling: upstream has "Lex_Divina"
     MaxLevel: 10
     Type: Magic
     TargetType: Attack
