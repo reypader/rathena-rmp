@@ -2,12 +2,13 @@
 
 Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the client folder.
 
-## State as of 2026-12-14
+## State as of 2026-12-15
 - Branch `metaling` holds the server customizations, `CLAUDE.md` and this file on top of upstream
   `master` (1c33058). The server builds and runs (packetver 20260219) and the client logs in.
 - Account `blablagiggles` / `password` (account id 2000001, group 99 = Admin) exists for testing.
-- **Item names: done, on the client side.** The user's rule is that rAthena's names take precedence,
-  so the client was changed and the server item DB was not touched.
+- **Item and skill names: done, on the client side.** The user's rule is that rAthena's names take
+  precedence, so the client was changed. The server item DB was not touched. `skill_db.yml` got 23
+  in-place fixes for names that were placeholders or misspelled (below).
 
 ## Item names: what was done
 - Client game folder `translation_kit/` (not a git repo):
@@ -41,6 +42,20 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   "Feather Remains"). Worth a pass with the user later.
 - **In-game check:** `@item <name>` / `@iteminfo <id>` against the client tooltip, e.g. 1133
   Fireblend, 1198 Cutlass, 1257 Katar of Quaking.
-- **Skill names:** not started. They live in the client's GRFs (`new.grf`, then `data.grf`,
-  `data\luafiles514\lua files\skillinfoz\...`) and haven't been extracted. The same rule applies:
-  rAthena's `db/re/skill_db.yml` names win, and the client is changed to match.
+- **In-game check for skills:** skill window and tooltip, e.g. 228 Prepare Potion (Alchemist),
+  318 Unbarring Octave (Bard), 405 Fiber Lock (Professor).
+
+## Skill names: what was done
+- Server, commit a931f4e: 18 mercenary `Description`s with underscores (`Magnum_Break` → `Magnum Break`)
+  and 4 Soul Link skills that held their AegisName (`SL_DEATHKNIGHT` → `Spirit of the Death Knight`,
+  following rAthena's other "Spirit of the ..." names). Also `Spirit of the Assasin` → `Assassin`.
+  Each line has a `# metaling: upstream has "..."` comment. `NPC_RELIEVE_ON/OFF` keep their
+  AegisName descriptions: they are monster skills the client never shows.
+- Client: `translation_kit/gen_rathena_skills.py` takes ROenglishRE's original skill files (kept in
+  `translation_kit/grf_src/skillinfoz/`), swaps in rAthena's names, and the result is patched into
+  `new.grf`. Of 1,635 rAthena skills: 974 already matched; 480 skill-window names and 424 tooltip
+  titles changed (`translation_kit/out/rathena_skills_changes.tsv`). 164 are monster or hidden skills
+  missing from the client's skill list. Details are in the client's `SystemEN/HANDOFF.md`.
+- Most of the changes swap ROenglishRE's literal kRO names for rAthena's iRO names (Pharmacy →
+  Prepare Potion, Spider Web → Fiber Lock). NPC dialog that names skills should use the rAthena names
+  (milestone step 2).

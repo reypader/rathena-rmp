@@ -51,7 +51,10 @@ Read `SystemEN/CLAUDE.md` and `SystemEN/HANDOFF.md` there before touching client
   `translation_kit/forced/itemInfo_true.lua`, which `rebuild.sh` applies on top of ROenglishRE. After
   changing a `Name:` here, rerun the generator and `rebuild.sh`, then install the result
   (see the client's `SystemEN/HANDOFF.md`).
-- Skill, job and monster names are inside the GRFs (`new.grf`, then `data.grf`;
+- Skill names: since 2026-12-15 generated from this repo's `db/re/skill_db.yml` `Description` by
+  `translation_kit/gen_rathena_skills.py` and patched into `new.grf` (it overrides `data.grf`). After
+  changing a `Description:` here, rerun `build` and reinstall (see the client's `SystemEN/HANDOFF.md`).
+- Job and monster names are inside the GRFs too (`new.grf`, then `data.grf`;
   `data\luafiles514\lua files\...`). They haven't been extracted or audited yet.
 - Quest text and navigation data: `System/OngoingQuestInfoList_True.lub`,
   `RecommendedQuestInfoList*.lub`, `SystemEN/Navi_Data.lub`.
@@ -63,7 +66,7 @@ Work through these in order:
    client strings. **rAthena's names take precedence** (user's decision, 2026-12-14): where they
    differ, the client is changed to match the server. Server names are only edited in place to fix
    real errors (e.g. names cut off at the 49-character limit), and rebase conflicts are dealt with
-   when they happen. Item names: done on the client side (see `HANDOFF.md`).
+   when they happen. Item and skill names: done on the client side (see `HANDOFF.md`).
 2. **Proofread NPC dialog.** Fix typos and inconsistent names of items, monsters, maps and other
    NPCs in `npc/`.
 3. **Easier dialog navigation.** Add back options alongside next where possible, and allow
