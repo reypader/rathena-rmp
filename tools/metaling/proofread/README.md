@@ -48,19 +48,32 @@ repo root. Generated files go in `work/` (gitignored).
 - **The item DB `Name` wins, even over story wording:** "honey jam" → Luciola's Honey Jam,
   "Etran's keepsake" → Ettlang Keepsake. The same goes for proper-noun spelling inside item names:
   item 6548 is "Piece Of Lapine Wing" although the race is "Laphine".
+- **Refined in wave 1 (2026-12-16):** the DB name wins where the dialog refers to the item *as an
+  item*: it asks for it, counts it, hands it over, highlights it or offers it in a menu. Narration
+  keeps a story term that a quest uses throughout ("Bloody Crystal of Darkness" for 6027 "Crystal
+  Of Feardom", "Sonia stems" for 6690 "Yummy Stem").
 - A **plural or possessive** of a DB name stays as written ("Piles of Acorns" for "Pile Of Acorn").
   Don't force the DB's capitalization onto a plural.
 - The **NPC header's display name** wins over dialog ("Monthly Eclage", not "Eclage Monthly").
 - **Accept:** clear real-word slips ("She's keep", "Professor's Worm's"), "everytime" →
-  "every time", and run-together words.
+  "every time", run-together words, and a clearly missing word ("there always a" → "there is
+  always a", "it would better" → "it would be better").
 - **Leave:** deliberate cut-offs ("weir..."), unbalanced "- ... -" narration dashes,
-  awkward-but-clear grammar ("informations", "couldn'tve"), character voice (cat "-eow" endings,
-  baby talk), and the rAthena DB's own inconsistencies (mob 1989 "Hillthrion" vs 1998 "Hillslion").
+  awkward-but-clear grammar ("informations", "couldn'tve", "thinking of them send chills", "for a
+  help", "no monster sneak"), character voice (cat "-eow" endings, baby talk, "ya work"), and the
+  rAthena DB's own inconsistencies (mob 1989 "Hillthrion" vs 1998 "Hillslion").
+- **Spellings settled in wave 1:** "Hillslion" (not Hillsrion or Hillthrion: item 6032, mob 1998
+  and quests_13_2 agree), "Ash-Vacuum" (hyphenated, 58 vs 29 uses), "Midgard Allied Forces Post",
+  "Sapha"/"Saphas", "Cheshire", "Schwarzwald".
+- **Monster spawn names** in a `monster` command are shown over the monster and may be fixed
+  ("Escaped Hillslion"). NPC header display names may not, since events reference them
+  (`Hillsrion#alba01` keeps its name).
 - **Garbled translation leftovers** ("rethe arrangements = but", "MalangdoX Records on
   refinementO") are left alone and listed in `HANDOFF.md` for a later pass.
 
 ## Hand fixes `apply.py` can't do
 `apply.py` only edits inside one string literal, so these are done with a reviewed `sed`:
 - A missing space at a concatenation: `"Featuring"+ strcharinfo(0)` → `"Featuring "+ strcharinfo(0)`.
+  A name used as a form of address before more text gets a comma: `strcharinfo(0) + ", I'd like"`.
 - A string that has to change as a whole, e.g. a speaker label showing an NPC's internal name:
   `mes "Old Man#ep14_2";` → `mes "[Old Man]";`.

@@ -4,7 +4,7 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
 
 # Step 2: proofreading NPC dialog (typos and names)
 
-## State as of 2026-12-16
+## State as of 2026-12-16 (after wave 1)
 - **Scope, by the user:** typos and names only (items, monsters, skills, NPCs, places, proper
   nouns). No rewording or style changes in this pass.
 - **Method:** Sonnet agents read the scripts in batches and propose changes as TSV rows; they
@@ -14,9 +14,16 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
 - **Done: the Eclage pilot** (commit 760131a). It covered `quests_eclage.txt`, `EclageInterior.txt`,
   `cities/eclage.txt` and `guides_eclage.txt`, and made 125 line changes: 92 typos, 28 item names, 2
   monster names and 5 NPC names. `tools/metaling/proofread/done.txt` lists the finished files.
-- **Left:** 495 files, about 291k `mes` lines. `plan.py` packs them into 128 batches of about
-  2,800 `mes` lines (1–2 minutes and 80–130k tokens per Sonnet agent in the pilot, so roughly
-  13M tokens in total). Run it in waves of 8–10 agents, one region per review and commit.
+- **Done: wave 1, episodes 13–15** (commits 98bc81f–d7c5dc3). 8 Sonnet agents (batches 001–007 and
+  015 of the plan) covered `quests_13_1`, `quests_13_2`, `eden/11-25`, `quests_14_3`,
+  `quests_14_3_bis`, `quests_15_1` and `quests_15_2`. They proposed 480 rows. After review: 493 fixes
+  on 464 lines (274 typos, 128 item names, 29 proper nouns, 24 NPC names, 22 monster names, 16 place
+  names). The user settled Hillslion and the rule that the DB name wins where the item is referred to
+  as an item; both are in the README precedents. `namecheck.py` on these files found 10 candidates,
+  all covered by the agents. A hunspell recall check on two ranges found nothing missed.
+- **Left:** 488 files, about 274k `mes` lines, roughly 120 batches. Rerun `mkref.py` and `plan.py`
+  (batch numbers shift once `done.txt` grows). Continue with episode 16.1 onwards. Wave 1 agents took
+  20 s to 2.5 min and 40–175k tokens each. Run in waves of 8–10 agents, one region per review and commit.
 - **Pilot lessons:**
   - Agents must read every line. One pilot agent only spellchecked its range; the full-read rerun
     found 7 more real errors on the same lines.
@@ -31,10 +38,26 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   `quests_eclage.txt` 8320 "MalangdoX Records on refinementO", 9184 "rethe arrangements = but",
   9515 (a word missing before " should I really"), 9540 "= what" and 10258 "= try" (the
   run-together words on those lines were fixed). Add new ones here as waves find them.
+  Wave 1: `quests_13_1.txt` 611 "You seemed a sore weak of a soul" and 4542 "5.....and check";
+  `quests_13_2.txt` 1112 "....2.j..."; `quests_15_1.txt` 681 "The content of the Atnad archaeological
+  group Pick it up. must be" and 3521 "I have taken away the herbs of your Gather the herb."
+- **Memory Record, parked (wave 1):** `quests_15_1`/`15_2` say "Memory Record(s)" about 107 times,
+  including item requests. The DB names, 6757 "The Memory Recorder" and 6824 "Experimental Dong
+  Memory Record", look like translation errors themselves, and quest titles in `quest_db` say "Memory
+  Record". Left as written. Decide with the user whether to fix the two DB names in place (step 1
+  rule: real errors only) or apply them to the dialog.
+- **Hillsrion NPC header:** `quests_13_1.txt` 7454 `Hillsrion#alba01` still shows "Hillsrion" over
+  the NPC. The header is referenced by `donpcevent`/`enablenpc`, so renaming it needs the code
+  references changed too.
 - **Pilot rows left as written, for a later look:** "Moroq's" (`quests_eclage.txt` 9530) and
   "[Guardian Nydhog]" (`EclageInterior.txt` 356, NPC display name "Nydhog").
 - **Content bugs seen but out of scope:** `quests_eclage.txt` 6487 shows a `[Mother Rosa]` label on
   the Wandering Merchant's line; 6096 vs 6102 say 15 vs 13 bottles.
+  Wave 1: `quests_14_3_bis.txt` 3849 checks `countitem(6693) < 39` but asks for and deletes 40, and
+  4039 checks `countitem(6694) < 29` for 30. `quests_15_2.txt` 2414 `.@type = getarg(0):` (colon for
+  semicolon; the server loads it without a warning). `quests_15_1.txt` 2595 menu option "What can I get
+  in exchange for Doom" is cut off. `quests_15_1.txt` 6621 spawns mob 3158 ("Ruin Grace Believer") as
+  "Doom Prayers Believer". `quests_13_1.txt` 1812 spawns mob 1851 "Mobster" as "Allied Soldier".
 
 # Step 1: names
 
