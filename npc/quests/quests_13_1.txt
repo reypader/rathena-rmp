@@ -51,7 +51,7 @@ function	script	Promotional_Staff	{
 		mes "[Promotional Staff]";
 		mes "I usually send adventurers to";
 		mes "newly found places for research.";
-		mes "It's quite challeging, as nobody's ever been to these places.";
+		mes "It's quite challenging, as nobody's ever been to these places.";
 		next;
 		mes "[Promotional Staff]";
 		mes "The missions are quite dangerous,";
@@ -130,7 +130,7 @@ prontera,163,53,3	script	Promotional Staff#prt	100,{
 		next;
 		mes "[Alliance Manager]";
 		mes "Good. It's started.";
-		mes "We also need to be preparted to not";
+		mes "We also need to be prepared to not";
 		mes "let ourselves be convinced to turn over.";
 		next;
 		mes "[Alliance Manager]";
@@ -147,7 +147,7 @@ prontera,163,53,3	script	Promotional Staff#prt	100,{
 		mes "their dirty tricks.";
 		next;
 		mes "[Alliance Manager]";
-		mes "We shouldn't loose anything to them,";
+		mes "We shouldn't lose anything to them,";
 		mes "no way! We are not as powerful as";
 		mes "most of them.";
 		next;
@@ -923,7 +923,7 @@ lhz_in01,132,259,5	script	Sikaiz#1	868,{
 		mes "Anyway, I promised to tell you about the three kingdoms... This is kind of a long story, so please listen carefully.";
 		next;
 		mes "[Sikaiz]";
-		mes "The adventurers for Ash-vacuum! The alliance for the three kingdoms! Rune-Midgarts, Schwarzwald, Arunafeltz!";
+		mes "The adventurers for Ash-Vacuum! The alliance for the three kingdoms! Rune-Midgarts, Schwarzwald, Arunafeltz!";
 		mes "Three kingdoms united for one thing!";
 		next;
 		mes "[Sikaiz]";
@@ -933,7 +933,7 @@ lhz_in01,132,259,5	script	Sikaiz#1	868,{
 		mes "We are a little bit better in magic, but not that much developed in science as compared with Schwarzwald, and not as wise compared with Arunafeltz.";
 		next;
 		mes "[Sikaiz]";
-		mes "So we need to get help from other countries, because the Ash-vacuum is quite a profitable place. That is why we made the Alliance to get into the Ash-Vacuum.";
+		mes "So we need to get help from other countries, because the Ash-Vacuum is quite a profitable place. That is why we made the Alliance to get into the Ash-Vacuum.";
 		next;
 		mes "[Sikaiz]";
 		mes "The three kingdoms were enemies before. Fortunately, it's going well now. It's fine.";
@@ -960,7 +960,7 @@ lhz_in01,132,259,5	script	Sikaiz#1	868,{
 		mes "His real name is... Munkenro.";
 		next;
 		mes "[Sikaiz]";
-		mes "He is a kind of manager for Schwaltzvald and he is the main contact point of the kingdom's people, since he's quite closely in communication with them.";
+		mes "He is a kind of manager for Schwarzwald and he is the main contact point of the kingdom's people, since he's quite closely in communication with them.";
 		next;
 		changequest 10069,10070;
 		set ep13_ryu,14;
@@ -1212,7 +1212,7 @@ lhz_in01,130,232,5	script	Guard#ep13_1-9	899,{
 
 lhz_in01,128,249,1	script	Member of Alliance#1	904,{
 	if (ep13_ryu > 19) {
-		mes "-Munkenro and Sakaiz don't seem to be getting along very well anymore.-";
+		mes "-Munkenro and Sikaiz don't seem to be getting along very well anymore.-";
 		close;
 	}
 	mes "[Member of Alliance]";
@@ -1277,7 +1277,7 @@ lhz_in01,136,249,1	script	Member of Alliance#4	865,{
 
 lhz_in01,124,245,1	script	Member of Alliance#5	932,{
 	if (ep13_ryu > 19) {
-		mes "-Maybe Munk is a better leader instead of Sakaiz. Anyways you should be heading to the dimensional rift next to Morocc and find the Guard there-";
+		mes "-Maybe Munk is a better leader instead of Sikaiz. Anyways you should be heading to the dimensional rift next to Morocc and find the Guard there-";
 		close;
 	}
 	mes "[Member of Alliance]";
@@ -1912,7 +1912,7 @@ moc_ruins,137,89,5	script	Time-Space Gap Guard	707,{
 	mes "- Trembling in fear. -";
 	next;
 	mes "[Guard]";
-	mes "onestly, I should keep";
+	mes "Honestly, I should keep";
 	mes "to the dimensional rift,";
 	mes "but it's quite scary.";
 	mes "I ran away from it.";
@@ -1937,7 +1937,7 @@ moc_fild22b,370,370,3	script	Allied Manager#gm	100,{
 		close;
 	} else if (.@i == -1) {
 		mes "[Manager]";
-		mes "Please enter a password other then 0.";
+		mes "Please enter a password other than 0.";
 		close;
 	} else if (.@i == 0) {
 		mes "[Manager]";
@@ -2158,7 +2158,7 @@ mid_camp,261,284,4	script	Instructor#ep13bs	405,{
 		mes "[Instructor Lugen]";
 		mes "Once you register, you";
 		mes "will be provided with";
-		mes "ccommodations and food.";
+		mes "accommodations and food.";
 		mes "There will be plenty of";
 		mes "missions for you.";
 		next;
@@ -2177,7 +2177,7 @@ mid_camp,261,284,4	script	Instructor#ep13bs	405,{
 			mes "When you finish the";
 			mes "registration, come back";
 			mes "to me and I will assign";
-			mes "your accomodations.";
+			mes "your accommodations.";
 			set ep13_newbs,3;
 			changequest 11084,11085;
 			close;
@@ -2195,7 +2195,7 @@ mid_camp,261,284,4	script	Instructor#ep13bs	405,{
 		mes "I have been waiting for you.";
 		next;
 		mes "[Instructor Lugen]";
-		mes "Will ou join the survey team?";
+		mes "Will you join the survey team?";
 		next;
 		switch(select("Yes.:No.")) {
 		case 1:
@@ -2213,7 +2213,7 @@ mid_camp,261,284,4	script	Instructor#ep13bs	405,{
 			mes "When you finish the";
 			mes "registration, come back";
 			mes "to me and I will assign";
-			mes "your accomodations.";
+			mes "your accommodations.";
 			set ep13_newbs,3;
 			changequest 11084,11085;
 			close;
@@ -2234,14 +2234,14 @@ mid_camp,261,284,4	script	Instructor#ep13bs	405,{
 		mes "When you finish the";
 		mes "registration, come back";
 		mes "to me and I will assign";
-		mes "your accomodations.";
+		mes "your accommodations.";
 		close;
 	}
 	if (ep13_newbs == 4) {
 		mes "[Instructor Lugen]";
 		mes "I got a call from the receptionist.";
 		mes "Now take your nameplate and go";
-		mes "to your accomodations down";
+		mes "to your accommodations down";
 		mes "in the barracks.";
 		next;
 		mes "[Instructor Lugen]";
@@ -2702,14 +2702,14 @@ mid_camp,261,284,4	script	Instructor#ep13bs	405,{
 		mes "come to see me.";
 		next;
 		mes "[Instructor Lugen]";
-		mes "I so happy that I've";
+		mes "I am so happy that I've";
 		mes "met a person like";
 		mes "you, "+ strcharinfo(0) +".";
 		close;
 	}
 	else {
 		mes "[Instructor Lugen]";
-		mes "It seems that I nave no time to rest this week.";
+		mes "It seems that I have no time to rest this week.";
 		close;
 	}
 }
@@ -2931,7 +2931,7 @@ mid_campin,106,122,4	script	Receptionist Brink#ep13b	89,{
 	}
 	if (ep13_newbs == 5) {
 		mes "[Diego]";
-		mes "Wow, this is tent is big!";
+		mes "Wow, this tent is big!";
 		mes "Hey, you there, adventurer. Please help me.";
 		emotion ET_CRY;
 		next;
@@ -2984,7 +2984,7 @@ mid_campin,106,122,4	script	Receptionist Brink#ep13b	89,{
 			mes "[Diego]";
 			mes "And you can find the weird";
 			mes "plant called ^0000FFNepenthes^000000";
-			mes "at the field east of the camp it's vines are very strong.";
+			mes "at the field east of the camp its vines are very strong.";
 			next;
 			mes "[Diego]";
 			mes "I think we should be";
@@ -3068,7 +3068,7 @@ mid_campin,106,122,4	script	Receptionist Brink#ep13b	89,{
 			next;
 			mes "[Diego]";
 			mes "Oh!!!";
-			mes "Then it this really is fate!!!";
+			mes "Then this really is fate!!!";
 			mes "And this is the special";
 			mes "product of this camp,";
 			mes "^0000FFChocolate Pie^000000.";
@@ -4125,7 +4125,7 @@ mid_camp,188,254,3	script	Monster Scholar#ep13	883,{
 			mes "......";
 			next;
 			mes "[Rumis Block]";
-			mes "Apparently, an extremely intelligent creature inhabits Ash Vaccum.";
+			mes "Apparently, an extremely intelligent creature inhabits Ash-Vacuum.";
 			next;
 			mes "[Rumis Block]";
 			mes "An explorer went over the rightward bridge to find some wood. In the darkness, something really big rushed at him from far away.";
@@ -4210,7 +4210,7 @@ mid_camp,188,254,3	script	Monster Scholar#ep13	883,{
 				next;
 				mes "[Rumis Block]";
 				mes "I'll repay your favor as soon as I go back home.";
-				mes "I hope you'll make yourself known in Ash Vacuum with your great accomplishments.";
+				mes "I hope you'll make yourself known in Ash-Vacuum with your great accomplishments.";
 				set ep13_animal,15;
 				completequest 2157;
 				getexp (checkre(3))?100000:150000,0;
@@ -4253,11 +4253,11 @@ mid_camp,188,254,3	script	Monster Scholar#ep13	883,{
 				next;
 				mes "[Rumis Block]";
 				mes "...This is remarkable.";
-				mes "...This horn looks very similar to that of the Hillsrions that inhabit the Manuk area.";
+				mes "...This horn looks very similar to that of the Hillslions that inhabit the Manuk area.";
 				next;
 				mes "[Rumis Block]";
 				mes "I wonder if they're related,";
-				mes "or if this is an evolved Hillsrion.";
+				mes "or if this is an evolved Hillslion.";
 				next;
 				mes "["+strcharinfo(0)+"]";
 				mes "Ah, and there's the possibility of mutation caused by the environment.";
@@ -4469,7 +4469,7 @@ mid_camp,240,270,3	script	Botanist#ep13	750,{
 			mes "[Botanist]";
 			mes "Yes, femme fatales!";
 			mes "I've seen girls that are so beautiful.";
-			mes "They're too dangerous to get close, but that's what make them so irresistibly attractive. Do you understand what I'm saying?";
+			mes "They're too dangerous to get close, but that's what makes them so irresistibly attractive. Do you understand what I'm saying?";
 			next;
 			select("It's... Hard to say.");
 			mes "[Botanist]";
@@ -4574,7 +4574,7 @@ mid_camp,240,270,3	script	Botanist#ep13	750,{
 				mes "Oh Karyl, while you were away, I received an interesting report from one of my research machines that remained intact.";
 				next;
 				mes "[Botanist]";
-				mes "According to the report, The original weather condition of Ash Vacuum is cold and dry, just like the land on the right side.";
+				mes "According to the report, The original weather condition of Ash-Vacuum is cold and dry, just like the land on the right side.";
 				next;
 				mes "[Botanist]";
 				mes "That means, somebody has artificially cultivated the leftward land.";
@@ -4769,12 +4769,12 @@ man_fild01,92,230,3	script	Frozen Tree#evt_lumis	111,1,1,{
 		mes "I guess staying here will be much safer and easier for studying monsters.";
 		next;
 		mes "[Rumis Block]";
-		mes "...I'm looking at Hillsrion, the creature that people are talking about.";
+		mes "...I'm looking at Hillslion, the creature that people are talking about.";
 		mes "It's covered with soft fur that reminds me of soft ice flakes floating in the air.";
 		mes "...Oh, sorry.. I was just talking to myself.";
 		next;
 		mes "[Rumis Block]";
-		mes "I'll be watching the Hillsrions from this tree. "+strcharinfo(0)+", can you please go collect ^3131FFHillsrion Horns^000000 for me?";
+		mes "I'll be watching the Hillslions from this tree. "+strcharinfo(0)+", can you please go collect ^3131FFHorns of Hillslion^000000 for me?";
 		next;
 		mes "[Rumis Block]";
 		mes "Their horns might possess a special power. And I want to have them for further research.";
@@ -4786,7 +4786,7 @@ man_fild01,92,230,3	script	Frozen Tree#evt_lumis	111,1,1,{
 	else if (ep13_animal == 12) {
 		if (countitem(6032) < 5) {
 			mes "[Rumis Block]";
-			mes "I'd like to study Hillsrion's Horns. Please bring 5 of them for me, okay.";
+			mes "I'd like to study Horns of Hillslion. Please bring 5 of them for me, okay.";
 			close;
 		}
 		else {
@@ -4811,7 +4811,7 @@ man_fild01,92,230,3	script	Frozen Tree#evt_lumis	111,1,1,{
 			mes "Oh right, you're an expert when it comes to this kind of job. Hahaha, I don't have to worry about you anymore.";
 			next;
 			mes "[Rumis Block]";
-			mes "Have you brought Hillsrion's Horns?";
+			mes "Have you brought Horns of Hillslion?";
 			mes "Those are the horns in your hands?";
 			next;
 			mes "[Rumis Block]";
@@ -4825,7 +4825,7 @@ man_fild01,92,230,3	script	Frozen Tree#evt_lumis	111,1,1,{
 			mes "Monsters with such horns are a dime a dozen in Midgard.";
 			next;
 			mes "[Rumis Block]";
-			mes "I, however, still have no idea how Hillsrions use their horns.";
+			mes "I, however, still have no idea how Hillslions use their horns.";
 			next;
 			mes "[Rumis Block]";
 			mes "If they have bad vision, they could use the horns as feelers, or... I know you don't want to hear me ramble on with my conjecture. Sorry.";
@@ -5011,7 +5011,7 @@ OnTouch_:
 			emotion ET_CRY;
 			next;
 			mes "[United Research Official]";
-			mes "I can't go around and meet those people myself, mediate among troubled people... This is impossible!! Unless...Unless someone helps me with that ! I need... someone...";
+			mes "I can't go around and meet those people myself, mediate among troubled people... This is impossible!! Unless...Unless someone helps me with that! I need... someone...";
 			next;
 			mes "- He stared at you -";
 			mes "- with sparkling -";
@@ -5074,8 +5074,8 @@ OnTouch_:
 				mes "They don't really need to cooperate with other members.";
 				next;
 				mes "[United Research Official]";
-				mes "Howerver, things get different when it comes to document files.";
-				mes "Those researchers in charge of document files must contact eachother for information, and this just makes for endless work.";
+				mes "However, things get different when it comes to document files.";
+				mes "Those researchers in charge of document files must contact each other for information, and this just makes for endless work.";
 				next;
 				mes "[United Research Official]";
 				mes "People can't always be perfect, so they stress out and get to arguing...";
@@ -5084,7 +5084,7 @@ OnTouch_:
 				mes "So... Could you do me a favor?";
 				next;
 				mes "[United Research Official]";
-				mes "As you've heard, about the 3 researchers, they don't agree with eachother too often. It's just too obvious that their meeting will turn out a disaster, and the whole research group could break down!";
+				mes "As you've heard, about the 3 researchers, they don't agree with each other too often. It's just too obvious that their meeting will turn out a disaster, and the whole research group could break down!";
 				emotion ET_CRY;
 				next;
 				mes "[United Research Official]";
@@ -5147,7 +5147,7 @@ OnTouch_:
 			mes "The Tripartite Union is doing whatever it takes to track down Satan Morocc's whereabouts, but the research in Ash-Vacuum is very limited.";
 			next;
 			mes "[Ryosen]";
-			mes "Supplies, reinforcements as wel as demanded goods are all insufficient, so we can't really go on.";
+			mes "Supplies, reinforcements as well as demanded goods are all insufficient, so we can't really go on.";
 			next;
 			mes "[Ryosen]";
 			mes "I've heard the assassins took action in order to find the traces of Satan Morocc, but nothing's been reported so far.";
@@ -5165,13 +5165,13 @@ OnTouch_:
 			mes "Ok. I see. How's it going with the research on Ash-Vacuum?";
 			next;
 			mes "[Hansenne]";
-			mes "Hi, I'm Hansenne from Arunafeltz. We have conclused that his world of Ash-Vacuum is nothing related to the continent of Midgard, as it is placed in a totally indipendent world dimension.";
+			mes "Hi, I'm Hansenne from Arunafeltz. We have concluded that his world of Ash-Vacuum is nothing related to the continent of Midgard, as it is placed in a totally independent world dimension.";
 			next;
 			mes "[Hansenne]";
-			mes "The environment of the fields on the East and West where we can work on the research has nothing in common with the environment within the boundrary of the Tripartite Union's army post.";
+			mes "The environment of the fields on the East and West where we can work on the research has nothing in common with the environment within the boundary of the Tripartite Union's army post.";
 			next;
 			mes "[Hansenne]";
-			mes "I also have been reported that the ecosystem in the researched are is different.";
+			mes "I also have been reported that the ecosystem in the researched area is different.";
 			next;
 			mes "[Hansenne]";
 			mes "We could not go further with the research on the ecosystem due to some violent living creatures which have never been found on the Midgard continent.";
@@ -5293,7 +5293,7 @@ OnTouch_:
 			next;
 			mes "[Ryosen]";
 			mes "You again?!";
-			mes "I can't belive how careless you are all the time, like with the requested data and all!!";
+			mes "I can't believe how careless you are all the time, like with the requested data and all!!";
 			next;
 			mes "[Hansenne]";
 			mes "Ah, I forgot to say thank you.";
@@ -5309,7 +5309,7 @@ OnTouch_:
 			mes "You are...";
 			next;
 			mes "[United Research Official]";
-			mes "Ahhhhhh! I guess we should call it a day now! Thanks for comingm all of you. Ok, let's go. Dismissed!";
+			mes "Ahhhhhh! I guess we should call it a day now! Thanks for coming, all of you. Ok, let's go. Dismissed!";
 			next;
 			mes "[United Research Official]";
 			mes "Come on!!!";
@@ -5327,7 +5327,7 @@ OnTouch_:
 			next;
 			mes "[United Research Official]";
 			mes "Ugh, I've got nothing to say.";
-			mes "All I wanted was to let those people be closter to each other, become more friendly. But, problems come up every single time.";
+			mes "All I wanted was to let those people be closer to each other, become more friendly. But, problems come up every single time.";
 			next;
 			mes "[United Research Official]";
 			mes "Can you think of any idea how to get those people to get along??";
@@ -5402,7 +5402,7 @@ OnTouch_:
 			mes "Now, I should get to work on the report I need to submit to the head office. Ah, and this is nothing big, but still... This might come in handy when you travel.";
 			next;
 			mes "[United Research Official]";
-			mes "Please, stop by and say hellp to us from time to time.";
+			mes "Please, stop by and say hello to us from time to time.";
 			getitem 12110,1; //First_Aid_Kit
 			close;
 		}
@@ -5411,7 +5411,7 @@ OnTouch_:
 			mes "Thank you for everything.";
 			next;
 			mes "[United Research Official]";
-			mes "Please, stop by and say hellp to us from time to time.";
+			mes "Please, stop by and say hello to us from time to time.";
 			next;
 			mes "[United Research Official]";
 			mes "Oh, I'm not asking you to keep your eye on those 3 researchers. Don't get me wrong, hahaha.~";
@@ -5424,7 +5424,7 @@ OnTouch_:
 		next;
 		mes "[United Research Official]";
 		mes "I wouldn't be roaming around this place like that, if I were you.";
-		mes "It's very dangerous here, and people dwelling is this place are not that nice.";
+		mes "It's very dangerous here, and people dwelling in this place are not that nice.";
 		close;
 	}
 	end;
@@ -5555,11 +5555,11 @@ mid_camp,165,245,0	script	Ryosen#ep131_rhea01	748,{
 			mes "Well, so we're all interested in one thing. However, the real problem lies on our structure of the group.";
 			next;
 			mes "[Ryosen]";
-			mes "Three different countries united to take down the comon enemy, Satan Morocc, byt they eventually started to gather and keep the information to themselves.";
+			mes "Three different countries united to take down the common enemy, Satan Morocc, but they eventually started to gather and keep the information to themselves.";
 			next;
 			mes "[Ryosen]";
 			mes "So... frankly speaking...";
-			mes "Tracking Satan Morocc is not or major concern anymore. Our expedition was formed in such hase that so may things can cause problems in this group.";
+			mes "Tracking Satan Morocc is not our major concern anymore. Our expedition was formed in such haste that so many things can cause problems in this group.";
 			next;
 			mes "[Ryosen]";
 			mes "People don't believe other members of the group except for the ones from their own countries. They're all so sensitive that every little thing hits a nerve.";
@@ -5597,10 +5597,10 @@ mid_camp,165,245,0	script	Ryosen#ep131_rhea01	748,{
 			mes "No one in our research group wants to visit the offices of the other countries!";
 			next;
 			mes "[Ryosen]";
-			mes "Ok, now, please deliver the file to Hue and Hansenne. Hue's in charge of Schwarzwald's documents and Hansenne's in chare of Arunafeltz's.";
+			mes "Ok, now, please deliver the file to Hue and Hansenne. Hue's in charge of Schwarzwald's documents and Hansenne's in charge of Arunafeltz's.";
 			next;
 			mes "[Ryosen]";
-			mes "The file contains the brief introduction and the schedule of the meesting.";
+			mes "The file contains the brief introduction and the schedule of the meeting.";
 			next;
 			mes "[Ryosen]";
 			mes "For your information, you should go see Hue at the Schwarzwald's office first. Otherwise, he'll be whining about it.";
@@ -5610,7 +5610,7 @@ mid_camp,165,245,0	script	Ryosen#ep131_rhea01	748,{
 			next;
 			mes "[Ryosen]";
 			mes "Go on now.";
-			mes "Just so you know, today's Desert Day. Midgard is sending some desserts through the crack of dimension, regularly.";
+			mes "Just so you know, today's Dessert Day. Midgard is sending some desserts through the crack of dimension, regularly.";
 			next;
 			mes "[Ryosen]";
 			mes "Midgard's desserts are definitely the world's best.";
@@ -5655,7 +5655,7 @@ mid_camp,165,245,0	script	Ryosen#ep131_rhea01	748,{
 			mes "And you must get the document signed at the bottom before you bring it back.";
 			next;
 			mes "[Ryosen]";
-			mes "Hurry, you must hurry up or you won't be able to taste this wonderfull cake!";
+			mes "Hurry, you must hurry up or you won't be able to taste this wonderful cake!";
 			close;
 		}
 		else if (ep13_1_rhea == 8) {
@@ -5678,10 +5678,10 @@ mid_camp,165,245,0	script	Ryosen#ep131_rhea01	748,{
 			}
 			else {
 				mes "[Ryosen]";
-				mes "Please get Hue and Hansenne to sign the Inviation, then come back.";
+				mes "Please get Hue and Hansenne to sign the Invitation, then come back.";
 				next;
 				mes "[Ryosen]";
-				mes "Hurry, you must hurry up or you won't be able to taste this wonderfull cake!";
+				mes "Hurry, you must hurry up or you won't be able to taste this wonderful cake!";
 				close;
 			}
 		}
@@ -5693,10 +5693,10 @@ mid_camp,165,245,0	script	Ryosen#ep131_rhea01	748,{
 			mes "This autograph here looks like Hue's. See, the letters are all so strongly pressed down with his anger. This one here should be Hansenne's, scrawled without thinking.";
 			next;
 			mes "[Ryosen]";
-			mes "How was it? Did you have a chance t find out what the problem is among us researchers?";
+			mes "How was it? Did you have a chance to find out what the problem is among us researchers?";
 			next;
 			mes "[Ryosen]";
-			mes "This isn't all because of the different personalities. Lots of other members have similar problems. Howerver, the problem among us three: Hue, Hansenne and I... is just more visible than others.";
+			mes "This isn't all because of the different personalities. Lots of other members have similar problems. However, the problem among us three: Hue, Hansenne and I... is just more visible than others.";
 			next;
 			mes "[Ryosen]";
 			mes "So, here we are. We are finally ordered to have a meeting and supposed to find the way to solve our problem.";
@@ -5733,7 +5733,7 @@ mid_camp,165,245,0	script	Ryosen#ep131_rhea01	748,{
 			mes "Hi! Did you give that Invitation to the Official?";
 			next;
 			mes "[Ryosen]";
-			mes "Oh, goo to hear that it's delivered safely.";
+			mes "Oh, good to hear that it's delivered safely.";
 			mes "Anyway, what brings you here again?";
 			mes "Would you like some tea? We haven't got any dessert yet. I only have some tea to offer.";
 			next;
@@ -5765,11 +5765,11 @@ mid_camp,165,245,0	script	Ryosen#ep131_rhea01	748,{
 			mes "Huh? Are you serious???? Dropped it on a bridge while playing treasure hunting???";
 			next;
 			mes "[Ryosen]";
-			mes "Hansenne! What and itiot! I knew it! His brain must've been melted with hot air!";
+			mes "Hansenne! What an idiot! I knew it! His brain must've been melted with hot air!";
 			mes "Aarrrrr!!!!! Can't believe this!!";
 			next;
 			mes "[Ryosen]";
-			mes "What the heck should I do??? The meesting's soon!!!";
+			mes "What the heck should I do??? The meeting's soon!!!";
 			mes "Oh my! I really, prefer to work alone. Oh, I hate those guys!";
 			mes "I hate foreigners.";
 			close;
@@ -5791,11 +5791,11 @@ mid_camp,165,245,0	script	Ryosen#ep131_rhea01	748,{
 				mes "Huh? Are you serious???? Dropped it on a bridge while playing treasure hunting???";
 				next;
 				mes "[Ryosen]";
-				mes "Hansenne! What and idiot! I knew it! His brain must've been melted with hot air!";
+				mes "Hansenne! What an idiot! I knew it! His brain must've been melted with hot air!";
 				mes "Aarrrrr!!!!! Can't believe this!!";
 				next;
 				mes "[Ryosen]";
-				mes "What the heck should I do??? The meesting's soon!!!";
+				mes "What the heck should I do??? The meeting's soon!!!";
 				mes "Oh my! I really, prefer to work alone. Oh, I hate those guys!";
 				mes "I hate foreigners.";
 				close;
@@ -5870,7 +5870,7 @@ mid_camp,165,245,0	script	Ryosen#ep131_rhea01	748,{
 			mes "[Ryosen]";
 			mes "I wasn't very mature.";
 			mes "Oh, what have I done?";
-			mes "I should go an apologize.";
+			mes "I should go and apologize.";
 			next;
 			mes "["+ strcharinfo(0) +"]";
 			mes "Wait! Hue wanted me to bring this to you.";
@@ -5910,10 +5910,10 @@ mid_camp,165,245,0	script	Ryosen#ep131_rhea01	748,{
 			mes "Could you go see the Official in my stead and set up a meeting?";
 			next;
 			mes "[Ryosen]";
-			mes "Oh! And... Here's Rune-Midgarts' fresh strawberry cake. This is for you. I'm so sorry I haven't even offered you a piece. I was so distracted with stress, I think.";
+			mes "Oh! And... Here's Rune Strawberry Cake. This is for you. I'm so sorry I haven't even offered you a piece. I was so distracted with stress, I think.";
 			next;
 			mes "[Ryosen]";
-			mes "Thank you so much for everything you've done. And... pleade don't forget to do me this last favor, going to the Official and setting up a meeting.";
+			mes "Thank you so much for everything you've done. And... please don't forget to do me this last favor, going to the Official and setting up a meeting.";
 			next;
 			mes "[Ryosen]";
 			mes "I... think I should prepare for the meeting again.";
@@ -5944,14 +5944,14 @@ mid_camp,165,245,0	script	Ryosen#ep131_rhea01	748,{
 			next;
 			mes "[Ryosen]";
 			mes "I don't know how to thank you.";
-			mes "You can't imagine how greatful I feel!";
+			mes "You can't imagine how grateful I feel!";
 			next;
 			mes "[Ryosen]";
 			mes "Oh, but then... Have you ever seen a ^0000ffMystic Horn^000000? I'd love to get one.";
 			mes "I heard you can get this thing from a monster named, 'Cornus' found in the fields.";
 			next;
 			mes "[Ryosen]";
-			mes "Or... do you have any ^0000ffMystic Horns^000000 with you? Of course, I'm not saying that I want it for free. If you'd give me ^0000ff2 Mystic Horns^000000, I'd give you my Rune-Midgarts' Strawberry Cake.";
+			mes "Or... do you have any ^0000ffMystic Horns^000000 with you? Of course, I'm not saying that I want it for free. If you'd give me ^0000ff2 Mystic Horns^000000, I'd give you my Rune Strawberry Cake.";
 			next;
 			switch(select("I haven't seen such a thing.:Oh, ok, I'll give you!")) {
 			case 1:
@@ -5967,7 +5967,7 @@ mid_camp,165,245,0	script	Ryosen#ep131_rhea01	748,{
 					mes "Huh?";
 					next;
 					mes "[Ryosen]";
-					mes "You have Rune-Midgarts' Strawberry Cake?";
+					mes "You have Rune Strawberry Cake?";
 					next;
 					mes "[Ryosen]";
 					mes "How come you haven't had it yet?";
@@ -5999,7 +5999,7 @@ mid_camp,165,245,0	script	Ryosen#ep131_rhea01	748,{
 				mes "... Haha, I'm joking...";
 				next;
 				mes "[Ryosen]";
-				mes "I heard you could extract some magical energy form Mystic Horns and use it. Anyway, thank you!";
+				mes "I heard you could extract some magical energy from Mystic Horns and use it. Anyway, thank you!";
 				delitem 6023,2; //Mystic_Horn
 				getitem 12319,1; //Strawberry_Cake
 				close;
@@ -6021,7 +6021,7 @@ mid_camp,165,245,0	script	Ryosen#ep131_rhea01	748,{
 	}
 	else {
 		mes "[Ryosen]";
-		mes "You know somethig... Something comes out from this thing...";
+		mes "You know something... Something comes out from this thing...";
 		next;
 		mes "[Ryosen]";
 		mes "If anyone tried to talk to you in the middle of the night, you should just walk away... Don't ever look back!!";
@@ -6079,7 +6079,7 @@ mid_camp,247,255,1	script	Hue#ep131_rhea02	868,{
 				mes "Never ever asking for our opinion and always delivering things through some strangers... By the way, no offense...";
 				next;
 				mes "[Hue]";
-				mes "THey don't ever take the official route! Rune-Midgartish way of reporting! Very unprofessional!";
+				mes "They don't ever take the official route! Rune-Midgartish way of reporting! Very unprofessional!";
 				next;
 				mes "[Hue]";
 				mes "Anyway, what is this meeting about?";
@@ -6119,7 +6119,7 @@ mid_camp,247,255,1	script	Hue#ep131_rhea02	868,{
 				next;
 				if(select("Ok, I will.:Please sign the invitation.") == 1) {
 					mes "[Hue]";
-					mes "Well, you should also tell him that I think he's very talented in settin up comedy. Hahaha.";
+					mes "Well, you should also tell him that I think he's very talented in setting up comedy. Hahaha.";
 					close;
 				}
 				mes "[Hue]";
@@ -6183,7 +6183,7 @@ mid_camp,247,255,1	script	Hue#ep131_rhea02	868,{
 				mes "Hmmm. It's completely soaked. I Should dry this thing first and iron these crumples. Then, I should restore the texts.";
 				next;
 				mes "[Hue]";
-				mes "I need some materials. You gotta help me on this. I need ^0000ff1 Fan, 1 Old Frying Pan, 1 Flame Stone, 1 Chinese Ink^000000.";
+				mes "I need some materials. You gotta help me on this. I need ^0000ff1 Folding Fan of Cat Ghost, 1 Old Frying Pan, 1 Flame Stone, 1 Squid Ink^000000.";
 				next;
 				mes "[Hue]";
 				mes "Hey, hey... don't look at me like that. I know you're not delighted to do these things but think about it, what about me? Why should I restore this garbage?";
@@ -6192,7 +6192,7 @@ mid_camp,247,255,1	script	Hue#ep131_rhea02	868,{
 				mes "Listen, sometimes, we've got to do things we don't like in order to get things accomplished.";
 				next;
 				mes "[Hue]";
-				mes "Just don't gorget that the file will be restored as fast as you prepare those things for me.";
+				mes "Just don't forget that the file will be restored as fast as you prepare those things for me.";
 				set ep13_1_rhea,16;
 				changequest 8202,8203;
 				close;
@@ -6202,7 +6202,7 @@ mid_camp,247,255,1	script	Hue#ep131_rhea02	868,{
 				mes "I wonder if the preparation for the meeting's going ok.";
 				next;
 				mes "[Hue]";
-				mes "I heard Ryosen say that the file he requested from Hansenne is all ruined. I hope I dont get involved in that trouble.";
+				mes "I heard Ryosen say that the file he requested from Hansenne is all ruined. I hope I don't get involved in that trouble.";
 				close;
 			}
 		}
@@ -6230,10 +6230,10 @@ mid_camp,247,255,1	script	Hue#ep131_rhea02	868,{
 				mes "Hmmm. It's completely soaked. I Should dry this thing first and iron these crumples. Then, I should restore the texts.";
 				next;
 				mes "[Hue]";
-				mes "I need some materials. You gotta help me on this. I need ^0000ff1 Fan, 1 Old Frying Pan, 1 Flame Stone, 1 Chinese Ink^000000.";
+				mes "I need some materials. You gotta help me on this. I need ^0000ff1 Folding Fan of Cat Ghost, 1 Old Frying Pan, 1 Flame Stone, 1 Squid Ink^000000.";
 				next;
 				mes "[Hue]";
-				mes "Just don't gorget that the file will be restored as fast as you prepare those things for me.";
+				mes "Just don't forget that the file will be restored as fast as you prepare those things for me.";
 				close;
 			}
 		}
@@ -6311,7 +6311,7 @@ mid_camp,247,255,1	script	Hue#ep131_rhea02	868,{
 			next;
 			mes "[Hue]";
 			mes "I'm sorry to ask you this but...";
-			mes "Could you? For this, I'll give you some Schwarzwald's Pineapple Jubilee.";
+			mes "Could you? For this, I'll give you some Schwarzwald Pine Jubilee.";
 			next;
 			mes "[Hue]";
 			mes "Please give this report to Ryosen.";
@@ -6344,11 +6344,11 @@ mid_camp,247,255,1	script	Hue#ep131_rhea02	868,{
 			next;
 			mes "[Hue]";
 			mes "Have you ever seen something called, ^0000ffFur^000000 ?";
-			mes "I hear you can get it from the monsters called 'Tatacho' and 'Hillsrion' in the fields.";
+			mes "I hear you can get it from the monsters called 'Tatacho' and 'Hillslion' in the fields.";
 			next;
 			mes "[Hue]";
 			mes "Could you bring ^0000ffFur^000000 if you get some? I'm not asking it for free.";
-			mes "I'll give you my Pineapple Jubilee from Schwarzwald, if you bring me ^0000ff2 Furs^000000.";
+			mes "I'll give you my Schwarzwald Pine Jubilee, if you bring me ^0000ff2 Furs^000000.";
 			next;
 			switch(select("I don't have any, right now.:Oh, I'll give you Fur.")) {
 			case 1:
@@ -6364,10 +6364,10 @@ mid_camp,247,255,1	script	Hue#ep131_rhea02	868,{
 					mes "Ah, oh my.";
 					next;
 					mes "[Hue]";
-					mes "You already have the Pineapple Jubilee from Schwarzwald!";
+					mes "You already have the Schwarzwald Pine Jubilee!";
 					next;
 					mes "[Hue]";
-					mes "I think you should drin that thing fast. Otherwise, all the ice will melt and it'll taste like some kinda medicine!";
+					mes "I think you should drink that thing fast. Otherwise, all the ice will melt and it'll taste like some kinda medicine!";
 					close;
 				}
 				break;
@@ -6380,7 +6380,7 @@ mid_camp,247,255,1	script	Hue#ep131_rhea02	868,{
 				mes "Oh, so it's the thing called, Fur??";
 				next;
 				mes "[Hue]";
-				mes "Are you sure you want to exchange this for my Pineapple Jubilee?";
+				mes "Are you sure you want to exchange this for my Schwarzwald Pine Jubilee?";
 				next;
 				if(select("No way.:Sure.") == 1) {
 					mes "[Hue]";
@@ -6394,7 +6394,7 @@ mid_camp,247,255,1	script	Hue#ep131_rhea02	868,{
 				mes "Thank you so much.";
 				next;
 				mes "[Hue]";
-				mes "I always needed this because the weather here is colder then I expected. I'm sure this will keep me warm.";
+				mes "I always needed this because the weather here is colder than I expected. I'm sure this will keep me warm.";
 				delitem 6020,2; //Fur
 				getitem 12320,1; //Pineapple_Juice
 				close;
@@ -6568,7 +6568,7 @@ mid_camp,222,218,3	script	Hansenne#ep131_rhea03	931,{
 				next;
 				mes "[Hansenne]";
 				mes "Puhhh-haha, this is unbelievable.";
-				mes "Ryosen's avery funny guy. Well, he wouldn't know how funny he is...";
+				mes "Ryosen's a very funny guy. Well, he wouldn't know how funny he is...";
 				mes "Haha, you should tell him that.";
 				mes "Haha, hahaha, hahahahahahahahaha.";
 				set ep13_1_rhea,8;
@@ -6749,7 +6749,7 @@ mid_camp,222,218,3	script	Hansenne#ep131_rhea03	931,{
 			mes "It was just a mistake. Nothing's gonna change even if we find out who did it. The cake is still ruined, isn't it?";
 			next;
 			mes "[Hansenne]";
-			mes "Hmmmmm... or... I don't know. Maybe I'm thanlful that he restored my garbage looking file... ?";
+			mes "Hmmmmm... or... I don't know. Maybe I'm thankful that he restored my garbage looking file... ?";
 			next;
 			mes "["+ strcharinfo(0) +"]";
 			mes "But... You were blamed for it.";
@@ -6757,7 +6757,7 @@ mid_camp,222,218,3	script	Hansenne#ep131_rhea03	931,{
 			next;
 			mes "[Hansenne]";
 			mes "Well, not really.";
-			mes "Ryosen could be very rhough when he gets freaked out, but he will forget about all that soon...";
+			mes "Ryosen could be very rough when he gets freaked out, but he will forget about all that soon...";
 			next;
 			mes "[Hansenne]";
 			mes "I understand. He was upset.";
@@ -6783,7 +6783,7 @@ mid_camp,222,218,3	script	Hansenne#ep131_rhea03	931,{
 			mes "Why don't you help them get along with each other?";
 			next;
 			mes "[Hansenne]";
-			mes "Sorry for asking these things of you. And... here's Arunageltz's Desert Sandwich. It's nothing special but... tastes pretty good.";
+			mes "Sorry for asking these things of you. And... here's Arunafeltz Desert Sandwich. It's nothing special but... tastes pretty good.";
 			next;
 			mes "[Hansenne]";
 			mes "Thank you for doing me a favor.";
@@ -6828,7 +6828,7 @@ mid_camp,222,218,3	script	Hansenne#ep131_rhea03	931,{
 					mes "... Huh?";
 					next;
 					mes "[Hansenne]";
-					mes "Oh, it loos like you already have the Arunafeltz's Desert Sandwich.";
+					mes "Oh, it looks like you already have the Arunafeltz Desert Sandwich.";
 					next;
 					mes "[Hansenne]";
 					mes "You should eat that up before it gets rotten. Maybe it's gone bad already.";
@@ -7032,7 +7032,7 @@ mid_camp,143,306,5	script	Breeder Taab#ep13_alba	946,{
 			case 1:
 				mes "[Taab]";
 				mes "This is where we keep creatures";
-				mes "captured here in Ash Vacuum.";
+				mes "captured here in Ash-Vacuum.";
 				mes "We study them to understand";
 				mes "their characteristics and habits.";
 				next;
@@ -7045,7 +7045,7 @@ mid_camp,143,306,5	script	Breeder Taab#ep13_alba	946,{
 				mes "[Taab]";
 				mes "...I hope I can carry them";
 				mes "around as my pets.";
-				mes "Hillstions are so cute.";
+				mes "Hillslions are so cute.";
 				mes "You can't find such an";
 				mes "animal on the mainland,";
 				mes "you know?";
@@ -7054,7 +7054,7 @@ mid_camp,143,306,5	script	Breeder Taab#ep13_alba	946,{
 				if ($@PartTimeOn == 0) {
 					mes "[Taab]";
 					mes "I'm sorry, but I don't need any assistance right now.";
-					mes "I'll make an official anouncement if I need help.";
+					mes "I'll make an official announcement if I need help.";
 					mes "Please come back then.";
 					close;
 				}
@@ -7094,7 +7094,7 @@ mid_camp,143,306,5	script	Breeder Taab#ep13_alba	946,{
 							mes "I've just run out of";
 							mes "feed for Cornuses.";
 							mes "Can you please bring me";
-							mes "^4d4dff30 Great Leaves and 30 Brown Roots^000000?";
+							mes "^4d4dff30 Huge Leaves and 30 Brown Roots^000000?";
 							next;
 							mes "[Taab]";
 							mes "You can find them from";
@@ -7107,7 +7107,7 @@ mid_camp,143,306,5	script	Breeder Taab#ep13_alba	946,{
 							setquest 7044;
 							mes "[Taab]";
 							mes "I've just run out of";
-							mes "feed for Hillsrions.";
+							mes "feed for Hillslions.";
 							mes "Scholars think these";
 							mes "guys are members";
 							mes "of the cat family.";
@@ -7125,7 +7125,7 @@ mid_camp,143,306,5	script	Breeder Taab#ep13_alba	946,{
 							mes "Don't forget the";
 							mes "20 Monster's Feeds";
 							mes "and 30 Pet Foods.";
-							mes "I hope the Hallsrions";
+							mes "I hope the Hillslions";
 							mes "will like them.";
 							close;
 						}
@@ -7135,7 +7135,7 @@ mid_camp,143,306,5	script	Breeder Taab#ep13_alba	946,{
 							mes "[Taab]";
 							mes "This is perfect because";
 							mes "I was going to try some";
-							mes "new feed for Hillsrions.";
+							mes "new feed for Hillslions.";
 							mes "I tried Monster's Feed,";
 							mes "but I don't know if they";
 							mes "liked it or not.";
@@ -7163,10 +7163,10 @@ mid_camp,143,306,5	script	Breeder Taab#ep13_alba	946,{
 							mes "[Taab]";
 							mes "Can you please bring me ^4d4dff30 scraps of fur^000000?";
 							mes "It sounds easy, doesn't it?";
-							mes "I think the fur of Tatachoes and Hillsrions will be perfect.";
+							mes "I think the fur of Tatachoes and Hillslions will be perfect.";
 							next;
 							mes "[Taab]";
-							mes "Of course, I'm not going to use them for the cages with the Tatachoes and Hillsrions.";
+							mes "Of course, I'm not going to use them for the cages with the Tatachoes and Hillslions.";
 							mes "Those furs will be for the Cornuses.";
 							next;
 							mes "[Taab]";
@@ -7269,7 +7269,7 @@ mid_camp,143,306,5	script	Breeder Taab#ep13_alba	946,{
 			}
 			else {
 				mes "[Taab]";
-				mes "Don't forget the 30 Great";
+				mes "Don't forget the 30 Huge";
 				mes "Leaves and 30 Brown Roots.";
 				mes "I need to stock as much";
 				mes "of them as possible";
@@ -7286,7 +7286,7 @@ mid_camp,143,306,5	script	Breeder Taab#ep13_alba	946,{
 				mes "food! Just in time too,";
 				mes "they look like they're";
 				mes "ready to chow down.";
-				mes "The Hillsrions will love these.";
+				mes "The Hillslions will love these.";
 				next;
 				mes "[Taab]";
 				mes "I really want to give you";
@@ -7316,7 +7316,7 @@ mid_camp,143,306,5	script	Breeder Taab#ep13_alba	946,{
 				mes "Don't forget the";
 				mes "20 Monster's Feeds";
 				mes "and 30 Pet Foods.";
-				mes "They're for the Hillsrions.";
+				mes "They're for the Hillslions.";
 				close;
 			}
 		}
@@ -7327,7 +7327,7 @@ mid_camp,143,306,5	script	Breeder Taab#ep13_alba	946,{
 				mes "food! Just in time too,";
 				mes "they look like they're";
 				mes "ready to chow down.";
-				mes "The Hillsrions will love these.";
+				mes "The Hillslions will love these.";
 				next;
 				mes "[Taab]";
 				mes "I really want to give you";
@@ -7357,7 +7357,7 @@ mid_camp,143,306,5	script	Breeder Taab#ep13_alba	946,{
 				mes "Don't forget the";
 				mes "50 Meat and";
 				mes "30 Pet Foods.";
-				mes "They're for the Hillsrions.";
+				mes "They're for the Hillslions.";
 				close;
 			}
 		}
@@ -7479,7 +7479,7 @@ OnDisable:
 OnTouch:
 	mes "[Taab]";
 	mes "Oh, please don't disturb";
-	mes "it's sleep. It hates that.";
+	mes "its sleep. It hates that.";
 	mes "By the way, doesn't it";
 	mes "remind you of something?";
 	mes "I mean, like maybe";
@@ -7523,8 +7523,8 @@ OnTimer3600000:
 		donpcevent "Tatacho#alba02::OnDisable";
 	}
 	else if (.@monster == 2) {
-		monster "mid_camp",154,273,"Escaped Hillsrion",1989,1,"#monster_master::OnMyMobDead";
-		mapannounce "mid_camp", "Breeder Taab: Argh! My Hillsrion ran away!",bc_map,"0x00ff00";
+		monster "mid_camp",154,273,"Escaped Hillslion",1989,1,"#monster_master::OnMyMobDead";
+		mapannounce "mid_camp", "Breeder Taab: Argh! My Hillslion ran away!",bc_map,"0x00ff00";
 		donpcevent "Hillsrion#alba01::OnDisable";
 	}
 	else {
@@ -7574,7 +7574,7 @@ function Catwarp;
 		switch(select("Tell me more about your services.:No. thanks")) {
 		case 1:
 			mes "[Cat Paw Agent]";
-			mes "Before making a contract with us, youll have to go through a few steps to satisfy our terms and conditions.";
+			mes "Before making a contract with us, you'll have to go through a few steps to satisfy our terms and conditions.";
 			next;
 			mes "[Cat Paw Agent]";
 			mes "More clearly, you'll have to provide us something in return for our services.";
@@ -7600,7 +7600,7 @@ function Catwarp;
 	else if (ep13_yong1 == 2) {
 		mes "[Cat Paw Agent]";
 		mes "Thank you for making an official contract with us.";
-		mes "You're now eligable to use our services.";
+		mes "You're now eligible to use our services.";
 		next;
 		mes "[Cat Paw Agent]";
 		mes "For our newcomers, we're offering a location-saving service with which you can save this camp as your returning location.";
@@ -7623,7 +7623,7 @@ function Catwarp;
 	}
 	else if ((ep13_yong1 > 2) && (ep13_yong1 < 20)) {
 		mes "[Cat Paw Agent]";
-		mes "Cat Trading's available services are as followed.";
+		mes "Cat Trading's available services are as follows.";
 		mes "For additional services, please consult Agent Gyaruk.";
 		next;
 		switch(select("Save your location:Cancel")) {
@@ -7642,7 +7642,7 @@ function Catwarp;
 	}
 	else if ((ep13_yong1 > 19) && (ep13_yong1 < 40)) {
 		mes "[Cat Paw Agent]";
-		mes "Cat Trading's available services are as followed.";
+		mes "Cat Trading's available services are as follows.";
 		mes "For additional services, please consult Agent Gyaruk.";
 		next;
 		switch(select("Save your location:Use Storage:Cancel")) {
@@ -7689,7 +7689,7 @@ function Catwarp;
 	}
 	else if ((ep13_yong1 > 39) && (ep13_yong1 < 100)) {
 		mes "[Cat Paw Agent]";
-		mes "Cat Trading's available services are as followed.";
+		mes "Cat Trading's available services are as follows.";
 		mes "For additional services, please consult Agent Gyaruk.";
 		next;
 		switch(select("Save your location:Use Storage:Use Cat Warp (Midgard):Cancel")) {
@@ -7811,7 +7811,7 @@ function Catwarp;
 	}
 	else if (ep13_yong1 > 99) {
 		mes "[Cat Paw Agent]";
-		mes "Cat Trading's available services are as followed.";
+		mes "Cat Trading's available services are as follows.";
 		mes "For additional services, please consult Agent Gyaruk.";
 		next;
 		switch(select("Save your location:Use Storage:Use Cat Warp (Midgard):Use Cat Warp (Jottunheim):Cancel")) {
@@ -8047,7 +8047,7 @@ mid_camp,72,94,4	script	Fluffy Gyaruk	421,{
 		mes "Of course, we'll reward you with a reasonable amount of EXP for the services.";
 		next;
 		mes "[Fluffy Gyaruk]";
-		mes "This is a good opportunity to increase your credit and EXP ate the same time.";
+		mes "This is a good opportunity to increase your credit and EXP at the same time.";
 		mes "Doesn't that sound like a win-win situation?";
 		mes "Would you like to start now?";
 		next;
@@ -8077,7 +8077,7 @@ mid_camp,72,94,4	script	Fluffy Gyaruk	421,{
 		switch(select("How can I increase my points?:I'm not interested.")) {
 		case 1:
 			mes "[Cat Paw Agent]";
-			mes "You can increase them daily by fishing and mining, you need to submit caught Pieces of Fish to Gorurung and minerals to the Mining Agent.";
+			mes "You can increase them daily by fishing and mining, you need to submit caught Pieces of Fish to Gorurug and minerals to the Mining Agent.";
 			close;
 		case 2:
 			close;
@@ -8128,7 +8128,7 @@ mid_camp,69,144,0	script	Ferocious Gorurug	421,{
 		else if (ep13_yong1 == 5) {
 			if (countitem(6039) > 9) {
 				mes "[Ferocious Gorurug]";
-				mes "You've brough Pieces of Fish!";
+				mes "You've brought Pieces of Fish!";
 				mes "GOOD JOB!";
 				delitem 6039,10; //Piece_Of_Fish
 				getexp (checkre(3))?20000:30000,0;
@@ -8148,7 +8148,7 @@ mid_camp,69,144,0	script	Ferocious Gorurug	421,{
 		else if ((ep13_yong1 > 5) && (ep13_yong1 < 20)) {
 			if (countitem(6039) > 9) {
 				mes "[Ferocious Gorurug]";
-				mes "You've brough Pieces of Fish!";
+				mes "You've brought Pieces of Fish!";
 				mes "GOOD JOB!";
 				delitem 6039,10; //Piece_Of_Fish
 				getexp 15000,0;
@@ -8169,7 +8169,7 @@ mid_camp,69,144,0	script	Ferocious Gorurug	421,{
 		else if ((ep13_yong1 > 19) && (ep13_yong1 < 40)) {
 			if (countitem(6039) > 9) {
 				mes "[Ferocious Gorurug]";
-				mes "You've brough Pieces of Fish!";
+				mes "You've brought Pieces of Fish!";
 				mes "GOOD JOB!";
 				delitem 6039,10; //Piece_Of_Fish
 				getexp 15000,0;
@@ -8189,7 +8189,7 @@ mid_camp,69,144,0	script	Ferocious Gorurug	421,{
 		else if ((ep13_yong1 > 39) && (ep13_yong1 < 60)) {
 			if (countitem(6039) > 9) {
 				mes "[Ferocious Gorurug]";
-				mes "You've brough Pieces of Fish!";
+				mes "You've brought Pieces of Fish!";
 				mes "GOOD JOB!";
 				delitem 6039,10; //Piece_Of_Fish
 				getexp 15000,0;
@@ -8211,7 +8211,7 @@ mid_camp,69,144,0	script	Ferocious Gorurug	421,{
 			npcskill "AL_HEAL",8,50,50;
 			if (countitem(6039) > 9) {
 				mes "[Ferocious Gorurug]";
-				mes "You've brough Pieces of Fish!";
+				mes "You've brought Pieces of Fish!";
 				mes "GOOD JOB!";
 				delitem 6039,10; //Piece_Of_Fish
 				getexp 15000,0;
@@ -8222,7 +8222,7 @@ mid_camp,69,144,0	script	Ferocious Gorurug	421,{
 				close;
 			}
 			else {
-				mes "Gorurung welcomes you with a happy purr.";
+				mes "Gorurug welcomes you with a happy purr.";
 				next;
 				mes "[Ferocious Gorurug]";
 				mes "Welcome!";
@@ -8348,7 +8348,7 @@ mid_camp,66,122,55	script	Henry Clifford	712,{
 	}
 	else {
 		mes "[Henry Clifford]";
-		mes "You may have hear";
+		mes "You may have heard";
 		mes "about this already, but";
 		mes "this river is full of rare fish.";
 		mes "I've followed these cats";
@@ -8491,7 +8491,7 @@ mid_campin,90,121,5	script	Hibba Agip	459,{
 		mes "*Sigh* Look at me, I used to command the desert of Morocc, but I've been deployed to a world that only God knows where...";
 		next;
 		mes "[Staff Officer Abidal]";
-		mes "Come on'that's not ture. In fact, you used to be an official of a small town, and have been promoted to the commander of the expedition.";
+		mes "Come on, that's not true. In fact, you used to be an official of a small town, and have been promoted to the commander of the expedition.";
 		mes "Your success is almost too good to be true.";
 		next;
 		mes "[Instructor Igrid]";
@@ -8521,7 +8521,7 @@ mid_campin,90,121,5	script	Hibba Agip	459,{
 		mes "Stop calling me boss! Call me Commander, alright? Hey Abidal, is this adventurer really famous?";
 		next;
 		mes "[Staff Officer Abidal]";
-		mes "Commander, haven't you read the report? The adventurer who helped the expedition solve the XX case was" + strcharinfo(0)+ ".";
+		mes "Commander, haven't you read the report? The adventurer who helped the expedition solve the XX case was " + strcharinfo(0)+ ".";
 		next;
 		mes "[Hibba Agip]";
 		mes "*Ahem Ahem* I see. I've been too busy to read all the reports. So what brings you here? A reward?";
@@ -8533,7 +8533,7 @@ mid_campin,90,121,5	script	Hibba Agip	459,{
 		mes "Hey Abidal, he's here to see me, not you. Remember?";
 		next;
 		mes "[Staff Officer Abidal]";
-		mes "Commander, please let me talk. " + strcharinfo(0) + "I'd like to talk to you privately. Can you come back later?";
+		mes "Commander, please let me talk. " + strcharinfo(0) + ", I'd like to talk to you privately. Can you come back later?";
 		next;
 		mes "[Hibba Agip]";
 		mes "Why do you want to talk privately?";
@@ -8554,7 +8554,7 @@ mid_campin,90,121,5	script	Hibba Agip	459,{
 	}
 	else if (ep13_1_edq == 2) {
 		mes "[Hibba Agip]";
-		mes "Oh yes, right... You're" + strcharinfo(0) + ", right? Abidal has told me good things about you.";
+		mes "Oh yes, right... You're " + strcharinfo(0) + ", right? Abidal has told me good things about you.";
 		next;
 		mes "[Hibba Agip]";
 		mes "We're lucky to have you, my friend... I hope you're as good as the stories play you up to be.";
@@ -8587,7 +8587,7 @@ mid_campin,90,121,5	script	Hibba Agip	459,{
 		set ep13_1_edq,3;
 		changequest 3086,3087;
 		mes "[Hibba Agip]";
-		mes "The officials are ^0000FFMinister Laur^000000 of the Rune-Midgarts' Kingdom, ^0000FFPriest Nuria^000000 of Arunafeltz, and ^0000FFGerhart^000000 of the Schwatzvalt Republic.";
+		mes "The officials are ^0000FFMinister Laur^000000 of the Rune-Midgarts Kingdom, ^0000FFPriest Nuria^000000 of Arunafeltz, and ^0000FFGerhart^000000 of the Schwarzwald Republic.";
 		next;
 		mes "[Hibba Agip]";
 		mes "A messenger, who will inform the official of your arrival, is waiting for you at the time-space gap to Midgard. You'd better find him before you leave.";
@@ -8632,7 +8632,7 @@ mid_campin,90,121,5	script	Hibba Agip	459,{
 		mes "Commander, who might have done this? I will destroy him myself.";
 		next;
 		mes "[Hibba Agip]";
-		mes "Don't impose. Our troops aren't just from one nation, they are from thre different countries, and are here to pursue their country's own interest.";
+		mes "Don't impose. Our troops aren't just from one nation, they are from three different countries, and are here to pursue their country's own interest.";
 		next;
 		mes "[Staff Officer Abidal]";
 		mes "Hard to say... who is behind this. If I had to guess, either side could be behind this...";
@@ -8656,10 +8656,10 @@ mid_campin,90,121,5	script	Hibba Agip	459,{
 		mes "I need it to be perfect. What can we do with only 30%?";
 		next;
 		mes "[Hibba Agip]";
-		mes "Hey, you must find the report. If you bring as may pages of the report as you can, then Abidal will use them to fill missing parts.";
+		mes "Hey, you must find the report. If you bring as many pages of the report as you can, then Abidal will use them to fill missing parts.";
 		next;
 		mes "[Hibba Agip]";
-		mes "Some of them might have be consumed by monsters, or have found their way to the sea, but I don't care. You'll find them at all costs, and that's my order.";
+		mes "Some of them might have been consumed by monsters, or have found their way to the sea, but I don't care. You'll find them at all costs, and that's my order.";
 		next;
 		mes "[Hibba Agip]";
 		mes "I hope you'll do your best. You need to finish what you've started. We'll do our best to help you. Am I right, guys? Abidal? Igrid?";
@@ -8715,7 +8715,7 @@ mid_campin,90,121,5	script	Hibba Agip	459,{
 		mes "Commander, I'll go find those evil scoundrels...";
 		next;
 		mes "[Hibba Agip]";
-		mes "Don't impose. Our troops aren't just from one nation, they are from thre different countries, and are here to pursue their country's own interest.";
+		mes "Don't impose. Our troops aren't just from one nation, they are from three different countries, and are here to pursue their country's own interest.";
 		next;
 		mes "[Staff Officer Abidal]";
 		mes "I wonder who's behind this. Frankly, I must say that every country is a suspect.";
@@ -8739,10 +8739,10 @@ mid_campin,90,121,5	script	Hibba Agip	459,{
 		mes "I need it to be perfect. What can we do with only 30%?";
 		next;
 		mes "[Hibba Agip]";
-		mes "Hey, you must find the report. If you bring as may pages of the report as you can, then Abidal will use them to fill missing parts.";
+		mes "Hey, you must find the report. If you bring as many pages of the report as you can, then Abidal will use them to fill missing parts.";
 		next;
 		mes "[Hibba Agip]";
-		mes "Some of them might have be consumed by monsters, or have found their way to the sea, but I don't care. You'll find them at all costs, and that's my order.";
+		mes "Some of them might have been consumed by monsters, or have found their way to the sea, but I don't care. You'll find them at all costs, and that's my order.";
 		next;
 		mes "[Hibba Agip]";
 		mes "I hope you'll do your best. You need to finish what you've started. We'll do our best to help you. Am I right, guys? Abidal? Igrid?";
@@ -8777,7 +8777,7 @@ mid_campin,90,121,5	script	Hibba Agip	459,{
 	}
 	else if ((ep13_1_edq == 61) || (ep13_1_edq == 62)) {
 		mes "[Hibba Agip]";
-		mes "Talk to my staff officer until you're finisehd finding the pages of the lost report. Right now, I'm swarmed with work.";
+		mes "Talk to my staff officer until you're finished finding the pages of the lost report. Right now, I'm swarmed with work.";
 		next;
 		mes "[Hibba Agip]";
 		mes "I'm sure you'll easily find those if you keep your eyes open. I must warn you about the monsters around this area though. Who knows? They might love the taste of paper.";
@@ -8786,7 +8786,7 @@ mid_campin,90,121,5	script	Hibba Agip	459,{
 	}
 	else if ((ep13_1_edq == 71) || (ep13_1_edq == 72)) {
 		mes "[Hibba Agip]";
-		mes "How have you been doing? I've heard Igrid has personally send out his soldiers to support you guys.";
+		mes "How have you been doing? I've heard Igrid has personally sent out his soldiers to support you guys.";
 		mes "Haven't you met them?";
 		next;
 		mes "[Hibba Agip]";
@@ -8813,7 +8813,7 @@ mid_campin,90,121,5	script	Hibba Agip	459,{
 		next;
 		getitem 11012,3; //Expedition_Report
 		mes "[Hibba Agip]";
-		mes "Dont worry too much, my friend.";
+		mes "Don't worry too much, my friend.";
 		mes "I've arranged troops in the time-space gap to protect the report.";
 		next;
 		mes "[Hibba Agip]";
@@ -8955,14 +8955,14 @@ mid_campin,90,121,5	script	Hibba Agip	459,{
 		mes "He's at his post, you can't find him?";
 		next;
 		mes "[Hibba Agip]";
-		mes "His name is Magniffer... look for him.. he's somewhere around here...";
+		mes "His name is Magnifier... look for him.. he's somewhere around here...";
 		cutin "ep13_captin_edq",255;
 		close;
 	}
 	else if (ins_nyd == 7) {
 		// 13.2 Addon
 		mes "[Hibba Agip]";
-		mes "Did you talk with the scholar? Thesedays, I haven't seen him for a while.";
+		mes "Did you talk with the scholar? These days, I haven't seen him for a while.";
 		next;
 		mes "[Staff Officer Abidal]";
 		mes "That's because you don't like talking to him.";
@@ -8985,7 +8985,7 @@ mid_campin,90,121,5	script	Hibba Agip	459,{
 			mes "And you guys...you just take a task that you start up at first.";
 			next;
 			mes "[Staff Officer Abidal]";
-			mes "You sent him to Doctor Magnifer first....";
+			mes "You sent him to Doctor Magnifier first....";
 			next;
 			mes "[Hibba Agip]";
 			mes "I just thought that he needed someone to talk to.";
@@ -9000,13 +9000,13 @@ mid_campin,90,121,5	script	Hibba Agip	459,{
 			mes "And that two guys pay attention and stay quiet, but they are doing it for themselves..";
 			next;
 			mes "[Hibba Agip]";
-			mes "The most important thing is that this place is the ground that the Yggdrasilberry takes root acording to Magnifer.";
+			mes "The most important thing is that this place is the ground that the Yggdrasilberry takes root according to Magnifier.";
 			next;
 			mes "[Hibba Agip]";
 			mes "Abidal, do you have anything to say about this?";
 			next;
 			mes "[Staff Officer Abidal]";
-			mes "Our object is to make contact with one tribe and investgate this world and how adaptable it can be.";
+			mes "Our object is to make contact with one tribe and investigate this world and how adaptable it can be.";
 			next;
 			mes "[Staff Officer Abidal]";
 			mes "Actually, we don't have to make this situation bigger than it already is.";
@@ -9184,7 +9184,7 @@ mid_campin,90,121,5	script	Hibba Agip	459,{
 		mes "You've come back alive? Let us celebrate your immunity!";
 		next;
 		mes "[Hibba Agip]";
-		mes "Who would have thought that that outsiders would be treated so vulgar by the leaders of the other tribes?";
+		mes "Who would have thought that outsiders would be treated so vulgar by the leaders of the other tribes?";
 		next;
 		mes "[Hibba Agip]";
 		mes "I have said before this thing is not the last, and certainly there is something waiting for us.";
@@ -9248,7 +9248,7 @@ mid_campin,94,118,3	script	Staff Officer Abidal	755,{
 			mes "The Midgard Expedition is conducted by a group of explorers from the three countries of Midgard and the Mercenary Association. We're here to explore the Ash-Vacuum.";
 			next;
 			mes "[Staff Officer Abidal]";
-			mes "Command Hibba Agip behind me is our commander. He may appear unreliable, but he has extensive knowledge and experience in exploration.";
+			mes "Commander Hibba Agip behind me is our commander. He may appear unreliable, but he has extensive knowledge and experience in exploration.";
 			next;
 			mes "[Staff Officer Abidal]";
 			mes "We have many aides and scholars to support our expedition.";
@@ -9297,7 +9297,7 @@ mid_campin,94,118,3	script	Staff Officer Abidal	755,{
 	}
 	else if (ep13_1_edq == 1) {
 		mes "[Staff Officer Abidal]";
-		mes "Oh, welcome back. I apologize for troubling you like this. I didn't feel to comfortable talking to you back there.";
+		mes "Oh, welcome back. I apologize for troubling you like this. I didn't feel too comfortable talking to you back there.";
 		next;
 		mes "[Staff Officer Abidal]";
 		mes "In fact, I have a favor to ask of you. From what I know of your accomplishments you're the right person for this.";
@@ -9314,7 +9314,7 @@ mid_campin,94,118,3	script	Staff Officer Abidal	755,{
 			mes "Let's cut to the chase. The mission is simple, deliver our expedition report to the three countries of Midgard.";
 			next;
 			mes "[Staff Officer Abidal]";
-			mes "But I have to tell you... We sent out three adventurers on this mission before you, and they all dissapeared. Please don't disclose this information to anyone.";
+			mes "But I have to tell you... We sent out three adventurers on this mission before you, and they all disappeared. Please don't disclose this information to anyone.";
 			next;
 			mes "[Staff Officer Abidal]";
 			mes "The commander or I cannot leave this camp, even though delivering the report is one of our most important duties. That's why I need someone reliable and trustworthy like you.";
@@ -9345,7 +9345,7 @@ mid_campin,94,118,3	script	Staff Officer Abidal	755,{
 	}
 	else if (ep13_1_edq == 3) {
 		mes "[Staff Officer Abidal]";
-		mes "You've been assinged to the mission officially. Good luck, and I hope you'll come back safely.";
+		mes "You've been assigned to the mission officially. Good luck, and I hope you'll come back safely.";
 		close;
 	}
 	else if ((ep13_1_edq == 4) || (ep13_1_edq ==5)) {
@@ -9402,7 +9402,7 @@ mid_campin,94,118,3	script	Staff Officer Abidal	755,{
 		mes "How have you been doing with finding the report's lost pages?";
 		mes "Feel free to tell me whenever you're ready.";
 		next;
-		switch(select("Submit found pages.:Check the report's resoration status.:Quit.")) {
+		switch(select("Submit found pages.:Check the report's restoration status.:Quit.")) {
 		case 1:
 			if ((countitem(11013) > 0) && (countitem(11014) > 0) && (countitem(11015) > 0) && (countitem(11016) > 0)) {
 				mes "[Staff Officer Abidal]";
@@ -9432,7 +9432,7 @@ mid_campin,94,118,3	script	Staff Officer Abidal	755,{
 							delitem 6040,10; //Some_Of_Report
 							getitem 11013,1; //Expedition_Report_Vol1
 							mes "[Staff Officer Abidal]";
-							mes "This is the first volume of the report. I'm glad that we've restored atleast the first part.";
+							mes "This is the first volume of the report. I'm glad that we've restored at least the first part.";
 							next;
 							mes "[Staff Officer Abidal]";
 							mes "Keep up the good work on finding the rest of the volumes.";
@@ -9454,7 +9454,7 @@ mid_campin,94,118,3	script	Staff Officer Abidal	755,{
 							delitem 6040,10; //Some_Of_Report
 							getitem 11014,1; //Expedition_Report_Vol2
 							mes "[Staff Officer Abidal]";
-							mes "This is the second volume of the report. I'm glad that we've restored atleast the second part.";
+							mes "This is the second volume of the report. I'm glad that we've restored at least the second part.";
 							next;
 							mes "[Staff Officer Abidal]";
 							mes "Keep up the good work on finding the rest of the volumes.";
@@ -9476,7 +9476,7 @@ mid_campin,94,118,3	script	Staff Officer Abidal	755,{
 							delitem 6040,10; //Some_Of_Report
 							getitem 11015,1; //Expedition_Report_Vol3
 							mes "[Staff Officer Abidal]";
-							mes "This is the third volume of the report. I'm glad that we've restored atleast the third part.";
+							mes "This is the third volume of the report. I'm glad that we've restored at least the third part.";
 							next;
 							mes "[Staff Officer Abidal]";
 							mes "Keep up the good work on finding the rest of the volumes.";
@@ -9498,7 +9498,7 @@ mid_campin,94,118,3	script	Staff Officer Abidal	755,{
 							delitem 6040,10; //Some_Of_Report
 							getitem 11016,1; //Expedition_Report_Vol4
 							mes "[Staff Officer Abidal]";
-							mes "This is the fourth volume of the report. I'm glad that we've restored atleast the fourth part.";
+							mes "This is the fourth volume of the report. I'm glad that we've restored at least the fourth part.";
 							next;
 							mes "[Staff Officer Abidal]";
 							mes "Keep up the good work on finding the rest of the volumes.";
@@ -9535,7 +9535,7 @@ mid_campin,94,118,3	script	Staff Officer Abidal	755,{
 							delitem 6040,10; //Some_Of_Report
 							getitem 11013,1; //Expedition_Report_Vol1
 							mes "[Staff Officer Abidal]";
-							mes "This is the first volume of the report. I'm glad that we've restored atleast the first part.";
+							mes "This is the first volume of the report. I'm glad that we've restored at least the first part.";
 							next;
 							mes "[Staff Officer Abidal]";
 							mes "Keep up the good work on finding the rest of the volumes.";
@@ -9557,7 +9557,7 @@ mid_campin,94,118,3	script	Staff Officer Abidal	755,{
 							delitem 6040,10; //Some_Of_Report
 							getitem 11014,1; //Expedition_Report_Vol2
 							mes "[Staff Officer Abidal]";
-							mes "This is the second volume of the report. I'm glad that we've restored atleast the second part.";
+							mes "This is the second volume of the report. I'm glad that we've restored at least the second part.";
 							next;
 							mes "[Staff Officer Abidal]";
 							mes "Keep up the good work on finding the rest of the volumes.";
@@ -9579,7 +9579,7 @@ mid_campin,94,118,3	script	Staff Officer Abidal	755,{
 							delitem 6040,10; //Some_Of_Report
 							getitem 11015,1; //Expedition_Report_Vol3
 							mes "[Staff Officer Abidal]";
-							mes "This is the third volume of the report. I'm glad that we've restored atleast the third part.";
+							mes "This is the third volume of the report. I'm glad that we've restored at least the third part.";
 							next;
 							mes "[Staff Officer Abidal]";
 							mes "Keep up the good work on finding the rest of the volumes.";
@@ -9601,7 +9601,7 @@ mid_campin,94,118,3	script	Staff Officer Abidal	755,{
 							delitem 6040,10; //Some_Of_Report
 							getitem 11016,1; //Expedition_Report_Vol4
 							mes "[Staff Officer Abidal]";
-							mes "This is the fourth volume of the report. I'm glad that we've restored atleast the fourth part.";
+							mes "This is the fourth volume of the report. I'm glad that we've restored at least the fourth part.";
 							next;
 							mes "[Staff Officer Abidal]";
 							mes "Keep up the good work on finding the rest of the volumes.";
@@ -9771,7 +9771,7 @@ mid_campin,85,118,7	script	Instructor Igrid	751,{
 		mes "Give up before you get hurt.";
 		next;
 		mes "[Instructor Igrid]";
-		mes "If you have too much time on your hands, look around. There's plenty of chores available for so-called adventurers's like you.";
+		mes "If you have too much time on your hands, look around. There's plenty of chores available for so-called adventurers like you.";
 		mes "If you do your best to do them, I might accept you as a trainee on this expedition.";
 		close;
 	}
@@ -9811,7 +9811,7 @@ mid_camp,206,286,3	script	Expedition Messenger	997,{
 		mes "You must be " + strcharinfo(0) + ". Nice to meet you.";
 		next;
 		mes "[Expedition Messenger]";
-		mes "Let me check something quicly. You received the report directly from the commander, didn't you? May I see it?";
+		mes "Let me check something quickly. You received the report directly from the commander, didn't you? May I see it?";
 		next;
 		mes "...";
 		mes "......";
@@ -9825,7 +9825,7 @@ mid_camp,206,286,3	script	Expedition Messenger	997,{
 		next;
 		donpcevent "Expedition Messenger#2::Ongo";
 		mes "[Expedition Messenger]";
-		mes "You, head to Schwaltzval Republic.";
+		mes "You, head to Schwarzwald Republic.";
 		mes "And you, take Arunafeltz. I'll visit Prontera Palace.";
 		emotion ET_OK, getnpcid(0, "Expedition Messenger#2");
 		next;
@@ -9900,7 +9900,7 @@ mid_camp,206,286,3	script	Expedition Messenger	997,{
 			next;
 			mes "[Expedition Messenger]";
 			mes "We must report this to the commander before anything else.";
-			mes ""+ strcharinfo(0) + ", please report to the commander immidiatly. Let us take care of the rest.";
+			mes ""+ strcharinfo(0) + ", please report to the commander immediately. Let us take care of the rest.";
 			donpcevent "Expedition Messenger#2::OnDisable";
 			next;
 			mes "[Expedition Agent]";
@@ -9953,7 +9953,7 @@ mid_camp,206,286,3	script	Expedition Messenger	997,{
 			next;
 			mes "[Expedition Messenger]";
 			mes "We must report this to the commander before anything else.";
-			mes ""+ strcharinfo(0) + ", please report to the commander immidiatly. Let us take care of the rest.";
+			mes ""+ strcharinfo(0) + ", please report to the commander immediately. Let us take care of the rest.";
 			set ep13_1_edq,5;
 			next;
 			mes "[Expedition Agent]";
@@ -10069,11 +10069,11 @@ man_fild01,315,95,3	script	Expedition Scout#1	707,{
 	case 1:
 		if (ep13_1_edq == 71 || ep13_1_edq == 72) {
 			mes "[Expedition Scout]";
-			mes "Oh, you must be"+strcharinfo(0)+". I heard that you'll be delivering the report.";
+			mes "Oh, you must be "+strcharinfo(0)+". I heard that you'll be delivering the report.";
 			next;
 			if (.@playtime == 0 || .@playtime == 1) {
 				mes "[Expedition Scout]";
-				mes "Searching for lost pages was tougher then I expected. Please come back later when I'm finished making one round.";
+				mes "Searching for lost pages was tougher than I expected. Please come back later when I'm finished making one round.";
 				close;
 			} else {
 				switch(rand(1,6)) {
@@ -10145,7 +10145,7 @@ spl_fild03,172,71,3	duplicate(Expedition Scout#1)	Expedition Scout#4	707
 		mes "Well, tell the commander that I'm not happy with your tardiness. Now, give me the report.";
 		next;
 		mes "[Laur]";
-		mes "I knew it was the wrong idea to out a mercenary in the commander position. See, nothing is done on time. Gosh!";
+		mes "I knew it was the wrong idea to put a mercenary in the commander position. See, nothing is done on time. Gosh!";
 		next;
 		delitem 11012,1; //Expedition_Report
 		if (ep13_1_edq == 9) set ep13_1_edq,101;
@@ -10179,10 +10179,10 @@ spl_fild03,172,71,3	duplicate(Expedition Scout#1)	Expedition Scout#4	707
 		mes "I'm Laur, the aide of the Home Minister of the Rune-Midgarts Kingdom. Do you have any business with me?";
 		next;
 		mes "[Laur]";
-		mes "Can you sense the great disorder occuring on the Midgard Continent and the Rune-Midgarts' Kingdom?";
+		mes "Can you sense the great disorder occurring on the Midgard Continent and the Rune-Midgarts Kingdom?";
 		next;
 		mes "[Laur]";
-		mes "Still, there always a silver lining, no matter how dangerous this world may become.";
+		mes "Still, there is always a silver lining, no matter how dangerous this world may become.";
 		next;
 		mes "[Laur]";
 		mes "There is hope and opportunity beyond the chaos, and I see the world beyond the time-space gap as a source of new hope.";
@@ -10425,7 +10425,7 @@ mid_campin,68,185,3	script	Pursuit Party Leader#1	803,{
 				mes "I'll cut to the chase.";
 				next;
 				mes "[Echinacea]";
-				mes "Most expeditions come to this area to explore the Ash Vacuum,";
+				mes "Most expeditions come to this area to explore the Ash-Vacuum,";
 				mes "but we've come here for a different reason.";
 				next;
 				mes "[Echinacea]";
@@ -10489,7 +10489,7 @@ mid_campin,68,185,3	script	Pursuit Party Leader#1	803,{
 		mes "[Echinacea]";
 		mes "Why are you back?";
 		mes "You're irresponsible. How could you abandon such an important duty?";
-		mes "If you don't want to work, why did you even come here to the Ash Vacuum in the first place?";
+		mes "If you don't want to work, why did you even come here to the Ash-Vacuum in the first place?";
 		next;
 		mes "[Echinacea]";
 		mes "Alas! There's no one I can trust!";
@@ -10650,7 +10650,7 @@ mid_campin,68,185,3	script	Pursuit Party Leader#1	803,{
 		next;
 		mes "[Echinacea]";
 		mes "Oh, is that the case? I see.";
-		mes "That means.. The man called Rayan isn't on the Midgard Continent or in this Ash Vacuum.";
+		mes "That means.. The man called Rayan isn't on the Midgard Continent or in this Ash-Vacuum.";
 		next;
 		mes "[Echinacea]";
 		mes "He must be somewhere else.";
@@ -10788,7 +10788,7 @@ mid_campin,68,185,3	script	Pursuit Party Leader#1	803,{
 		}
 		else {
 			mes "[" + strcharinfo(0) + "]";
-			mes "Err? I don't have two Nice Sweet Potatoes..";
+			mes "Err? I don't have two Yams..";
 			mes "Where can I get those?";
 			close;
 		}
@@ -10866,7 +10866,7 @@ mid_camp,191,206,3	script	Manager#moc2_finder	852,{
 		next;
 		mes "[Manager]";
 		mes "It's a fantastic product made from a combination of magic and science.";
-		mes "The Ash Vacuum hasn't been fully explored, and we don't know what kind of dangers to expect in this area.";
+		mes "The Ash-Vacuum hasn't been fully explored, and we don't know what kind of dangers to expect in this area.";
 		next;
 		mes "[Manager]";
 		mes "By using this device, we can check the change and flow of mana around this area,";
@@ -10914,12 +10914,12 @@ mid_camp,199,311,7	script	Mr. Kidd#ep13_dan01	884,{
 				mes "......";
 				mes "I don't know if Echinacea told you this already, but we are here";
 				mes "to follow the traces of Satan Morocc.";
-				mes "Some of us are here in the Ash Vacuum, and the rest are on the Midgard Continent.";
+				mes "Some of us are here in the Ash-Vacuum, and the rest are on the Midgard Continent.";
 				next;
 				mes "[Mr. Kidd]";
 				mes "We exchange information with our colleagues in Morocc on a regular basis, but we haven't heard from them for a while.";
 				mes "How'd you like to go gather some information for me?";
-				mes "It should be simple, so you I hope you'll be able to handle this.";
+				mes "It should be simple, so I hope you'll be able to handle this.";
 				next;
 				mes "[Mr. Kidd]";
 				mes "At Southwest Morocc, you'll find an underground tavern.";
@@ -10959,14 +10959,14 @@ mid_camp,199,311,7	script	Mr. Kidd#ep13_dan01	884,{
 		mes "I don't know if Echinacea told you this already, but we are here to follow the traces of Satan Morocc.";
 		next;
 		mes "[Mr. Kidd]";
-		mes "Some of us are here in the Ash Vacuum, and the rest are on the Midgard Continent.";
+		mes "Some of us are here in the Ash-Vacuum, and the rest are on the Midgard Continent.";
 		next;
 		mes "[Mr. Kidd]";
 		mes "We exchange information with our colleagues in Morocc on a regular basis, but we haven't heard from them for a while.";
 		next;
 		mes "[Mr. Kidd]";
 		mes "How'd you like to go gather some information for me?";
-		mes "It should be simple, so you I hope you'll be able to handle this.";
+		mes "It should be simple, so I hope you'll be able to handle this.";
 		next;
 		mes "[Mr. Kidd]";
 		mes "At Southwest Morocc, you'll find an underground tavern.";
@@ -11060,7 +11060,7 @@ mid_camp,199,311,7	script	Mr. Kidd#ep13_dan01	884,{
 		}
 		else {
 			mes "[" + strcharinfo(0) + "]";
-			mes "(I was supposed to give him the 'Morocc Pursuit Journal' and a 'Bloody Crystal of the Darkness'...";
+			mes "(I was supposed to give him the 'Morocc Tracing Log' and a 'Crystal Of Feardom'...";
 			mes "Err? Where have they gone? I need to find them.)";
 			close2;
 		}
@@ -11226,7 +11226,7 @@ mid_camp,199,311,7	script	Mr. Kidd#ep13_dan01	884,{
 			mes "[Mr. Kidd]";
 			mes ".Alright, then. Would you rather capture reincarnations of Morocc and collect their remnants?";
 			mes "Scholars suspect the recent space-time phenomenon has been caused by the 'Bloody Crystals of the Darkness,'";
-			mes "so they want to study the crystals, which they believe are remnants of the of Morocc's reincarnations.";
+			mes "so they want to study the crystals, which they believe are remnants of Morocc's reincarnations.";
 			next;
 			mes "[Mr. Kidd]";
 			mes "That sounds way more dangerous, doesn't it? Go check that place out instead.";
@@ -11259,7 +11259,7 @@ mid_camp,199,311,7	script	Mr. Kidd#ep13_dan01	884,{
 				mes "[Mr. Kidd]";
 				mes "..I guess you haven't found any clues.";
 				mes "Do you remember the location of that place?";
-				mes "Why don't you go it check out again?";
+				mes "Why don't you go check it out again?";
 				next;
 				mes "[Mr. Kidd]";
 				mes "I'm sure you'll find something.";
@@ -11487,7 +11487,7 @@ mid_camp,199,311,7	script	Mr. Kidd#ep13_dan01	884,{
 		}
 		else {
 			mes "[" + strcharinfo(0) + "]";
-			mes "Err? I don't have two Nice Sweet Potatoes..";
+			mes "Err? I don't have two Yams..";
 			mes "Where can I get those?";
 			close2;
 		}
@@ -11538,7 +11538,7 @@ mid_camp,256,272,3	script	Defaria#moc2	897,{
 		mes ".....";
 		specialeffect EF_BEGINSPELL2;
 		next;
-		mes "- The fire sparked, but then it immediatly blew out. -";
+		mes "- The fire sparked, but then it immediately blew out. -";
 		specialeffect EF_FIREARROW,AREA,"Wet Firewood#moc2";
 		next;
 		mes "[Defaria]";
@@ -11546,7 +11546,7 @@ mid_camp,256,272,3	script	Defaria#moc2	897,{
 		mes "You know, that was my ninety-third attempt to make a fire with wet firewood.";
 		next;
 		mes "[Defaria]";
-		mes "Wait, was that the ninty fourth ot ninety fifth?";
+		mes "Wait, was that the ninety-fourth or ninety-fifth?";
 		mes "..I've.. I've lost count.";
 		close;
 	}
@@ -11575,7 +11575,7 @@ mid_camp,256,272,3	script	Defaria#moc2	897,{
 		mes "...Isn't... Isn't this?!";
 		mes "...Hmm...";
 		mes "Eek... So Echinacea referred you to me, huh?";
-		mes "...Does that means she knows everything...?";
+		mes "...Does that mean she knows everything...?";
 		next;
 		mes "[Defaria]";
 		mes "...Alright then, I'll tell you.";
@@ -11631,7 +11631,7 @@ mid_camp,256,272,3	script	Defaria#moc2	897,{
 		else {
 			mes "[Defaria]";
 			mes "To unseal the scroll,";
-			mes "I need ^4d4dff30 Holy Waters, Runes of the Darkness, and Bloody Runes^000000.";
+			mes "I need ^4d4dff30 Holy Waters, Runes of Darkness, and Bloody Runes^000000.";
 			mes "Don't forget to bring the spell scroll along with them.";
 			next;
 			mes "[Defaria]";
@@ -11707,7 +11707,7 @@ mid_camp,256,272,3	script	Defaria#moc2	897,{
 			case 1:
 				mes "[Defaria]";
 				mes "Why should I go through all that trouble?";
-				mes "You can go and ask Echinaea.";
+				mes "You can go and ask Echinacea.";
 				mes "This old man needs some rest, alright?";
 				next;
 				select("I'll do anything for you.");
@@ -11813,7 +11813,7 @@ mid_camp,256,272,3	script	Defaria#moc2	897,{
 		}
 	}
 	else if (mao_morocc2 == 103) {
-		mes "- Defaria is blowing on a roast sweet potato, peeling off it's skin. -";
+		mes "- Defaria is blowing on a roast sweet potato, peeling off its skin. -";
 		next;
 		select("Excuse me, sir...");
 		mes "[Defaria]";
@@ -11835,7 +11835,7 @@ mid_camp,256,272,3	script	Defaria#moc2	897,{
 		mes "[Defaria]";
 		mes "...Do you mind delivering these to Mr. Kidd?";
 		next;
-		mes "- Defaria has given you 2 Nice Sweet Potatoes. -";
+		mes "- Defaria has given you 2 Yams. -";
 		set mao_morocc2,104;
 		getitem 549,2; //Nice_Sweet_Potato
 		changequest 7038,7039;
@@ -11882,7 +11882,7 @@ mid_camp,256,272,3	script	Defaria#moc2	897,{
 		mes "Just bring these to Echinacea, will you?";
 		mes "They're cooked very well.";
 		next;
-		mes "- You have received 2 steaming hot Nice Sweet Potatoes. -";
+		mes "- You have received 2 steaming hot Yams. -";
 		set mao_morocc2,106;
 		getitem 549,2; //Nice_Sweet_Potato
 		changequest 7039,7040;
@@ -12021,7 +12021,7 @@ que_job01,82,95,3	script	Bar Master#moc2_01	46,{
 	case 1:
 		mes "[Karred]";
 		mes "We have Tropical Sograt";
-		mes "and Vermillion on the Beach.";
+		mes "and Vermilion on the Beach.";
 		mes "Which one would you like to drink?";
 		next;
 		switch(select("Tropical Sograt:Vermilion on the Beach:How about a free drink?")) {
@@ -12123,7 +12123,7 @@ que_job01,82,95,3	script	Bar Master#moc2_01	46,{
 	case 2:
 		if (BaseClass == Job_Assassin) {
 			mes "[Karred]";
-			mes "How many I help you?";
+			mes "How may I help you?";
 			next;
 			if (mao_morocc2 == 4) {
 				mes "[Karred]";
@@ -12180,7 +12180,7 @@ que_job01,82,95,3	script	Bar Master#moc2_01	46,{
 					mes ".........";
 					next;
 					mes "[Karred]";
-					mes "I see. So you're a member of the Ash Vacuum expedition.";
+					mes "I see. So you're a member of the Ash-Vacuum expedition.";
 					mes "Rin is in the inner room.";
 					mes "...She's been badly injured and is resting in bed. Don't do anything to shock her, alright?";
 					set mao_morocc2,5;
@@ -12280,7 +12280,7 @@ OnTouch_:
 				}
 			case 2:
 				mes "[Litheron]";
-				mes "Not the saavy type,";
+				mes "Not the savvy type,";
 				mes "are you...? Fine, fine.";
 				mes "If you're not gonna do";
 				mes "me any favors, then why";
@@ -12875,7 +12875,7 @@ que_job01,84,17,3	script	Rin#moc_room2_1	885,{
 		mes "[Rin]";
 		mes "So, are you interested in helping me?";
 		mes "I remember the location was... Southwest from a village called Hugel.";
-		mes "Do you know where to find Abyss Lake, where the Dragons reside?.";
+		mes "Do you know where to find Abyss Lake, where the Dragons reside?";
 		next;
 		mes "[Rin]";
 		mes "^4d4dffWhen you pass Abyss Lake and head west,^000000 you'll arrive at stiff mountains.";
@@ -12965,7 +12965,7 @@ que_job01,84,17,3	script	Rin#moc_room2_1	885,{
 		else {
 			cutin "moc2_rin01",2;
 			mes "[Rin]";
-			mes "..A bloody Crystal of the Darkness?";
+			mes "..A bloody Crystal of Darkness?";
 			mes "Can you show it to me?";
 			next;
 			mes "[" + strcharinfo(0) + "]";
@@ -13187,7 +13187,7 @@ que_job01,144,54,3	script	Rin#moc_room2_2	885,{
 		cutin "moc2_rin01",2;
 		mes "[Rin]";
 		mes "..Maybe.";
-		mes "B.ased on what the more normal Rayan has told us,";
+		mes "Based on what the more normal Rayan has told us,";
 		mes "it seems that another personality within him was forcibly created by Satan Morocc.";
 		next;
 		mes "[Rin]";
@@ -13247,21 +13247,21 @@ que_job01,144,54,3	script	Rin#moc_room2_2	885,{
 	else if (mao_morocc2 == 23) {
 		cutin "moc2_rin01",2;
 		mes "[Rin]";
-		mes "Report to Echinacea in the Ash Vacuum, and give her the pattern number.";
+		mes "Report to Echinacea in the Ash-Vacuum, and give her the pattern number.";
 		mes "The pattern number is ^4d4dff[SDHF92F-SDF]^000000. Don't leave out even one character. Okay?";
 		close2;
 	}
 	else if (mao_morocc2 == 24) {
 		cutin "moc2_rin01",2;
 		mes "[Rin]";
-		mes "Report to Echinacea in the Ash Vacuum, and give her the pattern number.";
+		mes "Report to Echinacea in the Ash-Vacuum, and give her the pattern number.";
 		mes "The pattern number is ^4d4dff[VWNM94GVWN90]^000000. Don't leave out even one character. Okay?";
 		close2;
 	}
 	else if (mao_morocc2 == 25) {
 		cutin "moc2_rin01",2;
 		mes "[Rin]";
-		mes "Report to Echinacea in the Ash Vacuum, and give her the pattern number.";
+		mes "Report to Echinacea in the Ash-Vacuum, and give her the pattern number.";
 		mes "The pattern number is ^4d4dff[CM3-TRDFGHE0]^000000. Don't leave out even one character. Okay?";
 		close2;
 	}
@@ -13342,7 +13342,7 @@ hu_fild04,235,103,0	script	Heap of Earth#mao2_01	844,4,4,{
 		next;
 		mes "Some desperate fighting definitely happened here.";
 		mes "There are some broken branches to the side of a set of footprints that look like they're skidding backwards...";
-		mes "Somebody must have been fallen down on the ground, or...";
+		mes "Somebody must have fallen down on the ground, or...";
 		next;
 		mes "[" + strcharinfo(0) + "]";
 		mes "I've been having a strange feeling around this area...";
@@ -13359,7 +13359,7 @@ hu_fild04,235,103,0	script	Heap of Earth#mao2_01	844,4,4,{
 			mes "As you took a careful look,";
 			mes "you notice something shining in the ground.";
 			next;
-			mes "^4d4dffYou have found a 'Bloody Crystal of Darkness'.^000000";
+			mes "^4d4dffYou have found a 'Crystal Of Feardom'.^000000";
 			next;
 			mes "[" + strcharinfo(0) + "]";
 			mes "I don't think I'll find anything else here...";
@@ -13538,7 +13538,7 @@ OnTouch_:
 	specialeffect EF_METEORSTORM,AREA,"Rin#moc2_bt_rin01";
 	mes "[Rayan]";
 	mes "Hah, how impressive! You run like a rabbit!";
-	mes "I should have you killed you when I had the chance.";
+	mes "I should have killed you when I had the chance.";
 	mes "I didn't expect you to be so persistent...";
 	next;
 	mes "[Rin]";
@@ -13612,7 +13612,7 @@ que_dan01,49,36,5	script	Corpse#moc2_dead01	457,{
 			mes "A scroll flew out of the body's jacket pocket.";
 			mes "You're not sure what this scroll is for, but obviously it seems pretty important.";
 			next;
-			mes "^4d4dffYou have obtained a Sealed Magic Scroll.";
+			mes "^4d4dffYou have obtained a Sealed Scroll.";
 			mes "Let's bring this to Kidd.^000000";
 			set mao_morocc2,11;
 			getitem 6028,1; //Seal_Scroll
@@ -13921,7 +13921,7 @@ OnEnable:
 
 que_dan02,108,17,3	script	Dismembered Corpse#moc2	457,{
 	mes "You find a horribly dismembered dead body.";
-	mes "It is disgusting to decribe the status of the Corpse!.";
+	mes "It is disgusting to describe the status of the Corpse!.";
 	close;
 }
 

@@ -4,3 +4,4 @@ npc/re/quests/quests_eclage.txt      # 760131a, Eclage pilot
 npc/re/instances/EclageInterior.txt  # 760131a
 npc/re/cities/eclage.txt             # pilot: no errors found
 npc/re/guides/guides_eclage.txt      # pilot: no errors found
+npc/quests/quests_13_1.txt          # wave 1 (episode 13.1)
