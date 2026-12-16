@@ -1,6 +1,42 @@
-# Handoff: names (milestone step 1)
+# Handoff
 
 Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the client folder.
+
+# Step 2: proofreading NPC dialog (typos and names)
+
+## State as of 2026-12-16
+- **Scope, by the user:** typos and names only (items, monsters, skills, NPCs, places, proper
+  nouns). No rewording or style changes in this pass.
+- **Method:** Sonnet agents read the scripts in batches and propose changes as TSV rows; they
+  never edit. This session validates, merges and takes the unsure rows to the user, then applies and
+  commits. Tooling, the full workflow and the user's precedents are in
+  `tools/metaling/proofread/README.md`.
+- **Done: the Eclage pilot** (commit 760131a). It covered `quests_eclage.txt`, `EclageInterior.txt`,
+  `cities/eclage.txt` and `guides_eclage.txt`, and made 125 line changes: 92 typos, 28 item names, 2
+  monster names and 5 NPC names. `tools/metaling/proofread/done.txt` lists the finished files.
+- **Left:** 495 files, about 291k `mes` lines. `plan.py` packs them into 128 batches of about
+  2,800 `mes` lines (1–2 minutes and 80–130k tokens per Sonnet agent in the pilot, so roughly
+  13M tokens in total). Run it in waves of 8–10 agents, one region per review and commit.
+- **Pilot lessons:**
+  - Agents must read every line. One pilot agent only spellchecked its range; the full-read rerun
+    found 7 more real errors on the same lines.
+  - Accuracy of `sure` rows was high. Spot checks found no wrong ones.
+  - `unsure` rows need the user. Most can be settled by the precedents in the README.
+- **Systematic name check** (`namecheck.py`): across all 499 dialog files it finds about 230
+  candidates, roughly half noise. It only catches names next to an ID or color-highlighted, so it is
+  a cross-check for the agents, not a replacement. Not yet triaged.
+
+## Open
+- **Garbled translation leftovers, parked** (need the Korean original or a guess):
+  `quests_eclage.txt` 8320 "MalangdoX Records on refinementO", 9184 "rethe arrangements = but",
+  9515 (a word missing before " should I really"), 9540 "= what" and 10258 "= try" (the
+  run-together words on those lines were fixed). Add new ones here as waves find them.
+- **Pilot rows left as written, for a later look:** "Moroq's" (`quests_eclage.txt` 9530) and
+  "[Guardian Nydhog]" (`EclageInterior.txt` 356, NPC display name "Nydhog").
+- **Content bugs seen but out of scope:** `quests_eclage.txt` 6487 shows a `[Mother Rosa]` label on
+  the Wandering Merchant's line; 6096 vs 6102 say 15 vs 13 bottles.
+
+# Step 1: names
 
 ## State as of 2026-12-15
 - Branch `metaling` holds the server customizations, `CLAUDE.md` and this file on top of upstream

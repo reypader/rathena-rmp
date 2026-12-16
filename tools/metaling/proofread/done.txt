@@ -1,0 +1,6 @@
+# Files fully proofread (typos and names) and committed. plan.py skips them.
+# One repo path per line; '#' starts a comment.
+npc/re/quests/quests_eclage.txt      # 760131a, Eclage pilot
+npc/re/instances/EclageInterior.txt  # 760131a
+npc/re/cities/eclage.txt             # pilot: no errors found
+npc/re/guides/guides_eclage.txt      # pilot: no errors found

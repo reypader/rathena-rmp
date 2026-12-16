@@ -68,7 +68,8 @@ Work through these in order:
    real errors (e.g. names cut off at the 49-character limit), and rebase conflicts are dealt with
    when they happen. Item and skill names: done on the client side (see `HANDOFF.md`).
 2. **Proofread NPC dialog.** Fix typos and inconsistent names of items, monsters, maps and other
-   NPCs in `npc/`.
+   NPCs in `npc/`. In progress: Sonnet agents propose fixes in batches. Workflow, tooling and the
+   user's precedents: `tools/metaling/proofread/README.md`. State: `HANDOFF.md`.
 3. **Easier dialog navigation.** Add back options alongside next where possible, and allow
    closing a dialog early, but only where that cannot break quest state. Never let an early close
    skip a variable or item change that a later step depends on.
