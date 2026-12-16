@@ -11610,7 +11610,7 @@ rebel_in,108,36,3	script	Master#16nego02	4_F_HUWOMAN,{
 		next;
 		if (countitem(25153) < 3) {
 			mes "[Master]";
-			mes "Hmm.. Not enough. I asked you to bring ^0000cdthree Broken Gun^000000.";
+			mes "Hmm.. Not enough. I asked you to bring ^0000cdthree Broken Gun Wrecks^000000.";
 			next;
 			mes "[Master]";
 			mes "^0000cdGo down from Einbech^000000 and investigate ^0000cdSuspicious Heap of earth^000000 in several places. Then you can find them.";
@@ -11765,7 +11765,7 @@ rebel_in,108,36,3	script	Master#16nego02	4_F_HUWOMAN,{
 		mes "Oh... Grudges of guns come out and attack you. You have to see them yourself. Seeing is believing.";
 		next;
 		mes "[Master]";
-		mes "Go around ^0000cdseveral places in the field below Einbech ^000000 and reclaim ^0000cdBroken Guns^000000 inside Suspicious Heap of Earth.";
+		mes "Go around ^0000cdseveral places in the field below Einbech ^000000 and reclaim ^0000cdBroken Gun Wrecks^000000 inside Suspicious Heap of Earth.";
 		next;
 		mes "[Master]";
 		mes "Let me see from the newest one... Bring ^0000cdabout three of them^000000 please. If you bring too many of them, it will be hard to repair.";
@@ -11777,7 +11777,7 @@ rebel_in,108,36,3	script	Master#16nego02	4_F_HUWOMAN,{
 		next;
 		if (countitem(25153) < 3) {
 			mes "[Master]";
-			mes "Hmm.. Not enough. I asked you to bring three Broken Gun.";
+			mes "Hmm.. Not enough. I asked you to bring three Broken Gun Wrecks.";
 			next;
 			mes "[Master]";
 			mes "Go down from Einbech and investigate Suspicious Heap of Earth in several places. Then you can find them.";
