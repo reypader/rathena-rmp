@@ -208,7 +208,7 @@ OnTouch:
 		cutin "bu_maggi1",2;
 		mes "[Magi]";
 		mes "I met Lasis earlier on the way up here.";
-		mes "When Mark and I were alone, suddenly the a huge number of enemy came out of nowhere.";
+		mes "When Mark and I were alone, suddenly a huge number of enemy came out of nowhere.";
 		next;
 		cutin "bu_du3",2;
 		mes "[Dew]";
@@ -297,8 +297,8 @@ ba_pw01,87,290,3	script	Alp#ep172_bapw1-00	4_M_BLACKMAN,{
 	if (ep17_2_main < 5) {
 		cutin "bu_alp3",2;
 		mes "[Alp]";
-		mes "This devices can supply energy for a city... no, it can supply energy on a country level scale.";
-		mes "What the hell is this devices for?";
+		mes "This device can supply energy for a city... no, it can supply energy on a country level scale.";
+		mes "What the hell is this device for?";
 		close3;
 	}
 	if (ep17_2_main == 5 || ep17_2_main == 6) {
@@ -474,7 +474,7 @@ ba_maison,70,145,3	script	Tamarin#ep172_bamaison-00	4_EP17_TAMARIN,{
 		next;
 		cutin "bu_mark4",2;
 		mes "[Mark]";
-		mes "Come to think if it, you look so dirty in a bright place.";
+		mes "Come to think of it, you look so dirty in a bright place.";
 		mes "Ugh... You smell awful!!";
 		next;
 		cutin "bu_maggi3",2;
@@ -485,7 +485,7 @@ ba_maison,70,145,3	script	Tamarin#ep172_bamaison-00	4_EP17_TAMARIN,{
 		cutin "bu_du1",2;
 		mes "[Dew]";
 		mes "Huh?";
-		mes "Is it because I feel into the sewers?";
+		mes "Is it because I fell into the sewers?";
 		next;
 		cutin "bu_du2",2;
 		mes "[Dew]";
@@ -535,7 +535,7 @@ ba_maison,70,145,3	script	Tamarin#ep172_bamaison-00	4_EP17_TAMARIN,{
 		next;
 		cutin "bu_mark4",2;
 		mes "[Mark]";
-		mes "Come to think if it, you look so dirty in a bright place.";
+		mes "Come to think of it, you look so dirty in a bright place.";
 		mes "Ugh... You smell awful!!";
 		next;
 		cutin "bu_maggi3",2;
@@ -546,7 +546,7 @@ ba_maison,70,145,3	script	Tamarin#ep172_bamaison-00	4_EP17_TAMARIN,{
 		cutin "bu_du1",2;
 		mes "[Dew]";
 		mes "Huh?";
-		mes "Is it because I feel into the sewers?";
+		mes "Is it because I fell into the sewers?";
 		next;
 		cutin "bu_du2",2;
 		mes "[Dew]";
@@ -848,7 +848,7 @@ ba_maison,74,150,3	script	Mansion Manager ес#172nw01	4_EP17_MASTER_A,{
 		npctalk "Garden... Signal failed...", "", bc_self;
 		cutin "ep172_alpha",2;
 		mes "[Mansion Manager ес]";
-		mes "Our of the 20 repeaters, only three have not responded. I'm glad that the count is small. We'll go the place where the signal can't get through to manually pass through the updated guest list. We also need to check the repeaters.";
+		mes "Out of the 20 repeaters, only three have not responded. I'm glad that the count is small. We'll go the place where the signal can't get through to manually pass through the updated guest list. We also need to check the repeaters.";
 		next;
 		cutin "",255;
 		sleep2 700;
@@ -908,7 +908,7 @@ ba_maison,74,150,3	script	Mansion Manager ес#172nw01	4_EP17_MASTER_A,{
 		cutin "ep172_alpha",2;
 		mes "[Mansion Manager ес]";
 		mes "Thank you for accepting my troublesome request.";
-		mes "There are automatic dolls who haven't receieve the updated guest list yet, but we have officially granted " + strcharinfo(0) + " as a guest. The dolls will recognize you as you get close to them.";
+		mes "There are automatic dolls who haven't receive the updated guest list yet, but we have officially granted " + strcharinfo(0) + " as a guest. The dolls will recognize you as you get close to them.";
 		next;
 		mes "[Mansion Manager ес]";
 		mes "Everyone else has received the list, so it won't be that inconvenient to use the mansion. If you need any assistance, feel free to contact the nearest automatic doll.";
@@ -1000,7 +1000,7 @@ ba_maison,74,150,3	script	Mansion Manager ес#172nw01	4_EP17_MASTER_A,{
 		cutin "ep172_alpha",2;
 		mes "[Mansion Manager ес]";
 		mes "It's not much, but as a token of appreciation, I will give you this.";
-		mes "This is a ^0000CDBarmeal Ticket^000000, you can use it in the mansion's restaurant.";
+		mes "This is a ^0000CDBarmil Ticket^000000, you can use it in the mansion's restaurant.";
 		mes "You can freely eat anything with it, feel free to use it anytime.";
 		next;
 		mes "[Mansion Manager ес]";
@@ -1013,7 +1013,7 @@ ba_maison,74,150,3	script	Mansion Manager ес#172nw01	4_EP17_MASTER_A,{
 		mes "Those who came before you are now staying at the <NAVI>[tea house]<INFO>ba_in01,206,106,0,101,0</INFO></NAVI>, please take a look around and talk with them.";
 		next;
 		mes "[Mansion Manager ес]";
-		mes "If you have any inconvenience in the mansion, please feel free to tell any automatic dolls. Please take this Barmeal Ticket, as a token of appreciation for your hard work.";
+		mes "If you have any inconvenience in the mansion, please feel free to tell any automatic dolls. Please take this Barmil Ticket, as a token of appreciation for your hard work.";
 		ep17_2_main = 15;
 		erasequest 17338;
 		setquest 17381;
@@ -1057,10 +1057,10 @@ ba_maison,74,150,3	script	Mansion Manager ес#172nw01	4_EP17_MASTER_A,{
 		mes "Thank you so much for your help today.";
 		next;
 		mes "[Mansion Manager ес]";
-		mes "Please bring me ^0000CD10 Automatic Doll Communication Chips^000000 for the repeater. I think that will be enough for the days supply.";
+		mes "Please bring me ^0000CD10 Communication Chips of Automatic Doll^000000 for the repeater. I think that will be enough for the days supply.";
 		next;
 		mes "[Mansion Manager ес]";
-		mes "It also help us with the broken automatic dolls roaming around the mansion. Please take care of any Broken Betas roaming around the mansion and bring it's communication chips with you.";
+		mes "It also help us with the broken automatic dolls roaming around the mansion. Please take care of any Broken Betas roaming around the mansion and bring its communication chips with you.";
 		next;
 		mes "[Mansion Manager ес]";
 		mes "Then, please adventurer.";
@@ -1099,10 +1099,10 @@ ba_maison,74,150,3	script	Mansion Manager ес#172nw01	4_EP17_MASTER_A,{
 		mes "Thank you very much. But I'm afraid that I'm taking too much of your time " + strcharinfo(0) + "... If you don't mind at all, I'd like to ask you a favor.";
 		next;
 		mes "[Mansion Manager ес]";
-		mes "Please bring me ^0000CD10 Automatic Doll Communication Chips^000000 for the repeater. I think that will be enough for the days supply.";
+		mes "Please bring me ^0000CD10 Communication Chips of Automatic Doll^000000 for the repeater. I think that will be enough for the days supply.";
 		next;
 		mes "[Mansion Manager ес]";
-		mes "It also help us with the broken automatic dolls roaming around the mansion. Please take care of any Broken Betas roaming around the mansion and bring it's communication chips with you.";
+		mes "It also help us with the broken automatic dolls roaming around the mansion. Please take care of any Broken Betas roaming around the mansion and bring its communication chips with you.";
 		next;
 		mes "[Mansion Manager ес]";
 		mes "Then, please adventurer.";
@@ -1111,11 +1111,11 @@ ba_maison,74,150,3	script	Mansion Manager ес#172nw01	4_EP17_MASTER_A,{
 	case 1:
 		cutin "ep172_alpha",2;
 		mes "[Mansion Manager ес]";
-		mes "Did you bring the Automatic Doll Communication Chips that I asked for?";
+		mes "Did you bring the Communication Chips of Automatic Doll that I asked for?";
 		next;
 		if (countitem(1000232) < 10) {
 			mes "[Mansion Manager ес]";
-			mes "Please bring me ^0000CD10 Automatic Doll Communication Chips^000000 for the repeater. I think that will be enough for the days supply.";
+			mes "Please bring me ^0000CD10 Communication Chips of Automatic Doll^000000 for the repeater. I think that will be enough for the days supply.";
 			next;
 			mes "[Mansion Manager ес]";
 			mes "It also help us with the broken automatic dolls roaming around the mansion. Please take care of any Broken Betas roaming around the mansion and bring its communication chips with you.";
@@ -1237,7 +1237,7 @@ ba_maison,146,109,5	script	Tasty#172nw01	4_EP17_BASIC_B,{
 		next;
 		select( "Alpha is busy right now." );
 		mes "[Tasty]";
-		mes "Alpha is too busy to come? No way. Oh, were you trying to help me voluntarily? What an unusual guest. Come to think of it, there was a^0000CDcustomer like that before^000000.";
+		mes "Alpha is too busy to come? No way. Oh, were you trying to help me voluntarily? What an unusual guest. Come to think of it, there was a ^0000CDcustomer like that before^000000.";
 		next;
 		mes "[Tasty]";
 		mes "I'm sorry.";
@@ -1250,7 +1250,7 @@ ba_maison,146,109,5	script	Tasty#172nw01	4_EP17_BASIC_B,{
 		mes "I haven't had any guests in the restaurant for a long time. I had no customer when I was cooking. The intruders... when they got here. My eyes change and I took them away. They were not guests.";
 		next;
 		mes "[Tasty]";
-		mes "The invaders didn't last long, but they threw the mansion into chaos in that brief moment. They took the machines in the mansion, the automatic dools, everything that seemed useful to them were removed out of place.";
+		mes "The invaders didn't last long, but they threw the mansion into chaos in that brief moment. They took the machines in the mansion, the automatic dolls, everything that seemed useful to them were removed out of place.";
 		next;
 		mes "[Tasty]";
 		mes "That repeater over there must have a ^0000CDbroken communication chip too^000000?";
@@ -1306,7 +1306,7 @@ ba_maison,146,109,5	script	Tasty#172nw01	4_EP17_BASIC_B,{
 		erasequest 17334;
 		setquest 17335;
 		mes "[Tasty]";
-		mes "Please take care of the Broken Beta and bring ^0000CD1 Automatic Doll Communication Chip^000000.";
+		mes "Please take care of the Broken Beta and bring ^0000CD1 Communication Chip of Automatic Doll^000000.";
 		npctalk "Garden! Let's go to the garden!!", "Strange Automatic Doll#172nw01", bc_self;
 		sleep2 300;
 		cloakonnpcself( "Strange Automatic Doll#172nw01" );
@@ -1322,7 +1322,7 @@ ba_maison,146,109,5	script	Tasty#172nw01	4_EP17_BASIC_B,{
 			mes "You haven't yet? Are you reluctant to hurt an automatic doll? Don't worry about it. I will do it later on anyway.";
 			next;
 			mes "[Tasty]";
-			mes "I'll take care of the broken automatic dolls, just bring ^0000CD1 Automatic Doll Communication Chip^000000.";
+			mes "I'll take care of the broken automatic dolls, just bring ^0000CD1 Communication Chip of Automatic Doll^000000.";
 			close;
 		}
 		mes "[Tasty]";
@@ -1339,7 +1339,7 @@ ba_maison,146,109,5	script	Tasty#172nw01	4_EP17_BASIC_B,{
 		mes "Don't touch the broken repeater carelessly. Tell the nearby automatic dolls over there and they'll take care of it.";
 		next;
 		mes "[Tasty]";
-		mes "Do you happen to have a Barmeal Ticket? It's use to eat at the restaurant. I'll give you this, so come and eat later! I'll prepare a good food for you! As thanks!";
+		mes "Do you happen to have a Barmil Ticket? It's use to eat at the restaurant. I'll give you this, so come and eat later! I'll prepare a good food for you! As thanks!";
 		delitem 1000232,countitem(1000232);
 		ep17_2_main = 12;
 		erasequest 17335;
@@ -1432,14 +1432,14 @@ ba_maison,334,143,3	script	Repeater#172nw02	2_POSTBOX,{
 		next;
 		select( "They can't share it because of the repeater." );
 		mes "[Kimchi]";
-		mes "Oh, it's because of that! Everytime time I find something broken, I'll repair it, but as you can see, even if I take my eyes out for a moment, Wary comes out and break it like this.";
+		mes "Oh, it's because of that! Every time I find something broken, I'll repair it, but as you can see, even if I take my eyes out for a moment, Worry comes out and break it like this.";
 		next;
 		mes "[Kimchi]";
-		mes "Oh, did our hawk bit you? It's been going on since he was attacked by the ^0000CDintruders^000000. I already fixed it before, but Wary always come out and does this...";
+		mes "Oh, did our hawk bite you? It's been going on since he was attacked by the ^0000CDintruders^000000. I already fixed it before, but Worry always come out and does this...";
 		next;
 		mes "[Kimchi]";
 		mes "There are a lot of dolls that became like this.";
-		mes "They will return to normal if you fix it, but there are so many dolls that we are a hard time fixing all of them.";
+		mes "They will return to normal if you fix it, but there are so many dolls that we are having a hard time fixing all of them.";
 		next;
 		mes "[Kimchi]";
 		mes "I heard the hawks wander around the mansion and ruin it.";
@@ -1468,10 +1468,10 @@ ba_maison,334,143,3	script	Repeater#172nw02	2_POSTBOX,{
 		mes "Hey, this person is not an intruder. It's our guest. Let them enjoy here in the mansion.";
 		next;
 		mes "[Kimchi]";
-		mes "I'll fix the repeater quickly. Wary will surely come out and destroy it, but don't worry we can fix it again.";
+		mes "I'll fix the repeater quickly. Worry will surely come out and destroy it, but don't worry we can fix it again.";
 		next;
 		mes "[Kimchi]";
-		mes "Thank you for letting me know in person. Here, atleast, take this. Are there any other places where it doesn't work? I don't think there's only one or two places.";
+		mes "Thank you for letting me know in person. Here, at least, take this. Are there any other places where it doesn't work? I don't think there's only one or two places.";
 		emotion ET_OHNO, getnpcid(0,"Kimchi#172nw01");
 		next;
 		select( "The garden in front of the mansion." );
@@ -1480,7 +1480,7 @@ ba_maison,334,143,3	script	Repeater#172nw02	2_POSTBOX,{
 		mes "Go up from this road and turn left to go to the <NAVI>[central garden]<INFO>ba_maison,245,206,0,0,0</INFO></NAVI>.";
 		next;
 		mes "[Kimchi]";
-		mes "Come on, Warry. Let's go back.";
+		mes "Come on, Worry. Let's go back.";
 		npctalk "Yes!", "Worry#172nw01", bc_self;
 		sleep2 1000;
 		cloakonnpcself( "Worry#172nw01" );
@@ -1510,7 +1510,7 @@ ba_maison,331,145,5	duplicate(dummy_cloaked_npc)	Kimchi#172nw01	4_EP17_TABLET
 
 ba_maison,245,206,5	script	Gabriel#172nw01	4_EP17_GUARD_B,5,5,{
 	if (ep17_2_main < 10) {
-		npctalk "Only authorize persons are allowed to access this area.", "", bc_self;
+		npctalk "Only authorized persons are allowed to access this area.", "", bc_self;
 		end;
 	}
 	if (ep17_2_main == 14) {
@@ -1531,7 +1531,7 @@ OnTouch:
 		close;
 	}
 	if (ep17_2_main < 10) {
-		npctalk "Only authorize persons are allowed to access this area.", "", bc_self;
+		npctalk "Only authorized persons are allowed to access this area.", "", bc_self;
 		end;
 	}
 	if (ep17_2_main < 13) {
@@ -1581,12 +1581,12 @@ OnTouch:
 		next;
 		select( "I can't believe it. You suddenly attacked me." );
 		mes "[Gabriel]";
-		mes "Attack? Did I attack? I only responded according to the intruder response manual. Oh, did you felt like you were attacked?";
+		mes "Attack? Did I attack? I only responded according to the intruder response manual. Oh, did you feel like you were attacked?";
 		next;
 		select( "No..." );
 		mes "[Gabriel]";
 		mes "Once again, I apologize for my mistake.";
-		mes "Recently, we guards are more suspicious and sharper because of the intruders. Also, among the them there is a man with a low profile that appeared and resisted strongly.";
+		mes "Recently, we guards are more suspicious and sharper because of the intruders. Also, among them there is a man with a low profile that appeared and resisted strongly.";
 		next;
 		mes "[Gabriel]";
 		mes "By the way, how were you able to get permission to access all areas? Normally, ordinary guests can only use non-restricted areas.";
@@ -1603,17 +1603,17 @@ OnTouch:
 		next;
 		select( "Hacking?" );
 		mes "[Gabriel]";
-		mes "Knowing that the automatic dolls in the mansion send and receive signals throught the repeater. Sometimes, people ^0000CDhack the repeater^000000 to try to control the automatic dolls or to keep track of what's happening inside the mansion.";
+		mes "Knowing that the automatic dolls in the mansion send and receive signals through the repeater. Sometimes, people ^0000CDhack the repeater^000000 to try to control the automatic dolls or to keep track of what's happening inside the mansion.";
 		next;
 		mes "[Gabriel]";
 		mes "There are still intruders left inside the mansion.";
 		mes "I must search thoroughly.";
 		next;
 		mes "[Gabriel]";
-		mes "Previously, the intruders were alerted because of a guest who wandered around the mansion, thinking there were no such guest int the mansion.";
+		mes "Previously, the intruders were alerted because of a guest who wandered around the mansion, thinking there were no such guest in the mansion.";
 		next;
 		mes "[Gabriel]";
-		mes "But that doesn't change the fact that they're intruders. Unlike the previous guest who were just curious, they infiltrated the premises and commited all kinds of violence in the mansion. Don't you think they're like a thief?";
+		mes "But that doesn't change the fact that they're intruders. Unlike the previous guest who were just curious, they infiltrated the premises and committed all kinds of violence in the mansion. Don't you think they're like a thief?";
 		next;
 		mes "[Gabriel]";
 		mes "" + strcharinfo(0) + ", If you don't want to be misunderstood by the other automatic dolls in the mansion, especially in the vicinity of restricted areas, you should identify yourself in advance.";
@@ -1671,7 +1671,7 @@ ba_in01,206,106,3	script	Philofontes#jh5_1	4_M_PHILOFONTES,{
 		cutin "ep16_tes01",2;
 		mes "[Tess]";
 		mes "Dien, please check the authenticity again.";
-		mes "This is a document that the goverment examined when the mercenaries stayed here at the Varmundt Mansion.";
+		mes "This is a document that the government examined when the mercenaries stayed here at the Varmundt Mansion.";
 		next;
 		cutin "ep162_dn01",2;
 		mes "[Dien]";
@@ -1686,8 +1686,8 @@ ba_in01,206,106,3	script	Philofontes#jh5_1	4_M_PHILOFONTES,{
 		next;
 		cutin "ep16_tes01",2;
 		mes "[Tess]";
-		mes "If you take a look, you'll be to understand this evidence.";
-		mes "It's a proof that the goverment tried to talk to the mercenaries, but they didn't respond to it.";
+		mes "If you take a look, you'll be able to understand this evidence.";
+		mes "It's a proof that the government tried to talk to the mercenaries, but they didn't respond to it.";
 		next;
 		cutin "ep162_rds01",2;
 		mes "[Ridsh]";
@@ -1772,7 +1772,7 @@ ba_in01,203,103,5	script	Dien#jh5_1	4_F_DIENE,{
 		cutin "ep16_tes02",2;
 		mes "[Tess]";
 		mes "... what else could there be, other than to examine the records and write report.";
-		mes "Are you saying that you can't believe goverment-made report unconditionally?";
+		mes "Are you saying that you can't believe government-made report unconditionally?";
 		next;
 		cutin "16loo_01",2;
 		mes "[Rookie]";
@@ -1803,7 +1803,7 @@ ba_in01,203,103,5	script	Dien#jh5_1	4_F_DIENE,{
 		if (select( "The Mansion Manager.", "The Cleaning Robots." ) == 2) {
 			cutin "16loo_03",2;
 			mes "[Rookie]";
-			mes "Adventurer, cleaning robots only response to what people say.";
+			mes "Adventurer, cleaning robots only respond to what people say.";
 			mes "Ah, yes. The mansion managers would remember it!";
 			next;
 		}
@@ -2000,7 +2000,7 @@ ba_in01,202,108,5	script	Rookie#jh5	4_M_ROOKIE,{
 		next;
 		cutin "16loo_01",2;
 		mes "[Rookie]";
-		mes "It would have been a difficult to avoid the eyes of the mercenaries' and workers in the Varmundt Mansion.";
+		mes "It would have been difficult to avoid the eyes of the mercenaries' and workers in the Varmundt Mansion.";
 		mes "But, the mercenaries are not the culprit.";
 		next;
 		cutin "",255;
@@ -2027,7 +2027,7 @@ ba_in01,202,108,5	script	Rookie#jh5	4_M_ROOKIE,{
 		}
 		cutin "ep171_kaya03",2;
 		mes "[Kaya Toss]";
-		mes "Thats... No, it's an envelope with the corporate's seal on it. It's badly crumpled. Where did you get this envelope? It's an item that's strictly forbidden to leak outside of Rekenber.";
+		mes "That's... No, it's an envelope with the corporate's seal on it. It's badly crumpled. Where did you get this envelope? It's an item that's strictly forbidden to leak outside of Rekenber.";
 		emotion ET_SURPRISE, getnpcid(0,"Kaya Toss#jh5_1");
 		next;
 		cutin "ep162_dn01",2;
@@ -2042,7 +2042,7 @@ ba_in01,202,108,5	script	Rookie#jh5	4_M_ROOKIE,{
 		next;
 		cutin "16loo_01",2;
 		mes "[Rookie]";
-		mes "It's signed by the recipient, 'H. Luckenberg";
+		mes "It's signed by the recipient, 'H. Luckenberg'";
 		mes "It's a proof of the identity of the traitor that you mentioned.";
 		next;
 		cutin "ep171_kaya02",2;
@@ -2083,7 +2083,7 @@ ba_in01,202,108,5	script	Rookie#jh5	4_M_ROOKIE,{
 		cutin "16loo_02",2;
 		mes "[Rookie]";
 		mes "It's always for something bad to happen at times like this...";
-		mes "I'd be reassured if could take a look at the <NAVI>[garden]<INFO>ba_maison,103,92,0,101,0</INFO></NAVI>.";
+		mes "I'd be reassured if you could take a look at the <NAVI>[garden]<INFO>ba_maison,103,92,0,101,0</INFO></NAVI>.";
 		close2;
 		cutin "",255;
 		ep17_2_main = 21;
@@ -2141,7 +2141,7 @@ ba_in01,208,110,3	script	Ridsh#jh5_1	4_F_LEEDSH,{
 		next;
 		cutin "ep162_dn01",2;
 		mes "[Dien]";
-		mes "I apologize for not listening to your plead.";
+		mes "I apologize for not listening to your plea.";
 		mes "You weren't making false evidence. You just didn't know the truth.";
 		next;
 		cutin "ep16_tes01",2;
@@ -2223,7 +2223,7 @@ ba_in01,207,102,3	script	Kaya Toss#jh5_1	4_EP17_KAYA,{
 	if (ep17_2_main == 19) {
 		cutin "ep171_kaya01",2;
 		mes "[Kaya Toss]";
-		mes "All contextual, and material evidence evidence leads to the corporate.";
+		mes "All contextual, and material evidence leads to the corporate.";
 		mes "This is, really, a shame.";
 		next;
 		cutin "ep171_kaya02",2;
@@ -2247,7 +2247,7 @@ ba_in01,207,102,3	script	Kaya Toss#jh5_1	4_EP17_KAYA,{
 		next;
 		cutin "ep162_dn03",2;
 		mes "[Dien]";
-		mes "What are going to do now? You can apologize as much as you want. But it's hard to change people's mind.";
+		mes "What are you going to do now? You can apologize as much as you want. But it's hard to change people's mind.";
 		next;
 		cutin "ep162_dn01",2;
 		mes "[Dien]";
@@ -2326,7 +2326,7 @@ ba_in01,205,109,3	script(CLOAKED)	Tatio#jh5_1	4_M_TATIO,{
 		cutin "ep15_tatio01",2;
 		mes "[Tatio]";
 		mes "I left as soon as I got contact from Vice President Kaya Toss and just arrived.";
-		mes "I know what you want hear, but I can't simply decide everything here.";
+		mes "I know what you want to hear, but I can't simply decide everything here.";
 		next;
 		mes "[Tatio]";
 		mes "However, I am going to tell you all the promises I can make with my authority.";
@@ -2361,7 +2361,7 @@ ba_in01,205,109,3	script(CLOAKED)	Tatio#jh5_1	4_M_TATIO,{
 		next;
 		cutin "ep15_tatio01",2;
 		mes "[Tatio]";
-		mes "We will also accept Vice President Kaya Toss' opinion and throughly analyze what he has investigated so far, and distribute the compensations and punishment accordingly.";
+		mes "We will also accept Vice President Kaya Toss' opinion and thoroughly analyze what he has investigated so far, and distribute the compensations and punishment accordingly.";
 		next;
 		cutin "ep162_dn01",2;
 		mes "[Dien]";
@@ -2376,7 +2376,7 @@ ba_in01,205,109,3	script(CLOAKED)	Tatio#jh5_1	4_M_TATIO,{
 		next;
 		cutin "ep16_tes01",2;
 		mes "[Tess]";
-		mes "This is also what the goverment is hoping for.";
+		mes "This is also what the government is hoping for.";
 		mes "I have a lot to talk about in the future.";
 		next;
 		cutin "ep162_dn02",2;
@@ -2405,7 +2405,7 @@ ba_in01,205,109,3	script(CLOAKED)	Tatio#jh5_1	4_M_TATIO,{
 		mes "You did a great job wandering around the mansion.";
 		next;
 		mes "[Rookie]";
-		mes "Also, it's a small amount but I'll give you some Barmeal Tickets. I got it from the automatic dolls here.";
+		mes "Also, it's a small amount but I'll give you some Barmil Tickets. I got it from the automatic dolls here.";
 		mes "It's thank for your hardwork!";
 		close2;
 		cutin "",255;
@@ -2477,7 +2477,7 @@ ba_maison,103,92,3	script	Kaya Toss#jh5_2	4_EP17_KAYA,{
 		next;
 		cutin "",255;
 		mes "[???]";
-		mes "The corporate is worried about the Vice President's action. How long are you going to be swayed by their eloquence? What would you do if a representative of the corporate repeatedly acts againt the interest of the corporate?";
+		mes "The corporate is worried about the Vice President's action. How long are you going to be swayed by their eloquence? What would you do if a representative of the corporate repeatedly acts against the interest of the corporate?";
 		next;
 		cutin "ep171_kaya01",2;
 		mes "[Kaya Toss]";
@@ -2544,7 +2544,7 @@ ba_maison,103,92,3	script	Kaya Toss#jh5_2	4_EP17_KAYA,{
 		cloakonnpcself( "Assassin#jh5_1" );
 		cutin "ep171_kaya01",2;
 		mes "[Kaya Toss]";
-		mes "Do, thank you for your help, Elders. It's... It's a job I've devoted my while life to. And the corporate sent an assassin to kill me.";
+		mes "Do, thank you for your help, Elders. It's... It's a job I've devoted my whole life to. And the corporate sent an assassin to kill me.";
 		next;
 		mes "[Kaya Toss]";
 		mes "I won't lose though.";
@@ -2660,7 +2660,7 @@ ba_maison,105,95,3	script(CLOAKED)	Ridsh#jh5_2	4_F_LEEDSH,{
 }
 
 ba_maison,105,90,1	script(CLOAKED)	Cotnes#jh5_2	4_F_COATNEIS,{
-	npctalk "Ridsh : Are you fine, Mr. Kaya?", "", bc_self;
+	npctalk "Cotnes : Are you fine, Mr. Kaya?", "", bc_self;
 	end;
 }
 
@@ -2832,7 +2832,7 @@ ba_maison,318,169,5	script	Skippy#jh5	4_EP17_BASIC_B,{
 		cutin "ep172_beta",2;
 		mes "[Skippy]";
 		mes "Let me check for a moment...";
-		mes "Record is randomly selected from the incedent and accident category.";
+		mes "Record is randomly selected from the incident and accident category.";
 		next;
 		mes "[Skippy]";
 		mes "Incident, record 5872, confirmed.";
@@ -2887,7 +2887,7 @@ ba_maison,318,169,5	script	Skippy#jh5	4_EP17_BASIC_B,{
 		mes "Please wait a moment, gender is female, name is unidentified and she was wearing a gray suit, but very disheveled with blood.";
 		mes "The cause of death was an attack from behind... then...";
 		next;
-		mes "- I received a records of an unknown body. -";
+		mes "- I received a record of an unknown body. -";
 		close2;
 		cutin "",255;
 		if (isbegin_quest(16443) == 1)
@@ -2946,7 +2946,7 @@ ba_maison,249,161,3	script	Adore#jh5	4_EP17_BASIC_B,{
 		emotion ET_QUESTION, getnpcid(0,"Mercenary#jh5_5");
 		next;
 		mes "[Mercenary]";
-		mes "It seems his away often.";
+		mes "It seems he's away often.";
 		mes "I have to talk to him someday. What if the corporates suddenly comes in.";
 		emotion ET_THINK, getnpcid(0,"Mercenary#jh5_6");
 		next;
@@ -3040,7 +3040,7 @@ ba_maison,232,310,5	script	Nono#jh5	4_EP17_BASIC_B,{
 		mes "Here are the following results!";
 		cutin "",255;
 		next;
-		.@s = select( "Someone's Travel.", "Traces of Discovery.", "Goverment Criticism." );
+		.@s = select( "Someone's Travel.", "Traces of Discovery.", "Government Criticism." );
 		cutin "ep172_beta",2;
 		mes "[Nono]";
 		mes "I'll play the record!";
@@ -3068,7 +3068,7 @@ ba_maison,232,310,5	script	Nono#jh5	4_EP17_BASIC_B,{
 			emotion ET_THINK, getnpcid(0,"Mercenary#jh5_7");
 			next;
 			mes "[Mercenary]";
-			mes "Did H. needed more Barmeal Tickets?";
+			mes "Did H. needed more Barmil Tickets?";
 			mes "Even if he didn't need it, I would still have shared it to him if he asked.";
 			emotion ET_QUESTION, getnpcid(0,"Mercenary#jh5_8");
 			next;
@@ -3095,7 +3095,7 @@ ba_maison,232,310,5	script	Nono#jh5	4_EP17_BASIC_B,{
 			emotion ET_THINK, getnpcid(0,"Mercenary#jh5_71");
 			next;
 			mes "[Mercenary]";
-			mes "I've heard it too. It must have been those corporate guys! We musn't stay here and clean up out there.";
+			mes "I've heard it too. It must have been those corporate guys! We mustn't stay here and clean up out there.";
 			emotion ET_ANGER, getnpcid(0,"Mercenary#jh5_81");
 			next;
 			mes "[Mercenary]";
@@ -3117,7 +3117,7 @@ ba_maison,232,310,5	script	Nono#jh5	4_EP17_BASIC_B,{
 			specialeffect EF_DA_SPACE, AREA, "Mercenary#jh5_82";
 			next;
 			mes "[Mercenary]";
-			mes "I thought that the goverment will mediate in the case of an incident, but it's as if we didn't exist in the goverment's eyes.";
+			mes "I thought that the government will mediate in the case of an incident, but it's as if we didn't exist in the government's eyes.";
 			emotion ET_THINK, getnpcid(0,"Mercenary#jh5_72");
 			next;
 			mes "[Mercenary]";
@@ -3227,7 +3227,7 @@ ba_maison,116,67,5	script(CLOAKED)	Rookie#ep172_m_rk01	4_M_ROOKIE,{
 		next;
 		mes "[Rookie]";
 		mes "If there's an automatic doll attacking us, we'll take it out of course.";
-		mes "Alpha asked me to bring it's 'Core'.";
+		mes "Alpha asked me to bring its 'Core'.";
 		next;
 		select( "Core?" );
 		cutin "16loo_01",0;
@@ -3273,7 +3273,7 @@ ba_maison,116,67,5	script(CLOAKED)	Rookie#ep172_m_rk01	4_M_ROOKIE,{
 		select( "What happened?" );
 		mes "[Rebellion]";
 		mes "The manager who brought the meal suddenly changed and attack Elyumina.";
-		mes "Fortunately, I was on the guest list, and the manager reverted to it's normal state right away,";
+		mes "Fortunately, I was on the guest list, and the manager reverted to its normal state right away,";
 		next;
 		mes "[Rebellion]";
 		mes "The manager used the tray that it was carrying to struck Elyumina in the head so strong, that it made a loud sound.";
@@ -3316,7 +3316,7 @@ ba_maison,116,67,5	script(CLOAKED)	Rookie#ep172_m_rk01	4_M_ROOKIE,{
 		mes "I'm also worried about the managers who lost their identification code that Alpha mentioned.";
 		next;
 		mes "[Rookie]";
-		mes "Shall we retrieve the cores first? If you found a 'Broken Manager', retrieve it's core.";
+		mes "Shall we retrieve the cores first? If you found a 'Broken Manager', retrieve its core.";
 		next;
 		mes "[Rookie]";
 		mes "I'm going to look up on the northern area, you can look at the southern area.";
@@ -3719,7 +3719,7 @@ ba_in01,20,145,3	script	Elena Bolkova#ep172_eln_	4_F_ELENA,{
 		next;
 		mes "[Elyumina]";
 		mes "I'll investigate the 'chip' planted in this guy's body and create a tracker that respond to this 'chip'.";
-		mes "I've been building something before to protect myself from those hearthunters.";
+		mes "I've been building something before to protect myself from those heart hunters.";
 		next;
 		cutin "ep171_elyumina01",2;
 		mes "[Elyumina]";
@@ -3760,8 +3760,8 @@ ba_in01,20,145,3	script	Elena Bolkova#ep172_eln_	4_F_ELENA,{
 	if (ep17_2_main == 30) {
 		cutin "162elena_01",2;
 		mes "[Elena Bolkova]";
-		mes "Erst is probably right in the front lounge.";
-		mes "Go ahead and meet with Erst first, and I'll join later.";
+		mes "Est is probably right in the front lounge.";
+		mes "Go ahead and meet with Est first, and I'll join later.";
 		close3;
 	}
 	if (isbegin_quest(18019) > 0) {
@@ -3816,7 +3816,7 @@ ba_in01,15,147,3	script	Elyumina#ep172_elmn02	4_EP17_ELYUMINA,{
 			mes "[Elyumina]";
 			mes "Hmm~ Modules modules~ Hmm~";
 			mes "Cores cores~ Hmm~";
-			mes "What are you doing? Why didn't bring the materials I told you about?";
+			mes "What are you doing? Why didn't you bring the materials I told you about?";
 			close3;
 		}
 		cutin "ep171_elyumina04",2;
@@ -3843,18 +3843,18 @@ ba_in01,15,147,3	script	Elyumina#ep172_elmn02	4_EP17_ELYUMINA,{
 		cutin "162elena_01",0;
 		mes "[Elena Bolkova]";
 		mes "Huh, how about me if there's no one else to go with?";
-		mes "or Erst.";
-		mes "Didn't you join Erst in the last operation?";
+		mes "or Est.";
+		mes "Didn't you join Est in the last operation?";
 		next;
-		select( "Where is Erst?" );
+		select( "Where is Est?" );
 		mes "[Elena Bolkova]";
 		mes "She is probably right in the front lounge.";
 		mes "Didn't you see her when you came?";
 		mes "I'll also take the opportunity to turn them over and join you later.";
 		next;
 		mes "[Elena Bolkova]";
-		mes "Erst, is good with brainstorm things. Hahahaha.";
-		mes "Go ahead and meet with Erst.";
+		mes "Est, is good with brainstorm things. Hahahaha.";
+		mes "Go ahead and meet with Est.";
 		delitem 7110,10;
 		delitem 7326,10;
 		ep17_2_main = 30;
@@ -3940,7 +3940,7 @@ ba_in01,51,157,3	script	Est#ep172_est01	4_F_ESTLOVELOY,{
 			mes "Shall we go?";
 			next;
 			.@md_name$ = "Twilight Garden";
-			if (select( "Create '" + .@md_name$ + "'.", "Enter '" + .@md_name$ + "'.'" ) == 1) {
+			if (select( "Create '" + .@md_name$ + "'.", "Enter '" + .@md_name$ + "'." ) == 1) {
 				if (!is_party_leader()) {
 					mes "^4D4DFFThis place is a memorial dungeon.";
 					mes "You have to be a party leader to create a memorial dungeon.^000000";
@@ -4054,7 +4054,7 @@ ba_in01,26,266,3	script	Smart Elly#ep172_ely01	4_EP17_TABLET,{
 		cloakoffnpcself( "Rookie#ep172_rk03" );
 		next;
 		cutin "ep162_est01",1;
-		mes "[Erst]";
+		mes "[Est]";
 		mes "Um, yeah. What's the big deal?";
 		mes "You've been having a hard time since last night.";
 		next;
@@ -4076,7 +4076,7 @@ ba_in01,26,266,3	script	Smart Elly#ep172_ely01	4_EP17_TABLET,{
 		mes "It's an intermittent signal.";
 		next;
 		cutin "ep162_est01",0;
-		mes "[Erst]";
+		mes "[Est]";
 		mes "What, do they keep in touch with the outside world regularly?";
 		mes "Where? the enterprise?";
 		next;
@@ -4094,21 +4094,21 @@ ba_in01,26,266,3	script	Smart Elly#ep172_ely01	4_EP17_TABLET,{
 		mes "Continue receiving the signals as if the 'intruders' leader is still here.";
 		next;
 		cutin "ep162_est01",1;
-		mes "[Erst]";
+		mes "[Est]";
 		mes "That's a smart move, Rookie.";
 		mes "With that, we'll be able to trace back the other collaborators out there.";
 		next;
 		cutin "ep172_beta",2;
 		mes "[Elly]";
 		mes "I will do as you say.";
-		mes "We will maintain information patters of the 'intruders' and collect information received from their accomplices from outside the mansion.";
+		mes "We will maintain information patterns of the 'intruders' and collect information received from their accomplices from outside the mansion.";
 		next;
 		cutin "16loo_03",0;
 		mes "[Rookie]";
 		mes "If we're lucky, we might be able to locate the airship route that the 'Illusions' used to ran away.";
 		next;
 		cutin "ep162_est01",1;
-		mes "[Erst]";
+		mes "[Est]";
 		mes "So we really didn't catch the 'Illusions' here after all.";
 		mes "Except for that kid.";
 		next;
@@ -4129,7 +4129,7 @@ ba_in01,26,266,3	script	Smart Elly#ep172_ely01	4_EP17_TABLET,{
 		getexp 1547004,0;	// getbaseexp_ratio?
 		next;
 		cutin "ep162_est01",1;
-		mes "[Erst]";
+		mes "[Est]";
 		mes "I'll stay in the guest house, if you need anything, come over there.";
 		next;
 		cutin "16loo_03",0;
@@ -4374,7 +4374,7 @@ ba_maison,38,219,5	script(CLOAKED)	Crux#ep172_clx02	4_EP16_CRUX,{
 		mes "I've been hearing news occasionally through the court wizard...";
 		next;
 		mes "[Crux]";
-		mes "If you're schedule is open, won't you come with me to the Prontera Palace?";
+		mes "If your schedule is open, won't you come with me to the Prontera Palace?";
 		next;
 		select( "What happened?" );
 		mes "[Crux]";
@@ -4563,7 +4563,7 @@ prt_cas,325,263,3	script	Nyhill M. Heine#ep172	4_EP17_NIHIL_K,{
 		mes "Also...";
 		next;
 		mes "[Nyhill]";
-		mes "Feel free rest whenever you want.";
+		mes "Feel free to rest whenever you want.";
 		mes "After all, you're not alone.";
 		ep17_2_main = 36;
 		setquest 18020;
@@ -4624,7 +4624,7 @@ ba_in01,384,38,3	script	Shrine#172ba01	4_EP17_BUCKETS,5,5,{
 		next;
 		cutin "",255;
 		mes "[Magenta]";
-		mes "Let's not keep to what the danger is to ourselves , please let us know.";
+		mes "Let's not keep to what the danger is to ourselves, please let us know.";
 		npctalk "Time goes by while we're standing in here.", "Canine#172ba01", bc_self;
 		next;
 		cutin "ep172_beta",2;
@@ -4783,7 +4783,7 @@ ba_in01,384,38,3	script	Shrine#172ba01	4_EP17_BUCKETS,5,5,{
 		next;
 		cutin "16loo_01",2;
 		mes "[Rookie]";
-		mes "What are you talking about? I'm good at finding lost items. I may not be good enough for field missions, but I can atleast protect myself. You don't trust me that much?";
+		mes "What are you talking about? I'm good at finding lost items. I may not be good enough for field missions, but I can at least protect myself. You don't trust me that much?";
 		next;
 		cutin "",255;
 		mes "[Magenta]";
@@ -4897,7 +4897,7 @@ ba_bath,165,43,3	script	Shrine#172ba02	4_EP17_BUCKETS,5,5,{
 		next;
 		cutin "16loo_03",2;
 		mes "[Rookie]";
-		mes "We should focus on searching for the dangerous goods rather than the missing persons. The identity of the dangerous being has not yet been revealed, and various testimonies and circumstances presumed it's a humans, monster, automatic doll, and supernatural beings.";
+		mes "We should focus on searching for the dangerous goods rather than the missing persons. The identity of the dangerous being has not yet been revealed, and various testimonies and circumstances presumed it's humans, monsters, automatic doll, and supernatural beings.";
 		next;
 		cutin "16loo_01",2;
 		mes "[Rookie]";
@@ -5132,7 +5132,7 @@ ba_bath,286,68,5	script	Boiler#172ba02	4_EP17_BASIC_B,{
 		next;
 		cutin "ep172_beta",2;
 		mes "[Sweep]";
-		mes "I don't think so. Didn't you think ever think we'd notice it first, if it was?";
+		mes "I don't think so. Didn't you ever think we'd notice it first, if it was?";
 		next;
 		cutin "ep172_beta",1;
 		mes "[Boiler]";
@@ -5158,7 +5158,7 @@ ba_bath,286,68,5	script	Boiler#172ba02	4_EP17_BASIC_B,{
 		select( "Then, the identity of the ghost..." );
 		cutin "ep172_beta",1;
 		mes "[Boiler]";
-		mes "Um... I don't it's what you're thinking. Ah~ I thought it was a human ghost. But no, I think it was the automatic doll that used to manage this place before I even came.";
+		mes "Um... I don't think it's what you're thinking. Ah~ I thought it was a human ghost. But no, I think it was the automatic doll that used to manage this place before I even came.";
 		mes "It was a small bath boiler at the time, and it was often overloaded with water from so many baths. It couldn't withstand the high pressure.";
 		next;
 		mes "[Boiler]";
@@ -5253,7 +5253,7 @@ ba_bath,286,68,5	script	Boiler#172ba02	4_EP17_BASIC_B,{
 		select( "Steal the boiler?" );
 		cutin "ep172_beta",2;
 		mes "[Boiler]";
-		mes "Oh, am I wrong? The intruder was very interested in the boiler and the supply system. They stealed the other boiler without my knowledge.";
+		mes "Oh, am I wrong? The intruder was very interested in the boiler and the supply system. They stole the other boiler without my knowledge.";
 		mes "But. " + strcharinfo(0) + " doesn't seem to be interested in it. I was just wondering if you wanted to take the boiler. If i'm wrong then nevermind.";
 		next;
 		mes "[Boiler]";
@@ -5264,7 +5264,7 @@ ba_bath,286,68,5	script	Boiler#172ba02	4_EP17_BASIC_B,{
 		select( "What else did they do?" );
 		cutin "ep172_beta",2;
 		mes "[Boiler]";
-		mes "Hmmm... I liking soaking myself, but I'm more obsessed with the boiler. They seemed to be interested in the purification facility.";
+		mes "Hmmm... I like soaking myself, but I'm more obsessed with the boiler. They seemed to be interested in the purification facility.";
 		next;
 		mes "[Boiler]";
 		mes "I was excited to explain about boilers. But I didn't know that they would steal it. I~ really didn't know. Is humans famous for acting on a whim?";
@@ -5280,7 +5280,7 @@ ba_bath,286,68,5	script	Boiler#172ba02	4_EP17_BASIC_B,{
 		next;
 		mes "[Boiler]";
 		mes "And then. If you soak these dry leaves in hot water, the contents of the leaves comes out. But it's just that.";
-		mes "But somehow it's good for your health, that's why we fill every bath with herbal leaves. Do humans breath on their skins? Or do you drink water from your skins?";
+		mes "But somehow it's good for your health, that's why we fill every bath with herbal leaves. Do humans breathe on their skins? Or do you drink water from your skins?";
 		next;
 		mes "[Boiler]";
 		mes "Humans are happy to immerse themselves in the bath. Why is that?";
@@ -5292,7 +5292,7 @@ ba_bath,286,68,5	script	Boiler#172ba02	4_EP17_BASIC_B,{
 		mes "I was so curious that I tried it myself, but I didn't know what it was good for. Maybe because I'm an automatic doll?";
 		next;
 		mes "[Boiler]";
-		mes "If I had five senses like humans, I could have understand humans better. Why didn't the master gave us that?";
+		mes "If I had five senses like humans, I could have understood humans better. Why didn't the master give us that?";
 		next;
 		cloakoffnpcself( "Valve#172ba01" );
 		cutin "ep172_omega",4;
@@ -5352,7 +5352,7 @@ ba_bath,286,68,5	script	Boiler#172ba02	4_EP17_BASIC_B,{
 		mes "Because I can't leave my hands off the boiler? The intruders broke the boiler and the valves, and there was no time to fix them.";
 		next;
 		mes "[Boiler]";
-		mes "I'm alone and the boiler room has to be ran by two, but I'm the only one left. There's no time to fix it. I can send it somewhere else, I'm worried that they'll reformat the data.";
+		mes "I'm alone and the boiler room has to be run by two, but I'm the only one left. There's no time to fix it. I can send it somewhere else, I'm worried that they'll reformat the data.";
 		mes "It's not so serious, I can fix it slowly. Valve is not that bad, it only touches the boiler sometimes. I don't know much about humans, but I know a lot about herbs and boilers.";
 		next;
 		mes "[Boiler]";
@@ -5379,7 +5379,7 @@ ba_bath,286,68,5	script	Boiler#172ba02	4_EP17_BASIC_B,{
 		}
 		cutin "ep172_beta",2;
 		mes "[Boiler]";
-		mes "Thank you. Then, can you handle 20 ^0000CDbroken automatic dolls^000000? I also need 5 ^0000CDbroken automatic doll parts^000000.";
+		mes "Thank you. Then, can you handle 20 ^0000CDbroken automatic dolls^000000? I also need 5 ^0000CDParts of Broken Automatic Doll^000000.";
 		next;
 		cutin "",255;
 		select( "Sure." );
@@ -5417,13 +5417,13 @@ ba_bath,286,68,5	script	Boiler#172ba02	4_EP17_BASIC_B,{
 	}
 	switch( .@hunting ) {
 	case -1:
-		if (select( "Let me handle it.", "I'l like to take a break today." ) == 2) {
+		if (select( "Let me handle it.", "I'd like to take a break today." ) == 2) {
 			mes "[Boiler]";
 			mes "That's weird. I thought you came to see me because you want to get work, right? Well, I understand.";
 			close3;
 		}
 		mes "[Boiler]";
-		mes "How can there be such a sincere human? Then, today too please handle 20 ^0000CDbroken automatic dolls^000000 and bring 5 ^0000CDbroken automatic doll parts^000000.";
+		mes "How can there be such a sincere human? Then, today too please handle 20 ^0000CDbroken automatic dolls^000000 and bring 5 ^0000CDParts of Broken Automatic Doll^000000.";
 		setquest 17376;
 		if (isbegin_quest(17377) == 1)
 			erasequest 17377;
@@ -5435,7 +5435,7 @@ ba_bath,286,68,5	script	Boiler#172ba02	4_EP17_BASIC_B,{
 		next;
 		mes "[Boiler]";
 		if (countitem(1000231) < 5) {
-			mes "Where is it? We need 5 Broken Automatic Doll Parts. I think there is a hole in your bag. You should check it.";
+			mes "Where is it? We need 5 Parts of Broken Automatic Doll. I think there is a hole in your bag. You should check it.";
 			close3;
 		}
 		mes "Did you handle the 20 Broken Automatic Dolls? Are you injured somewhere?";
@@ -5443,14 +5443,14 @@ ba_bath,286,68,5	script	Boiler#172ba02	4_EP17_BASIC_B,{
 	case 2:
 		if (countitem(1000231) < 5) {
 			mes "[Boiler]";
-			mes "Where is it? We need 5 Broken Automatic Doll Parts. I think there is a hole in your bag. You should check it.";
+			mes "Where is it? We need 5 Parts of Broken Automatic Doll. I think there is a hole in your bag. You should check it.";
 			close3;
 		}
 		mes "[Boiler]";
 		mes "Are you done with your work?";
 		next;
 		mes "[Boiler]";
-		mes "You've brought a lot. Well, I'll trade it for this barmeal ticket. Thank you.";
+		mes "You've brought a lot. Well, I'll trade it for this Barmil Ticket. Thank you.";
 		erasequest 17376;
 		setquest 17377;
 		delitem 1000231,5;
@@ -5493,7 +5493,7 @@ ba_bath,270,94,5	script(CLOAKED)	Rookie#172ba03	4_M_ROOKIE,{
 		mes "What? Yes. There's... nothing here. I'd rather go to the ^0000CDlake^000000.";
 		next;
 		mes "[Rookie]";
-		mes "There maybe something <NAVI>[there]<INFO>ba_bath,165,43,0,101,0</INFO></NAVI>. Let's take a look.";
+		mes "There may be something <NAVI>[there]<INFO>ba_bath,165,43,0,101,0</INFO></NAVI>. Let's take a look.";
 		ep17_2_bath = 4;
 		erasequest 17365;
 		setquest 17366;
@@ -5550,7 +5550,7 @@ ba_bath,203,58,3	script(CLOAKED)	Rookie#172ba04	4_M_ROOKIE,{
 		next;
 		cutin "16loo_01",2;
 		mes "[Rookie]";
-		mes "Hold on, calm down. Did you all of you see me out there?";
+		mes "Hold on, calm down. Did all of you see me out there?";
 		next;
 		cutin "",255;
 		mes "[Denny]";
@@ -5602,7 +5602,7 @@ ba_bath,203,58,3	script(CLOAKED)	Rookie#172ba04	4_M_ROOKIE,{
 		cutin "",255;
 		mes "[Magenta]";
 		mes "Well, then we should keep it out of the water.";
-		npctalk "Maybe it's a Racoon.", "Cyan#172ba03", bc_self;
+		npctalk "Maybe it's a Raccoon.", "Cyan#172ba03", bc_self;
 		npctalk "Yeah, let's drive it away!", "Denny#172ba03", bc_self;
 		next;
 		cutin "16loo_01",2;
@@ -5615,12 +5615,12 @@ ba_bath,203,58,3	script(CLOAKED)	Rookie#172ba04	4_M_ROOKIE,{
 		npctalk "I've seen it all before.", "Magenta#172ba03", bc_self;
 		next;
 		mes "[Rookie]";
-		mes "Next, use a smoke bomb and blank bombs while moving from one side to another. Be careful not get the ammunition wet, there's a lot of water and steam in here. And lastly do not damage the facility here.";
+		mes "Next, use a smoke bomb and blank bombs while moving from one side to another. Be careful not to get the ammunition wet, there's a lot of water and steam in here. And lastly do not damage the facility here.";
 		npctalk "Okay.", "Cyan#172ba03", bc_self;
 		next;
 		cutin "16loo_03",2;
 		mes "[Rookie]";
-		mes "Hmm... There's a lot of water in here, so it'd be nice if we can use it. If we catch it's feet with ice... Can we use the freezing trap?";
+		mes "Hmm... There's a lot of water in here, so it'd be nice if we can use it. If we catch its feet with ice... Can we use the freezing trap?";
 		next;
 		cutin "",255;
 		mes "[Denny]";
@@ -5711,7 +5711,7 @@ ba_bath,306,121,0	script(CLOAKED)	Marked Position#172ba02	4_ENERGY_BLUE,{
 	if (ep17_2_bath == 7) {
 		specialeffect EF_ICEMINE_1;
 		specialeffect EF_ICECRASH;
-		unittalk getcharid(3), "" + strcharinfo(0) + " : I set the trap where Lucky asked me too. Let's move to the next location.", bc_self;
+		unittalk getcharid(3), "" + strcharinfo(0) + " : I set the trap where Lucky asked me to. Let's move to the next location.", bc_self;
 		cloakonnpcself();
 		ep17_2_bath = 8;
 		erasequest 17369;
@@ -5887,7 +5887,7 @@ ba_bath,286,298,3	script(CLOAKED)	Unknown Creature#172ba01	4_EP17_MERMAID,{
 		cutin "",255;
 		mes "[Magenta]";
 		mes "Is that necessary? It'll heal up in no time, I just need to spray water here and a few slap on the cheek.";
-		npctalk "You, I told you to stop readying spy novels, right?", "Cyan#172ba04", bc_self;
+		npctalk "You, I told you to stop reading spy novels, right?", "Cyan#172ba04", bc_self;
 		next;
 		cloakonnpcself( "Rookie#172ba05" );
 		sleep2 1000;
@@ -5939,7 +5939,7 @@ ba_bath,286,298,3	script(CLOAKED)	Unknown Creature#172ba01	4_EP17_MERMAID,{
 		mes "[Denny]";
 		mes "Now, Gonie... there's two of them.";
 		npctalk "Hey, Lucky. Gonie doesn't even know the code. What should we do?", "Denny#172ba05", bc_self;
-		npctalk "Doesn't the left one looks like Gonie? He looks like he's having a hard time?", "Magenta#172ba06", bc_self;
+		npctalk "Doesn't the left one look like Gonie? He looks like he's having a hard time?", "Magenta#172ba06", bc_self;
 		npctalk "Gonie is obviously the one on the right. Look at those eyes.", "Canine#172ba04", bc_self;
 		next;
 		cutin "16loo_02",2;
@@ -5969,7 +5969,7 @@ ba_bath,286,298,3	script(CLOAKED)	Unknown Creature#172ba01	4_EP17_MERMAID,{
 		next;
 		cutin "16loo_02",2;
 		mes "[Rookie]";
-		mes "Adventurer, do you which one is the real one?";
+		mes "Adventurer, do you know which one is the real one?";
 		next;
 		cutin "",255;
 		if (select( "The silent one.", "The one who claims to be the real one." ) == 2) {
@@ -5978,7 +5978,7 @@ ba_bath,286,298,3	script(CLOAKED)	Unknown Creature#172ba01	4_EP17_MERMAID,{
 		}
 		else {
 			mes "[Cyan]";
-			mes "You have a good eyes, adventurer.";
+			mes "You have good eyes, adventurer.";
 		}
 		next;
 		mes "[Cyan]";
@@ -6001,7 +6001,7 @@ ba_bath,286,298,3	script(CLOAKED)	Unknown Creature#172ba01	4_EP17_MERMAID,{
 		cutin "16go_03",0;
 		mes "[??????]";
 		mes "Sigh... I guess I've delayed it too much. I'm going to get out of this form right away.";
-		mes "I, cured his injures... Well, since we haven't done anything to each other, why don't we end it up like this?";
+		mes "I, cured his injuries... Well, since we haven't done anything to each other, why don't we end it up like this?";
 		next;
 		cutin "16loo_02",2;
 		mes "[Rookie]";
@@ -6037,11 +6037,11 @@ ba_bath,286,298,3	script(CLOAKED)	Unknown Creature#172ba01	4_EP17_MERMAID,{
 		mes "[??????]";
 		mes "Before that, don't touch me. I won't attack you. But let me go as it is. Then I won't hurt you.";
 		mes "I gave him back. Wasn't that what you're aiming for? If you let me go, you'll be blessed in the future.";
-		npctalk "Who's hurting who? I don't you don't know the situation you're in.", "Denny#172ba05", bc_self;
+		npctalk "Who's hurting who? I don't think you know the situation you're in.", "Denny#172ba05", bc_self;
 		next;
 		cutin "16loo_01",2;
 		mes "[Rookie]";
-		mes "I was looking for Gonie, but that's not what's not all I was looking for. I've been looking for the one who put Gonie in danger. It might hurt other people too.";
+		mes "I was looking for Gonie, but that's not all I was looking for. I've been looking for the one who put Gonie in danger. It might hurt other people too.";
 		mes "We can't return with risks like this. We have to do some research...";
 		npctalk "But how can do it nicely!", "Denny#172ba05", bc_self;
 		next;
@@ -6110,7 +6110,7 @@ ba_bath,286,298,3	script(CLOAKED)	Unknown Creature#172ba01	4_EP17_MERMAID,{
 		mes "Why are you here when you're a princess?";
 		next;
 		mes "[Princess]";
-		mes "It's... it's... no what I meant... it's not that I don't want to show up in front of my people.";
+		mes "It's... it's... not what I meant... it's not that I don't want to show up in front of my people.";
 		mes "Don't look at me like that. I've heard my name among humans, but where I was born and raised is completely different.";
 		npctalk "Oh, she's not a princess. Her name is Princess", "Cyan#172ba04", bc_self;
 		npctalk "You're right. Shrine should be able to find it.", "Denny#172ba05", bc_self;
@@ -6131,7 +6131,7 @@ ba_bath,286,298,3	script(CLOAKED)	Unknown Creature#172ba01	4_EP17_MERMAID,{
 		mes "I've been wandering away from home. That's how Varmundt was able to let me use the mansion's bathhouse without anyone contacting him about me.";
 		next;
 		mes "[Princess]";
-		mes "I don't remember the exact time since its some quite time ago already... and Varmundt haven't showed up for a long time.";
+		mes "I don't remember the exact time since it's some quite time ago already... and Varmundt haven't showed up for a long time.";
 		next;
 		cutin "ep172_beta",1;
 		mes "[Shrine]";
@@ -6154,7 +6154,7 @@ ba_bath,286,298,3	script(CLOAKED)	Unknown Creature#172ba01	4_EP17_MERMAID,{
 		next;
 		cutin "ep172_beta",1;
 		mes "[Shrine]";
-		mes "Security would have been triggeered the moment an outsider entered the mansion in an unusual way for certain. Okay. Excuse me. I'll make sure you don't have any inconvenience in registering and using the bathhouse as an official guest.";
+		mes "Security would have been triggered the moment an outsider entered the mansion in an unusual way for certain. Okay. Excuse me. I'll make sure you don't have any inconvenience in registering and using the bathhouse as an official guest.";
 		next;
 		cutin "",255;
 		mes "[Princess]";
@@ -6162,7 +6162,7 @@ ba_bath,286,298,3	script(CLOAKED)	Unknown Creature#172ba01	4_EP17_MERMAID,{
 		next;
 		cutin "ep172_beta",1;
 		mes "[Shrine]";
-		mes "If you use it without registering, it may cause unnecessary misunderstanding to other guests, so you should atleast register. The master is also not here for consultation.";
+		mes "If you use it without registering, it may cause unnecessary misunderstanding to other guests, so you should at least register. The master is also not here for consultation.";
 		next;
 		cutin "",255;
 		mes "[Princess]";
@@ -6275,14 +6275,14 @@ ba_bath,286,298,3	script(CLOAKED)	Unknown Creature#172ba01	4_EP17_MERMAID,{
 		next;
 		cutin "ep172_beta",1;
 		mes "[Shrine]";
-		mes "Althought he master has granted you access to the bathhouse and have been generous as you have said, you should show some sincerity to it.";
+		mes "Although the master has granted you access to the bathhouse and have been generous as you have said, you should show some sincerity to it.";
 		mes "Please don't ignore the kindness of master Varmundt and show courtesy.";
 		npctalk "It is illegal extortion to acquire real estate of an object whose intention cannot be expressed.", "Sweep#172ba03", bc_self;
 		next;
 		cutin "",255;
 		mes "[Princess]";
 		mes "I disagree. If you have lived in a particular place for a long time, that property should belong to you. That's how everyone lives.";
-		mes "Or how about this one? Why don't you recognize me as the official successor to the legacy of Varmundt. Can't you claim legitimate ownership during the owners absence?";
+		mes "Or how about this one? Why don't you recognize me as the official successor to the legacy of Varmundt. Can't you claim legitimate ownership during the owner's absence?";
 		npctalk "Wait, is my common sense weird? Is that normal?", "Denny#172ba05", bc_self;
 		npctalk "That sounds plausible, but it's weird if you listen to it carefully. Did you force Varmundt to adopt you?", "Magenta#172ba06", bc_self;
 		npctalk "I think... so?", "Molar#172ba04", bc_self;
@@ -6291,7 +6291,7 @@ ba_bath,286,298,3	script(CLOAKED)	Unknown Creature#172ba01	4_EP17_MERMAID,{
 		mes "[Shrine]";
 		mes "The rightful owner of this mansion is Varmundt, and even a long-term resident cannot claim ownership.";
 		mes "When the master Varmundt comes back later, we'll discuss it ourselves. It's not something we can tell you about as guest.";
-		npctalk "Real state is scary.", "Danae#172ba04", bc_self;
+		npctalk "Real estate is scary.", "Danae#172ba04", bc_self;
 		npctalk "People like us should just follow the law.", "Denny#172ba05", bc_self;
 		npctalk "Why do you keep taking the master's property.", "Boiler#172ba04", bc_self;
 		npctalk "There's no logic to your argument and there's no argument to be made out of it.", "Sweep#172ba03", bc_self;
@@ -6315,7 +6315,7 @@ ba_bath,286,298,3	script(CLOAKED)	Unknown Creature#172ba01	4_EP17_MERMAID,{
 		cutin "",255;
 		select( "How are you going to gather forces?" );
 		mes "[Princess]";
-		mes "Shouldn't you ask the guy who came here? The one right on front of me.";
+		mes "Shouldn't you ask the guy who came here? The one right in front of me.";
 		next;
 		cutin "16loo_01",2;
 		mes "[Rookie]";
@@ -6351,7 +6351,7 @@ ba_bath,286,298,3	script(CLOAKED)	Unknown Creature#172ba01	4_EP17_MERMAID,{
 		select( "Sure, it's not so hard." );
 		mes "[Princess]";
 		mes "Thank you very much. I look forward to meeting you for training.";
-		mes "I apologize for causing you trouble. Forgive me. But do you know friendships become stonger after a quarrel? We are not the same guests of Varmundt.";
+		mes "I apologize for causing you trouble. Forgive me. But do you know friendships become stronger after a quarrel? We are not the same guests of Varmundt.";
 		next;
 		cutin "ep172_beta",1;
 		mes "[Shrine]";
@@ -6360,7 +6360,7 @@ ba_bath,286,298,3	script(CLOAKED)	Unknown Creature#172ba01	4_EP17_MERMAID,{
 		next;
 		cutin "ep172_beta",0;
 		mes "[Boiler]";
-		mes "Adventurer, whenever you're free please come to the Boiler Room. I'll you for one thing.";
+		mes "Adventurer, whenever you're free please come to the Boiler Room. I'll ask you for one thing.";
 		mes "Well, we're going to go now.";
 		next;
 		mes "[Shrine]";
@@ -6523,7 +6523,7 @@ ba_bath,288,68,3	script	Sweep#172ba02	4_EP17_CLEANER,{
 		}
 		cutin "ep172_beta",2;
 		mes "[Sweep]";
-		mes "Then can I ask you to exterminate ^0000CD15 Boiling Piranha and 15 Boiling Marc^000000. They are one of the main cause of the miss in the bathhouse.";
+		mes "Then can I ask you to exterminate ^0000CD15 Boiled Water Piranha and 15 Boiled Water Marc^000000. They are one of the main cause of the miss in the bathhouse.";
 		next;
 		mes "[Sweep]";
 		mes "Other parts of the mansion are also lacking in hands, so we have to do it ourselves. I clean up whenever I can, but there are too many. It must not be delayed too much because it's about hygiene and safety. Then, please.";
@@ -6559,7 +6559,7 @@ ba_bath,288,68,3	script	Sweep#172ba02	4_EP17_CLEANER,{
 	switch( .@hunting ) {
 	case -1:
 		mes "[Sweep]";
-		mes "Thank you for your help. Then can I ask you to exterminate ^0000CD15 Boiling Piranha and 15 Boiling Marc^000000?";
+		mes "Thank you for your help. Then can I ask you to exterminate ^0000CD15 Boiled Water Piranha and 15 Boiled Water Marc^000000?";
 		next;
 		if (select( "All right.", "I'd like to take a break today.." ) == 2) {
 			mes "[Sweep]";
@@ -6578,7 +6578,7 @@ ba_bath,288,68,3	script	Sweep#172ba02	4_EP17_CLEANER,{
 		mes "Have you dealt with it?";
 		next;
 		mes "[Boiler]";
-		mes "Did you forgot about it? then please exterminate ^0000CD15 Boiling Piranha and 15 Boiling Marc^000000.";
+		mes "Did you forget about it? then please exterminate ^0000CD15 Boiled Water Piranha and 15 Boiled Water Marc^000000.";
 		close3;
 	case 2:
 		mes "[Sweep]";
@@ -6652,7 +6652,7 @@ ba_2whs01,150,51,5	script	Chirp#172wh01	4_EP17_BASKET,{
 		mes "This place is dangerous.";
 		mes "Please come back again when you are able to protect yourself better.";
 		next;
-		mes "- You must be atleast level 160 to perform this quest. -";
+		mes "- You must be at least level 160 to perform this quest. -";
 		close3;
 	}
 	if (ep17_2_main < 9) {
@@ -6700,7 +6700,7 @@ ba_2whs01,150,51,5	script	Chirp#172wh01	4_EP17_BASKET,{
 		mes "I came here to get the mansion's blueprint and the ingredients for the restaurant. Did you come here in person because you don't trust me? If that's the case, please don't worry.";
 		next;
 		mes "[Chirp]";
-		mes "I've been in charge of the warehouse for a very long time, I can quickly old or very small items that have been stored.";
+		mes "I've been in charge of the warehouse for a very long time, I can quickly find old or very small items that have been stored.";
 		mes "Needless to say, I also remember where the blueprint is.";
 		next;
 		mes "[Chirp]";
@@ -6714,7 +6714,7 @@ ba_2whs01,150,51,5	script	Chirp#172wh01	4_EP17_BASKET,{
 			mes "I didn't think there would be any humans visiting the warehouse. Usually the humans that come all the way here were usually thieves.";
 			next;
 			mes "[Chirp]";
-			mes "That doesn't mean that you are a thief. Becayse you wouldn't have qualified as a guest. The Varmundt Mansion does not invite everyone as a guest.";
+			mes "That doesn't mean that you are a thief. Because you wouldn't have qualified as a guest. The Varmundt Mansion does not invite everyone as a guest.";
 			next;
 			mes "[Chirp]";
 			mes "Even if you have that intention, it won't be easy to find what you want here anyway.";
@@ -6727,7 +6727,7 @@ ba_2whs01,150,51,5	script	Chirp#172wh01	4_EP17_BASKET,{
 		mes "It's this big now because there is not enough space to keep all items from all over the continent, that's why we constantly expanded and renovated it.";
 		next;
 		mes "[Chirp]";
-		mes "Although it looks complex from what the eyes see, It's really not that complicated because everything is organized according to it classification.";
+		mes "Although it looks complex from what the eyes see, It's really not that complicated because everything is organized according to its classification.";
 		next;
 		mes "[Chirp]";
 		mes "This is only possible because it is a very large space unlike what you see outside. So if you're waiting for it, please go back and wait for me... I'll bring it to you soon.";
@@ -6869,14 +6869,14 @@ ba_2whs01,150,51,5	script	Chirp#172wh01	4_EP17_BASKET,{
 		select( "No." );
 		cutin "ep172_beta",2;
 		mes "[Chirp]";
-		mes "Is that so? That's why we've misunderstood. They're all connected, so they share everything. Both blame and responsiblity.";
+		mes "Is that so? That's why we've misunderstood. They're all connected, so they share everything. Both blame and responsibility.";
 		next;
 		cutin "",255;
 		select( "Varmundt is also human." );
 		cutin "ep172_beta",2;
 		mes "[Chirp]";
 		mes "He's different. He's a wise man.";
-		mes "If he's here now, he would have solve all the problems. Or maybe the problem itself didn't occur.";
+		mes "If he's here now, he would have solved all the problems. Or maybe the problem itself didn't occur.";
 		next;
 		mes "[Chirp]";
 		mes "Thank you for your help, but there was a notice telling to cooperate with the guests as much as possible without causing you harm. I'll think of another way. Anything will do.";
@@ -6885,7 +6885,7 @@ ba_2whs01,150,51,5	script	Chirp#172wh01	4_EP17_BASKET,{
 		select( "I'm a combatant." );
 		cutin "ep172_beta",2;
 		mes "[Chirp]";
-		mes "... Is that so? If you're a combatant, you're job is to deal with these kind of things, isn't it? Wouldn't that hurt you?";
+		mes "... Is that so? If you're a combatant, your job is to deal with these kind of things, isn't it? Wouldn't that hurt you?";
 		next;
 		cutin "",255;
 		select( "Not at all." );
@@ -6982,11 +6982,11 @@ ba_2whs01,150,51,5	script	Chirp#172wh01	4_EP17_BASKET,{
 			cutin "ep172_beta",2;
 			mes "[Chirp]";
 			mes "Oh, you would? That's unexpected.";
-			mes "I can't believe you don't do this much security job. I'll keep that in mind. Taking care of guest's entertaiment is one of our job.";
+			mes "I can't believe you don't do this much security job. I'll keep that in mind. Taking care of guest's entertainment is one of our job.";
 			emotion ET_SWEAT, getcharid(3);
 			next;
 			mes "[Chirp]";
-			mes "There'a stairway that goes underground in the ^0000CDuppermost part of the warehouse^000000. Go down stairs and check the situation below. Don't touch anything there.";
+			mes "There's a stairway that goes underground in the ^0000CDuppermost part of the warehouse^000000. Go down stairs and check the situation below. Don't touch anything there.";
 			next;
 			mes "[Chirp]";
 			mes "Go ahead and come back when you're done.";
@@ -7000,7 +7000,7 @@ ba_2whs01,150,51,5	script	Chirp#172wh01	4_EP17_BASKET,{
 	if (ep17_2_chirp == 2) {
 		cutin "ep172_beta",2;
 		mes "[Chirp]";
-		mes "There'a stairway that goes underground in the ^0000CDuppermost part of the warehouse^000000. Go down stairs and check the situation below. Don't touch anything there.";
+		mes "There's a stairway that goes underground in the ^0000CDuppermost part of the warehouse^000000. Go down stairs and check the situation below. Don't touch anything there.";
 		close3;
 	}
 	if (ep17_2_chirp == 3) {
@@ -7012,7 +7012,7 @@ ba_2whs01,150,51,5	script	Chirp#172wh01	4_EP17_BASKET,{
 		select( "It's locked." );
 		cutin "ep172_beta",2;
 		mes "[Chirp]";
-		mes "Was it locked? But how did the automatic doll go in? That's even a bigger problem. This proves that there is a hole in the security of the mansion, the intruders also entered through as passage other than the only entrance.";
+		mes "Was it locked? But how did the automatic doll go in? That's even a bigger problem. This proves that there is a hole in the security of the mansion, the intruders also entered through a passage other than the only entrance.";
 		next;
 		mes "[Chirp]";
 		mes "It would be a good idea to check it... You said it was locked. I can't force myself to get in, I need to find the emergency key.";
@@ -7051,7 +7051,7 @@ ba_2whs01,150,51,5	script	Chirp#172wh01	4_EP17_BASKET,{
 		mes "Lastly, he said that all air must be hollow. He also said that it uses a lot of energy. I can't even guess where <NAVI>[such a place]<INFO>ba_2whs01,110,217,0,101,0</INFO></NAVI> is.";
 		next;
 		mes "[Chirp]";
-		mes "I don't know what all the hints mean, but you adventurer are a human like our master. You might be interpret them.";
+		mes "I don't know what all the hints mean, but you adventurer are a human like our master. You might be able to interpret them.";
 		next;
 		mes "[Chirp]";
 		mes "I don't expect you to interpret even a single line of the great master's will, but... If you don't know, you can just go search everywhere. Then go ahead and come back.";
@@ -7079,7 +7079,7 @@ ba_2whs01,150,51,5	script	Chirp#172wh01	4_EP17_BASKET,{
 		mes "Lastly, he said that all air must be hollow. He also said that it uses a lot of energy. I can't even guess where <NAVI>[such a place]<INFO>ba_2whs01,110,217,0,101,0</INFO></NAVI> is.";
 		next;
 		mes "[Chirp]";
-		mes "I don't know what all the hints mean, but you adventurer are a human like our master. You might be interpret them.";
+		mes "I don't know what all the hints mean, but you adventurer are a human like our master. You might be able to interpret them.";
 		next;
 		mes "[Chirp]";
 		mes "I don't expect you to interpret even a single line of the great master's will, but... If you don't know, you can just go search everywhere. Then go ahead and come back.";
@@ -7100,7 +7100,7 @@ ba_2whs01,150,51,5	script	Chirp#172wh01	4_EP17_BASKET,{
 		emotion ET_SWEAT, getcharid(3);
 		next;
 		mes "[Chirp]";
-		mes "It was very unpleasant for me. But fortunately, you're alive. Why did you took so long? Have you encountered a problem down there that your abilities can't handle?";
+		mes "It was very unpleasant for me. But fortunately, you're alive. Why did you take so long? Have you encountered a problem down there that your abilities can't handle?";
 		next;
 		mes "[Chirp]";
 		mes "I've heard that sometimes humans are reckless in challenging things beyond their abilities.";
@@ -7136,10 +7136,10 @@ ba_2whs01,150,51,5	script	Chirp#172wh01	4_EP17_BASKET,{
 		mes "Even the highest class of the combat automatic dolls are not made in the basement's dangerous zone. It may be a next generation of weapon. You're lucky if you were able to distinguish it as an ally.";
 		next;
 		mes "[Chirp]";
-		mes "If that ise the case, the catastrophe that the automatic doll will bring is no longer a concern.";
+		mes "If that is the case, the catastrophe that the automatic doll will bring is no longer a concern.";
 		next;
 		mes "[Chirp]";
-		mes "Now, how would you like to solve this problem? " + strcharinfo(0) + ", going down to the basement with his arms and legs, with good intention to finish it's body.";
+		mes "Now, how would you like to solve this problem? " + strcharinfo(0) + ", going down to the basement with his arms and legs, with good intention to finish its body.";
 		next;
 		cutin "",255;
 		select( "That's too much..." );
@@ -7160,7 +7160,7 @@ ba_2whs01,150,51,5	script	Chirp#172wh01	4_EP17_BASKET,{
 		mes "You must also share the role. I'll stay here to stop anyone from entering and leaving the basement. We will also monitor that thing to see if it will leave the basement.";
 		next;
 		mes "[Chirp]";
-		mes "^0000CD" + strcharinfo(0) + " should come here everyday^000000, and help clear up the warehouse and the basement .";
+		mes "^0000CD" + strcharinfo(0) + " should come here everyday^000000, and help clear up the warehouse and the basement.";
 		next;
 		cutin "",255;
 		select( "Clear up?" );
@@ -7172,7 +7172,7 @@ ba_2whs01,150,51,5	script	Chirp#172wh01	4_EP17_BASKET,{
 		mes "To protect the goods here in the warehouse, I'd like you clear up those Heart Hunters. And clear up the broken warehouse manager in the basement so that we don't make an enemy out of that thing in the basement.";
 		next;
 		mes "[Chirp]";
-		mes "There's nothing to lose, and you can use it for your personal entertaiment. Of course, I'll pay you accordingly. I'll register your data so that you can get in and out of the basement without an emergency key.";
+		mes "There's nothing to lose, and you can use it for your personal entertainment. Of course, I'll pay you accordingly. I'll register your data so that you can get in and out of the basement without an emergency key.";
 		next;
 		select( "Sure." );
 		mes "[Chirp]";
@@ -7210,7 +7210,7 @@ ba_2whs01,150,51,5	script	Chirp#172wh01	4_EP17_BASKET,{
 			mes "Like I said, the basement is very dangerous place, so... It looks difficult for you. How about spending your life on something more valuable?";
 			next;
 			cutin "",255;
-			mes "- You must be atleast level " + .@lvl + " to perform this quest. -";
+			mes "- You must be at least level " + .@lvl + " to perform this quest. -";
 			close;
 		}
 		.@hunt = 17361;
@@ -7238,7 +7238,7 @@ ba_2whs01,150,51,5	script	Chirp#172wh01	4_EP17_BASKET,{
 	case -1:
 		if (.@hunt == 17359) {
 			mes "[Chirp]";
-			mes "You really like fighting. Then, I'd like you deal with ^0000CD20 Heart Hunter Skirmisher^000000 in the warehouse.";
+			mes "You really like fighting. Then, I'd like you to deal with ^0000CD20 Heart Hunter Skirmisher^000000 in the warehouse.";
 		}
 		else {
 			mes "[Chirp]";
@@ -7247,7 +7247,7 @@ ba_2whs01,150,51,5	script	Chirp#172wh01	4_EP17_BASKET,{
 		next;
 		if (select( "I got it.", "I want to rest today" ) == 2) {
 			mes "[Chirp]";
-			mes "Is that so? I thought you'd want to do it every day for your personal entertaiment.";
+			mes "Is that so? I thought you'd want to do it every day for your personal entertainment.";
 			mes "That's unexpected.";
 			close3;
 		}
@@ -7263,7 +7263,7 @@ ba_2whs01,150,51,5	script	Chirp#172wh01	4_EP17_BASKET,{
 		if (.@hunt == 17359) {
 			mes "[Chirp]";
 			mes "Don't you see them running around like that?";
-			mes "Then, I'd like you deal with ^0000CD20 Heart Hunter Skirmisher^000000 in the warehouse.";
+			mes "Then, I'd like you to deal with ^0000CD20 Heart Hunter Skirmisher^000000 in the warehouse.";
 			close3;
 		}
 		mes "[Chirp]";
@@ -7412,7 +7412,7 @@ ba_2whs01,276,290,0	script	Lock#ep172_2whs01-00	4_ENERGY_BLUE,{
 		next;
 		mes "- W... who... -";
 		next;
-		mes "- I heard a slighly clearer sound than I heard at the entrance. But I can't go down and check because I have no key. Let's go back and ask. -";
+		mes "- I heard a slightly clearer sound than I heard at the entrance. But I can't go down and check because I have no key. Let's go back and ask. -";
 		ep17_2_chirp = 3;
 		erasequest 17343;
 		setquest 17344;
@@ -7555,7 +7555,7 @@ ba_2whs02,37,312,3	script(CLOAKED)	Head#ep172_2whs01	4_GHOSTRING,{
 		mes "I'll hide as much as I can so that they don't find me, but if they attack, I'll be able to run away, even If I can't fight back.";
 		next;
 		mes "[T2WH-0448]";
-		mes "It won't work as it is. You shouldn't have open the door. I'm too small and fragile.";
+		mes "It won't work as it is. You shouldn't have opened the door. I'm too small and fragile.";
 		next;
 		select( "What should I do?" );
 		mes "[T2WH-0448]";
@@ -7565,7 +7565,7 @@ ba_2whs02,37,312,3	script(CLOAKED)	Head#ep172_2whs01	4_GHOSTRING,{
 		next;
 		mes "[T2WH-0448]";
 		mes "A body... arms and legs, right?";
-		mes "It's okay to have only a legs, but everyone seems to have arms.";
+		mes "It's okay to have only legs, but everyone seems to have arms.";
 		next;
 		mes "[T2WH-0448]";
 		mes "Unless the masters moved it.";
@@ -7676,7 +7676,7 @@ ba_2whs02,31,50,0	script	Junk#ep172_whs2body	4_ENERGY_BLACK,{
 		unittalk getcharid(3), "" + strcharinfo(0) + " : I already found something useful for the body. Now, let's go find an arm.", bc_self;
 		end;
 	}
-	unittalk getcharid(3), "" + strcharinfo(0) + " : I shouldn't touch these kind things.", bc_self;
+	unittalk getcharid(3), "" + strcharinfo(0) + " : I shouldn't touch these kind of things.", bc_self;
 	end;
 
 OnInit:
@@ -7893,23 +7893,23 @@ ba_in01,24,322,3	script	Cleaning Robot е╪#ba_pw01_02Q	20640,{
 		if (.@quest[0] == 5893) {
 			mes "[Cleaning Robot е╪]";
 			mes "Cleaning Robot е╪ was supposed to be the one treating the sewage plant.";
-			mes "We can't clean up because there more, Venenum, Waterfall, and Cramps~";
+			mes "We can't clean up because there are more, Sewage Venenum, Sewage Waterfall, and Sewage Cramps~";
 		}
 		else {
 			mes "[Cleaning Robot е╪]";
-			mes "Cleaning Robot е╪ can't clean the first power plant because there are many Elite Bellare, Magical Dolor, and Unleashed Magic.";
+			mes "Cleaning Robot е╪ can't clean the first power plant because there are many Elite Bellare, Spell Addicted Dolor, and Released Spell.";
 		}
 		npctalk "(д╨^д╨) OTL ..", "", bc_self;
 		next;
 		if (.@quest[0] == 5893) {
 			mes "[Cleaning Robot е╪]";
 			mes "Cleaning Robot е╪ is sad~";
-			mes "I think I'll be able to treat the sewage plant, if you're able to take care of 44 Venenum, Waterfall, and Cramps.";
+			mes "I think I'll be able to treat the sewage plant, if you're able to take care of 44 Sewage Venenum, Sewage Waterfall, and Sewage Cramps.";
 		}
 		else {
 			mes "[Cleaning Robot е╪]";
 			mes "Cleaning Robot е╪ is sad~";
-			mes "I think I'll be able to treat the first power plant, if you're able to take care of 44 Elite Bellare, Magical Dolor, and Unleashed Magic.";
+			mes "I think I'll be able to treat the first power plant, if you're able to take care of 44 Elite Bellare, Spell Addicted Dolor, and Released Spell.";
 		}
 		npctalk "(?бф?)~в╜", "", bc_self;
 		next;
@@ -8062,7 +8062,7 @@ ba_maison,85,111,3	script	Fountain#ba	4_ENERGY_BLUE,{
 		mes "[Mansion Manager ет]";
 		mes "I'm Mansion Manager ет of [The Mansion of the Great Sage Varmundt].";
 		mes "The facilities in the mansion are public, and is being used by every guest.";
-		mes "Please follow thhe instructions when using the facility.";
+		mes "Please follow the instructions when using the facility.";
 		next;
 		mes "[Mansion Manager ет]";
 		mes "Warnings are being recorded during abnormal usage of a facility, and if warnings accumulate, you will be removed from the mansion.";
@@ -8076,7 +8076,7 @@ ba_maison,85,111,3	script	Fountain#ba	4_ENERGY_BLUE,{
 		cloakonnpcself( "Mansion Manager ет#ep172_fountain" );
 		cutin "bu_du4",2;
 		mes "[Dew]";
-		mes "Isn't it too much to probibit washing in the fountain?";
+		mes "Isn't it too much to prohibit washing in the fountain?";
 		next;
 		cutin "bu_mark3",2;
 		mes "[Mark]";
@@ -8696,7 +8696,7 @@ ba_lib,199,233,3	script	Oliver#ep172_balib	4_M_OLIVER,{
 		next;
 		mes "[Oliver]";
 		mes "I thought I could find a new book...";
-		mes "By the way... where did you found these books...";
+		mes "By the way... where did you find these books...";
 		next;
 		cloakoffnpcself( "????????#ep172_balib-1" );
 		cutin "ep172_barmund_a03",2;
@@ -8809,7 +8809,7 @@ ba_maison,306,206,5	script	Cotton#greeen	4_EP17_BASIC_B,{
 	}
 	if (BaseLevel < 150) {
 		mes "[Cotton]";
-		mes "Well, you look to weak to work. I don't think you can do it right now.";
+		mes "Well, you look too weak to work. I don't think you can do it right now.";
 		next;
 		mes "- This quest is for level 150 or higher -";
 		close;
@@ -8817,7 +8817,7 @@ ba_maison,306,206,5	script	Cotton#greeen	4_EP17_BASIC_B,{
 	if (isbegin_quest(8586) < 2) {
 		mes "- I've met eyes with the automatic doll in front of the breeding area. -";
 		next;
-		mes "- The doll looked at me up and down, and turn its head. -";
+		mes "- The doll looked at me up and down, and turned its head. -";
 		close;
 	}
 	switch( checkquest(8595,PLAYTIME) ) {
@@ -8952,7 +8952,7 @@ ba_maison,79,278,3	script	Europa#eorpa	4_EP17_BASIC_B,{
 		mes "Please come back later...";
 		mes "*buzz*";
 		next;
-		mes "- You must be atleast level 180 to take this quest. -";
+		mes "- You must be at least level 180 to take this quest. -";
 		close;
 	}
 	if (ep17_2_main < 9) {
@@ -9024,10 +9024,10 @@ ba_maison,79,278,3	script	Europa#eorpa	4_EP17_BASIC_B,{
 			mes "Hello. Thank you for handling the biointerference chips. Now I can communicate with the network properly. I'm Europa, the manager of the second power plant.";
 			next;
 			mes "[Europa]";
-			mes "Let me tell you about the biochips that you've just handled. The chips is installed by the Illusions called ^0000CDMagic Poisoned Sanare^000000 in the second horsepower plant for the sole purpose of jamming radio waves.";
+			mes "Let me tell you about the biochips that you've just handled. The chips is installed by the Illusions called ^0000CDSpell Addicted Sanare^000000 in the second horsepower plant for the sole purpose of jamming radio waves.";
 			next;
 			mes "[Europa]";
-			mes "It's a chip that's letal to the automatic dolls ability to communicate, and these days, it's a major disruption to the management of the second horsepower power plant.";
+			mes "It's a chip that's lethal to the automatic dolls ability to communicate, and these days, it's a major disruption to the management of the second horsepower power plant.";
 			next;
 			mes "[Europa]";
 			mes "I went into the second power plant myself and retrieved the chips, but there was no way for me to deal with them, and it became difficult situation because of the network failure.";
@@ -9040,7 +9040,7 @@ ba_maison,79,278,3	script	Europa#eorpa	4_EP17_BASIC_B,{
 			next;
 			select( "What is it?" );
 			mes "[Europa]";
-			mes "As I mentioned, the Illusion, ^0000CDMagic Poisoned Sanare^000000, are still installing the jamming chips that I mentioned in the second horsepower plant. If I went in like this, I'll probably end up malfunctioning again.";
+			mes "As I mentioned, the Illusion, ^0000CDSpell Addicted Sanare^000000, are still installing the jamming chips that I mentioned in the second horsepower plant. If I went in like this, I'll probably end up malfunctioning again.";
 			next;
 			mes "[Europa]";
 			mes "Adventurer, could you go in the second horsepower plant and collect 10 ^0000CDPotato Chips^000000?";
@@ -9051,7 +9051,7 @@ ba_maison,79,278,3	script	Europa#eorpa	4_EP17_BASIC_B,{
 				close;
 			}
 			mes "[Europa]";
-			mes "The best way is to get rid of the ^0000CDMagic Poisoned Sanare^000000 and collect the chips before they install it.";
+			mes "The best way is to get rid of the ^0000CDSpell Addicted Sanare^000000 and collect the chips before they install it.";
 			next;
 			mes "[Europa]";
 			mes "Please collect 10 ^0000CDPotato Chips^000000.";
@@ -9101,7 +9101,7 @@ ba_maison,79,278,3	script	Europa#eorpa	4_EP17_BASIC_B,{
 	case 0:
 		mes "[Europa]";
 		mes "Adventurer, are you here to help me again?";
-		mes "Then, could you collect 10 ^0000CDPotato Chips^000000 from the ^0000CDMagic Poisoned Sanare^000000 in the second horsepower plant again?";
+		mes "Then, could you collect 10 ^0000CDPotato Chips^000000 from the ^0000CDSpell Addicted Sanare^000000 in the second horsepower plant again?";
 		next;
 		if (select( "Accept.", "Refuse." ) == 2) {
 			mes "[Europa]";
@@ -9256,12 +9256,12 @@ ba_in01,28,255,5	script	Manager Beta Almond#ep172_amd01	4_EP17_BASIC_B,{
 		cutin "ep172_beta.bmp",2;
 		mes "[Almond]";
 		mes "Are you going to play against Sweety again later?";
-		mes "Then, I wants to ask you something...";
+		mes "Then, I want to ask you something...";
 		erasequest 18025;
 		next;
 		cutin "ep172_beta.bmp",2;
 		mes "[Almond]";
-		mes "Sweetie should be fixed and the automaton should be restored. Almond is busy~";
+		mes "Sweety should be fixed and the automaton should be restored. Almond is busy~";
 		close3;
 	}
 	switch( isbegin_quest(18024) ) {
@@ -9282,7 +9282,7 @@ ba_in01,28,255,5	script	Manager Beta Almond#ep172_amd01	4_EP17_BASIC_B,{
 		cutin "ep172_beta",2;
 		mes "[Almond]";
 		mes "This cores is enough~ We'll use it to repair the broken automatic dolls..., and those with remaining data will be fix in no time.";
-		mes "I'll give you this Barmeal Ticket in return.";
+		mes "I'll give you this Barmil Ticket in return.";
 		erasequest 18024;
 		setquest 18025;
 		delitem 1000226,10;
@@ -9376,20 +9376,20 @@ ba_in01,32,250,3	script	Sweety#ep172_swty	4_EP17_SWEETY,{
 		mes "[Sweety]";
 		mes "Don't treat me like I'm the same as you!";
 		mes "I'm a member of the Illusion!";
-		mes "I'm just buying time, I wont fall down easily!";
+		mes "I'm just buying time, I won't fall down easily!";
 		mes "Soon-";
 		next;
 		select( "Soon?" );
 		cutin "ep172_beta",0;
 		mes "[Almond]";
 		mes "It seems you're mistaken, Sweety.";
-		mes "The leader of the 'intruders' or the one that the guests call the Illusions has ran away, right?";
+		mes "The leader of the 'intruders' or the one that the guests call the Illusions has run away, right?";
 		mes "Doesn't that mean that they abandoned you?";
 		mes "That's what I understood from the current situation.";
 		next;
 		mes "[Almond]";
 		mes "Not possible.";
-		mes "You won't be able to receieve it even if it came.";
+		mes "You won't be able to receive it even if it came.";
 		mes "Elly took your receiving chip while we're repairing you.";
 		mes "Doesn't that mean Elly will take the orders for you?";
 		npctalk "No! I'll receive my next orders soon!", "", bc_self;
@@ -9609,7 +9609,7 @@ ba_pw02,42,267,5	script	Lensis#jh_ba	20629,{
 		cutin "16loo_03",2;
 		mes "[Rookie]";
 		mes "Don't joke like that, Lazy!";
-		mes "You know Mina is no longer an Ilusion.";
+		mes "You know Mina is no longer an Illusion.";
 		next;
 		cutin "ep171_elyumina03",2;
 		mes "[Elyumina]";
@@ -9625,7 +9625,7 @@ ba_pw02,42,267,5	script	Lensis#jh_ba	20629,{
 		select( "Shouldn't you see a doctor?" );
 		cutin "16loo_01",2;
 		mes "[Rookie]";
-		mes "That's a good idea. Adventurer, can you go ahead into the <NAVI>[mansion]<INFO>ba_maison,169,270,0,101,0</INFO></NAVI> and tell to them to prepare a medical faciltiy?";
+		mes "That's a good idea. Adventurer, can you go ahead into the <NAVI>[mansion]<INFO>ba_maison,169,270,0,101,0</INFO></NAVI> and tell to them to prepare a medical facility?";
 		mes "Me and Lazy will take care of Elyumina and follow quickly.";
 		next;
 		cutin "",255;
@@ -9740,10 +9740,10 @@ ba_maison,169,270,5	script	Need#jh_ba	4_EP17_BASIC_B,{
 		cutin "ep172_beta",2;
 		mes "[Need]";
 		mes "A diagnosis is not needed. I have been told what happened.";
-		mes "You have been in contact with the contaminated sewage that is specially discharge from the sewage treatment plant, haven't you?";
+		mes "You have been in contact with the contaminated sewage that is specially discharged from the sewage treatment plant, haven't you?";
 		next;
 		mes "[Need]";
-		mes "You have come into contact with a dangerous chemicals from the laboratory...";
+		mes "You have come into contact with dangerous chemicals from the laboratory...";
 		mes "Basically, your life is at risk!";
 		npctalk "Elyumina : No, I didn't do it because I wanted to make contact. I'm telling you that's true.", "Elyumina#jh_ba2", bc_self;
 		next;
@@ -9775,7 +9775,7 @@ ba_maison,169,270,5	script	Need#jh_ba	4_EP17_BASIC_B,{
 		cutin "ep172_beta",2;
 		mes "[Need]";
 		mes "You wouldn't be able to say that if you knew how much the intruders had ruined our precious work.";
-		npctalk "Lazy : Yeah, She still looks line an Illusion, but slightly different from the Illusion. Just slightly.", "Lazy#jh_ba2", bc_self;
+		npctalk "Lazy : Yeah, She still looks like an Illusion, but slightly different from the Illusion. Just slightly.", "Lazy#jh_ba2", bc_self;
 		npctalk "Elyumina : It's slightly...... can you please not lump me as the same category as those idiots?", "Elyumina#jh_ba2", bc_self;
 		next;
 		cutin "16loo_02",2;
@@ -9791,7 +9791,7 @@ ba_maison,169,270,5	script	Need#jh_ba	4_EP17_BASIC_B,{
 		cutin "ep172_beta",2;
 		mes "[Need]";
 		mes "That... If you say that...";
-		mes "You can make an antidote using the ^0000CDLeaves of the Silva Papilla^000000, a material from the water garden. It was raised by the master for that purpose.";
+		mes "You can make an antidote using the ^0000CDLeaves of the Silva Papilia^000000, a material from the water garden. It was raised by the master for that purpose.";
 		next;
 		mes "[Need]";
 		mes "But, I don't know if the gardeners will let you enter.";
@@ -9813,7 +9813,7 @@ ba_maison,169,270,5	script	Need#jh_ba	4_EP17_BASIC_B,{
 	if (ep172_watergarden == 2) {
 		cutin "ep172_beta",2;
 		mes "[Need]";
-		mes "You can make an antidote using the ^0000CDLeaves of the Silva Papilla^000000, a material from the <NAVI>[water garden]<INFO>ba_maison,239,47,0,101,0</INFO></NAVI>. It was raised by the master for that purpose.";
+		mes "You can make an antidote using the ^0000CDLeaves of the Silva Papilia^000000, a material from the <NAVI>[water garden]<INFO>ba_maison,239,47,0,101,0</INFO></NAVI>. It was raised by the master for that purpose.";
 		close2;
 		cutin "",255;
 		navigateto("ba_maison",239,47);
@@ -10032,7 +10032,7 @@ OnInit:
 }
 
 ba_maison,235,45,3	script(CLOAKED)	Rookie#jh_ba3	4_M_ROOKIE,{
-	npctalk "Rookie : I'm a sinner for letting you suffer alone. We should have went there too.", "", bc_self;
+	npctalk "Rookie : I'm a sinner for letting you suffer alone. We should have gone there too.", "", bc_self;
 	cloakonnpcself();
 	end;
 }
@@ -10077,7 +10077,7 @@ ba_maison,239,47,3	script	Seihyu#jh_ba	4_EP17_SCISSORE,{
 		cutin "16loo_02",2;
 		mes "[Rookie]";
 		mes "I'd like to get permission.";
-		mes "Can we enter into the water garden? I have to get a ^0000CDLeaf of Silver Papilla^000000 inside.";
+		mes "Can we enter into the water garden? I have to get a ^0000CDLeaf of Silva Papilia^000000 inside.";
 		next;
 		cutin "ep172_beta",2;
 		mes "[Seihyu]";
@@ -10144,7 +10144,7 @@ ba_maison,239,47,3	script	Seihyu#jh_ba	4_EP17_SCISSORE,{
 			cutin "ep172_beta",2;
 			mes "[Seihyu]";
 			mes "Don't compare us with you.";
-			mes "... but the human standard of judgement, I think are a little bit understable.";
+			mes "... but the human standard of judgement, I think are a little bit understandable.";
 			break;
 		case 3:
 			cutin "ep172_beta",2;
@@ -10173,7 +10173,7 @@ ba_maison,239,47,3	script	Seihyu#jh_ba	4_EP17_SCISSORE,{
 		mes "We will give you passage to the water garden, but please help us out in our work.";
 		next;
 		mes "[Seihyu]";
-		mes "Due to the intruders' interference, severals tasks in the water garden have been immobilize.";
+		mes "Due to the intruders' interference, several tasks in the water garden have been immobilize.";
 		mes "If you promise to help me with this, I'll open the water garden for you.";
 		next;
 		cutin "",255;
@@ -10209,7 +10209,7 @@ ba_maison,239,47,3	script	Seihyu#jh_ba	4_EP17_SCISSORE,{
 		cutin "16loo_01",2;
 		mes "[Rookie]";
 		mes "Well, then I guess I'll have to stay to keep an eye on Mina.";
-		mes "Adventurer, could you go inside and get the leaves of the Silva Papilla?";
+		mes "Adventurer, could you go inside and get the leaves of the Silva Papilia?";
 		next;
 		cutin "16lei_01",2;
 		mes "[Lazy]";
@@ -10241,7 +10241,7 @@ ba_maison,239,47,3	script	Seihyu#jh_ba	4_EP17_SCISSORE,{
 		next;
 		cutin "16lei_02",2;
 		mes "[Lazy]";
-		mes "I think it's in and out of it's mind, that automatic doll......";
+		mes "I think it's in and out of its mind, that automatic doll......";
 		next;
 		cutin "ep171_elyumina01",2;
 		mes "[Elyumina]";
@@ -10275,12 +10275,12 @@ ba_maison,239,47,3	script	Seihyu#jh_ba	4_EP17_SCISSORE,{
 			next;
 			cutin "16lei_01",2;
 			mes "[Lazy]";
-			mes "We've got the leaves of the Silva Papilla, so I'm going to ask someone to create an antidote.";
+			mes "We've got the leaves of the Silva Papilia, so I'm going to ask someone to create an antidote.";
 			next;
 			cutin "ep172_beta",2;
 			mes "[Seihyu]";
 			mes "I can make the antidote.";
-			mes "In the first place, the leaves of Silva Papilla itself is an antidote to several kinds of symptoms, so all you have to do is to change to formulation to make it easier for the guest to intake.";
+			mes "In the first place, the leaves of Silva Papilia itself is an antidote to several kinds of symptoms, so all you have to do is to change to formulation to make it easier for the guest to intake.";
 			next;
 			cutin "16loo_02",2;
 			mes "[Rookie]";
@@ -10288,10 +10288,10 @@ ba_maison,239,47,3	script	Seihyu#jh_ba	4_EP17_SCISSORE,{
 			next;
 			cutin "ep172_beta",2;
 			mes "[Seihyu]";
-			mes "All right. Give the leaves of Silva Papilla to me.";
+			mes "All right. Give the leaves of Silva Papilia to me.";
 			next;
 			cutin "",255;
-			select( "Hand over the leaves of Silva Papilla" );
+			select( "Hand over the leaves of Silva Papilia" );
 			cutin "ep172_beta",2;
 			mes "[Seihyu]";
 			mes ".....................";
@@ -10347,7 +10347,7 @@ ba_maison,239,47,3	script	Seihyu#jh_ba	4_EP17_SCISSORE,{
 	mes "Are you here to keep your promise? I have a few things to ask for today.";
 	next;
 	cutin "",255;
-	switch( select( "Silva Papilla Hunt", "Grand Papilla Hunt", "Missing Gardener", "Do not help." ) ) {
+	switch( select( "Silva Papilia Hunt", "Gran Papilia Hunt", "Missing Gardener", "Do not help." ) ) {
 	case 1:
 		switch( checkquest(16432,PLAYTIME) ) {
 		case -1:
@@ -10371,14 +10371,14 @@ ba_maison,239,47,3	script	Seihyu#jh_ba	4_EP17_SCISSORE,{
 		case -1:
 			cutin "ep172_beta",2;
 			mes "[Seihyu]";
-			mes "As you already know, a plant called Silva Papilla lives in the deepest part of the water garden.";
+			mes "As you already know, a plant called Silva Papilia lives in the deepest part of the water garden.";
 			mes "It is a very intelligent and sensitive plant that can control multiple butterflies.";
 			next;
 			mes "[Seihyu]";
 			mes "Due to the recent events of intruders, the number of dolls has been greatly reduced, our gardeners can't handle the tricky plant as of now.";
 			next;
 			mes "[Seihyu]";
-			mes "can you go into the water garden to hunt down and secure me a ^0000CDSilva Papilla^000000?";
+			mes "can you go into the water garden to hunt down and secure me a ^0000CDSilva Papilia^000000?";
 			next;
 			cutin "",255;
 			if (select( "I'll help you.", "I can't help you right now." ) == 2)
@@ -10395,12 +10395,12 @@ ba_maison,239,47,3	script	Seihyu#jh_ba	4_EP17_SCISSORE,{
 			mes "Due to the recent events of intruders, the number of dolls has been greatly reduced, our gardeners can't handle the tricky plant as of now.";
 			next;
 			mes "[Seihyu]";
-			mes "can you go into the water garden to hunt down and secure me a ^0000CDSilva Papilla^000000?";
+			mes "can you go into the water garden to hunt down and secure me a ^0000CDSilva Papilia^000000?";
 			close3;
 		case 2:
 			cutin "ep172_beta",2;
 			mes "[Harad]";
-			mes "You've secured a Silva Papilla.";
+			mes "You've secured a Silva Papilia.";
 			mes "I have already confirmed with one of the gardener inside.";
 			next;
 			mes "[Harad]";
@@ -10408,7 +10408,7 @@ ba_maison,239,47,3	script	Seihyu#jh_ba	4_EP17_SCISSORE,{
 			mes "I'll ask for your help again next time, if you have the time.";
 			next;
 			mes "[Harad]";
-			mes "I'll give you some Barmeal Tickets in return for your help. You can use it freely at the mansion's restaurant.";
+			mes "I'll give you some Barmil Tickets in return for your help. You can use it freely at the mansion's restaurant.";
 			close2;
 			cutin "",255;
 			setquest 16432;
@@ -10425,9 +10425,9 @@ ba_maison,239,47,3	script	Seihyu#jh_ba	4_EP17_SCISSORE,{
 			mes "To do this favor from me, I'm afraid that I'll be putting the guest in danger.";
 			next;
 			mes "[Seihyu]";
-			mes "Since the Grand Papilla are hard to handle in many ways. I would prefer to ask this if you're more used to the water garden already.";
+			mes "Since the Gran Papilia are hard to handle in many ways. I would prefer to ask this if you're more used to the water garden already.";
 			next;
-			mes "- You must be atleast level 180 to take this quest. -";
+			mes "- You must be at least level 180 to take this quest. -";
 			close3;
 		}
 		switch( checkquest(16434,PLAYTIME) ) {
@@ -10452,14 +10452,14 @@ ba_maison,239,47,3	script	Seihyu#jh_ba	4_EP17_SCISSORE,{
 		case -1:
 			cutin "ep172_beta",2;
 			mes "[Seihyu]";
-			mes "As you already know, a plant called Grand Papilla lives in the deepest part of the water garden.";
+			mes "As you already know, a plant called Gran Papilia lives in the deepest part of the water garden.";
 			mes "It is a very intelligent and sensitive plant that can control multiple butterflies.";
 			next;
 			mes "[Seihyu]";
 			mes "Due to the recent events of intruders, the number of dolls has been greatly reduced, our gardeners can't handle the tricky plant as of now.";
 			next;
 			mes "[Seihyu]";
-			mes "can you go into the water garden to hunt down and secure me a ^0000CDGrand Papilla^000000?";
+			mes "can you go into the water garden to hunt down and secure me a ^0000CDGran Papilia^000000?";
 			next;
 			cutin "",255;
 			if (select( "I'll help you.", "I can't help you right now." ) == 2)
@@ -10477,12 +10477,12 @@ ba_maison,239,47,3	script	Seihyu#jh_ba	4_EP17_SCISSORE,{
 			mes "Due to the recent events of intruders, the number of dolls has been greatly reduced, our gardeners can't handle the tricky plant as of now.";
 			next;
 			mes "[Seihyu]";
-			mes "can you go into the water garden to hunt down and secure me a ^0000CDGrand Papilla^000000?";
+			mes "can you go into the water garden to hunt down and secure me a ^0000CDGran Papilia^000000?";
 			close3;
 		case 2:
 			cutin "ep172_beta",2;
 			mes "[Harad]";
-			mes "You've secured a Grand Papilla.";
+			mes "You've secured a Gran Papilia.";
 			mes "I have already confirmed with one of the gardener inside.";
 			next;
 			mes "[Harad]";
@@ -10490,7 +10490,7 @@ ba_maison,239,47,3	script	Seihyu#jh_ba	4_EP17_SCISSORE,{
 			mes "I'll ask for your help again next time, if you have the time.";
 			next;
 			mes "[Harad]";
-			mes "I'll give you some Barmeal Tickets in return for your help. You can use it freely at the mansion's restaurant.";
+			mes "I'll give you some Barmil Tickets in return for your help. You can use it freely at the mansion's restaurant.";
 			close2;
 			cutin "",255;
 			setquest 16434;
@@ -10535,13 +10535,13 @@ ba_maison,239,47,3	script	Seihyu#jh_ba	4_EP17_SCISSORE,{
 				cutin "ep172_beta",2;
 				mes "[Seihyu]";
 				mes "......... Cookies?";
-				mes "Did you received this? Of course, it's a snack that only the gardeners have, it can also be used as confirmation that they are well.";
+				mes "Did you receive this? Of course, it's a snack that only the gardeners have, it can also be used as confirmation that they are well.";
 				next;
 				mes "[Seihyu]";
 				mes "Anyway, thank you for checking. Have some cookies. They say it's delicious. It's a cookie that nourishes the animals and plants in the garden, but guests also like it when I give it to them.";
 				next;
 				mes "[Harad]";
-				mes "I'll give you some Barmeal Tickets in return for your help. You can use it freely at the mansion's restaurant.";
+				mes "I'll give you some Barmil Tickets in return for your help. You can use it freely at the mansion's restaurant.";
 				close2;
 				cutin "",255;
 				setquest 16436;
