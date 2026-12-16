@@ -141,7 +141,7 @@ moc_para01,133,170,4	script	Commander Arquien#e152a1	4_F_EDEN_MASTER,{
 		cutin "Arquien_n_atnad01.bmp",2;
 		mes "[Nile]";
 		mes "Truthfully the infamously haughty Rekenber requested us.";
-		mes "They are in need to a lot of manpower so they need us to broker.";
+		mes "They are in need of a lot of manpower so they need us to broker.";
 		next;
 		mes "[Nile]";
 		mes "Not a bad proposition. Honestly it's a good opportunity.";
@@ -164,7 +164,7 @@ moc_para01,133,170,4	script	Commander Arquien#e152a1	4_F_EDEN_MASTER,{
 		next;
 		cutin "Arquien_n_atnad02.bmp",2;
 		mes "[Nile]";
-		mes "And, as your working with the excavation team ^4d4dffask about the Last Exploration^000000.";
+		mes "And, as you're working with the excavation team ^4d4dffask about the Last Exploration^000000.";
 		mes "Rahim will give you the details.";
 		next;
 		cutin "Arquien_n_atnad01.bmp",2;
@@ -221,7 +221,7 @@ moc_para01,133,170,4	script	Commander Arquien#e152a1	4_F_EDEN_MASTER,{
 		next;
 		mes "[Nile]";
 		mes "Thanks to that your position with the Atnad excavator and Eden Group are getting better so it is great.";
-		mes "... It would better if it wasn't for my damn father.";
+		mes "... It would be better if it wasn't for my damn father.";
 		next;
 		cutin "Arquien_n_atnad01.bmp",2;
 		mes "[Nile]";
@@ -229,7 +229,7 @@ moc_para01,133,170,4	script	Commander Arquien#e152a1	4_F_EDEN_MASTER,{
 		mes "Did you find out about the Last Exploration?";
 		next;
 		mes "[Nile]";
-		mes "He told you to being something back?";
+		mes "He told you to bring something back?";
 		mes "What, is that?";
 		next;
 		input .@string$;
@@ -590,7 +590,7 @@ lhz_in01,267,257,5	script	Chief Secretary#e152i01	4_M_TATIO,{
 		mes "I wanted to protect Verus, which is home to my undead machine body...";
 		next;
 		mes "[Tatio]";
-		mes "I have committed that discourtesy that the time.";
+		mes "I have committed that discourtesy at the time.";
 		mes "And on top of that, I had a hand on hiding what the doctor saw........";
 		mes "I manipulated his memory a bit.";
 		next;
@@ -639,7 +639,7 @@ lhz_in01,267,257,5	script	Chief Secretary#e152i01	4_M_TATIO,{
 		next;
 		mes "[Ian Atnad]";
 		mes "Then this doesn't apply to the other data in the city?";
-		mes "You're trying to hide it to prevent your's and my name being revealed and becoming a public issue, right?";
+		mes "You're trying to hide it to prevent yours and my name being revealed and becoming a public issue, right?";
 		next;
 		cutin "ep15_tatio01.bmp",0;
 		mes "[Tatio]";
@@ -665,7 +665,7 @@ lhz_in01,267,257,5	script	Chief Secretary#e152i01	4_M_TATIO,{
 		mes "I assessed it as not being too dangerous.";
 		next;
 		mes "[Tatio]";
-		mes "The right time to reveal it has came.";
+		mes "The right time to reveal it has come.";
 		mes "This place has also come to understand what is science and engineering.";
 		next;
 		cutin "verus_ian01.bmp",2;
@@ -802,7 +802,7 @@ lhz_in01,267,255,7	script	Aures#ep152i01	4_M_OLDSCHOLAR,{
 		mes "[Aures]";
 		mes "Now you are here.";
 		mes "Sit here comfortably.";
-		mes "Although it might uncomfortable to sit on the corporation toilet.";
+		mes "Although it might be uncomfortable to sit on the corporation toilet.";
 		next;
 		mes "[Aures]";
 		mes "It is amusing to see those two together.";
@@ -1080,28 +1080,28 @@ verus01,151,173,3	script	Fruit#Verus	4_F_FRUIT,{
 	next;
 	if (select( "Trade goods.", "Quit." ) == 1) {
 		mes "[Fruit]";
-		mes "I will give you equipment in return for 17 intact machine components!";
+		mes "I will give you equipment in return for 17 Complete Machine Parts!";
 		next;
-		switch( select( "Runaway Chip", "Broken Chip 1", "Broken Chip 2" ) ) {
+		switch( select( "Runaway Chip", "Broken Chips 01", "Broken Chips 02" ) ) {
 		case 1:
 			mes "[Fruit]";
 			mes "Runaway Chip is HIT + 50, FLEE + 50, MSP - 50%";
 			next;
 			mes "[Fruit]";
-			mes "When equipped together with Broken Chip 1 and Broken Chip 2, you get unlimited movement acceleration.";
+			mes "When equipped together with Broken Chips 01 and Broken Chips 02, you get unlimited movement acceleration.";
 			next;
 			mes "[Fruit]";
-			mes "ATK and MATK + 50. If helmet refinement is at 9, it has an affect of MSP + 50%, MHP + 10%.";
+			mes "ATK and MATK + 50. If helmet refinement is at 9, it has an effect of MSP + 50%, MHP + 10%.";
 			.@item_id = 18997;	// Riot_Chip
 			break;
 		case 2:
 			mes "[Fruit]";
-			mes "Broken Chip 1 has STR + 4. If equipped with Broken Chip 2, it has a STR + 8, INT+ 8 affect.";
+			mes "Broken Chips 01 has STR + 4. If equipped with Broken Chips 02, it has a STR + 8, INT+ 8 effect.";
 			.@item_id = 28326;	// Broken_Chip_1
 			break;
 		case 3:
 			mes "[Fruit]";
-			mes "Broken Chip 2 has INT + 4. If equipped with Broken Chip 1, it has a STR + 8, INT+ 8 affect.";
+			mes "Broken Chips 02 has INT + 4. If equipped with Broken Chips 01, it has a STR + 8, INT+ 8 effect.";
 			.@item_id = 28327;	// Broken_Chip_2
 			break;
 		}
@@ -1294,7 +1294,7 @@ un_bunker,388,86,3	script	Alph#Entrance2	4_M_BLACKMAN,{
 	if (ep15_2_bslast == 4) {
 		mes "[Alph]";
 		mes "As expected..";
-		mes "Only this room has a different lay out than the rest...";
+		mes "Only this room has a different layout than the rest...";
 		cutin "bu_alp3.bmp",2;
 		next;
 		mes "[Mark]";
@@ -1438,7 +1438,7 @@ un_myst,100,190,3	script	Du#Hall	4_M_REDMAN,{
 			cutin "bu_maggi3.bmp",2;
 			next;
 			mes "[Alph]";
-			mes "There is a kind of subtlety for it be a secret space...";
+			mes "There is a kind of subtlety for it to be a secret space...";
 			cutin "bu_alp3.bmp",2;
 			next;
 			mes "[Maggi]";
@@ -1492,7 +1492,7 @@ un_myst,100,190,3	script	Du#Hall	4_M_REDMAN,{
 		cutin "bu_du5.bmp",2;
 		next;
 		mes "[Verity]";
-		mes "This is the first time for me go in this deep...";
+		mes "This is the first time for me to go in this deep...";
 		mes "There is no other way!";
 		cutin "EP15_2_brt_6.bmp",2;
 		if (ep15_2_bslast == 7) {
@@ -1614,7 +1614,7 @@ un_myst,182,137,3	script	Weird piece#02	4_GC109,{
 	mes "A person sweet to me even though all I only cared about was my work.";
 	next;
 	mes "Ha... person...";
-	mes "I cannot endure the shame of my past for considering him a mere successful project.'";
+	mes "I cannot endure the shame of my past for considering him a mere successful project.";
 	next;
 	mes "Though I cannot help that I may die here...";
 	mes "If only to apologize to him...";
@@ -1799,7 +1799,7 @@ verus03,167,257,5	script	Access Controller Damhw#atnd02	4_M_LGTGUARD,{
 		mes "an inspection period was needed.";
 		next;
 		mes "[" + .@npc_name$ + "]";
-		mes "This is place currently not seen as a great risk other than the dangerous terrain and possibility of";
+		mes "This is a place currently not seen as a great risk other than the dangerous terrain and possibility of";
 		mes "being attacked by machines like the plaza, so access is limited only to the excavation team.";
 		next;
 		mes "[" + .@npc_name$ + "]";
@@ -1827,7 +1827,7 @@ verus03,52,250,5	duplicate(Access Controller Damhw#atnd02)	Access Controller Geu
 
 verus03,55,245,3	script	Rekenber Scholar#e152a01	2_M_MOLGENSTEIN,{
 	mes "[Rekenber Scholar]";
-	mes "Hm.. This machine seems to be have been used for tracking something.";
+	mes "Hm.. This machine seems to have been used for tracking something.";
 	mes "What do you think?";
 	next;
 	mes "[Rekenber Technician]";
@@ -1870,7 +1870,7 @@ verus03,59,250,7	script	Coral Excavation team C#e152a03	2_M_SAGE_B,{
 	mes "We didn't even major in engineering!";
 	next;
 	mes "[Cecil]";
-	mes "This place if full of machines! We can receive recognition like the Atnad excavators if we analyze them!";
+	mes "This place is full of machines! We can receive recognition like the Atnad excavators if we analyze them!";
 	next;
 	mes "[Kobell]";
 	mes "Aha! Indeed so.";
@@ -2430,7 +2430,7 @@ S_Type:
 
 	switch(.@type) {
 	case 1:
-		mes "You find a object never seen before as you go through the clutter of documents and office supplies.";
+		mes "You find an object never seen before as you go through the clutter of documents and office supplies.";
 		mes "^4d4dffThis needs to be checked if it has enough research value to be brought back to Dr. Ian Atnad.^000000";
 		erasequest 7642;// Explore Research facilities
 		setquest 7643;// Mysterious Piece
@@ -2484,7 +2484,7 @@ verus04,172,149,3	script	Commander Arquien#e152v01	4_F_EDEN_MASTER,{
 		next;
 		mes "[Nile]";
 		mes "Alright, all ready.";
-		mes "You push the play switch youself.";
+		mes "You push the play switch yourself.";
 		delitem 6757,5;// Memory_Record
 		erasequest 7645;// Piece of Memory Record
 		setquest 7646;// Play Memory Record
@@ -2743,7 +2743,7 @@ verus04,172,149,3	script	Commander Arquien#e152v01	4_F_EDEN_MASTER,{
 			mes "[Nile]";
 			if (ep15_1_atnad != 30) {
 				cutin "Arquien_n_atnad02.bmp",2;
-				mes "The truth is I didn't really have hard feelings torwards my father.";
+				mes "The truth is I didn't really have hard feelings towards my father.";
 				mes "I just wanted to hear one apology...";
 				close3;
 			}
@@ -2829,7 +2829,7 @@ verus04,170,150,3	script	Record player#e152a01	CLEAR_NPC,{
 		sleep2 4000;
 		npctalk "Zizip-- Ah.. static noise first... Ah. There it is.";
 		sleep2 4000;
-		npctalk "Goodluck..";
+		npctalk "Good luck..";
 		sleep2 4000;
 		npctalk "(Female Voice) Ha.. I regret never having dated.";
 		sleep2 4000;
@@ -2850,7 +2850,7 @@ verus04,170,150,3	script	Record player#e152a01	CLEAR_NPC,{
 			setquest 7653;// One Memory a Day 2
 		}
 		next;
-		mes "As you try to eject the Memory Record, the connecting part breaks with a cracking sound and returns to it's disassembled form.";
+		mes "As you try to eject the Memory Record, the connecting part breaks with a cracking sound and returns to its disassembled form.";
 		close;
 	}
 	if (ep15_1_atnad < 30) {
@@ -2919,7 +2919,7 @@ verus04,170,150,3	script	Record player#e152a01	CLEAR_NPC,{
 			sleep2 4000;
 			npctalk "Today I am here to inform you of the points to note on Sukuta language used in the Sukuta engine.";
 			sleep2 4000;
-			npctalk "Skuta language can use both global and local variables..";
+			npctalk "Sukuta language can use both global and local variables..";
 			sleep2 4000;
 			npctalk "The global variable is like the devil and if you fall for the sweet allurement of";
 			sleep2 4000;
@@ -2927,7 +2927,7 @@ verus04,170,150,3	script	Record player#e152a01	CLEAR_NPC,{
 			sleep2 4000;
 			npctalk "cold sweat inducing epilepsy over 1 byte of space or special syntax.";
 			sleep2 4000;
-			npctalk "Next time I will explain the alternative to Skuta language mhm mhm";
+			npctalk "Next time I will explain the alternative to Sukuta language mhm mhm";
 			sleep2 4000;
 			npctalk "Sukurita language invented by I, Sukurita. Heeheeheehee";
 			break;
@@ -2996,7 +2996,7 @@ verus04,170,150,3	script	Record player#e152a01	CLEAR_NPC,{
 			sleep2 4000;
 			npctalk "What is it? What is it that you're pushing my recorder into my face?";
 			sleep2 4000;
-			npctalk "Since this is an interview. I am Zete, striving to reach the pinnacle of bioengineering..";
+			npctalk "Since this is an interview. I am Zerter, striving to reach the pinnacle of bioengineering..";
 			sleep2 4000;
 			npctalk "Enough with bragging. What are you curious about? What is it?";
 			sleep2 4000;
@@ -3008,7 +3008,7 @@ verus04,170,150,3	script	Record player#e152a01	CLEAR_NPC,{
 			sleep2 4000;
 			npctalk "That's probably right? Tatio himself agreed to the human experiment without hesitation, so it was meant to be.";
 			sleep2 4000;
-			npctalk "Mhm.. So was it the fruit of an one-sided crush?";
+			npctalk "Mhm.. So was it the fruit of a one-sided crush?";
 			sleep2 4000;
 			npctalk "Eh? What are you talking about? How did you conclude that? Others' personal life at that...";
 			sleep2 4000;
@@ -3043,7 +3043,7 @@ verus04,170,150,3	script	Record player#e152a01	CLEAR_NPC,{
 			sleep2 4000;
 			npctalk "Verus city main power source has stopped so minimal facilities are being powered by a secondary energy cube.";
 			sleep2 4000;
-			npctalk "Energy storms are still making accessing pass the laboratories partition impossible.";
+			npctalk "Energy storms are still making accessing past the laboratories partition impossible.";
 			sleep2 4000;
 			npctalk "The majority of the researchers are sick of being isolated in the city and are arguing for research on Time Sleep.";
 			sleep2 4000;
@@ -3052,7 +3052,7 @@ verus04,170,150,3	script	Record player#e152a01	CLEAR_NPC,{
 		case 11:
 			npctalk "Which side, I am on the side of being useful to research.";
 			sleep2 4000;
-			npctalk "That is the worth of my existence when it comes to her. This a fact I knew well.";
+			npctalk "That is the worth of my existence when it comes to her. This is a fact I knew well.";
 			sleep2 4000;
 			npctalk "The reason I could not refuse, the reason I could not help but follow her as if I was lured by a mirage...";
 			sleep2 4000;
@@ -3101,13 +3101,13 @@ verus04,170,150,3	script	Record player#e152a01	CLEAR_NPC,{
 		case 14:
 			npctalk "Explosion Day 1, voice record Lasse Atnad.";
 			sleep2 4000;
-			npctalk "Experiment evaluated as failture. Automatic disaster device engaged in Verus city.";
+			npctalk "Experiment evaluated as failure. Automatic disaster device engaged in Verus city.";
 			sleep2 4000;
 			npctalk "Closed off from the outside and partition generated by zones.";
 			sleep2 4000;
 			npctalk "System is being quickly restored but being cut off from the outside is the biggest problem.";
 			sleep2 4000;
-			npctalk "Maybe Versus city is assessing itself as the source of the disaster.";
+			npctalk "Maybe Verus city is assessing itself as the source of the disaster.";
 			sleep2 4000;
 			npctalk "Separating from the outside to prevent the damage from spreading and being silent...";
 			sleep2 4000;
@@ -3187,7 +3187,7 @@ verus04,170,150,3	script	Record player#e152a01	CLEAR_NPC,{
 			sleep2 4000;
 			npctalk "Zizip-- Ah.. static noise first... Ah. There it is.";
 			sleep2 4000;
-			npctalk "Goodluck..";
+			npctalk "Good luck..";
 			sleep2 4000;
 			npctalk "(Female Voice) Ha.. I regret never having dated.";
 			sleep2 4000;
@@ -3245,7 +3245,7 @@ verus04,170,150,3	script	Record player#e152a01	CLEAR_NPC,{
 			sleep2 4000;
 			npctalk "There is no contact with the outside world.";
 			sleep2 4000;
-			npctalk "Going out side will be difficult for the time being.";
+			npctalk "Going outside will be difficult for the time being.";
 			break;
 		case 10:
 			npctalk "Hello, I am Ate. The assistant engineer of Verus city.";
@@ -3277,7 +3277,7 @@ verus04,170,150,3	script	Record player#e152a01	CLEAR_NPC,{
 			sleep2 4000;
 			npctalk "After a long discussion, the research staff of Dr. Fresa seem to have decided to";
 			sleep2 4000;
-			npctalk "go through part of the partition where these is no energy storm.";
+			npctalk "go through part of the partition where there is no energy storm.";
 			sleep2 4000;
 			npctalk "They are leaving by digging an underground tunnel.. !";
 			sleep2 4000;
@@ -3294,7 +3294,7 @@ verus04,170,150,3	script	Record player#e152a01	CLEAR_NPC,{
 			sleep2 4000;
 			npctalk "Ah, yes. That kid. He would follow me around annoyingly.";
 			sleep2 4000;
-			npctalk "A time when he was a even more of a kid. .. Haa..";
+			npctalk "A time when he was an even more of a kid. .. Haa..";
 			sleep2 4000;
 			npctalk "I was relieved to think I was finally rid of him in Verus city.";
 			sleep2 4000;
@@ -3421,7 +3421,7 @@ verus04,170,150,3	script	Record player#e152a01	CLEAR_NPC,{
 	getexp 1500000,1000000;
 	next;
 	specialeffect EF_SPELLBREAKER;
-	mes "As you try to eject the Memory Record, the connecting part breaks with a cracking sound and returns to it's disassembled form.";
+	mes "As you try to eject the Memory Record, the connecting part breaks with a cracking sound and returns to its disassembled form.";
 	next;
 	cutin "Arquien_n_atnad01.bmp",2;
 	mes "[Nile]";
@@ -3524,7 +3524,7 @@ un_bk_q,103,147,4	script	Bunker Sayhu#EP15.2MR	4_M_ALCHE_C,{
 		mes "If it was me...";
 		next;
 		mes "[Bunker Sayhu]";
-		mes "I would probably be wandering around without knowing what do to right about now..";
+		mes "I would probably be wandering around without knowing what to do right about now..";
 		next;
 		mes "[Bunker Sayhu]";
 		mes "Ugh- I guess even I should go and help. Want to help?";
@@ -4014,10 +4014,10 @@ un_bk_q,82,323,2	script	Mechanician Al#EP15.2MR	4_M_REPAIR,{
 			mes "You picked this one by one with your bare hands?";
 			next;
 			mes "[Mechanician Al]";
-			mes "Why are you doing such cumbersome work? You could've ask us to make a grape harvesting machine..";
+			mes "Why are you doing such cumbersome work? You could've asked us to make a grape harvesting machine..";
 			next;
 			mes "[Mechanician Al]";
-			mes "Thanks tough. This is compensation. Fress said to compensate adventurers who are caught up in the accident against their will.";
+			mes "Thanks though. This is compensation. Fress said to compensate adventurers who are caught up in the accident against their will.";
 			next;
 			if (isbegin_quest(5359) > 0)
 				erasequest 5359;
@@ -5193,7 +5193,7 @@ un_bk_q,279,294,4	script	Transportation Executive Ernon#EP15.2MR	4_M_LGTMAN,{
 		mes "Alright- let's move the cargo to Zone Z-2 first.";
 		next;
 		mes "[Transportation Executive Ernon]";
-		mes "If you go to the machine Warehouse on your way back there will a person called Al. Tell him";
+		mes "If you go to the machine Warehouse on your way back there will be a person called Al. Tell him";
 		next;
 		emotion 29;
 		mes "[Transportation Executive Ernon]";
@@ -5436,7 +5436,7 @@ un_bk_q,97,84,4	script	Dimension move Portal#EP15.2MR	PORTAL,{
 		close;
 	}
 	mes "[Dimensional Device]";
-	mes "Do you want finish your travels and";
+	mes "Do you want to finish your travels and";
 	mes "go back to your original time?";
 	mes "^FF0000All traces in this place will be erased if you go back to your original time.^000000";
 	next;
@@ -5563,7 +5563,7 @@ un_bk_q,76,175,4	script	Researcher Grum#EP15.2MR	4_F_SCIENCE,{
 		mes "Who is that woman to conduct a headcount as if she's the leader?";
 		next;
 		mes "[Researcher Grum]";
-		mes "There wouldn't have been an explosion if there was no experiment the first place? Right?";
+		mes "There wouldn't have been an explosion if there was no experiment in the first place? Right?";
 		close;
 	}
 	if (.@cooldown_status_day[1] == 1) {
@@ -5587,7 +5587,7 @@ un_bk_q,76,175,4	script	Researcher Grum#EP15.2MR	4_F_SCIENCE,{
 		mes "Why is that Fresa acting like the leader alone but still hasn't taken measures?";
 		next;
 		mes "[Researcher Grum]";
-		mes "Measures need to taken about the convulsing patients. Are you going to cover this up like in the past?";
+		mes "Measures need to be taken about the convulsing patients. Are you going to cover this up like in the past?";
 		close;
 	}
 	if (.@cooldown_status_day[4] == 1) {
@@ -5716,7 +5716,7 @@ un_bk_q,102,97,2	script	Adventurer Breezin#EP15.2MR	4_F_BRZ_INDOLD,{
 	}
 	if (.@cooldown_status_day[3] == 1) {
 		mes "[Adventurer Breezin]";
-		mes "A while I ago I couldn't stop the Chemical Substance Specialists from going outside.";
+		mes "A while ago I couldn't stop the Chemical Substance Specialists from going outside.";
 		next;
 		mes "[Adventurer Breezin]";
 		mes "Seeing how they didn't return, they must be dead, right?";
@@ -5727,7 +5727,7 @@ un_bk_q,102,97,2	script	Adventurer Breezin#EP15.2MR	4_F_BRZ_INDOLD,{
 		mes "The situation has grown out of control.";
 		next;
 		mes "[Adventurer Breezin]";
-		mes "Haa- Should have I stopped those people leaving the air-raid shelter?";
+		mes "Haa- Should I have stopped those people leaving the air-raid shelter?";
 		close;
 	}
 	mes "[Adventurer Breezin]";
@@ -5812,7 +5812,7 @@ un_bk_q,98,246,8	script	Facilities manager Jiko#EP15.2MR	4_M_EINMAN2,{
 		mes "Haa- I have been cleaning the Control room for several days now";
 		next;
 		mes "[Facilities manager Jiko]";
-		mes "This place cannot be organized no matter how I much organize it. I guess we should just use it for storage.";
+		mes "This place cannot be organized no matter how much I organize it. I guess we should just use it for storage.";
 		close;
 	}
 	if (.@cooldown_status_day[3] == 1) {
@@ -6154,7 +6154,7 @@ un_bk_q,108,243,4	script	Discarded Mechanical Device#EP15.2MR	4_ENERGY_BLUE,{
 		next;
 		mes "I looked around the air-raid shelter but whoever designed it has not one artistic hair on him.";
 		next;
-		mes "It is no fun to keep looking at the same hallways and same room lay outs.";
+		mes "It is no fun to keep looking at the same hallways and same room layouts.";
 		next;
 		if (select( "Continue listening.", "Quit." ) == 2)
 			close;
@@ -6185,7 +6185,7 @@ un_bk_q,108,243,4	script	Discarded Mechanical Device#EP15.2MR	4_ENERGY_BLUE,{
 			close;
 		mes "Today is day 32 and I worked on the grape harvest.";
 		next;
-		mes "I ate fresh grapes and since I don't have anything to do anything to do, I'm going to sleep early.";
+		mes "I ate fresh grapes and since I don't have anything to do, I'm going to sleep early.";
 		next;
 		mes "Ah.. the grape was good, I want it again. Did they say harvest was possible once every 2 weeks?";
 		next;
@@ -6218,7 +6218,7 @@ un_bk_q,108,243,4	script	Discarded Mechanical Device#EP15.2MR	4_ENERGY_BLUE,{
 		next;
 		mes "And Adventurers have been deployed to suppress the convulsing people because a lot of the weak researchers are wounded.";
 		next;
-		mes "There is a rumor saying a contaminant came in because of the people who went outside the shelter a while go.";
+		mes "There is a rumor saying a contaminant came in because of the people who went outside the shelter a while ago.";
 		next;
 		if (.@cooldown_status_day[3] == 1) {
 			mes "There is no more recorded content.";
@@ -6235,7 +6235,7 @@ un_bk_q,108,243,4	script	Discarded Mechanical Device#EP15.2MR	4_ENERGY_BLUE,{
 		next;
 		mes "A decision has been made to move necessities to Zone Z-2 tomorrow and I heard they need the help of Adventurers.";
 		next;
-		mes "I have to work tomorrow so I am doing to sleep early.";
+		mes "I have to work tomorrow so I am going to sleep early.";
 		next;
 		mes "There is no more recorded content.";
 		next;
