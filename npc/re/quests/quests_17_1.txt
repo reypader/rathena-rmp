@@ -88,7 +88,7 @@ einbech,219,80,3	script	Rebellion Crew#171_einb	4_M_REBELLION2,{
 		mes "Due to this expansion, we've been able to set up a new base in Einbroch.";
 		next;
 		mes "[Rebellion Crew]";
-		mes "Let me revel to you the new bases location.";
+		mes "Let me reveal to you the new base's location.";
 		mes "not far from the Einbroch railway station... there's a small bar called <NAVI>[Cat on Bullet]<INFO>einbroch,302,329,0,101,0</INFO></NAVI>, the next operation will be carried out there.";
 		next;
 		mes "[Rebellion Crew]";
@@ -215,11 +215,11 @@ einbroch,42,208,3	script	Lazy#171_einbr	4_M_LAZY,{
 		next;
 		cutin "ep171_kaya01",0;
 		mes "[Kaya]";
-		mes "Don't you have to go the headquarters to investigate?";
+		mes "Don't you have to go to the headquarters to investigate?";
 		next;
 		cutin "16lei_01",2;
 		mes "[Lazy]";
-		mes "I don't have to go to the headquarters to investigates~";
+		mes "I don't have to go to the headquarters to investigate~";
 		mes "Let's first look at the situation and the background information we have.";
 		mes "Then we'll look at the circumstances surrounding it.";
 		next;
@@ -241,7 +241,7 @@ einbroch,42,208,3	script	Lazy#171_einbr	4_M_LAZY,{
 		next;
 		cutin "16lei_01",2;
 		mes "[Lazy]";
-		mes "Pick on of the names on the list randomly. If I select one, you'd say I manipulated the results later otherwise.";
+		mes "Pick one of the names on the list randomly. If I select one, you'd say I manipulated the results later otherwise.";
 		npctalk "I'm the embodiment of disbelief~","",bc_self;
 		next;
 		cutin "ep171_kaya03",0;
@@ -251,7 +251,7 @@ einbroch,42,208,3	script	Lazy#171_einbr	4_M_LAZY,{
 		cutin "16lei_02",2;
 		mes "[Lazy]";
 		mes "Why are you looking at me like that? Don't you believe my heart?";
-		npctalk "Do you like my heart? I'm afraid I cant. My heart already has a owner.","",bc_self;
+		npctalk "Do you like my heart? I'm afraid I can't. My heart already has an owner.","",bc_self;
 		next;
 		cutin "ep171_kaya01",0;
 		mes "[Kaya]";
@@ -356,7 +356,7 @@ einbroch,42,208,3	script	Lazy#171_einbr	4_M_LAZY,{
 		cutin "16lei_01",2;
 		mes "[Lazy]";
 		mes "Anyway, there's nothing as good as traveling around here and there.";
-		mes "It's also very good to deceive others. Why would suspect a tourist? Right?";
+		mes "It's also very good to deceive others. Why would anyone suspect a tourist? Right?";
 		npctalk "The VIP will take his special itinerary, we'll be waiting for you there.","",bc_self;
 		next;
 		cutin "ep171_kaya01",0;
@@ -435,7 +435,7 @@ OnInit:
 einbroch,41,204,7	script	Kaya Tos#171_einbr	4_EP17_KAYA,{
 	cutin "ep171_kaya01",2;
 	mes "[Kaya]";
-	mes "Shouldn't we listen to what Daisy have to say?";
+	mes "Shouldn't we listen to what Daisy has to say?";
 	close3;
 
 OnInit:
@@ -488,7 +488,7 @@ ein_fild01,95,146,5	script	Kaya Tos#171_einf	4_EP17_KAYA,{
 		mes "Even if everything looks fine on the surface, there are so many lies within. I've been deceived.";
 		next;
 		mes "["+ strcharinfo(0) + "]";
-		mes "If you don't investigate with suspicious, you won't see any problems on the surface.";
+		mes "If you don't investigate with suspicion, you won't see any problems on the surface.";
 		next;
 		cloakoffnpc "Aas#171_einf",getcharid(0);
 		cloakoffnpc "Lazy#171_einf",getcharid(0);
@@ -631,7 +631,7 @@ ein_fild03,278,269,4	script	Rebellion Crew#171_einf	CLEAR_NPC,{
 		mes "[Rebellion Crew]";
 		mes "Hehe?...";
 		mes "I can't believe this area is disguised as an abandoned mine.";
-		mes "Such a clumsy tricks~ He~ Boring~";
+		mes "Such a clumsy trick~ He~ Boring~";
 		next;
 		select("Please talk.");
 		mes "[Rebellion Crew]";
@@ -654,7 +654,7 @@ ein_fild03,278,269,4	script	Rebellion Crew#171_einf	CLEAR_NPC,{
 		mes "If you go in by force, you will get chased down by dogs. You should ^FF0000scout nearby^000000 and wait for more support.";
 		next;
 		mes "[Rebellion Crew]";
-		mes "I've never seen anyone go onside...";
+		mes "I've never seen anyone go inside...";
 		mes "I don't really know what's going to happen, so why don't you go have a look around?";
 		navigateto("ein_fild03",347,219);
 		completequest 7865;
@@ -663,7 +663,7 @@ ein_fild03,278,269,4	script	Rebellion Crew#171_einf	CLEAR_NPC,{
 	}
 	if (isbegin_quest(7865) == 2 && isbegin_quest(11599) == 0) {
 		mes "[Rebellion Crew]";
-		mes "I've never seen anyone go onside...";
+		mes "I've never seen anyone go inside...";
 		mes "I don't really know what's going to happen, so why don't you go have a look around?";
 		close;
 	}
@@ -830,7 +830,7 @@ lighthalzen,56,270,3	script	Republic Guard#171_light	4_M_EIN_SOLDIER,{
 		cutin "ep162_est01",2;
 		mes "[Est]";
 		mes "Hehe. Right. So me and Aas will go first.";
-		mes "The rest will be waiting, and they'll come in and when we give the signal.";
+		mes "The rest will be waiting, and they'll come in when we give the signal.";
 		next;
 		npctalk "Emily : Yes captain, don't worry!","Emily#171_light",bc_self;
 		mes "[Est]";
@@ -1017,7 +1017,7 @@ lighthalzen,259,215,3	script	Lazy#171_lhz	4_M_LAZY,{
 		next;
 		cutin "16lei_03",2;
 		mes "[Lazy]";
-		mes "Here at Lighthalzen, the downtown and the slums coexist with one another. Both sides has structures that make it hard to easily cross the railway from the side to the other.";
+		mes "Here at Lighthalzen, the downtown and the slums coexist with one another. Both sides have structures that make it hard to easily cross the railway from the side to the other.";
 		next;
 		mes "[Lazy]";
 		mes "Normally, we'd all be issued a pass to go around freely, but we don't have time for now this is the best I've managed to prepare.";
@@ -1048,7 +1048,7 @@ lighthalzen,259,215,3	script	Lazy#171_lhz	4_M_LAZY,{
 	if (isbegin_quest(17005) == 1) {
 		cutin "16lei_01",2;
 		mes "[Lazy]";
-		mes "I've found where to go next. Let's go over to the<NAVI>[slums]<INFO>lighthalzen,336,266,0,101,0</INFO></NAVI> next.";
+		mes "I've found where to go next. Let's go over to the <NAVI>[slums]<INFO>lighthalzen,336,266,0,101,0</INFO></NAVI> next.";
 		close3;
 	}
 	cutin "16lei_01",2;
@@ -1141,9 +1141,9 @@ lighthalzen,336,266,3	script	Lazy#171_lhz2	4_M_LAZY,{
 		npctalk "Who's fighting?","Pat's Father#171_lhz",bc_self;
 		next;
 		mes "[Lazy]";
-		mes "I came here with a very high ^0000FFimportant^000000 member of your son's company. What did I tell you the other day? He's came to see the welfare of the families who have hired special talent.";
+		mes "I came here with a very high ^0000FFimportant^000000 member of your son's company. What did I tell you the other day? He's come to see the welfare of the families who have hired special talent.";
 		unittalk getcharid(3),strcharinfo(0) + " : Have you already investigated this lead?",bc_self;
-		npctalk "It's one of the many ways to approach people, so watch and learn. I've got of plenty of tricks in my bag.","",bc_self;
+		npctalk "It's one of the many ways to approach people, so watch and learn. I've got plenty of tricks in my bag.","",bc_self;
 		next;
 		cutin "",255;
 		mes "[Father]";
@@ -1556,7 +1556,7 @@ lighthalzen,108,163,3	script	Lazy#171_lhz3	4_M_LAZY,{
 		cutin "16lei_02",2;
 		mes "[Lazy]";
 		mes "It's an illegal laboratory. You know what an illegal laboratory is?";
-		mes "It would be used for illegal experiments with human life? Used like a lab rats?";
+		mes "It would be used for illegal experiments with human life? Used like lab rats?";
 		next;
 		cutin "ep171_as02",1;
 		mes "[Aas]";
@@ -1564,7 +1564,7 @@ lighthalzen,108,163,3	script	Lazy#171_lhz3	4_M_LAZY,{
 		next;
 		cutin "16lei_03",2;
 		mes "[Lazy]";
-		mes "Our guard here and the VIP are not imaginative? I know you don't see to look at what's in front of you, but look at the reality of the situation here.";
+		mes "Our guard here and the VIP are not imaginative? I know you don't seem to look at what's in front of you, but look at the reality of the situation here.";
 		next;
 		cutin "16lei_02",2;
 		mes "[Lazy]";
@@ -1588,7 +1588,7 @@ lighthalzen,108,163,3	script	Lazy#171_lhz3	4_M_LAZY,{
 		next;
 		cutin "16lei_01",2;
 		mes "[Lazy]";
-		mes "Perfect, I had hoped you'd say that. I'm glad to see you're not angry anymore. So open your mind~ don't get angry~ breath slowly~ exhale~";
+		mes "Perfect, I had hoped you'd say that. I'm glad to see you're not angry anymore. So open your mind~ don't get angry~ breathe slowly~ exhale~";
 		next;
 		mes "[Lazy]";
 		mes "If you're right, then let's check it out at the <NAVI>[Headquarters]<INFO>lhz_in01,107,137,0,101,0</INFO></NAVI>.";
@@ -1626,7 +1626,7 @@ lhz_in01,107,137,5	script	Staff#171_lhzin	4_F_01,{
 		cloakoffnpc "Lazy#171_lhzin",getcharid(0);
 		cutin "16lei_01",2;
 		mes "[Lazy]";
-		mes "We've finally enter the Rekenber's headquarters. I wonder if Pat was relieved when he first passed through this door. Where did he go next?";
+		mes "We've finally entered the Rekenber's headquarters. I wonder if Pat was relieved when he first passed through this door. Where did he go next?";
 		sleep2 1500;
 		specialeffect EF_DA_SPACE,AREA,"Pat#171_lhzin";
 		cloakoffnpc "Pat#171_lhzin",getcharid(0);
@@ -1673,7 +1673,7 @@ lhz_in01,107,137,5	script	Staff#171_lhzin	4_F_01,{
 		next;
 		cutin "16lei_01",2;
 		mes "[Lazy]";
-		mes "Let's go the <NAVI>[Conference Room]<INFO>lhz_in01,162,257,0,101,0</INFO></NAVI> where Pat started his life at Rekenber.";
+		mes "Let's go to the <NAVI>[Conference Room]<INFO>lhz_in01,162,257,0,101,0</INFO></NAVI> where Pat started his life at Rekenber.";
 		completequest 17007;
 		setquest 17008;
 		close2;
@@ -1704,7 +1704,7 @@ lhz_in01,163,258,5	script	Staff#171_lhzin2	4_M_EINMAN,{
 		cloakoffnpc "Staff#171_lhzin3",getcharid(0);
 		npctalk "With this, we will have completed the pre-training for the employees.","Staff#171_lhzin3",bc_self;
 		sleep2 2000;
-		npctalk "If you're new around here, you can get directions from the person in charge of the assignemnts.","Staff#171_lhzin3",bc_self;
+		npctalk "If you're new around here, you can get directions from the person in charge of the assignments.","Staff#171_lhzin3",bc_self;
 		sleep2 2000;
 		npctalk "Facility maintenance department, come with me!","",bc_self;
 		sleep2 2000;
@@ -1716,7 +1716,7 @@ lhz_in01,163,258,5	script	Staff#171_lhzin2	4_M_EINMAN,{
 		sleep2 2000;
 		npctalk "What am I supposed to do now?","Pat#171_lhzin2",bc_self;
 		sleep2 2000;
-		npctalk "I looked at your resume and I saw a lot potential. Please remember. You have to be fast and accurate. You don't worry too much about the details.","",bc_self;
+		npctalk "I looked at your resume and I saw a lot of potential. Please remember. You have to be fast and accurate. You don't worry too much about the details.","",bc_self;
 		sleep2 2000;
 		npctalk "I'm very confident!","Pat#171_lhzin2",bc_self;
 		sleep2 2000;
@@ -1801,7 +1801,7 @@ lhz_in01,163,258,5	script	Staff#171_lhzin2	4_M_EINMAN,{
 		cutin "",255;
 		mes "[Staff]";
 		mes "Well you see... I need more people for repairs. There's always something broken, so I always need more manpower. But recently,";
-		mes "There's been ^0000FFa  lot more workforce requested.^000000";
+		mes "There's been ^0000FFa lot more workforce requested.^000000";
 		npctalk "It's kind of a problem to always send away the best workers everyday.","",bc_self;
 		next;
 		cutin "16lei_01",2;
@@ -1834,7 +1834,7 @@ lhz_in01,163,258,5	script	Staff#171_lhzin2	4_M_EINMAN,{
 		next;
 		cutin "16lei_02",2;
 		mes "[Lazy]";
-		mes "Did you know this VIP? was there anything about this in your documents? Why did the lab only take healthy and you people?";
+		mes "Did you know this VIP? was there anything about this in your documents? Why did the lab only take healthy and young people?";
 		npctalk "Ooooh~ What is the reason~ I'm so curious~","Lazy#171_lhzin2",bc_self;
 		next;
 		cutin "ep171_kaya01",0;
@@ -1891,14 +1891,14 @@ lhz_in01,80,210,5	script	Secretary#171_lhzin	4_M_RUSMAN1,{
 		next;
 		cutin "",255;
 		mes "[Secretary]";
-		mes "You came all the way to the office, what's going in? You left me alone in here and then just disappeared.";
+		mes "You came all the way to the office, what's going on? You left me alone in here and then just disappeared.";
 		mes "Why are you sneaking in?";
 		unittalk getcharid(3),strcharinfo(0) + " : Oh, you're not talking to me.",bc_self;
 		npctalk "Who would talk to an adventurer like you in here?","Lazy#171_lhzin3",bc_self;
 		next;
 		cutin "16lei_03",2;
 		mes "[Lazy]";
-		mes "Do you know who's the gentlemen next to me?";
+		mes "Do you know who's the gentleman next to me?";
 		next;
 		cutin "ep171_kaya01",0;
 		mes "[Kaya]";
@@ -1969,8 +1969,8 @@ lhz_in01,80,210,5	script	Secretary#171_lhzin	4_M_RUSMAN1,{
 		mes "Do you want the employee transfer logs? They are kept in the document storage room.";
 		next;
 		mes "[Gray]";
-		mes "If you want to uncover secrets, it would wiser to straight to the document storage room and search for the documents yourself than going through the Human Resource department.";
-		npctalk "Eh.. I really like this person! He's one out of the that has a head on his shoulder!","Lazy#171_lhzin3",bc_self;
+		mes "If you want to uncover secrets, it would be wiser to go straight to the document storage room and search for the documents yourself than going through the Human Resource department.";
+		npctalk "Eh.. I really like this person! He's one out of the few that has a head on his shoulder!","Lazy#171_lhzin3",bc_self;
 		sleep2 2000;
 		unittalk getcharid(3),strcharinfo(0) + " : That must be why he's the secretary of the Vice President.",bc_self;
 		next;
@@ -1989,7 +1989,7 @@ lhz_in01,80,210,5	script	Secretary#171_lhzin	4_M_RUSMAN1,{
 		next;
 		cutin "ep171_kaya01",0;
 		mes "[Kaya]";
-		mes "Let's go the <NAVI>[Document Storage Room]<INFO>lhz_in01,32,264,0,101,0</INFO></NAVI>.";
+		mes "Let's go to the <NAVI>[Document Storage Room]<INFO>lhz_in01,32,264,0,101,0</INFO></NAVI>.";
 		completequest 17011;
 		setquest 17012;
 		close2;
@@ -2001,7 +2001,7 @@ lhz_in01,80,210,5	script	Secretary#171_lhzin	4_M_RUSMAN1,{
 	}
 	if (isbegin_quest(17012)) {
 		mes "[Gray]";
-		mes "Go to the <NAVI>[Document Storage Room]<INFO>lhz_in01,32,264,0,000,0</INFO></NAVI>, go quickly before someone notice you.";
+		mes "Go to the <NAVI>[Document Storage Room]<INFO>lhz_in01,32,264,0,000,0</INFO></NAVI>, go quickly before someone notices you.";
 		close;
 	}
 	mes "[Gray]";
@@ -2024,7 +2024,7 @@ lhz_in01,32,264,5	script	Staff#171_lhzin4	4_M_HUMAN_02,{
 		mes "[Staff]";
 		mes "Ah! I see. You're looking for Patrick Kaufmann's transfer logs?";
 		npctalk "It feels good to smell the books here. My dream was to be a librarian. I should do that from now on.";
-		unittalk getcharid(3),strcharinfo(0) + " : I don't that would fit you...",bc_self;
+		unittalk getcharid(3),strcharinfo(0) + " : I don't think that would fit you...",bc_self;
 		next;
 		cutin "ep171_kaya01",0;
 		mes "[Kaya]";
@@ -2174,7 +2174,7 @@ lhz_in01,32,264,5	script	Staff#171_lhzin4	4_M_HUMAN_02,{
 		next;
 		cutin "16lei_02",2;
 		mes "[Lazy]";
-		mes "Have you forgotten? The Vice PResident wants to do this operation as unbiased as possible.";
+		mes "Have you forgotten? The Vice President wants to do this operation as unbiased as possible.";
 		mes "Would you believe the findings of me and the adventurer?";
 		npctalk "I'm the image of distrust~","Lazy#171_lhzin4",bc_self;
 		next;
@@ -2235,7 +2235,7 @@ rgsr_in,161,85,3	script	Laboratory Staff#171_rgsrin	4_LGTSCIENCE,{
 		cloakoffnpc "Aas#171_rgsrin",getcharid(0);
 		cutin "16lei_01",2;
 		mes "[Lazy]";
-		mes "Hello. Okay, you're busy so that you don't know when someone died? So what happened? Don't you think its a big deal?";
+		mes "Hello. Okay, you're busy so that you don't know when someone died? So what happened? Don't you think it's a big deal?";
 		next;
 		cutin "",255;
 		mes "[Staff]";
@@ -2247,7 +2247,7 @@ rgsr_in,161,85,3	script	Laboratory Staff#171_rgsrin	4_LGTSCIENCE,{
 		next;
 		cutin "",255;
 		mes "[Med]";
-		mes "Aas? Oh my, is it really you Aas? Are you okay? What are you doing here? Are you go to question someone who's betrayed us and changed sides?";
+		mes "Aas? Oh my, is it really you Aas? Are you okay? What are you doing here? Are you going to question someone who's betrayed us and changed sides?";
 		npctalk "I don't give up easily.","Lazy#171_rgsrin",bc_self;
 		unittalk getcharid(3),strcharinfo(0) + " : You're a natural.",bc_self;
 		next;
@@ -2355,7 +2355,7 @@ rgsr_in,12,46,7	script	Staff#171_rgsrin	4_M_04,{
 		mes "[Lazy]";
 		mes "Oh wow, look at the attitude change. All we had to do was say the magic words : Vice President.";
 		mes "That was too easy.";
-		unittalk getcharid(3),strcharinfo(0) + " : It does look a little to easy.",bc_self;
+		unittalk getcharid(3),strcharinfo(0) + " : It does look a little too easy.",bc_self;
 		next;
 		mes "[Lazy]";
 		mes "I should probably use it more often from now on?";
@@ -2394,7 +2394,7 @@ rgsr_in,12,46,7	script	Staff#171_rgsrin	4_M_04,{
 		next;
 		cutin "",255;
 		mes "[Sammy]";
-		mes "Yeah...? Why are we being sent so many? I have ^0000FFnever asked or more manpower in the building^000000. When new people arrive here, I assume they're simply a transfer.";
+		mes "Yeah...? Why are we being sent so many? I have ^0000FFnever asked for more manpower in the building^000000. When new people arrive here, I assume they're simply a transfer.";
 		next;
 		cutin "",255;
 		mes "[Sammy]";
@@ -2428,7 +2428,7 @@ rgsr_in,12,46,7	script	Staff#171_rgsrin	4_M_04,{
 		cutin "16lei_03",2;
 		mes "[Lazy]";
 		mes "They wrote it like that on purpose,";
-		mes "someone with enough suspicious would have figured out the truth.";
+		mes "someone with enough suspicion would have figured out the truth.";
 		next;
 		mes "[Lazy]";
 		mes "Perhaps someone didn't want you to learn the truth and deliberately removed those details. Otherwise it would have been shown in the original documents.";
@@ -2496,7 +2496,7 @@ rgsr_in,12,46,7	script	Staff#171_rgsrin	4_M_04,{
 	}
 	if (isbegin_quest(17011) == 1) {
 		mes "[Sammy]";
-		mes "I didn't mean to cover up anything, it's just what I heard. Did everyone else went to the <NAVI>[Office]<INFO>lhz_in01,80,210,0,000,0</INFO></NAVI>?";
+		mes "I didn't mean to cover up anything, it's just what I heard. Did everyone else go to the <NAVI>[Office]<INFO>lhz_in01,80,210,0,000,0</INFO></NAVI>?";
 		close;
 	}
 	mes "[Staff]";
@@ -2586,7 +2586,7 @@ pub_cat,93,105,3	script	Philofontes#171_cat	4_M_PHILOFONTES,{
 		mes "It's not just speculation this time, the evidence is clear now.";
 		next;
 		mes "[Tes]";
-		mes "Elena Volkova is organizing an recon team for investigating the suspected areas.";
+		mes "Elena Volkova is organizing a recon team for investigating the suspected areas.";
 		mes "I think it would greatly help if you joined her team too..";
 		next;
 		cloakoffnpc "Elena Volkova#171_cat",getcharid(0);
@@ -2599,11 +2599,11 @@ pub_cat,93,105,3	script	Philofontes#171_cat	4_M_PHILOFONTES,{
 		cutin "162elena_01",2;
 		mes "[Elena Volkova]";
 		mes "Oh you're the adventurer? Did Tes call you?";
-		mes "It really help if someone as strong as you joined us.";
+		mes "It would really help if someone as strong as you joined us.";
 		next;
 		mes "[Elena Volkova]";
 		mes "Are you really sure about this place?";
-		mes "Lucky said it's just an abandoned smelting plant after a mine close.";
+		mes "Lucky said it's just an abandoned smelting plant after a mine closed.";
 		next;
 		cutin "ep16_tes01",1;
 		mes "[Tes]";
@@ -2644,7 +2644,7 @@ pub_cat,93,105,3	script	Philofontes#171_cat	4_M_PHILOFONTES,{
 		next;
 		mes "[Tes]";
 		mes "In the meantime, I will try and learn more about Lighthalzen.";
-		mes "You should received enough information to start investigating now.";
+		mes "You should have received enough information to start investigating now.";
 		close3;
 	}
 	if (isbegin_quest(7859) == 0) {
@@ -2658,7 +2658,7 @@ pub_cat,93,105,3	script	Philofontes#171_cat	4_M_PHILOFONTES,{
 		cutin "ep16_tes01",1;
 		mes "[Tes]";
 		mes "You went there?";
-		mes "Hmm, so you've found in the barrier in the closed mine, and there are monsters behind it?";
+		mes "Hmm, so you've found the barrier in the closed mine, and there are monsters behind it?";
 		next;
 		mes "[Tes]";
 		mes "I don't think it's a research facility, even by looking at the other member's report.";
@@ -2674,7 +2674,7 @@ pub_cat,93,105,3	script	Philofontes#171_cat	4_M_PHILOFONTES,{
 		next;
 		cutin "ep16_tes01",1;
 		mes "[Tes]";
-		mes "I'll have to go to the backdoor now room now.";
+		mes "I'll have to go to the backdoor room now.";
 		mes "It seems I've picked up bad customers, but with the adventurer's help it shouldn't be a problem.";
 		completequest 7859;
 		setquest 7860;
@@ -2783,7 +2783,7 @@ pub_cat,93,105,3	script	Philofontes#171_cat	4_M_PHILOFONTES,{
 		cutin "ep171_kaya01",2;
 		mes "[Kaya]";
 		mes "Tsk, I think I know who's behind all of this.";
-		mes "There have only been a few people who have ran unreasonable experiments at the laboratory.";
+		mes "There have only been a few people who have run unreasonable experiments at the laboratory.";
 		next;
 		mes "[Kaya]";
 		mes "We had fired them because of their unethical experiments, I'm guessing it's them.";
@@ -2895,7 +2895,7 @@ pub_cat,160,102,5	script	Philofontes#171_cat2	4_M_PHILOFONTES,{
 		next;
 		cutin "ep162_est03",2;
 		mes "[Est]";
-		mes "It's impressive how they've managed to make this meeting inside the pub will all of us, and now a Rebellion unit is helping out the Enterprise.";
+		mes "It's impressive how they've managed to make this meeting inside the pub with all of us, and now a Rebellion unit is helping out the Enterprise.";
 		next;
 		cutin "ep162_est02",2;
 		mes "[Est]";
@@ -2916,7 +2916,7 @@ pub_cat,160,102,5	script	Philofontes#171_cat2	4_M_PHILOFONTES,{
 		cutin "ep162_est01",2;
 		mes "[Est]";
 		mes "Yeah. That's a corporation. How many companies do you have now?";
-		mes "Your president always look down on us.";
+		mes "Your president always looks down on us.";
 		next;
 		cutin "ep16_tes03",0;
 		mes "[Tes]";
@@ -2956,9 +2956,9 @@ pub_cat,160,102,5	script	Philofontes#171_cat2	4_M_PHILOFONTES,{
 		mes "The traitor is the chief security officer, Schlein, who has substantial support within the guard forces.";
 		next;
 		mes "[Aas]";
-		mes "It's these guards, let by Schlein,";
+		mes "It's these guards, led by Schlein,";
 		mes "Who currently occupies the Regenschirm.";
-		mes "Most of the armed forced join with Schlein, and they started calling themselves Heart Hunters.";
+		mes "Most of the armed forces join with Schlein, and they started calling themselves Heart Hunters.";
 		next;
 		cutin "ep171_as02",1;
 		mes "[Aas]";
@@ -3072,18 +3072,18 @@ pub_cat,163,102,3	script	Middle-Aged Man#171_cat	4_EP17_KAYA,{
 		mes "My name is Kaya. I work with the Rekenber Division.";
 		next;
 		mes "[Kaya]";
-		mes "There aren't a lot of security personal remaining in the Enterprise, because most of them betrayed Rekenber.";
+		mes "There aren't a lot of security personnel remaining in the Enterprise, because most of them betrayed Rekenber.";
 		next;
 		mes "[Kaya]";
 		mes "So now, the rest of us are doing our best to shutdown Regenschirm...";
-		mes "I've sent help requests here and there, but I haven't gotten a good replies yet.";
+		mes "I've sent help requests here and there, but I haven't gotten good replies yet.";
 		next;
 		cutin "ep16_tes01",1;
 		mes "[Tes]";
 		mes "An unusually large number of companies have contacted the Rekenber directly for support.";
 		next;
 		mes "[Tes]";
-		mes  "But as a general soldier in the Schwartz Republic, it was too difficult to handle it ourselves and eventually we took advantage of the Rebellion and the adventurer's strength.";
+		mes  "But as a general soldier in the Schwarzwald Republic, it was too difficult to handle it ourselves and eventually we took advantage of the Rebellion and the adventurer's strength.";
 		next;
 		cutin "ep171_kaya02",2;
 		mes "[Kaya]";
@@ -3091,8 +3091,8 @@ pub_cat,163,102,3	script	Middle-Aged Man#171_cat	4_EP17_KAYA,{
 		mes "There are many people who are blind to the corrupt management and others who work on their own accord.";
 		next;
 		mes "[Kaya]";
-		mes "I've came here to purge the evil from the Enterprise.";
-		mes "However, I hadn't realize these rotten people were so deeply connected in politics.";
+		mes "I've come here to purge the evil from the Enterprise.";
+		mes "However, I hadn't realized these rotten people were so deeply connected in politics.";
 		next;
 		cutin "ep171_kaya01",2;
 		mes "[Kaya]";
@@ -3103,7 +3103,7 @@ pub_cat,163,102,3	script	Middle-Aged Man#171_cat	4_EP17_KAYA,{
 		mes "[Tes]";
 		mes "Sigh, wait.";
 		mes "You're not wrong, of course, but there are separate reasons for this.";
-		mes "It look like your sister has made some kind of deal with the president.";
+		mes "It looks like your sister has made some kind of deal with the president.";
 		next;
 		cutin "ep171_kaya03",2;
 		mes "[Kaya]";
@@ -3111,7 +3111,7 @@ pub_cat,163,102,3	script	Middle-Aged Man#171_cat	4_EP17_KAYA,{
 		next;
 		cutin "ep16_tes03",1;
 		mes "[Tes]";
-		mes "Don't you think if the Enterprise had managed its properly to begin with, we wouldn't be in this situation right now?";
+		mes "Don't you think if the Enterprise had managed itself properly to begin with, we wouldn't be in this situation right now?";
 		next;
 		cutin "ep171_kaya02",2;
 		mes "[Kaya]";
@@ -3127,7 +3127,7 @@ pub_cat,163,102,3	script	Middle-Aged Man#171_cat	4_EP17_KAYA,{
 		next;
 		mes "[Tes]";
 		mes "As said they were called 'Heart Hunters'.";
-		mes "Maybe there is a connection with the previous incident. There maybe additional information we can send to Rune-Midgard.";
+		mes "Maybe there is a connection with the previous incident. There may be additional information we can send to Rune-Midgard.";
 		next;
 		mes "[Tes]";
 		mes "Kaya and I will stay here to process and relay the incoming information.";
@@ -3243,7 +3243,7 @@ pub_cat,106,69,7	script	Lazy#171_cat	4_M_LAZY,{
 		next;
 		cutin "16lei_02",0;
 		mes "[Lazy]";
-		mes "Don't you think the Vice President would only share with us ^0000CDwhat he want us to know?^000000";
+		mes "Don't you think the Vice President would only share with us ^0000CDwhat he wants us to know?^000000";
 		mes "Am I supposed to suspend all critical thinking and unquestioningly believe you?";
 		next;
 		mes "[Lazy]";
@@ -3285,7 +3285,7 @@ pub_cat,106,69,7	script	Lazy#171_cat	4_M_LAZY,{
 		mes "I have so many things to talk about. I can talk about them all day long.";
 		next;
 		mes "[Lazy]";
-		mes "Now, as you know, this conversation is business meeting, aren't the Vice President's underlings standing right behind you?";
+		mes "Now, as you know, this conversation is a business meeting, aren't the Vice President's underlings standing right behind you?";
 		npctalk "Who else is getting paid by Rekenber here? The adventurer?","",bc_self;
 		npctalk "Are you talking about me?","Aas#171_cat",bc_self;
 		next;
@@ -3316,7 +3316,7 @@ pub_cat,106,69,7	script	Lazy#171_cat	4_M_LAZY,{
 		next;
 		mes "[Lazy]";
 		mes "Until we deal with these documents, how do you expect us to trust you?";
-		mes "Why would you assume so? Nobody here believe you?";
+		mes "Why would you assume so? Nobody here believes you?";
 		next;
 		cutin "16lei_02",0;
 		mes "[Lazy]";
@@ -3332,11 +3332,11 @@ pub_cat,106,69,7	script	Lazy#171_cat	4_M_LAZY,{
 		mes "[Lazy]";
 		mes "So you searched into the Enterprise very thoroughly and your information is ^0000CD100% reliable.^000000";
 		mes "So we have to believe it unconditionally. Isn't that strange? Do you have no evidence?";
-		npctalk "I didn't know Rekenber was a such a religious group.","",bc_self;
+		npctalk "I didn't know Rekenber was such a religious group.","",bc_self;
 		next;
 		cutin "16lei_03",0;
 		mes "[Lazy]";
-		mes "I mean, if this document is credible at anyway, then you're calling me a liar, Vice President!";
+		mes "I mean, if this document is credible in any way, then you're calling me a liar, Vice President!";
 		next;
 		cutin "16lei_01",0;
 		mes "[Lazy]";
@@ -3439,7 +3439,7 @@ pub_cat,105,58,3	script	Lazy#171_cat2	4_M_LAZY,{
 		mes "If I wanted to do this, I was cautioned to proceed legally to avoid causing more frictions.";
 		next;
 		mes "[Lazy]";
-		mes "I believe the president has a relationship with the government and its businesses. So they have think carefully about this matters.";
+		mes "I believe the president has a relationship with the government and its businesses. So they have to think carefully about this matter.";
 		npctalk "That's not my style.","",bc_self;
 		next;
 		cutin "16lei_03",2;
@@ -3453,7 +3453,7 @@ pub_cat,105,58,3	script	Lazy#171_cat2	4_M_LAZY,{
 		select("Right.");
 		mes "[Lazy]";
 		mes "But, well, I need you to check this out and cooperate with the investigation. You know how I get when I get thrown paper from the head office.";
-		npctalk "I'm do disappointed. What if the adventurer gets on a battle?","",bc_self;
+		npctalk "I'm so disappointed. What if the adventurer gets on a battle?","",bc_self;
 		next;
 		cutin "16lei_03",2;
 		mes "[Lazy]";
@@ -3461,7 +3461,7 @@ pub_cat,105,58,3	script	Lazy#171_cat2	4_M_LAZY,{
 		mes "Payments are also confirmed to be monthly basis.";
 		next;
 		mes "[Lazy]";
-		mes "It's just common sense, why would a company go out their way to pay a salary to an unemployed person?";
+		mes "It's just common sense, why would a company go out of their way to pay a salary to an unemployed person?";
 		next;
 		cutin "16lei_01",2;
 		mes "[Lazy]";
@@ -3492,7 +3492,7 @@ pub_cat,105,58,3	script	Lazy#171_cat2	4_M_LAZY,{
 		cutin "16lei_03",2;
 		mes "[Lazy]";
 		mes "Who else would do the job if not me? That's why I have to investigate.";
-		mes "I have to do it in very legitimate way, Because I told him I would do it without causing friction.";
+		mes "I have to do it in a very legitimate way, because I told him I would do it without causing friction.";
 		next;
 		select("Are your results any different?");
 		cutin "16lei_01",2;
@@ -3502,7 +3502,7 @@ pub_cat,105,58,3	script	Lazy#171_cat2	4_M_LAZY,{
 		next;
 		cutin "16lei_03",2;
 		mes "[Lazy]";
-		mes "Yes, that's it. I'd like you to check again to figure out this mystery one and for all.";
+		mes "Yes, that's it. I'd like you to check again to figure out this mystery once and for all.";
 		next;
 		cutin "16lei_02",2;
 		mes "[Lazy]";
@@ -3621,7 +3621,7 @@ pub_cat,105,58,3	script	Lazy#171_cat2	4_M_LAZY,{
 		next;
 		cutin "ep171_kaya02",0;
 		mes "[Kaya]";
-		mes "Before we go on, there are two ^0000CDtwo conditions^000000 for this joint investigation.";
+		mes "Before we go on, there are ^0000CDtwo conditions^000000 for this joint investigation.";
 		mes "First, please have at least ^0000CDa minimum amount of courtesy.^000000";
 		next;
 		cutin "16lei_02",2;
@@ -3673,7 +3673,7 @@ pub_cat,105,58,3	script	Lazy#171_cat2	4_M_LAZY,{
 		cutin "ep171_kaya01",0;
 		mes "[Kaya]";
 		mes "If me, " + strcharinfo(0) + " and Daisy are going, it will be a fair investigation.";
-		mes "Will both of our determinations combined, nothing can stop us.";
+		mes "With both of our determinations combined, nothing can stop us.";
 		next;
 		cutin "16lei_03",2;
 		mes "[Lazy]";
@@ -3719,7 +3719,7 @@ pub_cat,105,58,3	script	Lazy#171_cat2	4_M_LAZY,{
 	if (isbegin_quest(17003) == 1) {
 		cutin "16lei_01",2;
 		mes "[Lazy]";
-		mes "What are you doing here?.";
+		mes "What are you doing here?";
 		mes "Let's go to the <NAVI>[Einbroch Airport]<INFO>einbroch,42,208,0,101,0</INFO></NAVI>.";
 		close3;
 	}
@@ -3735,7 +3735,7 @@ OnInit:
 pub_cat,109,71,3	script	Kaya Tos#171_cat	4_EP17_KAYA,{
 	if (isbegin_quest(17001) == 1) {
 		mes "["+ strcharinfo(0) + "]";
-		mes "Hello. I'm back is everything fine?";
+		mes "Hello. I'm back, is everything fine?";
 		next;
 		cutin "ep171_kaya01",2;
 		mes "[Kaya]";
@@ -3800,7 +3800,7 @@ pub_cat,109,71,3	script	Kaya Tos#171_cat	4_EP17_KAYA,{
 		mes "Now here's what really matters. If you do not tell the truth about what really happened, you'll not be able to get their cooperation.";
 		next;
 		mes "["+ strcharinfo(0) + "]";
-		mes "Vice President, this is all about the Enterprise. Wouldn't it be nice to clear these doubts at once and for all, and show a better image of the Enterprise?";
+		mes "Vice President, this is all about the Enterprise. Wouldn't it be nice to clear these doubts once and for all, and show a better image of the Enterprise?";
 		next;
 		cutin "ep171_kaya01",2;
 		mes "[Kaya]";
@@ -3811,7 +3811,7 @@ pub_cat,109,71,3	script	Kaya Tos#171_cat	4_EP17_KAYA,{
 		mes "I don't know everything that Lazy knows, but he seems to have better grasp at the situation than you do, Vice President.";
 		next;
 		mes "["+ strcharinfo(0) + "]";
-		mes "Lazy isn't the type of person that would spend time investigating these matter for no reason.";
+		mes "Lazy isn't the type of person that would spend time investigating these matters for no reason.";
 		unittalk getcharid(3),strcharinfo(0)+ " : If you want to build trust in the Enterprise, please reconsider.",bc_self;
 		next;
 		mes "["+ strcharinfo(0) + "]";
@@ -3832,14 +3832,14 @@ pub_cat,109,71,3	script	Kaya Tos#171_cat	4_EP17_KAYA,{
 		cutin "",255;
 		mes "["+ strcharinfo(0) + "]";
 		mes "As Lazy said, he doesn't trust your findings.";
-		mes "If you can't believe in each other results, why don't you guys start from the beginning?";
+		mes "If you can't believe in each other's results, why don't you guys start from the beginning?";
 		next;
 		mes "["+ strcharinfo(0) + "]";
 		mes "If you both investigate the differences between the reports, you'll know for sure which is accurate. A compromise must be done here.";
 		next;
 		cutin "ep171_kaya02",2;
 		mes "[Kaya]";
-		mes "That's valid argument. But do I need to go too? I would prefer talking to you.";
+		mes "That's a valid argument. But do I need to go too? I would prefer talking to you.";
 		next;
 		cloakoffnpc "Lazy#171_cat",getcharid(0);
 		cloakonnpc "Lazy#171_cat2",getcharid(0);
@@ -4021,7 +4021,7 @@ sp_rudus,193,284,0	script	Rookie#171_rudus	4_M_ROOKIE,{
 		cutin "16loo_03",2;
 		mes "[Rookie]";
 		mes "Hey... So you found a watchtower and Small Hole?";
-		mes "A Small Hole so small, that a human couldn't have pass it? Ahaha...";
+		mes "A Small Hole so small, that a human couldn't have passed it? Ahaha...";
 		mes "That's too bad.";
 		next;
 		cutin "16loo_01",2;
@@ -4453,7 +4453,7 @@ function	script	171_worker_talk	{
 		case 3: .@talk$ = "It looks like it's these guys."; break;
 		case 4: .@talk$ = "What a mess!"; break;
 		case 5: .@talk$ = "You didn't? Then please get out!"; break;
-		case 6: .@talk$ = "Why are messing with someone else's home?"; break;
+		case 6: .@talk$ = "Why are you messing with someone else's home?"; break;
 		case 7: .@talk$ = "Are you planning to bring more?"; break;
 		case 8: .@talk$ = "I can't get in here anymore!"; break;
 		case 9: .@talk$ = "I can see your eyes!"; break;
@@ -4515,7 +4515,7 @@ function	script	171_worker_talk	{
 		case 65: .@talk$ = "I don't think he is."; break;
 		case 66: .@talk$ = "That's true."; break;
 		case 67: .@talk$ = "Someone else might look better?"; break;
-		case 68: .@talk$ = "Do we look like an idiots to you? Are you planning to use us?"; break;
+		case 68: .@talk$ = "Do we look like idiots to you? Are you planning to use us?"; break;
 		case 69: .@talk$ = "Take your time."; break;
 		case 70: .@talk$ = "Oh, look at that! Now the president is here~"; break;
 		case 71: .@talk$ = "He's not the president, he's from the office of the president."; break;
@@ -4535,7 +4535,7 @@ function	script	171_worker_talk	{
 		case 85: .@talk$ = "Hey, don't move!"; break;
 		case 86: .@talk$ = "Well, now it's a big deal."; break;
 		case 87: .@talk$ = "The senior researcher is here."; break;
-		case 88: .@talk$ = "Did our researcher always had such a personality?"; break;
+		case 88: .@talk$ = "Did our researcher always have such a personality?"; break;
 		case 89: .@talk$ = "Well, I never had a word with her, did you?"; break;
 		case 90: .@talk$ = "What's the matter?"; break;
 		case 91: .@talk$ = "Oh!!! What is all this!"; break;
@@ -4633,7 +4633,7 @@ sp_cor,168,81,7	script	Advance Squad#171_rvs_1	4_F_REBELLION3,{
 		mes "Are you threatening us now?";
 		171_worker_talk(10,.@man$);
 		next;
-		select("What's going in?");
+		select("What's going on?");
 		mes "[Advance Squad]";
 		mes "Aah! You're alive! Adventurer! Is anyone with you?";
 		171_worker_talk(11,.@poor$);
@@ -4702,7 +4702,7 @@ sp_cor,168,81,7	script	Advance Squad#171_rvs_1	4_F_REBELLION3,{
 		next;
 		mes "[Advance Squad]";
 		mes "Perhaps you don't know, but this ^0000FFlab was doing illegal experiments.^000000";
-		mes "We have came to arrest the people responsible in cooperation with the Government and Rekenber.";
+		mes "We have come to arrest the people responsible in cooperation with the Government and Rekenber.";
 		next;
 		mes "[Worker]";
 		mes "What? What do you mean illegal experiments? Can you tell us where these illegal experiments were done?";
@@ -4735,7 +4735,7 @@ sp_cor,168,81,7	script	Advance Squad#171_rvs_1	4_F_REBELLION3,{
 		171_worker_talk(32,.@old$);
 		next;
 		mes "[Worker]";
-		mes "How many researcher are like us!";
+		mes "How many researchers are like us!";
 		mes "They can't keep this place running without us!";
 		171_worker_talk(33,.@moc$);
 		next;
@@ -4804,7 +4804,7 @@ sp_cor,168,81,7	script	Advance Squad#171_rvs_1	4_F_REBELLION3,{
 		mes "Head to the safe location, hurry!";
 		close;
 	}
-	mes "[Advanced Team]";
+	mes "[Advance Squad]";
 	mes "Adventurer, it's dangerous here. Proceed to the safe location.";
 	close;
 
@@ -4962,7 +4962,7 @@ sp_cor,165,79,1	script	Kaya#171_rvs_1	4_EP17_KAYA,{
 		171_worker_talk(69,.@old$);
 		next;
 		mes "[Tes]";
-		mes "Hello everyone. My name is Tes, I'm fron the office of the President of Schwarzwald.";
+		mes "Hello everyone. My name is Tes, I'm from the office of the President of Schwarzwald.";
 		171_worker_talk(70,.@poor$);
 		171_worker_talk(71,.@moc$);
 		next;
@@ -4973,7 +4973,7 @@ sp_cor,165,79,1	script	Kaya#171_rvs_1	4_EP17_KAYA,{
 		next;
 		mes "[Tes]";
 		mes "The Regenschirm lab, back at Rekenber, was involved with similar experiments and it caused a turmoil.";
-		mes "If you refuse to cooperate, you will be charged with illegal acts and  your refusal to cooperate.";
+		mes "If you refuse to cooperate, you will be charged with illegal acts and your refusal to cooperate.";
 		171_worker_talk(72,.@poor$);
 		next;
 		cutin "",255;
@@ -4990,7 +4990,7 @@ sp_cor,165,79,1	script	Kaya#171_rvs_1	4_EP17_KAYA,{
 		171_worker_talk(75,.@cook$);
 		next;
 		mes "[Worker]";
-		mes "What gives you the right to just come here and charge us? We've been living her quietly for years. Did we sin?";
+		mes "What gives you the right to just come here and charge us? We've been living here quietly for years. Did we sin?";
 		171_worker_talk(76,.@moc$);
 		next;
 		cutin "ep16_tes02",2;
@@ -5434,7 +5434,7 @@ sp_cor,170,84,3	script	Worker#171_rvs_3	4_M_05,{
 
 sp_cor,164,82,5	script	Worker#171_rvs_4	4_M_DSTMAN,{
 	mes "[Worker]";
-	mes "Today is supposed to be day off, but what is this! Are you responsible for it commotion?";
+	mes "Today is supposed to be day off, but what is this! Are you responsible for the commotion?";
 	close;
 
 OnInit:
@@ -5531,7 +5531,7 @@ sp_cor,122,141,5	script	Tes#171_cor_0	4_M_PHILOFONTES,{
 		cutin "ep171_kaya01",2;
 		mes "[Kaya]";
 		mes "Take a look at the condition of the injured.";
-		npctalk "Take a at the condition of the injured.","Kaya Tos#171_cor2",bc_self;
+		npctalk "Take a look at the condition of the injured.","Kaya Tos#171_cor2",bc_self;
 		cloakonnpc "Aas#171_cor2",getcharid(0);
 		cloakoffnpc "Aas#171_cor",getcharid(0);
 		sleep2 1000;
@@ -5551,7 +5551,7 @@ sp_cor,122,141,5	script	Tes#171_cor_0	4_M_PHILOFONTES,{
 		next;
 		cutin "ep16_tes01",2;
 		mes "[Tes]";
-		mes "It was stupid thing to come and attack directly. What are they studying?";
+		mes "It was a stupid thing to come and attack directly. What are they studying?";
 		unittalk getcharid(3),strcharinfo(0) + " : I'd rather say the combatants on both sides were wrong.";
 		next;
 		cutin "",255;
@@ -5678,12 +5678,12 @@ sp_cor,137,146,3	script	Kaya Tos#171_cor	4_EP17_KAYA,{
 		mes "I think this lab has also been doing illegal experiments. So... could I ask you a favor?";
 		next;
 		mes "[Kaya]";
-		mes "I think this is the laboratory where the ^0000FFmissing people were sent to.^000000 Besides the people in this area, there might be other that we can't see right now.";
+		mes "I think this is the laboratory where the ^0000FFmissing people were sent to.^000000 Besides the people in this area, there might be others that we can't see right now.";
 		next;
 		select("....");
 		mes "[Kaya]";
 		mes "I would like you to ^0000FFcontinue investigating Patrick Kaufmann's case.^000000";
-		mes "If he worked here, the others might people here know something about him.";
+		mes "If he worked here, the other people here might know something about him.";
 		next;
 		cutin "ep171_kaya02",2;
 		mes "[Kaya]";
@@ -5743,7 +5743,7 @@ sp_cor,137,146,3	script	Kaya Tos#171_cor	4_EP17_KAYA,{
 		next;
 		cutin "ep171_kaya02",2;
 		mes "[Kaya]";
-		mes "I'm sorry to keep asking these hard task for you. If you can bring me their bracelets, I will reward you.";
+		mes "I'm sorry to keep asking these hard tasks for you. If you can bring me their bracelets, I will reward you.";
 		next;
 		cutin "ep171_kaya01",2;
 		mes "[Kaya]";
@@ -5795,7 +5795,7 @@ sp_cor,135,147,3	script	Aas#171_cor	4_EP17_AS,{
 	}
 	if (isbegin_quest(17018) == 0) {
 		cutin "ep171_as02",2;
-		mes "[Ashley]";
+		mes "[Aas]";
 		mes "I honestly had no idea this place was hidden here. How the hell did they manage to avoid the surrounding people's attention?";
 		close3;
 	}
@@ -5938,7 +5938,7 @@ sp_cor,135,147,3	script	Aas#171_cor	4_EP17_AS,{
 		mes "What? Are we even strong enough to eat food?";
 		next;
 		mes "[Worker]";
-		mes "No way... we know where to catch the fishes... where the good mushrooms are... where the best spots for the bathroom are... you guy don't know any of that.";
+		mes "No way... we know where to catch the fishes... where the good mushrooms are... where the best spots for the bathroom are... you guys don't know any of that.";
 		npctalk "We're all going to die here.","Worker#171_rvs_13",bc_self;
 		next;
 		mes "[Worker]";
@@ -5992,7 +5992,7 @@ sp_cor,135,147,3	script	Aas#171_cor	4_EP17_AS,{
 		mes "There were some traps set up, and some of us were injured because of it.";
 		next;
 		mes "[Search Team]";
-		mes "The Advanced Team has difficulty searching everything on its own,";
+		mes "The Advance Squad has difficulty searching everything on its own,";
 		mes "the adventurer's help would be appreciated! Please join the Search Team on the <NAVI>[left]<INFO>sp_cor,108,130,0,101,0</INFO></NAVI>!";
 		getexp 300000,300000;
 		completequest 17018;
@@ -6033,7 +6033,7 @@ sp_cor,135,147,3	script	Aas#171_cor	4_EP17_AS,{
 		next;
 		select("I'm going to Rudus.");
 		mes "[Aas]";
-		mes "Already? You've been there for a while today, right? I know it's not easy,You should take a break.";
+		mes "Already? You've been there for a while today, right? I know it's not easy, You should take a break.";
 		next;
 		mes "[Aas]";
 		mes "I need some time to sort out the bracelets that you've brought earlier.";
@@ -6729,7 +6729,7 @@ sp_cor,135,216,5	script	Rookie#rm171_1	4_M_ROOKIE,{
 		next;
 		npctalk "Rookie: Okay, good job! Don't worry. I'll take care of you.", "Rookie#rm171_1", bc_self;
 		cutin "162elena_01",2;
-		mes "[Elena]";
+		mes "[Elena Volkova]";
 		mes "Hm...";
 		next;
 		cutin "16loo_01",2;
@@ -6961,7 +6961,7 @@ sp_cor,255,285,1	script	Rookie#rm171_2	4_M_ROOKIE,{
 		setquest 18000;
 		next;
 		mes "[Rookie]";
-		mes "I'll open the door anytime you need to need, adventurer. Just let me know.";
+		mes "I'll open the door anytime you need to, adventurer. Just let me know.";
 		close3;
 	}
 	if (ep17_2_main == 1) {
@@ -6984,7 +6984,7 @@ sp_cor,255,285,1	script	Rookie#rm171_2	4_M_ROOKIE,{
 		mes "It's a giant sewer. If you walk along the sewer, you'll find a huge sewage treatment plant inside.";
 		next;
 		mes "[Rookie]";
-		mes "If you go past the sewage treatment plant, there is a one huge magic power plant inside.";
+		mes "If you go past the sewage treatment plant, there is one huge magic power plant inside.";
 		mes "It seems that power plant supports the entire mansion.";
 		next;
 		mes "[Rookie]";
@@ -6997,7 +6997,7 @@ sp_cor,255,285,1	script	Rookie#rm171_2	4_M_ROOKIE,{
 		mes "They seem to be having a hard time because of the intruders.";
 		next;
 		mes "[Rookie]";
-		mes "Many other volunteer adventurer have entered before us.";
+		mes "Many other volunteer adventurers have entered before us.";
 		mes "The sewage plant is quite complicated and you could get lost.";
 		next;
 		mes "[Rookie]";
@@ -7123,7 +7123,7 @@ sp_cor,224,77,3	script	Researcher#171_rvs_0	4_F_SCIENCE,{
 		mes "Well... in short, it was to feed the study animals, I was growing super vegetables that would sustain the animals for life.";
 		next;
 		mes "[Researcher]";
-		mes "Processing and refining the vegetables... with these... what were they trying to do?? Did they try solve the hunger problems?";
+		mes "Processing and refining the vegetables... with these... what were they trying to do?? Did they try to solve the hunger problems?";
 		mes "Actually, I don't know. Maybe you do.";
 		next;
 		mes "[Researcher]";
@@ -7194,7 +7194,7 @@ sp_cor,151,180,5	script	Worker#171_rvs_15	4_M_RUSMAN2,{
 		next;
 		select("Well, it says you're on vacation.");
 		mes "[Marcus]";
-		mes "Vacation? I've been working everyday since I've came here. What makes you say that?";
+		mes "Vacation? I've been working everyday since I came here. What makes you say that?";
 		npctalk "That's new to me.","",bc_self;
 		next;
 		select("I'm investigating missing people.");
@@ -7203,7 +7203,7 @@ sp_cor,151,180,5	script	Worker#171_rvs_15	4_M_RUSMAN2,{
 		next;
 		select("I can forward your letters for you.");
 		mes "[Marcus]";
-		mes "Really... you'd do that for me.... if we had meet sooner, we'd have been long life friends. If you need help with anything, let me know.";
+		mes "Really... you'd do that for me.... if we had met sooner, we'd have been long life friends. If you need help with anything, let me know.";
 		next;
 		select("Do you know Patrick Kaufmann?");
 		mes "[Marcus]";
@@ -7271,7 +7271,7 @@ sp_cor,70,263,5	script	Worker#171_rvs_16	4_M_02,{
 		npctalk "I can't understand how people who are so smart can be so dirty and messy.";
 		next;
 		mes "[Worker]";
-		mes "How can they call themselves real people if they can't even throw their trash in proper places. Maybe there piles left behind in the mountains.";
+		mes "How can they call themselves real people if they can't even throw their trash in proper places. Maybe there are piles left behind in the mountains.";
 		next;
 		select("Do you also burn the contaminated materials?");
 		mes "[Worker]";
@@ -7366,7 +7366,7 @@ OnInit:
 sp_rudus,15,280,5	script	Discarded Person#171_rudus	4_F_MUT1,{
 	if (isbegin_quest(17025) == 1) {
 		mes "[Discarded Person]";
-		mes "A 1:2 ratio might better... No it's better not to experiment. I think you're right.";
+		mes "A 1:2 ratio might be better... No it's better not to experiment. I think you're right.";
 		next;
 		select("Oh, woah, hello?? It's ok I don't mind!");
 		mes "[Discarded Person]";
@@ -7383,7 +7383,7 @@ sp_rudus,15,280,5	script	Discarded Person#171_rudus	4_F_MUT1,{
 		mes "You want to know why a person who led experiments was thrown out in a dumpster and abandoned.";
 		next;
 		mes "[Discarded Person]";
-		mes "My only goal is being successful, and I've done all sort of things.";
+		mes "My only goal is being successful, and I've done all sorts of things.";
 		mes "That's a proper ending for me don't you think?";
 		next;
 		mes "[Discarded Person]";
@@ -7395,7 +7395,7 @@ sp_rudus,15,280,5	script	Discarded Person#171_rudus	4_F_MUT1,{
 		mes "Because the lab was crushed, toxic substances sprung up all over the place.";
 		next;
 		mes "[Discarded Person]";
-		mes "Eheh. So I'm just going to wait here and die like this. I wanted to surprise the would with my research, but I ended up living here instead.";
+		mes "Eheh. So I'm just going to wait here and die like this. I wanted to surprise the world with my research, but I ended up living here instead.";
 		next;
 		select("Are there any other people here?");
 		mes "[Discarded Person]";
@@ -7432,7 +7432,7 @@ sp_rudus,15,280,5	script	Discarded Person#171_rudus	4_F_MUT1,{
 		mes "I don't have much to do, but I've looked through this place and I haven't seen anyone by that that... you know what I mean?";
 		next;
 		mes "[Discarded Person]";
-		mes "You should try and look for an ^0000FFIdentification Bracelet^000000 in the pile of garbage. DO you know what it is?";
+		mes "You should try and look for an ^0000FFIdentification Bracelet^000000 in the pile of garbage. Do you know what it is?";
 		mes "The wrist band is a bracelet. The names of the specimens are written on it.";
 		next;
 		mes "[Discarded Person]";
@@ -7451,7 +7451,7 @@ sp_rudus,15,280,5	script	Discarded Person#171_rudus	4_F_MUT1,{
 		next;
 		mes "[Discarded Person]";
 		mes "For now, my foot is like this, but the other leg will change soon.";
-		mes "Then both of my arms... and at the end... can you still call me humans?";
+		mes "Then both of my arms... and at the end... can you still call me human?";
 		next;
 		mes "[Discarded Person]";
 		mes "Even if I received treatments, there's no chance I'd survive. I know this well. Wouldn't it be best for me to have a quiet life here without anyone?";
@@ -7504,7 +7504,7 @@ sp_rudus,55,137,3	script	Suspicious Evidence#171_rudus_0	4_ENERGY_BLACK,{
 		case 0:
 		case 1:
 			mes "[" + strcharinfo(0) + "]";
-			mes "I looked through the garbage and found several identification bracelet. Let's look elsewhere.";
+			mes "I looked through the garbage and found several identification bracelets. Let's look elsewhere.";
 			next;
 			mes "[" + strcharinfo(0) + "]";
 			mes "I don't think there's anything here related to Kaufmann.";
@@ -7515,7 +7515,7 @@ sp_rudus,55,137,3	script	Suspicious Evidence#171_rudus_0	4_ENERGY_BLACK,{
 			break;
 		case 3:
 			mes "[" + strcharinfo(0) + "]";
-			mes "I digged a bracelet buried in a pile of garbage. This seems to be an identification bracelet from the experiments. It says... Pat... Patrick... Kauf...man.";
+			mes "I dug a bracelet buried in a pile of garbage. This seems to be an identification bracelet from the experiments. It says... Pat... Patrick... Kauf...man.";
 			next;
 			mes "[" + strcharinfo(0) + "]";
 			mes "This is Patrick Kaufmann's bracelet... let's go back to <NAVI>[Kaya]<INFO>sp_cor,136,146,0,101,0</INFO></NAVI>.";
@@ -7591,7 +7591,7 @@ sp_cor,163,56,4	script	Est#171_ocp	4_F_ESTLOVELOY,{
 	if (isbegin_quest(12452) == 1) {
 		mes "^FF0000Please note that, any abnormal monster handling inside the instance such as taming is not considered normal and may hinder the instance progress.^000000";
 		next;
-		mes "^FF0000In beginners mode, the player transform into a monster. Please not that existing transformation effect will disappear after entering and proceeding.^000000";
+		mes "^FF0000In beginners mode, the player transform into a monster. Please note that existing transformation effect will disappear after entering and proceeding.^000000";
 		next;
 		cutin "ep162_est01",2;
 		mes "[Est]";
@@ -7906,7 +7906,7 @@ sp_cor,155,94,3	script	Juslan#171_daily_merc	4_M_GUNSLINGER3,{
 		break;
 	case 1:
 		mes "[Juslan]";
-		mes "Please handle 15 ^0000FFHeart Hunter Bellares and  Heart Hunter Sanares.^000000";
+		mes "Please handle 15 ^0000FFHeart Hunter Bellares and Heart Hunter Sanares.^000000";
 		mes "I want to get battle information.";
 		next;
 		mes "[Juslan]";
@@ -7944,14 +7944,14 @@ sp_cor,155,94,3	script	Juslan#171_daily_merc	4_M_GUNSLINGER3,{
 	next;
 	if (select("Let's do it.:That sounds like trouble.") == 2) {
 		mes "[Juslan]";
-		mes "It will  be. Huh.";
+		mes "It will be. Huh.";
 		mes "The adventurer should take a break.";
 		mes "Your body must be tired.";
 		close;
 	}
 	mes "[Juslan]";
 	mes "That's good to hear.";
-	mes "Will you able to deal with Heart Hunter Bellares and Sanares properly?";
+	mes "Will you be able to deal with Heart Hunter Bellares and Sanares properly?";
 	mes "Please hunt down 15 of each Heart Hunters.";
 	next;
 	mes "[Juslan]";
@@ -8546,7 +8546,7 @@ sp_cor,136,180,3	script	Worker#171_rvs_24	1_M_JOBGUIDER,{
 }
 
 sp_cor,138,180,3	script	Worker#171_rvs_25	1_F_02,{
-	npctalk "My dog ran away from the camp and he hasn't came back. I have to go look for him.","",bc_self;
+	npctalk "My dog ran away from the camp and he hasn't come back. I have to go look for him.","",bc_self;
 	end;
 }
 
@@ -8583,7 +8583,7 @@ sp_cor,153,260,3	script	Scout#171_rvs_31	4_F_REBELLION3,{
 }
 
 sp_cor,166,139,3	script	Scout#171_rvs_32	4_M_GUNSLINGER3,{
-	npctalk "It's a pod lot? I'd love to eat been noodles~ But we can't eat them yet. I wish we could...","",bc_self;
+	npctalk "It's a pod lot? I'd love to eat bean noodles~ But we can't eat them yet. I wish we could...","",bc_self;
 	end;
 }
 
@@ -8719,7 +8719,7 @@ pub_cat,63,69,5	script	Guest#171_pub_6	4_M_ROGUE,{
 }
 
 pub_cat,53,69,5	script	Guest#171_pub_7	4_M_RACHMAN1,{
-	npctalk "When should I try to sell this stuffs?","",bc_self;
+	npctalk "When should I try to sell this stuff?","",bc_self;
 	end;
 }
 
