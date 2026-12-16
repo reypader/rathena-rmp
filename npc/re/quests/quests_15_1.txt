@@ -183,7 +183,7 @@ moc_para01,38,175,5	script	Secretary Lime Evenor#evtat01	4_F_EDEN_OFFICER,{
 		mes "It seems everything went smoothly with the Captain.";
 		mes "Let's move to the central room, shall we?";
 		mes "We have a guest waiting";
-		mes "to talk us about something.";
+		mes "to talk to us about something.";
 		close3;
 	case 4:
 		cutin "laime_evenor01.bmp",2;
@@ -777,7 +777,7 @@ verus04,179,165,5	script	Commander Louis#atnd07	4_M_LGTGUARD,{
 				mes "[Louis]";
 				mes "Good.";
 				mes "Thank you in advance.";
-				mes "When you're done, you can report the results to Manager Michell in the eastern ruins.";
+				mes "When you're done, you can report the results to Manager Michelle in the eastern ruins.";
 				mes "Happy hunting.";
 				setquest 7611;// Passage Cleaning
 				close;
@@ -785,7 +785,7 @@ verus04,179,165,5	script	Commander Louis#atnd07	4_M_LGTGUARD,{
 			case 1:
 				mes "Thank you.";
 				mes "Move through the tunnel and get rid of monsters in there.";
-				mes "When you're done, please report the results to Manager Michell in the eastern ruins.";
+				mes "When you're done, please report the results to Manager Michelle in the eastern ruins.";
 				close;
 			case 2:
 				mes "Did you take care of monsters in the tunnel and the ruins?";
@@ -812,7 +812,7 @@ verus04,179,165,5	script	Commander Louis#atnd07	4_M_LGTGUARD,{
 			next;
 			mes "[Louis]";
 			mes "If you're planning to go outside, you might as well take the task, killing two birds with one stone.";
-			mes "And you can report the results to Manager Michell in the eastern ruins.";
+			mes "And you can report the results to Manager Michelle in the eastern ruins.";
 			close;
 		}
 	case 3:
@@ -844,7 +844,7 @@ verus04,179,165,5	script	Commander Louis#atnd07	4_M_LGTGUARD,{
 				mes "It'll be great if you can find something from machines you destroy.";
 				close;
 			case 2:
-				mes "Things seems to have settled.";
+				mes "Things seem to have settled.";
 				mes "The workers will resume their work soon.";
 				mes "They're not fighters, so they're usually passive in times like this.";
 				next;
@@ -1169,7 +1169,7 @@ verus04,141,193,5	script	Archaeologist Aures#atnd09	4_M_OLDSCHOLAR,{
 				cutin "verus_aures.bmp",0;
 				mes "[Aures]";
 				mes "You came back at the right time.";
-				mes "I've made some progress with my research with the Power Control Devices you brought.";
+				mes "I've made some progress with my research with the Operation Control Devices you brought.";
 				next;
 				mes "[Aures]";
 				mes "I just finished writing a report about it";
@@ -1185,7 +1185,7 @@ verus04,141,193,5	script	Archaeologist Aures#atnd09	4_M_OLDSCHOLAR,{
 			}
 			cutin "verus_aures.bmp",0;
 			mes "[Aures]";
-			mes "Ian is working on Power Control Devices.";
+			mes "Ian is working on Operation Control Devices.";
 			mes "Lloyd is working on the power supply for the devices.";
 			next;
 			mes "[Aures]";
@@ -1214,7 +1214,7 @@ verus04,141,193,5	script	Archaeologist Aures#atnd09	4_M_OLDSCHOLAR,{
 			erasequest 7618;// Reporting the Results - Down
 			mes "[Aures]";
 			mes "It's time we write another report.";
-			mes "I'll do it after I'm done studying Power Control Devices.";
+			mes "I'll do it after I'm done studying Operation Control Devices.";
 			close3;
 		}
 	}
@@ -1326,7 +1326,7 @@ verus04,144,193,3	script	Ian Atnad#ep152	4_M_IAN,{
 	case 7:
 		if (countitem(6749) < 20) {// Power_Control_Device
 			cutin "verus_ian01.bmp",2;
-			mes "20 Power Control Devices.";
+			mes "20 Operation Control Devices.";
 			mes "Should be no problem for one who is recommended by that supposedly great person, should it?";
 			mes "Hm.";
 			close3;
@@ -1356,10 +1356,10 @@ verus04,144,193,3	script	Ian Atnad#ep152	4_M_IAN,{
 		cutin "verus_aures.bmp",0;
 		mes "[Aures]";
 		mes "You will probably focus on this kind of work in the future.";
-		mes "We wanted to study these operation devices butwe didn't know how terrifying those machines were.";
+		mes "We wanted to study these operation devices but we didn't know how terrifying those machines were.";
 		next;
 		mes "[Aures]";
-		mes "I will write the report soon so I will ask for you help then as well.";
+		mes "I will write the report soon so I will ask for your help then as well.";
 		delitem 6749, countitem(6749);// Power_Control_Device
 		erasequest 7615;// Core Collection
 		setquest 7619;// Assisting the Excavation Team
@@ -1374,7 +1374,7 @@ verus04,144,193,3	script	Ian Atnad#ep152	4_M_IAN,{
 	case 8:
 		cutin "verus_ian01.bmp",2;
 		mes "...I still don't trust you.";
-		mes "There's a thing called a contract so I'd like it you just quietly keep working.";
+		mes "There's a thing called a contract so I'd like it if you just quietly keep working.";
 		next;
 		mes "[Ian Atnad]";
 		mes "You're expecting a word of thanks to come out of me...";
@@ -1445,7 +1445,7 @@ verus04,144,193,3	script	Ian Atnad#ep152	4_M_IAN,{
 		next;
 		cutin "verus_ian01.bmp",2;
 		mes "[Ian Atnad]";
-		mes "If it's hard for you find it with that dimwitted head of yours then try to ask others at least!";
+		mes "If it's hard for you to find it with that dimwitted head of yours then try to ask others at least!";
 		mes "Something that will suit my taste.";
 		close3;
 	case 16:
@@ -1850,7 +1850,7 @@ verus04,144,193,3	script	Ian Atnad#ep152	4_M_IAN,{
 			cutin "ep15_tatio01.bmp",0;
 			mes "[Rekenber Chief Secretary]";
 			mes "The chairman wants to meet all of you.";
-			mes "Come and visit the headquarters in Rihrtarzen anytime.";
+			mes "Come and visit the headquarters in Lighthalzen anytime.";
 			next;
 			mes "[Rekenber Chief Secretary]";
 			mes "It would be better if you could visit as soon as possible..";
@@ -1868,7 +1868,7 @@ verus04,144,193,3	script	Ian Atnad#ep152	4_M_IAN,{
 			next;
 			mes "[Rekenber Chief Secretary]";
 			mes "We invited you to discuss the details of that issue as well.";
-			mes "So it would better to visit soon, would it not?";
+			mes "So it would be better to visit soon, would it not?";
 			mes "We will be waiting.";
 			next;
 			cutin "verus_aures.bmp",0;
@@ -1969,7 +1969,7 @@ verus04,144,193,3	script	Ian Atnad#ep152	4_M_IAN,{
 S_Daily:
 	mes "[Ian Atnad]";
 	mes "The excavation project?";
-	mes ".. do you mean the Power Control Device?";
+	mes ".. do you mean the Operation Control Device?";
 	next;
 	mes "[Ian Atnad]";
 	switch( checkquest(7616,PLAYTIME) ) {// Core Collection - Down
@@ -1977,19 +1977,19 @@ S_Daily:
 		if (isbegin_quest(7615) == 0) {// Core Collection
 			cutin "verus_ian01.bmp",2;
 			mes "Are you talking about today's work?";
-			mes "It may be obvious but it is to look for Power Control Devices.";
+			mes "It may be obvious but it is to look for Operation Control Devices.";
 			mes "...";
 			mes "..You don't have to do it if you don't want to.";
 			next;
-			if (select( "I will look for Power Control Devices.", "It is too hard." ) == 1) {
+			if (select( "I will look for Operation Control Devices.", "It is too hard." ) == 1) {
 				mes "[Ian Atnad]";
 				mes "You? You definitely said you will find them yourself?";
 				mes "I have no reason to reject this offer.";
 				mes "Since you said you will do it yourself.";
 				next;
 				mes "[Ian Atnad]";
-				mes "Collect 20 Power Control Devices this time as well.";
-				mes "If we can unravel the secret of Power Control Devices...";
+				mes "Collect 20 Operation Control Devices this time as well.";
+				mes "If we can unravel the secret of Operation Control Devices...";
 				mes "We should be able to fix the broken ones and use them ourselves, right?";
 				mes "It will be fun.";
 				next;
@@ -2006,7 +2006,7 @@ S_Daily:
 		}
 		if (countitem(6749) < 20) {// Power_Control_Device
 			mes "It's always the same.";
-			mes "It's ^4d4dff20 Power Control Devices^000000.";
+			mes "It's ^4d4dff20 Operation Control Devices^000000.";
 			mes "Since we're already here, I want to do this right so try not to mess up.";
 			return;
 		}
@@ -2031,7 +2031,7 @@ S_Daily:
 		return;
 	case 2:
 		erasequest 7616;// Core Collection - Down
-		mes "The Power Control Devices we recovered in the past are all broken.";
+		mes "The Operation Control Devices we recovered in the past are all broken.";
 		mes "They couldn't withstand all the experiments.";
 		mes "Just like the ones now.";
 		next;
@@ -2450,7 +2450,7 @@ verus04,133,212,4	script	Police Chief Kesler#EP15_1	2_M_SWORDMASTER,{
 	if (countitem(6753) < 1)// Sign_Of_Destruction
 		.@menu$[0] = "What should I beware while in Phantasmagorika";
 	else
-		.@menu$[1] = "I brought Doom Tokens.";
+		.@menu$[1] = "I brought Tokens Of Destruction.";
 	switch( select( "The Phantasmagorika Police?", "Is there anything I can do to help?", .@menu$[0], .@menu$[1], "Nothing." ) ) {
 	case 1:
 		emotion ET_SCRATCH;
@@ -2503,7 +2503,7 @@ verus04,133,212,4	script	Police Chief Kesler#EP15_1	2_M_SWORDMASTER,{
 			mes "Wow, you're the first person to ever offer help. We're spread thin, dealing with the Doom Prayers and everything else at the same time.";
 			next;
 			mes "[Police Chief Kesler]";
-			mes "I haven't had time to hear about the work-related difficulties trat the members of my unit may be experiencing.";
+			mes "I haven't had time to hear about the work-related difficulties that the members of my unit may be experiencing.";
 			next;
 			mes "[Police Chief Kesler]";
 			mes "Could you make a tour around Phantasmagorika and talk to the police officers?";
@@ -2568,7 +2568,7 @@ verus04,133,212,4	script	Police Chief Kesler#EP15_1	2_M_SWORDMASTER,{
 		next;
 		emotion ET_FRET;
 		mes "[Police Chief Kesler]";
-		mes "But those Doom Payers are making it impossible. Bah! %$#@#$#@";
+		mes "But those Doom Prayers are making it impossible. Bah! %$#@#$#@";
 		next;
 		mes "[Police Chief Kesler]";
 		mes "I'm going bald, worrying over them so much. I didn't have much hair to begin with.";
@@ -2586,22 +2586,22 @@ verus04,133,212,4	script	Police Chief Kesler#EP15_1	2_M_SWORDMASTER,{
 	case 4:
 		if (isbegin_quest(5304) == 2) {
 			mes "[Police Chief Kesler]";
-			mes "Oh, didn't you bring some Doom Tokens a while ago?";
+			mes "Oh, didn't you bring some Tokens Of Destruction a while ago?";
 			next;
 			mes "[Police Chief Kesler]";
 			mes "I guess you haven't left? You must like being here. So do I. Hah hah hah!";
 			while(1) {
 				next;
-				switch( select( "What can I get in exchange for Doom", "Give Doom Tokens.", "Nothing." ) ) {
+				switch( select( "What can I get in exchange for Doom", "Give Tokens Of Destruction.", "Nothing." ) ) {
 				case 1:
 					mes "[Police Chief Kesler]";
-					mes "I remember telling you this when you first brought Doom Tokens, but all right, I don't mind telling you again.";
+					mes "I remember telling you this when you first brought Tokens Of Destruction, but all right, I don't mind telling you again.";
 					next;
 					mes "[Police Chief Kesler]";
-					mes "Doom Tokens are exchangeable with Packing Envelope that is often found in the excavation site.";
+					mes "Tokens Of Destruction are exchangeable with Packed Envelope that is often found in the excavation site.";
 					next;
 					mes "[Police Chief Kesler]";
-					mes "Scholars have found out the envelop activates various effects when opened.";
+					mes "Scholars have found out the envelope activates various effects when opened.";
 					next;
 					mes "[Police Chief Kesler]";
 					mes "The duration of the effects is short, but it's still better than nothing.";
@@ -2613,7 +2613,7 @@ verus04,133,212,4	script	Police Chief Kesler#EP15_1	2_M_SWORDMASTER,{
 					delitem 6753, .@amount;
 					getitem 22611, .@reward_amount;// Packed_Envelope
 					mes "[Police Chief Kesler]";
-					mes "You've brought " + .@amount + " Doom Tokens. I can give you " + .@reward_amount + " Packing Envelopes.";
+					mes "You've brought " + .@amount + " Tokens Of Destruction. I can give you " + .@reward_amount + " Packed Envelopes.";
 					next;
 					mes "[Police Chief Kesler]";
 					mes "Thank you, and keep up the good work.";
@@ -2621,14 +2621,14 @@ verus04,133,212,4	script	Police Chief Kesler#EP15_1	2_M_SWORDMASTER,{
 				case 3:
 					emotion ET_SCRATCH;
 					mes "[Police Chief Kesler]";
-					mes "Um, didn't you say you had Doom Tokens?";
+					mes "Um, didn't you say you had Tokens Of Destruction?";
 					close;
 				}
 			}
 		}
 		emotion ET_HUK;
 		mes "[Police Chief Kesler]";
-		mes "Oh, the Doom Prayers carry this ^F8081EDoom Token^000000.";
+		mes "Oh, the Doom Prayers carry this ^F8081EToken Of Destruction^000000.";
 		next;
 		mes "[Police Chief Kesler]";
 		mes "Where did you find this?";
@@ -2646,9 +2646,9 @@ verus04,133,212,4	script	Police Chief Kesler#EP15_1	2_M_SWORDMASTER,{
 		next;
 		emotion ET_SURPRISE;
 		mes "[Police Chief Kesler]";
-		mes "Oh, I've got an idea! Bring me ^F8081EDoom Tokens^000000, and I'll exchange them with ^4E9867Packing Envelope^000000.";
+		mes "Oh, I've got an idea! Bring me ^F8081ETokens Of Destruction^000000, and I'll exchange them with ^4E9867Packed Envelope^000000.";
 		next;
-		select("Packing Envelope?");
+		select("Packed Envelope?");
 		mes "[Police Chief Kesler]";
 		mes "It's an envelope often discovered in the excavation site.";
 		next;
@@ -2656,24 +2656,24 @@ verus04,133,212,4	script	Police Chief Kesler#EP15_1	2_M_SWORDMASTER,{
 		mes "Scholars have found out the envelope activates various effects when opened.";
 		next;
 		mes "[Police Chief Kesler]";
-		mes "Would you like to exchange your Doom Tokens with Packing Envelope now? Or you can do it later.";
+		mes "Would you like to exchange your Tokens Of Destruction with Packed Envelope now? Or you can do it later.";
 		next;
 		if (select( "Exchange now.", "Do it later." ) == 2) {
 			mes "[Police Chief Kesler]";
-			mes "Sure, no problem. It's not like Doom Tokens have an expiration date.";
+			mes "Sure, no problem. It's not like Tokens Of Destruction have an expiration date.";
 		}
 		else {
 			.@amount = countitem(6753);// Sign_Of_Destruction
 			delitem 6753, .@amount;
 			getitem 22611, .@amount;// Packing_Envelope
 			mes "[Police Chief Kesler]";
-			mes "In exchange for your " + .@amount + " Doom Tokens, I've given you " + .@amount + " Packing Envelopes.";
+			mes "In exchange for your " + .@amount + " Tokens Of Destruction, I've given you " + .@amount + " Packed Envelopes.";
 		}
 		setquest 5304;// Police Chief Kesler
 		completequest 5304;
 		next;
 		mes "[Police Chief Kesler]";
-		mes "Thank you for your continue support in the subjugation of the Doom Prayers.";
+		mes "Thank you for your continued support in the subjugation of the Doom Prayers.";
 		close;
 	case 5:
 		emotion ET_STARE_ABOUT;
@@ -2969,7 +2969,7 @@ verus03,116,36,6	script	Police Officer Gerev#EP15_1D	4_M_ALCHE_A,{
 			mes "Are you sure? Because I really hate to be disappointed.";
 			next;
 			mes "[Police Officer Gerev]";
-			mes "As you know, the Doom Prayers are among us. Grr, just thinking about them makes me grind me teeth.";
+			mes "As you know, the Doom Prayers are among us. Grr, just thinking about them makes me grind my teeth.";
 			next;
 			mes "[Police Officer Gerev]";
 			mes "Yesterday I walked over one of their traps and sprained my ankle,";
@@ -3902,9 +3902,9 @@ verus03,127,145,0	script	Machine Remnant#atnd01	4_ENERGY_RED,3,3,{
 		close;
 	}
 	if (countitem(6756) > 9)// Condensed_Energy
-		mes "You have enough ^4d4dffCondensed Energy^000000.";
+		mes "You have enough ^4d4dffCohesive Energy^000000.";
 	else if (countitem(713) < 1)
-		mes "^4d4dffEmpty Bottle^000000 is required to collect Condensed Energy.";
+		mes "^4d4dffEmpty Bottle^000000 is required to collect Cohesive Energy.";
 	else {
 		mes "A thick cloud of energy is visible between the broken pieces of metal.";
 		mes "Bring an empty bottle close to the waving edges of the cloud to collect the energy.";
@@ -3912,7 +3912,7 @@ verus03,127,145,0	script	Machine Remnant#atnd01	4_ENERGY_RED,3,3,{
 		progressbar "00ff00",3;
 		delitem 713,1;// Empty Bottle
 		getitem 6756,1;// Condensed_Energy
-		mes "Collected Condensed Energy!";
+		mes "Collected Cohesive Energy!";
 		initnpctimer;
 		disablenpc();
 	}
@@ -3989,7 +3989,7 @@ juperos_01,48,243,5	script	Rekenber Guard#atd05	4_M_LGTGUARD,{
 	mes "It may be difficult to find. Let me give you some directions.";
 	next;
 	mes "[Rekenber Guard]";
-	mes "Go straight east, then follow the road south. You'll see a giant status at a corner.";
+	mes "Go straight east, then follow the road south. You'll see a giant statue at a corner.";
 	mes "Let me mark the location on your mini-map.";
 	viewpoint 1,242,87,0,0x4DFF00;
 	next;
@@ -4120,7 +4120,7 @@ verus04,127,243,3	script	Pierrot#ver07	4_M_PIERROT,{
 	.@s = select( "Red", "Blue", "Yellow", "Green" );
 	mes "[Pierrot]";
 	mes "Dum, dum, dum! Your fortune for the day!";
-	mes "Let's me get the fortune paper inside the ball...";
+	mes "Let me get the fortune paper inside the ball...";
 	next;
 	mes "[Pierrot]";
 	mes "Today is...";
@@ -4177,7 +4177,7 @@ verus04,121,188,3	script	Excavator#tre04	4_M_HUMAN_01,{
 	close;
 }
 verus04,119,177,3	script	#tre05	CLEAR_NPC,{
-	mes "- ZERT... is written on the door. The rest of the writing looks like it was scratched off with a stone.-";
+	mes "- ZERT... is written on the door. The rest of the writing looks like it was scratched off with a stone. -";
 	close;
 }
 verus04,85,145,3	script	#tre06	CLEAR_NPC,{
@@ -4280,7 +4280,7 @@ verus04,80,230,3	script	#tre26	CLEAR_NPC,{
 	close;
 }
 verus04,79,265,3	script	#tre27	CLEAR_NPC,{
-	mes "- KYH is written on the door. This building is in better condition than the rest in the neighborhood.-";
+	mes "- KYH is written on the door. This building is in better condition than the rest in the neighborhood. -";
 	close;
 }
 verus04,96,267,3	script	#tre28	CLEAR_NPC,{
@@ -4333,11 +4333,11 @@ OnTouch_:
 	sleep 5000;
 	npctalk "Verus City, Verus Town, Verus Plaza...", "Civilization Researcher#tevt04";
 	sleep 5000;
-	npctalk "There are two districts that remain unaccessible.", "Civilization Researcher#tevt04";
+	npctalk "There are two districts that remain inaccessible.", "Civilization Researcher#tevt04";
 	sleep 5000;
 	npctalk "Oh, those two that require permission. You know a lot.", "New Excavator#tevt03";
 	sleep 5000;
-	npctalk "I've just figured that out from on a map I've found in a house in the Town.", "Historian#tevt02";
+	npctalk "I've just figured that out from a map I've found in a house in the Town.", "Historian#tevt02";
 	sleep 5000;
 	npctalk "This place consists of four districts, and only the Town and the Plaza are explorable at this point.", "Archaeologist#tevt01";
 	sleep 5000;
@@ -4693,7 +4693,7 @@ verus04,115,221,5	script	Fallen Man#ep15_1_elyo	4_M_DIEMAN,{
 	mes "I will help you.";
 	next;
 	mes "[Fallen Man]";
-	mes "Just telling you that I dont... Hey! My waist!!!";
+	mes "Just telling you that I don't... Hey! My waist!!!";
 	next;
 	mes "[" + .@name$ + "]";
 	mes "......";
@@ -5125,7 +5125,7 @@ verus04,119,220,3	script	Guide Scarlet#ep15_1bs	4_M_TELEPORTER,{
 		cutin "bu_mark4.bmp",0;
 		next;
 		mes "[Tamarin]";
-		mes "I told you stop jumping!";
+		mes "I told you to stop jumping!";
 		emotion ET_HUK, getnpcid(0, "Tamarin#ep15_1elb");
 		cutin "ep143_taang.bmp",2;
 		next;
@@ -5229,7 +5229,7 @@ verus04,119,220,3	script	Guide Scarlet#ep15_1bs	4_M_TELEPORTER,{
 		completequest 11366;
 		next;
 		mes "[Scarlet]";
-		mes "They might not hold for long, but that should still be enough us to get out.";
+		mes "They might not hold for long, but that should still be enough for us to get out.";
 		next;
 		select("Push in Used Iron Plates.");
 		mes "[Scarlet]";
@@ -5366,7 +5366,7 @@ function	script	excavator_part2	{
 	cutin "bu_du2.bmp",2;
 	next;
 	mes "[Mark]";
-	mes "It it were, other people probably beat us to it.";
+	mes "If it were, other people probably beat us to it.";
 	cutin "bu_mark2.bmp",0;
 	next;
 	mes "[Alph]";
@@ -5621,7 +5621,7 @@ verus04,116,219,5	script	Tamarin#ep15_1elb	4_M_TAMARIN,{
 		close3;
 	case 3:
 		mes "[Tamarin]";
-		mes "I told you stop jumping!";
+		mes "I told you to stop jumping!";
 		emotion ET_HUK;
 		cutin "ep143_tahuk.bmp",2;
 		next;
@@ -6288,10 +6288,10 @@ morocc,52,197,6	script	Contribution Certificate Vending Machine#ep14_3	2_VENDING
 		"[3] 20 Condensed White Potions -(10)",
 		"[4] 10 Red Gemstones -(20)",
 		"[5] 10 Yellow Gemstones -(20)",
-		"[6] 1 Sadagui -(20)",
+		"[6] 1 Slapping Herb -(20)",
 		"[7] 1 Yggdrasil Dust -(20)",
 		"[8] 1 Snow Flip -(20)",
-		"[9] 1 Peony Mami -(20)",
+		"[9] 1 Peony Mamy -(20)",
 		"[10] 1 Blue Potion -(30)",
 		"[11] 1 Great Nature -(50)",
 		"[12] 1 Rough Wind -(50)",
@@ -6675,7 +6675,7 @@ OnStop:
 	end;
 OnMyMobDead:
 	if (mobcount( "verus04", "Perishing blessing society#EP15_1D::OnMyMobDead" ) < 1) {
-		mapannounce "verus04", "Doom Prayers Executive: Damn! This time can only be a temporarily retreat!!!", bc_map,0xFFFF00;
+		mapannounce "verus04", "Doom Prayers Executive: Damn! This time can only be a temporary retreat!!!", bc_map,0xFFFF00;
 		donpcevent "Perishing blessing society#EP15_1D::OnStop";
 	}
 	end;
