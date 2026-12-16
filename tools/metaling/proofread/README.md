@@ -65,6 +65,16 @@ repo root. Generated files go in `work/` (gitignored).
 - **Spellings settled in wave 1:** "Hillslion" (not Hillsrion or Hillthrion: item 6032, mob 1998
   and quests_13_2 agree), "Ash-Vacuum" (hyphenated, 58 vs 29 uses), "Midgard Allied Forces Post",
   "Sapha"/"Saphas", "Cheshire", "Schwarzwald".
+- **Spellings settled in wave 2 (majority or header rule, orchestrator):** "Ymir" (not Imir: 91 vs
+  15, and every item says Ymir), "Freya" (not Freyja), "Gray Wolf" (not Grey), "Rune-Midgarts"
+  (hyphenated), "Sessrumnir", "Est" (not Erst: every header and 99 speaker tags), "Ishira", "Bamdat",
+  "Levedeva" (headers win over dialog), mob 1617 "Old Stove" (not Waste Stove), "Mould Powder".
+- **Plural of an "X of Y" item name** pluralizes the head noun: "10 Communication Chips of
+  Automatic Doll", "10 Stones That Contained Sea".
+- A **literal " ? "** where a dash was lost in conversion becomes " - ". Mojibake of CP949
+  punctuation ("¡®", "ùé") is fixed to the plain ASCII character it stood for.
+- **Raw CP949 bytes** in a script (untranslated Korean, Ω, °) display correctly in the Korean client.
+  Never touch them; list untranslated text in `HANDOFF.md`. `apply.py` keeps them byte for byte.
 - **Monster spawn names** in a `monster` command are shown over the monster and may be fixed
   ("Escaped Hillslion"). NPC header display names may not, since events reference them
   (`Hillsrion#alba01` keeps its name).

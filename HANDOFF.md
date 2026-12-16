@@ -4,7 +4,7 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
 
 # Step 2: proofreading NPC dialog (typos and names)
 
-## State as of 2026-12-16 (after wave 1)
+## State as of 2026-12-16 (after wave 2)
 - **Scope, by the user:** typos and names only (items, monsters, skills, NPCs, places, proper
   nouns). No rewording or style changes in this pass.
 - **Method:** Sonnet agents read the scripts in batches and propose changes as TSV rows; they
@@ -21,9 +21,19 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   names). The user settled Hillslion and the rule that the DB name wins where the item is referred to
   as an item; both are in the README precedents. `namecheck.py` on these files found 10 candidates,
   all covered by the agents. A hunspell recall check on two ranges found nothing missed.
-- **Left:** 488 files, about 274k `mes` lines, roughly 120 batches. Rerun `mkref.py` and `plan.py`
-  (batch numbers shift once `done.txt` grows). Continue with episode 16.1 onwards. Wave 1 agents took
-  20 s to 2.5 min and 40–175k tokens each. Run in waves of 8–10 agents, one region per review and commit.
+- **Done: wave 2, episodes 16–18** (commits 903b253–bbf5d43). 12 Sonnet agents covered
+  `quests_16_1`, `16_2`, `17_1`, `17_2` and `18` (batches 001–012 of that plan). They proposed 918
+  rows; 911 were applied plus 16 hand fixes, changing 891 lines (about 576 typos, 132 item, 106 NPC,
+  47 monster, 31 proper-noun and 18 place names). Precedents settled everything, so no unsure row went
+  to the user. The new spellings are in the README. Additions by the orchestrator: batch 002 ran
+  out of budget before writing 9 rows (`Did yo get`, `soft cloth` → Soft Silk). Erst → Est was applied
+  to 16.2, which no agent had flagged. Commit 903b253 makes `apply.py` keep the raw CP949 bytes that
+  three of these files contain; without it the run would have crashed.
+- **Left:** 483 files, about 247k `mes` lines, 108 batches. Rerun `mkref.py` and `plan.py`
+  (batch numbers shift once `done.txt` grows). The next batches are the headgear quests, the academy
+  and then the alphabetical regions. Agents took 1.5–3 min and 120–230k tokens each. Run in waves of
+  8–12 agents, one region per review and commit. Move old proposals to `work/proposals/waveN/`
+  first, since batch numbers restart at 001.
 - **Pilot lessons:**
   - Agents must read every line. One pilot agent only spellchecked its range; the full-read rerun
     found 7 more real errors on the same lines.
@@ -41,6 +51,25 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   Wave 1: `quests_13_1.txt` 611 "You seemed a sore weak of a soul" and 4542 "5.....and check";
   `quests_13_2.txt` 1112 "....2.j..."; `quests_15_1.txt` 681 "The content of the Atnad archaeological
   group Pick it up. must be" and 3521 "I have taken away the herbs of your Gather the herb."
+  Wave 2: `quests_16_1.txt` 1274 "Iwine.", 4713 "I am still glad that I is OK"; `quests_16_2.txt`
+  612 `"I have " + strcharinfo(0) + " come to compensate"`, 1646 "we can feel buy tickets", 4588 "Are
+  they it Mason and Milo", 9440/9444 (Grandma Lucy, "Adler's and that?"); `quests_17_1.txt` 1500 "The
+  type that day to day!", 6822; `quests_17_2.txt` 7133 "dangerous ." (a word missing); `quests_18.txt`
+  10183 "<B>Our</B>is in", 11650 "rearrangement.a person who does.", 12402–12404.
+- **Untranslated Korean left in dialog (wave 2).** These are raw CP949 bytes, which the Korean client
+  displays as Korean, so they need a translation, not a byte fix: `quests_17_2.txt` 320–323 (Alp's
+  lines), the "Mansion Manager" header and speaker tags (655–1140, 8050–8460), and "Caution" at 4821
+  and 4828; `quests_18.txt` NAVI labels at 4551 and 5054 (5054 is probably "Maze of Oz", as at 5069).
+  Symbols such as the Cleaning Robot's `\xa5\xd8` (Ω), the `A1C6` degree signs at `quests_18` 12177
+  and 12414, and the `A1E1` marks in `quests_16_1` 2717–2773 are correct CP949 and display fine.
+- **Names parked in wave 2 (no header to settle them):** `quests_18` priest "Yus" / "Yuseh" / "Yuse"
+  (5323–5770; "Youth" at 5414, 5430 and 5794 may be the same person). `quests_16_1` 9179/9221: the
+  Bodyguard Jerad and Martin speaker tags look swapped between `Bodyguard#ep16_1_m` and `_g`.
+  `quests_16_1` 18168 "Noyel! ... Noel." was left as written. Philofontes is called "[Tess]" about 104
+  times, and Rookie "Lucky" about 17 times; both look like deliberate aliases. The Schwarzwald spellings
+  ("Schwaltzvalt", "Schwartz") in `quests_16_2` were left as written; only `quests_17_1` 3086 "Schwartz
+  Republic" was changed. The `quest_db` title of 7701 still says "Lost Imir Heart", but the dialog now
+  says Ymir.
 - **Memory Record, parked (wave 1):** `quests_15_1`/`15_2` say "Memory Record(s)" about 107 times,
   including item requests. The DB names, 6757 "The Memory Recorder" and 6824 "Experimental Dong
   Memory Record", look like translation errors themselves, and quest titles in `quest_db` say "Memory
@@ -58,6 +87,11 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   semicolon; the server loads it without a warning). `quests_15_1.txt` 2595 menu option "What can I get
   in exchange for Doom" is cut off. `quests_15_1.txt` 6621 spawns mob 3158 ("Ruin Grace Believer") as
   "Doom Prayers Believer". `quests_13_1.txt` 1812 spawns mob 1851 "Mobster" as "Allied Soldier".
+  Wave 2: `quests_18.txt` 7869 checks `isbegin_quest(1655)` where 16555 (Dinar's Story) is meant, so
+  that route of the daily can't complete. `quests_16_1.txt` 5788/5790 `npctalk` to
+  `"Nyhill M. Heine#ep16_0"`, an NPC that doesn't exist (the header is `#ep16_02`). `quests_17_1.txt`
+  1810 `npctalk` to `"Lazy#171_lhzin2,"` (stray comma). `quests_17_2.txt` 2323 has a literal tab
+  inside a `mes` string.
 
 # Step 1: names
 
