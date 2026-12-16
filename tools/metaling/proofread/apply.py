@@ -14,7 +14,7 @@ for t in tsvs:
             f, ln, old, new = r['file'], int(r['line']), r['old'], r['new']
         except (KeyError, ValueError, TypeError):
             bad.append((where, 'malformed row', r)); continue
-        if f not in cache: cache[f] = open(os.path.join(root, f), encoding='utf-8').read().split('\n')
+        if f not in cache: cache[f] = open(os.path.join(root, f), encoding='utf-8', errors='surrogateescape', newline='').read().split('\n')
         L = cache[f]
         if not (1 <= ln <= len(L)): bad.append((where, 'line out of range', r)); continue
         line = L[ln - 1]
@@ -38,5 +38,5 @@ print('valid by category:', dict(ok)); print('skipped:', dict(skipped)); print('
 for w, why, r in bad: print(f'  {w}: {why}: {r.get("old")!r} -> {r.get("new")!r}')
 if do_apply:
     for f in {f for f, _ in edits}:
-        open(os.path.join(root, f), 'w', encoding='utf-8').write('\n'.join(cache[f]))
+        open(os.path.join(root, f), 'w', encoding='utf-8', errors='surrogateescape', newline='').write('\n'.join(cache[f]))
     print('applied to', len({f for f, _ in edits}), 'files')

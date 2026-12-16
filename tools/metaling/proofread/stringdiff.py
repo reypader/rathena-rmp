@@ -6,7 +6,7 @@ change added or removed lines.
 """
 import re, subprocess, sys
 
-diff = subprocess.run(['git', 'diff', '-U0', '--', 'npc/'], capture_output=True, text=True, check=True).stdout
+diff = subprocess.run(['git', 'diff', '-U0', '--', 'npc/'], capture_output=True, text=True, errors='surrogateescape', check=True).stdout
 STR = re.compile(r'"(?:[^"\\]|\\.)*"')
 bad, minus, plus, n = [], [], [], 0
 
