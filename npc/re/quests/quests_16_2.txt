@@ -171,7 +171,7 @@ prt_cas_q,21,39,3	script	Nihil M. Heine#ep162_01	4_EP16_NIHIL,{
 		cutin "ep16_spica_nerius01.bmp",1;
 		mes "[Spica]";
 		mes "This is what I like about you.";
-		mes "Being able share confidences without sticking to formality is important.";
+		mes "Being able to share confidences without sticking to formality is important.";
 		next;
 		mes "[Spica]";
 		mes "By the way, let's talk about Bruno. How long do we have to proceed confidentially?";
@@ -347,7 +347,7 @@ prt_cas_q,23,36,3	script	Spica Nerius#ep162_01	4_EP16_SPICA,{
 		cutin "ep16_spica_nerius01.bmp",1;
 		mes "[Spica]";
 		mes "Let me speak plainly.";
-		mes "This is becoming more serious that we expected.";
+		mes "This is becoming more serious than we expected.";
 		mes "Crux did a wonderful job, so I thought we almost got them.";
 		next;
 		cutin "ep16_spica_nerius02.bmp",1;
@@ -570,7 +570,7 @@ prt_cas_q,18,37,5	script	Skia Nerius#ep162_01	4_EP16_SKIA,{
 		cloakoffnpcself( "Kronecker G. Heine#ep162" );
 		mes "[Kronecker]";
 		mes "Hmm. The esteemed daughters of the Nerius family are here too.";
-		mes "First of all, " + strcharinfo(0) + " I have come to show my gratitude to you.";
+		mes "First of all, " + strcharinfo(0) + ", I have come to show my gratitude to you.";
 		cutin "ep16_kronecker_granz_heine.bmp",2;
 		next;
 		mes "[Kronecker]";
@@ -880,7 +880,7 @@ OnTouch:
 		sleep2 3000;
 		npctalk "... Let me give you more money. If money is what you want.", "Scientist#ep162_01", bc_self;
 		sleep2 3000;
-		npctalk "That's it. From now on, I cannot live in Schwaltzvalt or Rune Midgarts.", "Man#ep162_01", bc_self;
+		npctalk "That's it. From now on, I cannot live in Schwaltzvalt or Rune-Midgarts.", "Man#ep162_01", bc_self;
 		sleep2 3000;
 		npctalk "... So I need to take some more money. Thank you for understanding.", "Man#ep162_01", bc_self;
 		sleep2 3000;
@@ -1233,7 +1233,7 @@ lhz_in02,239,148,4	script	Philopontess#ep162_01	4_M_PHILOFONTES,{
 			mes "We give you the information and discharge surveillance and legal restriction on the facility.";
 			next;
 			mes "[Tess]";
-			mes "Then we want to disable the Enterprisebeyond repair.";
+			mes "Then we want to disable the Enterprise beyond repair.";
 			next;
 			mes "[Tess]";
 			mes "To avoid surveillance by the enterprise, our president came here secretly and went back immediately.";
@@ -1253,10 +1253,10 @@ lhz_in02,239,148,4	script	Philopontess#ep162_01	4_M_PHILOFONTES,{
 		mes "It is one of the facilities we were planning to investigate.";
 		next;
 		mes "[Tess]";
-		mes "We can send an official letter to the Enterpriserequesting their cooperation in the investigation. But as far as we are concerned, such an official request would only give them time to hide things.";
+		mes "We can send an official letter to the Enterprise requesting their cooperation in the investigation. But as far as we are concerned, such an official request would only give them time to hide things.";
 		next;
 		mes "[Tess]";
-		mes "Since the royal family of Rune Midgarts is helping us, we decided to run a random inspection.";
+		mes "Since the royal family of Rune-Midgarts is helping us, we decided to run a random inspection.";
 		next;
 		cutin "ep16_crux_findel03.bmp",1;
 		mes "[Crux]";
@@ -1484,7 +1484,7 @@ einbroch,239,269,3	script	Unusual person#16nego01	4_M_LAZY,{
 		next;
 		cutin "16lei_01.bmp",2;
 		mes "[Lazy]";
-		mes "You are also taking someone off his/her guard by pretending to be a little naive. You deserve to be trusted by the royal families of Rune Midgarts.";
+		mes "You are also taking someone off his/her guard by pretending to be a little naive. You deserve to be trusted by the royal families of Rune-Midgarts.";
 		unittalk getcharid(3), "" + strcharinfo(0) + " : Please, let my hand go.", bc_self;
 		npctalk "Why is your face glow!", "", bc_self;
 		next;
@@ -1559,7 +1559,7 @@ einbroch,239,269,3	script	Unusual person#16nego01	4_M_LAZY,{
 		mes "To tell you briefly, the mercenaries were used as a garrison of the republic. But as the republic developed a Guardian, they were about to be abandoned. Then the mercenaries rose in revolt and were nearly annihilated.";
 		next;
 		mes "[Lazy]";
-		mes "Some of the remnants went to Figel, But the rest of them gathered in Einbech and Einbroch to organize the Rebellion. By the way, Einbroch is a large city where many people live ans pass by. Isn't it?";
+		mes "Some of the remnants went to Figel, But the rest of them gathered in Einbech and Einbroch to organize the Rebellion. By the way, Einbroch is a large city where many people live and pass by. Isn't it?";
 		next;
 		mes "[Lazy]";
 		mes "So the Rebellion put their guild in Einbroch. The rest of them were hiding somewhere else in Einbroch. That's why I suggested you to meet in Einbech..";
@@ -1569,11 +1569,11 @@ einbroch,239,269,3	script	Unusual person#16nego01	4_M_LAZY,{
 		next;
 		cutin "16lei_02.bmp",2;
 		mes "[Lazy]";
-		mes "That's why this negotiation is so important. We are going to asking for help to the guy who's angry at me. It won't be easy.";
+		mes "That's why this negotiation is so important. We are going to ask for help to the guy who's angry at me. It won't be easy.";
 		next;
 		cutin "16lei_03.bmp",2;
 		mes "[Lazy]";
-		mes "We should them a sense of apology and a promise of hope in the future. At the same time, ^0000cdwe have to relax their mind and promise with them to cooperate in future affairs^000000...";
+		mes "We should show them a sense of apology and a promise of hope in the future. At the same time, ^0000cdwe have to relax their mind and promise with them to cooperate in future affairs^000000...";
 		npctalk "We have to do it alone.", "", bc_self;
 		next;
 		mes "[" + strcharinfo(0) + "]";
@@ -1638,7 +1638,7 @@ einbroch,239,269,3	script	Unusual person#16nego01	4_M_LAZY,{
 		npctalk "Please don't brand it as a free ride.", "", bc_self;
 		next;
 		mes "[Lazy]";
-		mes "If you want to call it a free ride, go ahead. But do you really want to discount your action as a 'free ride'? You can used the elegant expression 'occupation after closed infiltration'.";
+		mes "If you want to call it a free ride, go ahead. But do you really want to discount your action as a 'free ride'? You can use the elegant expression 'occupation after closed infiltration'.";
 		unittalk getcharid(3), "" + strcharinfo(0) + " : Yes. Yes. It sounds great.", bc_self;
 		next;
 		cutin "16lei_03.bmp",2;
@@ -1653,7 +1653,7 @@ einbroch,239,269,3	script	Unusual person#16nego01	4_M_LAZY,{
 		next;
 		cutin "16lei_03.bmp",2;
 		mes "[Lazy]";
-		mes "Do you really thing I'm just trying to save 200 Zeny? I know what I'm doing. You just follow me without nagging. We are in a hurry.";
+		mes "Do you really think I'm just trying to save 200 Zeny? I know what I'm doing. You just follow me without nagging. We are in a hurry.";
 		setquest 14595;// To Einbech train station
 		terra_gloria_main = 10;
 		close2;
@@ -1751,7 +1751,7 @@ einbroch,270,268,3	script	Lazy#16nego06	4_M_LAZY,{
 	next;
 	cutin "16lei_02.bmp",2;
 	mes "[Lazy]";
-	mes "It's not true. We receive a free pass to use all means of transportation in this continent. They includes airship, train and teleporting, etc.";
+	mes "It's not true. We receive a free pass to use all means of transportation in this continent. They include airship, train and teleporting, etc.";
 	next;
 	mes "[" + strcharinfo(0) + "]";
 	mes "Then why do you have to go through a place like this?";
@@ -1845,7 +1845,7 @@ einbech,46,208,3	script	Lazy#16nego01	4_M_LAZY,{
 		cutin "16lei_02.bmp",2;
 		mes "[Lazy]";
 		mes "This is my critical costume I prepared for this mission. Who would ever find a tourist suspicious?";
-		npctalk "And these are mt special sunglasses.", "", bc_self;
+		npctalk "And these are my special sunglasses.", "", bc_self;
 		next;
 		cutin "16lei_01.bmp",2;
 		mes "[Lazy]";
@@ -1882,7 +1882,7 @@ einbech,46,208,3	script	Lazy#16nego01	4_M_LAZY,{
 		next;
 		cutin "16lei_01.bmp",2;
 		mes "[Lazy]";
-		mes "We have go somewhere deep inside the village. From here on, just trust me and follow me. Since the path is a little complicated, I will leave ^0000cdtraces^000000. Make sure you catch them up.";
+		mes "We have to go somewhere deep inside the village. From here on, just trust me and follow me. Since the path is a little complicated, I will leave ^0000cdtraces^000000. Make sure you catch them up.";
 		unittalk getcharid(3), "" + strcharinfo(0) + " : I can smell something from the traces.", bc_self;
 		erasequest 14595;// To Einbech train station
 		setquest 14596;// Follow the trails
@@ -2017,7 +2017,7 @@ einbech,76,131,3	script	Lazy#16nego02	4_M_LAZY,{
 		next;
 		cutin "16lei_02.bmp",2;
 		mes "[Lazy]";
-		mes "I'am so good at various arts and craft. I am such a great person.";
+		mes "I am so good at various arts and craft. I am such a great person.";
 		npctalk "I'm so lovely~", "", bc_self;
 		emotion ET_CHUP;
 		specialeffect EF_HEARTCASTING, AREA, "Lazy#16nego02";
@@ -2200,7 +2200,7 @@ rebel_in,27,45,3	script	Eri#16nego01	4_F_01,{
 		close;
 	}
 	mes "[Eri]";
-	mes "In this store, even a small sound creates a huge resonant due to its structure. Please be quite when entering here.";
+	mes "In this store, even a small sound creates a huge resonant due to its structure. Please be quiet when entering here.";
 	close2;
 	warp "rebel_in",40,43;
 	end;
@@ -2213,7 +2213,7 @@ rebel_in,24,45,3	script	Nemi#16nego01	4_M_MIDDLE,{
 		close;
 	}
 	mes "[Nemi]";
-	mes "Be quite when entering.";
+	mes "Be quiet when entering.";
 	close2;
 	warp "rebel_in",40,43;
 	end;
@@ -2259,7 +2259,7 @@ rebel_in,21,45,5	script	Lazy#16nego04	4_M_LAZY,{
 	if (terra_gloria_main == 14) {
 		cutin "16lei_02.bmp",2;
 		mes "[Lazy]";
-		mes "Ouch! The store looks smaller that it looks from outside. Is there a space behind the pillar?";
+		mes "Ouch! The store looks smaller than it looks from outside. Is there a space behind the pillar?";
 		next;
 		mes "[" + strcharinfo(0) + "]";
 		mes "Is this a firearm store?";
@@ -2306,7 +2306,7 @@ rebel_in,21,45,5	script	Lazy#16nego04	4_M_LAZY,{
 		mes "Wow, this looks cool. Is this the way you hold it?";
 		next;
 		mes "[Shopkeeper]";
-		mes "Sir. That stuff is quite sensitive and you shouldn't tough it inconsiderately.";
+		mes "Sir. That stuff is quite sensitive and you shouldn't touch it inconsiderately.";
 		npctalk "Please take your hands away from there.", "Eri#16nego01", bc_self;
 		next;
 		cutin "16lei_03.bmp",2;
@@ -2401,7 +2401,7 @@ rebel_in,21,45,5	script	Lazy#16nego04	4_M_LAZY,{
 		emotion ET_HNG;
 		next;
 		mes "[Shopkeeper]";
-		mes "Why can't I kick you out? Go away before call someone.";
+		mes "Why can't I kick you out? Go away before I call someone.";
 		next;
 		cutin "16lei_03.bmp",2;
 		mes "[Lazy]";
@@ -2455,7 +2455,7 @@ rebel_in,21,45,5	script	Lazy#16nego04	4_M_LAZY,{
 		next;
 		cloakonnpcself( "Eri#16nego01" );
 		mes "[Shopkeeper]";
-		mes "Hey, what did you to this guy?";
+		mes "Hey, what did you do to this guy?";
 		next;
 		cutin "16lei_03.bmp",2;
 		mes "[Lazy]";
@@ -2465,7 +2465,7 @@ rebel_in,21,45,5	script	Lazy#16nego04	4_M_LAZY,{
 		mes "Didn't you hurt him to take him as a hostage?";
 		unittalk getcharid(3), "" + strcharinfo(0) + " : What kind of thug do you take me for!", bc_self;
 		sleep2 300;
-		npctalk "Adventurer, calm down. Let me take of this. Save your strength.", "", bc_self;
+		npctalk "Adventurer, calm down. Let me take care of this. Save your strength.", "", bc_self;
 		next;
 		cutin "16lei_02.bmp",2;
 		mes "[Lazy]";
@@ -2583,7 +2583,7 @@ rebel_in,21,45,5	script	Lazy#16nego04	4_M_LAZY,{
 		next;
 		cutin "16lei_03.bmp",2;
 		mes "[Lazy]";
-		mes "Gosh, why is your arm you so weak? Seems like this place is in trouble. You have no manpower so you hired such a weak person? My god.";
+		mes "Gosh, why is your arm so weak? Seems like this place is in trouble. You have no manpower so you hired such a weak person? My god.";
 		npctalk "Look at that. Gonie might die.", "Eri#16nego01", bc_self;
 		sleep2 300;
 		npctalk "This time, he could really die.", "Eri#16nego01", bc_self;
@@ -2627,7 +2627,7 @@ rebel_in,21,45,5	script	Lazy#16nego04	4_M_LAZY,{
 		cutin "16lei_03.bmp",2;
 		mes "[Lazy]";
 		mes "I barely saved his life and now you're trying to kill him. It's a fortune that he is unconscious and cannot feel the pain.";
-		npctalk "Bye the way, he is so dull that he doesn't wake up in this situation.", "", bc_self;
+		npctalk "By the way, he is so dull that he doesn't wake up in this situation.", "", bc_self;
 		sleep2 300;
 		unittalk getcharid(3), "" + strcharinfo(0) + " : Perhaps... Is he nearly dead?", bc_self;
 		sleep2 500;
@@ -2798,7 +2798,7 @@ rebel_in,65,46,5	script	Rebellion Squadder#ep16	4_M_GUNSLINGER2,3,3,{
 		next;
 		cutin "ep16_tes01.bmp",0;
 		mes "[Tess]";
-		mes "There is a visitor from Rune Midgarts. I escorted the visitor to ^4d4dffthe Einbroch hotel^000000.";
+		mes "There is a visitor from Rune-Midgarts. I escorted the visitor to ^4d4dffthe Einbroch hotel^000000.";
 		mes "I don't know how things are going on here.";
 		npctalk "Hey, dude! Are you ignoring me?", "", bc_self;
 		next;
@@ -2916,7 +2916,7 @@ function	script	F_Terra_Gloria_Inn	{
 	cutin "ep16_nihi_miseria_heine02.bmp",2;
 	mes "[Nihil]";
 	mes "It's not so serious.";
-	mes "We have been discussing diplomatic issues that could arise during our operation. Also, we talked about the relationship with the Enterpriseand other plans.";
+	mes "We have been discussing diplomatic issues that could arise during our operation. Also, we talked about the relationship with the Enterprise and other plans.";
 	next;
 	mes "[Nihil]";
 	mes "We also talked about the possible gains and losses for our two sides during this cooperation ...";
@@ -3097,7 +3097,7 @@ ein_in01,269,285,5	script	Nihil#ep162_02	4_EP16_NIHIL,{
 		cutin "ep16_nihi_miseria_heine01.bmp",2;
 		next;
 		mes "[Nihil]";
-		mes "Since they all know about you, everyone is expecting you resolve this by any means.";
+		mes "Since they all know about you, everyone is expecting you to resolve this by any means.";
 		mes "I apologize for having taken advantage of your name without informing you earlier.";
 		next;
 		cutin "ep16_skia_nerius01.bmp",0;
@@ -3380,7 +3380,7 @@ ein_fild04,284,332,3	script	Rookie#ep162_02	4_M_ROOKIE,{
 		close3;
 	}
 	mes "[Rookie]";
-	mes "There are still come remnants inside the research facilities.";
+	mes "There are still some remnants inside the research facilities.";
 	mes "Actually ... they are more like monsters.";
 	mes "Anyway, take care of yourself.";
 	close2;
@@ -3414,7 +3414,7 @@ que_swat,150,58,3	script	Rookie#ep162_03	4_M_ROOKIE,{
 		next;
 		mes "[Rookie]";
 		mes "The man with shiny blonde hair told me to block magic related to movement as well.";
-		mes "Well, I know that the magic is more common in Rune Midgarts. Isn't it?";
+		mes "Well, I know that the magic is more common in Rune-Midgarts. Isn't it?";
 		next;
 		mes "[Rookie]";
 		mes "After all, I hope you will find what you are looking for as soon as possible.";
@@ -3439,7 +3439,7 @@ que_swat,150,58,3	script	Rookie#ep162_03	4_M_ROOKIE,{
 		mes "... What on earth was it?";
 		next;
 		mes "[Skia]";
-		mes "On my god ... Seyren Windsor?";
+		mes "Oh my god ... Seyren Windsor?";
 		mes "And you've found it?";
 		next;
 		mes "[Skia]";
@@ -3464,7 +3464,7 @@ que_swat,150,58,3	script	Rookie#ep162_03	4_M_ROOKIE,{
 		cutin "16loo_01.bmp",2;
 		mes "[Rookie]";
 		mes "Oh, I hate it here.";
-		mes "I want to go back to our hidout soon.";
+		mes "I want to go back to our hideout soon.";
 		mes "Shall we get out of here?";
 		next;
 		if (select( "Leave.", "Stay." ) == 2) {
@@ -3626,7 +3626,7 @@ que_swat,145,57,3	script	Philopontess#ep162_04	4_M_PHILOFONTES,{
 		mes "As you helped our republic, his excellency is trying to get you some useful stuff for adventurers.";
 		next;
 		mes "[Tess]";
-		mes "The ^4d4dffSchwartz Honor Token^000000 that I am about to give you is a sort of reward currency used in the Rebellion as well.";
+		mes "The ^4d4dffSchwarz's Honor Token^000000 that I am about to give you is a sort of reward currency used in the Rebellion as well.";
 		next;
 		mes "[Tess]";
 		mes "Since you are an adventurer, we thought it would be helpful for you.";
@@ -3664,7 +3664,7 @@ que_swat,145,57,3	script	Philopontess#ep162_04	4_M_PHILOFONTES,{
 			next;
 			mes "[Tess]";
 			mes "Please take charge of the investigation.";
-			mes "If you do this for us, we will give you the Schwartz Honor Token.";
+			mes "If you do this for us, we will give you the Schwarz's Honor Token.";
 			next;
 			if (select( "Accept.", "Reject." ) == 2) {
 				mes "[Tess]";
@@ -3781,7 +3781,7 @@ que_swat,161,53,3	script	Yuslan#ep162_1	4_M_GUNSLINGER3,{
 		case -1:
 			mes "[Yuslan]";
 			mes "Inside the laboratory, there is pandemonium due to the experimental subjects that broke out.";
-			mes "Although we kill them, more of them come out from somewhere. I came out rest for a while.";
+			mes "Although we kill them, more of them come out from somewhere. I came out to rest for a while.";
 			next;
 			if (select( "Help him defeat Chimeras.", "Wish him good luck." ) == 2) {
 				mes "[Yuslan]";
@@ -4032,7 +4032,7 @@ rebel_in,70,78,3	script	Elena Volkova#16.2rm	4_F_ELENA,{
 						close3;
 					}
 					mes "[USU commander Elena]";
-					mes "You must a fool who doesn't know what's going on.";
+					mes "You must be a fool who doesn't know what's going on.";
 					mes "Do you think I'm kidding? Or your life is too heavy and you'd like to put everything down?";
 					next;
 					mes "[USU commander Elena]";
@@ -4450,7 +4450,7 @@ rebel_in,70,78,3	script	Elena Volkova#16.2rm	4_F_ELENA,{
 			if (BaseJob == Job_Priest) {
 				cutin "162elena_01.bmp",2;
 				mes "[USU commander Elena]";
-				mes "I told you that I'd ^0000CDgo easy on you^000000. Although won the fight, you didn't actually win it. Got it?";
+				mes "I told you that I'd ^0000CDgo easy on you^000000. Although you won the fight, you didn't actually win it. Got it?";
 				next;
 				emotion ET_DELIGHT;
 				mes "[USU commander Elena]";
@@ -4534,7 +4534,7 @@ rebel_in,70,78,3	script	Elena Volkova#16.2rm	4_F_ELENA,{
 			mes "You can imagine all you want, including murder or violence. It will be worse than that.";
 			next;
 			mes "[USU commander Elena]";
-			mes "But we still have a absolute rule. We don't mess up with other Rebellions.";
+			mes "But we still have an absolute rule. We don't mess up with other Rebellions.";
 			mes "Although we let them do whatever they want outside, we teach them who's holding their lead.";
 			next;
 			mes "[USU commander Elena]";
@@ -4579,7 +4579,7 @@ rebel_in,70,78,3	script	Elena Volkova#16.2rm	4_F_ELENA,{
 			}
 			mes "[USU commander Elena]";
 			mes "Thanks.";
-			mes "^0000CDYana and Ilya twins^000000 are in the lobby.";
+			mes "^0000CDJana and Ilya twins^000000 are in the lobby.";
 			mes "They have bright silver hairs and they're always together. You'll find them easily.";
 			next;
 			mes "[USU commander Elena]";
@@ -4617,7 +4617,7 @@ rebel_in,70,78,3	script	Elena Volkova#16.2rm	4_F_ELENA,{
 			emotion ET_THINK;
 			mes "[USU commander Elena]";
 			mes "Hmm... Not at all?";
-			mes "I though they might open their mind to a stranger. But I was wrong.";
+			mes "I thought they might open their mind to a stranger. But I was wrong.";
 			next;
 			mes "[USU commander Elena]";
 			mes "...There's someone you should talk to lastly.";
@@ -5254,7 +5254,7 @@ rebel_in,122,71,3	script	Rebellion leader#162gmb	4_M_RUPERT,{
 		mes "He is not the type of a man who would just sit down after listening to it. Is he?";
 		next;
 		mes "[Rebellion Guard leader Larcis]";
-		mes "Erst agrees with it, too.";
+		mes "Est agrees with it, too.";
 		next;
 		mes "[Rebellion leader Rupert]";
 		mes "What?";
@@ -5428,7 +5428,7 @@ rebel_in,122,71,3	script	Rebellion leader#162gmb	4_M_RUPERT,{
 			next;
 			cutin "",255;
 			mes "[Rebellion leader Rupert]";
-			mes "But you will to have to face the consequences. Be prepared!";
+			mes "But you will have to face the consequences. Be prepared!";
 			npctalk "Rebellion leader : It's not such a simple decision.", "", bc_self;
 			next;
 			mes "[Rebellion senior Dien]";
@@ -5501,7 +5501,7 @@ rebel_in,119,68,7	script	Rebellion Guard leader#4	4_M_REBELLION,{
 		mes "I read it, too. What you have said just now was written there.";
 		next;
 		mes "[Rebellion Guard leader Larcis]";
-		mes "The same thing was written in the letter that I handed to Erst.";
+		mes "The same thing was written in the letter that I handed to Est.";
 		if (terra_gloria_lady_part == 6) {
 			erasequest 11459;// Doubt
 			setquest 11460;// Doubt
@@ -5559,7 +5559,7 @@ rebel_in,121,69,8	script	Dien#162gmbs2	4_F_DIENE,{
 		npctalk "Rebellion leader : You're kidding. Aren't you?", "Rebellion leader#162gmb", bc_self;
 		next;
 		mes "[Rebellion senior Dien]";
-		mes "I heard Erst agrees as well.";
+		mes "I heard Est agrees as well.";
 		mes "Since there are so many people who agree to it, you should not resist it alone.";
 		cutin "ep162_dn01.bmp",2;
 		next;
@@ -5812,7 +5812,7 @@ rebel_in,86,61,5	script	Lazy#16nego05	4_M_LAZY,{
 		mes "Me? Lazy. Although it's not my real name, call me Lazy now.";
 		next;
 		mes "[Lazy]";
-		mes "I am an, ^0000cdagent of Secret Wings^000000, an institution directly responsible to the President of Schwaltzvalt.";
+		mes "I am an ^0000cdagent of Secret Wings^000000, an institution directly responsible to the President of Schwaltzvalt.";
 		npctalk "What?", "Senior#16nego03", bc_self;
 		next;
 		emotion ET_HUK, playerattached();
@@ -5869,7 +5869,7 @@ rebel_in,86,61,5	script	Lazy#16nego05	4_M_LAZY,{
 		cutin "16loo_03.bmp",0;
 		mes "[Lucky]";
 		mes "Although they have come here with a fishy purpose, it's true that they carried injured Gonie all the way here. Behave yourself, old men.";
-		npctalk "Fishy prupose!", "", bc_self;
+		npctalk "Fishy purpose!", "", bc_self;
 		npctalk "Why should we behave ourselves!", "Senior#16nego01", bc_self;
 		next;
 		cutin "16lei_01.bmp",2;
@@ -5884,7 +5884,7 @@ rebel_in,86,61,5	script	Lazy#16nego05	4_M_LAZY,{
 		mes "[Lazy]";
 		mes "I heard that the brain of a Rebellion is filled with bullets, but maybe not every Rebellion! So, is your name Lucky, or Rookie?";
 		npctalk "Did he just insult us?", "Senior#16nego03", bc_self;
-		npctalk "Be quite. Let's listen to what they say.", "Senior#16nego02", bc_self;
+		npctalk "Be quiet. Let's listen to what they say.", "Senior#16nego02", bc_self;
 		sleep2 500;
 		npctalk "Why should we listen to this nonsense? Get them out of here!", "Senior#16nego01", bc_self;
 		next;
@@ -6142,7 +6142,7 @@ rebel_in,86,61,5	script	Lazy#16nego05	4_M_LAZY,{
 		mes "If you cannot trust the President, please trust the adventurer and the royal family of Rune Midgarts. They have already promised a full support.";
 		next;
 		mes "[Lazy]";
-		mes "Come on, say somthing.";
+		mes "Come on, say something.";
 		npctalk "Have a sense!", "", bc_self;
 		next;
 		cutin "",255;
@@ -6242,11 +6242,11 @@ rebel_in,86,61,5	script	Lazy#16nego05	4_M_LAZY,{
 		next;
 		cutin "16lei_03.bmp",2;
 		mes "[Lazy]";
-		mes "In every place, there is a hidden key person who moves the whole group even though you cannot that person easily. Here, it's you.";
+		mes "In every place, there is a hidden key person who moves the whole group even though you cannot find that person easily. Here, it's you.";
 		next;
 		cutin "16loo_01.bmp",0;
 		mes "[Rookie]";
-		mes "Well, I guess you are overrating me. They regard me as an unimportant guy here. I dont't take any important mission. All I do is errands and clean-ups. Do you honestly think I'm a key person?";
+		mes "Well, I guess you are overrating me. They regard me as an unimportant guy here. I don't take any important mission. All I do is errands and clean-ups. Do you honestly think I'm a key person?";
 		next;
 		cutin "16lei_01.bmp",2;
 		mes "[Lazy]";
@@ -6328,7 +6328,7 @@ rebel_in,86,61,5	script	Lazy#16nego05	4_M_LAZY,{
 		next;
 		cutin "16lei_02.bmp",2;
 		mes "[Lazy]";
-		mes "Did you seen the response from the seniors? Once I introduce myself, they might shoot at me make dozens of holes in my body.";
+		mes "Did you see the response from the seniors? Once I introduce myself, they might shoot at me make dozens of holes in my body.";
 		npctalk "I was so scared.", "", bc_self;
 		unittalk getcharid(3), "" + strcharinfo(0) + " : But you looked so calm!", bc_self;
 		sleep2 900;
@@ -6348,7 +6348,7 @@ rebel_in,86,61,5	script	Lazy#16nego05	4_M_LAZY,{
 		next;
 		cutin "16loo_01.bmp",0;
 		mes "[Rookie]";
-		mes "They are in the ^0000cdroom in the 2nd floor2^000000. You can go up and meet them.";
+		mes "They are in the ^0000cdroom in the 2nd floor^000000. You can go up and meet them.";
 		npctalk "As long as you behave yourself, they won't be mad at you. ... Maybe.", "Rookie#16nego02", bc_self;
 		next;
 		mes "[Rookie]";
@@ -6415,7 +6415,7 @@ rebel_in,86,61,5	script	Lazy#16nego05	4_M_LAZY,{
 		next;
 		cutin "16loo_03.bmp",0;
 		mes "[Rookie]";
-		mes "It's quite obvious. My family had a secondhand store. As you know, the amount iron consumption is so great in this area. Some people joke that they steal your spoon while your eyes are closed.";
+		mes "It's quite obvious. My family had a secondhand store. As you know, the amount of iron consumption is so great in this area. Some people joke that they steal your spoon while your eyes are closed.";
 		npctalk "But it's a joke. They don't actually steal anything.", "Rookie#16nego02", bc_self;
 		sleep2 300;
 		npctalk "Yeah, I know.", "", bc_self;
@@ -6517,12 +6517,12 @@ rebel_in,86,61,5	script	Lazy#16nego05	4_M_LAZY,{
 		next;
 		cutin "16loo_03.bmp",0;
 		mes "[Rookie]";
-		mes "Ask them if they know that happened on that day. I bet nobody does. Unless we talk about it, how can anyone ever find it out?";
+		mes "Ask them if they know what happened on that day. I bet nobody does. Unless we talk about it, how can anyone ever find it out?";
 		npctalk "What does it mean for us to live like this?", "Rookie#16nego02", bc_self;
 		next;
 		cutin "16loo_01.bmp",0;
 		mes "[Rookie]";
-		mes "You hate to help the government that once abandoned us? It shows that we used to be nothing for them, but now they our help. Does that mean some compensation for us?";
+		mes "You hate to help the government that once abandoned us? It shows that we used to be nothing for them, but now they need our help. Does that mean some compensation for us?";
 		next;
 		cutin "16loo_03.bmp",0;
 		mes "[Rookie]";
@@ -6611,7 +6611,7 @@ rebel_in,86,61,5	script	Lazy#16nego05	4_M_LAZY,{
 		next;
 		mes "[Senior]";
 		mes "What? The ladies and Rupert as well?";
-		npctalk "Erst and Elena? That's impossible!", "Senior#16nego04", bc_self;
+		npctalk "Est and Elena? That's impossible!", "Senior#16nego04", bc_self;
 		next;
 		cutin "16loo_03.bmp",0;
 		mes "[Rookie]";
@@ -6740,7 +6740,7 @@ rebel_in,86,61,5	script	Lazy#16nego05	4_M_LAZY,{
 		next;
 		cutin "16loo_01.bmp",0;
 		mes "[Rookie]";
-		mes "Oh, could you be explain it to me in detail?";
+		mes "Oh, could you explain it to me in detail?";
 		next;
 		cutin "16lei_01.bmp",2;
 		mes "[Lazy]";
@@ -7271,9 +7271,9 @@ rebel_in,164,88,5	script	Dien#162gmbs	4_F_DIENE,4,4,{
 		emotion ET_OK, getnpcid(0, "Rebellion Guard leader#2");
 		next;
 		mes "[Rebellion Guard leader Larcis]";
-		mes "Follow me. We are going to commander Erst first.";
+		mes "Follow me. We are going to commander Est first.";
 		emotion ET_GO, getnpcid(0, "Rebellion Guard leader#2");
-		npctalk "Rebellion Guard leader : To find commander Erst's room, go out of this room and walk through the left corridor.", "Rebellion Guard leader#2", bc_self;
+		npctalk "Rebellion Guard leader : To find commander Est's room, go out of this room and walk through the left corridor.", "Rebellion Guard leader#2", bc_self;
 		erasequest 11456;// Doubt
 		setquest 11457;// Doubt
 		completequest 14601;// Ladies on second floor
@@ -7287,7 +7287,7 @@ rebel_in,164,88,5	script	Dien#162gmbs	4_F_DIENE,4,4,{
 		cutin "ep162_dn03.bmp",2;
 		next;
 		mes "[Dien]";
-		mes "I know you've met Rupert. Have you met Erst?";
+		mes "I know you've met Rupert. Have you met Est?";
 		cutin "ep162_dn01.bmp",2;
 		next;
 		mes "[Dien]";
@@ -7302,14 +7302,14 @@ rebel_in,164,88,5	script	Dien#162gmbs	4_F_DIENE,4,4,{
 		emotion ET_OK, getnpcid(0, "Rebellion Guard leader#2");
 		next;
 		mes "[Rebellion Guard leader Larcis]";
-		mes "Follow me. We are going to commander Erst first.";
-		npctalk "Rebellion Guard leader : To find commander Erst's room, go out of this room and walk through the left corridor.", "Rebellion Guard leader#2", bc_self;
+		mes "Follow me. We are going to commander Est first.";
+		npctalk "Rebellion Guard leader : To find commander Est's room, go out of this room and walk through the left corridor.", "Rebellion Guard leader#2", bc_self;
 		close;
 	}
 	if (terra_gloria_lady_part < 7) {
 		mes "[Dien]";
-		mes "I'm surprised that Erst accepted it so easily.";
-		npctalk "Dien : I thought there would a disaster.", "Dien#162gmbs", bc_self;
+		mes "I'm surprised that Est accepted it so easily.";
+		npctalk "Dien : I thought there would be a disaster.", "Dien#162gmbs", bc_self;
 		cutin "ep162_dn01.bmp",2;
 		next;
 		mes "[Dien]";
@@ -7517,7 +7517,7 @@ OnTouch:
 		next;
 		mes "[Dien]";
 		mes "You must have been ready to die by the time you came here. So I will say this is the price of your life.";
-		npctalk "Dien We are not so mean.", "", bc_self;
+		npctalk "Dien : We are not so mean.", "", bc_self;
 		next;
 		mes "[Ridsh]";
 		mes "Sister!";
@@ -7787,10 +7787,10 @@ rebel_in,210,89,5	script	Special Force commander	4_F_ESTLOVELOY,{
 	}
 	if (terra_gloria_lady_part == 4) {
 		cutin "ep162_est01.bmp",2;
-		mes "[Special Force commander Erst]";
+		mes "[Special Force commander Est]";
 		mes "What is it?";
 		next;
-		mes "[Special Force commander Erst]";
+		mes "[Special Force commander Est]";
 		mes "And who's the guy beside you?";
 		mes "I haven't seen you before.";
 		emotion ET_FRET;
@@ -7801,13 +7801,13 @@ rebel_in,210,89,5	script	Special Force commander	4_F_ESTLOVELOY,{
 		mes "Ah.. that is....";
 		emotion ET_PROFUSELY_SWAT, getnpcid(0, "Rebellion Guard leader#3");
 		next;
-		mes "[Special Force commander Erst]";
+		mes "[Special Force commander Est]";
 		mes "Ssssh!";
 		emotion ET_FRET;
 		npctalk "Special Force commander : Ssssh!", "", bc_self;
 		cutin "ep162_est03.bmp",2;
 		next;
-		mes "[Special Force commander Erst]";
+		mes "[Special Force commander Est]";
 		mes "Stop stalling...";
 		emotion ET_FRET;
 		npctalk "Special Force commander : Answer quickly!", "", bc_self;
@@ -7818,12 +7818,12 @@ rebel_in,210,89,5	script	Special Force commander	4_F_ESTLOVELOY,{
 		mes "Dien sent you a letter!";
 		emotion ET_PROFUSELY_SWAT, getnpcid(0, "Rebellion Guard leader#3");
 		next;
-		mes "[Special Force commander Erst]";
+		mes "[Special Force commander Est]";
 		mes "What?";
 		mes "What did that grandma send?";
 		cutin "ep162_est01.bmp",2;
 		next;
-		mes "[Special Force commander Erst]";
+		mes "[Special Force commander Est]";
 		mes "Show it to me.";
 		npctalk "Special Force commander : What kind of plot is it?", "", bc_self;
 		next;
@@ -7831,35 +7831,35 @@ rebel_in,210,89,5	script	Special Force commander	4_F_ESTLOVELOY,{
 		mes "[Rebellion Guard leader Larcis]";
 		mes "Here..";
 		next;
-		mes "[Special Force commander Erst]";
+		mes "[Special Force commander Est]";
 		mes "Let's see..";
 		cutin "ep162_est01.bmp",2;
 		next;
-		mes "[Special Force commander Erst]";
+		mes "[Special Force commander Est]";
 		mes "I agree. Do you agree, too?";
 		mes "What the hell is this nonsense?";
 		cutin "ep162_est03.bmp",2;
 		next;
 		cutin "",255;
 		select("Explain him.");
-		mes "[Special Force commander Erst]";
+		mes "[Special Force commander Est]";
 		mes "What?";
 		mes "Are you kidding me?";
 		cutin "ep162_est03.bmp",2;
 		next;
-		mes "[Special Force commander Erst]";
+		mes "[Special Force commander Est]";
 		mes "Finally, that old woman is out of her mind.";
 		npctalk "Special Force commander : Normally she goes crazy, even after hearing the word 'Secret Wings'.", "", bc_self;
 		cutin "ep162_est01.bmp",2;
 		next;
-		mes "[Special Force commander Erst]";
+		mes "[Special Force commander Est]";
 		mes "Hey!";
 		mes "Larcis.";
 		mes "Are you sure she wrote this?";
 		cutin "ep162_est03.bmp",2;
 		emotion ET_HUK, getnpcid(0, "Rebellion Guard leader#3");
 		next;
-		mes "[Special Force commander Erst]";
+		mes "[Special Force commander Est]";
 		mes "Regardless of the old women, the vixen will not be quiet.";
 		emotion ET_OHNO;
 		next;
@@ -7867,23 +7867,23 @@ rebel_in,210,89,5	script	Special Force commander	4_F_ESTLOVELOY,{
 		mes "[Rebellion Guard leader Larcis]";
 		mes "It's clear that Dien wrote this!";
 		next;
-		mes "[Special Force commander Erst]";
+		mes "[Special Force commander Est]";
 		mes "Well, that's why she sent you here.";
 		cutin "ep162_est01.bmp",2;
 		next;
-		mes "[Special Force commander Erst]";
+		mes "[Special Force commander Est]";
 		mes "......";
 		emotion ET_THINK;
 		cutin "ep162_est03.bmp",2;
 		next;
-		mes "[Special Force commander Erst]";
+		mes "[Special Force commander Est]";
 		mes "Alright.";
 		cutin "ep162_est02.bmp",2;
 		next;
-		mes "[Special Force commander Erst]";
+		mes "[Special Force commander Est]";
 		mes "This could be the last wish of the old lady.";
 		next;
-		mes "[Special Force commander Erst]";
+		mes "[Special Force commander Est]";
 		mes "Let's agree with it.";
 		mes "For now.";
 		cloakonnpcself( "Rebellion Guard leader#3" );
@@ -7895,18 +7895,18 @@ rebel_in,210,89,5	script	Special Force commander	4_F_ESTLOVELOY,{
 	}
 	if (terra_gloria_lady_part == 5) {
 		cutin "ep162_est02.bmp",2;
-		mes "[Special Force commander Erst]";
+		mes "[Special Force commander Est]";
 		mes "Alright.";
 		next;
-		mes "[Special Force commander Erst]";
+		mes "[Special Force commander Est]";
 		mes "This could be the last wish of the old lady.";
 		next;
-		mes "[Special Force commander Erst]";
+		mes "[Special Force commander Est]";
 		mes "Let's agree with it.";
 		mes "For now.";
 		close3;
 	}
-	mes "[Special Force commander Erst]";
+	mes "[Special Force commander Est]";
 	mes "What is it?";
 	mes "Stop wandering around and get lost now.";
 	cutin "ep162_est02.bmp",2;
@@ -8947,7 +8947,7 @@ einbroch,262,42,4	script	Arivero Yurhik#TFQ13	4_M_GUNSLINGER,{
 		mes "[Arivero Yurhik]";
 		mes "have you brought three Flame Hearts and one Great Nature?";
 		next;
-		mes "Vero is pressing me, as if he does not have much time left. Something is fish. But I'm not asking him, as I know he won't tell me.";
+		mes "Vero is pressing me, as if he does not have much time left. Something is fishy. But I'm not asking him, as I know he won't tell me.";
 		next;
 		if (countitem(994) < 3 || countitem(997) < 1) {
 			mes "[Arivero Yurhik]";
@@ -9168,7 +9168,7 @@ rebel_in,91,67,3	script	Ericsson Adler#16.2rm	4_MAL_CAPTAIN,{
 			mes "If you go south from the Einbroch observatory, you will find a ^0000CDflower girl^000000.";
 			next;
 			mes "[Detached Force commander Ericsson]";
-			mes "Could you buy a Bunch Of Flowers from that kid and lay it beneath the tree beside her?";
+			mes "Could you buy a Cherished Bouquet from that kid and lay it beneath the tree beside her?";
 			mes "There is a small sign below the tree, so you will find it easily.";
 			next;
 			mes "[Detached Force commander Ericsson]";
@@ -9177,7 +9177,7 @@ rebel_in,91,67,3	script	Ericsson Adler#16.2rm	4_MAL_CAPTAIN,{
 			close;
 		case 1:
 			mes "[Detached Force commander Ericsson]";
-			mes "Buy a Bunch Of Flowers from ^0000CDflower girl^000000 and lay it beneath the tree.";
+			mes "Buy a Cherished Bouquet from ^0000CDflower girl^000000 and lay it beneath the tree.";
 			mes "If you go south from the Einbroch observatory, you will find it.";
 			close;
 		case 2:
@@ -9186,7 +9186,7 @@ rebel_in,91,67,3	script	Ericsson Adler#16.2rm	4_MAL_CAPTAIN,{
 		switch( isbegin_quest(16048) ) {
 		case 0:
 			mes "[Detached Force commander Ericsson]";
-			mes "Buy a Bunch Of Flowers from ^0000CDflower girl^000000 and lay it beneath the tree.";
+			mes "Buy a Cherished Bouquet from ^0000CDflower girl^000000 and lay it beneath the tree.";
 			mes "If you go south from the Einbroch observatory, you will find it.";
 			close;
 		case 1:
@@ -9270,7 +9270,7 @@ rebel_in,91,67,3	script	Ericsson Adler#16.2rm	4_MAL_CAPTAIN,{
 			close;
 		}
 		mes "[Detached Force commander Ericsson]";
-		mes "Buy a Bunch Of Flowers from ^0000CDflower girl^000000 and lay it beneath the tree.";
+		mes "Buy a Cherished Bouquet from ^0000CDflower girl^000000 and lay it beneath the tree.";
 		mes "If you go south from the Einbroch observatory, you will find it.";
 		close;
 	}
@@ -9349,20 +9349,20 @@ einbroch,167,160,3	script	Flower Girl#16.2rm	1_M_SIZ,{
 			mes "Hello, welcome back. Which flower do you need?";
 			next;
 			mes "[" + strcharinfo(0) + "]";
-			mes "Could you make me a Bunch Of Flowers with carnations?";
+			mes "Could you make me a Cherished Bouquet with carnations?";
 			next;
 			mes "[Flower Girl]";
 			mes "Oops... As you know, I still don't have enough paper to wrap the flower.";
-			mes "If you bring me ^0000CDthree smooth paper^000000, I will make it for you.";
+			mes "If you bring me ^0000CDthree slick paper^000000, I will make it for you.";
 			next;
 			if (select( "Hand over the slick paper.", "Do not give the paper." ) == 2) {
 				mes "[Flower Girl]";
-				mes "Oops! Sorry. A Bunch Of Flowers... Don't you need it?";
+				mes "Oops! Sorry. A Cherished Bouquet... Don't you need it?";
 				close;
 			}
 			if (countitem(7111) < 3) {
 				mes "[Flower Girl]";
-				mes "Sorry. If I don't have enough smooth paper, I cannot make a Bunch Of Flowers...";
+				mes "Sorry. If I don't have enough slick paper, I cannot make a Cherished Bouquet...";
 				close;
 			}
 			mes "[Flower Girl]";
@@ -9372,7 +9372,7 @@ einbroch,167,160,3	script	Flower Girl#16.2rm	1_M_SIZ,{
 			close;
 		}
 		mes "[Flower Girl]";
-		mes "Flower quickly wither, but they are beautiful when they bloom.";
+		mes "Flowers quickly wither, but they are beautiful when they bloom.";
 		close;
 	}
 	if (isbegin_quest(16050) == 1) {
@@ -9384,7 +9384,7 @@ einbroch,167,160,3	script	Flower Girl#16.2rm	1_M_SIZ,{
 		next;
 		mes "[Flower Girl]";
 		mes "Oh my... I'm sorry, I still don't have enough paper to make a bouquet...";
-		mes "If you bring 3 pieces of ^0000CD smooth paper ^000000, I will make it.";
+		mes "If you bring 3 pieces of ^0000CD slick paper ^000000, I will make it.";
 		completequest 16050;// Tribute hour
 		setquest 16051;// DIY obtaining bouquet materials
 		close;
@@ -9404,7 +9404,7 @@ OnInit:
 einbroch,162,153,3	script	Huge Tree#16.2rm	4_BULLETIN_BOARD2,{
 	if (isbegin_quest(16047) == 1) {
 		if (countitem(25152) < 1) {
-			mes "You searched through your back.";
+			mes "You searched through your bag.";
 			next;
 			mes "[" + strcharinfo(0) + "]";
 			mes "Where did I put the flower...?";
@@ -9512,7 +9512,7 @@ einbroch,162,153,3	script	Huge Tree#16.2rm	4_BULLETIN_BOARD2,{
 		mes "He didn't tell me a detailed story. He left the house and came back later. Then he would send flowers and money to me.";
 		next;
 		mes "[Grandma Lucy]";
-		mes "Thanks to his support, I recovered myself. Then I moved to Einbroche and planted this tree to remember Irene.";
+		mes "Thanks to his support, I recovered myself. Then I moved to Einbroch and planted this tree to remember Irene.";
 		next;
 		mes "[Grandma Lucy]";
 		mes "Every time he gave me flowers or money, I always refused. But he insisted to give them to me...";
@@ -9534,14 +9534,14 @@ einbroch,162,153,3	script	Huge Tree#16.2rm	4_BULLETIN_BOARD2,{
 	}
 	if (isbegin_quest(16052) == 1) {
 		if (countitem(25152) < 1) {
-			mes "You searched through your back.";
+			mes "You searched through your bag.";
 			next;
 			mes "[" + strcharinfo(0) + "]";
 			mes "Where did I put the flower...?";
 			mes "It's not there. Maybe I should buy another one...";
 			close;
 		}
-		mes "You dedicated the Bunch Of Flowers and paid a silent tribute briefly.";
+		mes "You dedicated the Cherished Bouquet and paid a silent tribute briefly.";
 		next;
 		mes "[" + strcharinfo(0) + "]";
 		mes "Rest in peace, Irene...";
@@ -9718,7 +9718,7 @@ rebel_in,19,48,5	script	Mason Bender#16.2rm	4_M_KHMAN,{
 			mes "Although I bring these to the village bench or plaza, none of the villagers take the leaflet.";
 			next;
 			mes "[Mason Bender]";
-			mes "Therefore! You bring this yourself! And give the leaflets kindly to each person. Make sure you pass it on someone's hand with a kind smlie on your face.";
+			mes "Therefore! You bring this yourself! And give the leaflets kindly to each person. Make sure you pass it on someone's hand with a kind smile on your face.";
 			next;
 			mes "[Mason Bender]";
 			mes "Nemi has been angry about this malignity stock. If you do that, they will surely be sold well. Huhu...";
@@ -9867,7 +9867,7 @@ rebel_in,19,48,5	script	Mason Bender#16.2rm	4_M_KHMAN,{
 			mes "If you can only sell something to someone who needs it, you are a newbie. I will sell something to some people, and they will need it just because they bought it!";
 			next;
 			mes "[Mason Bender]";
-			mes "I will sell electric heaters to the people of Moroc. And I will sell refrigerators in Manuc!";
+			mes "I will sell electric heaters to the people of Morroc. And I will sell refrigerators in Manuk!";
 			next;
 			mes "[Eri]";
 			mes "...I hope he uses that passion elsewhere.";
@@ -10099,7 +10099,7 @@ rebel_in,108,27,3	script	Milo River#16.2rm	4_M_GUNSLINGER2,{
 			next;
 			mes "[Milo River]";
 			mes "After that incident, they never came. Just by hearing the stories about them, I don't feel like they are the same kids I used to know.";
-			mes "They used to be better than this... I hope you can take cake of them.";
+			mes "They used to be better than this... I hope you can take care of them.";
 			next;
 			mes "[Milo River]";
 			mes "This is all I can tell you.";
@@ -10208,7 +10208,7 @@ rebel_in,108,27,3	script	Milo River#16.2rm	4_M_GUNSLINGER2,{
 			next;
 			mes "[Milo River]";
 			mes "They enjoy tea time every day.";
-			mes "So I try to get prepare the best tea and snacks... But it's hard to find them in this out-of-the-way place.";
+			mes "So I try to prepare the best tea and snacks... But it's hard to find them in this out-of-the-way place.";
 			next;
 			mes "[Milo River]";
 			mes "Since I have to cook for our gluttons, I cannot go out too far. So I am sorry that I haven't been able to prepare something delicious.";
@@ -10217,10 +10217,10 @@ rebel_in,108,27,3	script	Milo River#16.2rm	4_M_GUNSLINGER2,{
 			mes "You are an adventurer who travels around the whole world! Please bring something delicious for our seniors and me!";
 			next;
 			mes "[Milo River]";
-			mes "If the food is too expensive, it might me troublesome for you to get it. Please bring one of the following list.";
+			mes "If the food is too expensive, it might be troublesome for you to get it. Please bring one of the following list.";
 			next;
 			mes "[Milo River]";
-			mes "Let's see. ^0000CDGrape Herb Tea^000000, ^0000CDOrchid Black Tea^000000, ^0000CDHoney Herb Tea^000000, ^0000CDChocolate Mousse Cake^000000... or ^0000CDFruits Mix^000000.";
+			mes "Let's see. ^0000CDGrape Juice Herbal Tea^000000, ^0000CDAutumn Red Tea^000000, ^0000CDHoney Herbal Tea^000000, ^0000CDChocolate Mousse Cake^000000... or ^0000CDFruit Mix^000000.";
 			next;
 			mes "[Milo River]";
 			mes "If you bring one of them, our seniors will be happy.";
@@ -10295,7 +10295,7 @@ rebel_in,108,27,3	script	Milo River#16.2rm	4_M_GUNSLINGER2,{
 				mes "It is the beautiful cat who stays right here! Inside the basket beneath this stairway.";
 				next;
 				mes "[Milo River]";
-				mes "It's name is Charity! Some guys say it is Arunafeltz Purebred Laherin Shorthair. Actually she just came to us and started living together. So we don't know her breed or age.";
+				mes "Its name is Charity! Some guys say it is Arunafeltz Purebred Laherin Shorthair. Actually she just came to us and started living together. So we don't know her breed or age.";
 				next;
 				emotion ET_THROB;
 				mes "[Milo River]";
@@ -10308,13 +10308,13 @@ rebel_in,108,27,3	script	Milo River#16.2rm	4_M_GUNSLINGER2,{
 				mes "Perhaps somebody is feeding her outside... But I want to feed her good forage. If somebody gives her rotten food... It must not happen.";
 				next;
 				mes "[Milo River]";
-				mes "She shouldn't be fay away. Could you please find Charity in Einbech?";
+				mes "She shouldn't be far away. Could you please find Charity in Einbech?";
 				next;
 				mes "[Milo River]";
-				mes "These Anchovy cookies are Charity's favorite snack. Put the cookies on ^0000CDbenches in various places of the village^000000 and call Charity. If she comes out, please bring her to me.";
+				mes "These Crispy Anchovies are Charity's favorite snack. Put the cookies on ^0000CDbenches in various places of the village^000000 and call Charity. If she comes out, please bring her to me.";
 				next;
 				mes "[Milo River]";
-				mes "If she doesn't come out... You can go somewhere else to find her. Maybe she cannot hear you at once. In that case, put Anchovy cookies on the bench and call Charity again.";
+				mes "If she doesn't come out... You can go somewhere else to find her. Maybe she cannot hear you at once. In that case, put Crispy Anchovies on the bench and call Charity again.";
 				next;
 				mes "[Milo River]";
 				mes "I have to prepare the meal for gluttons... Could you go bring Charity?";
@@ -10329,7 +10329,7 @@ rebel_in,108,27,3	script	Milo River#16.2rm	4_M_GUNSLINGER2,{
 					close;
 				}
 				mes "[Milo River]";
-				mes "Thank you! I will give you enough Anchovy cookies.";
+				mes "Thank you! I will give you enough Crispy Anchovies.";
 				mes "They are for cats. Give them to Charity and bring back the rest of them. Make sure you don't eat them.";
 				getitem 25162,1;	// Anchovy_cookie
 				setquest 16041;// Investigation: Capture strolling cat operation
@@ -10337,7 +10337,7 @@ rebel_in,108,27,3	script	Milo River#16.2rm	4_M_GUNSLINGER2,{
 			case 1:
 				if (countitem(25162) < 1) {
 					mes "[Milo River]";
-					mes "Oops? You've come back in empty hands. Where are your Anchovy cookies? Have you run out of them already?";
+					mes "Oops? You've come back in empty hands. Where are your Crispy Anchovies? Have you run out of them already?";
 					next;
 					emotion ET_SWEAT;
 					mes "[Milo River]";
@@ -10348,7 +10348,7 @@ rebel_in,108,27,3	script	Milo River#16.2rm	4_M_GUNSLINGER2,{
 					mes "Oh, I'm kidding. Did Charity steal them from you? She's so fast and she can do that.";
 					next;
 					mes "[Milo River]";
-					mes "Anyway, I'll give you the Anchovy cookies again. Please keep them safe. This time, you return with Charity and Anchovy cookies!";
+					mes "Anyway, I'll give you the Crispy Anchovies again. Please keep them safe. This time, you return with Charity and Crispy Anchovies!";
 					getitem 25162,1;	// Anchovy_cookie
 					close;
 				}
@@ -10368,7 +10368,7 @@ rebel_in,108,27,3	script	Milo River#16.2rm	4_M_GUNSLINGER2,{
 					mes "To tell the truth!! I want to see Charity!! I want to pet her!! I miss her so much!";
 					next;
 					mes "[Milo River]";
-					mes "...So, let me give you Anchovy cookies again. Please find Charity.";
+					mes "...So, let me give you Crispy Anchovies again. Please find Charity.";
 					mes "Put them on ^0000CDVillage Bench^000000 in Einbech and call Charity. Will you help me?";
 					next;
 					if (select( "Help him.", "Don't help him." ) == 2) {
@@ -10385,7 +10385,7 @@ rebel_in,108,27,3	script	Milo River#16.2rm	4_M_GUNSLINGER2,{
 					mes "Oh... I'm suffering from withdrawal symptoms... Charity... I should pet her as soon as possible to recover...";
 					next;
 					mes "[Milo River]";
-					mes "Use the Anchovy cookies to find Charity and bring the rest of them!";
+					mes "Use the Crispy Anchovies to find Charity and bring the rest of them!";
 					mes "Make sure you don't eat them. Got it?";
 					getitem 25162,1;// Crispy Anchovy
 					setquest 16043;// Investigation: Capture someone's craving operation
@@ -10393,7 +10393,7 @@ rebel_in,108,27,3	script	Milo River#16.2rm	4_M_GUNSLINGER2,{
 				case 1:
 					if (countitem(25162) < 1) {
 						mes "[Milo River]";
-						mes "Oops? You've come back in empty hands. Where are your Anchovy cookies? Have you run out of them already?";
+						mes "Oops? You've come back in empty hands. Where are your Crispy Anchovies? Have you run out of them already?";
 						next;
 						emotion ET_HUK;
 						mes "[Milo River]";
@@ -10404,7 +10404,7 @@ rebel_in,108,27,3	script	Milo River#16.2rm	4_M_GUNSLINGER2,{
 						mes "Oh, I'm kidding. Did Charity steal them from you? Phew, she is too fast...";
 						next;
 						mes "[Milo River]";
-						mes "Anyway, I'll give you the Anchovy cookies again. Please keep them safe. This time, you return with Charity and Anchovy cookies!";
+						mes "Anyway, I'll give you the Crispy Anchovies again. Please keep them safe. This time, you return with Charity and Crispy Anchovies!";
 						getitem 25162,1;// Crispy Anchovy
 						close;
 					}
@@ -10421,7 +10421,7 @@ rebel_in,108,27,3	script	Milo River#16.2rm	4_M_GUNSLINGER2,{
 			mes "Meow~";
 			if (isbegin_quest(16041) == 1) {// daily
 				cloakoffnpcself( "Morana Rudel#16.2rm" );
-				npctalk "Miss Charity! She's ruturned!", "Morana Rudel#16.2rm", bc_self;
+				npctalk "Miss Charity! She's returned!", "Morana Rudel#16.2rm", bc_self;
 				sleep2 1000;
 				cloakoffnpcself( "Nice Looking Gun#16.2rm" );
 				npctalk "Miss Charity! You are beautiful as usual!", "Nice Looking Gun#16.2rm", bc_self;
@@ -10468,7 +10468,7 @@ rebel_in,108,27,3	script	Milo River#16.2rm	4_M_GUNSLINGER2,{
 				mes "Oh . . . ! !";
 				mes "Miss Charity! I'm glad you are all right! You are beautiful as usual, Charity!!";
 				next;
-				npctalk "Today... I will give the best Anchovy cookie to Charity!";
+				npctalk "Today... I will give the best Crispy Anchovy to Charity!";
 				sleep2 1000;
 				npctalk "How dare do you try to touch Charity with your dirty hands!!";
 				sleep2 500;
@@ -10572,10 +10572,10 @@ rebel_in,106,25,3	duplicate(dummy_cloaked_npc)	Charity#16.2rm	4_CAT
 einbech,34,209,3	script	Empty bench#16.2rm2	HIDDEN_NPC,{
 	if (isbegin_quest(16041) == 1 || isbegin_quest(16043) == 1) {
 		if (countitem(25162) < 1) {
-			mes "No more Anchovy cookie. Let's go back to Milo and get some more.";
+			mes "No more Crispy Anchovy. Let's go back to Milo and get some more.";
 			close;
 		}
-		mes "It's an empty bench. Take out several Anchovy cookies and...";
+		mes "It's an empty bench. Take out several Crispy Anchovies and...";
 		next;
 		if (select( "Put them on the bench.", "Eat them." ) == 2) {
 			mes "[" + strcharinfo(0) + "]";
@@ -10585,7 +10585,7 @@ einbech,34,209,3	script	Empty bench#16.2rm2	HIDDEN_NPC,{
 		if (rand(100) < 10) {
 			mes "But nothing happened.";
 			next;
-			mes "After waiting for a while, you reclaimed the Anchovy cookies.";
+			mes "After waiting for a while, you reclaimed the Crispy Anchovies.";
 			mes "Go to another bench or wait for a while.";
 			initnpctimer;
 			disablenpc();
@@ -10599,7 +10599,7 @@ einbech,34,209,3	script	Empty bench#16.2rm2	HIDDEN_NPC,{
 		mes "Meow~";
 		next;
 		mes "Charity is here!";
-		mes "You lured her with the Anchovy cookie and held her.";
+		mes "You lured her with the Crispy Anchovy and held her.";
 		if (isbegin_quest(16041) == 1)
 			completequest 16041;// Investigation: Capture strolling cat operation
 		else
@@ -10660,7 +10660,7 @@ rebel_in,90,51,5	script	Rachel Smith#16.2rm	4_F_GUNSLINGER2,{
 		mes "I had three guys today who lied to me that they lost their weapons after breaking them. So I thought you would probably say the same thing.";
 		next;
 		mes "[Rachel Smith]";
-		mes "Aha, you are an advanturer.";
+		mes "Aha, you are an adventurer.";
 		mes "Come to think of it, you must be that adventurer who had a sparring with commander Elena of USU. You're so brave.";
 		next;
 		mes "[Rachel Smith]";
@@ -10794,7 +10794,7 @@ rebel_in,90,51,5	script	Rachel Smith#16.2rm	4_F_GUNSLINGER2,{
 		if (select( "Of course it's okay.", "I am busy today." ) == 2) {
 			mes "[Rachel Smith]";
 			mes "Hmm.. I see. But thank you for your help last time.";
-			mes "Thank you coming again.";
+			mes "Thank you for coming again.";
 			next;
 			mes "[Rachel Smith]";
 			mes "Apart from the materials...";
@@ -10918,7 +10918,7 @@ ein_in01,38,21,3	script	Blacksmith Jack#16.2rm	4_M_MIDDLE1,{
 		next;
 		mes "[Blacksmith Jack]";
 		mes "This is not a matter of her skill. It's the materials.";
-		mes "Since there are so many impurities mixed in the metal, it mush have been hard for her to handle this. But she barely did it.";
+		mes "Since there are so many impurities mixed in the metal, it must have been hard for her to handle this. But she barely did it.";
 		next;
 		mes "[Blacksmith Jack]";
 		mes "Go back and tell her she must use the metal with higher purity.";
@@ -11077,7 +11077,7 @@ rebel_in,90,40,5	script	Hogar#pa0829	4_M_MASKMAN,{
 			close;
 		}
 		mes "[Hogar]";
-		mes "Schwartz Honor Token, an item issued by the nation and whose transaction between individuals is prohibited. I take those items from people and upgrade their gear.";
+		mes "Schwarz's Honor Token, an item issued by the nation and whose transaction between individuals is prohibited. I take those items from people and upgrade their gear.";
 		next;
 		mes "[Hogar]";
 		mes "After betraying a rival in the same field, I got the secret method of upgrading. Since then, I have been working in the shadows like this ... Oh, forget it. This is not a pleasant story.";
@@ -11088,7 +11088,7 @@ rebel_in,90,40,5	script	Hogar#pa0829	4_M_MASKMAN,{
 		next;
 		select("What kind of trade?");
 		mes "[Hogar]";
-		mes "I provide a special upgrade for Agenda Robes, Consultation Robes and Mercenary Rings type A and B. In return, I take Schwartz Honor Tokens.";
+		mes "I provide a special upgrade for Agenda Robes, Consultation Robes and Mercenary Rings type A and B. In return, I take Schwarz's Honor Tokens.";
 		next;
 		mes "[Hogar]";
 		mes "Well, I don't have to continue nagging like this. Just bring me the tokens when there is gear that you would like to upgrade. Then we can talk about the trade in detail.";
@@ -11105,7 +11105,7 @@ rebel_in,90,40,5	script	Hogar#pa0829	4_M_MASKMAN,{
 		mes "Listen. I won't say it twice.";
 		next;
 		mes "[Hogar]";
-		mes "I take 20 Schwartz Honor Token to upgrade the slot of an Agenda Robe or Consultation Robe. The maximum slots for the upgrade are two. And I will take 10 Schwartz Honor Token for initialization. Do you understand?";
+		mes "I take 20 Schwarz's Honor Token to upgrade the slot of an Agenda Robe or Consultation Robe. The maximum slots for the upgrade are two. And I will take 10 Schwarz's Honor Token for initialization. Do you understand?";
 		next;
 		mes "[Hogar]";
 		mes "Then it's Mercenary Ring type A and B. I take five tokens for upgrading a slot. The maximum slots for the upgrade are two. And I will take 10 tokens for initialization.";
@@ -11121,7 +11121,7 @@ rebel_in,90,40,5	script	Hogar#pa0829	4_M_MASKMAN,{
 		close;
 	case 2:
 		mes "[Hogar]";
-		mes "For the Consultation Robe and Agenda Robe, you need 20 Schwartz Honor Tokens for each slot. Are you sure you want to upgrade it?";
+		mes "For the Consultation Robe and Agenda Robe, you need 20 Schwarz's Honor Tokens for each slot. Are you sure you want to upgrade it?";
 		next;
 		if (select( "No", "Let's do it" ) == 1) {
 			mes "[Hogar]";
@@ -11196,7 +11196,7 @@ rebel_in,90,40,5	script	Hogar#pa0829	4_M_MASKMAN,{
 		close;
 	case 3:
 		mes "[Hogar]";
-		mes "You need five Schwartz Honor Tokens to upgrade a slot of Mercenary Ring type A and B equipped on your left slot. Are you sure you want to upgrade it?";
+		mes "You need five Schwarz's Honor Tokens to upgrade a slot of Mercenary Ring type A and B equipped on your left slot. Are you sure you want to upgrade it?";
 		next;
 		if (select( "No", "Let's do it" ) == 1) {
 			mes "[Hogar]";
@@ -11264,7 +11264,7 @@ rebel_in,90,40,5	script	Hogar#pa0829	4_M_MASKMAN,{
 		close;
 	case 4:
 		mes "[Hogar]";
-		mes "To initialize the Consultation Robe or Agenda Robe, you need 10 Schwartz Honor Tokens. The gear itself will not be destroyed. The card you already inserted and its smelting level will be safe as well.";
+		mes "To initialize the Consultation Robe or Agenda Robe, you need 10 Schwarz's Honor Tokens. The gear itself will not be destroyed. The card you already inserted and its smelting level will be safe as well.";
 		next;
 		if (select( "No", "Let's do it" ) == 1) {
 			mes "[Hogar]";
@@ -11311,7 +11311,7 @@ rebel_in,90,40,5	script	Hogar#pa0829	4_M_MASKMAN,{
 		close;
 	case 5:
 		mes "[Hogar]";
-		mes "You need 10 Schwartz Honor Tokens to upgrade Mercenary Ring type A and B equipped on your left slot.";
+		mes "You need 10 Schwarz's Honor Tokens to upgrade Mercenary Ring type A and B equipped on your left slot.";
 		next;
 		mes "[Hogar]";
 		mes "As I explained before, the initialization of rings is quite hard. ^ff0000The success rate is 80 percent.^000000 If it fails, the item is gone. Are you sure you want to do this?";
@@ -11494,12 +11494,12 @@ rebel_in,74,67,5	script	Strasse#rebel_in	4_M_TATIO,{
 	next;
 	if (countitem(25155) < 1) {
 		mes "[Strasse]";
-		mes "Hmm... You don't have any Schwartz Honor Tokens.";
+		mes "Hmm... You don't have any Schwarz's Honor Tokens.";
 		mes "Please come back after taking care of other tasks.";
 		close;
 	}
 	mes "[Strasse]";
-	mes "Oh, you brought the Schwartz Honor Tokens.";
+	mes "Oh, you brought the Schwarz's Honor Tokens.";
 	mes "I always thank you for your help.";
 	mes "We have to show you our gratitude in return.";
 	next;
@@ -11518,10 +11518,10 @@ rebel_in,74,67,5	script	Strasse#rebel_in	4_M_TATIO,{
 		28425, 1500,	// Mercenary_Ring_A
 		28426, 1500;	// Mercenary_Ring_B
 
-	.@s = (select( "Agenda Robe", "Consultation Robe", "Costume Combat Vestige", "Hat of Republic", "Mercenary Ring A type", "Mercenary Ring B type" ) - 1) * 2;
+	.@s = (select( "Agenda Robe", "Consultation Robe", "Costume Combat Vestige", "Republic Hat", "Mercenary Ring Type A", "Mercenary Ring Type B" ) - 1) * 2;
 	mes "[Strasse]";
 	mes mesitemlink( .@item[.@s], false ) + "? I got it.";
-	mes "You need " + .@item[.@s+1] + " Schwartz Honor Tokens.";
+	mes "You need " + .@item[.@s+1] + " Schwarz's Honor Tokens.";
 	mes "Are you sure you want this?";
 	next;
 	if (select( "Yes", "No" ) == 2) {
@@ -11571,7 +11571,7 @@ rebel_in,108,36,3	script	Master#16nego02	4_F_HUWOMAN,{
 	case 0:
 	case 1:
 		mes "[Master]";
-		mes "Adventurer, please take a good rest today. You must take of yourself.";
+		mes "Adventurer, please take a good rest today. You must take care of yourself.";
 		next;
 		mes "[Master]";
 		mes "I will see you tomorrow.";
@@ -11752,7 +11752,7 @@ rebel_in,108,36,3	script	Master#16nego02	4_F_HUWOMAN,{
 		mes "While they are on mission, most of them reclaim their weapons once they are broken. By the time they arrive at Einbech, they think of me who scolds them and just throw the weapons away.";
 		next;
 		mes "[Master]";
-		mes "Sometimes I reclaim them when I have time. Sometimes I send newbies to bring the. But as you see, we have been quite busy lately.";
+		mes "Sometimes I reclaim them when I have time. Sometimes I send newbies to bring them. But as you see, we have been quite busy lately.";
 		next;
 		mes "[Master]";
 		mes "And once you touch the wreckage...";
@@ -11833,7 +11833,7 @@ rebel_in,108,36,3	script	Master#16nego02	4_F_HUWOMAN,{
 		mes "No.";
 		next;
 		mes "[Master]";
-		mes "What did I tell you? You can lost yourself, but never lose your weapon!";
+		mes "What did I tell you? You can lose yourself, but never lose your weapon!";
 		next;
 		mes "[Daryl]";
 		mes "Sorry.";
@@ -11949,8 +11949,8 @@ ein_fild09,70,175,5	script	Suspicious Heap of Earth#1	4_SOIL,{
 	else if (.@r == 1) unittalk $@mobid[0], "Why did you abandon me!";
 	else if (.@r == 2) unittalk $@mobid[0], "I will follow you till the end!!!!";
 	else if (.@r == 3) unittalk $@mobid[0], "I can never forgive you who abandoned me!!!";
-	else if (.@r == 4) unittalk $@mobid[0], "Let me show you what a biller grudge is all about!";
-	else if (.@r == 5) unittalk $@mobid[0], "I knew we would meet again. I've waiting for this day to kill you.";
+	else if (.@r == 4) unittalk $@mobid[0], "Let me show you what a bitter grudge is all about!";
+	else if (.@r == 5) unittalk $@mobid[0], "I knew we would meet again. I've been waiting for this day to kill you.";
 	else if (.@r == 6) unittalk $@mobid[0], "You said you needed me!!! Why did you abandon me!!";
 	else if (.@r == 7) unittalk $@mobid[0], "So you are abandoning me again? Then let me kill you first!";
 	else if (.@r == 8) unittalk $@mobid[0], "It's been cold and I was lonely waiting for you... Let us die together.";
@@ -12150,7 +12150,7 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 			next;
 			emotion ET_CRY, getnpcid(0, "Denny#16nego03");
 			mes "[Denny]";
-			mes "...... You are doing this to me on purpose, aren't you? Why do you hate mu so much?";
+			mes "...... You are doing this to me on purpose, aren't you? Why do you hate me so much?";
 			next;
 			cutin "16loo_01.bmp",2;
 			mes "[Rookie]";
@@ -12161,7 +12161,7 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 			mes "Because you like to see my feet get wet.";
 			next;
 			mes "[Rookie]";
-			mes "Hey!!! Are you saying I'm a pervert? You keep walking on the pipe every day with that huge boday. As a result, this skinny pipe is damaged! There! And there! Can you see the water leakage?";
+			mes "Hey!!! Are you saying I'm a pervert? You keep walking on the pipe every day with that huge body. As a result, this skinny pipe is damaged! There! And there! Can you see the water leakage?";
 			next;
 			emotion ET_ANGER, getnpcid(0, "Rookie#16nego02");
 			mes "[Denny]";
@@ -12268,7 +12268,7 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 			mes "Hey, look at that!";
 			next;
 			mes "[Denny]";
-			mes "But you can get them so easily! Since we have only handled stuffs like guns, it's hard for us to get them. I've seen many adventures who get those items quite easily.";
+			mes "But you can get them so easily! Since we have only handled stuffs like guns, it's hard for us to get them. I've seen many adventurers who get those items quite easily.";
 			next;
 			cutin "16loo_03.bmp",2;
 			mes "[Rookie]";
@@ -12309,10 +12309,10 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 			mes "Now that you mention it... I will go. What do you need?";
 			next;
 			mes "[Rookie]";
-			mes "We need ^0000cdfive Steel and 15 Old Steel Plate^000000.";
+			mes "We need ^0000cdfive Steel and 15 Used Iron Plate^000000.";
 			next;
 			mes "[Denny]";
-			mes "And please ^0000cddefeat Scrap Heaters^000000. About 10 of them! This is my personal request!";
+			mes "And please ^0000cddefeat Old Stoves^000000. About 10 of them! This is my personal request!";
 			next;
 			if (select( "Accept.", "Reject." ) == 1) {
 				mes "[" + strcharinfo(0) + "]";
@@ -12355,7 +12355,7 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 		case 1:
 			cutin "16loo_02.bmp",2;
 			mes "[Rookie]";
-			mes "Great job, adventurer. I must have been hard for you to take that job all of a sudden.";
+			mes "Great job, adventurer. It must have been hard for you to take that job all of a sudden.";
 			next;
 			cloakoffnpcself( "Denny#16nego01" );
 			mes "[Denny]";
@@ -12368,7 +12368,7 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 			next;
 			if (countitem(999) < 5 || countitem(7319) < 15) {
 				mes "[Denny]";
-				mes "Well... As I told you, please bring ^0000cdfive Steel and 15 Old Steel Plate^000000. We need them to repair the pipe.";
+				mes "Well... As I told you, please bring ^0000cdfive Steel and 15 Used Iron Plate^000000. We need them to repair the pipe.";
 				next;
 				mes "[Denny]";
 				mes "Adventurer, you know how to take shortcuts. I like it.";
@@ -12387,10 +12387,10 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 			}
 			if (checkquest(14603,HUNTING) != 2) {
 				mes "[Denny]";
-				mes "You have brought the Steel and Old Steel Plates...";
+				mes "You have brought the Steel and Used Iron Plates...";
 				next;
 				mes "[Denny]";
-				mes "Apparently, you did not defeat ^0000cd10 Waste Stoves^000000. I cannot smell the iron.";
+				mes "Apparently, you did not defeat ^0000cd10 Old Stoves^000000. I cannot smell the iron.";
 				next;
 				mes "[Denny]";
 				mes "Although it is my private request, I wish you could do it for me.";
@@ -12512,13 +12512,13 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 			mes "Hey! That's rude!";
 			next;
 			mes "[Cyan]";
-			mes "Adventurer~ Aren't isn't it cold now?";
+			mes "Adventurer~ Isn't it cold now?";
 			next;
 			mes "[" + strcharinfo(0) + "]";
 			mes "Well. Not really...";
 			next;
 			mes "[Cyan]";
-			mes "Oh, this jacket looks good. That's why you don't feel cold. We always receive cheap clothes so we can easily fell the cold.";
+			mes "Oh, this jacket looks good. That's why you don't feel cold. We always receive cheap clothes so we can easily feel the cold.";
 			next;
 			cutin "16loo_03.bmp",2;
 			mes "[Rookie]";
@@ -12557,7 +12557,7 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 				next;
 				emotion ET_CRY;
 				mes "[Rookie]";
-				mes "Adventurer, don't worry about Cyon. I will take care of this fellow.";
+				mes "Adventurer, don't worry about Cyan. I will take care of this fellow.";
 				next;
 				mes "[Cyan]";
 				mes "My dear, come back if you miss me!";
@@ -12575,7 +12575,7 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 			next;
 			cutin "16loo_03.bmp",2;
 			mes "[Rookie]";
-			mes "You've dont it again. I've gotta hand it to you.";
+			mes "You've done it again. I've gotta hand it to you.";
 			next;
 			emotion ET_SWEAT;
 			mes "[Cyan]";
@@ -12592,7 +12592,7 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 			mes "I see. Please stop fighting. I will bring them. 10 Burnt Tree and three coal. Right?";
 			next;
 			mes "[Cyan]";
-			mes "Oops! And defeat 10 Waste Stoves!";
+			mes "Oops! And defeat 10 Old Stoves!";
 			next;
 			mes "[Rookie]";
 			mes "Why?";
@@ -12631,7 +12631,7 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 				mes "10 Burnt Tree and three coal. I feel so cold. See you, dear.";
 				next;
 				mes "[Cyan]";
-				mes "And don't forget to defeat about 10 Waste Stoves! I will be sleeping in by bed. It's so cold!";
+				mes "And don't forget to defeat about 10 Old Stoves! I will be sleeping in my bed. It's so cold!";
 				next;
 				cloakonnpcself( "Cyan#16nego02" );
 				cutin "16loo_03.bmp",2;
@@ -12641,13 +12641,13 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 			}
 			if (checkquest(14604,HUNTING) != 2) {
 				mes "[Cyan]";
-				mes "Oh, you have the firewood... What about Waste Stoves? You didn't defeat them?";
+				mes "Oh, you have the firewood... What about Old Stoves? You didn't defeat them?";
 				next;
 				mes "[Cyan]";
-				mes "You must get them, dear. Waste Stoves release the fine firewood only after they are shaken about 1,000 times.";
+				mes "You must get them, dear. Old Stoves release the fine firewood only after they are shaken about 1,000 times.";
 				next;
 				mes "[Cyan]";
-				mes "Defeat ^0000cd10 Waste Stoves^000000. I will be sleeping in by bed. It's so cold!";
+				mes "Defeat ^0000cd10 Old Stoves^000000. I will be sleeping in my bed. It's so cold!";
 				next;
 				cloakonnpcself( "Cyan#16nego02" );
 				cutin "16loo_03.bmp",2;
@@ -12799,7 +12799,7 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 			mes "Why do you need them for ammunitions?";
 			next;
 			mes "[Magenta]";
-			mes "Since it's Shooting Star, it must twinkle! The Shooting Start that generates its last light by burning itself! The glitters will be spread... Just by imagining it, it's so beautiful.";
+			mes "Since it's Shooting Star, it must twinkle! The Shooting Star that generates its last light by burning itself! The glitters will be spread... Just by imagining it, it's so beautiful.";
 			next;
 			cutin "16loo_03.bmp",2;
 			mes "[Rookie]";
@@ -12857,7 +12857,7 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 				next;
 				cutin "16loo_01.bmp",2;
 				mes "[Rookie]";
-				mes "The adventure is busy! You shouldn't be asking such a thing!";
+				mes "The adventurer is busy! You shouldn't be asking such a thing!";
 				next;
 				mes "[Magenta]";
 				mes "I see... Please come back if you remember it later on. I will be waiting for you. Bye... then.";
@@ -13017,10 +13017,10 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 			mes "But there's still some water leakage in the pipe. Once I repair one of them, there's another water leakage in another pipe.. I wish we could replace them with brand new pipes.";
 			next;
 			mes "[Denny]";
-			mes "That's why need Steel and Old Steel Plate.";
+			mes "That's why we need Steel and Used Iron Plate.";
 			next;
 			mes "[Denny]";
-			mes "Please defeat the ^0000cdScrap Heater^000000 and bring ^0000cdfive Steel and 15 Old Steel Plate^000000!";
+			mes "Please defeat the ^0000cdOld Stove^000000 and bring ^0000cdfive Steel and 15 Used Iron Plate^000000!";
 			next;
 			mes "[Denny]";
 			mes "Cheer up!";
@@ -13051,7 +13051,7 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 			next;
 			if (countitem(999) < 5 || countitem(7319) < 15) {
 				mes "[Denny]";
-				mes "Well... As I told you, please bring ^0000cdfive Steel and 15 Old Steel Plate^000000. We need them to repair the pipe.";
+				mes "Well... As I told you, please bring ^0000cdfive Steel and 15 Used Iron Plate^000000. We need them to repair the pipe.";
 				next;
 				mes "[Denny]";
 				mes "Adventurer, you know how to take shortcuts. I like it.";
@@ -13070,10 +13070,10 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 			}
 			if (checkquest(14606,HUNTING) != 2) {
 				mes "[Denny]";
-				mes "You have brought the Steel and Old Steel Plates...";
+				mes "You have brought the Steel and Used Iron Plates...";
 				next;
 				mes "[Denny]";
-				mes "Apparently, you did not defeat ^0000cd10 Waste Stoves^000000. I cannot smell the iron.";
+				mes "Apparently, you did not defeat ^0000cd10 Old Stoves^000000. I cannot smell the iron.";
 				next;
 				mes "[Denny]";
 				mes "Although it is my private request, I wish you could do it for me.";
@@ -13193,13 +13193,13 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 			mes "Hey! That's rude!";
 			next;
 			mes "[Cyan]";
-			mes "Adventurer~ Aren't isn't it cold now?";
+			mes "Adventurer~ Isn't it cold now?";
 			next;
 			mes "[" + strcharinfo(0) + "]";
 			mes "Well. Not really...";
 			next;
 			mes "[Cyan]";
-			mes "Oh, this jacket looks good. That's why you don't feel cold. We always receive cheap clothes so we can easily fell the cold.";
+			mes "Oh, this jacket looks good. That's why you don't feel cold. We always receive cheap clothes so we can easily feel the cold.";
 			next;
 			mes "[Rookie]";
 			mes "The adventurer is busy now. What are you talking about?";
@@ -13235,7 +13235,7 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 			next;
 			cutin "16loo_03.bmp",2;
 			mes "[Rookie]";
-			mes "You've dont it again. I've gotta hand it to you.";
+			mes "You've done it again. I've gotta hand it to you.";
 			emotion ET_SWEAT;
 			next;
 			mes "[Cyan]";
@@ -13252,7 +13252,7 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 			mes "I see. Please stop fighting. I will bring them. ^0000cd10 Burnt Tree and three coal^000000. Right?";
 			next;
 			mes "[Cyan]";
-			mes "Oops! And defeat ^0000cd10 Waste Stoves^000000!";
+			mes "Oops! And defeat ^0000cd10 Old Stoves^000000!";
 			next;
 			mes "[Rookie]";
 			mes "Why?";
@@ -13295,7 +13295,7 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 				mes "10 Burnt Tree and three coal. I feel so cold. See you, dear.";
 				next;
 				mes "[Cyan]";
-				mes "And don't forget to defeat about 10 Waste Stoves! I will be sleeping in by bed. It's so cold!";
+				mes "And don't forget to defeat about 10 Old Stoves! I will be sleeping in my bed. It's so cold!";
 				next;
 				cloakonnpcself( "Cyan#16nego02" );
 				cutin "16loo_03.bmp",2;
@@ -13305,13 +13305,13 @@ rebel_in,88,61,5	script	Rookie#16nego02	4_M_ROOKIE,{
 			}
 			if (checkquest(14607,HUNTING) != 2) {
 				mes "[Cyan]";
-				mes "Oh, you have the firewood... What about Waste Stoves? You didn't defeat them?";
+				mes "Oh, you have the firewood... What about Old Stoves? You didn't defeat them?";
 				next;
 				mes "[Cyan]";
-				mes "You must get them, dear. Waste Stoves release the fine firewood only after they are shaken about 1,000 times.";
+				mes "You must get them, dear. Old Stoves release the fine firewood only after they are shaken about 1,000 times.";
 				next;
 				mes "[Cyan]";
-				mes "Defeat ^0000cd10 Waste Stoves^000000. I will be sleeping in by bed. It's so cold!";
+				mes "Defeat ^0000cd10 Old Stoves^000000. I will be sleeping in my bed. It's so cold!";
 				next;
 				cloakonnpcself( "Cyan#16nego02" );
 				cutin "16loo_03.bmp",2;
@@ -13556,7 +13556,7 @@ OnTouch:
 }
 
 slabw01,79,97,3	script	Maymay#16nego02	4_F_REBELLION3,{
-	npctalk "That rail looks live a backbone of a huge creature.";
+	npctalk "That rail looks like a backbone of a huge creature.";
 	end;
 }
 
@@ -13684,7 +13684,7 @@ rebel_in,105,54,5	script	Ilya Lebedev#16.2rm	4_M_ILYA,{
 		mes "[Ilya Lebedev]";
 		mes "I made cookies together with Jana. Yesterday, we read a book together. Tomorrow we will explore the dead mine...";
 		next;
-		mes "Ilya Lebedev is be excited and boasting about what happened.";
+		mes "Ilya Lebedev is excited and boasting about what happened.";
 		close;
 	case 2:
 		mes "[Ilya Lebedev]";
@@ -13719,7 +13719,7 @@ rebel_in,109,54,3	script	Jana Levedeva#16.2rm	4_F_ANYA,{
 		next;
 		mes "[Jana Levedeva]";
 		mes "Ilya is the only one who can call me Jana.";
-		mes "Call me Lebedeva.";
+		mes "Call me Levedeva.";
 		close;
 	}
 	if (lebedev_quest_16_2 == 1) {
@@ -13938,7 +13938,7 @@ rebel_in,109,54,3	script	Jana Levedeva#16.2rm	4_F_ANYA,{
 		mes "Then it happened... and we... were so miserable.";
 		next;
 		mes "[Jana Levedeva]";
-		mes "Sniffle. We didn't throw the grenade on purpose and we didn't enjoy it either. It's out fault. But, but...";
+		mes "Sniffle. We didn't throw the grenade on purpose and we didn't enjoy it either. It's our fault. But, but...";
 		next;
 		mes "[Jana Levedeva]";
 		mes "We were punished and moved to USU... Then we felt that everyone else regards us as horrible kids.";
@@ -13953,11 +13953,11 @@ rebel_in,109,54,3	script	Jana Levedeva#16.2rm	4_F_ANYA,{
 		next;
 		mes "[Jana Levedeva]";
 		mes "We thought that we had already ruined everything.";
-		mes "As everyone was already disappointed at us, we thought we could do whetever...";
+		mes "As everyone was already disappointed at us, we thought we could do whatever...";
 		npctalk "Ilya Lebedev: That's why we acted at our pleasure, thinking that we would be discharged soon.", "Ilya Lebedev#16.2rm", bc_self;
 		next;
 		mes "[Jana Levedeva]";
-		mes "As we acted at our pleasure, things got worse and worse... So we were sacred...";
+		mes "As we acted at our pleasure, things got worse and worse... So we were scared...";
 		mes "Then we began to believe that we were the worst and hopeless kids...";
 		npctalk "Ilya Lebedev: So we thought that we would be left away again...", "Ilya Lebedev#16.2rm", bc_self;
 		next;
@@ -14331,7 +14331,7 @@ prt_in,165,89,1	script	Librarian in charge of juveniles 	1_F_LIBRARYGIRL,{
 		next;
 		mes "[Librarian in charge of juveniles]";
 		mes "Please be careful next time.";
-		mes "If you lose the book more than once or damage it, we may forbidthe lending to you.";
+		mes "If you lose the book more than once or damage it, we may forbid the lending to you.";
 		erasequest 16024;// Service: Loaned book delivery
 		setquest 16020;// Daily babysitting
 		close;
@@ -14444,8 +14444,8 @@ prt_in,177,26,6	script	Knight Windsor#ep162	4_M_JOB_KNIGHT1,{
 		if (countitem(25185) < 1)
 			break;
 		mes "[Benedict Windsor]";
-		mes "... That rocket belongs to Cheiron.";
-		mes "When they told me they would take them to Geffen's Magic_tower ...";
+		mes "... That locket belongs to Cheiron.";
+		mes "When they told me they would take them to Geffen's Magic Tower ...";
 		next;
 		mes "[Benedict Windsor]";
 		mes "I thought they would take good care of them.";
@@ -14486,7 +14486,7 @@ prt_monk,93,254,3	script	Sister Margaret#ep162	1_F_PRIEST,{
 		mes "[Margaret]";
 		mes "What brings you here?";
 		next;
-		select("Hands Rosary.");
+		select("Wood Rosary.");
 		mes "[Margaret]";
 		mes "I know this stuff.";
 		mes "This is the Rosary that she was holding tightly in her small hand when she first came to this convent.";
@@ -14558,7 +14558,7 @@ yuno_in01,163,31,3	script	Blacksmith Cleaver#ep16	4_TOWER_17,{
 		mes "He made this decoration for the Thimble Of Archer when he visited here for the last time.";
 		next;
 		mes "[Cleaver]";
-		mes "A jewel decoration on a Thimble Of Archer! I know it sounds crazy. But it took him several days ? he didn't even sleep!";
+		mes "A jewel decoration on a Thimble Of Archer! I know it sounds crazy. But it took him several days - he didn't even sleep!";
 		next;
 		mes "[Cleaver]";
 		mes "Since he was having a hard time making it, I was willing to help him. But he still made this Thimble Of Archer alone ...";
