@@ -287,7 +287,7 @@ rachel,183,170,3	script(CLOAKED)	Nervous Priest#e18a	4_M_TRAINEE,{
 		next;
 		mes "[Nervous Priest]";
 		mes "So... Is the adventurer visiting Rachel for the first time?";
-		npctalk "How do I supposed to know that? You're a joke.", "Crowd#ep18c02", bc_self;
+		npctalk "How am I supposed to know that? You're a joke.", "Crowd#ep18c02", bc_self;
 		npctalk "What? Is there anything this guy can't say?", "Crowd#ep18c04", bc_self;
 		next;
 		select( "No" );
@@ -396,7 +396,7 @@ rachel,183,170,3	script(CLOAKED)	Nervous Priest#e18a	4_M_TRAINEE,{
 		mes "The security officer and the priest paused for a moment, looked around, exchanged glances, and nodded in agreement.";
 		next;
 		mes "[Junok]";
-		mes "Adventurer, what did you say earlier at the Temple of Sethrunir?";
+		mes "Adventurer, what did you say earlier at the Temple of Sessrumnir?";
 		mes "Since I also have something to attend to at the temple, it seems like a good idea to have a chat over there for a while.";
 		mes "Let's continue talking in front of the temple.";
 		changequest 8683,8684;	// todo 8684 unlock side quest kids bas gauche and gramp bas middle. kid flower uncloed at start
@@ -484,7 +484,7 @@ ra_temple,72,54,5	script(CLOAKED)	Nervous Priest#e18b	4_M_TRAINEE,{
 		npctalk "Junok: ?", "Nervous Priest#e18b", bc_self;
 		next;
 		mes "[" + strcharinfo(0) + "]";
-		mes "They doesn't.";
+		mes "They don't.";
 		next;
 		mes "[Junok]";
 		mes "Adventurer, why are you thinking so deeply?";
@@ -508,7 +508,7 @@ ra_temple,72,54,5	script(CLOAKED)	Nervous Priest#e18b	4_M_TRAINEE,{
 		mes "I am making efforts to resolve this, but...";
 		next;
 		mes "[Guard Gala]";
-		mes "Recently, unidentified individuals have been attempting to invade the Temple of Sethrunir.";
+		mes "Recently, unidentified individuals have been attempting to invade the Temple of Sessrumnir.";
 		npctalk "Guard: Weak and uncoordinated for the purpose of breaking in.", "Guard Gala#ep18c10", bc_self;
 		unittalk getcharid(3), "" + strcharinfo(0) + " : Mini Elly: breaking in?", bc_self;
 		next;
@@ -595,7 +595,7 @@ ra_temple,30,142,1	script(CLOAKED)	Nervous Priest#e18c	4_M_TRAINEE,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	.@char_id = getcharid(0);
@@ -689,8 +689,8 @@ ra_temple,30,142,1	script(CLOAKED)	Nervous Priest#e18c	4_M_TRAINEE,{
 		mes "[Guard Gala]";
 		mes "Not forcing you or anything, but...";
 		mes "Anyway, you have to go in and see them eventually. Why not pay a visit while you're here?";
-		npctalk "Guard Galla: Detain those individuals for now. They must be newcomers.", "Guard Gala#ep18c12", bc_self;
-		npctalk "Guard Chive: Understood.", "Marshal Chive#c17", bc_self;
+		npctalk "Guard Gala: Detain those individuals for now. They must be newcomers.", "Guard Gala#ep18c12", bc_self;
+		npctalk "Marshal Chive: Understood.", "Marshal Chive#c17", bc_self;
 		next;
 		mes "[Guard Gala]";
 		mes "Let's discuss the details... over there.";
@@ -720,12 +720,12 @@ OnInit:
 ra_temple,25,147,5	duplicate(dummy_cloaked_npc)	Guard Gala#ep18c12	4_M_RASWORD
 
 ra_temple,29,143,1	script(CLOAKED)	Guard Izu#ep18c13	4_M_RASWORD,{
-	npctalk "Guard Iz: Priest, please don't step forward!", "", bc_self;
+	npctalk "Guard Izu: Priest, please don't step forward!", "", bc_self;
 	end;
 }
 
 ra_temple,26,145,7	script(CLOAKED)	Guard Calsort#c14	4_M_RASWORD,{
-	npctalk "Guard Karlsoth: Put down your weapons!", "", bc_self;
+	npctalk "Guard Calsort: Put down your weapons!", "", bc_self;
 	end;
 }
 
@@ -828,11 +828,11 @@ ra_temin,173,40,3	script	Guard Dent#ep18	4_M_RASWORD,{
 		mes "They've been fighting over whether they're ^e5555eimmigrants^000000 or ^e5555enatives^000000 for ages, but these days, it's really no joke!";
 		next;
 		mes "[Guard Dent]";
-		mes "They start yEllyng about ^e5555ediscrimination^000000 against natives as soon as we say anything...";
+		mes "They start yelling about ^e5555ediscrimination^000000 against natives as soon as we say anything...";
 		mes "Just thinking about it makes my headache.";
 		npctalk "Just thinking about it makes my head ache.", "Guard Dent#ep18", bc_self;
 		next;
-		mes "[Security Officer Dent]";
+		mes "[Guard Dent]";
 		mes "How have you been lately? Neil?";
 		erasequest 8687;
 		setquest 11696;
@@ -1132,7 +1132,7 @@ ra_temin,213,87,3	script	Niren#ep18_in2	4_F_MADAME,{
 		next;
 		mes "[High Priestess Niren]";
 		mes "They infiltrated so easily...";
-		mes "We need to immediately ^e5555eStrengthen the security near the Heart Vault^000000 and actively cooperate with ^e5555eRebEllyon^000000.";
+		mes "We need to immediately ^e5555eStrengthen the security near the Heart Vault^000000 and actively cooperate with ^e5555eRebellion^000000.";
 		next;
 		mes "[High Priestess Niren]";
 		mes "But no matter how much we reinforce the security near the Heart Vault, with the recent tense atmosphere among the residents, it's actually an ideal situation for intruders to run rampant.";
@@ -1373,7 +1373,7 @@ rachel,70,147,3	script	Maram#ep18_Rachel	4_EP18_MARAM,{
 		mes "[Maram]";
 		mes "Hello.";
 		mes "I believe it's our first meeting. Is this your first time in Rachel?";
-		mes "May the blessings of Freyja be with you, traveler.";
+		mes "May the blessings of Freya be with you, traveler.";
 		cutin "ep18_maram_01.png",2;
 		next;
 		select( "Deliver Niren's message." );
@@ -1398,7 +1398,7 @@ rachel,70,147,3	script	Maram#ep18_Rachel	4_EP18_MARAM,{
 		mes "It's a city with a beautiful temple now, but it used to be a ^e5555eBarren Wasteland^000000 where the natives lived.";
 		next;
 		mes "[Maram]";
-		mes "But one day, ^e5555eFreyja's Disciples^000000 suddenly came and pushed the natives aside, building the temple.";
+		mes "But one day, ^e5555eFreya's Disciples^000000 suddenly came and pushed the natives aside, building the temple.";
 		next;
 		mes "[Maram]";
 		mes "Some people who followed the temple to settle down here tried to live together with the newcomers, but ^e5555emany couldn't bear it and left^000000 or... some ^e5555esuffered^000000.";
@@ -1415,7 +1415,7 @@ rachel,70,147,3	script	Maram#ep18_Rachel	4_EP18_MARAM,{
 		npctalk "Why are they like that...", "Maram#ep18_Rachel", bc_self;
 		next;
 		mes "[Maram]";
-		mes "<FONT SIZE = 14>We couldn't fit in anywhere properly, just remained as an outsiders</FONT>.";
+		mes "<FONT SIZE = 14>We couldn't fit in anywhere properly, just remained as an outsider</FONT>.";
 		cutin "ep18_maram_02.png",2;
 		next;
 		mes "[Maram]";
@@ -2395,7 +2395,7 @@ rachel,108,74,3	script	Dumplings#ep18_Rachel	4_POINT_RED,{
 		mes "[Tamarin]";
 		mes "<FONT SIZE = 14><B>Oh!</FONT></B>";
 		mes "That sounds like a good idea.";
-		mes "Let's go find Mark and Maggie and head over together.";
+		mes "Let's go find Mark and Maggi and head over together.";
 		mes "They're probably shopping near the square.";
 		cutin "ep18_tamarin_02.png",2;
 		erasequest 11711;
@@ -2410,7 +2410,7 @@ rachel,108,74,3	script	Dumplings#ep18_Rachel	4_POINT_RED,{
 	if (ep18_main == 24) {
 		select( "Eat the food Maram ordered." );
 		mes "[Tamarin]";
-		mes "Once you finish the dumplings, let's find Mark and Maggie and go together.";
+		mes "Once you finish the dumplings, let's find Mark and Maggi and go together.";
 		mes "They're probably shopping near the square.";
 		cloakoffnpcself( "Tamarin#ep18_Rachel_dumpling" );
 		cutin "ep18_tamarin_02.png",2;
@@ -2946,7 +2946,7 @@ wolfvill,143,113,5	script	Imril#ep18_wv	4_EP18_IMRIL,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	if (ep18_main < 35)
@@ -3152,7 +3152,7 @@ wolfvill,143,113,5	script	Imril#ep18_wv	4_EP18_IMRIL,{
 		case 1:
 			mes "[Imril]";
 			mes "You did a great job today. Thank you.";
-			mes "Will you help me tomorrow too?.";
+			mes "Will you help me tomorrow too?";
 			cutin "ep18_imril_04.png",2;
 			close3;
 		case 2:
@@ -3214,7 +3214,7 @@ wolfvill,143,113,5	script	Imril#ep18_wv	4_EP18_IMRIL,{
 		case 1:
 			mes "[Imril]";
 			mes "You did a great job today. Thank you.";
-			mes "Will you help me tomorrow too?.";
+			mes "Will you help me tomorrow too?";
 			cutin "ep18_imril_04.png",2;
 			close3;
 		case 2:
@@ -3659,7 +3659,7 @@ wolfvill,144,151,5	script(CLOAKED)	Suad#1	4_EP18_SUAD,{
 		npctalk "Suad: Let's conclude the main meeting here.", "Suad#1", bc_self;
 		next;
 		mes "[Suad]";
-		mes "Adventurer, Marum, and Miriam. With a few exceptions, let's disband for now.";
+		mes "Adventurer, Maram, and Miriam. With a few exceptions, let's disband for now.";
 		mes "We'll inform you of the detailed plan after the operation is finalized.";
 		next;
 		cutin "",255;
@@ -3668,7 +3668,7 @@ wolfvill,144,151,5	script(CLOAKED)	Suad#1	4_EP18_SUAD,{
 		mes "Aja, aja!";
 		next;
 		mes "[Elderly Man]";
-		mes "id we make the right judgment?";
+		mes "Did we make the right judgment?";
 		mes "I don't think we should be swayed by what Adel suggests.";
 		cloakonnpcself( "Passionate Youth#Radica" );
 		cloakonnpcself( "Quiet Youth#Neutral2" );
@@ -3947,7 +3947,7 @@ wolfvill,148,153,3	script(CLOAKED)	Miriam#1	4_EP18_MIRIAM,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	if (getequipid(EQI_HEAD_TOP) != 400127) {	// Ep18_Mini_Elly
@@ -4039,7 +4039,7 @@ wolfvill,148,153,3	script(CLOAKED)	Miriam#1	4_EP18_MIRIAM,{
 		cutin "ep18_miriam_01.png",2;
 		mes "[Miriam]";
 		mes "I have something I want to investigate on the other side, rather than confronting those people directly.";
-		mes "So, I'll leave the direct contact to you and the adventurer, Mara.";
+		mes "So, I'll leave the direct contact to you and the adventurer, Maram.";
 		next;
 		cutin "ep18_maram_02.png",2;
 		mes "[Maram]";
@@ -4298,7 +4298,7 @@ veins,293,282,3	script	Dandelion#weapons_bains	4_M_DESERT,{
 		cutin "",255;
 		mes "[Dandelion]";
 		mes "Who is it, Dandelion, who is it!";
-		mes "hich jerk came up with such a strange password!";
+		mes "Which jerk came up with such a strange password!";
 		next;
 		cutin "ep18_maram_01.png",2;
 		mes "[Maram]";
@@ -4406,7 +4406,7 @@ veins,293,282,3	script	Dandelion#weapons_bains	4_M_DESERT,{
 		next;
 		cutin "ep18_maram_01.png",2;
 		mes "[Maram]";
-		mes "I'll see you at<NAVI>[Thor Volcano]<INFO>thor_v01,169,169,0,101,0</INFO></NAVI> Make sure to come prepared!";
+		mes "I'll see you at <NAVI>[Thor Volcano]<INFO>thor_v01,169,169,0,101,0</INFO></NAVI> Make sure to come prepared!";
 		mes "Don't enter the military base directly; instead, come in the direction of 3 o'clock from there, and I'll be waiting for you.";
 		close2;
 		cutin "",255;
@@ -4548,7 +4548,7 @@ wolfvill,140,112,5	script(CLOAKED)	Suad#sms01	4_EP18_SUAD,{
 		next;
 		cutin "ep18_maram_01.png",2;
 		mes "[Maram]";
-		mes "Let's go together. I know where it is! <NAVI>[어디에]<INFO>wolfvill,131,257,0,101,0</INFO></NAVI>Adventure, come with us. I have a feeling that we might need a third-party witness!";
+		mes "Let's go together. I know where it is! <NAVI>[어디에]<INFO>wolfvill,131,257,0,101,0</INFO></NAVI>Adventurer, come with us. I have a feeling that we might need a third-party witness!";
 		erasequest 16580;
 		setquest 17517;
 		ep18_main = 48;
@@ -4745,7 +4745,7 @@ wolfvill,131,252,3	script(CLOAKED)	Lamacus#sms01	EP18_ARMED_VILLAGER01,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	if (ep18_main == 49) {
@@ -4866,7 +4866,7 @@ wolfvill,131,252,3	script(CLOAKED)	Lamacus#sms01	EP18_ARMED_VILLAGER01,{
 		cloakonnpcself( "Citizen#sms03" );
 		cutin "ep18_suad_01.png",2;
 		mes "[Suad]";
-		mes "Maran, you stay here and prepare for any potential situations.";
+		mes "Maram, you stay here and prepare for any potential situations.";
 		next;
 		cutin "ep18_maram_01.png",2;
 		mes "[Maram]";
@@ -4953,7 +4953,7 @@ rachel,116,200,5	script	Niren#sms01	4_F_MADAME,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	if (ep18_main == 52) {
@@ -5013,7 +5013,7 @@ rachel,116,200,5	script	Niren#sms01	4_F_MADAME,{
 		select( "Because I even witnessed it." );
 		cutin "ra_gwoman.bmp",0;
 		mes "[Niren]";
-		mes "One thing that's troubling is that the Vice-Chancellor of Youth Amal wouldn't be unaware of the value of the Imir's Heart Fragment. Simply causing conflict by infiltrating the organization wouldn't have been enough to easily betray it...";
+		mes "One thing that's troubling is that the Vice-Chancellor of Youth Amal wouldn't be unaware of the value of the Ymir's Heart Fragment. Simply causing conflict by infiltrating the organization wouldn't have been enough to easily betray it...";
 		next;
 		cutin "ep18_suad_01.png",2;
 		mes "[Suad]";
@@ -5202,7 +5202,7 @@ oz_dun01,223,116,3	script	Appointment Point#c12_evt01	4_POINT_BLUE,5,5,{
 		cutin "ep18_maram_01.png",2;
 		next;
 		mes "[Maram]";
-		mes "Sorry, but Suadand I won't be able to go with you..";
+		mes "Sorry, but Suad and I won't be able to go with you..";
 		mes "Can you understand?";
 		next;
 		mes "[Miriam]";
@@ -5302,7 +5302,7 @@ oz_dun01,223,120,5	script(CLOAKED)	Suad#c12_01	4_EP18_SUAD,{
 oz_dun01,220,118,5	script(CLOAKED)	Miriam#c12_01	4_EP18_MIRIAM,{
 	mes "[Miriam]";
 	mes "Only Miriam and the adventurer can enter the villa.";
-	mes "Suadand Maram will return to handle the protest.";
+	mes "Suad and Maram will return to handle the protest.";
 	cutin "ep18_miriam_01.png",0;
 	next;
 	mes "[Miriam]";
@@ -5324,7 +5324,7 @@ oz_dun01,225,119,3	script(CLOAKED)	Maram#c12_01	4_EP18_MARAM,{
 		cutin "ep18_maram_01.png",2;
 		next;
 		mes "[Maram]";
-		mes "Due to Priest Yus rampage, Suadwas kind of forced to escort him away.";
+		mes "Due to Priest Yus rampage, Suad was kind of forced to escort him away.";
 		mes "They said they'll discuss the details at the temple.";
 		next;
 		mes "[Maram]";
@@ -5349,7 +5349,7 @@ oz_dun01,225,119,3	script(CLOAKED)	Maram#c12_01	4_EP18_MARAM,{
 	next;
 	mes "[Maram]";
 	mes "These worries are left up to us.";
-	mes "Adventures, investigate the villa with Miriam.";
+	mes "Adventurer, investigate the villa with Miriam.";
 	mes "I don't know what Amal is thinking.";
 	cutin "ep18_maram_01.png",2;
 	close3;
@@ -5364,7 +5364,7 @@ ra_temin,256,130,1	script	Temple Knight#c12_02	4_M_RASWORD,3,3,{
 	if (ep18_main == 55 || ep18_main == 56)
 		end;
 	mes "[Temple Knight]";
-	mes "The Sanctuary Sethrumnir.";
+	mes "The Sanctuary Sessrumnir.";
 	mes "The general chapel is not here, so please go back.";
 	close;
 OnTouch:
@@ -5390,7 +5390,7 @@ ra_temin,254,117,5	script(CLOAKED)	Miriam#c12_02	4_EP18_MIRIAM,{
 		cutin "ep18_miriam_01.png",0;
 		mes "[Miriam]";
 		mes "During your arrival, I heard some detailed stories....";
-		mes "It seems that the real goal was the arrival of Freyja, through the fragment of Ymir.";
+		mes "It seems that the real goal was the arrival of Freya, through the fragment of Ymir.";
 		next;
 		cutin "ep18_miriam_03.png",0;
 		mes "[Miriam]";
@@ -5420,7 +5420,7 @@ ra_temin,254,117,5	script(CLOAKED)	Miriam#c12_02	4_EP18_MIRIAM,{
 		next;
 		mes "[Niren]";
 		mes "We are servants of the gods, serving their will.";
-		mes "We are always waiting, hoping that Freyja will speak to us again.";
+		mes "We are always waiting, hoping that Freya will speak to us again.";
 		next;
 		mes "[Niren]";
 		mes "But even so, we must not dare to summon the gods to the mortal realm.";
@@ -5489,7 +5489,7 @@ ra_temin,258,117,3	script(CLOAKED)	Elly's Figure#c12_02	4_EP17_TABLET,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	if (getequipid(EQI_HEAD_TOP) == 400127 && countitem(400127) == 1 || countitem(400127) == 0) {
@@ -6192,7 +6192,7 @@ oz_dun02,143,231,3	script	Old Man#ep18_sb1	4_EP18_GW_OLD01,{
 		cutin "ep18_imril_02.png",2;
 		next;
 		mes "[Imril]";
-		mes "As Inspirational said, I don't think I can handle going further down, so let's go back to the ^e5555evillage^000000.";
+		mes "As the elder said, I don't think I can handle going further down, so let's go back to the ^e5555evillage^000000.";
 		mes "I feel like my skin is burning even now.";
 		erasequest 11734;
 		setquest 11735;
@@ -6211,7 +6211,7 @@ oz_dun02,143,231,3	script	Old Man#ep18_sb1	4_EP18_GW_OLD01,{
 		cutin "ep18_imril_02.png",2;
 		next;
 		mes "[Imril]";
-		mes "As the elder said, I don't think I can go down any further, so let's go back to ^e5555eVillage^00000.";
+		mes "As the elder said, I don't think I can go down any further, so let's go back to ^e5555eVillage^000000.";
 		mes "Even now, my skin feels like it's going to burn.";
 		close2;
 		cutin "",255;
@@ -6268,7 +6268,7 @@ wolfvill,117,119,5	script	Scania#wms01	4_EP18_GW_MAN02,5,5,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	if (ep18_main < 36) {
@@ -6312,7 +6312,7 @@ wolfvill,117,119,5	script	Scania#wms01	4_EP18_GW_MAN02,5,5,{
 		next;
 		mes "[Scania]";
 		mes "Do you think someone's intentions are written on their face? Whether they're a thief or a military member, that's something we'll find out over time!";
-		mes "Isha brought back a wolf cub, and now, Marem, are you bringing back people?";
+		mes "Aisha brought back a wolf cub, and now, Maram, are you bringing back people?";
 		npctalk "Bringing back, huh! Watch your words!", "Maram#wms01", bc_self;
 		next;
 		select( "I'm not that kind of person, though." );
@@ -6321,7 +6321,7 @@ wolfvill,117,119,5	script	Scania#wms01	4_EP18_GW_MAN02,5,5,{
 		mes "By the way, a wolf cub? What wolf cub?";
 		next;
 		mes "[Scania]";
-		mes "Oh! Isha brought back a Baby Grey Wolf from the forest not too long ago! She won't even listen when we tell her to take it back to the woods!";
+		mes "Oh! Aisha brought back a Baby Grey Wolf from the forest not too long ago! She won't even listen when we tell her to take it back to the woods!";
 		next;
 		mes "[Scania]";
 		mes "Do you know what that means? It's already causing trouble for our sheep! Even now, it's behaving like that. What will happen when it gets bigger? It will definitely harm our sheep!";
@@ -6355,7 +6355,7 @@ wolfvill,117,119,5	script	Scania#wms01	4_EP18_GW_MAN02,5,5,{
 		mes "Let me explain for our newly arrived adventurer. Here, the land is such that there aren't many animals suitable for raising.";
 		next;
 		mes "[Maram]";
-		mes "Mostly, Skania takes care of the sheep and chickens. There are hardly any cattle or pigs that can adapt to such places. Therefore, livestock is really precious here.";
+		mes "Mostly, Scania takes care of the sheep and chickens. There are hardly any cattle or pigs that can adapt to such places. Therefore, livestock is really precious here.";
 		next;
 		mes "[Scania]";
 		mes "But what if what Aisha is carrying is indeed a wolf cub?";
@@ -6380,7 +6380,7 @@ wolfvill,117,119,5	script	Scania#wms01	4_EP18_GW_MAN02,5,5,{
 		emotion ET_SWEAT, playerattached();
 		mes "[Scania]";
 		mes "But there's no point in saying it, right? If I persuade you, it might change your mind about me too.";
-		npctalk "Skania, adventurer, you are not someone whose worth is judged by your opinion.", "Maram#wms01", bc_self;
+		npctalk "Scania, adventurer, you are not someone whose worth is judged by your opinion.", "Maram#wms01", bc_self;
 		npctalk "Who said that? I'll take care of it.", "Scania#wms01", bc_self;
 		next;
 		mes "[Maram]";
@@ -6571,7 +6571,7 @@ wolfvill,117,119,5	script	Scania#wms01	4_EP18_GW_MAN02,5,5,{
 		mes "There are a few places the dog likes, and I will guide you. You only need to deal with dangerous monsters nearby.";
 		next;
 		mes "[Scania]";
-		mes "It's a pain in the ass because ashrings rush in. Please take care of the surrounding ashrings. I usually catch 20 eagles a day. Then please.";
+		mes "It's a pain in the ass because Ashlings rush in. Please take care of the surrounding Ashlings. I usually catch 20 eagles a day. Then please.";
 		close;
 	}
 	switch( isbegin_quest(17513) ) {
@@ -6603,7 +6603,7 @@ wolfvill,117,119,5	script	Scania#wms01	4_EP18_GW_MAN02,5,5,{
 		mes "If you're worried, you can come along.";
 		next;
 		mes "[Scania]";
-		mes "h, no. Alright then, I'll leave it to you. Take care, pup. If you're worried or don't like it, let me know and come home. Got it?";
+		mes "Oh, no. Alright then, I'll leave it to you. Take care, pup. If you're worried or don't like it, let me know and come home. Got it?";
 		next;
 		mes "[Goat]";
 		mes "Yahaaaaawwwn---";
@@ -6708,10 +6708,10 @@ wolfvill,99,178,5	script	Aisha#wms02	4_F_SHABBY,{
 		mes "What? I knew it! Get at least 10 paces away from my wolf cub right now. Don't come any closer.";
 		next;
 		mes "[" + strcharinfo(0) + "]";
-		mes "I am not here to take her, I am here to check on here... If she separated from the pack, we have to put them back, and we have to be prepared for the mother wolf to come looking for them.";
+		mes "I am not here to take her, I am here to check on her... If she separated from the pack, we have to put them back, and we have to be prepared for the mother wolf to come looking for them.";
 		next;
 		mes "[Aisha]";
-		mes "She's not stray out of the pack, she was picked up next to next to its dying mother wolf.";
+		mes "She's not stray out of the pack, she was picked up next to its dying mother wolf.";
 		next;
 		mes "[" + strcharinfo(0) + "]";
 		mes "Oops. It's probably nervous about being separated from his mother and living in a strange place.";
@@ -6782,7 +6782,7 @@ wolfvill,100,177,1	script	Boksil#wms02	EP18_GREY_WOLF_BABY,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	switch( isbegin_quest(17511) ) {
@@ -6903,7 +6903,7 @@ gw_fild01,138,106,5	script	Grass#wms01	4_POINT_YELLOW,5,5,{
 		cloakonnpcself( "Goat#wms02" );
 		cloakonnpcself( "Boksil#wms03" );
 		setnpcdisplay( "Boksil#wms03", CLEAR_NPC );
-		unittalk getcharid(3), "" + strcharinfo(0) + " : Already gone. Let's get Ashring!", bc_self;
+		unittalk getcharid(3), "" + strcharinfo(0) + " : Already gone. Let's get Ashling!", bc_self;
 		end;
 	}
 	if (checkquest(17514,HUNTING) == 2) {
@@ -7009,7 +7009,7 @@ wolfvill,85,111,3	script	Zlan#ep18	4_M_RACHMAN1,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	if (ep18_main < 36) {
@@ -7027,7 +7027,7 @@ wolfvill,85,111,3	script	Zlan#ep18	4_M_RACHMAN1,{
 		next;
 		mes "[Zlan]";
 		mes "I mean, I can't mention it.";
-		mes "I heard he was someone important in Rahel, said to have some influence in the Gray Wolf Forest.";
+		mes "I heard he was someone important in Rachel, said to have some influence in the Gray Wolf Forest.";
 		next;
 		mes "[Zlan]";
 		mes "That old man, whether it's Ahap or Ahab!";
@@ -7089,7 +7089,7 @@ wolfvill,85,111,3	script	Zlan#ep18	4_M_RACHMAN1,{
 		mes "[Zlan]";
 		mes "I guess he hasn't been listening until now.";
 		next;
-		mes "[Kayar]";
+		mes "[Karr]";
 		mes "Hmph... Don't tease, Zlan.";
 		mes "What matters now is that he's decided to do it properly.";
 		next;
@@ -7102,7 +7102,7 @@ wolfvill,85,111,3	script	Zlan#ep18	4_M_RACHMAN1,{
 		mes "Thanks to you, we don't have to kick people out of here anymore.";
 		mes "Even though he said he'd do it, it was still uncomfortable.";
 		next;
-		mes "[Kayar]";
+		mes "[Karr]";
 		mes "I may not be a representative at the village meetings... but we'll show some courtesy.";
 		mes "We're lucky to have someone like you.";
 		completequest 16566;
@@ -7169,7 +7169,7 @@ wolfvill,83,109,5	script	Karr#ep18	4W_M_03,{
 		next;
 		mes "[Redcell]";
 		mes "That elder... no, that's just a nickname we use among ourselves.";
-		mes "How can we help that Mr. Ahap?";
+		mes "How can we help that Mr. Ahab?";
 		next;
 		mes "[Zlan]";
 		mes "He's a really bothersome old man, that guy!";
@@ -7215,7 +7215,7 @@ wolfvill,83,109,5	script	Karr#ep18	4W_M_03,{
 		mes "People rarely change... was I witnessing one of those rare changes?";
 		next;
 		mes "[Karr]";
-		mes "It might still need more time, but Mr. Ahap, until now, seems like he could be a good neighbor.";
+		mes "It might still need more time, but Mr. Ahab, until now, seems like he could be a good neighbor.";
 		close;
 	}
 	mes "[Karr]";
@@ -7224,7 +7224,7 @@ wolfvill,83,109,5	script	Karr#ep18	4W_M_03,{
 	next;
 	mes "[Karr]";
 	mes "So, there's no one who interferes with the meetings just because they attend.";
-	mes "Except for that Mr. Ahap.";
+	mes "Except for that Mr. Ahab.";
 	next;
 	mes "[Karr]";
 	mes "I don't like that attitude, not at all...";
@@ -7295,7 +7295,7 @@ wolfvill,87,109,3	script	Redcell#ep18	4_M_DESERT,{
 		next;
 		mes "[Karr]";
 		mes "It seems like your wish is getting bigger.";
-		mes "Anyway, please do it. Go and talk to Mr. Ahap. ";
+		mes "Anyway, please do it. Go and talk to Mr. Ahab. ";
 		erasequest 16561;
 		setquest 16562;
 		close;
@@ -7548,7 +7548,7 @@ wolfvill,61,170,5	script	Folklorist Gudra#ep18	4_F_SHABBY,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	if (ep18_main < 36) {
@@ -7603,7 +7603,7 @@ wolfvill,61,170,5	script	Folklorist Gudra#ep18	4_F_SHABBY,{
 			next;
 			mes "[Folklorist Gudra]";
 			mes "The child's name is Dinar. The young person is a woman named Amira.";
-			mes "After that, you can go to Grandma Shania and write down her story.";
+			mes "After that, you can go to Grandma Shanina and write down her story.";
 			setquest 16551;
 			setquest 16552;
 			setquest 16553;
@@ -7625,7 +7625,7 @@ wolfvill,61,170,5	script	Folklorist Gudra#ep18	4_F_SHABBY,{
 		close;
 	case 1:
 		mes "[Folklorist Gudra]";
-		mes "Dinar and Amira, did you come to tell stories to Granny Shannina?";
+		mes "Dinar and Amira, did you come to tell stories to Granny Shanina?";
 		mes "I'm excited to hear what stories they are. Please show me the notebook.";
 		next;
 		mes "[Folklorist Gudra]";
@@ -7721,7 +7721,7 @@ wolfvill,61,170,5	script	Folklorist Gudra#ep18	4_F_SHABBY,{
 			getitem 1000408,1;	// Ep18_Recording_Note
 		}
 		mes "[Folklorist Gudra]";
-		mes "Dinar and Amira, did you bring stories from Shannina Grandma?";
+		mes "Dinar and Amira, did you bring stories from Shanina Grandma?";
 		mes "I'm excited to hear what kind of stories they are. Please show me the notebook.";
 		next;
 		mes "[Folklorist Gudra]";
@@ -7761,7 +7761,7 @@ wolfvill,61,170,5	script	Folklorist Gudra#ep18	4_F_SHABBY,{
 		break;
 	}
 	mes "[Folklorist Gudra]";
-	mes "Dinar and Amira, please go to Grandma Shani's house and listen to her story and write it down.";
+	mes "Dinar and Amira, please go to Grandma Shanina's house and listen to her story and write it down.";
 	close;
 
 OnInit:
@@ -7891,7 +7891,7 @@ OnInit:
 wolfvill,154,184,5	script	Shanina#ep18	4_F_DST_GRAND,{
 	if (isbegin_quest(16553) == 1) {
 		mes "[Shanina]";
-		mes "Ah, Grodra's errand? You came to hear an old tale, didn't you?";
+		mes "Ah, Gudra's errand? You came to hear an old tale, didn't you?";
 		mes "I'll tell you a story. It's a very old story, not everyone's cup of tea, perhaps, but it's one my grandmother used to tell me.";
 		next;
 		mes "[Shanina]";
@@ -7952,7 +7952,7 @@ wolfvill,103,230,3	script	Budan#ep18	4_M_RACHMAN1,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	if (ep18_main < 36) {
@@ -8183,7 +8183,7 @@ rachel,103,141,5	script	Salesman#ep18	4_M_DESERT,{
 		if (select( "Buy", "Don't buy" ) == 2) {
 			mes "[Salesman]";
 			mes "Buy what you need~";
-			mes "May the goddess Freyja bless you~";
+			mes "May the goddess Freya bless you~";
 			close;
 		}
 		if (Zeny < 550) {
@@ -8199,7 +8199,7 @@ rachel,103,141,5	script	Salesman#ep18	4_M_DESERT,{
 		getitem 1000410,1;	// Ep18_Water_Filter
 		mes "[Salesman]";
 		mes "Here is the item~";
-		mes "May the goddess Freyja bless you.";
+		mes "May the goddess Freya bless you.";
 		close;
 	}
 	if (isbegin_quest(8695) == 1 || isbegin_quest(8696) == 1 && countitem(1000410) < 1) {
@@ -8220,7 +8220,7 @@ rachel,103,141,5	script	Salesman#ep18	4_M_DESERT,{
 			end;
 		}
 		mes "[Salesman]";
-		mes "This is 550 Jenny~";
+		mes "This is 550 Zeny~";
 		next;
 		if (select( "buy", "don't buy" ) == 2)
 			end;
@@ -8261,7 +8261,7 @@ wolfvill,104,235,0	script	Water barrel#ep1801	CLEAR_NPC,{
 			mes "- Currently you're carrying -";
 			mes "- too many items with you. -";
 			mes "- Please try again -";
-			mes "- after you loose some weight. -";
+			mes "- after you lose some weight. -";
 			close;
 		}
 		specialeffect EF_BLUECASTING;
@@ -8323,7 +8323,7 @@ wolfvill,50,234,6	script(CLOAKED)	Hazar#ep18_1	4_EP18_HAZAR,{
 		npctalk "To go upstream, there should be 30 pieces of leather among the items, but it seems I can't see it. Is this also a problem with my eyes?", "Hazar#ep18_1", bc_self;
 		next;
 		emotion ET_HUK, getnpcid(0,"Camille#ep18_1");
-		npctalk "Opps!", "Camille#ep18_1", bc_self;
+		npctalk "Oops!", "Camille#ep18_1", bc_self;
 		next;
 		npctalk "Where did the ox, which was pulling the cart, go off to now? I must be getting old, it seems like I should retire now. I can't see anything in front of the cart.", "Hazar#ep18_1", bc_self;
 		next;
@@ -8393,7 +8393,7 @@ wolfvill,50,234,6	script(CLOAKED)	Hazar#ep18_1	4_EP18_HAZAR,{
 		next;
 		select( "My name is " + strcharinfo(0) + " that's all." );
 		select( "As the journey is long, let's depart for now.." );
-		npctalk "Your are correct. I need to set off on the expedition for now. I will definitely come and greet you upon my return. " + strcharinfo(0) + " Alright then. I'll be off now, Master.", "Camille#ep18_1", bc_self;
+		npctalk "You are correct. I need to set off on the expedition for now. I will definitely come and greet you upon my return. " + strcharinfo(0) + " Alright then. I'll be off now, Master.", "Camille#ep18_1", bc_self;
 		next;
 		cloakonnpcself( "Camille#ep18_1" );
 		cloakonnpcself( "Transport Cart#ep18_1" );
@@ -8401,7 +8401,7 @@ wolfvill,50,234,6	script(CLOAKED)	Hazar#ep18_1	4_EP18_HAZAR,{
 		next;
 		npctalk "I cannot guarantee whether that fellow will successfully complete the expedition unharmed. If my body were in better condition, I would have led the expedition.", "Hazar#ep18_1", bc_self;
 		next;
-		npctalk "" + strcharinfo(0) + " Of course,If you have the time, could you please grant this old man one more favor?", "Hazar#ep18_1", bc_self;
+		npctalk "" + strcharinfo(0) + " Of course, if you have the time, could you please grant this old man one more favor?", "Hazar#ep18_1", bc_self;
 		next;
 		select( "Please go ahead and tell me" );
 		npctalk "Camille is commanding the expedition for the first time, and it's making me uneasy in various ways. I wonder if they'll be able to avoid monster attacks. ", "Hazar#ep18_1", bc_self;
@@ -8619,7 +8619,7 @@ gw_fild01,201,102,6	script	Camille#ep18_2	4_EP18_KAMIL,{
 		npctalk "Heuk...heuk... ", "Camille#ep18_2", bc_self;
 		next;
 		select( "You had pretty good movement", "That was terrible. Don't touch a sword again" );
-		npctalk "No " + strcharinfo(0) + "If it weren't for your instructions, I would have been completely defeated..", "Camille#ep18_2", bc_self;
+		npctalk "No " + strcharinfo(0) + ". If it weren't for your instructions, I would have been completely defeated..", "Camille#ep18_2", bc_self;
 		next;
 		select( "Why did you abandon the carriage and come this far??" );
 		npctalk "I was chasing the guys who were running away with the goods, and that's how it happened. I wasn't able to recover everything, but I did manage to save some of it..", "Camille#ep18_2", bc_self;
@@ -8674,7 +8674,7 @@ wolfvill,75,214,4	script(CLOAKED)	Hazar#ep18_3	4_EP18_HAZAR,{
 		close;
 	}
 	if (isbegin_quest(12535) == 1) {
-		mes "^0000ffA meeting is taking place among the leaders of the Grey Wolf Village.^000000";
+		mes "^0000ffA meeting is taking place among the leaders of the Gray Wolf Village.^000000";
 		next;
 		npctalk "I apologize to everyone. I was lacking, and I couldn't properly guide my apprentice..", "Hazar#ep18_3", bc_self;
 		next;
@@ -8726,20 +8726,20 @@ wolfvill,75,214,4	script(CLOAKED)	Hazar#ep18_3	4_EP18_HAZAR,{
 		select( "Let's consider other advice" );
 		unittalk getcharid(3), "" + strcharinfo(0) + " : If an external party unofficially recovers the cargo and returns it, how would it be handled by the leadership?", bc_self;
 		next;
-		npctalk "No, you are " + strcharinfo(0) + "aren't you?", "Hazar#ep18_3", bc_self;
+		npctalk "No, you are " + strcharinfo(0) + ", aren't you?", "Hazar#ep18_3", bc_self;
 		next;
 		npctalk "Oh, that's a good suggestion. If an outsider discreetly resolves it without anyone knowing, the incident itself may be considered non-existent..", "Observer#ep18_33", bc_self;
 		next;
 		npctalk "The leadership's rules cannot punish what they do not know..", "Observer#ep18_31", bc_self;
 		next;
-		npctalk "" + strcharinfo(0) + "does that mean... it's acceptable to interpret it as an offer to find the lost cargo on behalf of our leadership?", "Hazar#ep18_3", bc_self;
+		npctalk "" + strcharinfo(0) + ", does that mean... it's acceptable to interpret it as an offer to find the lost cargo on behalf of our leadership?", "Hazar#ep18_3", bc_self;
 		next;
 		select( "I'll give it a try.", "What kind of joke is this?." );
-		npctalk "Thank you " + strcharinfo(0) + "I'll take the lead and guide the way", "Camille#ep18_3", bc_self;
+		npctalk "Thank you " + strcharinfo(0) + ". I'll take the lead and guide the way", "Camille#ep18_3", bc_self;
 		next;
 		npctalk "No, that won't do. This incident needs to become nonexistent. Camille, you can't take the lead on this..", "Observer#ep18_33", bc_self;
 		next;
-		npctalk "" + strcharinfo(0) + "You refer to me? Thank you for stepping forward on behalf of our poor Camille. I express my gratitude in your stead.", "Observer#ep18_31", bc_self;
+		npctalk "" + strcharinfo(0) + ". You refer to me? Thank you for stepping forward on behalf of our poor Camille. I express my gratitude in your stead.", "Observer#ep18_31", bc_self;
 		next;
 		npctalk "I also express my gratitude. Despite some flaws in that lad, he's a talent that shouldn't lose his life over such an incident.", "Observer#ep18_32", bc_self;
 		next;
@@ -8754,7 +8754,7 @@ wolfvill,75,214,4	script(CLOAKED)	Hazar#ep18_3	4_EP18_HAZAR,{
 		setquest 12538;
 		setquest 12539;
 		next;
-		npctalk "Then " + strcharinfo(0) + "I'm putting everything on you", "Hazar#ep18_3", bc_self;
+		npctalk "Then " + strcharinfo(0) + ", I'm putting everything on you", "Hazar#ep18_3", bc_self;
 		next;
 		npctalk "Um, this meeting never happened. Let's quickly disperse.", "Observer#ep18_31", bc_self;
 		next;
@@ -8768,7 +8768,7 @@ wolfvill,75,214,4	script(CLOAKED)	Hazar#ep18_3	4_EP18_HAZAR,{
 		close;
 	}
 	if (isbegin_quest(12531) == 1) {
-		mes "^0000ffA meeting is taking place among the leaders of the Grey Wolf Village..^000000";
+		mes "^0000ffA meeting is taking place among the leaders of the Gray Wolf Village..^000000";
 		next;
 		unittalk getcharid(3), "" + strcharinfo(0) + " : I've collected the lost cargo as soon as it was spotted. Please check the quantity..", bc_self;
 		next;
@@ -8807,9 +8807,9 @@ wolfvill,75,214,4	script(CLOAKED)	Hazar#ep18_3	4_EP18_HAZAR,{
 		next;
 		npctalk "Indeed, starting from today, I'll have to endure the punishment as soon as possible.", "Observer#ep18_32", bc_self;
 		next;
-		npctalk "Now that the important matters are settled, let's conclude our discussion. Thank you once again, " + strcharinfo(0) + "I truly appreciate it. Here's a small token of my gratitude.", "Hazar#ep18_3", bc_self;
+		npctalk "Now that the important matters are settled, let's conclude our discussion. Thank you once again, " + strcharinfo(0) + ". I truly appreciate it. Here's a small token of my gratitude.", "Hazar#ep18_3", bc_self;
 		next;
-		npctalk "Thank you very much " + strcharinfo(0) + "You're my lifesaver. Here's a small token of my gratitude.", "Camille#ep18_3", bc_self;
+		npctalk "Thank you very much " + strcharinfo(0) + ". You're my lifesaver. Here's a small token of my gratitude.", "Camille#ep18_3", bc_self;
 		emotion ET_CRY, getnpcid(0,"Observer#ep18_31");
 		completequest 12531;
 		getitem 1000405,20;	// Ep18_Amethyst_Fragment
@@ -8912,7 +8912,7 @@ wolfvill,171,253,5	script	Ezekiel#hms01	4_M_RACHMAN2,5,5,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	if (ep18_main < 36) {
@@ -9043,7 +9043,7 @@ wolfvill,171,253,5	script	Ezekiel#hms01	4_M_RACHMAN2,5,5,{
 			npctalk "Ah, the size doesn't matter.", "Injured#hms01", bc_self;
 			next;
 			mes "[Ezekiel]";
-			mes "I'm not going to cutting your leg off, I can heal it.";
+			mes "I'm not going to cut your leg off, I can heal it.";
 			next;
 			mes "[Old Man]";
 			mes "What? With a leg that is shaped like that?";
@@ -9255,7 +9255,7 @@ wolfvill,171,253,5	script	Ezekiel#hms01	4_M_RACHMAN2,5,5,{
 		next;
 		select( "That's the way it is these days." );
 		mes "[Ezekiel]";
-		mes "Like I said, it's not the technology of the foreigns, it's the technology and facilities of the advanced era.";
+		mes "Like I said, it's not the technology of the foreigners, it's the technology and facilities of the advanced era.";
 		next;
 		mes "[Old Man]";
 		mes "Hmm, I don't think this is something you should just blindly oppose.";
@@ -9604,7 +9604,7 @@ wolfvill,202,166,3	script	Eruin#ep18	4_F_SHABBY,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	if (ep18_main < 36) {
@@ -9635,7 +9635,7 @@ wolfvill,202,166,3	script	Eruin#ep18	4_F_SHABBY,{
 		npctalk "hehe.", "Larama#ep18", bc_self;
 		next;
 		mes "[Eruin]";
-		mes "If there's one thing I'd leave to an outsider, it's to checking the traps I set this morning.";
+		mes "If there's one thing I'd leave to an outsider, it's checking the traps I set this morning.";
 		mes "Can you do it?";
 		next;
 		select( "That shouldn't be too hard" );
@@ -9806,7 +9806,7 @@ gw_fild01,24,122,0	script	Trap Set#01	CLEAR_NPC,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	if (ep18_main < 36)
@@ -9874,7 +9874,7 @@ wolfvill,147,97,5	script	Ahir#ep18	4_M_DST_CHILD,3,3,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	if (ep18_main < 36) {
@@ -9992,7 +9992,7 @@ wolfvill,147,97,5	script	Ahir#ep18	4_M_DST_CHILD,3,3,{
 		if (select( "For sure, I will catch them all.", "I'm not interested to catch them." ) == 2) {
 			mes "[Ahir]";
 			mes "Well, I suppose you're busy too, Adventurer?";
-			mes "You must be tired, so go ahead and get some rest. It might be hard to sleep with all this chipred, though.";
+			mes "You must be tired, so go ahead and get some rest. It might be hard to sleep with all this chirping, though.";
 			close;
 		}
 		mes "[Ahir]";
@@ -10102,14 +10102,14 @@ wolfvill,182,82,5	script	Albert#ep18	4_M_RACHMAN1,{
 		mes "All you have to do is check that Horim is doing well.";
 		close;
 	case 2:
-		mes "[Alber]";
+		mes "[Albert]";
 		mes "Has he met the boy?";
 		mes "Yes.";
 		mes "...yes.";
 		mes "I said everything I couldn't say when I left.";
 		mes "Now I have no regrets left.";
 		next;
-		mes "[Alber]";
+		mes "[Albert]";
 		mes "It feels like a gray forest is shining.";
 		mes "I can't.";
 		mes "All adventurers, thanks to you.";
@@ -10145,7 +10145,7 @@ ra_in01,388,59,5	script(CLOAKED)	Employee#ep1800	4_M_RACHMAN2,{
 		mes "The employee looked around for a moment and then said in a low voice, I'm sorry.";
 		next;
 		mes "[Employee]";
-		mes "Have you ever found your way to a grey wolf forest...";
+		mes "Have you ever found your way to a gray wolf forest...";
 		next;
 		if (select( "I know.", "I don't know" ) == 2) {
 			mes "[Employee]";
@@ -10225,7 +10225,7 @@ ra_in01,388,63,5	script	Employee#ep1801	4_M_03,{
 	mes "Ha~ I wonder what happens when people use such harsh words.";
 	next;
 	mes "[Employee]";
-	mes "Ackoooo! Welcome! Freyja's favor be with you!";
+	mes "Ackoooo! Welcome! Freya's favor be with you!";
 	close;
 }
 
@@ -10271,7 +10271,7 @@ ra_fild11,350,236,3	script(CLOAKED)	Horim#ep1810	4_M_RACHMAN2,{
 		setquest 8699;
 		cloakonnpcself( "Horim#ep1810" );
 		next;
-		mes "Let's head back to the grey wolf forest.";
+		mes "Let's head back to the gray wolf forest.";
 		close;
 	}
 	end;
@@ -10325,7 +10325,7 @@ ra_fild10,375,293,5	script(CLOAKED)	Horim#ep1811	4_M_RACHMAN2,5,5,{
 		setquest 8700;
 		cloakonnpcself( "Horim#ep1811" );
 		next;
-		mes "Let's head back to the grey wolf forest.";
+		mes "Let's head back to the gray wolf forest.";
 		close;
 	}
 	end;
@@ -10420,7 +10420,7 @@ gw_fild01,272,342,5	script(CLOAKED)	Horim#ep1813	4_M_RACHMAN2,{
 		next;
 		mes "[Horim]";
 		mes "It's... I've never been out there, but I've had people come into my workplace and smell like that.";
-		mes "They must have some kind of weapon... Those men must have came from the Thor volcano.";
+		mes "They must have some kind of weapon... Those men must have come from the Thor volcano.";
 		next;
 		mes "[Horim]";
 		mes "How did you know they were hiding a weapon?";
@@ -10449,7 +10449,7 @@ gw_fild01,272,342,5	script(CLOAKED)	Horim#ep1813	4_M_RACHMAN2,{
 		cloakonnpcself( "Horim#ep1813" );
 		cloakoffnpcself( "Horim#ep1814" );
 		next;
-		mes "Let's head back to Grey Wolf Village.";
+		mes "Let's head back to Gray Wolf Village.";
 		close;
 	}
 	end;
@@ -10575,7 +10575,7 @@ wolfvill,266,26,5	script(CLOAKED)	Horim#ep1815	4_M_RACHMAN2,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	if (ep18_main < 36)
@@ -11006,7 +11006,7 @@ OnInit:
 rachel,155,236,3	script	Junok#atm	4_M_TRAINEE,{
 	if (checkweight(1000405,10) == 0) {
 		mes "[Junok]";
-		mes "I hope the situation calms down soon. Let's talk after you've organize some of your belongings.";
+		mes "I hope the situation calms down soon. Let's talk after you've organized some of your belongings.";
 		close;
 	}
 	if (BaseLevel < 170) {
@@ -11225,7 +11225,7 @@ rachel,100,72,3	script	Rohi#atm2	4_F_SHABBY,2,2,{
 		mes "I was living in poverty without any suitable work until recently...";
 		next;
 		mes "[Rohi]";
-		mes "Thanks to Dina, I was able work on building management work recently, allowing me to put food on the table.";
+		mes "Thanks to Dina, I was able to work on building management work recently, allowing me to put food on the table.";
 		next;
 		mes "[Rohi]";
 		mes "However, from some point onward, the given working hours have increased, but there has been no increase in compensation for that.";
@@ -11485,7 +11485,7 @@ rachel,40,73,7	script	Shiroan#atm7	1_F_02,2,2,{
 		mes "Hello.";
 		next;
 		mes "[Shiroan]";
-		mes "I am Japer disciple, Shiroan.";
+		mes "I am Japer's disciple, Shiroan.";
 		next;
 		mes "[Shiroan]";
 		mes "I have always followed Japer.";
@@ -11533,28 +11533,28 @@ OnInit:
 
 rachel,88,151,3	script	Ishira#atm8	1_F_03,2,2,{
 	if (isbegin_quest(3500) == 1) {
-		mes "[Isira]";
-		mes "Hello, nice to meet you. I'm Isira. How can I help you?";
+		mes "[Ishira]";
+		mes "Hello, nice to meet you. I'm Ishira. How can I help you?";
 		next;
-		mes "[Isira]";
-		mes "I am a faithful follower of Freyja.";
+		mes "[Ishira]";
+		mes "I am a faithful follower of Freya.";
 		next;
-		mes "[Isira]";
+		mes "[Ishira]";
 		mes "Is the atmosphere among the believers tense lately?";
 		next;
-		mes "[Isira]";
+		mes "[Ishira]";
 		mes "I wasn't aware of it, but it seems that the tension between the native and immigrants has escalated recently, judging by the current situation.";
 		next;
-		mes "[Isira]";
+		mes "[Ishira]";
 		mes "The land, already rugged, was transformed into a fertile field through the grace of the goddess, providing a path for sustenance and life...";
 		next;
-		mes "[Isira]";
+		mes "[Ishira]";
 		mes "Shouldn't we be grateful instead??";
 		next;
-		mes "[Isira]";
+		mes "[Ishira]";
 		mes "Despite that, the recent disturbance that occurred a while ago... sigh...";
 		next;
-		mes "[Isira]";
+		mes "[Ishira]";
 		mes "I'm not sure what exactly is causing the dissatisfaction.";
 		next;
 		completequest 3500;
@@ -11562,10 +11562,10 @@ rachel,88,151,3	script	Ishira#atm8	1_F_03,2,2,{
 			.@total += isbegin_quest(.@i);
 		if (.@total == 12)
 			setquest 3505;
-		mes "[Isira]";
+		mes "[Ishira]";
 		mes "Then, have a peaceful day.";
 		next;
-		mes " - The conversation with Isira has concluded. - ";
+		mes " - The conversation with Ishira has concluded. - ";
 		next;
 		mes " - Let's find the next person - ";
 		if (.@total == 12) {
@@ -11574,10 +11574,10 @@ rachel,88,151,3	script	Ishira#atm8	1_F_03,2,2,{
 		}
 		close;
 	}
-	mes "[Isira]";
+	mes "[Ishira]";
 	mes "Thanks to the immigrants, the benefits received by the natives must be significant...";
 	next;
-	mes "[Isira]";
+	mes "[Ishira]";
 	mes "I don't really understand why they're acting like that.";
 	close;
 
@@ -11644,7 +11644,7 @@ OnInit:
 rachel,212,52,3	script	Hari#atm10	1_F_MERCHANT_02,2,2,{
 	if (isbegin_quest(3502) == 1) {
 		mes "[Hari]";
-		mes "Hello, this is Jafer's wife Hari.";
+		mes "Hello, this is Japer's wife Hari.";
 		next;
 		mes "[Hari]";
 		mes "Because of his fiery nature, sometimes when an accident occurs, I take care of the rearrangement.a person who does.";
@@ -11763,7 +11763,7 @@ OnTouch:
 		emotion ET_CRY, getnpcid(0,"Abused Child#E18_2");
 		npctalk "Child: You're wrong, sir.", "Abused Child#E18_2", bc_self;
 		next;
-		npctalk "Child: Please, do not fire me... I needs to earn money for my father medication.", "Abused Child#E18_2", bc_self;
+		npctalk "Child: Please, do not fire me... I need to earn money for my father medication.", "Abused Child#E18_2", bc_self;
 		next;
 		emotion ET_FRET, getnpcid(0,"Greedy Man#E18_1");
 		npctalk "Man: ?! Medication expenses?", "Greedy Man#E18_1", bc_self;
@@ -11823,7 +11823,7 @@ rachel,180,80,4	script(CLOAKED)	Abused Child#E18_4	4_M_DST_CHILD,{
 		mes "Uncle What?";
 		next;
 		mes "[Kid]";
-		mes "Mister You seem like an outsider, so spare me your shallow sympathy. This kind of treatment is common for natives.";
+		mes "Mister, you seem like an outsider, so spare me your shallow sympathy. This kind of treatment is common for natives.";
 		next;
 		mes "[Kid]";
 		mes "Then Mister can continue on their way. It wasn't nice meeting you, and let's not meet again~";
@@ -11906,7 +11906,7 @@ rachel,70,135,4	script(CLOAKED)	Mejai#E18_5	4_M_DST_CHILD,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	if (isbegin_quest(5933) == 1) {
@@ -11925,7 +11925,7 @@ rachel,70,135,4	script(CLOAKED)	Mejai#E18_5	4_M_DST_CHILD,{
 		if (select( "What's going on?", "I'm not interested." ) == 2) {
 			mes "[Mejai]";
 			mes "Hmph!";
-			mes "Uncle Why bother coming here and wasting time if you're not even interested?";
+			mes "Uncle, why bother coming here and wasting time if you're not even interested?";
 			close;
 		}
 		mes "[Mejai]";
@@ -11938,7 +11938,7 @@ rachel,70,135,4	script(CLOAKED)	Mejai#E18_5	4_M_DST_CHILD,{
 		mes "Why? What? Look at this, look. This is why outsiders say it's not possible. Do you know how precious flowers are in the desert?";
 		next;
 		mes "[Mejai]";
-		mes "MisterHave you seen a flower shop in Rachel?";
+		mes "Mister, have you seen a flower shop in Rachel?";
 		next;
 		emotion ET_OK, playerattached();
 		mes "[Mejai]";
@@ -11960,7 +11960,7 @@ rachel,70,135,4	script(CLOAKED)	Mejai#E18_5	4_M_DST_CHILD,{
 		mes "Have you heard of Half Flowers? Outsiders probably aren't familiar with them. Have you asked the locals on Aldebaran?";
 		next;
 		mes "[Mejai]";
-		mes "It's a beautiful and mysterious flower that only blooms in the Grey Wolf Forest. My dad said he picked one to propose to my mom.";
+		mes "It's a beautiful and mysterious flower that only blooms in the Gray Wolf Forest. My dad said he picked one to propose to my mom.";
 		next;
 		mes "[Mejai]";
 		mes "And ever since Mom passed away, Dad would only talk about the method of gathering Half Flowers when he drank.";
@@ -12162,7 +12162,7 @@ rachel,72,133,4	script(CLOAKED)	Half Flower#E18_6	4_EP18_HALFFLOWER,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	if (isbegin_quest(5935) == 1) {
@@ -12226,7 +12226,7 @@ rachel,70,135,4	script(CLOAKED)	Mejai#E18_7	4_M_DST_CHILD,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	if (isbegin_quest(5933) == 1) {
@@ -12358,7 +12358,7 @@ gw_fild01,325,376,1	script	Half Flower#EP18_R01	4_EP18_HALFFLOWER,7,7,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	for ( .@id = 5938; .@id < 5942; .@id++ ) {
@@ -12501,7 +12501,7 @@ gw_fild01,32,101,3	script	Camper#to_wolfvill	4_M_SITDOWN,{
 		next;
 		mes "[Camper]";
 		mes "Aren't you scared?";
-		mes "The old timers who asked me when I was going to get a job and everytime I meet them are way scarier.";
+		mes "The old timers who asked me when I was going to get a job and every time I meet them are way scarier.";
 		mes "...";
 		close;
 	}
@@ -12510,7 +12510,7 @@ gw_fild01,32,101,3	script	Camper#to_wolfvill	4_M_SITDOWN,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	if (checkquest(18086,HUNTING) == 2) {
@@ -12536,7 +12536,7 @@ gw_fild01,32,101,3	script	Camper#to_wolfvill	4_M_SITDOWN,{
 	mes "[Gatekeeper]";
 	mes "Are you going to the village?";
 	next;
-	switch( select( "To the Grey Wolf Village", "Don't go.", "Who are you?", "Make Grey Wolf Forest safer" ) ) {
+	switch( select( "To the Gray Wolf Village", "Don't go.", "Who are you?", "Make Gray Wolf Forest safer" ) ) {
 	case 1:
 		mes "[Gatekeeper]";
 		mes "Alright. You need to go through the gap between those trees.";
@@ -12714,7 +12714,7 @@ wolfvill,90,261,6	script	Syeil#E18_D7	4_F_RUSWOMAN1,{
 
 wolfvill,269,68,4	script	Seil#E18_D8	4_F_RUSWOMAN2,{
 	mes "[Seil]";
-	mes "Oh-ho! Welcome to the Grey Wolf Village.";
+	mes "Oh-ho! Welcome to the Gray Wolf Village.";
 	close;
 }
 
@@ -12866,7 +12866,7 @@ wolfvill,167,135,3	script	Asad#asad	4_EP18_GW_MAN01,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	.@reputation = get_reputation_points(REPUTATION_EP18);
@@ -13065,23 +13065,23 @@ wolfvill,164,137,3	script	Emmet#emet	4_EP18_GW_WOMAN01,{
 // item exchange
 wolfvill,170,131,3	script	Bamdat#bamdat	4_EP18_GW_OLD02,{
 	if (ep18_main < 38) {
-		mes "[Bamdatt]";
+		mes "[Bamdat]";
 		mes "I used to be a recognized technician in the past.";
 		mes "Now it's hard to find any work...";
 		mes "But if there ever comes a time when my skills are needed, I'll be ready to help.";
 		close;
 	}
 	disable_items;
-	mes "[Bamdatt]";
+	mes "[Bamdat]";
 	mes "I heard the shrine's villa has changed in a very strange way, right?";
 	mes "It's where the fallen god passed by....";
 	mes "The loot obtained from there must also be filled with false beliefs.";
 	next;
-	mes "[Bamdatt]";
+	mes "[Bamdat]";
 	mes "If you wish, I can perform a purification ritual to transform them into weapons filled with true faith.";
 	mes "My sorcerous skills will also be put to good use.";
 	next;
-	mes "[Bamdatt]";
+	mes "[Bamdat]";
 	mes "You have a choice between a basic purification ritual, which significantly reduces refining power, and an advanced purification ritual, which maintains most of the refining power.";
 	next;
 	mes "You can reform the +9 refined Adulter Pides weapon series into the Vibtus Pides series.";
@@ -13089,19 +13089,19 @@ wolfvill,170,131,3	script	Bamdat#bamdat	4_EP18_GW_OLD02,{
 	next;
 	switch( select( "Basic Purification Ritual", "Advanced Purification Ritual", "Never mind." ) ) {
 	case 1:
-		mes "[Bamdatt]";
+		mes "[Bamdat]";
 		mes "May the blessings of the gods be with you.";
 		close2;
 		item_reform("Consecrate_Weapon_1");
 		end;
 	case 2:
-		mes "[Bamdatt]";
+		mes "[Bamdat]";
 		mes "May the blessings of the gods be with you.";
 		close2;
 		item_reform("Consecrate_Weapon_2");
 		end;
 	case 3:
-		mes "[Bamdatt]";
+		mes "[Bamdat]";
 		mes "Hmm? You seem to possess skills comparable to researchers from other countries.";
 		close;
 	}
