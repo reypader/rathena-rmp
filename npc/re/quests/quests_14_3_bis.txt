@@ -33,12 +33,12 @@ moro_vol,94,110,5	script	Guardian Nidhogg#143nyd01	4_F_NYDHOG,{
 		cutin "ep14_nyd01.bmp",2;
 		next;
 		mes "[Nidhogg]";
-		mes "May I have this Soul Shard?";
+		mes "May I have this Darklord Soulpiece?";
 		mes "In exchange, I'll give you and your party";
 		mes "the biggest gift I can give.";
 		cutin "ep14_nyd03.bmp",2;
 		next;
-		if (select( "Give the Soul Shard.", "Decline." ) == 2) {
+		if (select( "Give the Darklord Soulpiece.", "Decline." ) == 2) {
 			mes "[Nidhogg]";
 			mes "Watch out for the Demon God's negative influence on you.";
 			cutin "ep14_nyd04.bmp",2;
@@ -190,7 +190,7 @@ moro_vol,98,107,3	script	Magic Scholar#143avt01	4_M_FAIRYAVANT,{
 			if (countitem(6708) > 2) {
 				mes "[Avant]";
 				mes "Not bad, rookie.";
-				mes "Let me take the Mana Crystallines.";
+				mes "Let me take the Mana Crystals.";
 				mes "Good job.";
 				delitem 6708, countitem(6708);// Mana_crystal
 				erasequest 7583;// Collecting Mana
@@ -217,11 +217,11 @@ moro_vol,98,107,3	script	Magic Scholar#143avt01	4_M_FAIRYAVANT,{
 			next;
 			mes "[Avant]";
 			mes "I want you to";
-			mes "get rid of them and bring me Mana Crystallines.";
+			mes "get rid of them and bring me Mana Crystals.";
 			mes "Don't try to keep them from me: they're not useful for you.";
 			next;
 			mes "[Avant]";
-			mes "Three Reincarnations, thus three Mana Crystallines.";
+			mes "Three Reincarnations, thus three Mana Crystals.";
 			mes "Bring them at least for Kardui of Eclage.";
 			setquest 7583;// Collecting Mana
 			close3;
@@ -339,7 +339,7 @@ moro_vol,95,108,7	script	Hishieh#143hisie01	4_M_FARIY_HISIE,{
 				mes "Thank you.";
 				next;
 				mes "[Hishieh]";
-				mes "Please release 3 Brilliant Manas, 3 Life Manas, and 3 Earth Manas.";
+				mes "Please release 3 Mana of White, 3 Mana of Life, and 3 Mana of Earth.";
 				mes "I'll be counting on you.";
 				mes "Come back safely, you hear?";
 				setquest 7595;// Wandering Orb Magic
@@ -428,7 +428,7 @@ moro_vol,108,88,5	script	Commander Hibba Agip#14301	4_M_REDSWORD,{
 		next;
 		mes "[Hibba Agip]";
 		mes "Sigh...";
-		mes "We have a long and winding load ahead of us.";
+		mes "We have a long and winding road ahead of us.";
 		mes "...";
 		next;
 		mes "[Hibba Agip]";
@@ -449,22 +449,22 @@ moro_vol,108,88,5	script	Commander Hibba Agip#14301	4_M_REDSWORD,{
 			mes "You've saved the world!";
 			mes "After this, I'm going to go back home...";
 			next;
-			mes "[Hiva Agip]";
+			mes "[Hibba Agip]";
 			mes "Abidal, enough!";
 			mes "Are you trying to raise a red flag?!";
 			next;
-			mes "[Hiva Agip]";
+			mes "[Hibba Agip]";
 			mes "This isn't much, but I want you to have it.";
 			mes "Thank you for your service.";
 			mes "Hah hah.";
 			mes "Finally I can sleep!";
 			next;
-			mes "[Hiva Agip]";
+			mes "[Hibba Agip]";
 			mes "Wait, I sense something ominous around you...";
 			mes "Oh gods, what is this?!";
 			mes "Are you trying to have your soul devoured by the Demon God?!";
 			next;
-			mes "[Hiva Agip]";
+			mes "[Hibba Agip]";
 			mes "Give it to me, and I'll crystallize it for you.";
 			mes "And I want you to meet that Guardian lady at the Laphine camp.";
 			mes "She might know about this.";
@@ -531,7 +531,7 @@ moro_vol,108,88,5	script	Commander Hibba Agip#14301	4_M_REDSWORD,{
 		mes "How's the Temple of the Demon God?";
 		mes "Still the same?";
 		next;
-		mes "[Hiva Agip]";
+		mes "[Hibba Agip]";
 		mes "Take your reward.";
 		mes "See you again.";
 		erasequest 7597;// Fall of the False God
@@ -545,26 +545,26 @@ moro_vol,108,88,5	script	Commander Hibba Agip#14301	4_M_REDSWORD,{
 		mes "For the life of me, I can't figure out what's happening.";
 		mes "This place has gone to the dogs since that monster proclaimed that he would replace God.";
 		next;
-		mes "[Hiva Agip]";
+		mes "[Hibba Agip]";
 		mes "I'm afraid once warped, dimensions can never be the same.";
 		mes "Could you go back to the Temple of the Demon God once more?";
 		next;
 		if (select( "Sure.", "No." ) == 2) {
-			mes "[Hiva Agip]";
+			mes "[Hibba Agip]";
 			mes "I understand.";
 			mes "You've done enough already.";
 			mes "I'll send someone else.";
 			close3;
 		}
-		mes "[Hiva Agip]";
+		mes "[Hibba Agip]";
 		mes "The Temple of the Demon God is stuck in a perpetual time loop,";
 		mes "just like all the other Dimensional Cracks.";
 		next;
-		mes "[Hiva Agip]";
+		mes "[Hibba Agip]";
 		mes "He tried desperately to escape from this world, but all to no avail.";
 		mes "That world of his is now filled with nothing but hellish memories that repeat themselves over and over.";
 		next;
-		mes "[Hiva Agip]";
+		mes "[Hibba Agip]";
 		mes "Good luck exploring the temple. If you see Morocc again, don't hesitate to kill the Demon God again.";
 		mes "He doesn't deserve commiseration.";
 		mes "Godspeed.";
@@ -582,12 +582,12 @@ moro_vol,108,88,5	script	Commander Hibba Agip#14301	4_M_REDSWORD,{
 		mes "I wouldn't believe you had an intense battle yesterday if I didn't already know about it.";
 		mes "Are you ready for another battle?";
 		next;
-		mes "[Hiva Agip]";
+		mes "[Hibba Agip]";
 		mes "Let me know when you're ready.";
 		mes "Morocc is gone, yet his temple stands.";
 		mes "It might have something to do with the Dimensional Crack.";
 		next;
-		mes "[Hiva Agip]";
+		mes "[Hibba Agip]";
 		mes "Oh, don't worry. I'm not thinking to send you out there.";
 		mes "Hah hah hah!";
 		close3;
@@ -624,7 +624,7 @@ moro_vol,110,90,3	script	Adjutant Abidal#14302	4_M_SAGE_C,{
 				}
 				mes "[Abidal]";
 				mes "Thank you.";
-				mes "The Fire Spider is called Brinaranea; the Fire Wolf, Muspellskoll.";
+				mes "The Frost Spider is called Brinaranea; the Fire Wolf, Muspellskoll.";
 				mes "Please exterminate those creatures of the Demon God.";
 				mes "Good luck.";
 				setquest 7594;// Frost Spider and Fire Wolf
@@ -789,7 +789,7 @@ moro_vol,136,84,3	script	Jeruth Hesranta#ep143	4_MAN_JERUTOO,{
 	cutin "ep13_heslanta.bmp",2;
 	mes "[Jeruth Hesranta]";
 	if (ep13_3_secret < 22) {
-		mes "I'm Hesranta, commander of the Sappha army.";
+		mes "I'm Hesranta, commander of the Sapha army.";
 		mes "It's my honor to fight beside you Humans.";
 		close3;
 	}
@@ -809,7 +809,7 @@ moro_vol,136,84,3	script	Jeruth Hesranta#ep143	4_MAN_JERUTOO,{
 		select("Why are you here?");
 		mes "[Jeruth Hesranta]";
 		mes "I persuaded the Elders to let me bring an army here.";
-		mes "As you suspected, Ahat isn't a Sappha.";
+		mes "As you suspected, Ahat isn't a Sapha.";
 		next;
 		mes "[Jeruth Hesranta]";
 		mes "Only I'm aware of that knowledge at the moment.";
@@ -821,7 +821,7 @@ moro_vol,136,84,3	script	Jeruth Hesranta#ep143	4_MAN_JERUTOO,{
 		next;
 		mes "[Jeruth Hesranta]";
 		mes "After he disappeared, I persuaded the Elders that we must join the subjugation of the Demon God.";
-		mes "Other Sapphas were against me, for the safety of our kind,";
+		mes "Other Saphas were against me, for the safety of our kind,";
 		next;
 		mes "[Jeruth Hesranta]";
 		mes "but it's in our nature to help our friends at all costs.";
@@ -833,7 +833,7 @@ moro_vol,136,84,3	script	Jeruth Hesranta#ep143	4_MAN_JERUTOO,{
 		mes "If you need the Contribution Certificate, do me a favor later and I'll give you one.";
 		next;
 		mes "[Jeruth Hesranta]";
-		mes "You know Chesher, don't you?";
+		mes "You know Cheshire, don't you?";
 		mes "When it comes to him,";
 		mes "I can't trust anyone else.";
 		next;
@@ -854,16 +854,16 @@ moro_vol,136,84,3	script	Jeruth Hesranta#ep143	4_MAN_JERUTOO,{
 	}
 	if (ep13_3_secret == 25) {
 		if (BaseLevel < 140) {// custom translation
-			mes "Do you remember that we talked about Chesher?";
-			mes "He's a sensitive issue, so I can't talk to other Sapphas about him.";
+			mes "Do you remember that we talked about Cheshire?";
+			mes "He's a sensitive issue, so I can't talk to other Saphas about him.";
 			next;
 			mes "[Jeruth Hesranta]";
 			mes "But... it does not seem to please you,";
 			mes "go back and train some more.";
 			close3;
 		}
-		mes "Do you remember that we talked about Chesher?";
-		mes "He's a sensitive issue, so I can't talk to other Sapphas about him.";
+		mes "Do you remember that we talked about Cheshire?";
+		mes "He's a sensitive issue, so I can't talk to other Saphas about him.";
 		mes "And I was thinking...";
 		next;
 		mes "[Jeruth Hesranta]";
@@ -884,7 +884,7 @@ moro_vol,136,84,3	script	Jeruth Hesranta#ep143	4_MAN_JERUTOO,{
 		mes "Could you exterminate them and help me determine their identity?";
 		next;
 		mes "[Jeruth Hesranta]";
-		mes "They really could be the Bradium Boxes that Chesher stole from Dicastes.";
+		mes "They really could be the Bradium Boxes that Cheshire stole from Dicastes.";
 		mes "If so, I can use the boxes to replenish my army.";
 		next;
 		select("And retrieve the stolen Bradiums as well.");
@@ -929,7 +929,7 @@ moro_vol,136,84,3	script	Jeruth Hesranta#ep143	4_MAN_JERUTOO,{
 		next;
 		mes "[Jeruth Hesranta]";
 		mes "Then I'll have to tell them everything,";
-		mes "starting with Ahat, and that most Sapphas have forgotten about him will make things really complicated.";
+		mes "starting with Ahat, and that most Saphas have forgotten about him will make things really complicated.";
 		next;
 		select("When do I start?");
 		mes "[Jeruth Hesranta]";
@@ -985,7 +985,7 @@ moro_vol,136,84,3	script	Jeruth Hesranta#ep143	4_MAN_JERUTOO,{
 	case 0:
 	case 1:
 		mes "Hah hah, we're not in a hurry at the moment.";
-		mes "I wonder if Chesher knows we're stealing back his Bradium Boxes.";
+		mes "I wonder if Cheshire knows we're stealing back his Bradium Boxes.";
 		next;
 		mes "[Jeruth Hesranta]";
 		mes "What should I feed the poor cat later?";
@@ -1187,7 +1187,7 @@ moro_vol,107,102,0	script	Laphine Magician#wsol04	4_F_FAIRYKID5,{
 	if (.@ttemp == 1)
 		npctalk "I'm nervous.";
 	else if (.@ttemp == 2)
-		npctalk "The Sapphas aren't enemies... The Sapphas aren't enemies... Argh, but I want to beat them senseless!";
+		npctalk "The Saphas aren't enemies... The Saphas aren't enemies... Argh, but I want to beat them senseless!";
 	else if (.@ttemp == 3)
 		npctalk "...";
 	else if (.@ttemp == 4)
@@ -1280,7 +1280,7 @@ moro_vol,114,114,7	duplicate(Combat Laphine#line11)	Combat Laphine#line19	4_M_FA
 moro_vol,103,118,1	script	Combat Laphine#line16	4_F_FAIRYSOLDIER,{
 	.@ttemp = rand(1,5);
 	if (.@ttemp == 1)
-		npctalk "The Sapphas had better not flank us.";
+		npctalk "The Saphas had better not flank us.";
 	else if (.@ttemp == 2)
 		npctalk "Watch out!";
 	else if (.@ttemp == 3)
@@ -1369,7 +1369,7 @@ moro_vol,110,83,3	script	Hugh#14305	4_M_LGTGUARD,{
 	mes "[Hugh]";
 	mes "Have I thought about losing?";
 	mes "I have, but I try not to.";
-	mes "I'll never going to win if I let myself believe I'll lose.";
+	mes "I'm never going to win if I let myself believe I'll lose.";
 	next;
 	mes "[Hugh]";
 	mes "We Schwarzwaldians are born to win.";
@@ -2388,7 +2388,7 @@ moc_ruins,106,140,4	script	Tamarin#ep14bs_ru	4_M_TAMARIN,{
 		mes "[Tamarin]";
 		mes "Fortunately for me, with the ^0000FFMorocc restoration work^000000 underway, I shouldn't have a problem making money through some part-time jobs.";
 		next;
-		if (select( "Tell him have safe travel.", "Tell him you want to tag along." ) == 1) {
+		if (select( "Tell him to have safe travel.", "Tell him you want to tag along." ) == 1) {
 			mes "[Tamarin]";
 			mes "I will.";
 			mes "Thank you for saving me.";
@@ -2607,7 +2607,7 @@ moro_vol,132,140,4	script	Tamarin#ep14bs_ju	4_M_TAMARIN,{
 		cutin "ep143_tasta.bmp",2;
 		next;
 		mes "[Tamarin]";
-		mes "^0000FFWhen you collect 25 Sonia stems, meet me by the big rock in the center of this place^000000.";
+		mes "^0000FFWhen you collect 25 Yummy Stems, meet me by the big rock in the center of this place^000000.";
 		if (ep14_3_newerabs == 17) {
 			erasequest 11356;// Specimen Collection
 			setquest 11357;// Specimen Collection
@@ -2704,7 +2704,7 @@ moro_vol,142,131,5	script	Barget Tiblack#ep14bs	4_M_ALCHE_D,{
 		mes "Firebugs that crawl out of their pits die soon after.";
 		next;
 		mes "[Barget Tiblack]";
-		mes "Please investigate ^0000FF20 fire pits and collect 50 Burning Insect Shells from Firebugs^000000.";
+		mes "Please investigate ^0000FF20 fire pits and collect 50 Burning Bug Skins from Firebugs^000000.";
 		mes "Be careful not to burn yourself in the process.";
 		erasequest 11354;// Specimen Collection
 		setquest 11355;// Specimen Collection
@@ -2725,7 +2725,7 @@ moro_vol,142,131,5	script	Barget Tiblack#ep14bs	4_M_ALCHE_D,{
 				mes "Firebugs that crawl out of their pits die soon after.";
 				next;
 				mes "[Barget Tiblack]";
-				mes "Please investigate ^0000FF20 fire pits and collect 50 Burning Insect Shells from Firebugs^000000.";
+				mes "Please investigate ^0000FF20 fire pits and collect 50 Burning Bug Skins from Firebugs^000000.";
 				mes "Be careful not to burn yourself in the process.";
 				close;
 			}
@@ -2812,7 +2812,7 @@ moro_vol,142,131,5	script	Barget Tiblack#ep14bs	4_M_ALCHE_D,{
 		next;
 		mes "[Barget Tiblack]";
 		mes "I'd better get back to the research...";
-		mes "No, we first must ^0000FFtreat those patients who need Sonia stems. Please bring them to me.^000000";
+		mes "No, we first must ^0000FFtreat those patients who need Yummy Stems. Please bring them to me.^000000";
 		next;
 		mes "[Barget Tiblack]";
 		mes "^0000FFInstructor Rugen manages them^000000, so you can bring them to him.";
@@ -2829,7 +2829,7 @@ moro_vol,142,131,5	script	Barget Tiblack#ep14bs	4_M_ALCHE_D,{
 	if (ep14_3_newerabs == 20) {
 		mes "[Barget Tiblack]";
 		mes "I'd better get back to the research...";
-		mes "No, we first must ^0000FFtreat those patients who need Sonia stems. Please bring them to me.^000000";
+		mes "No, we first must ^0000FFtreat those patients who need Yummy Stems. Please bring them to me.^000000";
 		next;
 		mes "[Barget Tiblack]";
 		mes "^0000FFInstructor Rugen manages them^000000, so you can bring them to him.";
@@ -2896,7 +2896,7 @@ moro_vol,198,179,4	script	Tamarin#ep14bs_st	4_M_TAMARIN,{
 	if (ep14_3_newerabs == 18) {
 		if (countitem(6690) < 25 || checkquest(11357,HUNTING) != 2) {
 			mes "[Tamarin]";
-			mes "^0000FFWhen you collect 25 Sonia stems, meet me here^000000.";
+			mes "^0000FFWhen you collect 25 Yummy Stems, meet me here^000000.";
 			cutin "ep143_tasta.bmp",2;
 			close3;
 		}
@@ -3006,11 +3006,11 @@ moro_vol,105,71,5	script	Instructor Rugen#ep14bs	4_M_YOUNGKNIGHT,{
 		mes "How may I help you?";
 		mes "If you're seeking medical assistance, then please describe your symptoms at the reception desk and wait until help arrives.";
 		next;
-		select("Give Sonia stems.");
+		select("Give Yummy Stems.");
 		if (countitem(6690) < 25) {
 			mes "[Instructor Rugen]";
 			mes "These aren't enough.";
-			mes "Could you check the number of your Sonia stems?";
+			mes "Could you check the number of your Yummy Stems?";
 			close;
 		}
 		mes "[Instructor Rugen]";
@@ -3070,7 +3070,7 @@ moro_vol,105,71,5	script	Instructor Rugen#ep14bs	4_M_YOUNGKNIGHT,{
 	mes "[Instructor Rugen]";
 	mes "I'm glad that the research resulted in our favor.";
 	mes "My comrades are well on their way to a full recovery.";
-	mes "Thank to you.";
+	mes "Thanks to you.";
 	close;
 }
 
@@ -3184,7 +3184,7 @@ S_M_chk:
 	if (unitexists(.gid[.@index]) == true) {
 		getunitdata .gid[.@index], .@data;
 		if ((.@data[UMOB_X] < (getarg(1) - 15)) || (.@data[UMOB_X] > (getarg(1) + 15)) || (.@data[UMOB_Y] < (getarg(2) - 15)) || (.@data[UMOB_Y] > (getarg(2) + 15))) {
-			unittalk .gid[.@index], "I have to go back to my position, this is his order.!";
+			unittalk .gid[.@index], "I have to go back to my position, this is his order!";
 			donpcevent "#f_boss_c::OnFail" + .@index;
 		}
 	}
@@ -3524,7 +3524,7 @@ moro_vol,131,103,3	script	Base Investigator#bl	4_M_KY_HEAD,{
 			mes "and 20 ^0000FFFire Frilldoras^000000 as I ordered.";
 			next;
 			mes "[Base Investigator]";
-			mes "Thanks to you we've found an effective wayto deal with the monsters.";
+			mes "Thanks to you we've found an effective way to deal with the monsters.";
 			next;
 			mes "[Base Investigator]";
 			mes "From this moment on, my soldiers will take over.";
@@ -3602,10 +3602,10 @@ moro_vol,234,301,3	script	Scout#bl	4_M_CRU_SOLD,{
 		mes "[Scout]";
 		mes "I'm not injured, save a few scrapes,";
 		mes "but ^0000FFFire Sandmen^000000 stole";
-		mes "my ^FF0000scout journal^000000.";
+		mes "my ^FF0000Patrol Log^000000.";
 		next;
 		mes "[Scout]";
-		mes "Without the ^FF0000scout journal^000000, I can't go back.";
+		mes "Without the ^FF0000Patrol Log^000000, I can't go back.";
 		mes "I'll be lucky";
 		mes "if my superiors don't court-martial me.";
 		next;
@@ -3621,17 +3621,17 @@ moro_vol,234,301,3	script	Scout#bl	4_M_CRU_SOLD,{
 		}
 		mes "[Scout]";
 		mes "Okay, here's what you can do to help:";
-		mes "Please bring ^FF0000Scout Journals^000000";
+		mes "Please bring ^FF0000Patrol Logs^000000";
 		mes "from ^0000FFFire Sandmen^000000.";
 		next;
 		mes "[Scout]";
 		mes "The journal could have been separated into pages, snapped at by those feral monsters.";
 		mes "I don't care; I still need them to show to my superiors.";
 		mes "Please bring me";
-		mes "20 ^FF0000Scout Journals^000000.";
+		mes "20 ^FF0000Patrol Logs^000000.";
 		next;
 		mes "[Scout]";
-		mes "Be careful--they can ambush you and snatch away ^FF0000Scout Journals^000000 before you know it.";
+		mes "Be careful--they can ambush you and snatch away ^FF0000Patrol Logs^000000 before you know it.";
 		completequest 1265;	// Flaming Basin and Doom Prayers
 		setquest 1266;	// Flaming Basin and Doom Prayers
 		ep14_3_fall_bless = 3;
@@ -3640,16 +3640,16 @@ moro_vol,234,301,3	script	Scout#bl	4_M_CRU_SOLD,{
 	if (ep14_3_fall_bless == 3) {
 		if (countitem(6692) < 20) {
 			mes "[Scout]";
-			mes "Please bring 20 ^FF0000Scout Journals^000000";
+			mes "Please bring 20 ^FF0000Patrol Logs^000000";
 			mes "from ^0000FFFire Sandmen^000000.";
 			next;
 			mes "[Scout]";
-			mes "Be careful--they can ambush you and snatch away ^FF0000Scout Journals^000000 before you know it.";
+			mes "Be careful--they can ambush you and snatch away ^FF0000Patrol Logs^000000 before you know it.";
 			close;
 		}
 		mes "[Scout]";
 		mes "Did you already find";
-		mes "20 ^FF0000Scout Journals^000000?";
+		mes "20 ^FF0000Patrol Logs^000000?";
 		mes "If I knew you're so fast, I would have asked you for 100 pages instead.";
 		next;
 		mes "[Scout]";
@@ -3809,7 +3809,7 @@ moro_vol,91,197,3	script	Doom Prayers Leader#bl	4_M_BELIEVER01,{
 			mes "All right, I'll prove it to you!";
 			next;
 			mes "[Doom Prayers Leader]";
-			mes "Search this Doomsland and find ^FF000040 Blessing Stones^000000.";
+			mes "Search this Doomsland and find ^FF000040 Stones Of Blessing^000000.";
 			mes "Throw them at us, and you'll see.";
 			next;
 			mes "[Doom Prayers Leader]";
@@ -3822,11 +3822,11 @@ moro_vol,91,197,3	script	Doom Prayers Leader#bl	4_M_BELIEVER01,{
 			mes "That's what those crazy people call this Flaming Basin.";
 			next;
 			mes "[Guard]";
-			mes "And what they call ^FF0000Blessing Stones^000000 are simply the debris fell off ^0000FFFire Golems^000000.";
+			mes "And what they call ^FF0000Stones Of Blessing^000000 are simply the debris fell off ^0000FFFire Golems^000000.";
 			next;
 			mes "The only way to send away these crazy people must be prove them they're wrong.";
 			mes "Do you want to hunt ^0000FFFire Golems^000000";
-			mes "and collect 40 ^FF0000Blessing Stones^000000?";
+			mes "and collect 40 ^FF0000Stones Of Blessing^000000?";
 			next;
 			if (select( "No, I couldn't care less!", "I'll collect the stones." ) == 1) {
 				mes "[Doom Prayers Leader]";
@@ -3836,7 +3836,7 @@ moro_vol,91,197,3	script	Doom Prayers Leader#bl	4_M_BELIEVER01,{
 				close;
 			}
 			mes "[Doom Prayers Leader]";
-			mes "Go ahead, bring ^FF0000Blessing Stones^000000 and throw them at us!";
+			mes "Go ahead, bring ^FF0000Stones Of Blessing^000000 and throw them at us!";
 			mes "You'll see those stones turning into falling flower petals!";
 			mes "Then you'll cry and beg me to let you join us.";
 			completequest 1297;	// Flaming Basin and Doom Prayers
@@ -3848,18 +3848,18 @@ moro_vol,91,197,3	script	Doom Prayers Leader#bl	4_M_BELIEVER01,{
 	if (ep14_3_fall_bless == 7) {
 		if (countitem(6693) < 39) {	// Stone_Of_Blessing
 			mes "[Doom Prayers Leader]";
-			mes "Search this Doomsland and find ^FF000040 Blessing Stones^000000.";
+			mes "Search this Doomsland and find ^FF000040 Stones Of Blessing^000000.";
 			mes "Throw them at us, and you'll see.";
 			next;
 			mes "[Doom Prayers Leader]";
 			mes "The moment they hit our bodies, they'll turn into flower petals with a loud pop!";
 			mes "Destruction is a blessing!";
 			next;
-			mes "Hunt ^0000FFFire Golems^000000 and collect 40 ^FF0000Blessing Stones^000000.";
+			mes "Hunt ^0000FFFire Golems^000000 and collect 40 ^FF0000Stones Of Blessing^000000.";
 			close;
 		}
 		mes "[Doom Prayers Leader]";
-		mes "You brought 40 ^FF0000Blessing Stones^000000.";
+		mes "You brought 40 ^FF0000Stones Of Blessing^000000.";
 		mes "Okay, we're ready.";
 		mes "Throw the stones at us!";
 		next;
@@ -4008,7 +4008,7 @@ moro_vol,91,197,3	script	Doom Prayers Leader#bl	4_M_BELIEVER01,{
 		next;
 		mes "[Guard]";
 		mes "He means the ^FF0000Monster Bloods^000000";
-		mes "from ^0000FFFire Frilldoras^000000 and and ^0000FFFire Sandmen^000000.";
+		mes "from ^0000FFFire Frilldoras^000000 and ^0000FFFire Sandmen^000000.";
 		mes "I presume 30 bottles should suffice.";
 		next;
 		if (select( "No, I couldn't care less!", "I'll collect Monster Bloods.") == 1) {
@@ -4023,7 +4023,7 @@ moro_vol,91,197,3	script	Doom Prayers Leader#bl	4_M_BELIEVER01,{
 		}
 		mes "[Doom Prayers Leader]";
 		mes "Now go bring me Monster Bloods!";
-		mes "Hunt those heinous ^0000FFFire Frilldoras^000000 and and ^0000FFFire Sandmen^000000, and bring me 30 ^FF0000Monster Bloods^000000.";
+		mes "Hunt those heinous ^0000FFFire Frilldoras^000000 and ^0000FFFire Sandmen^000000, and bring me 30 ^FF0000Monster Bloods^000000.";
 		next;
 		mes "[Doom Prayers Leader]";
 		mes "This is a perilous task.";
@@ -4039,7 +4039,7 @@ moro_vol,91,197,3	script	Doom Prayers Leader#bl	4_M_BELIEVER01,{
 		if (countitem(6694) < 29) {
 			mes "[Doom Prayers Leader]";
 			mes "Now go bring me Monster Bloods!";
-			mes "Hunt those heinous ^0000FFFire Frilldoras^000000 and and ^0000FFFire Sandmen^000000, and bring me 30 ^FF0000Monster Bloods^000000.";
+			mes "Hunt those heinous ^0000FFFire Frilldoras^000000 and ^0000FFFire Sandmen^000000, and bring me 30 ^FF0000Monster Bloods^000000.";
 			next;
 			mes "[Doom Prayers Leader]";
 			mes "This is a perilous task.";
@@ -4102,24 +4102,24 @@ moro_vol,91,197,3	script	Doom Prayers Leader#bl	4_M_BELIEVER01,{
 		mes "I'll wait for the next natural disaster and gather more followers to call forth the God of Destruction!";
 		next;
 		mes "[Doom Prayers Leader]";
-		mes "Thanks to you, though, that whether accident has shocked everyone and put them in their place.";
+		mes "Thanks to you, though, that weather accident has shocked everyone and put them in their place.";
 		next;
 		mes "[Doom Prayers Leader]";
 		mes "My followers have been doubting their faith in me, and haven't paid their memberships for months.";
 		mes "I should reward you for your help.";
 		next;
 		mes "[Doom Prayers Leader]";
-		mes "I hope you'll come to our next gathering and work your whether miracle again.";
+		mes "I hope you'll come to our next gathering and work your weather miracle again.";
 		completequest 1275;	// Flaming Basin and Doom Prayers
 		ep14_3_fall_bless = 13;
 		getexp 2000000,0;
 		close;
 	}
 	mes "[Doom Prayers Leader]";
-	mes "Thanks to you, that whether accident has shocked everyone and put them in their place.";
+	mes "Thanks to you, that weather accident has shocked everyone and put them in their place.";
 	next;
 	mes "[Doom Prayers Leader]";
-	mes "I hope you'll come to our next gathering and work your whether miracle again.";
+	mes "I hope you'll come to our next gathering and work your weather miracle again.";
 	close;
 
 OnInit:
@@ -4161,7 +4161,7 @@ moro_vol,95,195,3	script	Doom Prayers Second-in-command#bl	4_F_BELIEVER01,{
 		next;
 		mes "[Doom Prayers Second-in-command]";
 		mes "Oh, I see a light!";
-		mes "If only I can hold 30 ^FF0000Fire Golem's Stone Teeth^000000 and 30 ^FF0000Fire Frilldora's Napes^000000 in my hands!";
+		mes "If only I can hold 30 ^FF0000Golem's Fiery Stone Teeth^000000 and 30 ^FF0000Frilldora's Fiery Napes^000000 in my hands!";
 		next;
 		mes "[Doom Prayers Second-in-command]";
 		mes "The tall Blessing Gate will appear itself before us, wide open for us!";
@@ -4173,7 +4173,7 @@ moro_vol,95,195,3	script	Doom Prayers Second-in-command#bl	4_F_BELIEVER01,{
 		mes "Doom Prayers, charge forward, break everything in your path, and fearlessly swing your bare hands at those dangerous monsters!";
 		next;
 		mes "[Doom Prayers Second-in-command]";
-		mes "Bring me 30 ^FF0000Fire Golem's Stone Teeth^000000 and 30 ^FF0000Fire Frilldora's Napes^000000.";
+		mes "Bring me 30 ^FF0000Golem's Fiery Stone Teeth^000000 and 30 ^FF0000Frilldora's Fiery Napes^000000.";
 		next;
 		if (select( "No, I couldn't care less!", "I'll bring them." ) == 1) {
 			mes "[Doom Prayers Second-in-command]";
@@ -4195,7 +4195,7 @@ moro_vol,95,195,3	script	Doom Prayers Second-in-command#bl	4_F_BELIEVER01,{
 		mes "Let's give this heretic one more chance at the blessing!";
 		next;
 		mes "[Doom Prayers Second-in-command]";
-		mes "Now go bring me 30 ^FF0000Fire Golem's Stone Teeth^000000 and 30 ^FF0000Fire Frilldora's Napes^000000.";
+		mes "Now go bring me 30 ^FF0000Golem's Fiery Stone Teeth^000000 and 30 ^FF0000Frilldora's Fiery Napes^000000.";
 		completequest 1273;	// Flaming Basin and Doom Prayers
 		setquest 1274;	// Flaming Basin and Doom Prayers
 		ep14_3_fall_bless = 11;
@@ -4204,7 +4204,7 @@ moro_vol,95,195,3	script	Doom Prayers Second-in-command#bl	4_F_BELIEVER01,{
 	if (ep14_3_fall_bless == 11) {
 		if (countitem(6695) < 30 || countitem(6696) < 30) {
 			mes "[Doom Prayers Second-in-command]";
-			mes "Now go bring me 30 ^FF0000Fire Golem's Stone Teeth^000000 and 30 ^FF0000Fire Frilldora's Napes^000000.";
+			mes "Now go bring me 30 ^FF0000Golem's Fiery Stone Teeth^000000 and 30 ^FF0000Frilldora's Fiery Napes^000000.";
 			close;
 		}
 		mes "[Doom Prayers Second-in-command]";

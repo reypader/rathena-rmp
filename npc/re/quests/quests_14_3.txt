@@ -53,7 +53,7 @@ ecl_in01,40,96,3	script	Eclage Guard#143_6	4_M_FAIRYSOLDIER,{
 	switch( select( "What's that teleporter?", "Why is it so crowded in here?", "Demon God's hideout?", "Goodbye." ) ) {
 	case 1:
 		mes "[Eclage Guard]";
-		mes "It's connected to the recently discovered hideout the of Demon God.";
+		mes "It's connected to the recently discovered hideout of the Demon God.";
 		mes "It's scientifically designed to send its user directly to the Dimensional Crack where his hideout is.";
 		next;
 		mes "[Eclage Guard]";
@@ -135,7 +135,7 @@ ecl_in01,46,102,3	script	Commander Laphine#143_1	4_M_FAIRYSOLDIER,5,5,{
 	mes "You're unexpected visitors from the Midgard Continent.";
 	next;
 	mes "[Commander Laphine]";
-	mes "If you  are the cause doom to ourselves OR Yggdrasil, then we won't hesitate to fight you.";
+	mes "If you  are the cause of doom to ourselves OR Yggdrasil, then we won't hesitate to fight you.";
 	close;
 
 OnTouch_:

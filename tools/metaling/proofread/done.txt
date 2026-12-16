@@ -7,3 +7,5 @@ npc/re/guides/guides_eclage.txt      # pilot: no errors found
 npc/quests/quests_13_1.txt          # wave 1 (episode 13.1)
 npc/quests/quests_13_2.txt          # wave 1 (episode 13.2)
 npc/re/quests/eden/11-25.txt        # wave 1
+npc/re/quests/quests_14_3.txt       # wave 1 (episode 14.3)
+npc/re/quests/quests_14_3_bis.txt   # wave 1 (episode 14.3)
