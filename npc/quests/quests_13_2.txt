@@ -75,7 +75,7 @@ spl_fild02,25,211,4	script	Cat Paw Agent#spl	421,{
 		case 1:
 			savepoint "mid_camp",62,127,1,1;
 			mes "[Cat Paw Agent]";
-			mes "Actually, residents of this village continued to offer resistance. So I shall save your location at Midgards Allied Forces Post for your safety.";
+			mes "Actually, residents of this village continued to offer resistance. So I shall save your location at Midgard Allied Forces Post for your safety.";
 			close;
 		case 2:
 			mes "[Cat Paw Agent]";
@@ -92,7 +92,7 @@ spl_fild02,25,211,4	script	Cat Paw Agent#spl	421,{
 		case 1:
 			savepoint "mid_camp",62,127,1,1;
 			mes "[Cat Paw Agent]";
-			mes "Actually, residents of this village continued to offer resistance. So I shall save your location at Midgards Allied Forces Post for your safety.";
+			mes "Actually, residents of this village continued to offer resistance. So I shall save your location at Midgard Allied Forces Post for your safety.";
 			close;
 		case 2:
 			if(!callfunc("F_CanOpenStorage")){
@@ -136,7 +136,7 @@ spl_fild02,25,211,4	script	Cat Paw Agent#spl	421,{
 		case 1:
 			savepoint "mid_camp",62,127,1,1;
 			mes "[Cat Paw Agent]";
-			mes "Actually, residents of this village continued to offer resistance. So I shall save your location at Midgards Allied Forces Post for your safety.";
+			mes "Actually, residents of this village continued to offer resistance. So I shall save your location at Midgard Allied Forces Post for your safety.";
 			close;
 		case 2:
 			if(!callfunc("F_CanOpenStorage")){
@@ -258,7 +258,7 @@ spl_fild02,25,211,4	script	Cat Paw Agent#spl	421,{
 		case 1:
 			savepoint "mid_camp",62,127,1,1;
 			mes "[Cat Paw Agent]";
-			mes "Actually, residents of this village continued to offer resistance. So I shall save your location at Midgards Allied Forces Post for your safety.";
+			mes "Actually, residents of this village continued to offer resistance. So I shall save your location at Midgard Allied Forces Post for your safety.";
 			close;
 		case 2:
 			if(!callfunc("F_CanOpenStorage")){
@@ -478,7 +478,7 @@ spl_fild03,226,151,0	script	School of Fish#5::FishingHole_spl3	844,{
 				getitem 6037,1; //Rough_File
 				set ep13_1_rhea,14;
 				specialeffect2 EF_BUBBLE;
-				mapannounce strcharinfo(3),strcharinfo(0) + " has caught a Loose File.",bc_map,"0xff77ff";
+				mapannounce strcharinfo(3),strcharinfo(0) + " has caught a Messy File.",bc_map,"0xff77ff";
 			}
 		}
 		set .@rhea_ran,rand(1,70);
@@ -557,7 +557,7 @@ spl_in01,32,306,3	script	Splendide Guard#ep13md01	447,2,2,{
 			case 1:
 				mes "[Arc]";
 				mes "What? Did you just say 'Yes'?";
-				mes "Can't believe we understand eachother!";
+				mes "Can't believe we understand each other!";
 				mes "When did you learn our language?";
 				mes "What is your race called?";
 				next;
@@ -594,7 +594,7 @@ spl_in01,32,306,3	script	Splendide Guard#ep13md01	447,2,2,{
 			mes "[Arc]";
 			mes "Ah, right. " + strcharinfo(0) +"!";
 			mes "That's a strange pronunciation.";
-			mes "I might mispronunce it, so please understand...";
+			mes "I might mispronounce it, so please understand...";
 			next;
 			mes "[Arc]";
 			mes "Anyways, I have a favor to ask you. Is it okay?";
@@ -681,7 +681,7 @@ spl_in01,32,306,3	script	Splendide Guard#ep13md01	447,2,2,{
 		else if (ep13_mdrama == 2) {
 			mes "[Arc]";
 			mes "^4d4dffTerra^000000 has a habit of making a knot out of plants to mark her destination.";
-			mes "Keep that in mind when searching for her. And don't tell any other Laphine's about her missing.";
+			mes "Keep that in mind when searching for her. And don't tell any other Laphines about her missing.";
 			next;
 			mes "[Arc]";
 			mes "You " + strcharinfo(0) + " are the only one I could ask for help...";
@@ -727,7 +727,7 @@ spl_in01,32,306,3	script	Splendide Guard#ep13md01	447,2,2,{
 			next;
 			mes "[Arc]";
 			mes "" + strcharinfo(0) + "!";
-			mes "What shoud I do now?";
+			mes "What should I do now?";
 			mes "What do I have to do?";
 			mes "Terra left again and she was hurt...";
 			next;
@@ -823,23 +823,23 @@ spl_in01,32,306,3	script	Splendide Guard#ep13md01	447,2,2,{
 			next;
 			mes "[Arc]";
 			mes "Do you by any chance know about the 'Yggdrasil'?";
-			mes "There's nothing better than the Yggdrasilberry to treat wounds...";
+			mes "There's nothing better than the Yggdrasil Berry to treat wounds...";
 			mes "Especially for us Laphine...";
 			next;
 			mes "[Arc]";
-			mes "If you have a Yggdrasilberry, you can use it to cure that Laphine...";
+			mes "If you have a Yggdrasil Berry, you can use it to cure that Laphine...";
 			mes ".Yggdrasil is the tree of life... its roots are in touch with everything in this world.";
 			next;
 			mes "[Arc]";
 			mes "I have...";
-			mes "...only three Yggdrasilberries...";
+			mes "...only three Yggdrasil Berries...";
 			next;
 			mes "[Arc]";
 			mes "I will give you these but they won't be enough...";
 			mes "Outside... there is a huge tree... where the root of the Yggdrasil is exposed.... it should be there.";
 			next;
 			mes "[Arc]";
-			mes "Sometimes you can find Yggdrasilberries around there.";
+			mes "Sometimes you can find Yggdrasil Berries around there.";
 			mes "Go find few more and bring them with you. Hurry!";
 			set ep13_mdrama,14;
 			getitem 607,3; //Yggdrasilberry
@@ -852,7 +852,7 @@ spl_in01,32,306,3	script	Splendide Guard#ep13md01	447,2,2,{
 			mes "That's where the tree of life's root is exposed.";
 			next;
 			mes "[Arc]";
-			mes "You should be able to find some Yggdrasilberries there.";
+			mes "You should be able to find some Yggdrasil Berries there.";
 			next;
 			mes "[Arc]";
 			mes "You will need at least 6~7 of them...";
@@ -887,7 +887,7 @@ spl_in01,32,306,3	script	Splendide Guard#ep13md01	447,2,2,{
 		else if (ep13_mdrama == 26) {
 			mes "[Arc]";
 			mes "What happened....while she was gone?";
-			mes "I would like to hear a detailed account fn what happened...";
+			mes "I would like to hear a detailed account of what happened...";
 			mes "Please go to Terra's Yai later.";
 			close;
 		}
@@ -921,7 +921,7 @@ spl_in01,32,306,3	script	Splendide Guard#ep13md01	447,2,2,{
 			mes "narNoth nesMush.";
 			mes "AnuDur AmanDana Goth nar!";
 			next;
-			mes "- We don't seem to understand eachother. -";
+			mes "- We don't seem to understand each other. -";
 			close;
 		}
 	}
@@ -1063,7 +1063,7 @@ OnTouch:
 		next;
 		switch(select("Follow the trace.:Looks dangerous... head back.")) {
 		case 1:
-			mes "You take a one step forward carefully through the muddy roots and slip.";
+			mes "You take one step forward carefully through the muddy roots and slip.";
 			set ep13_mdrama,6;
 			close2;
 			percentheal -30,0;
@@ -1260,12 +1260,12 @@ nyd_dun01,58,223,0	script	Petrified Sapha#ep13md03	844,{
 			mes "No matter how much bradium fluid we inject... Ogen can't come back alive...";
 			next;
 			mes "[Snorren]";
-			mes "Ogen... really was adament... about protecting that Laphine... to protect Terra.....";
+			mes "Ogen... really was adamant... about protecting that Laphine... to protect Terra.....";
 			mes "He did his best 'til the last...";
 			next;
 			mes "[Snorren]";
 			mes "Look at this, " + strcharinfo(0) + "...";
-			mes "His petrifyied body...";
+			mes "His petrified body...";
 			mes "protected Terra...like this.";
 			next;
 			mes "[Snorren]";
@@ -1627,7 +1627,7 @@ man_in01,175,59,5	script	Snorren#ep13_13	454,{
 				mes "That's what Laphine are all like!";
 				next;
 				mes "[Snorren]";
-				mes "They just try to make accesories out of the ore which is our source of life.";
+				mes "They just try to make accessories out of the ore which is our source of life.";
 				mes "They collect anything that possesses magical power.";
 				next;
 				mes "[" + strcharinfo(0) + "]";
@@ -1804,7 +1804,7 @@ man_in01,175,59,5	script	Snorren#ep13_13	454,{
 			mes "You go ahead first. I will stop by at a refinery and be right after you.";
 			next;
 			mes "[Snorren]";
-			mes "Since that place is Laphine's territory, I will go quitely so they won't notice me.";
+			mes "Since that place is Laphine's territory, I will go quietly so they won't notice me.";
 			mes "You just go on ahead, I will be right behind you.";
 			close;
 		}
@@ -1898,7 +1898,7 @@ man_in01,22,126,3	script	Captured Laphine#ep13md	441,{
 			close;
 		}
 		else if (ep13_mdrama == 19) {
-			mes "Luik and Snorren did everything to extract juice out of a Yggdrasilberry";
+			mes "Luik and Snorren did everything to extract juice out of a Yggdrasil Berry";
 			mes "chopped and stuffed it into a mouth and paste them on the body...";
 			next;
 			mes "[Wounded Laphine]";
@@ -2086,7 +2086,7 @@ man_in01,17,128,5	script	Snorren#ep13md_15	454,{
 		else if (ep13_mdrama == 19) {
 			// custom translation
 			mes "[Snorren]";
-			mes "Please help me translater.";
+			mes "Please help me translate.";
 			mes "We'll be watching as you speak to her.";
 			mes "Right, Luik?";
 			next;
@@ -2199,7 +2199,7 @@ man_in01,19,126,3	script	Luik#ep13md16	450,{
 		if (ep13_mdrama < 20) {
 			mes "[Luik]";
 			mes "...I really look forward to drawing something useful out of her.";
-			mes "Your interpretion is trustworthy, right?";
+			mes "Your interpretation is trustworthy, right?";
 			close;
 		}
 		else if (ep13_mdrama == 20) {
@@ -2223,7 +2223,7 @@ man_in01,19,126,3	script	Luik#ep13md16	450,{
 			mes "[Luik]";
 			mes "They fought?";
 			mes "Snorren! What's that look on your face?";
-			mes "Spit if out if you have anything to say.";
+			mes "Spit it out if you have anything to say.";
 			next;
 			mes "[Snorren]";
 			mes "Frankly, Luik. I... told you... Ogen's missing.";
@@ -2427,7 +2427,7 @@ spl_in02,236,92,5	script	Arc#ep13md_l02	447,{
 			mes "Was I thinking wrong?";
 			next;
 			mes "[Arc]";
-			mes "Repaying one's dept is a good thing.";
+			mes "Repaying one's debt is a good thing.";
 			mes "Especially for a proud Laphine, It sure is.";
 			next;
 			mes "[Arc]";
@@ -2567,7 +2567,7 @@ spl_fild01,357,44,0	script	???#ep13mdf01	844,{
 		close;
 	}
 	else if (ep13_mdrama == 15) {
-		mes "I've already pulled out a Yggdradsil... but is there anyting else..?";
+		mes "I've already pulled out a Yggdrasil... but is there anything else..?";
 		next;
 		set .@apple,rand(1,100);
 		if (.@apple < 50) {
@@ -2616,7 +2616,7 @@ spl_fild01,312,79,0	script	???#ep13mdf02	844,{
 		close;
 	}
 	else if (ep13_mdrama == 16) {
-		mes "I've already pulled out a Yggdradsil... but is there anyting else..?";
+		mes "I've already pulled out a Yggdrasil... but is there anything else..?";
 		next;
 		set .@apple,rand(1,100);
 		if (.@apple < 50) {
@@ -2665,13 +2665,13 @@ spl_fild01,329,29,0	script	???#ep13mdf03	844,{
 		changequest 7063,7064;
 		next;
 		mes "[" + strcharinfo(0) + "]";
-		mes "Arc gave me three Yggdrasilberries and...";
+		mes "Arc gave me three Yggdrasil Berries and...";
 		mes "I've found... three. Six of them should be enough.";
 		mes "Let's go back to Snorren.";
 		close;
 	}
 	else if (ep13_mdrama == 17) {
-		mes "I've already pulled out a Yggdradsil... but is there anyting else..?";
+		mes "I've already pulled out a Yggdrasil... but is there anything else..?";
 		next;
 		set .@apple,rand(1,100);
 		if (.@apple < 50) {
@@ -2742,10 +2742,10 @@ manuk,252,116,3	script	Manuk Galtun#ep13_2day	450,{
 				if (ep13_mdrama > 5) {
 					mes "[Strom]";
 					mes "Anyway...";
-					mes "Some bad things happened to my one of my colleagues in that cave you found recently.";
+					mes "Some bad things happened to one of my colleagues in that cave you found recently.";
 					next;
 					mes "[Strom]";
-					mes "There're monsters called ^4d4dffRata^000000 and ^4d4dffDueyrr^000000.";
+					mes "There're monsters called ^4d4dffRata^000000 and ^4d4dffDuneyrr^000000.";
 					mes "If you terminate them, I would regard you as a decent and strong person.";
 					set ep13_2_days01,1;
 					setquest 7074;
@@ -2834,13 +2834,13 @@ man_in01,378,276,3	script	Manuk Engineer#ep13_2	453,{
 			set .@time_chek,checkquest(7080,PLAYTIME);
 			if (.@time_chek != 2) {
 				mes "[Manuk Engineer]";
-				mes "Thank you for collecting the Enriched Bradium for me, it was very helpful.";
+				mes "Thank you for collecting the Refined Bradium for me, it was very helpful.";
 				mes "We've got more than enough for now though.";
 				close;
 			}
 			else {
 				mes "[Manuk Engineer]";
-				mes "Thank you for collecting the Enriched Bradium for me, it was very helpful.";
+				mes "Thank you for collecting the Refined Bradium for me, it was very helpful.";
 				mes "I hope you can help me again.";
 				erasequest 7080;
 				close;
@@ -2891,7 +2891,7 @@ man_in01,378,276,3	script	Manuk Engineer#ep13_2	453,{
 					case 1:
 						mes "[Manuk Engineer]";
 						mes "Then take this mission.";
-						mes "Please hunt Bradium Golem and bring me 20 blended Bradium.";
+						mes "Please hunt Bradium Golem and bring me 20 Refined Bradium.";
 						setquest 7079;
 						close;
 					case 2:
@@ -2997,12 +2997,12 @@ spl_in01,97,313,3	script	Laphine Craftsman#ep13	446,{
 				next;
 				mes "[Laphine craftsman]";
 				mes "I heard that a water ghost has been appearing in the cave.";
-				mes "Can you bring me 15 Crystallized Teardrop and 15 Fluorescent Liquid?";
+				mes "Can you bring me 15 Crystalized Teardrop and 15 Fluorescent Liquid?";
 				next;
 				if (select("Yes.:Sorry.") == 1) {
 					mes "[Laphine craftsman]";
 					mes "Please take my request.";
-					mes "Can you bring me 15 Crystallized Teardrop and 15 Fluorescent Liquid?";
+					mes "Can you bring me 15 Crystalized Teardrop and 15 Fluorescent Liquid?";
 					setquest 7081;
 					close;
 				}
@@ -3081,7 +3081,7 @@ mid_camp,146,306,3	script	Pet Breeder#ep13_eden01	982,{
 		mes "[Taab]";
 		mes "Can't you see that?";
 		mes "I've tried to train them... but I couldn't.";
-		mes "How can we can train them as a cute pet...?";
+		mes "How can we train them as a cute pet...?";
 		next;
 		mes "[Taab]";
 		mes "It would definitely try to escape from us...";
@@ -3133,7 +3133,7 @@ mid_camp,146,306,3	script	Pet Breeder#ep13_eden01	982,{
 			close;
 		}
 		mes "[Pinedel]";
-		mes "Seaching for a criminal?";
+		mes "Searching for a criminal?";
 		mes "I'm not sure that you're involved in it.";
 		close;
 	}
@@ -3144,7 +3144,7 @@ mid_camp,146,306,3	script	Pet Breeder#ep13_eden01	982,{
 			mes "I can go through this study deeper with your assistance.";
 			next;
 			mes "[Pinedel]";
-			mes "I will try to make these Dragon eggs into cute pets.";
+			mes "I will try to make these Draco's Eggs into cute pets.";
 			mes "Don't expect much!";
 			mes "Come back after a day to check on the progress.";
 			delitem 6093,10; //Egg_Of_Draco
@@ -3157,7 +3157,7 @@ mid_camp,146,306,3	script	Pet Breeder#ep13_eden01	982,{
 			close;
 		}
 		mes "[Pinedel]";
-		mes "Draco was being kept in the nest just before hatching. Please collect 10 Dragon eggs for me.";
+		mes "Draco was being kept in the nest just before hatching. Please collect 10 Draco's Eggs for me.";
 		mes "You know, those are hard to hatch in captivity.";
 		close;
 	}
@@ -3186,12 +3186,12 @@ mid_camp,146,306,3	script	Pet Breeder#ep13_eden01	982,{
 	}
 	else if (ep13_2_dayegg == 3) {
 		mes "[Pinedel]";
-		mes "Do you want to help me gather more Dragon eggs today?";
+		mes "Do you want to help me gather more Draco's Eggs today?";
 		mes "I want to try many things with those eggs.";
 		next;
 		if (select("Sure.:Sorry, I can't.") == 1) {
 			mes "[Pinedel]";
-			mes "Please collect 10 Draco Eggs.";
+			mes "Please collect 10 Draco's Eggs.";
 			set ep13_2_dayegg,1;
 			setquest 7077;
 			close;
@@ -3203,11 +3203,11 @@ mid_camp,146,306,3	script	Pet Breeder#ep13_eden01	982,{
 	}
 	mes "[Pinedel]";
 	mes "I am investigating cute pets.";
-	mes "Ash-vacuum has several monsters that I think could become cute pets.";
+	mes "Ash-Vacuum has several monsters that I think could become cute pets.";
 	next;
 	mes "[Pinedel]";
-	mes "The objective is one Dragon egg!";
-	mes "Can you bring me a Dragon Egg?";
+	mes "The objective is one Draco's Egg!";
+	mes "Can you bring me a Draco's Egg?";
 	next;
 	if (select("Yes.:Nope.") == 1) {
 		mes "[Pinedel]";
@@ -3215,7 +3215,7 @@ mid_camp,146,306,3	script	Pet Breeder#ep13_eden01	982,{
 		mes "There should be nice Dragon Eggs.";
 		next;
 		mes "[Pinedel]";
-		mes "Please collect 10 Draco Eggs.";
+		mes "Please collect 10 Draco's Eggs.";
 		mes "Let's work together to make them as pets.";
 		set ep13_2_dayegg,1;
 		setquest 7077;
@@ -3443,7 +3443,7 @@ OnDisable:
 	end;
 
 OnCall:
-	monster "nyd_dun02",144,103,"Runway Dandelion",2026,1,"Stranger#ep13_2_dan03::OnMyMobDead";
+	monster "nyd_dun02",144,103,"Runaway Dandelion",2026,1,"Stranger#ep13_2_dan03::OnMyMobDead";
 	end;
 
 OnReset:
@@ -3471,7 +3471,7 @@ OnEnable:
 	end;
 
 OnCall:
-	monster "nyd_dun02",206,114,"Runway Dandelion",2026,1,"Stranger#ep13_2_dan04::OnMyMobDead";
+	monster "nyd_dun02",206,114,"Runaway Dandelion",2026,1,"Stranger#ep13_2_dan04::OnMyMobDead";
 	end;
 
 OnReset:
@@ -3570,7 +3570,7 @@ mid_camp,197,237,3	script	Schwarzwald Mechanic#1	869,{
 			mes "Ah, You are here.";
 			next;
 			mes "[Mechanic Engineer Dorance]";
-			mes "t seems like you've done much for us. I thank you for that.";
+			mes "It seems like you've done much for us. I thank you for that.";
 			mes "But...Sigh...";
 			next;
 			mes "[Mechanic Engineer Dorance]";
@@ -3578,7 +3578,7 @@ mid_camp,197,237,3	script	Schwarzwald Mechanic#1	869,{
 			mes "It is a good thing that we finally decoded the other world's language... it's just too much.";
 			next;
 			mes "[Mechanic Engineer Dorance]";
-			mes "We can't always accompany a Linguist for an interpretion... We need to communicate with those other world races in order to explore this world...";
+			mes "We can't always accompany a Linguist for an interpretation... We need to communicate with those other world races in order to explore this world...";
 			next;
 			mes "[Mechanic Engineer Dorance]";
 			mes "To store this amount of information will need a super computer the size of this headquarter building and its processing speed will be very very slow.";
@@ -3633,11 +3633,11 @@ mid_camp,197,237,3	script	Schwarzwald Mechanic#1	869,{
 			mes "Fortunately, It won't be as hard as we thought.";
 			next;
 			mes "[Mechanic Engineer Dorance]";
-			mes "If we transform a magical power wave to an eletric signal and connect it to a human body, then transmit a data to a brain directly. That will allow us to receive and understand a data without any loading process.";
+			mes "If we transform a magical power wave to an electric signal and connect it to a human body, then transmit a data to a brain directly. That will allow us to receive and understand a data without any loading process.";
 			next;
 			mes "[Mechanic Engineer Dorance]";
 			mes "I don't have time to explain everything. I have to start the work right away.";
-			mes "With all preperation done, allow me about one hour to finish this thing.";
+			mes "With all preparation done, allow me about one hour to finish this thing.";
 			completequest 8252;
 			setquest 8253;
 			set ep13_2_rhea,12;
@@ -3664,7 +3664,7 @@ mid_camp,197,237,3	script	Schwarzwald Mechanic#1	869,{
 				mes "[Mechanic Engineer Dorance]";
 				mes "Convenient portable size!";
 				mes "Fashionable and practical design!";
-				mes "Features the Other World's Words / Idiom / Grammer / Phrases!!";
+				mes "Features the Other World's Words / Idiom / Grammar / Phrases!!";
 				next;
 				mes "[Mechanic Engineer Dorance]";
 				mes "Have you experienced the loading speed?";
@@ -3690,10 +3690,10 @@ mid_camp,197,237,3	script	Schwarzwald Mechanic#1	869,{
 				mes "- He handed over the small ring. -";
 				next;
 				mes "[Mechanic Engineer Dorance]";
-				mes "The name is 'the Ring of Wise King'. I designed it after the Ring used by ancient king to communicate with animals.";
+				mes "The name is 'the Ring of the Ancient Wise King'. I designed it after the Ring used by ancient king to communicate with animals.";
 				next;
 				mes "[Mechanic Engineer Dorance]";
-				mes "Do not just look at it like any other rings. You see this small gem here? This socket which holds a gem and a ring part are precisely crafted, it will transform a magical power wave to electric signal and trasmit it directly to our brain.";
+				mes "Do not just look at it like any other rings. You see this small gem here? This socket which holds a gem and a ring part are precisely crafted, it will transform a magical power wave to electric signal and transmit it directly to our brain.";
 				next;
 				mes "[Mechanic Engineer Dorance]";
 				mes "Since this electric signal is same as the signal used by our body's nerve system, it will enable us to understand and use the language fluently.";
@@ -3738,7 +3738,7 @@ mid_camp,197,237,3	script	Schwarzwald Mechanic#1	869,{
 	}
 	else {
 		mes "[Mechanic Engineer Dorance]";
-		mes "Do you know about the Ring of Ancient Wise King? If you wear that Ring, you could talk to an animal.";
+		mes "Do you know about the Ring of the Ancient Wise King? If you wear that Ring, you could talk to an animal.";
 		next;
 		mes "[Mechanic Engineer Dorance]";
 		mes "I don't know if it is a legend based on a truth or not... something like that will come in handy.";
@@ -3761,10 +3761,10 @@ mid_campin,168,82,3	script	Arunafeltz Linguist#1	935,{
 		mes "Language distinguishes humans from animals. Every single intellectual life form has their own language.";
 		next;
 		mes "[Linguist Dictionary]";
-		mes "Language is a method / system which delievers one's feeling or thinking by voice or letters. Anyway, its purpose is to communicate.";
+		mes "Language is a method / system which delivers one's feeling or thinking by voice or letters. Anyway, its purpose is to communicate.";
 		next;
 		mes "[Linguist Dictionary]";
-		mes "Difference between a language and a sound is that language is a socially implied promise by making common system of communication to make it possible to understand eachother.";
+		mes "Difference between a language and a sound is that language is a socially implied promise by making common system of communication to make it possible to understand each other.";
 		next;
 		mes "[Linguist Dictionary]";
 		mes "That Socially implied promise, if we could grasp the meaning of a system and structure, we will be able to understand other intellectual life form's language...";
@@ -3779,10 +3779,10 @@ mid_campin,168,82,3	script	Arunafeltz Linguist#1	935,{
 		mes "Language is a distinctive feature of human race compared to animals. Every single intellectual life form has their own language.";
 		next;
 		mes "[Linguist Dictionary]";
-		mes "Language is a method / system which delievers one's feeling or thinking by voice or letters. Anyway, its purpose is to communicate.";
+		mes "Language is a method / system which delivers one's feeling or thinking by voice or letters. Anyway, its purpose is to communicate.";
 		next;
 		mes "[Linguist Dictionary]";
-		mes "Difference between a language and a sound is that language is a socially implied promise by making common system of communication to make it possible to understand eachother.";
+		mes "Difference between a language and a sound is that language is a socially implied promise by making common system of communication to make it possible to understand each other.";
 		next;
 		mes "[Linguist Dictionary]";
 		mes "That Socially implied promise, if we could grasp the meaning of a system and structure, we will be able to understand other intellectual life form's language...";
@@ -3810,7 +3810,7 @@ mid_campin,168,82,3	script	Arunafeltz Linguist#1	935,{
 			break;
 		}
 		mes "[Linguist Dictionary]";
-		mes "I'm a linguist from Arunafeltz. I'm a scholor who studies a system and a structure of every kinds of language in the world.";
+		mes "I'm a linguist from Arunafeltz. I'm a scholar who studies a system and a structure of every kinds of language in the world.";
 		mes "And...don't you think the reason man like me is here is that there's a predictable cause?";
 		next;
 		mes "[Linguist Dictionary]";
@@ -3834,7 +3834,7 @@ mid_campin,168,82,3	script	Arunafeltz Linguist#1	935,{
 			mes "Apparently these people are speaking in a strange languages that we humans can't understand...but no one seems to be able to remember how their languages sound like.";
 			next;
 			mes "[Linguist Dictionary]";
-			mes "A NEW language!! This is an exciting discovery for a linguist like myself, but as you know, there's dangerous monsters outside... It's not possible for a mere scholor to go out wandering around.";
+			mes "A NEW language!! This is an exciting discovery for a linguist like myself, but as you know, there's dangerous monsters outside... It's not possible for a mere scholar to go out wandering around.";
 			next;
 			mes "[Linguist Dictionary]";
 			mes "I've said this much, I think you'd be able to guess what I'm going to ask you to do.";
@@ -3860,7 +3860,7 @@ mid_campin,168,82,3	script	Arunafeltz Linguist#1	935,{
 			mes "Apparently these people are speaking in a strange languages that we humans can't understand...but no one seems to be able to remember how their languages sound like.";
 			next;
 			mes "[Linguist Dictionary]";
-			mes "A NEW language!! This is an exciting discovery for a linguist like myself, but as you know, there's dangerous monsters outside... It's not possible for a mere scholor to go out wandering around.";
+			mes "A NEW language!! This is an exciting discovery for a linguist like myself, but as you know, there's dangerous monsters outside... It's not possible for a mere scholar to go out wandering around.";
 			next;
 			mes "[Linguist Dictionary]";
 			mes "I've said this much, I think you'd be able to guess what I'm going to ask you to do.";
@@ -4042,7 +4042,7 @@ mid_campin,168,82,3	script	Arunafeltz Linguist#1	935,{
 			mes "and as our conversation has reached this point, you should have an idea of my request, right?";
 			next;
 			mes "[Linguist Dictionary]";
-			mes "The Tripple Alliance Research Group is very interested in other intelligent life. In order to try and talk to them, national officials have carried out secret effort in every possible way. However, because of lacking information, they are facing difficulties.";
+			mes "The Triple Alliance Research Group is very interested in other intelligent life. In order to try and talk to them, national officials have carried out secret effort in every possible way. However, because of lacking information, they are facing difficulties.";
 			next;
 			mes "[Linguist Dictionary]";
 			mes "If you've encountered those races around the Expedition Camp, you must memorize their conversation! Then report back to me!";
@@ -4091,7 +4091,7 @@ mid_campin,168,82,3	script	Arunafeltz Linguist#1	935,{
 		mes "Ah! Well, It's not as easy as I thought. These languages can't be heard anywhere on the Midgard Continent. No known phonetic rules seem to apply here.";
 		next;
 		mes "[Linguist Dictionary]";
-		mes "It's hard to grasp their rule or system, and before everything else, I don't even know if this pronounciation is right. I've never heard of this kind of pronounciation.";
+		mes "It's hard to grasp their rule or system, and before everything else, I don't even know if this pronunciation is right. I've never heard of this kind of pronunciation.";
 		next;
 		mes "[Linguist Dictionary]";
 		mes "Ah, right, I heard that a ^0000ffRune-Midgarts Magician^000000 knows a way to conduct research based on a sample of language, would you go and ask him to help me?";
@@ -4187,7 +4187,7 @@ mid_camp,147,256,3	script	Rune-Midgarts Magician#1	735,{
 		mes "To store a tremendous amount of information, well, it's impossible with existing technology.";
 		next;
 		mes "[Magician Whisper]";
-		mes "Ancient Rune-Midgarts Kingdom used a some kind of magic onto a magical gem to store large information...Using a gem as a storage...";
+		mes "Ancient Rune-Midgarts Kingdom used some kind of magic onto a magical gem to store large information...Using a gem as a storage...";
 		next;
 		mes "[Magician Whisper]";
 		mes "Oh, pardon me, you have such a comfortable atmosphere and I involuntarily spoke to you. Who might you be?";
@@ -4235,7 +4235,7 @@ mid_camp,147,256,3	script	Rune-Midgarts Magician#1	735,{
 		mes "If you could do that, it will save us whole lot of time and that'd be good for us! Wouldn't it? Don't you think so?";
 		next;
 		mes "[Magician Whisper]";
-		mes "I belive you've met those two alien races out there?";
+		mes "I believe you've met those two alien races out there?";
 		mes "Assassins buried Magical Gems near their villages without them noticing.";
 		next;
 		mes "[Magician Whisper]";
@@ -4271,7 +4271,7 @@ mid_camp,147,256,3	script	Rune-Midgarts Magician#1	735,{
 				mes "Well then, let me see them!";
 				next;
 				mes "- As you handed over the Gem, -";
-				mes "- he examined it throughly-";
+				mes "- he examined it thoroughly-";
 				next;
 				mes "[Magician Whisper]";
 				mes "Hmm...";
@@ -4342,7 +4342,7 @@ mid_camp,147,256,3	script	Rune-Midgarts Magician#1	735,{
 		mes "Hmm...There's more data than we thought...";
 		next;
 		mes "[Magician Whisper]";
-		mes "Of course it is a piece of cake to turn data into magical power and put'em into a gem...Most important thing is, I don't know if there's a jewl that has enough storage space to store that much of data...";
+		mes "Of course it is a piece of cake to turn data into magical power and put'em into a gem...Most important thing is, I don't know if there's a jewel that has enough storage space to store that much of data...";
 		next;
 		mes "[Magician Whisper]";
 		mes "I heard that cold side of a field outside of the Expedition Camp, ^0000ff Mysterious Ore that can't be found in the Midgard.";
@@ -4369,7 +4369,7 @@ mid_camp,147,256,3	script	Rune-Midgarts Magician#1	735,{
 			mes "It's something like... the special wave with a life force.";
 			next;
 			mes "[Magician Whisper]";
-			mes "Let's test and see see how much magical power it could store.";
+			mes "Let's test and see how much magical power it could store.";
 			next;
 			mes "- He closed his eyes and chanted a spell -";
 			mes "- with the ore on his hand. -";
@@ -4416,7 +4416,7 @@ mid_camp,147,256,3	script	Rune-Midgarts Magician#1	735,{
 			next;
 			mes "[Magician Whisper]";
 			mes "I've just finished infusing the magical power.";
-			mes "From now on, it's up to the Mechanic Engineer from Schwarzwald to combined this gem with a machine to make it work as a real-time translator.";
+			mes "From now on, it's up to the Mechanic Engineer from Schwarzwald to combine this gem with a machine to make it work as a real-time translator.";
 			next;
 			mes "[Magician Whisper]";
 			mes "I will ask you one last favor.";
@@ -4775,7 +4775,7 @@ man_in01,372,221,5	script	Scientist#lifeguard	449,{
 				mes "Things like a detector and a little hammer for mining minerals are included in this toolbox.";
 				next;
 				mes "[Dr. Lifeguard]";
-				mes "Take it, it shold be";
+				mes "Take it, it should be";
 				mes "helpful in collecting";
 				mes "the minerals I need.";
 				set ep13_2_tre,atoi(.@rand_dayq$[2]);
@@ -5557,10 +5557,10 @@ spl_in01,30,324,3	script	High Laphine#grenouille	446,{
 				next;
 				mes "[Grenouille]";
 				mes "The flower of Alfheim is not";
-				mes "strong enough to keep it's life by";
+				mes "strong enough to keep its life by";
 				mes "depending on the Splendide device,";
 				mes "but ^FF0000the way^000000 can fill";
-				mes "Splendide by it's scent like it never falls!";
+				mes "Splendide by its scent like it never falls!";
 				set ep13_2_tre1,1;
 				setquest 2183;
 				close;
@@ -5635,7 +5635,7 @@ spl_in01,30,324,3	script	High Laphine#grenouille	446,{
 					next;
 					mes "[Grenouille]";
 					mes "I think I'll call this perfume";
-					mes "The ^3131FFSoul of Alfheim^000000!";
+					mes "The ^3131FFSpirit Of Alfheim^000000!";
 					next;
 					mes "[Grenouille]";
 					mes "This perfume can relieve their minds by using";
@@ -6447,7 +6447,7 @@ mid_camp,283,198,5	script	Bazett Teablack#ep13bs	883,{
 				mes "I was just infatuated with my research...";
 				next;
 				mes "[Industrious Man]";
-				mes "You should find a way to understand this strange language that I've discovered here in the Ash Vacuum.";
+				mes "You should find a way to understand this strange language that I've discovered here in the Ash-Vacuum.";
 				next;
 				mes "[Industrious Man]";
 				mes "Without the ability to communicate it would be really difficult to get around here, don't you think?";
@@ -6658,7 +6658,7 @@ manuk,193,135,0	script	Worker#ep13bs	454,{
 				mes "[Worker]";
 				mes "You are an outsider.";
 				mes "......";
-				mes "I was suprised by your voice.";
+				mes "I was surprised by your voice.";
 				next;
 				mes "["+strcharinfo(0)+"]";
 				mes "Yes, sorry to startle you.";
@@ -6818,7 +6818,7 @@ manuk,193,135,0	script	Worker#ep13bs	454,{
 				mes "No, it's alright. We just met, so I don't want to trouble you.";
 				next;
 				mes "["+strcharinfo(0)+"]";
-				mes "Don't worry about it! Life is all about helping eachother, don't you think so?";
+				mes "Don't worry about it! Life is all about helping each other, don't you think so?";
 				next;
 				mes " - While the disagreement is taking place, - ";
 				mes " - The screw that has held its ground til now - ";
@@ -6834,7 +6834,7 @@ manuk,193,135,0	script	Worker#ep13bs	454,{
 				mes "Let me introduce myself, I am ^0000FFGill^000000.";
 				next;
 				mes "[Gill]";
-				mes "I need a screw to stablize our tent, and it can be found from the ^0000FFHillslion^000000 monster.";
+				mes "I need a screw to stabilize our tent, and it can be found from the ^0000FFHillslion^000000 monster.";
 				mes "Please help me collect ^0000FF30 Horns of Hillslion^000000, and that should be enough for now.";
 				next;
 				mes "[Gill]";
