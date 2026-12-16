@@ -180,7 +180,7 @@ OnTouch:
     next;
     mes "[" + strcharinfo(0) + "]";
     mes "They look as if they are incarnation of Morocc.";
-    mes "Is the King of Domons after the Orb?";
+    mes "Is the King of Demons after the Orb?";
     mes "Or is it just a coincidence?";
     next;
     mes "[Subordinate of the King of Demons]";
@@ -326,7 +326,7 @@ OnMyMobDead:
 	next;
 	cutin "minuel01",4;
 	mes "[Minuel]";
-	mes "" + strcharinfo(0) + "Sir,";
+	mes "" + strcharinfo(0) + " Sir,";
 	mes "Although you're detained on suspicion of being responsible for the recent incident in the lighting room,";
 	mes "there are some witnesses to prove your innocence.";
 	next;
@@ -388,7 +388,7 @@ OnMyMobDead:
 	cutin "",255;
 	mes "[Loki]";
 	mes "Shenime is one of the subordinates of Morocc.";
-	mes "His power enbales him to control another person directly or mentally influence that person indirectly through a part of his body.";
+	mes "His power enables him to control another person directly or mentally influence that person indirectly through a part of his body.";
 	next;
 	select("Now that I think about it...");
 	mes "[" + strcharinfo(0) + "]";
@@ -414,7 +414,7 @@ OnMyMobDead:
 	next;
 	mes "[Nydhog]";
 	mes "I swear by the name of the guardian of Yggdrasil, too.";
-	mes "" + strcharinfo(0) + "- will by no means do such a thing.";
+	mes "" + strcharinfo(0) + " - will by no means do such a thing.";
 	next;
 	cutin "hisie02",0;
 	mes "[Hisie]";
@@ -437,7 +437,7 @@ OnMyMobDead:
 	cutin "",255;
 	mes "[Loki]";
 	mes "Someone has to take the responsibility here then.";
-	mes "In all probablility," + strcharinfo(0) + "it will be you.";
+	mes "In all probability," + strcharinfo(0) + "it will be you.";
 	next;
 	cutin "hisie02",0;
 	mes "[Hisie]";
