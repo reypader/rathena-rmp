@@ -69,6 +69,19 @@ repo root. Generated files go in `work/` (gitignored).
   15, and every item says Ymir), "Freya" (not Freyja), "Gray Wolf" (not Grey), "Rune-Midgarts"
   (hyphenated), "Sessrumnir", "Est" (not Erst: every header and 99 speaker tags), "Ishira", "Bamdat",
   "Levedeva" (headers win over dialog), mob 1617 "Old Stove" (not Waste Stove), "Mould Powder".
+- **Settled in wave 3 (2026-12-17):**
+  - A **misspelled item DB name** is fixed in place in `db/re/item_db_*.yml` (`# metaling: upstream
+    has "..."`), the dialog keeps the correct spelling, and the client names are regenerated
+    (`gen_rathena_names.py`, `rebuild.sh`, install `itemInfo_true.lub`). First case: 5048 Crescent
+    Hairpin. (User decision.)
+  - **Dungeon Signposts** (`adven_boards.txt`) use the DB monster names for both the search key and
+    the floor lists, so a search for the name shown in game works. (User decision.)
+  - A **menu that offers an item** uses the DB name. If the DB name contains a colon, which would
+    split a `select`, write " -" for it ("Manual - How To Make High Quality Potion").
+  - **Unreachable code** (a block after `close`) and **WoE guardian spawn labels** ("Tower Keeper")
+    are left alone.
+  - "Rekenber" (not Renkenber), "Arunafeltz", "Orleans", "Aragham" (header), "Lime Evenor"
+    (header), "Criatura Academy" for the school but "Cryptura Hair Coupon" for item 6593 (DB wins).
 - **Plural of an "X of Y" item name** pluralizes the head noun: "10 Communication Chips of
   Automatic Doll", "10 Stones That Contained Sea".
 - A **literal " ? "** where a dash was lost in conversion becomes " - ". Mojibake of CP949

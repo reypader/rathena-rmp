@@ -4,7 +4,7 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
 
 # Step 2: proofreading NPC dialog (typos and names)
 
-## State as of 2026-12-16 (after wave 2)
+## State as of 2026-12-17 (after wave 3)
 - **Scope, by the user:** typos and names only (items, monsters, skills, NPCs, places, proper
   nouns). No rewording or style changes in this pass.
 - **Method:** Sonnet agents read the scripts in batches and propose changes as TSV rows; they
@@ -29,11 +29,22 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   out of budget before writing 9 rows (`Did yo get`, `soft cloth` → Soft Silk). Erst → Est was applied
   to 16.2, which no agent had flagged. Commit 903b253 makes `apply.py` keep the raw CP949 bytes that
   three of these files contain; without it the run would have crashed.
-- **Left:** 483 files, about 247k `mes` lines, 108 batches. Rerun `mkref.py` and `plan.py`
-  (batch numbers shift once `done.txt` grows). The next batches are the headgear quests, the academy
-  and then the alphabetical regions. Agents took 1.5–3 min and 120–230k tokens each. Run in waves of
+- **Done: wave 3, headgears to Archer** (commits f8b1c43–62244c7). 12 Sonnet agents covered batches
+  001–012 of that plan: the headgear quests, the Criatura Academy, Eden 26–99, the Dungeon Signposts
+  (`adven_boards.txt`), WoE `agit_main*`, Airship, Alberta, Alchemist, Aldebaran, Amatsu, Archbishop
+  and Archer, 51 files. They proposed 766 rows. After review, 735 were applied plus 7 hand fixes, on
+  720 lines (388 typos, 153 item, 115 monster, 32 NPC, 22 proper-noun, 19 skill and 6 place names).
+  The user decided three questions: the item DB name 5048 "Cresent Hairpin" was fixed in place to
+  "Crescent Hairpin" (`# metaling:` comment); the client name generator and `rebuild.sh` were rerun
+  and `System/itemInfo_true.lub` reinstalled (only that file changed). The signposts' search keys and
+  floor lists now use the DB monster names, since players type what they see over the monster. The
+  Rare Poison Herb Collector (`3rd_trader.txt` 75) now takes Ment (708), as its menu says, instead of
+  Anodyne (605).
+- **Left:** 432 files, about 220k `mes` lines, 96 batches. Rerun `mkref.py` and `plan.py`
+  (batch numbers shift once `done.txt` grows). The next batches start with the arena, Assassin,
+  Ayothaya and Bard. Agents took 1–3 min and 75–245k tokens each. Run in waves of
   8–12 agents, one region per review and commit. Move old proposals to `work/proposals/waveN/`
-  first, since batch numbers restart at 001.
+  first, since batch numbers restart at 001 (wave 3's are still in `work/proposals/`).
 - **Pilot lessons:**
   - Agents must read every line. One pilot agent only spellchecked its range; the full-read rerun
     found 7 more real errors on the same lines.
@@ -62,6 +73,14 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   and 4828; `quests_18.txt` NAVI labels at 4551 and 5054 (5054 is probably "Maze of Oz", as at 5069).
   Symbols such as the Cleaning Robot's `\xa5\xd8` (Ω), the `A1C6` degree signs at `quests_18` 12177
   and 12414, and the `A1E1` marks in `quests_16_1` 2717–2773 are correct CP949 and display fine.
+- **Parked in wave 3:** garbled or unclear text: `alchemist_skills.txt` 1129 "The guy next / time",
+  `academy.txt` 10835 "We I can tell", `2008_headgears.txt` 139 "That Pow is" (the reward is a Catfoot
+  Hairpin), `archbishop.txt` 287 "the Word spring" (Urd's?). Names: `quests_airship.txt` 2693 "Gyver"
+  vs 2698 "Guyver" (no other use); `2012_headgears.txt` 148 "Ground Petite" (DB: Petite); the
+  signposts' tip text still says "Skel Workers", "Gopinch" and "Kiel" (only search keys and lists were
+  changed); mobs 2088/2089 are both "Scaraba Egg" in the DB, so the board keeps "Uni-horn"/"Horn
+  Scaraba Egg" as its keys. WoE spawns of mob 1270 keep the label "Tower Keeper" (deliberate). The
+  `2012_headgears.txt` reward list at 497–525 is unreachable and was not edited.
 - **Names parked in wave 2 (no header to settle them):** `quests_18` priest "Yus" / "Yuseh" / "Yuse"
   (5323–5770; "Youth" at 5414, 5430 and 5794 may be the same person). `quests_16_1` 9179/9221: the
   Bodyguard Jerad and Martin speaker tags look swapped between `Bodyguard#ep16_1_m` and `_g`.
@@ -90,6 +109,15 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   envelopes; by the user's decision it now pays 1:1, like the first exchange. The 5 Doom Prayers spawned
   as mob 3157 are the ones that speak the "Doom Prayers Executive" lines, so the user had them renamed to
   "Doom Prayers Executive" (`quests_15_1` 6623).
+- **Content bugs seen in wave 3, not fixed yet:** `academy.txt` 4520 `.@count[i]` (should be
+  `.@count[.@i]`); 6838, 6985, 6993 read `thief_p`, `ninja_p`, `archer_p` without `.@`, and 7123
+  `.@agician_p`, so those quiz scores never count; 6845/6846 print `.@question_02_01` without `$`
+  (shows 0 instead of he/she). `eden/41-55.txt` 41 offers 12 hunts but the switch has 16 cases, so
+  Phen, Orc Skeleton, Zenorc and Mummy are unreachable. `archbishop.txt` 1218 `delitem 2798,(2798)`
+  should be `countitem(2798)`. `2004_headgears.txt` 883 lacks its `[Hatbyr Mhore]` speaker tag.
+  `archbishop.txt` 602 says Priest Dayan is "from Prontera" (he is in Umbala). `adven_boards.txt` 464
+  lists Anolian without a search key, and 1368 gives Ghostring the Mastering's description.
+  `academy.txt` NPC header "Quite Trainee#ac" (6420) is a typo; its speaker tag says Quiet.
 - **Checked and left as written:** `quests_eclage` 6096 vs 6102 (15 vs 13 bottles) is the story: the
   thief drank two. `quests_13_1` 1812 spawns mob 1851 "Mobster" (an event mob) as "Allied Soldier" on
   purpose; the Head of the Alliance sends his soldiers.
