@@ -49,3 +49,12 @@ npc/jobs/2-2/alchemist.txt              # wave 3
 npc/merchants/alchemist.txt             # wave 3
 npc/re/merchants/alchemist.txt          # wave 3
 npc/quests/skills/alchemist_skills.txt  # wave 3
+npc/cities/aldebaran.txt                # wave 3
+npc/quests/quests_aldebaran.txt         # wave 3
+npc/re/guides/guides_aldebaran.txt      # wave 3
+npc/re/quests/quests_aldebaran.txt      # wave 3
+npc/guild/aldeg_cas01.txt               # wave 3
+npc/guild/aldeg_cas02.txt               # wave 3
+npc/guild/aldeg_cas03.txt               # wave 3
+npc/guild/aldeg_cas04.txt               # wave 3
+npc/guild/aldeg_cas05.txt               # wave 3

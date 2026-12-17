@@ -139,7 +139,7 @@ aldebaran,46,129,4	script	Canal Guy#alde	97,{
 		break;
 	case 2:
 		mes "[Panama]";
-		mes "I have that you will enjoy your stay in Al De Baran.";
+		mes "I hope that you will enjoy your stay in Al De Baran.";
 		close;
 		break;
 	}
@@ -171,7 +171,7 @@ aldebaran,67,154,4	script	Forest Guy#alde	98,{
 		mes "The Payon Forest is a winding, intricate maze where it's easy to get lost. Unless you concentrate and keep track of your path, you might be stuck wandering in that dangerous place.";
 		next;
 		mes "[Isenberg]";
-		mes "Payon, the Archer Village, was built deep inside this steep and rugged forest so that it may be protected from outside invaders. So I guess that a good decision on their part.";
+		mes "Payon, the Archer Village, was built deep inside this steep and rugged forest so that it may be protected from outside invaders. So I guess that was a good decision on their part.";
 		close;
 	case 3:
 		mes "[Isenberg]";
@@ -210,7 +210,7 @@ aldebaran,90,170,4	script	Slot Guy#alde	47,{
 		mes "You may also right-click an item, and check the Card Slot window below the item description window for the number of Slots.";
 		close;
 	case 3:
-		mes "[Epithiel]";
+		mes "[Epthiel]";
 		mes "Have you ever obtained a card from a monster?";
 		close;
 	}
@@ -236,7 +236,7 @@ aldebaran,117,181,4	script	Phracon Guy#alde	48,{
 		mes "Well, I hear lots of monsters carry Phracons and will drop them once killed. Why don't you go hunting for them?";
 		next;
 		mes "[Joy]";
-		mes "It shouldn't be too difficult. Once I found a Phracon that dropped after killing a Bebe Savage! But if you're desperate, you can always buy them at the Forging Shop.";
+		mes "It shouldn't be too difficult. Once I found a Phracon that dropped after killing a Savage Babe! But if you're desperate, you can always buy them at the Forging Shop.";
 		close;
 	case 3:
 		mes "[Joy]";
@@ -309,7 +309,7 @@ aldebaran,121,231,4	script	Alchemy Guy#alde	49,{
 		close;
 	case 4:
 		mes "[Chemirre]";
-		mes "You can talk about Rune-Midgarts' alchemy";
+		mes "You can't talk about Rune-Midgarts' alchemy";
 		mes "without talking about the Al De Baran Alchemist Guild!";
 		mes "Long Live Alchemists!";
 		close;
@@ -318,7 +318,7 @@ aldebaran,121,231,4	script	Alchemy Guy#alde	49,{
 
 aldebaran,86,228,4	script	Little Kid#alde	62,{
 	mes "[Bebe]";
-	mes "A while ago I went out for a walk toward Mt. Mjolnir with my pet Savage Bebe. His name is NukNuk!";
+	mes "A while ago I went out for a walk toward Mt. Mjolnir with my pet Savage Babe. His name is NukNuk!";
 	mes "We got attacked, but luckily we weren't hurt.";
 	next;
 	switch(select("Attacked?:About Mt.Mjolnir:End Conversation")) {
@@ -352,7 +352,7 @@ aldebaran,86,228,4	script	Little Kid#alde	62,{
 
 aldebaran,159,242,4	script	Insect Guy#alde	119,{
 	mes "[Stromme]";
-	mes "Even to a strong Swordman, the Insects or Mt. Mjolnir pose a considerable threat. You've got to know your enemy before engaging it in battle!";
+	mes "Even to a strong Swordman, the Insects of Mt. Mjolnir pose a considerable threat. You've got to know your enemy before engaging it in battle!";
 	next;
 	if (select("About Insects:End Conversation") == 1) {
 		mes "[Stromme]";
@@ -442,7 +442,7 @@ aldebaran,180,46,4	script	Joo Jahk#alde	88,{
 	mes "the City of Forests.";
 	next;
 	mes "[Joo Jahk]";
-	mes "The tempature here in Al De Baran is very cool, probably because of the waterways. Do you think the water in the canals is drinkable?";
+	mes "The temperature here in Al De Baran is very cool, probably because of the waterways. Do you think the water in the canals is drinkable?";
 	next;
 	mes "[Joo Jahk]";
 	mes "Well, it's too late for me, since I already drank some. Still, I'm a little worried...";
@@ -734,7 +734,7 @@ aldeba_in,156,179,4	script	Master#alde	61,{
 		case 3:
 			mes "[Master]";
 			mes "So...";
-			mes "Long, luxurious hair is important to you, hmm? I suppose it such hair makes a woman look quite elegant.";
+			mes "Long, luxurious hair is important to you, hmm? I suppose such hair makes a woman look quite elegant.";
 			close;
 		case 4:
 			mes "[Master]";
@@ -1104,7 +1104,7 @@ aldeba_in,79,161,7	script	Kafra Employee#reserve1	4_F_KAFRA3,{
 	if (.@s == 11) {
 		setarray .@select_price[0], 501, 1100,7, 1300,15, 1500,25, 1700,35, 1900,50, 2100,60, 2300,75, 2500,85, 2800,100, 3000;
 		.@s = select( "1100 = Red Potion 7 ea:1300 = Red Potion 15 ea:1500 = Red Potion 25 ea:1700 = Red Potion 35 ea:1900 = Red Potion 50 ea:2100 = Red Potion 60 ea:" +
-			"2300 = Red Potion 75 ea:2500 = Red Potion 85 ea:2800 = Red Potion 100 ea:3000 = 2nd Lotery Chance!::Cancel" );
+			"2300 = Red Potion 75 ea:2500 = Red Potion 85 ea:2800 = Red Potion 100 ea:3000 = 2nd Lottery Chance!::Cancel" );
 		.@choose_sub_select = 1;
 	}
 	if (.@s != 12) {// cancel
@@ -1113,7 +1113,7 @@ aldeba_in,79,161,7	script	Kafra Employee#reserve1	4_F_KAFRA3,{
 		.@index_quantity = .@s * 2;
 		if (.@total < .@select_price[.@index_points]) {
 			.@points = .@select_price[.@index_points] - .@total;
-			mes "I'm sorry, but you don't";
+			mes "I'm sorry, but you don't have";
 			mes "enough Special Reserve";
 			mes "Points to exchange for this";
 			mes "reward. You need at least";
@@ -1418,7 +1418,7 @@ aldeba_in,88,161,3	script	Kafra Employee#reserve2	4_F_KAFRA3,{
 					getitem 607,1;// Yggdrasilberry
 					mes "Whoa~!! The first... The First!!!";
 					mes "Congratulations~~ You got the 1st prize~";
-					mes "The prize is ^00FF001 Yggdrasilberry~^000000";
+					mes "The prize is ^00FF001 Yggdrasil Berry~^000000";
 					mes "The prize is ^00FF001 Yggdrasil Seed~^000000";
 					next;
 					mes "[Kafra Employee]";
@@ -1461,7 +1461,7 @@ aldeba_in,88,161,3	script	Kafra Employee#reserve2	4_F_KAFRA3,{
 					getitem 608,2;// Seed_Of_Yggdrasil
 					mes "Whoa~!! The first... The First!!!";
 					mes "Congratulations~~ You got the 1st prize~";
-					mes "The prize is ^00FF003 Yggdrasilberries~^000000";
+					mes "The prize is ^00FF003 Yggdrasil Berries~^000000";
 					mes "The prize is ^00FF002 Yggdrasil Seeds~^000000";
 					next;
 					mes "[Kafra Employee]";
