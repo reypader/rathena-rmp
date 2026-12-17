@@ -35,3 +35,7 @@ npc/re/jobs/1-1/acolyte.txt             # wave 3
 npc/quests/skills/acolyte_skills.txt    # wave 3
 npc/merchants/advanced_refiner.txt      # wave 3
 npc/re/merchants/advanced_refiner.txt   # wave 3
+npc/re/other/adven_boards.txt           # wave 3
+npc/guild/agit_main.txt                 # wave 3
+npc/guild2/agit_main_se.txt             # wave 3
+npc/re/guild3/agit_main_te.txt          # wave 3

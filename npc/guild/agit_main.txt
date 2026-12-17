@@ -617,7 +617,7 @@ OnRecvCastle:
 	}
 	mes "["+strnpcinfo(1)+"]";
 	mes "Welcome. My honorable master, ^ff0000"+strcharinfo(0)+"^000000...";
-	mes "Your humble servent, "+strnpcinfo(1)+", is here to serve you.";
+	mes "Your humble servant, "+strnpcinfo(1)+", is here to serve you.";
 	next;
 	switch (select("Castle briefing:Invest in commercial growth:Invest in Castle Defenses:Summon Guardian:Hire / Fire a Kafra Employee:Go into Master's room")) {
 	case 1:
@@ -662,12 +662,12 @@ OnRecvCastle:
 			set .@eco_invest,.@eco_invest*4;
 		}
 		mes "["+strnpcinfo(1)+"]";
-		mes "If you invest in commercial growth, the quantity of goods made by the guild will increase. Therfore, if you consider our future, investments will be a necessity.";
+		mes "If you invest in commercial growth, the quantity of goods made by the guild will increase. Therefore, if you consider our future, investments will be a necessity.";
 		mes " ";
 		mes "Initially, you are able to invest just once but if you pay more money, you will be able to invest twice.";
 		if (.@Economy >= 100) {
 			mes " ";
-			mes "^ff0000The commercial growth level of our Castle is at it's highest, 100%. No more investments are needed. Just as I have expected from a great economist like you, Master.^000000";
+			mes "^ff0000The commercial growth level of our Castle is at its highest, 100%. No more investments are needed. Just as I have expected from a great economist like you, Master.^000000";
 			close;
 		}
 		if (GetCastleData(strnpcinfo(2),CD_INVESTED_ECONOMY) >= 2) {
@@ -733,7 +733,7 @@ OnRecvCastle:
 		mes "Originally you can invest just once but if you pay more money, you can invest twice.";
 		if (.@Defence >= 100) {
 			mes " ";
-			mes "^ff0000But the Castle Defense level of our Castle is at it's highest, 100%. No more investments are needed. Just as I have expected from a great strategist like you, Master.^000000";
+			mes "^ff0000But the Castle Defense level of our Castle is at its highest, 100%. No more investments are needed. Just as I have expected from a great strategist like you, Master.^000000";
 			close;
 		}
 		if (GetCastleData(strnpcinfo(2),CD_INVESTED_DEFENSE) >= 2) {
@@ -817,7 +817,7 @@ OnRecvCastle:
 			close;
 		case 2:
 			mes "["+strnpcinfo(1)+"]";
-			mes "I did as you ordered. But please remember if you the have money to spare, it'll be better to set it up.";
+			mes "I did as you ordered. But please remember if you have the money to spare, it'll be better to set it up.";
 			close;
 		}
 	case 5:
@@ -857,7 +857,7 @@ OnRecvCastle:
 			close;
 		}
 		mes "["+strnpcinfo(1)+"]";
-		mes "Will you contact the kafra Main Office and Hire a Employee for our Castle?";
+		mes "Will you contact the kafra Main Office and Hire an Employee for our Castle?";
 		mes "^ff0000 10,000 zeny is required for their services. ";
 		next;
 		switch (select("Hire.:Cancel")) {

@@ -211,7 +211,7 @@ OnTreasureDied:
 		mes "I await for the master";
 		mes "whom destiny will choose";
 		mes "for me. Do you think you";
-		mes "have to courage and strength";
+		mes "have the courage and strength";
 		mes "to conquer this stronghold?";
 		close;
 	}
@@ -284,7 +284,7 @@ OnTreasureDied:
 		if (.@Economy == 100) {
 			mes "[ Steward ]";
 			mes "However, our stronghold's";
-			mes "commerical growth level is";
+			mes "commercial growth level is";
 			mes "at 100%. It's not possible to";
 			mes "develop commercial growth";
 			mes "any further than that.";
@@ -303,7 +303,7 @@ OnTreasureDied:
 			mes "You must pay ^FF0000"+.@eco_invest+"^000000 Zeny";
 			mes "to make an investment";
 			mes "Will you invest in this";
-			mes "stronghold's commerical";
+			mes "stronghold's commercial";
 			mes "development now?";
 		}
 		else {
@@ -482,7 +482,7 @@ OnTreasureDied:
 			mes "[ Steward ]";
 			mes "That Kafra Employee";
 			mes "has been dismissed.";
-			mes "Were really dissatisfied";
+			mes "Were you really dissatisfied";
 			mes "by the quality of her service?";
 			close;
 		}
@@ -590,7 +590,7 @@ OnTreasureDied:
 			mes "Items in the Treasure Room";
 			mes "are produced once each day.";
 			mes "Therefore, you must obtain";
-			mes "the treasure items everyday.";
+			mes "the treasure items every day.";
 			mes "For the sake of the guild,";
 			mes "prioritize treasure harvesting!";
 			close;
@@ -629,7 +629,7 @@ OnStartArena:
 	sleep 10000;
 	if (agitcheck2()) {
 		donpcevent "Manager#"+strnpcinfo(4)+"::OnChange";
-		mapannounce strnpcinfo(4),"Rebuild this stronghold's Guardian Stones and Fortress Gates to secure your guild's new aquisition!",bc_map,"0x00FF00",FW_NORMAL,20,0,40;
+		mapannounce strnpcinfo(4),"Rebuild this stronghold's Guardian Stones and Fortress Gates to secure your guild's new acquisition!",bc_map,"0x00FF00",FW_NORMAL,20,0,40;
 	}
 	end;
 }
@@ -1220,7 +1220,7 @@ OnEnable:
 								case 2:
 									mes "^3355FFYou used steel to weld";
 									mes "all the cracks: the gate is";
-									mes "is starting to look more solid.^000000";
+									mes "starting to look more solid.^000000";
 									set .@rp_temp,.@rp_temp+1;
 									set .@ro_of02,.@ro_of02+1;
 									specialeffect2 EF_REPAIRWEAPON;

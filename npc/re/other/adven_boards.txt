@@ -90,7 +90,7 @@ cmd_fild08,326,357,0	script	Signpost#Ant Hell 1	2_BULLETIN_BOARD,{
 		mes "-- Adventurer Group --";
 		next;
 		.@mo_board = callfunc( "F_AvenBoard",
-			1005,"Familiar","Familiar is a aggressive bat creature that can cause problems for the unaware adventurer.",
+			1005,"Familiar","Familiar is an aggressive bat creature that can cause problems for the unaware adventurer.",
 			1097,"Ant Egg","Not a threat by itself, but it will hatch a variety of giant ants.",
 			1105,"Deniro","This greedy worker ant will not attack on sight but will eat up items dropped nearby.",
 			1160,"Piere","This greedy worker ant will not attack on sight but will eat up items dropped nearby.",
@@ -151,13 +151,13 @@ gef_tower,55,142,0	script	Signposts#Geffen Dungeon	2_BULLETIN_BOARD,{
 		mes "Recommended for players around level 60~70.";
 		next;
 		.@mo_board = callfunc( "F_AvenBoard",
-			1077,"Poison Spore","An aggressive mushroom creature, it is recommended to carry green herbs to counteract it's toxic special attack.",
-			1031,"PoPoring","Elder sibling of Poring found in swamp areas. Its body is comprised of poisonous substance and it's sturdier than a Poring.",
+			1077,"Poison Spore","An aggressive mushroom creature, it is recommended to carry green herbs to counteract its toxic special attack.",
+			1031,"Poporing","Elder sibling of Poring found in swamp areas. Its body is comprised of poisonous substance and it's sturdier than a Poring.",
 			1035,"Hunter Fly","The bane of early acolytes, this deadly flying insect is found in dark, fetid places...",
 			1015,"Zombie","The ubiquitous Undead creature, the zombie is weak alone but can be a threat in large numbers.",
 			1036,"Ghoul","A more ancient variant of the zombie, hundreds of years of death have made them a tougher enemy.",
 			1130,"Jakk","This terrifying gourd-headed monster can surprise with a fire or curse attack.",
-			1111,"Drainliar","A big, ugly Familiar. This red menace is an unwelcome presence in many dark dungeons .",
+			1111,"Drainliar","A big, ugly Familiar. This red menace is an unwelcome presence in many dark dungeons.",
 			1061,"Nightmare","Do not attempt to ride this ghostly horse.",
 			1204,"Ogretooth","An enchanted sword gone wrong.",
 			1179,"Whisper","Ghost monster that appears to be covered in a bed cover. Normal weapons are ineffective against its spiritual body.",
@@ -175,7 +175,7 @@ gef_tower,55,142,0	script	Signposts#Geffen Dungeon	2_BULLETIN_BOARD,{
 					mes "[Geffen Dungeon B1]";
 					mes "------------ Monster ------------";
 					mes "Poison Spore(26)";
-					mes "PoPoring(30),";
+					mes "Poporing(30),";
 					mes "Hunter Fly(63)";
 					mes "--------------------------------";
 					F_InfoBoard;
@@ -223,7 +223,7 @@ glast_01,372,298,0	script	Signposts#Glastheim	2_BULLETIN_BOARD,{
 		next;
 		.@mo_board = callfunc( "F_AvenBoard",
 			1036,"Ghoul","Corpse that is revived by Unholy Necromancer's curse. It ambushes nearby living creatures and devours their corpses to satiate its hunger, but because it's a reanimated corpse, it is unable to feel satisfied.^000000",
-			1186,"GiantWhisper","Adventurer's tips are needed.",
+			1186,"Giant Whisper","Adventurer's tips are needed.",
 			1111,"Drainliar","Colonial bat that inhabits dark caves. It uses its big, sharp teeth to attack nearby creatures and sucks in blood. It's bigger than a Familiar.^000000",
 			1195,"Rideword","Magic Tome brought to life with demon's powers. It does not possess emotions or a mind of its own, programmed to rely on its instincts to attack living creatures.",
 			1143,"Marionette","Demon with the appearance of a marionette doll used in puppet theatre. Normal weapons are ineffective against its spiritual body.^000000",
@@ -245,11 +245,11 @@ glast_01,372,298,0	script	Signposts#Glastheim	2_BULLETIN_BOARD,{
 			1260,"Dark Frame","Mirror possessed by a demon. It hangs by the walls until someone walks nearby to look into the mirror, or it will wander around looking for its prey.",
 			1163,"Raydric","An infantry soul cursed to be trapped within the armor as a monster. Its sole purpose is to drive away intruders in the castle.",
 			1276,"Raydric Archer","An archer soul cursed to be trapped within the armor as a monster. Unlike Raydric, Raydric Archer uses bows to attack from afar.",
-			1192,"Wraith","Malevolent person cursed to become an Undead monster after death. It believes that sacrificing living creatures will revive it, and quietly as for unfortunate sacrifice in a dark corner.",
+			1192,"Wraith","Malevolent person cursed to become an Undead monster after death. It believes that sacrificing living creatures will revive it, and quietly asks for unfortunate sacrifice in a dark corner.",
 			1201,"Rybio","Monster that was in charge of torturing inmates in an old prison. It always used mask to conceal its face in fear of reprisal.",
 			1310,"Majoruros","Monster with an appearance of a cow. It swings its hammer much more fiercely than a Minorous.",
-			1281,"Sageworm","These worms possess much more intellect, being worshipped as a god by other worms. It's a passive monster that will only attack with its encyclopedia when it senses danger.",
-			1196,"Skel Prisoner","Once an unjustly incarcerated prisoner, only its regret remained after its death as a monster.",
+			1281,"Sage Worm","These worms possess much more intellect, being worshipped as a god by other worms. It's a passive monster that will only attack with its encyclopedia when it senses danger.",
+			1196,"Skeleton Prisoner","Once an unjustly incarcerated prisoner, only its regret remained after its death as a monster.",
 			1207,"Sting","Monster covered in mud; its attacks are long and hard to dodge. Be cautious around this monster.",
 			1117,"Evil Druid","Once a proud high priest corrupted and turned into a monster by Demon's schemes. It maintains its strength as a former high priest.",
 			1257,"Injustice","Adventurer's tips are needed.",
@@ -272,7 +272,7 @@ glast_01,372,298,0	script	Signposts#Glastheim	2_BULLETIN_BOARD,{
 				case 2:
 					mes "[Glastheim Indoor]";
 					mes "------------ Monster ------------";
-					mes "Sageworm(70)";
+					mes "Sage Worm(70)";
 					mes "Rideword(74)";
 					mes "Dark Frame(76)";
 					mes "Marionette(90)";
@@ -285,7 +285,7 @@ glast_01,372,298,0	script	Signposts#Glastheim	2_BULLETIN_BOARD,{
 					mes "[Glastheim Level B1]";
 					mes "------------ Monster ------------";
 					mes "Whisper(34)";
-					mes "Sageworm(70)";
+					mes "Sage Worm(70)";
 					mes "Rideword(74)";
 					mes "Dark Frame(76)";
 					mes "Owl Duke(92)";
@@ -319,7 +319,7 @@ glast_01,372,298,0	script	Signposts#Glastheim	2_BULLETIN_BOARD,{
 				case 5:
 					mes "[Glastheim Chivalry B1]";
 					mes "------------ Monster ------------";
-					mes "GiantWhisper(66)";
+					mes "Giant Whisper(66)";
 					mes "Rideword(74)";
 					mes "Raydric Archer(82)";
 					mes "Alice(100)";
@@ -411,7 +411,7 @@ glast_01,372,298,0	script	Signposts#Glastheim	2_BULLETIN_BOARD,{
 					mes "------------ Monster ------------";
 					mes "Hunter Fly(63)";
 					mes "Cramp(82)";
-					mes "Skel Prisoner(91)";
+					mes "Skeleton Prisoner(91)";
 					mes "Injustice(95)";
 					mes "Rybio(98)";
 					mes "Phendark(102)";
@@ -527,7 +527,7 @@ yuno_fild03,37,143,0	script	Signposts#Nogg Road	2_BULLETIN_BOARD,{
 					mes "Diabolic(104)";
 					mes "Deleter (Sky)(105)";
 					mes "Deleter (Ground)(105)";
-					mes "Nightmare terror(107)";
+					mes "Nightmare Terror(107)";
 					mes "--------------------------------";
 					next;
 					mes "<B1 is too hot.. B2 is also hot, but not hot as B1~ - Melted Explorer Grape>";
@@ -550,10 +550,10 @@ mjolnir_02,76,362,0	script	Signposts#Mjolnir Dead	2_BULLETIN_BOARD,{
 			1175,"Tarou","Rodent that inhabits dark places. It possesses white and plushy furs.",
 			1005,"Familiar","Colonial bat that inhabits dark caves. Its small fangs are sharp enough to suck blood from nearby creatures.",
 			1145,"Martin","Underground inhabitant, mole. It usually lives in a small tunnel, sometimes coming out of the tunnel to look for food.",
-			1169,"Skel Worker","Miner that died in an unfortunate accident in a mine. Their unyielding will to dig the mines have been embedded into their skeletal bodies, turning them into monsters.",
+			1169,"Skeleton Worker","Miner that died in an unfortunate accident in a mine. Their unyielding will to dig the mines have been embedded into their skeletal bodies, turning them into monsters.",
 			1121,"Giearth","Underground Pixie inhabitant. It collects minerals and processes them for a living. It will remain passive as long as adventurers don't touch them. This monster appears in several dungeons such as Mjolnir Dead Pit and Ant Hell.",
 			1111,"Drainliar","Colonial bat that inhabits dark caves. It uses its big, sharp teeth to attack nearby creatures and sucks in blood. It's bigger than a Familiar.^000000",
-			1151,"Myst","Monster with an appearance of Poisonous Gas. It's actual identity is unknown, however it is speculated to be a mass of microorganisms.",
+			1151,"Myst","Monster with an appearance of Poisonous Gas. Its actual identity is unknown, however it is speculated to be a mass of microorganisms.",
 			1209,"Cramp","Rodent found living deep within the dungeon. Its appearance is similar to Tarou, however it is much more vicious and its teeth poisonous." );
 		if (.@mo_board == 1) {
 			mes "[Mjolnir Dead Pit]";
@@ -575,11 +575,11 @@ mjolnir_02,76,362,0	script	Signposts#Mjolnir Dead	2_BULLETIN_BOARD,{
 					mes "------------ Monster ------------";
 					mes "Martin(39)";
 					mes "Giearth(42)";
-					mes "Skel Worker(44)";
+					mes "Skeleton Worker(44)";
 					mes "Drainliar(47)";
 					mes "--------------------------------";
 					next;
-					mes "<B2 of the dungeon is practically a labyrinth of tunnels created by Skel Workers. Be careful to not to get lost in the labyrinth. I didn't have any problem, but you might have some. - Expert Navigator Explorer Grape>";
+					mes "<B2 of the dungeon is practically a labyrinth of tunnels created by Skel Workers. Be careful not to get lost in the labyrinth. I didn't have any problem, but you might have some. - Expert Navigator Explorer Grape>";
 					F_InfoBoard;
 					continue;
 				case 3:
@@ -587,7 +587,7 @@ mjolnir_02,76,362,0	script	Signposts#Mjolnir Dead	2_BULLETIN_BOARD,{
 					mes "------------ Monster ------------";
 					mes "Martin(39)";
 					mes "Giearth(42)";
-					mes "Skel Worker(44)";
+					mes "Skeleton Worker(44)";
 					mes "Myst(49)";
 					mes "Cramp(82)";
 					mes "--------------------------------";
@@ -616,7 +616,7 @@ prt_fild01,139,369,0	script	Signposts#Prontera_Laby	2_BULLETIN_BOARD,{
 			1037,"Side Winder","One headed snake. It uses its tail like its head to confuse the enemies.",
 			1090,"Mastering","A mutated giant poring. It wanders around with other Porings.",
 			1120,"Ghostring","A dead poring that turned into a Ghost monster due to powerful ghost's influence. Normal weapons are ineffective against this monster.",
-			1031,"PoPoring","Elder sibling of Poring found in swamp areas. Its body is comprised of poisonous substance and it's sturdier than a Poring.",
+			1031,"Poporing","Elder sibling of Poring found in swamp areas. Its body is comprised of poisonous substance and it's sturdier than a Poring.",
 			1063,"Lunatic","A rodent with soft furs commonly seen around the world. Its favorite food is a carrot.",
 			1008,"Pupa","Chrysalis of a soon to be Creamy. Its skin is elastic and sturdy, but it's unable to move.",
 			1011,"Chonchon","Common insect type monster that can be seen in many places. Fly Wings dropped by this monster have the same effect as Acolyte skill: Teleport.",
@@ -628,10 +628,10 @@ prt_fild01,139,369,0	script	Signposts#Prontera_Laby	2_BULLETIN_BOARD,{
 			1103,"Caramel","Hedgehog monster. It has docile personality, but it hates being touched. It uses sharp needles on its back to attack.",
 			1060,"Bigfoot","Bear monster living deep within the cave. Due to its gluttonous trait, it's fat. It is very lazy in nature, spending most of its time sleeping, however it becomes ferocious when provoked. Adventurers will not find this monster a threat as long as they avoid provoking it.",
 			1056,"Smokie","Raccoon monster living deep within the forest, unaware of the outside world. It occasionally transforms into a human being by using the leaf on its head.",
-			1128,"Horn","Giant Beetle monster. It concentrates solely on its business, disregarding what other creatures' are up to. When it feels danger, it uses scissor shaped horn on its head to repel the enemy.",
+			1128,"Horn","Giant Beetle monster. It concentrates solely on its business, disregarding what other creatures are up to. When it feels danger, it uses scissor shaped horn on its head to repel the enemy.",
 			1104,"Coco","Mischievous animal that's regularly seen deep within the forest. This monster is known to have similar intelligence as a human, and at times it even pranks on them. Its favorite food is a Banana.",
 			1057,"Yoyo","Tiny squirrel monster. It's not strong, but its agility may prove to be too difficult for beginners.",
-			1013,"Wolf","Wolf monster commonly seen in most Midgard areas. It preys on small animals. It's fear for humans makes it passive around humans.",
+			1013,"Wolf","Wolf monster commonly seen in most Midgard areas. It preys on small animals. Its fear for humans makes it passive around humans.",
 			1100,"Argos","This giant spider is able to prey on other creatures by using its webs to trap them, or by simply walking on the ground to chase them.",
 			1166,"Savage","Boar, an inhabitant of the forest. It's simple minded, however when it's unstoppable when it's attacking. It is generally docile.",
 			1114,"Dustiness","Moth type monster with fairly hard body. It's usually found within dark reaches of the cave, however it can also sometimes be found in Mt. Mjolnir.",
@@ -668,7 +668,7 @@ prt_fild01,139,369,0	script	Signposts#Prontera_Laby	2_BULLETIN_BOARD,{
 					mes "Caramel(25)";
 					mes "Bigfoot(29)";
 					mes "Smokie(29)";
-					mes "PoPoring(30)";
+					mes "Poporing(30)";
 					mes "Horn(32)";
 					mes "Coco(38)";
 					mes "Yoyo(38)";
@@ -691,7 +691,7 @@ prt_fild01,139,369,0	script	Signposts#Prontera_Laby	2_BULLETIN_BOARD,{
 					mes "[Forest of Labyrinth B2]";
 					mes "------------ Monster ------------";
 					mes "Bigfoot(29)";
-					mes "PoPoring(30)";
+					mes "Poporing(30)";
 					mes "Sasquatch(72)";
 					mes "Leib Olmai(87)";
 					mes "--------------------------------";
@@ -701,7 +701,7 @@ prt_fild01,139,369,0	script	Signposts#Prontera_Laby	2_BULLETIN_BOARD,{
 					mes "[Forest of Labyrinth B3]";
 					mes "------------ Monster ------------";
 					mes "Vocal(18)";
-					mes "PoPoring(30)";
+					mes "Poporing(30)";
 					mes "Eclipse(31)";
 					mes "Mastering(42)";
 					mes "Baphomet Jr.(57)";
@@ -738,9 +738,9 @@ mjolnir_12,40,18,0	script	Signposts#Alde_Laby	2_BULLETIN_BOARD,{
 			1037,"Side Winder","One headed snake. It uses its tail like its head to confuse the enemies.",
 			1090,"Mastering","A mutated giant poring. It wanders around with other Porings.",
 			1120,"Ghostring","A dead poring that turned into a Ghost monster due to powerful ghost's influence. Normal weapons are ineffective against this monster.",
-			1031,"PoPoring","Elder sibling of Poring found in swamp areas. Its body is comprised of poisonous substance and it's sturdier than a Poring.",
+			1031,"Poporing","Elder sibling of Poring found in swamp areas. Its body is comprised of poisonous substance and it's sturdier than a Poring.",
 			1063,"Lunatic","A rodent with soft furs commonly seen around the world. Its favorite food is a carrot.",
-			1008,"Pupa","Chrysalis of a soon to be Creamy. Its skin is elastic and sturdy, but its unable to move.",
+			1008,"Pupa","Chrysalis of a soon to be Creamy. Its skin is elastic and sturdy, but it's unable to move.",
 			1011,"Chonchon","Common insect type monster that can be seen in many places. Fly Wings dropped by this monster have the same effect as Acolyte skill: Teleport.",
 			1007,"Fabre","Creamy in Larvae stage. This monster is perfect for new adventurers to fight. It sometimes turns into a chrysalis.",
 			1052,"Rocker","This monster enjoys playing violin peacefully. It loves music just as much as humans.",
@@ -750,10 +750,10 @@ mjolnir_12,40,18,0	script	Signposts#Alde_Laby	2_BULLETIN_BOARD,{
 			1103,"Caramel","Hedgehog monster. It has docile personality, but it hates being touched. It uses sharp needles on its back to attack.",
 			1060,"Bigfoot","Bear monster living deep within the cave. Due to its gluttonous trait, it's fat. It is very lazy in nature, spending most of its time sleeping, however it becomes ferocious when provoked. Adventurers will not find this monster a threat as long as they avoid provoking it.",
 			1056,"Smokie","Raccoon monster living deep within the forest, unaware of the outside world. It occasionally transforms into a human being by using the leaf on its head.",
-			1128,"Horn","Giant Beetle monster. It concentrates solely on its business, disregarding what other creatures' are up to. When it feels danger, it uses scissor shaped horn on its head to repel the enemy.",
+			1128,"Horn","Giant Beetle monster. It concentrates solely on its business, disregarding what other creatures are up to. When it feels danger, it uses scissor shaped horn on its head to repel the enemy.",
 			1104,"Coco","Mischievous animal that's regularly seen deep within the forest. This monster is known to have similar intelligence as a human, and at times it even pranks on them. Its favorite food is a Banana.",
 			1057,"Yoyo","Tiny squirrel monster. It's not strong, but its agility may prove to be too difficult for beginners.",
-			1013,"Wolf","Wolf monster commonly seen in most Midgard areas. It preys on small animals. It's fear for humans makes it passive around humans.",
+			1013,"Wolf","Wolf monster commonly seen in most Midgard areas. It preys on small animals. Its fear for humans makes it passive around humans.",
 			1100,"Argos","This giant spider is able to prey on other creatures by using its webs to trap them, or by simply walking on the ground to chase them.",
 			1166,"Savage","Boar, an inhabitant of the forest. It's simple minded, however when it's unstoppable when it's attacking. It is generally docile.",
 			1114,"Dustiness","Moth type monster with fairly hard body. It's usually found within dark reaches of the cave, however it can also sometimes be found in Mt. Mjolnir.",
@@ -790,7 +790,7 @@ mjolnir_12,40,18,0	script	Signposts#Alde_Laby	2_BULLETIN_BOARD,{
 					mes "Caramel(25)";
 					mes "Bigfoot(29)";
 					mes "Smokie(29)";
-					mes "PoPoring(30)";
+					mes "Poporing(30)";
 					mes "Horn(32)";
 					mes "Coco(38)";
 					mes "Yoyo(38)";
@@ -813,7 +813,7 @@ mjolnir_12,40,18,0	script	Signposts#Alde_Laby	2_BULLETIN_BOARD,{
 					mes "[Forest of Labyrinth B2]";
 					mes "------------ Monster ------------";
 					mes "Smokie(29)";
-					mes "PoPoring(30)";
+					mes "Poporing(30)";
 					mes "Sasquatch(72)";
 					mes "Leib Olmai(87)";
 					mes "--------------------------------";
@@ -823,7 +823,7 @@ mjolnir_12,40,18,0	script	Signposts#Alde_Laby	2_BULLETIN_BOARD,{
 					mes "[Forest of Labyrinth B3]";
 					mes "------------ Monster ------------";
 					mes "Vocal(18)";
-					mes "PoPoring(30)";
+					mes "Poporing(30)";
 					mes "Eclipse(31)";
 					mes "Mastering(42)";
 					mes "Baphomet Jr.(57)";
@@ -941,7 +941,7 @@ aldebaran,136,133,0	script	Signposts#Clock Tower	2_BULLETIN_BOARD,{
 			1195,"Rideword","Magic Tome brought to life with demon's powers. It does not possess emotions or a mind of its own, programmed to rely on its instincts to attack living creatures.",
 			1199,"Punk","Giant mold monster. It usually floats around and attacks any nearby creatures in hopes of multiplying itself.",
 			1102,"Bathory","Demon worshipping witch. It flies around in the air and attacks with a crystal ball. Surprisingly, it loves cute things.",
-			1270,"Tower Keeper","Magical creature created to maintain Clock Tower. It is passive, however it will retaliate against any hostile actions against Clock Tower inhabitants.",
+			1270,"Clock Tower Manager","Magical creature created to maintain Clock Tower. It is passive, however it will retaliate against any hostile actions against Clock Tower inhabitants.",
 			1191,"Mimic","Adventurer's tips are needed.",
 			1269,"Clock","Old Grandfather clock that turned into a monster. It is passive against humans since it spent countless years with them.",
 			1377,"Elder","Once an elder of magic association. It delved too deep into magic, turning into a magical monster that attack adventurers on sight.",
@@ -955,7 +955,7 @@ aldebaran,136,133,0	script	Signposts#Clock Tower	2_BULLETIN_BOARD,{
 			1213,"High Orc","Elite orc warrior that possess enhanced physical and mental qualities compared to a normal orc. It periodically attacks nearby village due to its brutal nature.",
 			1209,"Cramp","Rodent found living deep within the dungeon. Its appearance is similar to Tarou, however it is much more vicious and its teeth poisonous.",
 			1216,"Penomena","It looks similar to a hydra, but it is capable of moving and its attacks are much stronger. Underestimating it will result in quick death. Be cautious around this monster.",
-			1131,"Joker","Creature created from countless experiments by demons. It's main priority is to repel invaders." );
+			1131,"Joker","Creature created from countless experiments by demons. Its main priority is to repel invaders." );
 		if (.@mo_board == 1) {
 			mes "[Clock Tower Dungeon]";
 			mes "Clock Tower Dungeon is comprised of B4 ground floors and B4 underground floors. Warp points inside the dungeon are complex, sending adventurers to random locations. Exercise caution to not get lost inside the dungeon.";
@@ -968,7 +968,7 @@ aldebaran,136,133,0	script	Signposts#Clock Tower	2_BULLETIN_BOARD,{
 					mes "Rideword(74)";
 					mes "Punk(82)";
 					mes "Bathory(86)";
-					mes "Tower Keeper(90)";
+					mes "Clock Tower Manager(90)";
 					mes "--------------------------------";
 					F_InfoBoard;
 					continue;
@@ -979,7 +979,7 @@ aldebaran,136,133,0	script	Signposts#Clock Tower	2_BULLETIN_BOARD,{
 					mes "Rideword(74)";
 					mes "Clock(81)";
 					mes "Punk(82)";
-					mes "Tower Keeper(90)";
+					mes "Clock Tower Manager(90)";
 					mes "Elder(92)";
 					mes "--------------------------------";
 					F_InfoBoard;
@@ -990,7 +990,7 @@ aldebaran,136,133,0	script	Signposts#Clock Tower	2_BULLETIN_BOARD,{
 					mes "Mimic(56)";
 					mes "Rideword(74)";
 					mes "Alarm(88)";
-					mes "Tower Keeper(90)";
+					mes "Clock Tower Manager(90)";
 					mes "--------------------------------";
 					F_InfoBoard;
 					continue;
@@ -1002,7 +1002,7 @@ aldebaran,136,133,0	script	Signposts#Clock Tower	2_BULLETIN_BOARD,{
 					mes "Rideword(74)";
 					mes "Clock(81)";
 					mes "Alarm(88)";
-					mes "Tower Keeper(90)";
+					mes "Clock Tower Manager(90)";
 					mes "Owl Duke(92)";
 					mes "Elder(92)";
 					mes "--------------------------------";
@@ -1121,7 +1121,7 @@ jupe_cave,35,57,0	script	Signposts#Juperos Ruins	2_BULLETIN_BOARD,{
 			1671,"Dimik (Blue)","Automatic walking machine guards created by ancient machinery civilization. It fires 2 vulcan cannons to attack.",
 			1672,"Dimik (Orange)","Automatic walking machine guards created by ancient machinery civilization. It fires 2 vulcan cannons to attack.",
 			1673,"Dimik (Red)","Automatic walking machine guards created by ancient machinery civilization. It fires 2 vulcan cannons to attack.",
-			1365,"Apocalipse","Ancient weapon. It was created as a guard and it will remain passive until threatened. It regularly scans the area with its various faces.",
+			1365,"Apocalypse","Ancient weapon. It was created as a guard and it will remain passive until threatened. It regularly scans the area with its various faces.",
 			1668,"Archdam","Ancient Machine suit. It appears to be piloted automatically by a software, rather than manually.",
 			1685,"Vesper","Adventurer's tips are needed." );
 		if (.@mo_board == 1) {
@@ -1151,7 +1151,7 @@ jupe_cave,35,57,0	script	Signposts#Juperos Ruins	2_BULLETIN_BOARD,{
 					mes "Venatu (Purple)(113)";
 					mes "Venatu (Orange)(113)";
 					mes "Venatu (Blue)(113)";
-					mes "Apocalipse(121)";
+					mes "Apocalypse(121)";
 					mes "--------------------------------";
 					F_InfoBoard;
 					continue;
@@ -1200,10 +1200,10 @@ izlu2dun,111,87,0	script	Signposts#Izlude	2_BULLETIN_BOARD,{
 			1069,"Swordfish","Swordfish monster. It uses supersonic waves to attack.",
 			1108,"Deviace","Devilfish monster. It will remain passive as long as adventurers don't provoke it.",
 			1065,"Strouf","King of the Merman monsters. Although it is able to order Mermen around, it is not much stronger than a Merman.",
-			2201,"Lamp Ray","Adventurer's tips are needed.",
-			2204,"Squidgitte","Adventurer's tips are needed.",
-			2203,"Octo Pot","Adventurer's tips are needed.",
-			2198,"King Kray","Adventurer's tips are needed.",
+			2201,"Sropho","Adventurer's tips are needed.",
+			2204,"Sedora","Adventurer's tips are needed.",
+			2203,"Pot Dofle","Adventurer's tips are needed.",
+			2198,"King Dramoh","Adventurer's tips are needed.",
 			2202,"Kraken","Adventurer's tips are needed." );
 		if (.@mo_board == 1) {
 			mes "[Izlude Undersea Tunnel]";
@@ -1274,10 +1274,10 @@ izlu2dun,111,87,0	script	Signposts#Izlude	2_BULLETIN_BOARD,{
 				case 6:
 					mes "[Izlude Undersea Tunnel B6]";
 					mes "------------ Monster ------------";
-					mes "Lamp Rey(110)";
-					mes "Squidgitte(113)";
-					mes "Octo Pot(115)";
-					mes "King Kray(117)";
+					mes "Sropho(110)";
+					mes "Sedora(113)";
+					mes "Pot Dofle(115)";
+					mes "King Dramoh(117)";
 					mes "--------------------------------";
 					next;
 					mes "<Kraken is a squid? But why does it have octopus legs?! A.. Amazing..? - Visiting Explorer Grape>";
@@ -1299,7 +1299,7 @@ xmas,147,311,0	script	Signposts#Toy Factory	2_BULLETIN_BOARD,{
 		.@mo_board = callfunc( "F_AvenBoard",
 			1002,"Poring","Jelly creature that can be found just about anywhere. This monster is very passive and weak, perfect for beginners. It has a tendency to eat any items that come across.",
 			1113,"Drops","Poring monster that's adapted to the desert environment. As usual, it will devour any items on sight.",
-			1031,"PoPoring","Elder sibling of Poring found in swamp areas. Its body is comprised of poisonous substance and it's sturdier than a Poring.",
+			1031,"Poporing","Elder sibling of Poring found in swamp areas. Its body is comprised of poisonous substance and it's sturdier than a Poring.",
 			1265,"Cookie (Green)","Pixie monster that works at the toy factory in Lutie. It loves pranks. It will assist other cookie monsters in the vicinity.",
 			1242,"Marin","Poring monster that's adapted to frigid environment in Lutie. Unlike other Poring monsters, it will not devour items on sight.",
 			1246,"Cookie (Red)","Pixie monster that works at the toy factory in Lutie. It loves pranks.",
@@ -1320,7 +1320,7 @@ xmas,147,311,0	script	Signposts#Toy Factory	2_BULLETIN_BOARD,{
 					mes "------------ Monster ------------";
 					mes "Poring(1)";
 					mes "Drops(2)";
-					mes "PoPoring(30)";
+					mes "Poporing(30)";
 					mes "Cookie (Green)(35)";
 					mes "Marin(37)";
 					mes "Cookie (Red)(37)";
@@ -1510,7 +1510,7 @@ pay_arche,39,134,0	script	Signposts#Payon Cave	2_BULLETIN_BOARD,{
 			1015,"Zombie","Dead soul trapped by unholy necromancer in a rotting corpse, cursed to live without being able to feel pain. Its impurity is capable of inflicting poison.",
 			1005,"Familiar","Colonial bat that inhabits dark caves. Its small fangs are sharp enough to suck blood from nearby creatures.",
 			1076,"Skeleton","Skeleton filled with regret. This Undead monster is aggressive.",
-			1031,"PoPoring","Elder sibling of Poring found in swamp areas. Its body is comprised of poisonous substance and it's sturdier than a Poring.",
+			1031,"Poporing","Elder sibling of Poring found in swamp areas. Its body is comprised of poisonous substance and it's sturdier than a Poring.",
 			1028,"Soldier Skeleton","Skeleton soldier can only be seen deep inside the dungeon, where sunlight would never reach. Unlike Skeleton Archers, it attacks with dual swords.",
 			1111,"Drainliar","Colonial bat that inhabits dark caves. It uses its big, sharp teeth to attack nearby creatures and sucks in blood. It's bigger than a Familiar.",
 			1016,"Archer Skeleton","Skeleton Archer can only be seen deep inside the dungeon, where sunlight would never reach. This monster's quivers does not run out of arrows.",
@@ -1523,11 +1523,11 @@ pay_arche,39,134,0	script	Signposts#Payon Cave	2_BULLETIN_BOARD,{
 			1180,"Nine Tail","Nine tailed fox. It's much smarter than a normal fox, and it's unknown whether it is able to transform into a human or not.",
 			1129,"Horong","Fire monster with an appearance of Dokebi light. Origin of this monster is unknown.",
 			1110,"Dokebi","Demon monster that can only be seen near Payon areas. It sometimes riddles passing by adventurers.",
-			1301,"Am Mut","Monster from Payon Legend. It looks like a small kid, however it is known to harrass passing by adventurers.",
+			1301,"Am Mut","Monster from Payon Legend. It looks like a small kid, however it is known to harass passing by adventurers.",
 			1290,"Skeleton General","Once a general that protected Payon Castle. After its death, it's become a monster who wander around the Payon Cave.",
-			1186,"GiantWhisper","Adventurer's tips are needed.",
+			1186,"Giant Whisper","Adventurer's tips are needed.",
 			1170,"Sohee","Virgin woman who've died a sad death. It can only be found near Payon area and it's passive.",
-			1307,"Cat O'Nine Tails","9 tailed Demon. It uses the bell to lure and attack humans.",
+			1307,"Cat o' Nine Tails","9 tailed Demon. It uses the bell to lure and attack humans.",
 			1150,"Moonlight Flower","Medium rank Demon, queen of foxes. Underestimating its cute appearance will result in death." );		
 		if (.@mo_board == 1) {
 			mes "[Payon Cave]";
@@ -1541,7 +1541,7 @@ pay_arche,39,134,0	script	Signposts#Payon Cave	2_BULLETIN_BOARD,{
 					mes "Zombie(17)";
 					mes "Familiar(24)";
 					mes "Skeleton(27)";
-					mes "PoPoring(30)";
+					mes "Poporing(30)";
 					mes "--------------------------------";
 					F_InfoBoard;
 					continue;
@@ -1559,7 +1559,7 @@ pay_arche,39,134,0	script	Signposts#Payon Cave	2_BULLETIN_BOARD,{
 					mes "[Payon Cave B3]";
 					mes "------------ Monster ------------";
 					mes "Mandragora(13)";
-					mes "PoPoring(30)";
+					mes "Poporing(30)";
 					mes "Soldier Skeleton(34)";
 					mes "Hydra(34)";
 					mes "Archer Skeleton(50)";
@@ -1578,7 +1578,7 @@ pay_arche,39,134,0	script	Signposts#Payon Cave	2_BULLETIN_BOARD,{
 					mes "Munak(58)";
 					mes "Bongun(59)";
 					mes "Sohee(64)";
-					mes "GiantWhisper(66)";
+					mes "Giant Whisper(66)";
 					mes "Nine Tail(72)";
 					mes "--------------------------------";
 					F_InfoBoard;
@@ -1613,7 +1613,7 @@ moc_ruins,61,164,0	script	Signposts#Pyramid	2_BULLETIN_BOARD,{
 		next;
 		.@mo_board = callfunc( "F_AvenBoard",
 			1005,"Familiar","Colonial bat that inhabits dark caves. Its small fangs are sharp enough to suck blood from nearby creatures.",
-			1031,"PoPoring","Elder sibling of Poring found in swamp areas. Its body is comprised of poisonous substance and it's sturdier than a Poring.",
+			1031,"Poporing","Elder sibling of Poring found in swamp areas. Its body is comprised of poisonous substance and it's sturdier than a Poring.",
 			1028,"Soldier Skeleton","Skeleton soldier can only be seen deep inside the dungeon, where sunlight would never reach. Unlike Skeleton Archers, it attacks with dual swords.",
 			1111,"Drainliar","Colonial bat that inhabits dark caves. It uses its big, sharp teeth to attack nearby creatures and sucks in blood. It's bigger than a Familiar.^000000",
 			1016,"Archer Skeleton","Skeleton Archer can only be seen deep inside the dungeon, where sunlight would never reach. This monster's quivers does not run out of arrows.",
@@ -1637,14 +1637,14 @@ moc_ruins,61,164,0	script	Signposts#Pyramid	2_BULLETIN_BOARD,{
 					mes "[Pyramid Ground Floor B1]";
 					mes "------------ Monster ------------";
 					mes "Familiar(24)";
-					mes "PoPoring(30)";
+					mes "Poporing(30)";
 					mes "--------------------------------";
 					F_InfoBoard;
 					continue;
 				case 2:
 					mes "[Pyramid Ground Floor B2]";
 					mes "------------ Monster ------------";
-					mes "PoPoring(30)";
+					mes "Poporing(30)";
 					mes "Soldier Skeleton(34)";
 					mes "Drainliar(47)";
 					mes "Archer Skeleton(50)";
@@ -1795,9 +1795,9 @@ einbech,142,250,0	script	Signpost#Einbech Dungeon	2_BULLETIN_BOARD,{
 			1621,"Venomous","Green Dust monster. This monster cannot be truly defeated.",
 			1616,"Pitman","Hard working tiny pixie miners. It uses a pickaxe to attack.",
 			1622,"Teddy Bear","Cute stuffed teddy bear monster. It lures unsuspecting creatures with charm and attacks them with a walking stick.",
-			1617,"Waste Stove","It looks like an extremely old stove at first glance. When adventurers approach it carelessly, it will attack.",
+			1617,"Old Stove","It looks like an extremely old stove at first glance. When adventurers approach it carelessly, it will attack.",
 			1614,"Mineral","Mineral monster. It sometimes hides in the ground and ambushes passing by adventurer.",
-			1615,"Obsidian","Small black crystal monster that excel in close; combat. It sometimes hides in the ground and ambushes passing by adventurer.",
+			1615,"Obsidian","Small black crystal monster that excel in close combat. It sometimes hides in the ground and ambushes passing by adventurer.",
 			1618,"Ungoliant","Giant earwig monster. It uses pincers to attack.",
 			1623,"RSX-0806","Adventurer's tips are needed." );
 		if (.@mo_board == 1) {
@@ -1813,7 +1813,7 @@ einbech,142,250,0	script	Signpost#Einbech Dungeon	2_BULLETIN_BOARD,{
 					mes "Noxious(87)";
 					mes "Venomous(87)";
 					mes "Pitman(90)";
-					mes "Waste Stove(92)";
+					mes "Old Stove(92)";
 					mes "Ungoliant(94)";
 					mes "--------------------------------";
 					F_InfoBoard;
@@ -1822,7 +1822,7 @@ einbech,142,250,0	script	Signpost#Einbech Dungeon	2_BULLETIN_BOARD,{
 					mes "[Einbech Dungeon 2f]";
 					mes "------------ Monster ------------";
 					mes "Teddy Bear(91)";
-					mes "Waste Stove(92)";
+					mes "Old Stove(92)";
 					mes "Mineral(96)";
 					mes "Obsidian(97)";
 					mes "--------------------------------";
@@ -1888,7 +1888,7 @@ ra_fild01,228,330,0	script	Signpost#Ice Cave	2_BULLETIN_BOARD,{
 					mes "Ice Titan(110)";
 					mes "--------------------------------";
 					next;
-					mes "<Rare monster Ktullanux.. Sigh.. Even it's name is complex.. How would Ktullanux ice shave taste like? - Ice shave hungering Explorer Grape>";
+					mes "<Rare monster Ktullanux.. Sigh.. Even its name is complex.. How would Ktullanux ice shave taste like? - Ice shave hungering Explorer Grape>";
 					F_InfoBoard;
 					continue;
 				}
@@ -1912,7 +1912,7 @@ ve_fild03,172,239,0	script	Signpost#Thor Volcano	2_BULLETIN_BOARD,{
 			1830,"Bow Guardian","Adventurer's tips are needed.",
 			1829,"Sword Guardian","Adventurer's tips are needed.",
 			1833,"Kasa","Adventurer's tips are needed.",
-			1839,"Byorgue","Adventurer's tips are needed.",
+			1839,"Byrogue","Adventurer's tips are needed.",
 			1831,"Salamander","Adventurer's tips are needed.",
 			1832,"Ifrit","Adventurer's tips are needed." );
 		if (.@mo_board == 1) {
@@ -1929,7 +1929,7 @@ ve_fild03,172,239,0	script	Signpost#Thor Volcano	2_BULLETIN_BOARD,{
 					mes "Bow Guardian(132)";
 					mes "Sword Guardian(133)";
 					mes "Kasa(135)";
-					mes "Byorgue(135)";
+					mes "Byrogue(135)";
 					mes "Salamander(138)";
 					mes "--------------------------------";
 					F_InfoBoard;
@@ -1953,7 +1953,7 @@ ve_fild03,172,239,0	script	Signpost#Thor Volcano	2_BULLETIN_BOARD,{
 					mes "Bow Guardian(132)";
 					mes "Sword Guardian(133)";
 					mes "Kasa(135)";
-					mes "Byorgue(135)";
+					mes "Byrogue(135)";
 					mes "Salamander(138)";
 					mes "--------------------------------";
 					next;
@@ -1988,7 +1988,7 @@ odin_tem01,111,141,0	script	Signpost#Odin Temple	2_BULLETIN_BOARD,{
 			1751,"Valkyrie Randgris","Adventurer's tips are needed." );
 		if (.@mo_board == 1) {
 			mes "[Odin Temple]";
-			mes "Odin Temple is comprised of 3 areas , and most monsters that appear here have fast movement speed. Be prepared to get ambushed by multiple monsters.";
+			mes "Odin Temple is comprised of 3 areas, and most monsters that appear here have fast movement speed. Be prepared to get ambushed by multiple monsters.";
 			next;
 			while(1) {
 				switch( select( "Odin Temple West","Odin Temple South","Odin Temple North","Cancel" ) ) {
@@ -2048,7 +2048,7 @@ malangdo,77,238,0	script	Signpost#Starlight Reef	2_BULLETIN_BOARD,{
 		.@mo_board = callfunc( "F_AvenBoard",
 			1073,"Crab","Crustaceans monster that can be seen commonly around beach. It's not strong, but its hardened shell may prove to be difficult to cut through.",
 			1074,"Shellfish","Creature that can be seen commonly around the beach. It uses its legs to attack.",
-			1266,"Aster","Aquatic creature, Aster. It's personality is rather docile.",
+			1266,"Aster","Aquatic creature, Aster. Its personality is rather docile.",
 			2199,"Siorava","Adventurer's tips are needed.",
 			2197,"Red Eruma","Adventurer's tips are needed.",
 			2208,"Wild Rider","Adventurer's tips are needed." );
@@ -2088,8 +2088,8 @@ gefenia01,61,173,0	script	Signpost#Geffenia1	2_BULLETIN_BOARD,{
 			1204,"Ogretooth","Adventurer's tips are needed.",
 			1205,"Executioner","It appears to be a sealed demon blade, but it's actually being sealed by a chain type monster. It manipulates the chained sword to attack.",
 			1371,"False Angel","Demon with an appearance of an angel. It lures humans and takes their life.",
-			1268,"Bloody Knight","A soul of a valorous knight, cursed to be trapped within the bloody armor as a monster.It is powerful enough to leading the Castle's Chivalry.",
-			1292,"Mini Demon","Tiny Demon. It's appearance is somewhat cute, but it is quite vicious. It attacks with a lance in its hands and summons reinforcements.",
+			1268,"Bloody Knight","A soul of a valorous knight, cursed to be trapped within the bloody armor as a monster. It is powerful enough to lead the Castle's Chivalry.",
+			1292,"Mini Demon","Tiny Demon. Its appearance is somewhat cute, but it is quite vicious. It attacks with a lance in its hands and summons reinforcements.",
 			1390,"Violy","Its violin performance is melodic, but painful at times.",
 			1370,"Succubus","Female demon. Lures males and sucks their life energy.",
 			1374,"Incubus","Male demon. Lures females and sucks their life energy.",
@@ -2185,7 +2185,7 @@ nameless_n,259,213,0	script	Signpost#Nameless Island	2_BULLETIN_BOARD,{
 		next;
 		.@mo_board = callfunc( "F_AvenBoard",
 			1036,"Ghoul","Corpse that is revived by Unholy Necromancer's curse. It ambushes nearby living creatures and devours their corpses to satiate its hunger, but because it's a reanimated corpse, it is unable to feel satisfied.^000000",
-			1866,"Hell Poodle","Adventurer's tips are needed.",
+			1866,"Hellhound","Adventurer's tips are needed.",
 			1867,"Banshee","Adventurer's tips are needed.",
 			1869,"Flame Skull","Adventurer's tips are needed.",
 			1865,"Ragged Zombie","Adventurer's tips are needed.",
@@ -2203,7 +2203,7 @@ nameless_n,259,213,0	script	Signpost#Nameless Island	2_BULLETIN_BOARD,{
 					mes "[Nameless Island St. Abbey 1F]";
 					mes "------------ Monster ------------";
 					mes "Ghoul(61)";
-					mes "Hell Poodle(115)";
+					mes "Hellhound(115)";
 					mes "Flame Skull(121)";
 					mes "Ragged Zombie(123)";
 					mes "Zombie Slaughter(124)";
@@ -2255,22 +2255,22 @@ lhz_cube,234,97,0	script	Signpost#Somatology	2_BULLETIN_BOARD,{
 			1655,"Errende Ebecee","Boy who once tread on the road as an Acolyte. Unfortunately, it has fallen prey to the schemes of an unknown group and turned into a specimen.",
 			1657,"Laurell Weinder","Once a gifted Magician who had a bright future ahead of him. Unfortunately it was involved in bio experiment and turned into a specimen.",
 			1654,"Armeyer Dinze","Merchant girl who believe in the methodology of time and money. She met a travelling Swordsman one day and started accompanying her.",
-			1656,"Kavach Icarus","A former Hunter, but he was quickly subdued and became Renkenber's specimen. He now walks amongst other specimen in the Somatology Laboratory.",
+			1656,"Kavach Icarus","A former Hunter, but he was quickly subdued and became Rekenber's specimen. He now walks amongst other specimen in the Somatology Laboratory.",
 			1681,"Gemini-S58","Unknown creature that have gone through mutation. It enjoys its male appearance.",
-			1652,"Egnigem Cenia","Once a carefree wandering knight. She met a merchant girl during one of her travels, but they were caught by Renkenber to be used as specimen.",
+			1652,"Egnigem Cenia","Once a carefree wandering knight. She met a merchant girl during one of her travels, but they were caught by Rekenber to be used as specimen.",
 			1635,"Eremes Guile","Former Assassin Cross who wanted to be faster than any other assassins. His ambitions lead him to become a specimen for bio experiment.",
-			1637,"Margaretha Sorin","Former High Priestess who had travelled to Lighthalzen to train. Shortly after her departure, she was subdued by Renkenber and she was turned into a specimen.",
+			1637,"Margaretha Sorin","Former High Priestess who had travelled to Lighthalzen to train. Shortly after her departure, she was subdued by Rekenber and she was turned into a specimen.",
 			1638,"Cecil Damon","Former Sniper who co-existed with the environment. However, after becoming a specimen for bio experiment, her personality went under a shocking change.",
 			1639,"Kathryne Keyron","Former High Wizard who had graduated from wizard school at an early age. Her talent caught Rekenber's attention and ended up being captured as a specimen.",
 			1634,"Seyren Windsor","Former Lord Knight who was famously known for his valor. While he was protecting a nearby adventurer, he was subdued and became a specimen.",
 			1636,"Howard Alt-Eisen","Former Mastersmith who had been tricked into becoming a specimen on his own accord. While he was alive, he had no interest in anything but weapon smithing.",
-			1658,"Boss Egnigem Cenia","Former Knight who was famously known by the adventurers. In order to reveal Renkenber's schemes, she willingly let herself be taken into the laboratory, but she could not escape her fate.",
+			1658,"Boss Egnigem Cenia","Former Knight who was famously known by the adventurers. In order to reveal Rekenber's schemes, she willingly let herself be taken into the laboratory, but she could not escape her fate.",
 			1640,"Lord Knight Seyren","Adventurer's tips are needed.",
 			1641,"Assassin Cross Eremes","Adventurer's tips are needed.",
 			1643,"High Priest Margaretha","Adventurer's tips are needed.",
 			1644,"Sniper Cecil","Adventurer's tips are needed.",
 			1645,"High Wizard Kathryne","Adventurer's tips are needed.",
-			1648,"Master Smith Howard","Adventurer's tips are needed." );
+			1648,"Whitesmith Howard","Adventurer's tips are needed." );
 		if (.@mo_board == 1) {
 			mes "[Somatology Laboratory]";
 			mes "Somatology Laboratory is comprised of 3 floors, and monsters that appear are mostly Demi-human. These monsters are very powerful so be sure to explore with another adventurer.";
@@ -2423,7 +2423,7 @@ ra_temin,31,316,0	script	Signpost#Holy Ground	2_BULLETIN_BOARD,{
 
 yuno_fild08,82,178,2	script	Signpost#Robot Factory	4_BULLETIN_BOARD2,{
 	if (countitem(7509) > 0) {// Luxurious Keycard
-		mes "- Your ^0000FFLuxurious Keycard^000000resonates with Signpost and uncovers new information. -";
+		mes "- Your ^0000FFLuxurious Keycard^000000 resonates with Signpost and uncovers new information. -";
 		next;
 	}
 	else {
@@ -2441,8 +2441,8 @@ yuno_fild08,82,178,2	script	Signpost#Robot Factory	4_BULLETIN_BOARD2,{
 			1736,"Aliot","Adventurer's tips are needed.",
 			1737,"Aliza","Adventurer's tips are needed.",
 			1735,"Alicel","Adventurer's tips are needed.",
-			1733,"Kiel","Adventurer's tips are needed.",
-			1734,"Kiel-D-01","Adventurer's tips are needed." );
+			1733,"Kiehl","Adventurer's tips are needed.",
+			1734,"Kiel D-01","Adventurer's tips are needed." );
 		if (.@mo_board == 1) {
 			mes "[Robot Factory]";
 			mes "Robot Factory is comprised of 2 floors, and monsters that appear here are mostly formless. Constant monster self destructs to repel any invaders, so be cautious.";
@@ -2463,7 +2463,7 @@ yuno_fild08,82,178,2	script	Signpost#Robot Factory	4_BULLETIN_BOARD2,{
 				case 2:
 					mes "[Robot Factory 2F]";
 					mes "------------ Monster ------------";
-					mes "Kiel(90)";
+					mes "Kiehl(90)";
 					mes "Constant(108)";
 					mes "Aliot(112)";
 					mes "Aliza(112)";
@@ -2483,24 +2483,24 @@ yuno_fild08,82,178,2	script	Signpost#Robot Factory	4_BULLETIN_BOARD2,{
 tha_t01,142,78,0	script	Guide#Thanatos1	CLEAR_NPC,{
 	mes "[Thanatos Tower Guide]";
 	if (thana_tower == 0) {
-		mes "Thanatos Tower is comprised of 12 floors, but only 3 floors are open to the public. If you wish to progress, you must have signed a contract with '^0000FFRenkenber^000000'.";
+		mes "Thanatos Tower is comprised of 12 floors, but only 3 floors are open to the public. If you wish to progress, you must have signed a contract with '^0000FFRekenber^000000'.";
 		next;
 		mes "[Thanatos Tower Guide]";
 		mes "According to the information there are a total of 12 floors. Prepare for all kinds of situation before venturing in this dungeon....";
 		next;
 		mes "[Public Announcement]";
-		mes "Please don't touch it. Only those that have a contract with '^0000FFRenkenber^000000' can progress.";
+		mes "Please don't touch it. Only those that have a contract with '^0000FFRekenber^000000' can progress.";
 		emotion ET_HUK;
 		close;
 	}
-	mes "Thanatos Tower is comprised of 12 floors, but only 3 floors are open to the public. If you wish to progress, you must have signed a contract with'^0000FFRenkenber^000000'.";
+	mes "Thanatos Tower is comprised of 12 floors, but only 3 floors are open to the public. If you wish to progress, you must have signed a contract with '^0000FFRekenber^000000'.";
 	next;
 	mes "[Thanatos Tower Guide]";
 	mes "According to the information there are a total of 12 floors. Prepare for all kinds of situation before venturing in this dungeon.";
 	next;
 	while(1) {
 		mes "[Thanatos Tower Guide]";
-		mes "You have signed the contract with '^0000FFRenkenber^000000', the following information are now available. To revise the information, contact Adventurer Group or '^0000FFRenkenber^000000'with information tip.";
+		mes "You have signed the contract with '^0000FFRekenber^000000', the following information are now available. To revise the information, contact Adventurer Group or '^0000FFRekenber^000000' with information tip.";
 		mes "-- Adventurer Group --";
 		next;
 		.@mo_board = callfunc( "F_AvenBoard",
@@ -2525,7 +2525,7 @@ tha_t01,142,78,0	script	Guide#Thanatos1	CLEAR_NPC,{
 			1703,"Lady Solace","Adventurer's tips are needed.",
 			1701,"Mistress of Shelter","Adventurer's tips are needed.",
 			1700,"Dame of Sentinel","Adventurer's tips are needed.",
-			1708,"Memory of Thanatos","Adventurer's tips are needed." );
+			1708,"Thanatos Phantom","Adventurer's tips are needed." );
 		if (.@mo_board == 1) {
 			mes "[Thanatos Tower Guide]";
 			mes "Please choose an appropriate floor for monster information.";
@@ -2732,16 +2732,16 @@ prt_fild05,278,220,0	script	Signpost#Culvert	2_BULLETIN_BOARD,{
 		}
 		.@mo_board = callfunc( "F_AvenBoard",
 			1111,"Drainliar","Colonial bat that inhabits dark caves. It uses its big, sharp teeth to attack nearby creatures and sucks in blood. It's bigger than a Familiar.^000000",
-			1077,"Poison Spore","An aggressive mushroom creature, it is recommended to carry green herbs to counteract it's toxic special attack.",
+			1077,"Poison Spore","An aggressive mushroom creature, it is recommended to carry green herbs to counteract its toxic special attack.",
 			1209,"Cramp","Rodent found living deep within the dungeon. Its appearance is similar to Tarou, however it is much more vicious and has poisonous teeth.",
 			1161,"Plankton","Small organism monster seen floating in the water. This monster is usually preyed on by other sea creatures.",
 			1175,"Tarou","Rodent that inhabits dark places. It possesses white and plushy furs.",
 			1005,"Familiar","Colonial bat that inhabits dark caves. Its small fangs are sharp enough to suck blood from nearby creatures.",
 			1014,"Spore","Mushroom monster. It leaps very rhythmically, attracting attention from passing adventurers.",
 			1048,"Thief Bug Egg","Thief Bug Egg. It turns into Thief Bug monster once it hatches.",
-			1051,"Thief Bug","This monster is usually seen in small, damp places. It's movement is rather fast, and it devours any items on sight.",
-			1053,"Female Thief Bug","Female Thief Bug. It's movement is fast and it devours any items on sight.",
-			1054,"Male Thief Bug","Male Thief Bug. It's movement is fast and attacks approaching adventurers.",
+			1051,"Thief Bug","This monster is usually seen in small, damp places. Its movement is rather fast, and it devours any items on sight.",
+			1053,"Thief Bug Female","Female Thief Bug. Its movement is fast and it devours any items on sight.",
+			1054,"Thief Bug Male","Male Thief Bug. Its movement is fast and attacks approaching adventurers.",
 			1086,"Golden Thief Bug","MVP thief bug monster with its body covered in gold. This monster is much stronger than other thief bug monsters." );
 		if (.@mo_board == 1) {
 			mes "[Prontera Culvert]";
@@ -2767,7 +2767,7 @@ prt_fild05,278,220,0	script	Signpost#Culvert	2_BULLETIN_BOARD,{
 					mes "Thief Bug(21)";
 					mes "Tarou(22)";
 					mes "Familiar(24)";
-					mes "Female Thief Bug(28)";
+					mes "Thief Bug Female(28)";
 					mes "Plankton(40)";
 					mes "--------------------------------";
 					F_InfoBoard;
@@ -2780,8 +2780,8 @@ prt_fild05,278,220,0	script	Signpost#Culvert	2_BULLETIN_BOARD,{
 					mes "Tarou(22)";
 					mes "Familiar(24)";
 					mes "Poison Spore(26)";
-					mes "Female Thief Bug(28)";
-					mes "Male Thief Bug(30)";
+					mes "Thief Bug Female(28)";
+					mes "Thief Bug Male(30)";
 					mes "--------------------------------";
 					F_InfoBoard;
 					continue;
@@ -2790,8 +2790,8 @@ prt_fild05,278,220,0	script	Signpost#Culvert	2_BULLETIN_BOARD,{
 					mes "------------ Monster ------------";
 					mes "Thief Bug Egg(20)";
 					mes "Thief Bug(21)";
-					mes "Female Thief Bug(28)";
-					mes "Male Thief Bug(30)";
+					mes "Thief Bug Female(28)";
+					mes "Thief Bug Male(30)";
 					mes "Drainliar(47)";
 					mes "Golden Thief Bug(65)";
 					mes "Cramp(82)";
@@ -2946,7 +2946,7 @@ gonryun,155,198,0	script	Signpost#Kunlun Dungeon	2_BULLETIN_BOARD,{
 			1408,"Bloody Butterfly","Butterfly that lures with its mystical appearance and sucks their blood. It emits sweet odor from its wings.",
 			1412,"Taoist Hermit","Cloud riding hermit. It loves playing checkers.",
 			1416,"Evil Nymph","Fairy monster, otherwise known as angel in western kingdom. It enjoys making accessories with beads.",
-			1418,"Evil Snake Lord","Giant snake monster. Its white skin looks very mysterious. It's rumored that its caligraphy is legendary." );
+			1418,"Evil Snake Lord","Giant snake monster. Its white skin looks very mysterious. It's rumored that its calligraphy is legendary." );
 		if (.@mo_board == 1) {
 			mes "[Kunlun Dungeon]";
 			mes "Kunlun Dungeon is comprised of 3 floors. Royal Jelly and Dead Branch items can be obtained from monsters in this dungeon.";
@@ -2980,7 +2980,7 @@ gonryun,155,198,0	script	Signpost#Kunlun Dungeon	2_BULLETIN_BOARD,{
 					mes "Evil Nymph(97)";
 					mes "--------------------------------";
 					next;
-					mes "<Is it true that Evil Snake Lord's caligraphy is phenomenal? I went there to take a look at it.. But I couldn't see its caligraphy.. - Forgetful Explorer Grape>";
+					mes "<Is it true that Evil Snake Lord's calligraphy is phenomenal? I went there to take a look at it.. But I couldn't see its calligraphy.. - Forgetful Explorer Grape>";
 					F_InfoBoard;
 					continue;
 				}
@@ -3007,7 +3007,7 @@ louyang,37,276,0	script	Signpost#Luoyang Dungeon	2_BULLETIN_BOARD,{
 			1516,"Mi Gao","Sand monster. It creates a sand pillar to attack.",
 			1514,"Zhu Po Long","It looks like a long dragon mask. It might be possible to spot this monster during festivals.",
 			1519,"Green Maiden","Cute little female martial artist, but it's actually possessed by a mature female martial artist.",
-			1512,"Yao Jun","Kyounshi monster. It seems somewhat proficient in martial arts.",
+			1512,"Yao Jun","Kyonshi monster. It seems somewhat proficient in martial arts.",
 			1513,"Mao Guai","Evil cat spirit in human clothing. It walks on two legs like a human and attacks with a fan in its hands.",
 			1518,"White Lady","This MVP monster lures nearby adventurers with its beauty. Some adventurers become enchanted by its scream." );
 		if (.@mo_board == 1) {
@@ -3068,7 +3068,7 @@ ayo_fild02,279,147,0	script	Signpost#Ayothaya	2_BULLETIN_BOARD,{
 			1036,"Ghoul","Corpse that is revived by Unholy Necromancer's curse. It ambushes nearby living creatures and devours their corpses to satiate its hunger, but because it's a reanimated corpse, it is unable to feel satisfied.^000000",
 			1586,"Leaf Cat","Cat monster wearing leaves as clothing. Its cute appearance is popular amongst the adventurers.",
 			1587,"Kraben","Obnoxious monster. It attacks with what appears to be 2 giant pots.",
-			1584,"Tamruan","Sword wielding status-like monster. It wears powerful armor to protect itself.",
+			1584,"Tamruan","Sword wielding statue-like monster. It wears powerful armor to protect itself.",
 			1688,"Lady Tanee","Adventurer's tips are needed." );
 		if (.@mo_board == 1) {
 			mes "[Ayothaya Dungeon]";
@@ -3111,14 +3111,14 @@ mosk_fild02,187,251,0	script	Signpost#Moscovia	2_BULLETIN_BOARD,{
 		mes "-- Adventurer Group --";
 		next;
 		.@mo_board = callfunc( "F_AvenBoard",
-			1031,"PoPoring","Elder sibling of Poring found in swamp areas. Its body is comprised of poisonous substance and it's sturdier than a Poring.",
+			1031,"Poporing","Elder sibling of Poring found in swamp areas. Its body is comprised of poisonous substance and it's sturdier than a Poring.",
 			1139,"Mantis","Adventurer's tips are needed.",
-			1880,"Wood Goblin","Adventurer's tips are needed.",
-			1881,"Les","Adventurer's tips are needed.",
+			1880,"Leshij","Adventurer's tips are needed.",
+			1881,"Lesavka","Adventurer's tips are needed.",
 			1884,"Mavka","Adventurer's tips are needed.",
-			1883,"Uzhas","Adventurer's tips are needed.",
-			1882,"Baba Yaga","Adventurer's tips are needed.",
-			1885,"Gopinch","Adventurer's tips are needed." );
+			1883,"Kikimora","Adventurer's tips are needed.",
+			1882,"Baba-Yaga","Adventurer's tips are needed.",
+			1885,"Gopinich","Adventurer's tips are needed." );
 		if (.@mo_board == 1) {
 			mes "[Moscovia Dungeon]";
 			mes "Moscovia Dungeon is comprised of 3 areas, introducing passive and aggressive monsters in each areas. Prepare before venturing into this area.";
@@ -3128,20 +3128,20 @@ mosk_fild02,187,251,0	script	Signpost#Moscovia	2_BULLETIN_BOARD,{
 				case 1:
 					mes "[Moscovia Dungeon - Forest]";
 					mes "------------ Monster ------------";
-					mes "PoPoring(30)";
+					mes "Poporing(30)";
 					mes "Mantis(65)";
-					mes "Wood Goblin(81)";
-					mes "Les(82)";
+					mes "Leshij(81)";
+					mes "Lesavka(82)";
 					mes "--------------------------------";
 					F_InfoBoard;
 					continue;
 				case 2:
 					mes "[Moscovia Dungeon - Deep within the Forest]";
 					mes "------------ Monster ------------";
-					mes "Wood Goblin(81)";
-					mes "Les(82)";
-					mes "Uzhas(85)";
-					mes "Baba Yaga(87)";
+					mes "Leshij(81)";
+					mes "Lesavka(82)";
+					mes "Kikimora(85)";
+					mes "Baba-Yaga(87)";
 					mes "--------------------------------";
 					F_InfoBoard;
 					continue;
@@ -3149,8 +3149,8 @@ mosk_fild02,187,251,0	script	Signpost#Moscovia	2_BULLETIN_BOARD,{
 					mes "[Moscovia Dungeon - Extremely Deep within the Forest]";
 					mes "------------ Monster ------------";
 					mes "Mavka(84)";
-					mes "Uzhas(85)";
-					mes "Baba Yaga(87)";
+					mes "Kikimora(85)";
+					mes "Baba-Yaga(87)";
 					mes "--------------------------------";
 					next;
 					mes "<Gopinch is 3 headed yah? Yes, well just telling you that it has 3 heads. - One headed Explorer Grape>";
@@ -3172,7 +3172,7 @@ bra_dun01,208,109,0	script	Signpost#Brasilis	2_BULLETIN_BOARD,{
 		.@mo_board = callfunc( "F_AvenBoard",
 			1068,"Hydra","Anemone monster. Despite the appearance, it is rooted deep within the area, and uses the rooted tentacles to attack nearby creatures.",
 			1070,"Kukre","Worm monster. Its agility is surprisingly fast when scouring for objects on the ground.",
-			1141,"Marina","Jellyfish monster with surprisngly strong tentacles that allow it to swim or walk on land. Its tentacles are used in various ways.",
+			1141,"Marina","Jellyfish monster with surprisingly strong tentacles that allow it to swim or walk on land. Its tentacles are used in various ways.",
 			2070,"Piranha","Adventurer's tips are needed.",
 			2069,"Iara","Adventurer's tips are needed.",
 			2068,"Boitata","Adventurer's tips are needed." );
@@ -3226,7 +3226,7 @@ dew_dun01,294,158,0	script	Signpost#Dewata_Krakatau	2_BULLETIN_BOARD,{
 			2156,"Leak","Adventurer's tips are needed." );
 		if (.@mo_board == 1) {
 			mes "[Krakatau Volcano]";
-			mes "Dewata Volcano can only be accessed by adventurers who have received permission from the Jati tribe. All of the monsters that appear in this place are aggressive. Only experienced adventurers should venture here.";
+			mes "Dewata Volcano can only be accessed by adventurers who have received permission from the Jaty tribe. All of the monsters that appear in this place are aggressive. Only experienced adventurers should venture here.";
 			next;
 			mes "[Krakatau Volcano]";
 			mes "------------ Monster ------------";
@@ -3253,8 +3253,8 @@ dew_fild01,51,61,0	script	Signpost#Dewata_Istana	2_BULLETIN_BOARD,{
 		mes "-- Adventurer Group --";
 		next;
 		.@mo_board = callfunc( "F_AvenBoard",
-			1301,"Am Mut","Monster from Payon Legend. It looks like a small kid, however it is known to harrass passing by adventurers.",
-			1309,"Gajomart","Popularly known as Dokebi flame in eastern countries. It's exact identity is unknown.",
+			1301,"Am Mut","Monster from Payon Legend. It looks like a small kid, however it is known to harass passing by adventurers.",
+			1309,"Gajomart","Popularly known as Dokebi flame in eastern countries. Its exact identity is unknown.",
 			2154,"Banaspaty","Adventurer's tips are needed.",
 			2155,"Butoijo","Adventurer's tips are needed." );
 		if (.@mo_board == 1) {
@@ -3269,7 +3269,7 @@ dew_fild01,51,61,0	script	Signpost#Dewata_Istana	2_BULLETIN_BOARD,{
 			mes "Butoijo(88)";
 			mes "--------------------------------";
 			next;
-			mes "Dewata's Jaty tribe holds their trial of strength here. - Brave Explorer Grape>";
+			mes "<Dewata's Jaty tribe holds their trial of strength here. - Brave Explorer Grape>";
 			next;
 			mes "[Adventurer Group]";
 			mes "For more Information on the monsters";
@@ -3292,11 +3292,11 @@ dic_dun01,30,208,0	script	Signpost#Kamidal	2_BULLETIN_BOARD,{
 			2088,"Uni-horn Scaraba Egg","Adventurer's tip is required.",
 			2089,"Horn Scaraba Egg","Adventurer's tip is required.",
 			2090,"Antler Scaraba Egg","Adventurer's tip is required.",
-			2091,"Rake Horn Scaraba Egg","Adventurer's tip is required.",
-			2083,"Uni-horn Scaraba","Adventurer's tip is required.",
-			2084,"Horn Scaraba","Adventurer's tip is required.",
+			2091,"Rake Scaraba Egg","Adventurer's tip is required.",
+			2083,"One-Horned Scaraba","Adventurer's tip is required.",
+			2084,"Two-Horned Scaraba","Adventurer's tip is required.",
 			2085,"Antler Scaraba","Adventurer's tip is required.",
-			2086,"Rake Horn Scaraba","Adventurer's tip is required.",
+			2086,"Rake Scaraba","Adventurer's tip is required.",
 			2304,"Queen Scaraba","Adventurer's tip is required." );
 		if (.@mo_board == 1) {
 			mes "[Kamidal Tunnel]";
@@ -3309,8 +3309,8 @@ dic_dun01,30,208,0	script	Signpost#Kamidal	2_BULLETIN_BOARD,{
 					mes "------------ Monster ------------";
 					mes "Uni-horn Scaraba Egg(125)";
 					mes "Horn Scaraba Egg(126)";
-					mes "Uni-horn Scaraba(130)";
-					mes "Horn Scaraba(134)";
+					mes "One-Horned Scaraba(130)";
+					mes "Two-Horned Scaraba(134)";
 					mes "--------------------------------";
 					F_InfoBoard;
 					continue;

@@ -349,7 +349,7 @@ function GuardianData;
 		close;
 	}
 	mes "Welcome. My honorable master, ^ff0000"+strcharinfo(0)+"^000000...";
-	mes "Your humble servent, "+strnpcinfo(1)+", is here to serve you.";
+	mes "Your humble servant, "+strnpcinfo(1)+", is here to serve you.";
 	next;
 	switch( select( "Castle briefing", "Invest in commercial growth", "Invest in Castle Defenses", "Summon Guardian", "Hire / Fire a Kafra Employee", "Go into Master's room" ) ) {
 	case 1:
@@ -402,7 +402,7 @@ function GuardianData;
 		next;
 		if (select( "Summon","Cancel" ) == 2) {
 			mes .@npc_name$;
-			mes "I did as you ordered. But please remember if you the have money to spare, it'll be better to set it up.";
+			mes "I did as you ordered. But please remember if you have the money to spare, it'll be better to set it up.";
 			close;
 		}
 		mes .@npc_name$;
@@ -451,7 +451,7 @@ function GuardianData;
 			mes "I have discharged the Kafra Employee... But... are you unsatisfied with something?";
 			close;
 		}
-		mes "Will you contact the kafra Main Office and Hire a Employee for our Castle?";
+		mes "Will you contact the kafra Main Office and Hire an Employee for our Castle?";
 		mes "^ff0000 10,000 zeny is required for their services. ";
 		next;
 		if (select( "Hire.","Cancel" ) == 2) {
@@ -528,12 +528,12 @@ S_Invest:
 		.@cost_invest = .@cost_invest * 4;
 
 	mes .@npc_name$;
-	mes "If you invest in "+ getarg(3) +", the "+ getarg(4) +". Therfore, if you consider our "+ getarg(5) +", investments will be a necessity.";
+	mes "If you invest in "+ getarg(3) +", the "+ getarg(4) +". Therefore, if you consider our "+ getarg(5) +", investments will be a necessity.";
 	mes " ";
 	mes "Initially, you are able to invest just once but if you pay more money, you will be able to invest twice.";
 	mes " ";
 	if (getcastledata(strnpcinfo(4),CD_CURRENT_ECONOMY) >= 100) {
-		mes "^ff0000The "+ getarg(3) +" level of our Castle is at it's highest, 100%. No more investments are needed. Just as I have expected from a great "+ getarg(6) +" like you, Master.^000000";
+		mes "^ff0000The "+ getarg(3) +" level of our Castle is at its highest, 100%. No more investments are needed. Just as I have expected from a great "+ getarg(6) +" like you, Master.^000000";
 		close;
 	}
 	if (.@num_invest_today >= 2) {
@@ -1107,7 +1107,7 @@ function	script	F_flag_woe_TE	{
 	mes " ";
 	mes "1. Follow the ordinance of The Divine Rune-Midgarts Kingdom, ";
 	mes "we approve that this place is in";
-	mes "the private prossession of ^ff0000"+.@guildname$+"^000000 Guild.";
+	mes "the private possession of ^ff0000"+.@guildname$+"^000000 Guild.";
 	mes " ";
 	mes "2. The guild Master of ^ff0000"+.@guildname$+"^000000 Guild is";
 	mes "^ff0000"+.@guildmaster$+"^000000";
