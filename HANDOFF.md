@@ -80,18 +80,19 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   references changed too.
 - **Pilot rows left as written, for a later look:** "Moroq's" (`quests_eclage.txt` 9530) and
   "[Guardian Nydhog]" (`EclageInterior.txt` 356, NPC display name "Nydhog").
-- **Content bugs seen but out of scope:** `quests_eclage.txt` 6487 shows a `[Mother Rosa]` label on
-  the Wandering Merchant's line; 6096 vs 6102 say 15 vs 13 bottles.
-  Wave 1: `quests_14_3_bis.txt` 3849 checks `countitem(6693) < 39` but asks for and deletes 40, and
-  4039 checks `countitem(6694) < 29` for 30. `quests_15_2.txt` 2414 `.@type = getarg(0):` (colon for
-  semicolon; the server loads it without a warning). `quests_15_1.txt` 2595 menu option "What can I get
-  in exchange for Doom" is cut off. `quests_15_1.txt` 6621 spawns mob 3158 ("Ruin Grace Believer") as
-  "Doom Prayers Believer". `quests_13_1.txt` 1812 spawns mob 1851 "Mobster" as "Allied Soldier".
-  Wave 2: `quests_18.txt` 7869 checks `isbegin_quest(1655)` where 16555 (Dinar's Story) is meant, so
-  that route of the daily can't complete. `quests_16_1.txt` 5788/5790 `npctalk` to
-  `"Nyhill M. Heine#ep16_0"`, an NPC that doesn't exist (the header is `#ep16_02`). `quests_17_1.txt`
-  1810 `npctalk` to `"Lazy#171_lhzin2,"` (stray comma). `quests_17_2.txt` 2323 has a literal tab
-  inside a `mes` string.
+- **Content bugs: fixed 2026-12-17** (commits 671d286 and the one after it). `quests_18` 7869 quest
+  1655 → 16555 (the Dinar route of the daily could not finish); `quests_14_3_bis` count checks 39/29 →
+  40/30 to match `delitem`; `npctalk` targets in `quests_16_1` 5788/5790 (`#ep16_0` → `#ep16_01`, the
+  NPC that scene uses) and `quests_17_1` 1810 (stray comma); `quests_eclage` 6486 speaker tag → Wandering
+  Merchant; `quests_15_1` 2595 cut-off menu option; `quests_15_2` 2414 colon (harmless: the parser
+  skips any one character after an assignment); `quests_17_2` 2323 literal tab. Found while fixing:
+  Police Chief Kesler's repeat token exchange (`quests_15_1` 2611) gave 1–2 tokens 0 or negative
+  envelopes; by the user's decision it now pays 1:1, like the first exchange. The 5 Doom Prayers spawned
+  as mob 3157 are the ones that speak the "Doom Prayers Executive" lines, so the user had them renamed to
+  "Doom Prayers Executive" (`quests_15_1` 6623).
+- **Checked and left as written:** `quests_eclage` 6096 vs 6102 (15 vs 13 bottles) is the story: the
+  thief drank two. `quests_13_1` 1812 spawns mob 1851 "Mobster" (an event mob) as "Allied Soldier" on
+  purpose; the Head of the Alliance sends his soldiers.
 
 # Step 1: names
 

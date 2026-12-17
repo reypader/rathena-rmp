@@ -2608,8 +2608,9 @@ verus04,133,212,4	script	Police Chief Kesler#EP15_1	2_M_SWORDMASTER,{
 					continue;
 				case 2:
 					.@amount = countitem(6753);// Sign_Of_Destruction
-					.@r = (.@amount > 2) ? .@amount : (.@amount - 2);
-					.@reward_amount = rand(.@r, .@amount);
+					// metaling: was rand((.@amount > 2) ? .@amount : (.@amount - 2), .@amount),
+					// which gave 1-2 tokens 0 or negative envelopes. Now 1:1, as in the first exchange.
+					.@reward_amount = .@amount;
 					delitem 6753, .@amount;
 					getitem 22611, .@reward_amount;// Packed_Envelope
 					mes "[Police Chief Kesler]";
@@ -6619,7 +6620,7 @@ OnTimer1000:
 	.@count = 10 + getmapusers("verus04");
 	.@label$ = "Perishing blessing society#EP15_1D::OnMyMobDead";
     monster "verus04",0,0,"Doom Prayers Believer",3158,.@count, .@label$;	// RUIN_BELIEVER2
-    monster "verus04",0,0,"Ruin Grace Believer",3157,5, .@label$;			// RUIN_BELIEVER1
+    monster "verus04",0,0,"Doom Prayers Executive",3157,5, .@label$;	// RUIN_BELIEVER1. metaling: was "Ruin Grace Believer"; these 5 speak the Executive lines (S_String)
 	copyarray .mob_id[0], $@mobid[0], 5;
 
 	mapannounce "verus04", "Police Officer Piffs: The Doom Prayers have stricken!", bc_map,0xFFFF00;
