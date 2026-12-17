@@ -278,7 +278,7 @@ moc_para01,41,169,3	script	Reno#2012hat	64,{
 		next;
 		if(select("Cancel:Start") == 1) {
 			mes "[Reno]";
-			mes "I recommend that you try to ccumulate Energy Crystal when you have time.";
+			mes "I recommend that you try to accumulate Energy Crystal when you have time.";
 			close;
 		}
 		mes "[Reno]";
@@ -527,7 +527,7 @@ moc_para01,41,169,3	script	Reno#2012hat	64,{
 		case 2:
 			if (countitem(6623) < 300) {
 				mes "[Reno]";
-				mes "Thank for your support, but we need 300 Rough Energy Crystals.";
+				mes "Thanks for your support, but we need 300 Rough Energy Crystals.";
 				close;
 			}
 			delitem 6623,300; //Rough_Energy_Crystal
@@ -544,7 +544,7 @@ moc_para01,41,169,3	script	Reno#2012hat	64,{
 		case 3:
 			if (countitem(6624) < 600) {
 				mes "[Reno]";
-				mes "Thank for your support, but we need 600 Purified Energy Crystals.";
+				mes "Thanks for your support, but we need 600 Purified Energy Crystals.";
 				close;
 			}
 			delitem 6624,600; //Purified_Energy_Crystal
@@ -563,7 +563,7 @@ moc_para01,41,169,3	script	Reno#2012hat	64,{
 		case 4:
 			if (countitem(6625) < 900) {
 				mes "[Reno]";
-				mes "Thank for your support, but we need 900 High Energy Crystals.";
+				mes "Thanks for your support, but we need 900 High Energy Crystals.";
 				close;
 			}
 			delitem 6625,900; //High_Purity_Energy_Xtal

@@ -86,13 +86,13 @@ gef_fild05,80,149,3	script	Myu#08_hat	877,{
 			switch(select("Isn't that too much?:That's easy")){
 			case 1:
 				mes "[Myu]";
-				mes "..But they won't give up if we dont really teach them a lesson.";
+				mes "..But they won't give up if we don't really teach them a lesson.";
 				mes "Well If you think it's too much for you, so be it.";
 				close;
 			case 2:
 				mes "[Myu]";
 				mes "But you have to keep one thing in mind and it is";
-				mes "obiously, NEVER EVER do any harm to Wild Roses.";
+				mes "obviously, NEVER EVER do any harm to Wild Roses.";
 				next;
 				mes "[Myu]";
 				mes "If you do, it's all over for you.";
@@ -202,7 +202,7 @@ gef_fild05,80,149,3	script	Myu#08_hat	877,{
 morocc_in,137,102,5	script	Trainee#2008hat01	82,{
 	mes "[Trainee Elgo]";
 	mes "Welcome.";
-	mes "Please talk to our teacher if you are here to make a dyes.";
+	mes "Please talk to our teacher if you are here to make dyes.";
 	mes "And talk to my friend next to me if it is about the delivery.";
 	next;
 	switch(select("And just what are you doing?:I see.")){
@@ -285,7 +285,7 @@ morocc_in,137,102,5	script	Trainee#2008hat01	82,{
 								close;
 							}
 							mes "[Elgo]";
-							mes "If you want to dye it blue, bring me ^4d4dff1 Blue Dyestuffs^000000.";
+							mes "If you want to dye it blue, bring me ^4d4dff1 Cobaltblue Dyestuffs^000000.";
 							close;
 						case 3:
 							if(countitem(975) > 0) {
@@ -306,7 +306,7 @@ morocc_in,137,102,5	script	Trainee#2008hat01	82,{
 								close;
 							}
 							mes "[Elgo]";
-							mes "If you want to dye it red, bring me ^4d4dff1 Red Dyestuffs^000000.";
+							mes "If you want to dye it red, bring me ^4d4dff1 Scarlet Dyestuffs^000000.";
 							close;
 						case 4:
 							if(countitem(979) > 0) {
@@ -327,7 +327,7 @@ morocc_in,137,102,5	script	Trainee#2008hat01	82,{
 								close;
 							}
 							mes "[Elgo]";
-							mes "If you want to dye it green, bring me ^4d4dff1 Green Dyestuffs^000000.";
+							mes "If you want to dye it green, bring me ^4d4dff1 Darkgreen Dyestuffs^000000.";
 							close;
 						}
 					}
@@ -361,7 +361,7 @@ morocc_in,137,102,5	script	Trainee#2008hat01	82,{
 								close;
 							}
 							mes "[Elgo]";
-							mes "If you want to dye it yellow, bring me ^4d4dff1 yellow Dyestuffs^000000.";
+							mes "If you want to dye it yellow, bring me ^4d4dff1 Lemon Dyestuffs^000000.";
 							close;
 						case 2:
 							if(countitem(978) > 0) {
@@ -382,7 +382,7 @@ morocc_in,137,102,5	script	Trainee#2008hat01	82,{
 								close;
 							}
 							mes "[Elgo]";
-							mes "If you want to dye it blue, bring me ^4d4dff1 Blue Dyestuffs^000000.";
+							mes "If you want to dye it blue, bring me ^4d4dff1 Cobaltblue Dyestuffs^000000.";
 							close;
 						case 3:
 							if(countitem(975) > 0) {
@@ -403,7 +403,7 @@ morocc_in,137,102,5	script	Trainee#2008hat01	82,{
 								close;
 							}
 							mes "[Elgo]";
-							mes "If you want to dye it red, bring me ^4d4dff1 Red Dyestuffs^000000.";
+							mes "If you want to dye it red, bring me ^4d4dff1 Scarlet Dyestuffs^000000.";
 							close;
 						case 4:
 							if(countitem(979) > 0) {
@@ -424,7 +424,7 @@ morocc_in,137,102,5	script	Trainee#2008hat01	82,{
 								close;
 							}
 							mes "[Elgo]";
-							mes "If you want to dye it green, bring me ^4d4dff1 Green Dyestuffs^000000.";
+							mes "If you want to dye it green, bring me ^4d4dff1 Darkgreen Dyestuffs^000000.";
 							close;
 						}
 					}
@@ -479,7 +479,7 @@ morocc_in,137,102,5	script	Trainee#2008hat01	82,{
 								close;
 							}
 							mes "[Elgo]";
-							mes "If you want to dye it yellow, bring me ^4d4dff1 yellow Dyestuffs^000000.";
+							mes "If you want to dye it yellow, bring me ^4d4dff1 Lemon Dyestuffs^000000.";
 							close;
 						case 3:
 							if(countitem(975) > 0) {
@@ -500,7 +500,7 @@ morocc_in,137,102,5	script	Trainee#2008hat01	82,{
 								close;
 							}
 							mes "[Elgo]";
-							mes "If you want to dye it red, bring me ^4d4dff1 Red Dyestuffs^000000.";
+							mes "If you want to dye it red, bring me ^4d4dff1 Scarlet Dyestuffs^000000.";
 							close;
 						case 4:
 							if(countitem(979) > 0) {
@@ -521,7 +521,7 @@ morocc_in,137,102,5	script	Trainee#2008hat01	82,{
 								close;
 							}
 							mes "[Elgo]";
-							mes "If you want to dye it green, bring me ^4d4dff1 Green Dyestuffs^000000.";
+							mes "If you want to dye it green, bring me ^4d4dff1 Darkgreen Dyestuffs^000000.";
 							close;
 						}
 					}
@@ -576,7 +576,7 @@ morocc_in,137,102,5	script	Trainee#2008hat01	82,{
 								close;
 							}
 							mes "[Elgo]";
-							mes "If you want to dye it blue, bring me ^4d4dff1 Blue Dyestuffs^000000.";
+							mes "If you want to dye it blue, bring me ^4d4dff1 Cobaltblue Dyestuffs^000000.";
 							close;
 						case 3:
 							if(countitem(976) > 0) {
@@ -597,7 +597,7 @@ morocc_in,137,102,5	script	Trainee#2008hat01	82,{
 								close;
 							}
 							mes "[Elgo]";
-							mes "If you want to dye it yellow, bring me ^4d4dff1 yellow Dyestuffs^000000.";
+							mes "If you want to dye it yellow, bring me ^4d4dff1 Lemon Dyestuffs^000000.";
 							close;
 						case 4:
 							if(countitem(979) > 0) {
@@ -618,7 +618,7 @@ morocc_in,137,102,5	script	Trainee#2008hat01	82,{
 								close;
 							}
 							mes "[Elgo]";
-							mes "If you want to dye it green, bring me ^4d4dff1 Green Dyestuffs^000000.";
+							mes "If you want to dye it green, bring me ^4d4dff1 Darkgreen Dyestuffs^000000.";
 							close;
 						}
 					}
@@ -673,7 +673,7 @@ morocc_in,137,102,5	script	Trainee#2008hat01	82,{
 								close;
 							}
 							mes "[Elgo]";
-							mes "If you want to dye it blue, bring me ^4d4dff1 Blue Dyestuffs^000000.";
+							mes "If you want to dye it blue, bring me ^4d4dff1 Cobaltblue Dyestuffs^000000.";
 							close;
 						case 3:
 							if(countitem(975) > 0) {
@@ -694,7 +694,7 @@ morocc_in,137,102,5	script	Trainee#2008hat01	82,{
 								close;
 							}
 							mes "[Elgo]";
-							mes "If you want to dye it red, bring me ^4d4dff1 Red Dyestuffs^000000.";
+							mes "If you want to dye it red, bring me ^4d4dff1 Scarlet Dyestuffs^000000.";
 							close;
 						case 4:
 							if(countitem(976) > 0) {
@@ -715,7 +715,7 @@ morocc_in,137,102,5	script	Trainee#2008hat01	82,{
 								close;
 							}
 							mes "[Elgo]";
-							mes "If you want to dye it yellow, bring me ^4d4dff1 yellow Dyestuffs^000000.";
+							mes "If you want to dye it yellow, bring me ^4d4dff1 Lemon Dyestuffs^000000.";
 							close;
 						}
 					}
@@ -758,9 +758,9 @@ OnTouch:
 	mes "I don't know what she's making...but she wouldn't notice me even I walk up on her.";
 	next;
 	mes "["+strcharinfo(0)+"]";
-	mes "Should I talk to her?...Uh..Do we even understand eachother?";
+	mes "Should I talk to her?...Uh..Do we even understand each other?";
 	next;
-	mes "THe Orc Lady suddenly turns around looking surprised.";
+	mes "The Orc Lady suddenly turns around looking surprised.";
 	mes "A Maneater Blossom fell on the ground out of her hands.";
 	next;
 	switch(select("Pick up the flowers for Orc Lady.:Run away!")) {

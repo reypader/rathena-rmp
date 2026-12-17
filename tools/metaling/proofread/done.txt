@@ -16,3 +16,9 @@ npc/re/quests/quests_16_2.txt       # wave 2 (episode 16.2)
 npc/re/quests/quests_17_1.txt       # wave 2 (episode 17.1)
 npc/re/quests/quests_17_2.txt       # wave 2 (episode 17.2)
 npc/re/quests/quests_18.txt         # wave 2 (episode 18)
+npc/quests/newgears/2004_headgears.txt  # wave 3
+npc/quests/newgears/2005_headgears.txt  # wave 3
+npc/quests/newgears/2006_headgears.txt  # wave 3
+npc/quests/newgears/2008_headgears.txt  # wave 3
+npc/re/quests/newgears/2010_headgears.txt# wave 3
+npc/re/quests/newgears/2012_headgears.txt# wave 3

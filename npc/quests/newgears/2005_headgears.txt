@@ -396,7 +396,7 @@ lighthalzen,143,68,0	script	Strange Guy#LhzHat	47,{
 				mes "[Strange Guy]";
 				mes "Hello...?";
 				mes "...............";
-				mes "Oh, this is embarassing.";
+				mes "Oh, this is embarrassing.";
 				mes "I can't believe I'm getting";
 				mes "the silent treatment...";
 				close;
@@ -610,7 +610,7 @@ lighthalzen,143,68,0	script	Strange Guy#LhzHat	47,{
 				mes "the \"Test of Respect.\"";
 				mes "You don't deserve the";
 				mes "honor of wearing the";
-				mes "Renowned Detective's Cap!";
+				mes "Renown Detective's Cap!";
 				close;
 		}
 	}
@@ -726,7 +726,7 @@ lighthalzen,143,68,0	script	Strange Guy#LhzHat	47,{
 				next;
 				mes "[Morris]";
 				mes "Great! You've just qualified";
-				mes "to own yet another Renowned";
+				mes "to own yet another Renown";
 				mes "Detective's Cap. Congratulations! Now, let me collect all of these";
 				mes "goods and zeny from you...";
 				delitem 7301,1887;
@@ -900,7 +900,7 @@ einbech,70,222,5	script	Metelle#LhzHat	91,{
 				mes "this hat and try it on, even";
 				mes "if it's just once. But don't";
 				mes "worry, I'll give it to you~";
-				mes "Now please next; a moment...";
+				mes "Now please wait a moment...";
 				next;
 				mes "[Metelle]";
 				mes "Let's see...";
@@ -1009,7 +1009,7 @@ lhz_in02,91,38,5	script	Margaret Mary#LhzHat	90,{
 					case 1:
 						mes "[Margaret Mary]";
 						mes "Thank you. Please";
-						mes "next; a moment while";
+						mes "wait a moment while";
 						mes "I concentrate in order to";
 						mes "preserve the natural beauty";
 						mes "of these gorgeous flowers...";
@@ -1067,7 +1067,7 @@ lhz_in02,91,38,5	script	Margaret Mary#LhzHat	90,{
 			next;
 			mes "[Margaret Mary]";
 			mes "Please bring me";
-			mes "^3131FF10 2 Carat Diamonds^000000,";
+			mes "^3131FF10 2carat Diamonds^000000,";
 			mes "^3131FF3 Witherless Roses^000000,";
 			mes "^3131FF1 White Dyestuffs^000000 and";
 			mes "^3131FF50,000 zeny^000000 if you would";
@@ -1297,7 +1297,7 @@ lighthalzen,182,89,0	script	Relaxed-Looking Lady	91,{
 				mes "forgot? Oh dear,";
 				mes "let me try to remember.";
 				mes "I didn't forget too, did I?";
-				mes "Oh next;, I remember now...";
+				mes "Oh wait, I remember now...";
 				next;
 				mes "[Achiha]";
 				mes "^0000FF1 Green Lace^000000,";
@@ -1369,7 +1369,7 @@ lighthalzen,182,89,0	script	Relaxed-Looking Lady	91,{
 				mes "forgot? Oh dear,";
 				mes "let me try to remember.";
 				mes "I didn't forget too, did I?";
-				mes "Oh next;, I remember now...";
+				mes "Oh wait, I remember now...";
 				next;
 				mes "[Achiha]";
 				mes "^0000FF1 Green Lace^000000,";
@@ -1413,7 +1413,7 @@ gl_prison1,137,138,5	script	Zealotus#LhzHat	1200,{
 				{
 					case 1:
 						mes "[Zealotus]";
-						mes "However, in my lust for power, I may have inadventently crushed";
+						mes "However, in my lust for power, I may have inadvertently crushed";
 						mes "the spirits of my beloved a little too harshly. His pride crumbled,";
 						mes "my man even cowers in front of the humans! It pains me to see it.";
 						next;
@@ -1487,7 +1487,7 @@ gl_prison1,137,138,5	script	Zealotus#LhzHat	1200,{
 		mes "I will need";
 		mes "^3131FF1 Cat's Eye^000000,";
 		mes "^3131FF1 Forbidden Red Candle^000000 and";
-		mes "^3131FF30 Worn-Out Magic Scrolls^000000.";
+		mes "^3131FF30 Worn-out Magic Scrolls^000000.";
 		mes "Then, I can grant you a measure";
 		mes "of my power as I've promised.";
 		set ZLMASKQ,7;
@@ -1562,7 +1562,7 @@ gl_prison1,137,138,5	script	Zealotus#LhzHat	1200,{
 		mes "I will need";
 		mes "^3131FF1 Cat's Eye^000000,";
 		mes "^3131FF1 Forbidden Red Candle^000000 and";
-		mes "^3131FF30 Worn-Out Magic Scrolls^000000.";
+		mes "^3131FF30 Worn-out Magic Scrolls^000000.";
 		mes "Then, I can grant you a measure";
 		mes "of my power as I've promised.";
 		close;
@@ -1665,7 +1665,7 @@ gl_prison1,97,104,1	script	Phendark#LhzHat	1202,{
 		mes "Oh! That stinging pain";
 		mes "that burns with bloodlust!";
 		mes "It's almost as good as";
-		mes "Zealtos's whip of love!";
+		mes "Zealotus's whip of love!";
 		next;
 		mes "[Phendark]";
 		mes "Zealotus...";
@@ -1939,7 +1939,7 @@ gl_prison1,97,104,1	script	Phendark#LhzHat	1202,{
 								close;
 							case 2:
 								mes "^3131FF[" + strcharinfo(0) + "]^000000";
-								mes "But know that I think";
+								mes "But now that I think";
 								mes "about it, maybe you look";
 								mes "much tougher than that";
 								mes "Bloody Murderer guy.";
@@ -2039,7 +2039,7 @@ gl_prison1,100,48,5	script	Rybio#LhzHat	1201,{
 				next;
 				mes "[Rybio]";
 				mes "Since Phendark's pretty big, and he's acting like a total wuss, you";
-				mes "you should probably get him to eat ^3131FF369 Dark Crystal Fragments^000000. Don't";
+				mes "should probably get him to eat ^3131FF369 Dark Crystal Fragments^000000. Don't";
 				mes "worry, you should be able to find those all over Midgard.";
 				next;
 				mes "[Rybio]";
@@ -2074,7 +2074,7 @@ gl_prison1,100,48,5	script	Rybio#LhzHat	1201,{
 		mes "by getting him to eat";
 		mes "^3131FF369 Dark Crystal Fragments^000000";
 		mes "to sort of stir up the demon";
-		mes "that sleeping within, you know?";
+		mes "that's sleeping within, you know?";
 		close;
 	}
 	else if(ZLMASKQ == 4)
@@ -2207,7 +2207,7 @@ airport,148,41,3	script	Freight Manager#toast	852,{
 						mes "[Kirishu]";
 						mes "You know, it's hard to";
 						mes "believe that Einbroch has";
-						mes "become a major industrial";
+						mes "become a major industrial city";
 						mes "so quickly. I guess it's the";
 						mes "result of the demand for the";
 						mes "ores mined over in Einbech.";

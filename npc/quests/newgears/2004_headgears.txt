@@ -438,7 +438,7 @@ prontera,165,232,3	script	Nephia#1	744,{
 	if (Sex == SEX_MALE) {
 		if (select("Um, lady, I'm a dude.:^FF66CCOoh~! You're right!^000000") == 1) {
 			mes "["+ strcharinfo(0) +"]";
-			mes "Woman, can't you that I'm a man?";
+			mes "Woman, can't you see that I'm a man?";
 			next;
 			mes "[Nephia]";
 			mes "Awww...";
@@ -546,7 +546,7 @@ comodo,237,217,5	script	Meruntei#1	732,{
 	mes "You could just bring...";
 	mes "1 ^FF0000Indian Fillet^000000,";
 	mes "1 ^FF0000Striped Hairband^000000,";
-	mes "10 ^FF0000PecoPeco Feather^000000";
+	mes "10 ^FF0000Peco Peco Feather^000000";
 	mes "and ^FF000010,000 zeny!";
 	next;
 	mes "[Meruntei]";
@@ -573,7 +573,7 @@ geffen,67,87,3	script	Ipore#1	700,{
 	}
 	if (countitem(921) > 299) {
 		mes "[Ipore]";
-		mes "Wow! Did you really gather these 300 Mushroom Spores all by yoruself? Nice! Now it's time to use my magic~";
+		mes "Wow! Did you really gather these 300 Mushroom Spores all by yourself? Nice! Now it's time to use my magic~";
 		next;
 		mes "^3355FF*Sprinkle Sprinkle*";
 		mes "Ipore pours the Mushroom Spores onto your head.^000000";
@@ -762,7 +762,7 @@ yuno,241,52,3	script	Old Blacksmith#hgear	813,{
 						specialeffect EF_REPAIRWEAPON;
 						next;
 						mes "[Hatbyr Mhore]";
-						mes "There you go, buddy. I am proud to say this is my masterpiece. I call it... 'Devil Wing Ears!'";
+						mes "There you go, buddy. I am proud to say this is my masterpiece. I call it... 'Evil Wing Ears!'";
 						delitem 2255,1; //Satanic_Chain
 						delitem 2286,1; //Elven_Ears
 						set Zeny, Zeny-20000;
@@ -773,7 +773,7 @@ yuno,241,52,3	script	Old Blacksmith#hgear	813,{
 						close;
 					}
 					mes "[Hatbyr Mhore]";
-					mes "I'm sorry buddy, but I can't make this item without the stuff I need. Remember I need 1 Devil Wing, 1 Elven Ears and 20,000 zeny.";
+					mes "I'm sorry buddy, but I can't make this item without the stuff I need. Remember I need 1 Evil Wing, 1 Elven Ears and 20,000 zeny.";
 					close;
 				}
 			}
@@ -804,7 +804,7 @@ yuno,241,52,3	script	Old Blacksmith#hgear	813,{
 			mes "[Hatbyr Mhore]";
 			mes "Aha~ Good good good.";
 			mes "Let's see let's see...";
-			mes "1 Devil Wing";
+			mes "1 Evil Wing";
 			mes "1 Elven Ears...";
 			next;
 			mes "[Hatbyr Mhore]";
@@ -832,7 +832,7 @@ yuno,241,52,3	script	Old Blacksmith#hgear	813,{
 						next;
 						mes "[Hatbyr Mhore]";
 						mes "There you go, buddy.";
-						mes "I am proud to say this is my masterpiece. Please take this item. I call it... 'Devil Wing Ears!'";
+						mes "I am proud to say this is my masterpiece. Please take this item. I call it... 'Evil Wing Ears!'";
 						delitem 2255,1; //Satanic_Chain
 						delitem 2286,1; //Elven_Ears
 						set Zeny, Zeny-20000;
@@ -843,7 +843,7 @@ yuno,241,52,3	script	Old Blacksmith#hgear	813,{
 						close;
 					}
 					mes "[Hatbyr Mhore]";
-					mes "I'm sorry buddy, but I can't make this item without having the things I need. Remember, I need 1 Devil Wing, 1 Elven Ears and 20,000 zeny.";
+					mes "I'm sorry buddy, but I can't make this item without having the things I need. Remember, I need 1 Evil Wing, 1 Elven Ears and 20,000 zeny.";
 					close;
 				}
 			}
@@ -930,7 +930,7 @@ yuno,241,52,3	script	Old Blacksmith#hgear	813,{
 		mes "[Hatbyr Mhore]";
 		mes "I was thinking...";
 		mes "Elven Ears are great...";
-		mes "And everyone loves Angel Wing or Devil Wing. Wouldn't it be totally fab if I could combine the Elven Ears with one of the wings?!";
+		mes "And everyone loves Angel Wing or Evil Wing. Wouldn't it be totally fab if I could combine the Elven Ears with one of the wings?!";
 		next;
 		if (select("Give me more information.:Yeah, I will think about it.") == 1) {
 			mes "[Hatbyr Mhore]";
@@ -944,8 +944,8 @@ yuno,241,52,3	script	Old Blacksmith#hgear	813,{
 			mes "^4d4dff20,000 zeny^000000.";
 			next;
 			mes "[Hatbyr Mhore]";
-			mes "For creating Devil Wing Ears,";
-			mes "I need 1 ^4d4dffDevil Wing^000000,";
+			mes "For creating Evil Wing Ears,";
+			mes "I need 1 ^4d4dffEvil Wing^000000,";
 			mes "1 ^4d4dffElven Ears^000000 and";
 			mes "^4d4dff20,000 zeny^000000.";
 			next;
@@ -1131,7 +1131,7 @@ xmas,175,156,3	script	Fuzzy Fuzz#1	712,{
 	next;
 	mes "[Fuzzy Fuzz]";
 	if (Sex == SEX_MALE) {
-		mes "The 'Teddybear Hat' can't be worn by just anyone, since it's cuddling powers are easily abused.";
+		mes "The 'Teddybear Hat' can't be worn by just anyone, since its cuddling powers are easily abused.";
 		next;
 		mes "[Fuzzy Fuzz]";
 		mes "But I sense that you are an adventurer with a pure heart and would not use the Teddybear Hat for selfish gain.";
@@ -1236,7 +1236,7 @@ payon_in03,8,193,4	script	Nanhyang#1	77,{
 		mes "[Nanhyang]";
 		mes "If the ^FF0000'Book' and 'Apple of Archer' items you have brought to make a 'Model Training Hat' was ^FF0000upgraded^000000, after I create the hat out of the book, ^FF0000these upgrades, including compounded cards, will be lost.^000000";
 		next;
-		mes "[Hanhyang]";
+		mes "[Nanhyang]";
 		mes "So would you like to create the Model Training Hat right now?";
 		next;
 		if (select("Create:Cancel") == 1) {
@@ -1340,7 +1340,7 @@ geffen,83,189,5	script	Seth#1	716,{
 	emotion ET_SMILE;
 	next;
 	mes "[Seth]";
-	mes "Today at school, I learned how to make a paper flower! The flower was sort of hard, but now I can do it! Then I made a tiny tiny flower and put in on my head~";
+	mes "Today at school, I learned how to make a paper flower! The flower was sort of hard, but now I can do it! Then I made a tiny tiny flower and put it on my head~";
 	emotion ET_THROB;
 	next;
 	if (countitem(2278) > 0 && countitem(975) > 0) {
@@ -1392,7 +1392,7 @@ geffen,83,189,5	script	Seth#1	716,{
 			mes "I'm gonna make one for my little sister~! And everybody I love!";
 			next;
 			mes "[Seth]";
-			mes "If you want to see me make another one, just bring more Scarlet Dyestuffs and Mr.Smile, okay? Bye bye~!";
+			mes "If you want to see me make another one, just bring more Scarlet Dyestuffs and Mr. Smile, okay? Bye bye~!";
 			close;
 		case 2:
 			mes "[Seth]";
@@ -1418,7 +1418,7 @@ geffen,83,189,5	script	Seth#1	716,{
 	else {
 		mes "[Seth]";
 		mes "You want me to show you? Huh?";
-		mes "I can do it you want!";
+		mes "I can do it if you want!";
 		next;
 		mes "[Seth]";
 		mes "Uh oh...";
@@ -1573,7 +1573,7 @@ xmas_in,35,30,3	script	Hat Merchant#zero	797,{
 	case 3:
 		if (countitem(2248) > 0 && countitem(7030) > 107 && countitem(7194) > 107 && countitem(7120) > 3) {
 			mes "[Mad Hatter]";
-			mes "I take a Western Grace, add some manliness, um, do some finangling, and Voila~! A Cowboy Hat!";
+			mes "I take a Western Grace, add some manliness, um, do some finagling, and Voila~! A Cowboy Hat!";
 			next;
 			mes "[Mad Hatter]";
 			mes "It's a hat for adventure and exploration. Although it's a manly hat like no other, with a manly factor of 9, it also looks great on girls.";
@@ -1632,7 +1632,7 @@ xmas_in,35,30,3	script	Hat Merchant#zero	797,{
 			next;
 			mes "[Mad Hatter]";
 			mes "Oh wait! Please check one thing before we start.";
-			mes "If the Straw Hat you use to creating this hat was upgraded, any cards or upgrades in this hat will be lost once I make the Sombrero.";
+			mes "If the Straw Hat you use to create this hat was upgraded, any cards or upgrades in this hat will be lost once I make the Sombrero.";
 			next;
 			mes "[Mad Hatter]";
 			mes "To be safe, I suggest you put everything you don't need to make this hat into Kafra Storage.";
@@ -1680,7 +1680,7 @@ xmas_in,35,30,3	script	Hat Merchant#zero	797,{
 		if (countitem(2226) > 0 && countitem(7038) > 499) {
 			mes "[Mad Hatter]";
 			mes "A Beanie...!";
-			mes "Whaddup, broham. This hat keeps your head toasty, but let's you play things cool with your homeys. And, um, fly girls.";
+			mes "Whaddup, broham. This hat keeps your head toasty, but lets you play things cool with your homeys. And, um, fly girls.";
 			next;
 			mes "[Mad Hatter]";
 			mes "Oh wait! Please check one thing before we start.";
@@ -1905,7 +1905,7 @@ alde_alche,88,180,0	script	Muscle Man#Alarm Mask	748,{
 	if (checkweight(1201,1) == 0) {
 		mes "[Muscle Man]";
 		mes "Hmmm...";
-		mes "It's seems you're carrying too much stuff for me to give anything to you.";
+		mes "It seems you're carrying too much stuff for me to give anything to you.";
 		next;
 		mes "[Muscle Man]";
 		mes "Talk to me again after you've freed up some of your inventory space by putting some of your things into the Kafra Storage.";
@@ -1939,7 +1939,7 @@ alde_alche,88,180,0	script	Muscle Man#Alarm Mask	748,{
 			next;
 			mes "[Muscle Man]";
 			mes "Alright...";
-			mes "Now I can use this Mr.Scream and all these clock hands to continue my testing.";
+			mes "Now I can use this Mr. Scream and all these Needles of Alarm to continue my testing.";
 			next;
 			delitem 1095,3000; //Needle_Of_Alarm
 			delitem 2288,1; //Mr_Scream
@@ -1949,12 +1949,12 @@ alde_alche,88,180,0	script	Muscle Man#Alarm Mask	748,{
 			next;
 			mes "[Muscle Man]";
 			mes "Well then... Farewell!";
-			mes "Don't forget to bring me more Mr.Screams and clock hands if you find more of them!";
+			mes "Don't forget to bring me more Mr. Screams and Needles of Alarm if you find more of them!";
 			close;
 		}
 		mes "[Muscle Man]";
 		mes "Hmmm...?";
-		mes "That's funny, I thought you would have that Mr. Scream mask and all those clock hands by now...";
+		mes "That's funny, I thought you would have that Mr. Scream mask and all those Needles of Alarm by now...";
 		close;
 	}
 	mes "[Muscle Man]";
@@ -1962,22 +1962,22 @@ alde_alche,88,180,0	script	Muscle Man#Alarm Mask	748,{
 	mes "Not everyone is fortunate to have a magnificent, flawless physique. There are people in this world that have tragically lost appendages in accidents.";
 	next;
 	mes "[Muscle Man]";
-	mes "When I realized this, I decided to help these people and began to research technology for artificial limbs. My studies have lead me to Alarms and their own mechanical limbs known as 'Ruimento.'";
+	mes "When I realized this, I decided to help these people and began to research technology for artificial limbs. My studies have led me to Alarms and their own mechanical limbs known as 'Ruimento.'";
 	next;
 	mes "[Muscle Man]";
 	mes "The Alarms, and their 'Ruimento,' are made from an ancient mysterious technology. You can only find these in the Clock Tower.";
 	next;
 	mes "[Muscle Man]";
-	mes "So I am trying to research a method to reproduce Ruimetto, except in a smaller form for the human body. If I'm successful, it would be a medical miracle!";
+	mes "So I am trying to research a method to reproduce Ruimento, except in a smaller form for the human body. If I'm successful, it would be a medical miracle!";
 	next;
 	mes "[Muscle Man]";
 	mes "However, I need help in completing my research. Hence, the reason I've told you my story, adventurer.";
 	next;
 	mes "[Muscle Man]";
-	mes "I desperately need materials to continuing testing so that I can develop a prototype. I'll need ^0000FFClock Hand^000000 from Alarms and ^0000FFMr. Scream^000000 in order to continue my research.";
+	mes "I desperately need materials to continue testing so that I can develop a prototype. I'll need ^0000FFNeedle of Alarm^000000 from Alarms and ^0000FFMr. Scream^000000 in order to continue my research.";
 	next;
 	mes "[Muscle Man]";
-	mes "I would collect these things myself but everytime I go up to the Clock Tower, I can't bear to break the Alarms, and just stare in awe at their mechanical, masculine physiques.";
+	mes "I would collect these things myself but every time I go up to the Clock Tower, I can't bear to break the Alarms, and just stare in awe at their mechanical, masculine physiques.";
 	next;
 	mes "[Muscle Man]";
 	mes "So...";
@@ -2001,7 +2001,7 @@ alde_alche,88,180,0	script	Muscle Man#Alarm Mask	748,{
 		mes "[Muscle Man]";
 		mes "Okay, here's the deal.";
 		mes "Bring me...";
-		mes "^0000FF3000 Clock Hand^000000 and";
+		mes "^0000FF3000 Needle of Alarm^000000 and";
 		mes "^0000FF1 Mr. Scream^000000.";
 		next;
 		mes "[Muscle Man]";
@@ -2021,7 +2021,7 @@ alde_alche,88,180,0	script	Muscle Man#Alarm Mask	748,{
 	next;
 	mes "[Muscle Man]";
 	mes "But listen, I'll need:";
-	mes "^0000FF3000 Clock Hand^000000 and";
+	mes "^0000FF3000 Needle of Alarm^000000 and";
 	mes "^0000FF1 Mr. Scream^000000";
 	mes "in order to continue my research.";
 	next;
@@ -2139,7 +2139,7 @@ morocc,273,79,4	script	Educated Traveller	99,{
 				next;
 				mes "[Lee Hester]";
 				mes "There you go. *Phew~*";
-				mes "Your own 'Drooping Cat' hat, powered by a scientific principle! Also, would you mind if I keep that Desert Wolf Claw? Heh heh, thanks~";
+				mes "Your own 'Drooping Cat' hat, powered by a scientific principle! Also, would you mind if I keep that Claw of Desert Wolf? Heh heh, thanks~";
 				delitem 2233,1; //Circlet_
 				delitem 983,1; //Black_Dyestuffs
 				delitem 7206,300; //Black_Kitty_Doll
@@ -2211,7 +2211,7 @@ morocc,273,79,4	script	Educated Traveller	99,{
 				next;
 				mes "[Lee Hester]";
 				mes "There you go. *Phew~*";
-				mes "Your own 'Smokie Leaf' hat, powered by a scientific principle! Also, would you mind if I keep that Desert Wolf Claw? Heh heh, thanks~";
+				mes "Your own 'Smokie Leaf' hat, powered by a scientific principle! Also, would you mind if I keep that Claw of Desert Wolf? Heh heh, thanks~";
 				delitem 945,600; //Raccoon_Leaf
 				delitem 7030,1; //Claw_Of_Desert_Wolf
 				getitem 5064,1; //Leaf_Headgear
@@ -2237,7 +2237,7 @@ morocc,273,79,4	script	Educated Traveller	99,{
 				mes "What happens if you're wearing no colors? If my ^333333*ahem*^000000 hypothesis is correct, you wouldn't feel any heat if you were invisible!";
 				next;
 				mes "[Lee Hester]";
-				mes "That's why I've created this Racoon Leaf, in an attempt to imitate Smokie's uncanny invisibility powers.";
+				mes "That's why I've created this Raccoon Leaf, in an attempt to imitate Smokie's uncanny invisibility powers.";
 				next;
 				mes "[Lee Hester]";
 				mes "It...";
@@ -2286,7 +2286,7 @@ morocc,273,79,4	script	Educated Traveller	99,{
 				next;
 				mes "[Lee Hester]";
 				mes "There you go. *Phew~*";
-				mes "Your own 'Lazy Smokie' hat, powered by a scientific principle! Also, would you mind if I keep that Desert Wolf Claw? Heh heh, thanks~";
+				mes "Your own 'Lazy Smokie' hat, powered by a scientific principle! Also, would you mind if I keep that Claw of Desert Wolf? Heh heh, thanks~";
 				delitem 1026,1000; //Acorn
 				delitem 7065,100; //Sea_Otter_Leather
 				delitem 945,10; //Raccoon_Leaf
@@ -2301,7 +2301,7 @@ morocc,273,79,4	script	Educated Traveller	99,{
 				mes "a 'Lazy Smokie?'";
 				next;
 				mes "[Lee Hester]";
-				mes "I know, I know, having a Racoon on your head sounds ridiculous, but it makes a certain sort of sense if you'll just hear me out.";
+				mes "I know, I know, having a Raccoon on your head sounds ridiculous, but it makes a certain sort of sense if you'll just hear me out.";
 				next;
 				mes "[Lee Hester]";
 				mes "So I learned from an issue of 'Funtime Kid Science' at Juno Library that different colors absorb or reflect sunlight.";
@@ -2371,7 +2371,7 @@ morocc,273,79,4	script	Educated Traveller	99,{
 				next;
 				mes "[Lee Hester]";
 				mes "There you go. *Phew~*";
-				mes "Your own 'Blue Fish' hat, powered by a scientific principle! Also, would you mind if I keep that Desert Wolf Claw? Heh heh, thanks~";
+				mes "Your own 'Blue Fish' hat, powered by a scientific principle! Also, would you mind if I keep that Claw of Desert Wolf? Heh heh, thanks~";
 				delitem 624,1; //Rotten_Fish
 				delitem 959,300; //Rotten_Scale
 				delitem 551,50; //Shusi
@@ -2559,7 +2559,7 @@ pay_dun03,48,84,4	script	Nine Tails#Kitsune Man	762,{
 		next;
 		mes "[Nine Tails]";
 		mes "I need...";
-		mes "^0000FF999^000000 ^FF0000Nine Tail^000000";
+		mes "^0000FF999^000000 ^FF0000Nine Tails^000000";
 		mes "in order to cast the Fox Resurrection spell.";
 		next;
 		mes "[Nine Tails]";
@@ -2567,7 +2567,7 @@ pay_dun03,48,84,4	script	Nine Tails#Kitsune Man	762,{
 		mes "You want some sort of reward for whatever mayhem you cause. Alright then...";
 		next;
 		mes "[Nine Tails]";
-		mes "I will give you this ^0000FFKitsune Mask^000000 if you bring me what I asked. How does that sound? Remember, ^0000FF999 ^FF0000Nine Tail^000000.";
+		mes "I will give you this ^0000FFKitsune Mask^000000 if you bring me what I asked. How does that sound? Remember, ^0000FF999 ^FF0000Nine Tails^000000.";
 		close;
 	}
 	set getvariableofnpc(.MyMobs2,"SpawnManager#Kitsune"),1;
@@ -2666,7 +2666,7 @@ OnTouch_:
 				close;
 			}
 			mes "[Orc Warrior]";
-			mes "You dare invite an Orc to conversation?! We Orcs are a savage race! Born out suffering, we only live to fight and do battle!";
+			mes "You dare invite an Orc to conversation?! We Orcs are a savage race! Born out of suffering, we only live to fight and do battle!";
 			next;
 			mes "[Orc Warrior]";
 			mes "Talk with humans?!";
@@ -2753,7 +2753,7 @@ OnTouch_:
 			next;
 			mes "[Orc Warrior]";
 			mes "Curse you, human.";
-			mes "You have shall your 'conversation.'";
+			mes "You shall have your 'conversation.'";
 			next;
 			mes "[Orc Warrior]";
 			mes "I hate humans! In fact, all Orcs hate humans! Hate you hate you hate you with a passion!";
@@ -2841,7 +2841,7 @@ OnTouch_:
 		if (countitem(909) > 999) {
 			mes "[Orc Warrior]";
 			mes ".....";
-			mes "Again, human, you confound me with your stubborness. I see that humans are masochists. Or just like to annoy Orcs by making them count a thousand Jellopies.";
+			mes "Again, human, you confound me with your stubbornness. I see that humans are masochists. Or just like to annoy Orcs by making them count a thousand Jellopies.";
 			next;
 			mes "[Orc Warrior]";
 			mes "*sigh* Let me count...";
@@ -2906,7 +2906,7 @@ OnTouch_:
 			mes "*Sigh* I suppose it's time for our conversation.";
 			next;
 			mes "[Orc Warrior]";
-			mes "Once upon a time, Orcs and humans were allies. I... I miss those times. But it's no use to long for old comraderies. It's impossible to clear up such misunderstandings from ages ago...";
+			mes "Once upon a time, Orcs and humans were allies. I... I miss those times. But it's no use to long for old camaraderies. It's impossible to clear up such misunderstandings from ages ago...";
 			next;
 			mes "[Orc Warrior]";
 			mes "There are too many wicked humans that have pursued wealth and fame at any cost. They don't understand ideals like honor and loyalty, and use any means to get whatever they want.";
@@ -3029,10 +3029,10 @@ OnTouch_:
 			mes "Sometimes, a few Orcs are born among us, possessing phenomenal strength and talent. It is rumored that they could compete with 10,000 warriors at a time...";
 			next;
 			mes "[Orc Warrior]";
-			mes "They are the best warriors of the Orc tribe, and are known to you as Orc Heroes. Not only are they the strongest ones among us, but they also our leaders in battle.";
+			mes "They are the best warriors of the Orc tribe, and are known to you as Orc Heroes. Not only are they the strongest ones among us, but they are also our leaders in battle.";
 			next;
 			mes "[Orc Warrior]";
-			mes "As proof of their status, Orc Heroes are given Vouchers of Orcish Hero, as well as special swords that are only allowed to be used by our heroes.";
+			mes "As proof of their status, Orc Heroes are given Heroic Emblems, as well as special swords that are only allowed to be used by our heroes.";
 			next;
 			mes "[Orc Warrior]";
 			mes "That sword can tear the sky, sever the earth and make a waterfall flow backwards.";
@@ -3128,7 +3128,7 @@ OnTouch_:
 			mes "You may recognize those cursed Orcs by their shrunken bodies and long teeth.";
 			next;
 			mes "[Orc Warrior]";
-			mes "We call these cursed Orcs Zenorc. They are forced to live inside of caves or dungeons, away from from honorable Orcs. It's difficult to believe that Zenorcs were once one of us...";
+			mes "We call these cursed Orcs Zenorc. They are forced to live inside of caves or dungeons, away from honorable Orcs. It's difficult to believe that Zenorcs were once one of us...";
 			next;
 			mes "[Orc Warrior]";
 			mes "I don't think there is a curse which transforms humans into a totally ugly creature depending on their deeds. So it is difficult to tell which humans are honorable...";
@@ -3162,13 +3162,13 @@ OnTouch_:
 			mes "Considering the stories about my tribe, it's enough for me if you just listen. However, merely listening is totally different from having the experience as your own.";
 			next;
 			mes "[Orc Warrior]";
-			mes "I suggest you that you experience more battles with the many different Orcs out there. That's the best way of understanding and learning about the Orc tribe.";
+			mes "I suggest that you experience more battles with the many different Orcs out there. That's the best way of understanding and learning about the Orc tribe.";
 			next;
 			delitem 909,1000; //Jellopy
 			set orcs_hero_hat,11;
 			getitem 1304,1; //Orcish_Axe
 			mes "[Orc Warrior]";
-			mes "This is a small token of my gratitue. This axe used to aid me in many battles and is very precious to me. I hope you will take care of this.";
+			mes "This is a small token of my gratitude. This axe used to aid me in many battles and is very precious to me. I hope you will take care of this.";
 			next;
 			mes "[Orc Warrior]";
 			mes "You have made a lot of effort to show me respect, despite being a human. Now, if you want to learn more about Orcs, feel free to come back anytime, my friend.";
@@ -3195,11 +3195,11 @@ OnTouch_:
 				mes "You must have learned much about the Orc's spirit of battle by seeing it for yourself firsthand.";
 				next;
 				mes "[Orc Warrior]";
-				mes "These Orchish Vouchers you have been collecting are the true token of Orc warriors. We recognize an Orc who won over 1,000 battles as a true Orc Warrior.";
+				mes "These Orcish Vouchers you have been collecting are the true token of Orc warriors. We recognize an Orc who won over 1,000 battles as a true Orc Warrior.";
 				next;
 				mes "[Orc Warrior]";
 				mes "Still...";
-				mes "You're a human, so I don't give we can give you that honor so easily...";
+				mes "You're a human, so I don't think we can give you that honor so easily...";
 				next;
 				mes "[Orc Warrior]";
 				mes "Alright...";
@@ -3257,7 +3257,7 @@ OnTouch_:
 			mes "You've come back...";
 			mes "It doesn't seem that you've accomplished your goal yet, but I do not expect you to defeat 10,000 Orc Warriors so easily.";
 			next;
-			mes "[Orc Warrrior]";
+			mes "[Orc Warrior]";
 			mes "If you wish, you may rest here. " + orcs_hero_hat2 + " victories over Orc Warriors are recognized by our tribe.";
 			next;
 			mes "[Orc Warrior]";
@@ -3538,7 +3538,7 @@ OnTouch_:
 					next;
 					mes "[Orc Hero]";
 					mes "Wait...";
-					mes "Isn't that an Orc Warrior's Helm...?";
+					mes "Isn't that an Orc Helm...?";
 					next;
 					mes "[Orc Hero]";
 					mes "Wait a second...";

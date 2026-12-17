@@ -68,7 +68,7 @@ rachel,91,273,8	script	?	930,{
 	mes "Shushhh! Don't let my enemy know where I am!";
 	next;
 	mes "[?]";
-	mes "Err? You are a my kind person.";
+	mes "Err? You are my kind of person.";
 	mes "So, you are running away from something,";
 	mes "and you want to hide your identity, am I right?";
 	mes "Yeah...I guess that I am right... Giggle giggle.";
@@ -88,7 +88,7 @@ rachel,91,273,8	script	?	930,{
 	mes "You may leave now.";
 	mes "Somehow we can be so helpful to each other.";
 	mes "Once you finish gathering all the material,";
-	mes "come back without anyone knowning. Giggle giggle.";
+	mes "come back without anyone knowing. Giggle giggle.";
 	close;
 }
 
@@ -177,10 +177,10 @@ rachel,152,131,3	script	Sakjul	928,{
 	if (select("Yes, sir!:No.") == 1) {
 		mes "[Sakjul]";
 		mes "Ah! I like your answer!";
-		mes "Lately, I found it very hard to see a diciplined young man like you.";
-		mes "Unfortunately, even you are not yet diciplined as well as I expect!";
+		mes "Lately, I found it very hard to see a disciplined young man like you.";
+		mes "Unfortunately, even you are not yet disciplined as well as I expect!";
 		mes "Hmm....Oh, yes, probably ^FF0000Feather Beret^000000";
-		mes "might help you to look more diciplined.";
+		mes "might help you to look more disciplined.";
 		next;
 		mes "[Sakjul]";
 		mes "I like to compliment your attitude.";
@@ -225,7 +225,7 @@ hugel,147,103,3	script	Ghenirhemin	897,{
 			specialeffect EF_FORESTLIGHT2;
 			mes "[Ghenirhemin]";
 			mes "Ah...ahahaha, we've made it! We've made it!";
-			mes "Valkyre's Helm...We've recreated Valkyre's Helm,";
+			mes "Valkyrie Helm...We've recreated Valkyrie Helm,";
 			mes "a glorious godly armor!";
 			mes "Ah...does this mean...?";
 			next;
@@ -236,7 +236,7 @@ hugel,147,103,3	script	Ghenirhemin	897,{
 			mes "[Ghenirhemin]";
 			mes "Thank you so much for giving me a chance to participate in this.";
 			mes "I am sure that my ancestors in heaven will be glad";
-			mes "to see this successful recreation of Valkyre's Helm.";
+			mes "to see this successful recreation of Valkyrie Helm.";
 			mes "Hahahahaha!";
 			next;
 			mes "[Ghenirhemin]";
@@ -250,7 +250,7 @@ hugel,147,103,3	script	Ghenirhemin	897,{
 			mes "[Ghenirhemin]";
 			mes "May God bless this adventurer";
 			mes "who has written new history.";
-			mes "I, Gheirhemin pray to god for his safe journey";
+			mes "I, Ghenirhemin pray to god for his safe journey";
 			mes "who is now heading toward the new history.";
 			close;
 		}
@@ -274,7 +274,7 @@ hugel,147,103,3	script	Ghenirhemin	897,{
 			next;
 			set moza_valkylie,5;
 			mes "[Ghenirhemin]";
-			mes "We are now witnessess of the God's grace...ah....";
+			mes "We are now witnesses of the God's grace...ah....";
 			close;
 		}
 		mes "[Ghenirhemin]";
@@ -335,14 +335,14 @@ hugel,147,103,3	script	Ghenirhemin	897,{
 	else if (moza_valkylie == 2) {
 		mes "[Ghenirhemin]";
 		mes "Please bring me";
-		mes "^FF00001 Sage Worm Card, 1Argiope Card,";
+		mes "^FF00001 Sage Worm Card, 1 Argiope Card,";
 		mes "^FF00001 Dryad Card, 1 Wooden Golem Card,";
 		mes "^FF00001 Bongun Card, 1 Pirate Skeleton Card,";
 		mes "^FF00001 Marduk Card, 1 Hode Card,";
 		mes "^FF00001 Elder Card, 1 Nightmare Terror Card,^000000";
 		next;
 		mes "[Ghenirhemin]";
-		mes "^FF00001,000 Rune of the Darkness,";
+		mes "^FF00001,000 Rune of Darkness,";
 		mes "^FF00001,000 Bloody Rune,";
 		mes "^FF0000and the helm price, 10,000,000 zeny^000000.";
 		next;
@@ -365,7 +365,7 @@ hugel,147,103,3	script	Ghenirhemin	897,{
 		mes "Yes, it is surely understandable.";
 		mes "If you have travelled many places,";
 		mes "and heard many stories, you would know what this is.";
-		mes "Yes, it is ^FF0000Valkyre's Helm^000000.";
+		mes "Yes, it is ^FF0000Valkyrie Helm^000000.";
 		next;
 		mes "[Ghenirhemin]";
 		mes "A legendary helm only allowed to men";
@@ -395,7 +395,7 @@ hugel,147,103,3	script	Ghenirhemin	897,{
 		mes "[Ghenirhemin]";
 		mes "So, what do you say?";
 		mes "I think that I have an eye for right men.";
-		mes "I feel that you will be able to fully recreate this Valkyre's Helm";
+		mes "I feel that you will be able to fully recreate this Valkyrie Helm";
 		mes "as well as use it to its full potential.";
 		next;
 		if (select("Sure.:No, thanks.") == 1) {
@@ -418,7 +418,7 @@ hugel,147,103,3	script	Ghenirhemin	897,{
 			next;
 			mes "[Ghenirhemin]";
 			mes "Ancient runes are perfect to supply the power,";
-			mes "especially we need Rune of the Darkness, and Bloody Rune.";
+			mes "especially we need Rune of Darkness, and Bloody Rune.";
 			mes "Perhaps, they were chosen because of their sealed dark power";
 			mes "and bloody sticky power? That's just my guess, hahahaha!";
 			next;
@@ -435,14 +435,14 @@ hugel,147,103,3	script	Ghenirhemin	897,{
 			mes "I suggest you to write down, and memorize them.";
 			next;
 			mes "Please bring me";
-			mes "^FF00001 Sage Worm Card, 1Argiope Card,";
+			mes "^FF00001 Sage Worm Card, 1 Argiope Card,";
 			mes "1 Dryad Card, 1 Wooden Golem Card,";
 			mes "1 Bongun Card, 1 Pirate Skeleton Card,";
 			mes "1 Marduk Card, 1 Hode Card,";
 			mes "1 Elder Card, 1 Nightmare Terror Card,^000000";
 			next;
 			mes "[Ghenirhemin]";
-			mes "^FF00001,000 Rune of the Darkness,";
+			mes "^FF00001,000 Rune of Darkness,";
 			mes "1,000 Bloody Rune,";
 			mes "and the helm price, 10,000,000 zeny^000000.";
 			next;
@@ -477,7 +477,7 @@ hugel,147,103,3	script	Ghenirhemin	897,{
 		mes "You maybe understand my story.";
 		mes "Would you like to listen to my long story?";
 		mes "It may or may not be interesting to you,";
-		mes "but I gurantee that it will never bore you in either way.";
+		mes "but I guarantee that it will never bore you in either way.";
 		next;
 		if (select("Listen.:Don't listen.") == 1) {
 			mes "[Ghenirhemin]";
@@ -642,7 +642,7 @@ payon,135,320,3	script	Chungwolmang	97,{
 		mes "such a valuable item except me.";
 		mes "Anyhow, I can make 3 different masks:";
 		mes "Hahoe Mask, Bride Mask and Mythical Lion Mask.";
-		mes "Which one whould you like to have? Pick one.";
+		mes "Which one would you like to have? Pick one.";
 		next;
 		switch(select("Hahoe Mask:Bride Mask:Mythical Lion Mask")) {
 		case 1:
@@ -708,7 +708,7 @@ payon,135,320,3	script	Chungwolmang	97,{
 		next;
 		mes "[Chungwolmang]";
 		mes "I am not asking you to give it to me for free.";
-		mes "Although I can't gurantee it,";
+		mes "Although I can't guarantee it,";
 		mes "I will be able to pay back your favor sooner or later.";
 		mes "So, can I take it?";
 		next;
@@ -798,7 +798,7 @@ S_MakeMask:
 		mes "I hope that you will wear it with pride, hahaha!";
 		next;
 		mes "[Chungwolmang]";
-		mes "Aright, I need to take a rest";
+		mes "Alright, I need to take a rest";
 		mes "until I have next customer. Hahaha, bye!";
 		close;
 	}
@@ -990,7 +990,7 @@ payon_in03,139,124,3	script	Han Garam	88,{
 		mes "and ^FF0000Magistrate Hat^000000 now!";
 		mes "Oh, I can see how to make them,";
 		mes "I know what I need to make them! Everything is in my vision!";
-		mes "I feel like that I am alreadying making one!";
+		mes "I feel like that I am already making one!";
 		next;
 		mes "[Han Garam]";
 		mes "To make Ayam, I need";
