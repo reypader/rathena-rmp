@@ -128,10 +128,10 @@ prt_fild03,365,255,2	script	Ascetic#aco	89,{
 				mes "Now, your name was " + strcharinfo(0) + ", right? Excellent, thank you for visiting me.";
 				next;
 				mes "[Father Rubalkabara]";
-				mes "I believe you've been told much about Acolytes from Friar Mareusis. Plus, there's plenty of helpful people in the Prontera Sanctuary.";
+				mes "I believe you've been told much about Acolytes from Father Mareusis. Plus, there's plenty of helpful people in the Prontera Sanctuary.";
 				next;
 				mes "[Father Rubalkabara]";
-				mes "I guess there's really no need for me to teach you much. Besides, I'm sure your someone from your generation may have trouble listening to an old man like me. Hahaha~";
+				mes "I guess there's really no need for me to teach you much. Besides, I'm sure someone from your generation may have trouble listening to an old man like me. Hahaha~";
 				next;
 				mes "[Father Rubalkabara]";
 				mes "Still, lessons may come from the places you'd least expect. God loves to teach his children in strange ways. You'll see.";
@@ -285,7 +285,7 @@ prt_fild00,208,218,6	script	Ascetic#3aco	98,{
 				mes "Okay. I'll send a message to the Sanctuary that you, " + strcharinfo(0) + ", came to visit me.";
 				next;
 				mes "[Father Yosuke]";
-				mes "Now go back to the Santuary and finish becoming an Acolyte, kid.";
+				mes "Now go back to the Sanctuary and finish becoming an Acolyte, kid.";
 				close2;
 				savepoint "prt_fild00",206,230,1,1;
 				set job_acolyte_q,8;
@@ -302,7 +302,7 @@ prt_fild00,208,218,6	script	Ascetic#3aco	98,{
 				mes "" + strcharinfo(0) + ", huh? Why isn't your name on my list?";
 				next;
 				mes "[Father Yosuke]";
-				mes "You probably made a mistake. Go back to the Santuary, and check with the Bishop.";
+				mes "You probably made a mistake. Go back to the Sanctuary, and check with the Bishop.";
 				close;
 			}
 		}
@@ -325,7 +325,7 @@ prt_fild00,208,218,6	script	Ascetic#3aco	98,{
 		}
 		else {
 			mes "Do you have anything to say? Because unfortunately for you,";
-			mes "I don't any replies.";
+			mes "I don't have any replies.";
 			close;
 		}
 	}

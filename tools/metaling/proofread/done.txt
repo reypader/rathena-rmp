@@ -23,3 +23,15 @@ npc/quests/newgears/2008_headgears.txt  # wave 3
 npc/re/quests/newgears/2010_headgears.txt# wave 3
 npc/re/quests/newgears/2012_headgears.txt# wave 3
 npc/re/jobs/novice/academy.txt          # wave 3
+npc/re/quests/eden/26-40.txt            # wave 3
+npc/re/quests/eden/41-55.txt            # wave 3
+npc/re/quests/eden/56-70.txt            # wave 3
+npc/re/quests/eden/71-85.txt            # wave 3
+npc/re/quests/eden/86-90.txt            # wave 3
+npc/re/quests/eden/91-99.txt            # wave 3
+npc/re/merchants/3rd_trader.txt         # wave 3
+npc/warps/fields/abyss_warper.txt       # wave 3
+npc/re/jobs/1-1/acolyte.txt             # wave 3
+npc/quests/skills/acolyte_skills.txt    # wave 3
+npc/merchants/advanced_refiner.txt      # wave 3
+npc/re/merchants/advanced_refiner.txt   # wave 3

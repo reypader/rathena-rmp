@@ -30,7 +30,7 @@ malangdo,221,174,6	script	Holink#mal_cash	559,{
 		mes "[Holink]";
 		switch(.@part) {
 		case EQI_HEAD_TOP:
-			mes "My teacher Aragam said meow~";
+			mes "My teacher Aragham said meow~";
 			mes "There's no cure for stupidity...";
 			break;
 		case EQI_ARMOR:
@@ -61,12 +61,12 @@ malangdo,221,174,6	script	Holink#mal_cash	559,{
 	}
 	if (!getequipisenableref(.@part)) {
 		mes "[Holink]";
-		mes "Even Aragam can't refine such a thing, meow.";
+		mes "Even Aragham can't refine such a thing, meow.";
 		close;
 	}
 	if (getequiprefinerycnt(.@part) >= 10) {
 		mes "[Holink]";
-		mes "Meow~ Perfect refining. Did Aragam do this, meow?~";
+		mes "Meow~ Perfect refining. Did Aragham do this, meow?~";
 		close;
 	}
 	mes "[Holink]";
@@ -112,7 +112,7 @@ malangdo,221,174,6	script	Holink#mal_cash	559,{
 				.@price = 50000;
 				mes "Me-Meow!... A level 4 weapon...!";
 				mes "I've only seen it twice while";
-				mes "learning from Aragam... Me-Meow!!";
+				mes "learning from Aragham... Me-Meow!!";
 				break;
 			default:
 				// TODO:
@@ -189,7 +189,7 @@ malangdo,221,174,6	script	Holink#mal_cash	559,{
 		emotion ET_CHUP;
 		mes "[Holink]";
 		mes "Perfect!! Perfect, meow!!";
-		mes "I am the disciple of the refining wizard Aragam~";
+		mes "I am the disciple of the refining wizard Aragham~";
 		mes "Holink!!";
 		mes "Another day of successful refining, meow!!";
 		close;
@@ -215,7 +215,7 @@ malangdo,221,174,6	script	Holink#mal_cash	559,{
 	mes "All~ Everything~ Broken, meow...";
 	next;
 	mes "[Holink]";
-	mes "Meow.... Master Aragam once said,";
+	mes "Meow.... Master Aragham once said,";
 	mes "learn from your failures...";
 	mes "Human, this one failure will be the beginning of your success in the future.";
 	close;

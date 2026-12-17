@@ -42,7 +42,7 @@ hu_fild05,168,304,0	script	Column#abyss1	111,{
 				mes "^3355FFYou slowly insert a";
 				mes "Dragon Scale into another";
 				mes "of the column's grooves,";
-				mes "trigerring another small";
+				mes "triggering another small";
 				mes "tremor from the column.^000000";
 				specialeffect EF_WINDHIT;
 				next;
@@ -68,7 +68,7 @@ hu_fild05,168,304,0	script	Column#abyss1	111,{
 
 			case 2:
 				mes "^3355FFYou gingerly place a";
-				mes "Dragon's Canine, a Dragon";
+				mes "Dragon Canine, a Dragon";
 				mes "Scale, and a Dragon Tail into";
 				mes "your mouth and slowly begin";
 				mes "to chew. Nothing happens";
@@ -92,7 +92,7 @@ hu_fild05,171,211,0	script	Column#abyss2	111,1,1,{
 	mes "very similar to the";
 	mes "one you've seen in";
 	mes "the lake. There is";
-	mes "a conspicious blue";
+	mes "a conspicuous blue";
 	mes "groove on its surface.^000000";
 	next;
 	switch( select( "Touch the Groove","Remove Item from Groove" ) )
@@ -135,7 +135,7 @@ hu_fild05,171,211,0	script	Column#abyss2	111,1,1,{
 			mes "the column starts to shake.";
 			mes "The tremors in the ground";
 			mes "make it difficult to stand";
-			mes "steadily, but suddently you";
+			mes "steadily, but suddenly you";
 			mes "are warped somewhere else...^000000";
 			next;
 			specialeffect EF_BOWLINGBASH;

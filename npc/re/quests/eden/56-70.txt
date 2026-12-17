@@ -179,7 +179,7 @@ L_Details:
 		next;
 		mes "When I was young, I found a mysterious creature in the Izlude dungeon, I had never seen something like that before...";
 		next;
-		mes "I instantly thought it was a mermaid. I was so supprised, I have studied about mermaids in whole my life.";
+		mes "I instantly thought it was a mermaid. I was so surprised, I have studied about mermaids in whole my life.";
 		next;
 		mes "But, as I studied harder, I found that the creature was not a mermaid... yes, It wasn't beautiful at all like other mermaids...";
 		next;
@@ -200,7 +200,7 @@ L_Details:
 		next;
 		mes "So, we would like to ask for help. People, please bring us 10 Fine Sand and 30 Grit each so we can build the dam.";
 		next;
-		mes "You can get those materials from Sand Man, I wish you good luck!";
+		mes "You can get those materials from Sandman, I wish you good luck!";
 		next;
 		mes "Please confirm it to us after you complete the mission, then we will give you proper rewards.";
 		next;
@@ -228,7 +228,7 @@ L_Details:
 		next;
 		mes "Hello~~~~, Adventurers! This is Aragham, the hottest blacksmith in Morocc!";
 		next;
-		mes "Anyway, I have a son named Aragam Junior, the cute one. Haha.";
+		mes "Anyway, I have a son named Aragham Junior, the cute one. Haha.";
 		next;
 		mes "He will be attending summer camp this summer, but he doesn't know how to swim.";
 		next;
@@ -287,7 +287,7 @@ L_Details:
 		next;
 		mes "You know being a puppet master is kind of a hard job to satisfy people.";
 		next;
-		mes "People can search and see so many different things on their own thesedays.";
+		mes "People can search and see so many different things on their own these days.";
 		next;
 		mes "Their expectations are getting high, I can't satisfy them anymore.";
 		next;

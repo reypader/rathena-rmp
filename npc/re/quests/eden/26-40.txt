@@ -61,7 +61,7 @@ moc_para01,38,38,3	script	Mission [26 - 40]	857,{
 			case 1: callsub L_Quest,8274,0,"Gather Bones","Dashia","Payon","Gather '10 Skel-Bones' and give them to Dashia";
 			case 2: callsub L_Quest,8275,0,"Gather Animal Skins","Dashia","Payon","Gather '10 Bear's Footskins' and '5 Animal Skins' and give them to Dashia";
 			case 3: callsub L_Quest,8276,30,"Gather Peelings","Dashia","Payon","Gather '20 Worm Peelings' and '20 Garlets' and give them to Dashia";
-			case 4: callsub L_Quest,8277,32,"Gather Tails","Dashia","Payon","Gather '10 Yoyo Tails', '10 Acorns' and '10 Raccon Leafs' and give them to Dashia";
+			case 4: callsub L_Quest,8277,32,"Gather Tails","Dashia","Payon","Gather '10 Yoyo Tails', '10 Acorns' and '10 Raccoon Leafs' and give them to Dashia";
 			case 5: callsub L_Quest,8278,35,"Gather Cookies","Dashia","Payon","Gather '5 Well-baked Cookies' and '1 Piece of Cake' and give them to Dashia";
 			case 6: callsub L_Quest,8279,35,"Gather Mustaches","Dashia","Payon","Gather '5 Mole Whiskers' and '3 Mole Claws' and give them to Dashia";
 		}
@@ -132,7 +132,7 @@ geffen,103,42,5	script	Sponiac	99,{
 	switch(select("Hunting Poison Spore:Hunting Smokie:Hunting Elder Willow:Hunting Coco:Hunting Thara Frog")) {
 		case 1: callsub L_Quest,8266,"Hunting Poison Spore",1000,0,100,"You can find Poison Spores on the Geffen Dungeon 1F or northeast of Prontera. There are other spots but I'll leave it up to you to find out.";
 		case 2: callsub L_Quest,8267,"Hunting Smokie",1000,0,100,"You can find Smokies northeast and northwest of Geffen. Oh, also the field east of Ayothaya is good spot to find them.";
-		case 3: callsub L_Quest,8268,"Hunting Elder Willow",1000,100,110,"You can find Elder Willows northeast of Geffen, east of payon and southwest of Prontera.";
+		case 3: callsub L_Quest,8268,"Hunting Elder Willow",1000,100,110,"You can find Elder Willows northeast of Geffen, east of Payon and southwest of Prontera.";
 		case 4: callsub L_Quest,8269,"Hunting Coco",1000,200,150,"You can find Cocos around the east of Payon, southwest of Prontera and the field east of Ayothaya.";
 		case 5: callsub L_Quest,8270,"Hunting Thara Frog",1500,300,200,"You can find Thara Frogs in the Cave east of Comodo or on Turtle Island.";
 	}
@@ -194,7 +194,7 @@ moc_ruins,173,55,3	script	Dieshin Man	89,{
 	next;
 	mes "[Dieshin Man]";
 	mes "Welcome~ welcome!";
-	mes "We are the fastest delivery company, Dieshin Corperation.";
+	mes "We are the fastest delivery company, Dieshin Corporation.";
 	next;
 	mes "[Dieshin Man]";
 	mes "How can I help you?";
@@ -244,7 +244,7 @@ L_Quest:
 	case 8272:
 		mes "[Dieshin Man]";
 		mes "Ah ha! I got it!";
-		mes "Honey? It must be the Entomologist at the west of St. Capitolina Abbey, wich is northeast of Prontera who ordered the Honey.";
+		mes "Honey? It must be the Entomologist at the west of St. Capitolina Abbey, which is northeast of Prontera who ordered the Honey.";
 		break;
 	case 8273:
 		mes "[Dieshin Man]";
@@ -252,7 +252,7 @@ L_Quest:
 		mes "The blankets! It must be the biologist in the south of Lutie field who ordered the blankets.";
 		next;
 		mes "[Dieshin Man]";
-		mes "You can can go to Lutie by asking Mr. Claus in the northeastern part of Al De Baran.";
+		mes "You can go to Lutie by asking Mr. Claus in the northeastern part of Al De Baran.";
 		break;
 	}
 	next;
@@ -339,7 +339,7 @@ prt_fild03,30,254,3	script	Entomologist	83,{
 	}
 	mes "[Entomologist]";
 	mes "Have you heard about the Horn monster?";
-	mes "It's shaped like an insect with black sleek skin and it has a giant horn it's head.";
+	mes "It's shaped like an insect with black sleek skin and it has a giant horn on its head.";
 	next;
 	mes "[Entomologist]";
 	mes "Recent research came out and showed that this monster can be tamed and trained by Honey.";
@@ -531,7 +531,7 @@ payon,179,66,3	script	Dashia	931,{
 		mes "You haven't done the mission yet. Why did you come back here?";
 		next;
 		mes "[Dashia]";
-		mes "You have to bring 10 Bear's Footskins' and '5 Animal Skins!";
+		mes "You have to bring '10 Bear's Footskins' and '5 Animal Skins'!";
 		mes "You can find Bear's Footskin from Bigfoot and Animal Skin from Animals.";
 		next;
 		mes "[Dashia]";
@@ -559,10 +559,10 @@ payon,179,66,3	script	Dashia	931,{
 		mes "You can get those items from 'Piere', 'Andre', 'Deniro', 'Vitata', 'Thief Bug', 'Female Thief Bug' and 'Male Thief Bug'.";
 		next;
 		mes "[Dashia]";
-		mes "'Piere', 'Andre', 'Deniro' and 'Vitata' are in Ant Hell which is located near the Saint Darmain Fortress soutwest of Morocc.";
+		mes "'Piere', 'Andre', 'Deniro' and 'Vitata' are in Ant Hell which is located near the Saint Darmain Fortress southwest of Morocc.";
 		next;
 		mes "[Dashia]";
-		mes "'Thief Bug', 'Female Thief Bug' and 'Male Thief Bug' are int he Prontere Culvert. To get there, you need to be a volunteer of the Prontera Culvert's punitive force.";
+		mes "'Thief Bug', 'Female Thief Bug' and 'Male Thief Bug' are in the Prontera Culvert. To get there, you need to be a volunteer of the Prontera Culvert's punitive force.";
 		break;
 	case 4:
 		callsub L_Quest,8277;
@@ -614,10 +614,10 @@ payon,179,66,3	script	Dashia	931,{
 		next;
 		mes "[Dashia]";
 		mes "You can get Well-baked Cookie from 'Cookies' who wears red or green shirts.";
-		mes "For getting Piece of Cake, you should look for 'Mystcases'.";
+		mes "For getting Piece of Cake, you should look for 'Myst Cases'.";
 		next;
 		mes "[Dashia]";
-		mes "Both monsters canbe found in the Toy Factory Warehouse or Toy Monitoring Room. To get there, ask Mr. Claus in the northeastern part of Al De Baran.";
+		mes "Both monsters can be found in the Toy Factory Warehouse or Toy Monitoring Room. To get there, ask Mr. Claus in the northeastern part of Al De Baran.";
 		break;
 	case 6:
 		callsub L_Quest,8279;
@@ -632,7 +632,7 @@ payon,179,66,3	script	Dashia	931,{
 		}
 		mes "[Dashia]";
 		mes "I can see that you have a gathering mission.";
-		mes "But, where are the Mole Whiskerss and Mole Claws??";
+		mes "But, where are the Mole Whiskers and Mole Claws??";
 		next;
 		mes "[Dashia]";
 		mes "You haven't done the mission yet. Why did you come back here?";
