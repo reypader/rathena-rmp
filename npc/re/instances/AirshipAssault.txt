@@ -463,21 +463,21 @@ OnStart:
 	enablenpc instance_npcname("warp2b#air1");
 	.@label$ = instance_npcname("#airshipputmob2") + "::OnMyMobDead";
 
-	monster 'map_air1$,111,190, "Gremlins",3176,1, .@label$;
-	monster 'map_air1$,120,190, "Gremlins",3176,1, .@label$;
-	monster 'map_air1$, 97,198, "Gremlins",3176,1, .@label$;
-	monster 'map_air1$, 97,201, "Gremlins",3176,1, .@label$;
-	monster 'map_air1$, 82,191, "Gremlins",3176,1, .@label$;
-	monster 'map_air1$, 82,199, "Gremlins",3176,1, .@label$;
-	monster 'map_air1$, 66,197, "Gremlins",3176,1, .@label$;
-	monster 'map_air1$, 67,161, "Gremlins",3176,1, .@label$;
-	monster 'map_air1$, 54,173, "Gremlins",3176,1, .@label$;
-	monster 'map_air1$, 69,213, "Gremlins",3176,1, .@label$;
-	monster 'map_air1$, 43,175, "Gremlins",3176,1, .@label$;
-	monster 'map_air1$, 36,190, "Gremlins",3176,1, .@label$;
-	monster 'map_air1$, 41,202, "Gremlins",3176,1, .@label$;
-	monster 'map_air1$, 26,195, "Gremlins",3176,1, .@label$;
-	monster 'map_air1$, 20,193, "Gremlins",3176,1, .@label$;
+	monster 'map_air1$,111,190, "Gremlin",3176,1, .@label$;
+	monster 'map_air1$,120,190, "Gremlin",3176,1, .@label$;
+	monster 'map_air1$, 97,198, "Gremlin",3176,1, .@label$;
+	monster 'map_air1$, 97,201, "Gremlin",3176,1, .@label$;
+	monster 'map_air1$, 82,191, "Gremlin",3176,1, .@label$;
+	monster 'map_air1$, 82,199, "Gremlin",3176,1, .@label$;
+	monster 'map_air1$, 66,197, "Gremlin",3176,1, .@label$;
+	monster 'map_air1$, 67,161, "Gremlin",3176,1, .@label$;
+	monster 'map_air1$, 54,173, "Gremlin",3176,1, .@label$;
+	monster 'map_air1$, 69,213, "Gremlin",3176,1, .@label$;
+	monster 'map_air1$, 43,175, "Gremlin",3176,1, .@label$;
+	monster 'map_air1$, 36,190, "Gremlin",3176,1, .@label$;
+	monster 'map_air1$, 41,202, "Gremlin",3176,1, .@label$;
+	monster 'map_air1$, 26,195, "Gremlin",3176,1, .@label$;
+	monster 'map_air1$, 20,193, "Gremlin",3176,1, .@label$;
 
 	monster 'map_air1$, 82,186, "Acidus",3179,1, .@label$;
 	monster 'map_air1$, 81,202, "Acidus",3179,1, .@label$;
@@ -926,7 +926,7 @@ OnMyMobDead:
 	mes "Eek! There are still more of these!!";
 	next;
 	cutin "fly_felrock2",2;
-	mes "[Captain Felrock]";
+	mes "[Captain Ferlock]";
 	mes "Found it! My weapon! Hehehehe";
 	next;
 	mes "[Captain Ferlock]";

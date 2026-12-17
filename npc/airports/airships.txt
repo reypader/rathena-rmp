@@ -326,7 +326,7 @@ airplane,250,58,2	script	Airship Staff#airplane	67,{
 	case 4:
 		mes "[Airship Staff]";
 		mes "Well, I hope you";
-		mes "your flight aboard";
+		mes "enjoy your flight aboard";
 		mes "our Airships. Thank";
 		mes "you and have a good day.";
 		close;
@@ -347,7 +347,7 @@ airplane,65,63,4	script	Maelin#01airplane	714,{
 	mes "[Maelin]";
 	mes "Um, this Airship is";
 	mes "to Lutie, isn't it? I've";
-	mes "waiting so long,";
+	mes "been waiting so long,";
 	mes "but I haven't heard any";
 	mes "broadcast about Lutie.";
 	close;
@@ -810,7 +810,7 @@ airplane_01,250,58,2	script	Airship Staff#airplane01	67,{
 	case 4:
 		mes "[Airship Staff]";
 		mes "Well, I hope you";
-		mes "your flight aboard";
+		mes "enjoy your flight aboard";
 		mes "our Airships. Thank";
 		mes "you and have a good day.";
 		close;
@@ -1390,7 +1390,7 @@ function	script	applegamble	{
 	set .@playertotal, .@playersub;
 	next;
 	mes "["+ .@npc_name$ +"]";
-	mes "^FF0000" + strcharinfo(0) + "^000000, you have ^FF0000" + .@player1 + "^000000 and ^FF0000" + .@player2 + "^000000. The total is ^FF0000" + .@playersub + "^000000 .";
+	mes "^FF0000" + strcharinfo(0) + "^000000, you have ^FF0000" + .@player1 + "^000000 and ^FF0000" + .@player2 + "^000000. The total is ^FF0000" + .@playersub + "^000000.";
 	next;
 	mes "["+ .@npc_name$ +"]";
 	if(.@playersub == .@tablesub) {

@@ -39,3 +39,6 @@ npc/re/other/adven_boards.txt           # wave 3
 npc/guild/agit_main.txt                 # wave 3
 npc/guild2/agit_main_se.txt             # wave 3
 npc/re/guild3/agit_main_te.txt          # wave 3
+npc/quests/quests_airship.txt           # wave 3
+npc/re/instances/AirshipAssault.txt     # wave 3
+npc/airports/airships.txt               # wave 3
