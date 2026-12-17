@@ -3846,7 +3846,7 @@ moro_vol,91,197,3	script	Doom Prayers Leader#bl	4_M_BELIEVER01,{
 		}
 	}
 	if (ep14_3_fall_bless == 7) {
-		if (countitem(6693) < 39) {	// Stone_Of_Blessing
+		if (countitem(6693) < 40) {	// Stone_Of_Blessing (metaling: was < 39, but 40 are deleted)
 			mes "[Doom Prayers Leader]";
 			mes "Search this Doomsland and find ^FF000040 Stones Of Blessing^000000.";
 			mes "Throw them at us, and you'll see.";
@@ -4036,7 +4036,7 @@ moro_vol,91,197,3	script	Doom Prayers Leader#bl	4_M_BELIEVER01,{
 		close;
 	}
 	if (ep14_3_fall_bless == 9) {
-		if (countitem(6694) < 29) {
+		if (countitem(6694) < 30) {	// Monster_Blood (metaling: was < 29, but 30 are deleted)
 			mes "[Doom Prayers Leader]";
 			mes "Now go bring me Monster Bloods!";
 			mes "Hunt those heinous ^0000FFFire Frilldoras^000000 and ^0000FFFire Sandmen^000000, and bring me 30 ^FF0000Monster Bloods^000000.";

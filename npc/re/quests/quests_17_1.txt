@@ -1807,7 +1807,7 @@ lhz_in01,163,258,5	script	Staff#171_lhzin2	4_M_EINMAN,{
 		cutin "16lei_01",2;
 		mes "[Lazy]";
 		mes "Do you know why so many people were drafted?";
-		npctalk "Do you know why so many people were drafted?","Lazy#171_lhzin2,",bc_self;
+		npctalk "Do you know why so many people were drafted?","Lazy#171_lhzin2",bc_self;	// metaling: stray comma in the NPC name
 		next;
 		cutin "",255;
 		mes "[Staff]";

@@ -2320,7 +2320,7 @@ ba_in01,205,109,3	script(CLOAKED)	Tatio#jh5_1	4_M_TATIO,{
 		next;
 		cutin "ep162_dn01",2;
 		mes "[Dien]";
-		mes "I've already told you,	but now is not a good time to make vague promises.";
+		mes "I've already told you, but now is not a good time to make vague promises.";
 		mes "I'm curious about what specific things you can do.";
 		next;
 		cutin "ep15_tatio01",2;

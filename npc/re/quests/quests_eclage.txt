@@ -6483,7 +6483,7 @@ ecl_in04,208,194,3	script	Daughter Luen#eclage2	4_F_FAIRYKID2,{
 					mes "with my own money!!";
 					next;
 					if (select("Hmm, But...:I must have gotten something wrong.") == 1) {
-						mes "[Mother Rosa]";
+						mes "[Wandering Merchant]";
 						mes "Just because I am a stranger you think you can accuse me without reason?";
 						mes "How could you treat someone like this solely based on the fact that he's a stranger?";
 						next;

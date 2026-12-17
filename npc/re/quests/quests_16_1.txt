@@ -5785,9 +5785,9 @@ OnTouch:
 		sleep2 3000;
 		npctalk "Watch your words, Nyhill.", "Friedrich S. Heine#ep16_01", bc_self;
 		sleep2 3000;
-		npctalk "You have never considered me as a member of the family.", "Nyhill M. Heine#ep16_0", bc_self;
+		npctalk "You have never considered me as a member of the family.", "Nyhill M. Heine#ep16_01", bc_self;	// metaling: NPC name was cut off (#ep16_0)
 		sleep2 3000;
-		npctalk "However, I have to bear all the responsibilities. I can't take it anymore.", "Nyhill M. Heine#ep16_0", bc_self;
+		npctalk "However, I have to bear all the responsibilities. I can't take it anymore.", "Nyhill M. Heine#ep16_01", bc_self;
 		sleep2 1000;
 		cloakonnpcself( "Nyhill M. Heine#ep16_01" );
 		sleep2 500;

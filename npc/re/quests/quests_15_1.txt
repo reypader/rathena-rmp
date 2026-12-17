@@ -2592,7 +2592,7 @@ verus04,133,212,4	script	Police Chief Kesler#EP15_1	2_M_SWORDMASTER,{
 			mes "I guess you haven't left? You must like being here. So do I. Hah hah hah!";
 			while(1) {
 				next;
-				switch( select( "What can I get in exchange for Doom", "Give Tokens Of Destruction.", "Nothing." ) ) {
+				switch( select( "What can I get in exchange for Tokens Of Destruction?", "Give Tokens Of Destruction.", "Nothing." ) ) {
 				case 1:
 					mes "[Police Chief Kesler]";
 					mes "I remember telling you this when you first brought Tokens Of Destruction, but all right, I don't mind telling you again.";
