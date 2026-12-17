@@ -240,7 +240,7 @@ payon,103,63,3	script	Jason	88,3,3,{
 				mes "Once again, you need 2 Emeralds,";
 				mes "3 Yoyo Tails, 10 Tentacles,";
 				mes "10 Bill of Birds, and last but";
-				mes "not least 36 bottles of Banana juice!";
+				mes "not least 36 bottles of Banana Juice!";
 				next;
 				mes "[Jason]";
 				mes "Make sure you have all of them and come again!";

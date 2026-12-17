@@ -48,7 +48,7 @@ prt_church,103,88,3	script	Praying Minister#arch	60,{
 		mes "These days, I've heard that ministers are becoming lax in their duty to Odin and adorn themselves with the splendors of the world.";
 		next;
 		mes "[Praying Minister]";
-		mes "If you see any of these ministers, can you ask to them to go to the church in prontera?";
+		mes "If you see any of these ministers, can you ask to them to go to the church in Prontera?";
 		next;
 		mes "[Praying Minister]";
 		mes "They give out a special aura so you can easily recognize them.";
@@ -120,7 +120,7 @@ prt_church,103,88,3	script	Praying Minister#arch	60,{
 				next;
 				mes "[Praying Minister]";
 				mes "There is a small village named Umbala far from here.";
-				mes "That village is a where a tribe lives in harmony with nature.";
+				mes "That village is where a tribe lives in harmony with nature.";
 				next;
 				mes "[Praying Minister]";
 				mes "Go there and find Priest Dayan.";
@@ -200,7 +200,7 @@ umbala,139,227,3	script	Priest#arch	60,{
 		next;
 		mes "[Priest]";
 		mes "Huuuuuu......";
-		mes "Oh, dear . I feel heavy.";
+		mes "Oh, dear. I feel heavy.";
 		mes "hohohoho.";
 		next;
 		mes "- mumbling~ -";
@@ -311,7 +311,7 @@ umbala,139,227,3	script	Priest#arch	60,{
 		mes "^3131FFFeel free to ask me about how to pray^000000.";
 		next;
 		mes "[Priest Dayan]";
-		mes "Lets see, go to the place of the most famous creature from Odin.";
+		mes "Let's see, go to the place of the most famous creature from Odin.";
 		next;
 		mes "[Priest Dayan]";
 		mes "After making your pilgrimage, let's have a drink together and talk about your experience.";
@@ -541,7 +541,7 @@ OnTouch:
 		mes "^3131FF[Priest Dayan]^000000";
 		mes "^3131FFYou were reborn as light, sing a Gloria of joy and soul that love you.^000000";
 		next;
-		mes "- You breath in deep and start to sing a Gloria.";
+		mes "- You breathe in deep and start to sing a Gloria.";
 		mes "A chord crashes out in the spring of Hvergelmir and a waterfall sound gives you a refreshing feeling. -";
 		specialeffect2 EF_GLORIA;
 		next;
@@ -683,7 +683,7 @@ hu_in01,205,204,7	script	Praying Nun#benew	79,{
 		mes "I don't have any way to find out.";
 		mes "I don't have a method, so I just pray.";
 		next;
-		if(select("I'll investgate for you.:I'll pray with you.") == 2) {
+		if(select("I'll investigate for you.:I'll pray with you.") == 2) {
 			mes "[Vinue]";
 			mes "Thank you.";
 			mes "I'll pray that the darkness stays away.";
@@ -852,7 +852,7 @@ job3_arch01,29,34,3	script	Valkyrie#arch	403,{
 			mes "I was a normal Valkyrie that lead soldiers to Valhalla according to the order of Odin.";
 			next;
 			mes "[Valkyrie Anguhilde]";
-			mes "But I harmed Freki, one of Odin's wolves, and I was expelled form Asgard without any energy as a Valkyrie with orders to protect this island.";
+			mes "But I harmed Freki, one of Odin's wolves, and I was expelled from Asgard without any energy as a Valkyrie with orders to protect this island.";
 			next;
 			mes "[Valkyrie Anguhilde]";
 			mes "I was disgraced, this island is important as a temple for Odin and the various Gods.";
@@ -880,7 +880,7 @@ job3_arch01,29,34,3	script	Valkyrie#arch	403,{
 			mes "You told me that you want to help me, right? Even though it disgraces me, I am asking for your help.";
 			next;
 			mes "[Valkyrie Anguhilde]";
-			mes "This place may look like it was made my humans. Actually, it's a very important monument and also a part of the God's history.";
+			mes "This place may look like it was made by humans. Actually, it's a very important monument and also a part of the God's history.";
 			next;
 			mes "[Valkyrie Anguhilde]";
 			mes "I've lost all of my energy and my body is sealed so there is no way for me to protect the shrine.";
@@ -905,7 +905,7 @@ job3_arch01,29,34,3	script	Valkyrie#arch	403,{
 			next;
 			mes "[Valkyrie Anguhilde]";
 			mes "An impersonation will help when you move or attack as you want through ^FF0000ALT+click^000000.";
-			mes "But you have to be careful if an imeprsonation falls down.";
+			mes "But you have to be careful if an impersonation falls down.";
 			next;
 			mes "[Valkyrie Anguhilde]";
 			mes "When you finish preparing to go on, talk to me again.";

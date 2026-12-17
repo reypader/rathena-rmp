@@ -59,7 +59,7 @@ amatsu,223,236,3	script	Publisher#ama	763,{
 			mes "Long ago, there lived an old married couple. They were happy, but didn't have any children.";
 			next;
 			mes "[Publisher]";
-			mes "One day, while old lady was doing the laundy, she found a humongous";
+			mes "One day, while old lady was doing the laundry, she found a humongous";
 			mes "peach. She cut it in half and...";
 			mes "'Poof!' There was a baby inside!";
 			next;
@@ -822,14 +822,14 @@ ama_in01,162,17,1	script	Sushi Master#ama	765,{
 			next;
 			mes "[Magumagu]";
 			mes "Thanks. It's nothing, but";
-			mes "I will give you my shop's special cuisine, Fish Slice, in return.";
+			mes "I will give you my shop's special cuisine, Raw Fish, in return.";
 			next;
 			set fish_r,0;
 			erasequest 10036;
 			delitem 529,10; //Candy
 			getitem 544,15; //Fish_Slice
 			mes "[Magumagu]";
-			mes "Here's 15 fish slices.";
+			mes "Here's 15 Raw Fish.";
 			mes "Please enjoy this food with your friends.";
 			mes "And come back whenever you miss the flavor of Amatsu cuisine.";
 			close;
@@ -1001,7 +1001,7 @@ ama_in01,162,17,1	script	Sushi Master#ama	765,{
 				mes "[Magumagu]";
 				mes "I was thinking,";
 				mes "'If there is a person like that,";
-				mes "I would give that person everything about cooking that I have mastered";
+				mes "I would give that person everything about cooking that I have mastered'";
 				next;
 				mes "[Magumagu]";
 				mes "And.....";
@@ -1383,7 +1383,7 @@ amatsu,164,174,4	script	Gate Soldier#ama5	767,{
 		mes " ";
 	}
 	else if (event_amatsu == 5) {
-		mes "Augh! I was suprised by that loud sound.";
+		mes "Augh! I was surprised by that loud sound.";
 		mes "What happened? Huh?";
 		mes " ";
 	}
@@ -1428,7 +1428,7 @@ amatsu,171,174,4	script	Gate Soldier#ama6	767,{
 	else if (event_amatsu == 5) {
 		mes "Eh? Something was flying";
 		mes "in the sky... You didn't see? Ugh.";
-		mes "That sound suprised me.";
+		mes "That sound surprised me.";
 	}
 	else if (event_amatsu == 6) {
 		mes "Now our lord is relieved.";
@@ -1461,7 +1461,7 @@ ama_in02,170,62,4	script	Soldier#ama2	767,{
 	mes "I'm Jiro, the administrator";
 	mes "of this Palace. What can I do for you?";
 	next;
-	switch(select("Issue me a Transit Permit:I want to live in Amatsu:Nothing")) {
+	switch(select("Issue me a Feudal Lord Permit:I want to live in Amatsu:Nothing")) {
 	case 1:
 		if (event_amatsu == 6) {
 			if (countitem(7160) > 0) {
@@ -1471,9 +1471,9 @@ ama_in02,170,62,4	script	Soldier#ama2	767,{
 				close;
 			}
 			mes "[Jiro]";
-			mes "Did you lose your Transit Permit?";
+			mes "Did you lose your Feudal Lord Permit?";
 			mes "You need to pay 10,000 zeny as a tax";
-			mes "to issue another Transit Permit.";
+			mes "to issue another Feudal Lord Permit.";
 			next;
 			if (select("Issue one:Talk to you later") == 1) {
 				set Zeny, Zeny-10000;
@@ -1488,10 +1488,10 @@ ama_in02,170,62,4	script	Soldier#ama2	767,{
 			mes "Talk to me when you need help.";
 			close;
 		}
-		mes "[Gate Soldier]";
+		mes "[Jiro]";
 		mes "The lord announced that";
 		mes "he grants guests from Midgard the right to go anywhere.";
-		mes "You don't need me to issue you a Transit Permit.";
+		mes "You don't need me to issue you a Feudal Lord Permit.";
 		close;
 	case 2:
 		mes "[Jiro]";
@@ -1679,7 +1679,7 @@ ama_in02,115,177,7	script	Soldier#ama10	767,{
 				mes "[Jyuro]";
 				mes "I can't tell you much.";
 				mes "I didn't go far inside and";
-				mes "and just took a quick look.";
+				mes "just took a quick look.";
 				mes " ";
 				mes " ";
 				next;
@@ -1705,20 +1705,20 @@ ama_in02,115,177,7	script	Soldier#ama10	767,{
 		}
 		mes "[Jyuro]";
 		mes "I'm sorry.";
-		mes "You need a Transit Permit to go in.";
+		mes "You need a Feudal Lord Permit to go in.";
 		mes "Please, go back.";
 		close;
 	}
 	mes "[Jyuro]";
 	mes "What gate are you talking about?";
-	mes "A gate? On the top floor of the building??? Surely, you must been be mistaken.";
+	mes "A gate? On the top floor of the building??? Surely, you must be mistaken.";
 	emotion ET_SWEAT;
 	next;
 	if (countitem(7160) > 0) {
 		if (select("Show him the ticket:Cancel") == 1) {
 			mes "[Jyuro]";
 			mes "What? That pass is...?";
-			mes "That Transit Permit is from";
+			mes "That Feudal Lord Permit is from";
 			mes "the lord but I guess it has";
 			mes "been issued to the wrong person.";
 			next;
@@ -1861,7 +1861,7 @@ ama_in02,200,176,4	script	Lord of Palace#ama	768,{
 			next;
 			mes "[Ishida Yoshinaga]";
 			mes "Alright, I will give you";
-			mes "a Transit Permit.";
+			mes "a Feudal Lord Permit.";
 			mes "You can go anywhere";
 			mes "with this ticket.";
 			next;
@@ -1955,7 +1955,7 @@ ama_in01,22,111,0	script	Grandma#ama2	761,{
 			mes "who made me like this! Forever!";
 			mes "You better watch out, human!^000000";
 			next;
-			monster "ama_in01",22,111,"Nine Tails",1180,1;
+			monster "ama_in01",22,111,"Nine Tail",1180,1;
 			killmonsterall "ama_in01";
 			set event_amatsu,5;
 			changequest 8134,8135;
@@ -2193,7 +2193,7 @@ ama_in01,180,173,3	script	Kitsune Mask#ama	762,{
 	else if (event_amatsu == 4) {
 		mes "[Takehue]";
 		mes "Don't forget. You also need the";
-		mes "the embodiment of animals stronger";
+		mes "embodiment of animals stronger";
 		mes "than the fox. Without these, your";
 		mes "concentration will be of no use.";
 		close;

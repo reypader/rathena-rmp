@@ -260,12 +260,12 @@ amatsu,185,115,3	script	Drunken Man#ama	765,{
 		mes "with man hands...";
 		mes "Big, strong hands that can kill a tiger.";
 		next;
-		mes "[Druken Man]";
+		mes "[Kosake]";
 		mes "It was in Ko...Koko-something";
 		mes "town. She hit me because I";
 		mes "lost some money...*Hiccup*";
 		next;
-		mes "[Druken Man]";
+		mes "[Kosake]";
 		mes "Life~~ is~~ nothing~~~";
 		mes "What is zeny~~~~ ";
 		mes "*Hiccup*...... *Hiccup*.......";
