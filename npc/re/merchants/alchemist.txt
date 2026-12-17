@@ -58,7 +58,7 @@ alde_alche,31,186,3	script	Craft Book Merchant#alde	883,{
 	mes "[Craft Book Merchant]";
 	mes "Okay then, here's the list of available craft books.";
 	next;
-	switch(select("[Apple Bomb Craft Book] 100,000 zeny:[Pineapple Bomb Craft Book] 100,000 zeny:[Coconut Bomb Craft Book] 100,000 zeny:[Melon Bomb Craft Book] 100,000 zeny:[Banana Bomb Craft Book] 100,000 zeny:[Plant Gene Cultivation Method] 100,000 zeny:[Superior Potion Craft Manual] 100,000 zeny:[Mix Cooking Book] 100,000 zeny:[Health Improvement Research Book] 100,000 zeny:[Vigor Drink Recipe] 100,000 zeny:Close")){
+	switch(select("[Apple Bomb Guidebook] 100,000 zeny:[Pineapple Bomb Guidebook] 100,000 zeny:[Coconut Fruit Bomb Guidebook] 100,000 zeny:[Melon Bomb Guidebook] 100,000 zeny:[Banana Bomb Guidebook] 100,000 zeny:[How To Grow Plant Genes] 100,000 zeny:[Manual - How To Make High Quality Potion] 100,000 zeny:[Mix Cook Book] 100,000 zeny:[Increase Stamina Study] 100,000 zeny:[Vital Drink CB] 100,000 zeny:Close")){
 	case 1: set .@item,6279; break;
 	case 2: set .@item,6280; break;
 	case 3: set .@item,6281; break;

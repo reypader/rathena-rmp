@@ -45,3 +45,7 @@ npc/airports/airships.txt               # wave 3
 npc/cities/alberta.txt                  # wave 3
 npc/quests/quests_alberta.txt           # wave 3
 npc/re/guides/guides_alberta.txt        # wave 3
+npc/jobs/2-2/alchemist.txt              # wave 3
+npc/merchants/alchemist.txt             # wave 3
+npc/re/merchants/alchemist.txt          # wave 3
+npc/quests/skills/alchemist_skills.txt  # wave 3

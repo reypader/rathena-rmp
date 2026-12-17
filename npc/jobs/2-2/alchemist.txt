@@ -59,7 +59,7 @@ alde_alche,27,185,5	script	Alchemist Guildsman#am	744,{
 			mes "with novel ideas.";
 			next;
 			mes "[Parmy Gianino]";
-			mes "If you're interested in working with chemistry, visit us later when you become more knowledgable.";
+			mes "If you're interested in working with chemistry, visit us later when you become more knowledgeable.";
 			next;
 			mes "[Parmy Gianino]";
 			mes "Just one thing:";
@@ -158,7 +158,7 @@ alde_alche,27,185,5	script	Alchemist Guildsman#am	744,{
 				mes "Alright, your application has been accepted. Now, you must pay the 50,000 Zeny application fee and bring some items before you can begin your formal training.";
 				next;
 				mes "[Parmy Gianino]";
-				mes "But if you bring an ^551A8BOld Magic Book^000000 and ^551A8BHammer of Blacksmith^000000,";
+				mes "But if you bring an ^551A8BOld Magicbook^000000 and ^551A8BHammer of Blacksmith^000000,";
 				mes "we will accept that as a substitute for the item requirement.";
 				next;
 				mes "[Parmy Gianino]";
@@ -225,7 +225,7 @@ alde_alche,27,185,5	script	Alchemist Guildsman#am	744,{
 		if (countitem(1006) > 0 && countitem(1005) > 0) {
 			mes "Well now~!";
 			mes "You've brought an";
-			mes "Old Magic Book and";
+			mes "Old Magicbook and";
 			mes "a Hammer of Blacksmith.";
 			mes "We'll put these items";
 			mes "to good use.";
@@ -394,7 +394,7 @@ alde_alche,175,107,3	script	Fastidious Alchemist#am	749,{
 		next;
 		mes "[Raspuchin Gregory]";
 		mes "Heheheh~!";
-		mes "Go vend somwhere else!";
+		mes "Go vend somewhere else!";
 		mes "And leave me to my";
 		mes "dark enterprise!";
 		close;
@@ -455,7 +455,7 @@ alde_alche,175,107,3	script	Fastidious Alchemist#am	749,{
 				next;
 				mes "[Raspuchin Gregory]";
 				mes "You're not just some stupid kid.";
-				mes "I can tell youve gone through some rough times as a Merchant. Excellent. Keh heh heh~";
+				mes "I can tell you've gone through some rough times as a Merchant. Excellent. Keh heh heh~";
 				next;
 				mes "[Raspuchin Gregory]";
 				mes "Fine, just so we don't insult each other's intelligence, I'll just let you pass the interview.";
@@ -484,7 +484,7 @@ alde_alche,175,107,3	script	Fastidious Alchemist#am	749,{
 				mes "Now, try solving";
 				mes "all these problems.";
 				mes "Let's see how smart";
-				mes "really are.";
+				mes "you really are.";
 			}
 		}
 		else if (ALCH_Q == 5) {
@@ -555,7 +555,7 @@ alde_alche,175,107,3	script	Fastidious Alchemist#am	749,{
 			mes "[Raspuchin Gregory]";
 			mes "What is the";
 			mes "total weight of";
-			mes "3 Scimiters, 2 Helms";
+			mes "3 Scimitars, 2 Helms";
 			mes "and 1 Long Coat?";
 			next;
 			input .@input;
@@ -868,7 +868,7 @@ alde_alche,13,15,7	script	Studying Man#am	750,{
 		mes "[Darwin]";
 		mes "After all...";
 		mes "Everyone has desires";
-		mes "to fulfill. Be be careful.";
+		mes "to fulfill. Be careful.";
 		mes "Do not be like the wild";
 		mes "wolf drawn to the flowers.";
 		next;
@@ -929,7 +929,7 @@ alde_alche,13,15,7	script	Studying Man#am	750,{
 			mes "Flowers...?";
 			mes "In the darkest";
 			mes "recesses of my mind,";
-			mes "there is a blossum";
+			mes "there is a blossom";
 			mes "that I faintly remember...";
 			next;
 			mes "[Darwin]";
@@ -1281,7 +1281,7 @@ alde_alche,13,15,7	script	Studying Man#am	750,{
 			next;
 			mes "[Darwin]";
 			mes "^551A8B3 Medicine Bowls^000000,";
-			mes "^551A8B3 Empty Bottle^000000,";
+			mes "^551A8B3 Empty Bottles^000000,";
 			mes "^551A8B1 Red Herb^000000,";
 			mes "^551A8B1 Yellow Herb^000000 and";
 			mes "^551A8B1 White Herb^000000.";
@@ -1311,7 +1311,7 @@ alde_alche,13,15,7	script	Studying Man#am	750,{
 		mes "to teach you.";
 		next;
 		mes "[Darwin]";
-		mes "Go to the second floor and talk to speak to our Union Leader. Once";
+		mes "Go to the second floor and speak to our Union Leader. Once";
 		mes "you do that, your life as an Alchemist will begin.";
 		close;
 	}
@@ -1658,7 +1658,7 @@ alde_alche,101,184,4	script	Master Alchemist#am	122,{
 		mes "the secret of life, as well as the other mysteries of science.";
 		next;
 		mes "[Vincent Carsciallo]";
-		mes "After being traveling as a Merchant for a long time, you must have developed some scientific curiosity. If you'd like to learn Alchemy, why don't you try joining the Alchemist Union?";
+		mes "After traveling as a Merchant for a long time, you must have developed some scientific curiosity. If you'd like to learn Alchemy, why don't you try joining the Alchemist Union?";
 		close2;
 		cutin "",255;
 		end;

@@ -112,7 +112,7 @@ yuno_in04,33,108,4	script	Pisruik#qsk_al	883,{
 				mes "Would you please bring";
 				mes "^6600005 Yellow Gemstones^000000,";
 				mes "^6600004 Empty Potion Bottles^000000,";
-				mes "^66000010 Hearts of Mermaids^000000,";
+				mes "^66000010 Hearts of Mermaid^000000,";
 				mes "and ^66000010 Moth Dust^000000?";
 				close;
 			}
@@ -775,7 +775,7 @@ yuno_in04,33,108,4	script	Pisruik#qsk_al	883,{
 				mes "Blossoms that I'll need.";
 				if (Sex == SEX_FEMALE) {
 					mes "I'm really sorry for putting";
-					mes "your through all this trouble.";
+					mes "you through all this trouble.";
 				}
 				else {
 					mes "Finally, I begin the most";
@@ -860,7 +860,7 @@ yuno_in04,33,108,4	script	Pisruik#qsk_al	883,{
 		else if (ALCHE_SK == 9) {
 			mes "^3355FFPisruik is holding his";
 			mes "broken glasses, squinting";
-			mes "his eyes. It seems he like";
+			mes "his eyes. It seems like";
 			mes "he really does need them,";
 			mes "even if he looks much less";
 			mes "dorky without them.^000000";
@@ -992,7 +992,7 @@ yuno_in04,33,108,4	script	Pisruik#qsk_al	883,{
 			mes "So, "+ strcharinfo(0) +",";
 			mes "Would you like me to";
 			mes "teach you the results";
-			mes "of the research I've''";
+			mes "of the research I've";
 			mes "been conducting?";
 			next;
 			if (select("Yes!:No, thanks.") == 1) {
@@ -1374,7 +1374,7 @@ lhz_in01,224,140,3	script	Kellasus#qsk_al	57,{
 	if (BaseJob == Job_Alchemist && bioeth == 8) {
 		mes "[Kellasus]";
 		mes "Although I admit that";
-		mes "you're capabile of learning";
+		mes "you're capable of learning";
 		mes "what I might be able to teach";
 		mes "you about Homunculi, I can't";
 		mes "in good conscience do it. I'm";
@@ -1398,7 +1398,7 @@ lhz_in01,224,140,3	script	Kellasus#qsk_al	57,{
 		mes "[Kellasus]";
 		mes "Experts...? Ah, you mean";
 		mes "Skrajjad, Keshibien and";
-		mes "Broncher. My old colleages.";
+		mes "Broncher. My old colleagues.";
 		mes "Alright. But I'll be the judge";
 		mes "of whether or not you learned";
 		mes "anything about Homunculi.";
@@ -1785,7 +1785,7 @@ lhz_in01,225,122,5	script	Skrajjad#qsk_al	754,{
 		mes "you are about this, then Kellasus might change his mind about you.";
 		next;
 		mes "[Skrajjad]";
-		mes "Let give teach you my";
+		mes "Let me teach you my";
 		mes "Homunculus specialty,";
 		mes "the ^FF0000Vaporize^000000 skill. Actually,";
 		mes "it's useless without Kellasus's";
@@ -1825,7 +1825,7 @@ lhz_in01,225,122,5	script	Skrajjad#qsk_al	754,{
 		mes "[Skrajjad]";
 		mes "''Show respect for all life";
 		mes "forms.'' That's the creed";
-		mes "for the Homuculus expert.";
+		mes "for the Homunculus expert.";
 		mes "Now go and find ^FF0000Keshibien^000000";
 		mes "so that he can teach you";
 		mes "the Call Homunculus skill.";
@@ -1869,7 +1869,7 @@ lhz_in01,204,138,5	script	Keshibien#qsk_al	750,{
 		mes "[Keshibien]";
 		mes "Now, the only person qualified";
 		mes "to teach you the Homunculus";
-		mes "Resurrection skill is Brocher.";
+		mes "Resurrection skill is Broncher.";
 		mes "He's... He's a character, but";
 		mes "he's also a great teacher.";
 		next;
@@ -1995,7 +1995,7 @@ lhz_in02,278,273,3	script	Broncher#qsk_al	709,{
 		mes "is great! Yeah. Yeah,";
 		mes "this really hits the spot.";
 		next;
-		mes "[Brocher]";
+		mes "[Broncher]";
 		mes "Holy crap! Y-you're that";
 		mes "Alchemist that Skrajjad";
 		mes "told me to expect! Wha--?";
@@ -2037,7 +2037,7 @@ lhz_in02,278,273,3	script	Broncher#qsk_al	709,{
 		next;
 		mes "[Broncher]";
 		mes "Without those basic";
-		mes "techiques, everything";
+		mes "techniques, everything";
 		mes "you've studied from us";
 		mes "will be for nothing. So...";
 		mes "Lots of luck convincing";
