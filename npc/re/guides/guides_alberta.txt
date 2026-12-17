@@ -32,7 +32,7 @@ alberta,23,238,4	script	Guide#01alberta::AlbertaGuide	105,{
 				case 1:
 					mes "[Alberta Guide]";
 					mes "Let me mark the location of the";
-					mes "the "+F_Navi("Tool Shop","alberta,98,154","^0000FF");
+					mes F_Navi("Tool Shop","alberta,98,154","^0000FF");
 					mes "on your mini-map.";
 					mes .@str$;
 					viewpoint 1,98,154,0,0x0A82FF;
@@ -49,7 +49,7 @@ alberta,23,238,4	script	Guide#01alberta::AlbertaGuide	105,{
 				case 3:
 					mes "[Alberta Guide]";
 					mes "Let me mark the location of the";
-					mes "the "+F_Navi("Weapon & Armor Shop","alberta,117,37","^FF5400");
+					mes F_Navi("Weapon & Armor Shop","alberta,117,37","^FF5400");
 					mes "on your mini-map.";
 					mes .@str$;
 					viewpoint 1,117,37,2,0xFFB400;
@@ -58,7 +58,7 @@ alberta,23,238,4	script	Guide#01alberta::AlbertaGuide	105,{
 				case 4:
 					mes "[Alberta Guide]";
 					mes "Let me mark the location of the";
-					mes "the "+F_Navi("Inn","alberta,65,233","^006400");
+					mes F_Navi("Inn","alberta,65,233","^006400");
 					mes "on your mini-map.";
 					mes .@str$;
 					viewpoint 1,65,233,3,0xAAFF00;
@@ -67,7 +67,7 @@ alberta,23,238,4	script	Guide#01alberta::AlbertaGuide	105,{
 				case 5:
 					mes "[Alberta Guide]";
 					mes "Let me mark the location of the";
-					mes "the "+F_Navi("Beauty Salon","alberta,48,145","^7F3300");
+					mes F_Navi("Beauty Salon","alberta,48,145","^7F3300");
 					mes "on your mini-map.";
 					mes .@str$;
 					viewpoint 1,48,145,4,0xD2691E;

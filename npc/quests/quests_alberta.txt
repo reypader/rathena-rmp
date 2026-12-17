@@ -400,7 +400,7 @@ alberta_in,28,145,4	script	Grampa	120,{
 	mes "But my soul still burns with youthful vigor! It's just... This old body can't keep up anymore... *Hack! Wheeeeze~*";
 	next;
 	if (countitem(1030) > 9) {
-		switch(select("Show him Tiger's Footskin.:Exchange it with Boys Cap.:Cancel")) {
+		switch(select("Show him Tiger's Footskin.:Exchange it with Boy's Cap.:Cancel")) {
 		case 1:
 			mes "[Grampa]";
 			mes "Ohhh~ !!";
@@ -438,7 +438,7 @@ alberta_in,28,145,4	script	Grampa	120,{
 		case 1:
 			mes "[Grampa]";
 			mes "Listen well...";
-			mes "You've got to take care of yourself as well as your can. Without your health, one cannot enjoy the pleasures of this mortal realm.";
+			mes "You've got to take care of yourself as well as you can. Without your health, one cannot enjoy the pleasures of this mortal realm.";
 			next;
 			mes "[Grampa]";
 			mes "In order to restore my youth, I tried all sorts of things, mostly by hearsay, but nothing worked. In the end, I spent so much zeny on miracle cures, I ended up broke.";
@@ -454,7 +454,7 @@ alberta_in,28,145,4	script	Grampa	120,{
 			mes "I wish I could eat 10 Tiger's Footskin. Then, I wouldn't have to die!";
 			next;
 			mes "[Grampa]";
-			mes "If someone helped me get them, I would give that person my precious item, ^3355FFBoys Cap^000000 without regret...";
+			mes "If someone helped me get them, I would give that person my precious item, ^3355FFBoy's Cap^000000 without regret...";
 			close;
 		case 2:
 			mes "[Grampa]";
@@ -533,7 +533,7 @@ alberta,120,53,1	script	Stylish Merchant#new30	51,{
 	}
 	else if((countitem(5041) > 0) && (countitem(999) > 9)) {
 		mes "[Zic]";
-		mes "Alright alright! Gosh, your Crescent Hairpin will be ready in a bit, but I can't concentrate my work if you keep rushing me like this!";
+		mes "Alright alright! Gosh, your Crescent Hairpin will be ready in a bit, but I can't concentrate on my work if you keep rushing me like this!";
 		next;
 		mes "^3355FF*Thud! Thud!*";
 		mes "*Ah! Kek! Smash!*";
@@ -599,7 +599,7 @@ alberta,120,53,1	script	Stylish Merchant#new30	51,{
 		mes "[Zic]";
 		mes "Let me know what item you're interested in, and maybe I'll make it for you...";
 		next;
-		switch(select("Bao Bao:Cresent Hairpin:Fashionable Glasses:Heart Hairpin")) {
+		switch(select("Bao Bao:Crescent Hairpin:Fashionable Glasses:Heart Hairpin")) {
 		case 1:
 			mes "[Zic]";
 			mes "Sooo...";
@@ -623,7 +623,7 @@ alberta,120,53,1	script	Stylish Merchant#new30	51,{
 			close;
 		case 3:
 			mes "[Zic]";
-			mes "Weird. How'd you know I make Fashionable Glasses? I guess I must be more famous that I thought.";
+			mes "Weird. How'd you know I make Fashionable Glasses? I guess I must be more famous than I thought.";
 			next;
 			mes "[Zic]";
 			mes "I need to have...";
@@ -696,7 +696,7 @@ alberta,136,79,1	script	Hat store girl#new30	71,{
 					mes "^0000FF250 Fabric^000000";
 					mes "^0000FF1 Slotted Hat^000000";
 					mes "^0000FF1 Slotted Cap^000000";
-					mes "^0000FF600 Soft feather^000000";
+					mes "^0000FF600 Soft Feather^000000";
 					next;
 					if ((countitem(1059) > 249) && (countitem(2221) > 0) && (countitem(2227) > 0) && (countitem(7063) > 599)) {
 						mes "[Tempestra]";
@@ -746,7 +746,7 @@ alberta,136,79,1	script	Hat store girl#new30	71,{
 						mes "I will tell you a secret, because you gave me the Yellow Potion~";
 						next;
 						mes "[Tempestra]";
-						mes "I'm looking forward seeing you again~~";
+						mes "I'm looking forward to seeing you again~~";
 						close;
 					}
 				case 2:
@@ -811,7 +811,7 @@ alberta,136,79,1	script	Hat store girl#new30	71,{
 						mes "I will tell you a secret, because you gave me the Yellow Potion~";
 						next;
 						mes "[Tempestra]";
-						mes "I'm looking forward seeing you again~~";
+						mes "I'm looking forward to seeing you again~~";
 						close;
 					}
 				case 3:
@@ -875,7 +875,7 @@ alberta,136,79,1	script	Hat store girl#new30	71,{
 						mes "I will tell you a secret, because you gave me the Yellow Potion~";
 						next;
 						mes "[Tempestra]";
-						mes "I'm looking forward seeing you again~~";
+						mes "I'm looking forward to seeing you again~~";
 						close;
 					}
 				}
@@ -912,7 +912,7 @@ alberta,136,79,1	script	Hat store girl#new30	71,{
 					getitem 5022,1; // Helm_Of_Sun
 					next;
 					mes "[Tempestra]";
-					mes "Anyway, I justed want to give something really nice to you...";
+					mes "Anyway, I just want to give something really nice to you...";
 					close;
 				}
 				else {
@@ -1010,7 +1010,7 @@ alberta_in,23,104,4	script	Grandpa Turtle#tur	120,{
 		mes "Well, there's a lot of folklore about that place. Some folk say that there's a mountain of treasure there.";
 		next;
 		mes "[Grandpa Turtle]";
-		mes "Others folk say a potion that can prolong your lifespan can be found somewhere in Turtle Island. But nobody really knows for sure.";
+		mes "Other folk say a potion that can prolong your lifespan can be found somewhere in Turtle Island. But nobody really knows for sure.";
 		next;
 		mes "[Grandpa Turtle]";
 		mes "But I'm sure that Turtle Island does exist, and that something wonderful can be found there.";
@@ -1137,7 +1137,7 @@ alberta_in,23,104,4	script	Grandpa Turtle#tur	120,{
 			mes "But none of us had any regrets and we just kept moving onward. There would be no turning back!";
 			next;
 			mes "[Gotanblue]";
-			mes "Finally, a coral reef sudden appeared and we couldn't steer away from it. Our ship was critically damaged. But when the fog cleared, we saw that we had finally arrived at Turtle Island! It was real!";
+			mes "Finally, a coral reef suddenly appeared and we couldn't steer away from it. Our ship was critically damaged. But when the fog cleared, we saw that we had finally arrived at Turtle Island! It was real!";
 			next;
 			mes "[Gotanblue]";
 			mes "After we made camp on shore and explored the island, we learned something quite remarkable.";
@@ -1183,7 +1183,7 @@ alberta_in,23,104,4	script	Grandpa Turtle#tur	120,{
 			next;
 			mes "[Gotanblue]";
 			mes "Heh heh...";
-			mes "I'm sure he can tell give you details that even I wouldn't be able to provide...";
+			mes "I'm sure he can give you details that even I wouldn't be able to provide...";
 			close2;
 			// erasequest 11029;
 			end;
@@ -1194,7 +1194,7 @@ alberta_in,23,104,4	script	Grandpa Turtle#tur	120,{
 			mes "[Gotanblue]";
 			mes "If you wish for me to guide you there, I will charge you 10,000 zeny. I'm the only navigator that can guide you there and back safely.";
 			next;
-			if (select("Turtle island -> 10000 zeny:Cancel") == 1) {
+			if (select("Turtle Island -> 10000 zeny:Cancel") == 1) {
 				if (Zeny > 9999) {
 					mes "[Gotanblue]";
 					mes "Alright!!";
@@ -1260,13 +1260,13 @@ tur_dun01,165,29,4	script	Sailor#tur2	709,{
 	mes "[Jornadan Niliria]";
 	mes "Even the great, ever expanding sky that's shared by all the peoples of the earth looks strange when you're in a new and foreign land.";
 	next;
-	mes "[Jornandan Niliria]";
+	mes "[Jornadan Niliria]";
 	mes "Heh heh...";
 	mes "Just like my";
 	mes "time on Turtle Island.";
 	mes "Hah Hah Hah~";
 	next;
-	switch(select("About Turtle island:You're Jornadan Niliria?!:Stop talking")) {
+	switch(select("About Turtle Island:You're Jornadan Niliria?!:Stop talking")) {
 	case 1:
 		mes "[Jornadan Niliria]";
 		mes "Turtle...";
@@ -1291,7 +1291,7 @@ tur_dun01,165,29,4	script	Sailor#tur2	709,{
 		mes "[Jornadan Niliria]";
 		mes "Still, there is one thing I haven't yet uncovered. The ^3355FFunknown jewel fragment^000000.";
 		next;
-		mes "[Jornandan Niliria]";
+		mes "[Jornadan Niliria]";
 		mes "So, until I find it, I'll keep researching and learn as much as I can until I do. Ha ha ha ha~!";
 		close;
 	case 2:
@@ -1427,7 +1427,7 @@ alberta,246,117,4	script	Voyage log#tur	111,{
 				mes "We decided to seal away this poisonous fruit, but learned that it didn't rot, not even after we removed the skin.";
 				next;
 				mes "[Voyage Log]";
-				mes "We have no idea why it's harmful to eat, or why it never perishes, but it be of some medical or scientific interest.";
+				mes "We have no idea why it's harmful to eat, or why it never perishes, but it may be of some medical or scientific interest.";
 				next;
 				mes "[Voyage Log]";
 				mes "In the meantime, we've decided to bury this fruit until we can get back to Alberta.";
@@ -1608,7 +1608,7 @@ tur_dun02,132,251,4	script	Turtle Tree Roots#tur	111,{
 		mes "^FF3355of the sword...^000000";
 		next;
 		mes "[Old scroll]";
-		mes "^FF3355To fufill this^000000";
+		mes "^FF3355To fulfill this^000000";
 		mes "^FF3355legend, I have^000000";
 		mes "^FF3355come. I, 'One,'^000000";
 		mes "^FF3355will cut the^000000";
@@ -1645,10 +1645,10 @@ tur_dun02,46,125,4	script	A pile of turtle crystal	111,{
 		next;
 		mes "^3355FF*Click! Click!*^000000";
 		next;
-		mes "^3355FFBetween the crystals,000000";
+		mes "^3355FFBetween the crystals,^000000";
 		mes "^3355FFa small crystal plate^000000";
 		mes "^3355FFin which a message^000000";
-		mes "^3355FFin engraved.^000000";
+		mes "^3355FFis engraved.^000000";
 		next;
 		mes "[Crystal Plate]";
 		mes "^3355AAI, the swordsman,^000000";
@@ -1685,7 +1685,7 @@ tur_dun02,46,125,4	script	A pile of turtle crystal	111,{
 	}
 	mes "^3355FFThere are so many Turtle^000000";
 	mes "^3355FFCrystals that can only be^000000";
-	mes "^3355FFfound on Turtle island.^000000";
+	mes "^3355FFfound on Turtle Island.^000000";
 	close;
 }
 
@@ -1918,7 +1918,7 @@ tur_dun03,118,233,4	script	Turtle Stone#tur3	111,{
 		next;
 		set TURTLE,12;
 		changequest 11036,11037;
-		mes "^3355FFYou set the blue bead to the";
+		mes "^3355FFYou set the blue bead";
 		mes "into the Security Key, fitting it";
 		mes "within one of three tiny holes.^000000";
 		close;
@@ -1949,7 +1949,7 @@ tur_dun04,113,178,4	script	Turtle Statue#tur	111,{
 		mes "metal plate underneath.^000000";
 		next;
 		mes "[Metal Plate]";
-		mes "To the one who dreams to be a star of serenity among the people: You know hold the comet and three rays of light as one.";
+		mes "To the one who dreams to be a star of serenity among the people: You now hold the comet and three rays of light as one.";
 		next;
 		mes "^3355FFYou find a small lever";
 		mes "at the bottom of the";
@@ -2130,7 +2130,7 @@ tur_dun01,190,115,4	script	Knight#tur	105,{
 		mes "Ah well...";
 		mes "Well, if you happen to find anyone else in my unit, would you let them know where I am?";
 		next;
-		mes "[Passat]";
+		mes "[Passats]";
 		mes "Oh, and if you find our leader, kick his butt, will you? It's so fat, there's no way you can miss.";
 		next;
 		if (BaseLevel <= 10)
@@ -2184,7 +2184,7 @@ tur_dun03,189,126,4	script	Knight#tur2	105,{
 		mes "So when a bunch of them caught treasure fever and started coming here, we came to rescue them. Anyway, that was the plan.";
 		next;
 		mes "[Jayprocat]";
-		mes "It turns out that by some joke by fate, our leader is this pudgy guy who attracted a mob on monsters to us by noisily digging up treasure, instead of doing what we were supposed to do.";
+		mes "It turns out that by some joke by fate, our leader is this pudgy guy who attracted a mob of monsters to us by noisily digging up treasure, instead of doing what we were supposed to do.";
 		next;
 		mes "[Jayprocat]";
 		mes "*Sigh...*";
@@ -2201,7 +2201,7 @@ tur_dun03,189,126,4	script	Knight#tur2	105,{
 	next;
 	if (select("Why did you run away?:I don't care.") == 1) {
 		mes "[Jayprocat]";
-		mes "No, I didn't just run away! The monsters were too stong and there were so many of them! Plus, it's our damn leader's fault.";
+		mes "No, I didn't just run away! The monsters were too strong and there were so many of them! Plus, it's our damn leader's fault.";
 		next;
 		mes "[Jayprocat]";
 		mes "The monsters are all highly evolved turtles. And this island even looks like a turtle! But I guess you knew that already.";
@@ -2257,7 +2257,7 @@ tur_dun03,104,171,4	script	Knight#tur3	105,{
 		close;
 	}
 	mes "[Squall]";
-	mes "We had good plans for this mission, made by our second in command, Mudasamu. However, they were executely poorly by the first in command.";
+	mes "We had good plans for this mission, made by our second in command, Mudasamu. However, they were executed poorly by the first in command.";
 	next;
 	mes "[Squall]";
 	mes "Whenever Takuyaka leads a mission, he always manages to mess it up! Why do the leaders in Alberta like him anyway?!";
@@ -2304,7 +2304,7 @@ tur_dun03,67,130,4	script	Knight#tur4	105,{
 		mes "[Nysurea]";
 		mes "You look lost! If you stick around here, well, the monsters will probably get the best of you sooner or later.";
 		next;
-		mes "[Nyusurea]";
+		mes "[Nysurea]";
 		mes "Anyway...";
 		mes "Good luck!";
 		mes "You'll need it!";
@@ -2571,7 +2571,7 @@ alberta_in,131,95,5	script	Iromo#ep3_2	706,{
 		mes "[Iromo]";
 		mes "...";
 		next;
-		select("You can find make of these brothers outside.");
+		select("You can find many of these brothers outside.");
 		mes "[Iromo]";
 		mes "...Outside?...";
 		next;
@@ -2605,13 +2605,13 @@ alberta_in,131,95,5	script	Iromo#ep3_2	706,{
 			next;
 			if (Sex == SEX_FEMALE) {
 				mes "[Iromo]";
-				mes "Really, its not that bad...";
+				mes "Really, it's not that bad...";
 				mes "I wish I could have a sister like you.";
 				next;
 			}
 			else {
 				mes "[Iromo]";
-				mes "Really, its not that bad...";
+				mes "Really, it's not that bad...";
 				mes "I wish I could have a brother like you.";
 				next;
 			}
@@ -2960,7 +2960,7 @@ alberta,45,106,5	script	Little Boy#ep3_2	706,{
 		mes "Did he move out?";
 		next;
 		mes "[Little Boy]";
-		mes "Huh? His favorite food?.";
+		mes "Huh? His favorite food?";
 		mes "Hum.. What was it..?";
 		next;
 		mes "[Little Boy]";

@@ -41689,7 +41689,7 @@ Body:
     View: 131
   - Id: 5048
     AegisName: First_Moon_Hair_Pin
-    Name: Cresent Hairpin
+    Name: Crescent Hairpin    # metaling: upstream has "Cresent Hairpin"
     Type: Armor
     Buy: 20
     Weight: 100

@@ -42,3 +42,6 @@ npc/re/guild3/agit_main_te.txt          # wave 3
 npc/quests/quests_airship.txt           # wave 3
 npc/re/instances/AirshipAssault.txt     # wave 3
 npc/airports/airships.txt               # wave 3
+npc/cities/alberta.txt                  # wave 3
+npc/quests/quests_alberta.txt           # wave 3
+npc/re/guides/guides_alberta.txt        # wave 3
