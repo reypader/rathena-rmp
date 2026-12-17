@@ -22,3 +22,4 @@ npc/quests/newgears/2006_headgears.txt  # wave 3
 npc/quests/newgears/2008_headgears.txt  # wave 3
 npc/re/quests/newgears/2010_headgears.txt# wave 3
 npc/re/quests/newgears/2012_headgears.txt# wave 3
+npc/re/jobs/novice/academy.txt          # wave 3

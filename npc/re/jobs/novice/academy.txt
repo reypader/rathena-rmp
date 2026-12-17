@@ -160,7 +160,7 @@ int_land,78,103,5	script	Captain Carocc#intro_npc03	4_M_REINDEER,{
 		mes "Ah! Speaking of it, those ^4d4dffPorings^000000 on this island drop several materials we could use for repairs.";
 		next;
 		mes "[Captain Carocc]";
-		mes "^4d4dffKill the Porings and bring 2 Lumbers to the southern crew^000000.";
+		mes "^4d4dffKill the Porings and bring 2 Wood to the southern crew^000000.";
 		next;
 		mes "[Captain Carocc]";
 		mes "It is a hard task, but you look tough enough.";
@@ -190,11 +190,11 @@ int_land,78,103,5	script	Captain Carocc#intro_npc03	4_M_REINDEER,{
 		mes "Either double click or drag & drop to equip or unequip them.^000000";
 		next;
 		cutin "",255;
-		mes "[Captain Carlock]";
+		mes "[Captain Carocc]";
 		mes "Did you check all your equipment?";
 		mes "^4d4dffSkill distribution^000000 should be done.";
 		next;
-		mes "[Captain Carlock]";
+		mes "[Captain Carocc]";
 		mes "For a smooth battle, you have to distribute your abilities properly.";
 		mes "^4d4dffIf you want to increase your strength, you need to raise Str^000000. ^4d4dffIf you want to increase your hit, you must raise Dex^000000.";
 		break;
@@ -207,7 +207,7 @@ int_land,78,103,5	script	Captain Carocc#intro_npc03	4_M_REINDEER,{
 		skilleffect 29,0;
 		sc_start SC_INCREASEAGI,240000,10;
 		mes "^4d4dffThe Ship^000000 is anchored in the southwest. It will take you to Izlude.";
-		mes "Don't forget to ^4d4dffget some Lumber^000000 for the ship.";
+		mes "Don't forget to ^4d4dffget some Wood^000000 for the ship.";
 		next;
 		mes "[Captain Carocc]";
 		mes "Don't forget to raise your ^4d4dffskills^000000.";
@@ -227,7 +227,7 @@ int_land,78,103,5	script	Captain Carocc#intro_npc03	4_M_REINDEER,{
 	mes "^4d4dffPlease properly allocate the stats you need to battle^000000.";
 	next;
 	mes "[Captain Carocc]";
-	mes "Kill Porings and bring the Lumber to the crew.";
+	mes "Kill Porings and bring the Wood to the crew.";
 	mes "Good luck!";
 	close;
 
@@ -396,7 +396,7 @@ izlude,198,213,3	script	Captain Carocc#iz	4_M_REINDEER,5,5,{
 				mes "I guess you are doing well at the academy.";
 				next;
 				mes "[Carocc]";
-				mes "I'm going to be docking and reparing the ship here for a while.";
+				mes "I'm going to be docking and repairing the ship here for a while.";
 				mes "I will be taking the same route I tried before.";
 			} else {
 				mes "[Carocc]";
@@ -554,9 +554,9 @@ izlude,198,213,3	script	Captain Carocc#iz	4_M_REINDEER,5,5,{
 				} else {
 					mes "[Carocc]";
 					mes "Oh, " + strcharinfo(0) + "!";
-					mes "Still being dilligent?";
+					mes "Still being diligent?";
 					mes "I've been busy, also.";
-					mes "I was reparing the ship.";
+					mes "I was repairing the ship.";
 					next;
 					mes "[Carocc]";
 					mes "I'll be taking off as soon as the repairs are complete.";
@@ -594,7 +594,7 @@ izlude,198,213,3	script	Captain Carocc#iz	4_M_REINDEER,5,5,{
 						mes "A friend of mine works there, so I'll give you the introduction to him.";
 						next;
 						mes "[Carocc]";
-						mes "He ususally talks to new adventurers near the entrance of an academy.";
+						mes "He usually talks to new adventurers near the entrance of an academy.";
 						mes "Go and meet him personally.";
 						next;
 						if (!isbegin_quest(7473)) {
@@ -721,7 +721,7 @@ izlude,198,213,3	script	Captain Carocc#iz	4_M_REINDEER,5,5,{
 				if (select("To Pharos Lighthouse!", "Cancel") == 1) {
 					if (Zeny > 2799) {
 						mes "[Carocc]";
-						mes "Let us travel with the wing in our hair.";
+						mes "Let us travel with the wind in our hair.";
 						Zeny -= 2800;
 						close2;
 						warp "cmd_fild07", 92, 129;
@@ -758,7 +758,7 @@ izlude,198,213,3	script	Captain Carocc#iz	4_M_REINDEER,5,5,{
 			}
 		} else {
 			mes "[Carocc]";
-			mes "I am Carocc, the caption of this ship.";
+			mes "I am Carocc, the captain of this ship.";
 			mes "Do you need a ship?";
 			next;
 			if (select("Pharos Lighthouse - 2800z", "Don't need it.") == 1) {
@@ -830,8 +830,8 @@ izlude,122,207,3	script	Criatura Academy Staff#0	4_M_KHKYEL,3,3,{
 			mes "You can open the Item window by clicking on the 'item' icon on top left portion of the screen.";
 			next;
 			mes "[Hun]";
-			mes "The items are automatically catagorized by 'consumables' 'equipment' 'etcetera' and 'personal' suitable for each use.";
-			mes "It will do the automatic sorting per indiviaul useage to";
+			mes "The items are automatically categorized by 'consumables' 'equipment' 'etcetera' and 'personal' suitable for each use.";
+			mes "It will do the automatic sorting per individual usage to";
 			next;
 			mes "[Hun]";
 			mes "Either ^4d4dffdouble click on the item^000000 you intend to use";
@@ -878,8 +878,8 @@ izlude,122,207,3	script	Criatura Academy Staff#0	4_M_KHKYEL,3,3,{
 				mes "Right clicking on the item icon ^4d4dffon the basic item window at the upper left corner brings up the detailed info on the item";
 				next;
 				mes "[Hun]";
-				mes "The items are automatically catagorized by 'consumables' 'equipment' 'etcetera' and 'personal' suitable for each use.";
-				mes "It will do the automatic sorting per indiviaul useage to";
+				mes "The items are automatically categorized by 'consumables' 'equipment' 'etcetera' and 'personal' suitable for each use.";
+				mes "It will do the automatic sorting per individual usage to";
 				next;
 				mes "[Hun]";
 				mes "Either ^4d4dffdouble click on the item^000000 you intend to use";
@@ -1002,7 +1002,7 @@ izlude,122,207,3	script	Criatura Academy Staff#0	4_M_KHKYEL,3,3,{
 							emotion ET_SURPRISE, getnpcid(0, "Information Staff#"+strnpcinfo(2));
 							mes "[Information Staff]";
 							mes "You are correct.";
-							mes "Preperation is the key.";
+							mes "Preparation is the key.";
 							mes "But ^4d4dffif you need location info, please ask me.^000000";
 							next;
 							mes "[Information Staff]";
@@ -1078,7 +1078,7 @@ izlude,122,207,3	script	Criatura Academy Staff#0	4_M_KHKYEL,3,3,{
 						emotion ET_SURPRISE, getnpcid(0, "Information Staff#"+strnpcinfo(2));
 						mes "[Information Staff]";
 						mes "You are correct.";
-						mes "Preperation is the key.";
+						mes "Preparation is the key.";
 						mes "But ^4d4dffif you need location info, please ask me.^000000";
 						next;
 						mes "[Information Staff]";
@@ -1127,7 +1127,7 @@ izlude_d,122,207,3	duplicate(Criatura Academy Staff#0)	Criatura Academy Staff#d	
 // -----------------------------------------------------------------------------
 izlude,120,207,4	script	Information Staff#0	8W_SOLDIER,{
 	if (!checkweight(1304,3)) {
-		mes "Quest cannot be continued due to the invenory being full.";
+		mes "Quest cannot be continued due to the inventory being full.";
 		mes "Please try it again after re-organizing your items.";
 		close;
 	}
@@ -1169,11 +1169,11 @@ izlude,120,207,4	script	Information Staff#0	8W_SOLDIER,{
 			setquest 7474;
 			next;
 			mes "[Information Staff]";
-			mes "Vist me again after going by all three locations.";
+			mes "Visit me again after going by all three locations.";
 			mes "I will check up on it.";
 			next;
 			mes "[Information Staff]";
-			mes "Ah, there' somebody who started out right before you!";
+			mes "Ah, there's somebody who started out right before you!";
 			mes "If you don't hurry that person will take all the items!";
 			mes "So, run!";
 			npcskill "AL_INCAGI", 10, 10, 10;
@@ -1193,14 +1193,14 @@ izlude,120,207,4	script	Information Staff#0	8W_SOLDIER,{
 						mes "If you are the first time adventurer,";
 						mes "<NAVI>[Criatura Academy]<INFO>iz_ac01,100,39,</INFO></NAVI>";
 						mes "can offer a lot of info and help.";
-						mes "Do you need additonal directions?";
+						mes "Do you need additional directions?";
 						viewpoint 1, 128, 260, 0, 0xFFD269;
 						next;
 						continue;
 					case 2:
 						mes "[Information Staff]";
 						mes "Through the <NAVI>[Wharf]<INFO>izlude,197,205,</INFO></NAVI> in the north east,";
-						mes "^8B4513Alberta^000000 or ^8B4513the Byalan Island^000000 can be visted.";
+						mes "^8B4513Alberta^000000 or ^8B4513the Byalan Island^000000 can be visited.";
 						mes "you can go.";
 						next;
 						mes "[Information Staff]";
@@ -1213,7 +1213,7 @@ izlude,120,207,4	script	Information Staff#0	8W_SOLDIER,{
 						mes "[Information Staff]";
 						mes "To the southeast, the <NAVI>[Airship]<INFO>izlude,206,75,</INFO></NAVI>";
 						mes "will be connected with the Capital of the republic of Schwarzwald -^8B4513 Juno^000000, and";
-						mes "The capital of the Arunapeltsdom -^8B4513 Rachel ^000000.";
+						mes "The capital of the Arunafeltz -^8B4513 Rachel ^000000.";
 						mes "Do you need additional directions?";
 						viewpoint 1, 210, 73, 2, 0xFF0A82;
 						next;
@@ -1459,14 +1459,14 @@ izlude,120,207,4	script	Information Staff#0	8W_SOLDIER,{
 						mes "If you are the first time adventurer,";
 						mes "<NAVI>[Criatura Academy]<INFO>iz_ac01,100,39,</INFO></NAVI>";
 						mes "can offer a lot of info and help.";
-						mes "Do you need additonal directions?";
+						mes "Do you need additional directions?";
 						viewpoint 1, 128, 260, 0, 0xFFD269;
 						next;
 						continue;
 					case 2:
 						mes "[Information Staff]";
 						mes "Through the <NAVI>[Wharf]<INFO>izlude,197,205,</INFO></NAVI> in the north east,";
-						mes "^8B4513Alberta^000000 or ^8B4513the Byalan Island^000000 can be visted.";
+						mes "^8B4513Alberta^000000 or ^8B4513the Byalan Island^000000 can be visited.";
 						mes "you can go.";
 						next;
 						mes "[Information Staff]";
@@ -1479,7 +1479,7 @@ izlude,120,207,4	script	Information Staff#0	8W_SOLDIER,{
 						mes "[Information Staff]";
 						mes "To the southeast, the <NAVI>[Airship]<INFO>izlude,206,75,</INFO></NAVI>";
 						mes "will be connected with the Capital of the republic of Schwarzwald -^8B4513 Juno^000000, and";
-						mes "The capital of the Arunapeltsdom -^8B4513 Rachel ^000000.";
+						mes "The capital of the Arunafeltz -^8B4513 Rachel ^000000.";
 						mes "Do you need additional directions?";
 						viewpoint 1, 210, 73, 2, 0xFF0A82;
 						next;
@@ -1644,7 +1644,7 @@ izlude,179,75,3	script	Airship#iz	4_BULLETIN_BOARD2,3,3,{
 		if (!isbegin_quest(7475)) {
 			mes "==== Airship Information====";
 			mes "Izlude - Juno - Rachel";
-			mes "Travellers bound for either the ^4d4dffSchwarzwalt Republic^000000 or ^4d4dffArunafeltz^000000 may board the airship here.";
+			mes "Travellers bound for either the ^4d4dffSchwarzwald Republic^000000 or ^4d4dffArunafeltz^000000 may board the airship here.";
 			next;
 			if (.@total == 1) {
 				mes "Except the signboard of the free airship, nothing can be found.";
@@ -1749,13 +1749,13 @@ izlude,179,75,3	script	Airship#iz	4_BULLETIN_BOARD2,3,3,{
 		} else {
 			mes "==== Airship Information ====";
 			mes "Izlude - Juno - Rachel";
-			mes "Travellers bound for either the ^4d4dffSchwarzwalt Republic^000000 or ^4d4dffArunafeltz^000000 may board the airship here.";
+			mes "Travellers bound for either the ^4d4dffSchwarzwald Republic^000000 or ^4d4dffArunafeltz^000000 may board the airship here.";
 			close;
 		}
 	} else {
 		mes "==== Airship Information ====";
 		mes "Izlude - Juno - Rachel";
-		mes "Travellers bound for either the ^4d4dffSchwarzwalt Republic^000000 or ^4d4dffArunafeltz^000000 may board the airship here.";
+		mes "Travellers bound for either the ^4d4dffSchwarzwald Republic^000000 or ^4d4dffArunafeltz^000000 may board the airship here.";
 		close;
 	}
 
@@ -1783,15 +1783,15 @@ izlude,207,167,3	script	Arena#iz	4_BULLETIN_BOARD2,3,3,{
 			mes "== Challenge! Arena! ==";
 			mes "Breath taking battle with monsters!";
 			mes "Where is your limit?";
-			mes "PvE party with your comrad!";
+			mes "PvE party with your comrade!";
 			mes "All these at Arena!!";
 			next;
 			if (.@total == 1) {
-				mes "Except for the Arena promtional board, nothing can be found here.";
+				mes "Except for the Arena promotional board, nothing can be found here.";
 				next;
 				select("Nothing again?");
 				mes "[Lumin]";
-				mes "Hmmm. Its not nothing....";
+				mes "Hmmm. It's not nothing....";
 				mes "There were potions here...";
 				mes "I was tired of waiting for you so I took it too.";
 				cutin "nov_lumin01.bmp", 2;
@@ -1888,7 +1888,7 @@ izlude,207,167,3	script	Arena#iz	4_BULLETIN_BOARD2,3,3,{
 			mes "== Challenge! Arena! ==";
 			mes "Breath taking battle with monsters!";
 			mes "Where is your limit?";
-			mes "PvE party with your comrad!";
+			mes "PvE party with your comrade!";
 			mes "All these at Arena!!";
 			close;
 		}
@@ -1896,7 +1896,7 @@ izlude,207,167,3	script	Arena#iz	4_BULLETIN_BOARD2,3,3,{
 		mes "== Challenge! Arena! ==";
 		mes "Breath taking battle with monsters!";
 		mes "Where is your limit?";
-		mes "PvE party with your comrad!";
+		mes "PvE party with your comrade!";
 		mes "All these at Arena!!";
 		close;
 	}
@@ -2144,7 +2144,7 @@ iz_ac01,59,43,3	script	Therapist#ac	4_M_6THPRIN1,{
 			mes "You can register needed items or skills at ^4d4dffshortcut slots by dragging the icons.";
 			next;
 			mes "!- Information -!";
-			mes "^4d4dff The registered items and equipment at^4d4dff the slots can be immediately used or armed by pressing the reponding F1 - F9 keys.";
+			mes "^4d4dff The registered items and equipment at^4d4dff the slots can be immediately used or armed by pressing the responding F1 - F9 keys.";
 			next;
 			mes "!- Information -!";
 			mes "By setting the ^4d4dffshortcut keys as you want, you can use the responding shortcut key.";
@@ -2155,7 +2155,7 @@ iz_ac01,59,43,3	script	Therapist#ac	4_M_6THPRIN1,{
 			next;
 			mes "[Therapist]";
 			mes "Now open the skill window and register [First Aid] as shortcut key, then use it.";
-			mes "You will find it is more covenient to use this way.";
+			mes "You will find it is more convenient to use this way.";
 			close;
 		}
 	case 3:
@@ -2491,7 +2491,7 @@ izlude,140,260,3	script	Instructor Argos#iz	4_M_LIEMAN,{
 		next;
 		mes "[Instructor Argos]";
 		mes "Just take prompt action.";
-		mes "And sometimes you'll be defeated by stong enemies...";
+		mes "And sometimes you'll be defeated by strong enemies...";
 		next;
 		mes "[Instructor Argos]";
 		mes "Huh? You're right this is my story.";
@@ -2525,7 +2525,7 @@ izlude,140,260,3	script	Instructor Argos#iz	4_M_LIEMAN,{
 		mes "If you feel like you can not beat the enemy, when a strong one appears, just fall down on the ground and pretend to be dead.";
 		next;
 		mes "[Instructor Argos]";
-		mes "I will put you on a brief test whether you hold you breathe or not.";
+		mes "I will put you on a brief test whether you hold your breath or not.";
 		next;
 		mes "[Instructor Argos]";
 		mes "Hold a breath for 20 seconds, then talk to me later. I won't admit you if you talk to me before that time is over!";
@@ -2561,7 +2561,7 @@ izlude,140,260,3	script	Instructor Argos#iz	4_M_LIEMAN,{
 		mes "The <^ff0000Play Dead^000000> skill is in your skill list which you can open by pressing <Alt + S>, Please do not forget to use it, it will save you when you are in a danger.";
 		next;
 		mes "[Instructor Argos]";
-		mes "If you grow up and get another job, then you do not need this skill so do not spare it! Wse it when you need to and don't hesitate.";
+		mes "If you grow up and get another job, then you do not need this skill so do not spare it! Use it when you need to and don't hesitate.";
 		next;
 		mes "[Instructor Argos]";
 		mes "I need to get some sleep, do not wake me up. Yawn.";
@@ -2608,9 +2608,9 @@ iz_ac01,100,39,5	script	Academy Receptionist#1	4_F_01,{
 		mes "What can I do for you?";
 		next;
 		if (isbegin_quest(4269) == 2)
-			.@menu$ = ":What's inside and outside the Academy.:Trainer location guide.:End Coversation.";
+			.@menu$ = ":What's inside and outside the Academy.:Trainer location guide.:End Conversation.";
 		else
-			.@menu$ = "Register for the Academy:Explanation about the Academy:Location for trainers:Coversation finished";
+			.@menu$ = "Register for the Academy:Explanation about the Academy:Location for trainers:Conversation finished";
 		switch(select(.@menu$)) {
 		case 1:
 			if (Class == Job_Novice) {
@@ -2668,7 +2668,7 @@ iz_ac01,100,39,5	script	Academy Receptionist#1	4_F_01,{
 				mes "At the armory, you can get simple training about battling monsters in Midgard.";
 				next;
 				mes "[Receptionist]";
-				mes "At the cafeteria, you can practice cooking and and will learn its many benefits.";
+				mes "At the cafeteria, you can practice cooking and will learn its many benefits.";
 				next;
 				break;
 			case 2:
@@ -2700,7 +2700,7 @@ iz_ac01,100,39,5	script	Academy Receptionist#1	4_F_01,{
 				switch(select("Game Mechanic Tutorial Instructors", "1st job trainers", "Return to the previous menu", "End Conversation")) {
 				case 1:
 					mes "[Receptionist]";
-					mes "Left-Click your mouse on the name of the trainer you are looking for and I will give guide you to them.";
+					mes "Left-Click your mouse on the name of the trainer you are looking for and I will guide you to them.";
 					next;
 					mes "<NAVI>[Therapist]<INFO>iz_ac01,59,43</INFO></NAVI>, status recovery trainer";
 					mes "<NAVI>[Subino]<INFO>iz_ac01,59,83</INFO></NAVI>, battle trainer";
@@ -2729,7 +2729,7 @@ iz_ac01,100,39,5	script	Academy Receptionist#1	4_F_01,{
 					}
 				case 2:
 					mes "[Receptionist]";
-					mes "Left-Click your mouse on the name of the trainer you are looking for and I will give guide you to them.";
+					mes "Left-Click your mouse on the name of the trainer you are looking for and I will guide you to them.";
 					next;
 					mes "Swordman Instructor <NAVI>[Adric]<INFO>iz_ac02,62,51</INFO></NAVI>";
 					mes "Acolyte Instructor <NAVI>[Alice]<INFO>iz_ac02,156,169</INFO></NAVI>";
@@ -2850,10 +2850,10 @@ iz_ac01,134,47,5	script	Trainer Mainz#ac	4_M_KY_KNT,4,4,{
 		mes "So, it is impossible to recover from it by yourself.";
 		next;
 		mes "[Mainz]";
-		mes "The exceptional case is you can recover from it by the skill called <^0022FFGentle Touch-Cure^000000> if you are a Sura.";
+		mes "The exceptional case is you can recover from it by the skill called <^0022FFGentle Touch - Cure^000000> if you are a Sura.";
 		next;
 		mes "[Mainz]";
-		mes "You can recover with skills such as the Priest's <^0022FFRecovery ^000000> or the Arch Bishop's <^0022FFLauda Ramus^000000>.";
+		mes "You can recover with skills such as the Priest's <^0022FFStatus Recovery ^000000> or the Arch Bishop's <^0022FFLauda Ramus^000000>.";
 		next;
 		mes "[Mainz]";
 		mes "Let me show you what will happen in the Stun status!";
@@ -2887,7 +2887,7 @@ iz_ac01,134,47,5	script	Trainer Mainz#ac	4_M_KY_KNT,4,4,{
 		mes "But in Sleep status, the possibility to be hit by ''Critical'' attacks from enemy's attack is increased, you are in danger and exposed a severe damage.";
 		next;
 		mes "[Mainz]";
-		mes "For your reference, recovery by yourself is impossible and is only possible with the <^0022FF Recovery ^000000>skill of a Priest.";
+		mes "For your reference, recovery by yourself is impossible and is only possible with the <^0022FF Status Recovery ^000000>skill of a Priest.";
 		next;
 		mes "[Mainz]";
 		mes "Let me show you what will happen in the Sleep status.";
@@ -2938,7 +2938,7 @@ iz_ac01,134,47,5	script	Trainer Mainz#ac	4_M_KY_KNT,4,4,{
 		mes "Especially, when you are a high class depending upon the skills rather than physical attacks or in Sleep status during the battle, you will be damaged severely.";
 		next;
 		mes "[Mainz]";
-		mes "In addtion, there are other statuses like Darkness, Frozen, Curse, Stone, Confusion etc, but I can let you experience all of them.";
+		mes "In addition, there are other statuses like Darkness, Frozen, Curse, Stone, Confusion etc, but I can let you experience all of them.";
 		next;
 		mes "[Mainz]";
 		mes "I hope this was helpful for you to experience some of the things that you will see out in the world.";
@@ -3128,10 +3128,10 @@ iz_ac01,134,47,5	script	Trainer Mainz#ac	4_M_KY_KNT,4,4,{
 				mes "So, it is impossible to recover from it by yourself.";
 				next;
 				mes "[Mainz]";
-				mes "The exceptional case is you can recover from it by the skill called <^0022FFGentle Touch-Cure^000000> if you are a Sura.";
+				mes "The exceptional case is you can recover from it by the skill called <^0022FFGentle Touch - Cure^000000> if you are a Sura.";
 				next;
 				mes "[Mainz]";
-				mes "You can recover with skills such as the Priest's <^0022FFRecovery ^000000> or the Arch Bishop's <^0022FFLauda Ramus^000000>.";
+				mes "You can recover with skills such as the Priest's <^0022FFStatus Recovery ^000000> or the Arch Bishop's <^0022FFLauda Ramus^000000>.";
 				next;
 				mes "[Mainz]";
 				mes "Let me show you what will happen in the Stun status!";
@@ -3170,7 +3170,7 @@ iz_ac01,134,47,5	script	Trainer Mainz#ac	4_M_KY_KNT,4,4,{
 				mes "But in Sleep status, the possibility to be hit by ''Critical'' attacks from enemy's attack is increased, you are in danger and exposed a severe damage.";
 				next;
 				mes "[Mainz]";
-				mes "For your reference, recovery by yourself is impossible and is only possible with the <^0022FF Recovery ^000000>skill of a Priest.";
+				mes "For your reference, recovery by yourself is impossible and is only possible with the <^0022FF Status Recovery ^000000>skill of a Priest.";
 				next;
 				mes "[Mainz]";
 				mes "Let me show you what will happen in the Sleep status.";
@@ -3343,7 +3343,7 @@ iz_ac01,36,52,3	script	Odd Novice#ac	4_M_SIT_NOVICE,{
 						mes "A Jack of all trades but a master of none.";
 						next;
 						mes "[Odd Novice]";
-						mes "If you don't graduate from school and hang around and only mimic other's lifesstyles you'll end up like me.";
+						mes "If you don't graduate from school and hang around and only mimic other's lifestyles you'll end up like me.";
 						next;
 						mes "[Odd Novice]";
 						mes "Genius and idiot has a paper thin difference.";
@@ -3451,7 +3451,7 @@ izlude,115,181,5	script	Shop Helper#iz	4_F_KHELLISIA,{
 				close;
 			}
 			mes "[Shop Helper Leonie]";
-			mes "Wise choise.";
+			mes "Wise choice.";
 			mes "Midgard has many shops and many variety of currencies.";
 			mes "So you need to listen to me well to use them accordingly.";
 			setquest 1237;
@@ -3465,7 +3465,7 @@ izlude,115,181,5	script	Shop Helper#iz	4_F_KHELLISIA,{
 				mes "[Shop Helper Leonie]";
 				mes "Ok 1 ^0000ffRed Potion^000000.";
 				mes "For now on you can use them at a field in a dungeon.";
-				mes "As a reward I'll give you a couple of ^ff0000Fly Wing^000000s.";
+				mes "As a reward I'll give you a couple of ^ff0000Novice Fly Wing^000000s.";
 				completequest 1238;
 				setquest 1239;
 				getitem 12323,50;// N_Fly_Wing
@@ -3477,7 +3477,7 @@ izlude,115,181,5	script	Shop Helper#iz	4_F_KHELLISIA,{
 			mes "You have that much money, right?";
 			next;
 			mes "[Shop Helper Leonie]";
-			mes "If not, go hunt monsters in the vicnity and then when you sell their loot you should make enough money.";
+			mes "If not, go hunt monsters in the vicinity and then when you sell their loot you should make enough money.";
 			next;
 			if (select("I will do it.", "Question about the shop.") == 1) {
 				mes "[Shop Helper Leonie]";
@@ -3510,7 +3510,7 @@ izlude,115,181,5	script	Shop Helper#iz	4_F_KHELLISIA,{
 						mes "[Shop Helper Leonie]";
 						mes "About shop variety.";
 						mes "You can buy these items everywhere in the world.";
-						mes "Go sell one ^ff0000Poor Can^000000 that I gave you to the shop.";
+						mes "Go sell one ^ff0000Bad Canned Food^000000 that I gave you to the shop.";
 						completequest 1239;
 						setquest 1240;
 						getitem 6426,1;// Bad_Can
@@ -3522,7 +3522,7 @@ izlude,115,181,5	script	Shop Helper#iz	4_F_KHELLISIA,{
 			} else if (isbegin_quest(1240) == 1) {
 				if (!countitem(6426)) {
 					mes "[Shop Helper Leonie]";
-					mes "You went and sold the ^ff0000Poor Can^000000.";
+					mes "You went and sold the ^ff0000Bad Canned Food^000000.";
 					mes "Good work, here's the reward for it.";
 					mes "The things I haven't told you, you will learn throughout your travels.";
 					completequest 1240;
@@ -3532,13 +3532,13 @@ izlude,115,181,5	script	Shop Helper#iz	4_F_KHELLISIA,{
 				}
 				mes "[Shop Helper Leonie]";
 				mes "You are now in trial period.";
-				mes "Go sell the Poor Can and come back after selling it.";
+				mes "Go sell the Bad Canned Food and come back after selling it.";
 				next;
 				if (select("I will do it.", "Question about the shop.") == 1) {
 					mes "[Shop Helper Leonie]";
 					mes "About shop variety.";
 					mes "You can buy these items everywhere in the world.";
-					mes "Go sell one ^ff0000Poor Can^000000 that I gave you to the shop.";
+					mes "Go sell one ^ff0000Bad Canned Food^000000 that I gave you to the shop.";
 					close;
 				}
 				mes "[Shop Helper Leonie]";
@@ -3567,7 +3567,7 @@ izlude,115,181,5	script	Shop Helper#iz	4_F_KHELLISIA,{
 				mes "You can buy weapons and armor at various armory merchants in each town.";
 				next;
 				mes "[Shop Helper Leonie]";
-				mes "Healing potions and movement consummables can be found at Tool Shops.";
+				mes "Healing potions and movement consumables can be found at Tool Shops.";
 				next;
 				mes "[Shop Helper Leonie]";
 				mes "You'll also find merchants selling items for refining.";
@@ -3613,7 +3613,7 @@ izlude,115,181,5	script	Shop Helper#iz	4_F_KHELLISIA,{
 					mes "You have that much money, right?";
 					next;
 					mes "[Shop Helper Leonie]";
-					mes "If not, go hunt monsters in the vicnity and then when you sell their loot you should make enough money.";
+					mes "If not, go hunt monsters in the vicinity and then when you sell their loot you should make enough money.";
 					next;
 					if (select("That's too tedious.", "I will do it.") == 1) {
 						mes "[Shop Helper Leonie]";
@@ -3651,7 +3651,7 @@ izlude_d,115,181,5	duplicate(Shop Helper#iz)	Shop Helper#iz_d	4_F_KHELLISIA
 // -----------------------------------------------------------------------------
 iz_ac01,53,74,3	script	Attribute Expert#ac	1_M_WIZARD,{
 	mes "[Attribute Expert]";
-	mes "Are you a new student? Ask me anything if you have questions about atttribute. I am an attribute expert.";
+	mes "Are you a new student? Ask me anything if you have questions about attribute. I am an attribute expert.";
 	next;
 	while(1) {
 		switch(select("What are attributes?", "Harmony of attributes", "Experience of attribute", "End Conversation")) {
@@ -3688,7 +3688,7 @@ iz_ac01,53,74,3	script	Attribute Expert#ac	1_M_WIZARD,{
 			break;
 		case 2:
 			mes "[Attribute Expert]";
-			mes "Everything needs to balance with something srong and something weak. So ^3131FFbalance and harmony^000000 comes along all the time.";
+			mes "Everything needs to balance with something strong and something weak. So ^3131FFbalance and harmony^000000 comes along all the time.";
 			next;
 			mes "[Attribute Expert]";
 			mes "Balance and harmony is strongly related to your power as well. So remember well.";
@@ -3872,7 +3872,7 @@ iz_ac01,147,50,3	script	Dacquoise#ac	4_COOK,{
 			mes "What an alluring smell!";
 			next;
 			mes "[Eclaire]";
-			mes "Various dishes to stimulate the five senses. Oh, its heaven!";
+			mes "Various dishes to stimulate the five senses. Oh, it's heaven!";
 			next;
 			mes "[Mille Feuille]";
 			mes "It's not an accident that you came here!";
@@ -3893,7 +3893,7 @@ iz_ac01,147,50,3	script	Dacquoise#ac	4_COOK,{
 			next;
 			emotion ET_THROB, getnpcid(0, "Mille Feuille#"+strnpcinfo(2));
 			mes "[Mille Feuille]";
-			mes "Orlean belongs to all of us!";
+			mes "Orleans belongs to all of us!";
 			next;
 			emotion ET_CRY;
 			mes "[Dacquoise]";
@@ -3916,7 +3916,7 @@ iz_ac01,147,50,3	script	Dacquoise#ac	4_COOK,{
 			next;
 			emotion ET_THROB, getnpcid(0, "Mille Feuille#"+strnpcinfo(2));
 			mes "[Mille Feuille]";
-			mes "Will you exeprience the various spectrums of cooking?";
+			mes "Will you experience the various spectrums of cooking?";
 			next;
 			if (select("I'm not interested, excuse me...", "Wow! I want to know more!") == 1) {
 				mes "[Dacquoise]";
@@ -3935,7 +3935,7 @@ iz_ac01,147,50,3	script	Dacquoise#ac	4_COOK,{
 			next;
 			emotion ET_BEST, getnpcid(0, "Eclaire#"+strnpcinfo(2));
 			mes "[Eclaire]";
-			mes "It's ok with me, asking me everthing you want to know.";
+			mes "It's ok with me, asking me everything you want to know.";
 			next;
 			emotion ET_THROB, getnpcid(0, "Mille Feuille#"+strnpcinfo(2));
 			mes "[Mille Feuille]";
@@ -3951,7 +3951,7 @@ iz_ac01,147,50,3	script	Dacquoise#ac	4_COOK,{
 				mes "First, ^0000cdincreased stats!^000000 Baaam!!";
 				next;
 				mes "[Eclaire]";
-				mes "Cooking is divided into 6 catagories. Each will raise up ^0000cdStr, Agi, Vit, Int, Dex, Luk^000000.";
+				mes "Cooking is divided into 6 categories. Each will raise up ^0000cdStr, Agi, Vit, Int, Dex, Luk^000000.";
 				next;
 				mes "[Mille Feuille]";
 				mes "The amount of the stat increase changes depending on the level of cooking.";
@@ -3995,7 +3995,7 @@ iz_ac01,147,50,3	script	Dacquoise#ac	4_COOK,{
 				break;
 			case 2:
 				mes "[Dacquoise]";
-				mes "Right, cooking needs some preparation. This can also be divided into two catagories.";
+				mes "Right, cooking needs some preparation. This can also be divided into two categories.";
 				next;
 				emotion ET_SURPRISE, getnpcid(0, "Dacquoise#"+strnpcinfo(2));
 				break;
@@ -4033,7 +4033,7 @@ iz_ac01,147,50,3	script	Dacquoise#ac	4_COOK,{
 			next;
 			emotion ET_SURPRISE;
 			mes "[Dacquoise]";
-			mes "After getting the Cookbook, next preperation is!";
+			mes "After getting the Cookbook, next preparation is!";
 			mes "The ^0000cdingredients!^000000.";
 			next;
 			mes "[Eclaire]";
@@ -4094,7 +4094,7 @@ iz_ac01,147,50,3	script	Dacquoise#ac	4_COOK,{
 				next;
 				if (isbegin_quest(14154) == 1 && countitem(705) > 0 && countitem(511) > 0 && countitem(507) > 0) {
 					mes "[Dacquoise]";
-					mes "You brough what I need! Okay, then I will cook for you as I promised.";
+					mes "You brought what I need! Okay, then I will cook for you as I promised.";
 					mes "Time to move like greased lightning!!!!";
 					emotion ET_SPARK;
 					next;
@@ -4116,7 +4116,7 @@ iz_ac01,147,50,3	script	Dacquoise#ac	4_COOK,{
 				}
 				if (isbegin_quest(14155) == 1 && countitem(512) > 0 && countitem(515) > 1) {
 					mes "[Dacquoise]";
-					mes "You brough what I need! Okay, then I will cook for you as I promised.";
+					mes "You brought what I need! Okay, then I will cook for you as I promised.";
 					mes "Time to move like greased lightning!!!!";
 					emotion ET_SPARK;
 					next;
@@ -4136,7 +4136,7 @@ iz_ac01,147,50,3	script	Dacquoise#ac	4_COOK,{
 				}
 				if (isbegin_quest(14156) == 1 && countitem(909) > 0 && countitem(914) > 0 && countitem(949) > 0) {
 					mes "[Dacquoise]";
-					mes "You brough what I need! Okay, then I will cook for you as I promised.";
+					mes "You brought what I need! Okay, then I will cook for you as I promised.";
 					mes "Time to move like greased lightning!!!!";
 					emotion ET_SPARK;
 					next;
@@ -4157,7 +4157,7 @@ iz_ac01,147,50,3	script	Dacquoise#ac	4_COOK,{
 				}
 				if (isbegin_quest(14157) == 1 && countitem(512) > 0 && countitem(705) > 0) {
 					mes "[Dacquoise]";
-					mes "You brough what I need! Okay, then I will cook for you as I promised.";
+					mes "You brought what I need! Okay, then I will cook for you as I promised.";
 					mes "Time to move like greased lightning!!!!";
 					emotion ET_SPARK;
 					next;
@@ -4236,13 +4236,13 @@ iz_ac01,147,50,3	script	Dacquoise#ac	4_COOK,{
 				mes "So what do you want to make? Int and Luk meals would have no benefit to you, so I prepared the other 4 foods.";
 				next;
 			}
-			switch(select("Fragrant Herb Mix", "Crunchy Salad", "Mixed Shabu Shabu", "Golden Apple Roast")) {
+			switch(select("Savory Herb Salad", "Apple Carrot Salad", "Casual Stew", "Golden Roasted Apple")) {
 			case 1:
 				// Fragrant Herb Mix
 				mes "[Dacquoise]";
-				mes "^0000cdFragrant Herb Mix^000000. It increases ^0000cdStr^000000.";
+				mes "^0000cdSavory Herb Salad^000000. It increases ^0000cdStr^000000.";
 				next;
-				mes "[Equazu]";
+				mes "[Eclaire]";
 				mes "It's usually eaten by people of strength.";
 				next;
 				mes "[Mille Feuille]";
@@ -4266,10 +4266,10 @@ iz_ac01,147,50,3	script	Dacquoise#ac	4_COOK,{
 			case 2:
 				// Crunchy Salad
 				mes "[Dacquoise]";
-				mes "Crunchy Salad. This I really like. You know your cooking.";
+				mes "Apple Carrot Salad. This I really like. You know your cooking.";
 				next;
 				mes "[Eclaire]";
-				mes "Crunchy Salad increases ^0000cdAgi^000000. Good for fast attacks and avoiding damage from monsters.";
+				mes "Apple Carrot Salad increases ^0000cdAgi^000000. Good for fast attacks and avoiding damage from monsters.";
 				next;
 				mes "[Mille Feuille]";
 				mes "Ingredients are ^0000cd1 Apple & 2 Carrots^000000.";
@@ -4292,7 +4292,7 @@ iz_ac01,147,50,3	script	Dacquoise#ac	4_COOK,{
 			case 3:
 				// Mixed Shabu Shabu
 				mes "[Dacquoise]";
-				mes "Scary ^0000cdAnything ShabuShabu!^000000 This raises ^0000cdVit^000000. Even a small portion makes you full.";
+				mes "Scary ^0000cdCasual Stew!^000000 This raises ^0000cdVit^000000. Even a small portion makes you full.";
 				next;
 				mes "[Eclaire]";
 				mes "If you eat this, you can feel less pain from monsters.";
@@ -4322,7 +4322,7 @@ iz_ac01,147,50,3	script	Dacquoise#ac	4_COOK,{
 			case 4:
 				// Golden Apple Roast
 				mes "[Dacquoise]";
-				mes "^0000cdGolden Apple Toast~^000000 shiny golden glaze...  It tastes as good as it looks.";
+				mes "^0000cdGolden Roasted Apple~^000000 shiny golden glaze...  It tastes as good as it looks.";
 				next;
 				mes "[Eclaire]";
 				mes "This raises ^0000cdDex^000000. It is mainly enjoyed by Archers who want to increase his attacking power or by people to increase their hit rate.";
@@ -4371,7 +4371,7 @@ iz_ac01,147,50,3	script	Dacquoise#ac	4_COOK,{
 		mes "Steaks not only increase stats but also recover both your HP and SP.";
 		next;
 		mes "[Flame Cook Trio Chefs]";
-		mes "If you really want to cook, go and meet ^0000cdSir. Charles Olreans at the basement of the Prontera castle^000000! You must be attracted by him.";
+		mes "If you really want to cook, go and meet ^0000cdSir. Charles Orleans at the basement of the Prontera castle^000000! You must be attracted by him.";
 		close;
 	}
 
@@ -4529,7 +4529,7 @@ iz_ac01,59,83,3	script	Battle Instructor#08	4_M_NOV_HUNT,{
 			mes "[Battle Instructor Subino]";
 			mes "Welcome!";
 			mes "I am ^ff0000Battle Instructor Subino^000000.";
-			mes "I ^ff0000provice a simple request^000000 to help you to grow up as good a soldier as fast as you can, so look around.";
+			mes "I ^ff0000provide a simple request^000000 to help you to grow up as good a soldier as fast as you can, so look around.";
 			next;
 			switch(select("Check requests", "Warp me to the Field", "End Conversation")) {
 				case 1:
@@ -4589,7 +4589,7 @@ iz_ac01,59,83,3	script	Battle Instructor#08	4_M_NOV_HUNT,{
 							if (checkquest(11344,HUNTING) < 2) {
 								mes "[Battle Instructor Subino]";
 								mes "^ff0000Pupa^000000 is the intermediate stage of a Fabre before transforming into a Creamy.";
-								mes "The process of a larva turning into a buttefly is mysterious.";
+								mes "The process of a larva turning into a butterfly is mysterious.";
 								next;
 								mes "[Battle Instructor Subino]";
 								mes "As a Fabre transforms to a Creamy I hope that all Novices turn to be great adventurers! So ^ff0000Chrysalis^000000.";
@@ -4753,7 +4753,7 @@ iz_ac01,45,80,5	script	Adept Adventurer#ac	4_M_JOB_BLACKSMITH,{
 				next;
 				cutin "", 255;
 				mes "[Adept Adventurer]";
-				mes "If successful, the monster will be tranformed into an egg!";
+				mes "If successful, the monster will be transformed into an egg!";
 				next;
 				break;
 			case 2:
@@ -4770,7 +4770,7 @@ iz_ac01,45,80,5	script	Adept Adventurer#ac	4_M_JOB_BLACKSMITH,{
 				mes "^3131FFRight-click^000000 on your pet and select ^3131ffCheck the Pet Status^000000 to check on its status. Or you can press ^3131FF<Alt+J>^000000.";
 				next;
 				mes "[Adept Adventurer]";
-				mes "This will open up the Status Window. Here you can change the pet's ^3131FFname^000000 as well as check their ^3131FFHunter^000000 and ^3131FFIntimacy^000000.";
+				mes "This will open up the Status Window. Here you can change the pet's ^3131FFname^000000 as well as check their ^3131FFHunger^000000 and ^3131FFIntimacy^000000.";
 				next;
 				mes "[Adept Adventurer]";
 				mes "There are some special pets that gives special skills when their ^3131FFIntimacy^000000 level becomes Loyal. Most pets start off as shy and time and food changes that.";
@@ -4781,7 +4781,7 @@ iz_ac01,45,80,5	script	Adept Adventurer#ac	4_M_JOB_BLACKSMITH,{
 				mes "<Pet Food> is normal food for pets but some pets prefer other foods. You should keep enough with you so your pet doesn't get hungry.";
 				next;
 				mes "[Adept Adventurer]";
-				mes "Pets will ^3131FFrun away^000000 if they are too full or too hungry. So make sure you check your pets hunger status frequently!";
+				mes "Pets will ^3131FFrun away^000000 if they are too full or too hungry. So make sure you check your pet's hunger status frequently!";
 				next;
 				break;
 			case 5:
@@ -4948,7 +4948,7 @@ new_1-3,92,169,5	script	Adept Adventurer#new_1-3	4_M_JOB_BLACKSMITH,{
 				next;
 				cutin "", 255;
 				mes "[Adept Adventurer]";
-				mes "If successful, the monster will be tranformed into an egg!";
+				mes "If successful, the monster will be transformed into an egg!";
 				next;
 				break;
 			case 2:
@@ -4965,7 +4965,7 @@ new_1-3,92,169,5	script	Adept Adventurer#new_1-3	4_M_JOB_BLACKSMITH,{
 				mes "^3131FFRight-click^000000 on your pet and select ^3131ffCheck the Pet Status^000000 to check on its status. Or you can press ^3131FF<Alt+J>^000000.";
 				next;
 				mes "[Adept Adventurer]";
-				mes "This will open up the Status Window. Here you can change the pet's ^3131FFname^000000 as well as check their ^3131FFHunter^000000 and ^3131FFIntimacy^000000.";
+				mes "This will open up the Status Window. Here you can change the pet's ^3131FFname^000000 as well as check their ^3131FFHunger^000000 and ^3131FFIntimacy^000000.";
 				next;
 				mes "[Adept Adventurer]";
 				mes "There are some special pets that gives special skills when their ^3131FFIntimacy^000000 level becomes Loyal. Most pets start off as shy and time and food changes that.";
@@ -4976,7 +4976,7 @@ new_1-3,92,169,5	script	Adept Adventurer#new_1-3	4_M_JOB_BLACKSMITH,{
 				mes "<Pet Food> is normal food for pets but some pets prefer other foods. You should keep enough with you so your pet doesn't get hungry.";
 				next;
 				mes "[Adept Adventurer]";
-				mes "Pets will ^3131FFrun away^000000 if they are too full or too hungry. So make sure you check your pets hunger status frequently!";
+				mes "Pets will ^3131FFrun away^000000 if they are too full or too hungry. So make sure you check your pet's hunger status frequently!";
 				next;
 				break;
 			case 5:
@@ -5011,7 +5011,7 @@ new_1-3,92,169,5	script	Adept Adventurer#new_1-3	4_M_JOB_BLACKSMITH,{
 		mes "Would you look at that...Porings growing in the garden of the closed Criatura Academy like little Jelly Babies.";
 		next;
 		mes "[Adept Adventurer]";
-		mes "Not all monsters in Midgard are our for your blood, just most of them.";
+		mes "Not all monsters in Midgard are out for your blood, just most of them.";
 		next;
 		mes "[Adept Adventurer]";
 		mes "Take a look at that, looks like that ^3131FFPoring^000000 has something to say to you";
@@ -5074,7 +5074,7 @@ new_1-3,99,169,3	script	Friendly Poring#ac	4_PORING,{
 		mes "You have too many items to continue the quest.";
 		next;
 		mes "[Poring]";
-		mes "Open inventory with ^3131FFAlt+E^000000 key, if you find unnecessaty items, sell them to ^3131FFmerchant^000000 or put into ^3131FFwarehouse^000000 by using kafra service~.";
+		mes "Open inventory with ^3131FFAlt+E^000000 key, if you find unnecessary items, sell them to ^3131FFmerchant^000000 or put into ^3131FFwarehouse^000000 by using kafra service~.";
 		close;
 	}
 	if (!isbegin_quest(2294)) {
@@ -5174,7 +5174,7 @@ new_1-3,99,169,3	script	Friendly Poring#ac	4_PORING,{
 		cutin "pet_ex_01.bmp", 3;
 		next;
 		mes "[Poring]";
-		mes "TThe click the centre of the slot machine.";
+		mes "Then click the centre of the slot machine.";
 		cutin "pet_ex_02.bmp", 3;
 		next;
 		mes "[Poring]";
@@ -5213,11 +5213,11 @@ new_1-3,99,169,3	script	Friendly Poring#ac	4_PORING,{
 			cutin "pet_ex_01.bmp", 3;
 			next;
 			mes "[Poring]";
-			mes "The all you have to do is ^3131FFclick ^0000 the middle of the slot machine.";
+			mes "Then all you have to do is ^3131FFclick ^0000 the middle of the slot machine.";
 			cutin "pet_ex_02.bmp", 3;
 			next;
 			mes "[Poring]";
-			mes "It may fail, but keep trying to lure way those Little Porings!";
+			mes "It may fail, but keep trying to lure away those Little Porings!";
 			close3;
 		}
 	} else if (isbegin_quest(2297) == 1) {
@@ -5253,11 +5253,11 @@ new_1-3,99,169,3	script	Friendly Poring#ac	4_PORING,{
 		mes "I'd say that the ^31311FAdept adventurer ^000000knows lots of things about pets, so you can ask him about your new Little Poring Friend.";
 		next;
 		mes "[Poring]";
-		mes "By the way, you should have a ^3131FFportable egg incubator ^000000.";
+		mes "By the way, you should have a ^3131FFPet Incubator ^000000.";
 		mes "It was dropped by a careless ^3131FFPet Groomer^000000 traveling through.";
 		next;
 		mes "[Poring]";
-		mes "I will also give you the Little Poring's favorite ^3131FFapple juice^000000, so make sure that it stays fed all the time!";
+		mes "I will also give you the Little Poring's favorite ^3131FFApple Juice^000000, so make sure that it stays fed all the time!";
 		next;
 		mes "[Poring]";
 		mes "Oi, Little Poring.";
@@ -5452,12 +5452,12 @@ iz_ac01,95,46,5	script	Kafra Guide Trainer#ac	4_F_KAFRA1,{
 					mes "Please check your accumulated customer points~!";
 				} else {
 					mes "[Kafra Guide Trainer]";
-					mes ""+strcharinfo(0)+", your accummulated points are "+RESRVPTS+" points.";
+					mes ""+strcharinfo(0)+", your accumulated points are "+RESRVPTS+" points.";
 					next;
 					mes "[Kafra Guide Trainer]";
 					mes "You can exchange your";
 					mes "Special Reserve Points for";
-					mes "rewards at the Kafra Main Office in Al De Baran. Please use our";
+					mes "rewards at the Kafra Main Office in Aldebaran. Please use our";
 					mes "convenient services to see the benefits of our rewards program.";
 				}
 				break;
@@ -5512,7 +5512,7 @@ izlude,102,150,5	script	Wedding Secretary#iz	1_F_LIBRARYGIRL,{
 		mes "You are the just a beginner.";
 		next;
 		mes "[Wedding Secretary]";
-		mes "Everything looks new and unfamiliar, doesn't it? Isn't it all exiciting?";
+		mes "Everything looks new and unfamiliar, doesn't it? Isn't it all exciting?";
 		next;
 		mes "[Wedding Secretary]";
 		mes "What can be a more exciting start than a marriage in your life?";
@@ -5550,7 +5550,7 @@ izlude,102,150,5	script	Wedding Secretary#iz	1_F_LIBRARYGIRL,{
 			mes "Having prepared all of these things, you must create a party with just the two of you and go to the ^0000cdProntera Cathedral^000000.";
 			next;
 			mes "[Wedding Secretary]";
-			mes "There, another  ^0000cdWedding Secretary^000000 like me is wating for you. When you speak to her, she will give more details of what to do.";
+			mes "There, another  ^0000cdWedding Secretary^000000 like me is waiting for you. When you speak to her, she will give more details of what to do.";
 			next;
 			mes "[Wedding Secretary]";
 			mes "I hope that you will meet a great fiance and enjoy a happy marriage!";
@@ -5573,7 +5573,7 @@ izlude,102,150,5	script	Wedding Secretary#iz	1_F_LIBRARYGIRL,{
 			mes "But among them, the skill called ^0000cdRomantic Rendezvous^000000 is the most romantic one, enabling you to summon your partner to you from anywhere in the world.";
 			next;
 			mes "[Wedding Secretary]";
-			mes "Aren't these skill great? Don't you want to get married right now?";
+			mes "Aren't these skills great? Don't you want to get married right now?";
 			next;
 			break;
 		case 3:
@@ -5590,7 +5590,7 @@ izlude,102,150,5	script	Wedding Secretary#iz	1_F_LIBRARYGIRL,{
 			mes "And any prospecting parents need to be at least base level  ^0000cd70^000000, meaning you should be at the level responsible enough to be parents.";
 			next;
 			mes "[Wedding Secretary]";
-			mes "Having made a family, ^0000cdaSkill to be used among the family^000000 will be earned.";
+			mes "Having made a family, a ^0000cdSkill to be used among the family^000000 will be earned.";
 			next;
 			mes "[Wedding Secretary]";
 			mes "There is another skill enables you to concrete your bond such as being able to summon your child when you miss them or not losing your earned level if you die during battle.";
@@ -5731,7 +5731,7 @@ izlude,99,138,3	script	Romantic Male#iz	4_M_SITDOWN,{
 	next;
 	emotion ET_THROB;
 	mes "[Romantic Male]";
-	mes "Are you lifting up our good old memories renting my wedding dress and your tuxedo!! It will strenghthen our relationship, won't it?";
+	mes "Are you lifting up our good old memories renting my wedding dress and your tuxedo!! It will strengthen our relationship, won't it?";
 	next;
 	specialeffect EF_HEARTCASTING, AREA, "Romantic Female#"+strnpcinfo(2);
 	emotion ET_CHUP, getnpcid(0, "Romantic Female#"+strnpcinfo(2));
@@ -5801,7 +5801,7 @@ izlude,93,143,3	script	Manufacturing Maniac#0	-1,{
 	next;
 	mes "[Manufacturing Maniac]";
 	mes "I am making a potion.";
-	mes "I came to izlude to make potions at a quiet place.";
+	mes "I came to Izlude to make potions at a quiet place.";
 	mes "I feel that quiet places help to increase the rate of success.";
 	mes "I am feeling good!";
 	close;
@@ -5891,7 +5891,7 @@ iz_ac01,69,36,3	script	Otter Samssoon#ac	4W_SAILOR,{
 	mes "I am Samssoon~! I am a royal hair designer otter sent to academy.";
 	next;
 	mes "[Otter Samssoon]";
-	mes "If you take ^ff0000Criatura Hair Coupon^000000, they change your hairstyle for free! So do not miss this ^ff0000once in a lifetime^000000 chance~";
+	mes "If you take ^ff0000Cryptura Hair Coupon^000000, they change your hairstyle for free! So do not miss this ^ff0000once in a lifetime^000000 chance~";
 	next;
 	switch(select("Read style book.", "Change hair style.", "How to get a coupon", "Stop.")) {
 		case 1:
@@ -5920,13 +5920,13 @@ iz_ac01,69,36,3	script	Otter Samssoon#ac	4W_SAILOR,{
 						mes "This looks neat and relaxed.. So popular style.";
 					} else {
 						mes "Oh my!!? 'First Aid' cut?";
-						mes "This is and adorable style.";
+						mes "This is an adorable style.";
 						mes "I guess it looks good on you too!!";
 					}
 					break;
 				case 2:
 					if (Sex == SEX_MALE) {
-						mes "Oh my!!? 'Two Handed Sword Mastery' cut?";
+						mes "Oh my!!? 'Two-Handed Sword Mastery' cut?";
 						mes "You... You know the famous D..? He has exactly the same style!";
 					} else {
 						mes "Oh my!!? 'Bash' cut?";
@@ -5936,7 +5936,7 @@ iz_ac01,69,36,3	script	Otter Samssoon#ac	4W_SAILOR,{
 				case 3:
 					if (Sex == SEX_MALE) {
 						mes "Oh my!!? 'Napalm Beat' cut?";
-						mes "It has well arranges hair line that makes feel charisma.";
+						mes "It has well arranged hair line that makes feel charisma.";
 					} else {
 						mes "Oh my!!? 'Frost Diver' cut?";
 						mes "It is mysterious style that gives cold and warm feeling at the same time.";
@@ -5962,7 +5962,7 @@ iz_ac01,69,36,3	script	Otter Samssoon#ac	4W_SAILOR,{
 					break;
 				case 6:
 					if (Sex == SEX_MALE) {
-						mes "Oh my!!? 'Push Cart' cut?";
+						mes "Oh my!!? 'Pushcart' cut?";
 						mes "Big Kar is motivated for this style with a romance of a man.";
 					} else {
 						mes "Oh my!!? 'Vending' cut?";
@@ -5983,7 +5983,7 @@ iz_ac01,69,36,3	script	Otter Samssoon#ac	4W_SAILOR,{
 					if (Sex == SEX_MALE) {
 						mes "Oh my!!? 'Bowling Bash' cut?";
 						mes "This style makes a nice guy to challenge.";
-						mes "Just a giving a glance can steal the heart.";
+						mes "Just giving a glance can steal the heart.";
 					} else {
 						mes "Oh my!!? 'Gloria' cut?";
 						mes "This style is ultimately gorgeous and graceful.";
@@ -5994,7 +5994,7 @@ iz_ac01,69,36,3	script	Otter Samssoon#ac	4W_SAILOR,{
 						mes "Oh my!!? 'Venom Dust' cut?";
 						mes "This style has special ending line that looks fatal.";
 					} else {
-						mes "Oh my!!? 'SP Recovery' cut?";
+						mes "Oh my!!? 'Increase SP Recovery' cut?";
 						mes "This style has neat cutting that inspires.";
 					}
 					break;
@@ -6027,10 +6027,10 @@ iz_ac01,69,36,3	script	Otter Samssoon#ac	4W_SAILOR,{
 					break;
 				case 13:
 					if (Sex == SEX_MALE) {
-						mes "Oh my!!? 'Thunder Storm' cut?";
+						mes "Oh my!!? 'Thunderstorm' cut?";
 						mes "This style has natural attractive perm which is like hitting by thunder storm.";
 					} else {
-						mes "Oh my!!? 'Spiritual Sphere";
+						mes "Oh my!!? 'Spiritual Sphere' cut?";
 						mes "Calm and a little bit looks like a boy cut draw attention.";
 					}
 					break;
@@ -6058,7 +6058,7 @@ iz_ac01,69,36,3	script	Otter Samssoon#ac	4W_SAILOR,{
 						mes "Oh my!!? 'Blitz Beat' cut?";
 						mes "It is the style my senior invented after he broke up with his girlfriends 5 times.";
 					} else {
-						mes "Oh my!!? 'Anke Snare' cut?";
+						mes "Oh my!!? 'Ankle Snare' cut?";
 						mes "It is killing style.. No one can take eyes off!";
 					}
 					break;
@@ -6099,7 +6099,7 @@ iz_ac01,69,36,3	script	Otter Samssoon#ac	4W_SAILOR,{
 			if (!countitem(6593)) {
 				mes "[Otter Samssoon]";
 				mes "Come on.. Honey~";
-				mes "You should bring ^ff0000'Criatura Hair Coupon'^000000 for changing hair...";
+				mes "You should bring ^ff0000'Cryptura Hair Coupon'^000000 for changing hair...";
 				close;
 			}
 			mes "[Otter Samssoon]";
@@ -6202,7 +6202,7 @@ iz_ac01,69,36,3	script	Otter Samssoon#ac	4W_SAILOR,{
 			close;
 		case 3:
 			mes "[Otter Samssoon]";
-			mes "You can receive ^ff0000criatura hair coupon^000000 from ^ff0000academy receptionist for novice at academy front desk or eden group^000000";
+			mes "You can receive ^ff0000Cryptura Hair Coupon^000000 from ^ff0000academy receptionist for novice at academy front desk or eden group^000000";
 			next;
 			mes "[Otter Samssoon]";
 			mes "They don't give you for free.. Well..";
@@ -6255,7 +6255,7 @@ iz_ac01,138,69,3	script	Lady#ac	1_F_ORIENT_02,{
 	mes "... Anonymous...";
 	next;
 	mes "[Lady]";
-	mes "You have a pretty name... Anonymous... I am attacted by your work.";
+	mes "You have a pretty name... Anonymous... I am attracted by your work.";
 	emotion ET_THROB;
 	close;
 }
@@ -6283,7 +6283,7 @@ iz_ac01_d,149,46,3	duplicate(Eclaire#ac)	Eclaire#ac_d	4_F_KAFRA7
 iz_ac01,150,50,3	script	Mille Feuille#ac	4_F_KAFRA8,{
 	emotion ET_THROB;
 	mes "[Mille Feuille]";
-	mes "Ahh. Hey is Sir. Orleons doing well?";
+	mes "Ahh. Hey is Sir. Orleans doing well?";
 	close;
 }
 
@@ -6785,7 +6785,7 @@ iz_ac02,143,55,3	script	Cream Puff#ac	4_M_KID1,{
 	next;
 	mes "'Aaaahh!! Don't hurt me ~'";
 	next;
-	mes "You run to the place and see someone surrounded by punks. Because of your sudden appearace, the punks are surprised.";
+	mes "You run to the place and see someone surrounded by punks. Because of your sudden appearance, the punks are surprised.";
 	next;
 	mes "What would be your reaction to this situation?";
 	next;
@@ -6845,7 +6845,7 @@ iz_ac02,143,55,3	script	Cream Puff#ac	4_M_KID1,{
 	mes "For your bravery, "+.@question_02_01+" becomes your friend and decides to go on a trip.";
 	mes "Where is "+.@question_02_01+" going?";
 	next;
-	switch(select("Capital city, Prontera", "Mountain city, Payon", "Port city, Alberta", "Magic city, Geffen", "Satelite city, Izlude", "Desert city, Morocc", "Industrial city, Einbroch", "World of natural life, Amatsu", "Garden city, Hugel")) {
+	switch(select("Capital city, Prontera", "Mountain city, Payon", "Port city, Alberta", "Magic city, Geffen", "Satellite city, Izlude", "Desert city, Morocc", "Industrial city, Einbroch", "World of natural life, Amatsu", "Garden city, Hugel")) {
 	case 1:
 		.@acolyte_p = .@acolyte_p + 1;
 		break;
@@ -7154,7 +7154,7 @@ iz_ac02,143,55,3	script	Cream Puff#ac	4_M_KID1,{
 	mes "[Cream Puff]";
 	if (.@who_job == 1) {
 		.@job_name$ = "Swordman";
-		mes "The one who wants to be a hero with stong belief and wants to influence on the world.";
+		mes "The one who wants to be a hero with strong belief and wants to influence on the world.";
 		next;
 		mes "[Cream Puff]";
 		mes "The one who wants to protect the weak.";
@@ -7205,7 +7205,7 @@ iz_ac02,143,55,3	script	Cream Puff#ac	4_M_KID1,{
 		mes "The one who does not want to get attention.";
 		next;
 		mes "[Cream Puff]";
-		mes "and who is persistant without giving up until reaching the target.";
+		mes "and who is persistent without giving up until reaching the target.";
 	} else {
 		mes "An error occurred.";
 		close2;
@@ -7307,7 +7307,7 @@ iz_ac02,142,85,6	script	Lusa#ac	4_F_GUNSLINGER,{
 		}
 		emotion ET_COOL;
 		mes "[Lusa]";
-		mes "Gosh Darnit! You are cuter then a piglet! Are ya trying ta learn to be a ^ff0000Gunslinger^000000?";
+		mes "Gosh Darnit! You are cuter than a piglet! Are ya trying ta learn to be a ^ff0000Gunslinger^000000?";
 		next;
 		if (.@has_manual == 1) {
 			.@menu$ = "What is a Gunslinger?:Can I try out the skills?:Becoming a Gunslinger?:How can I try out the skills?:Cancel";
@@ -7519,7 +7519,7 @@ iz_ac02,142,85,6	script	Lusa#ac	4_F_GUNSLINGER,{
 			mes "Oh! Are you just darling, a newly minted gunslinger!";
 			next;
 			mes "[Lusa]";
-			mes "Why your shootin iron looks shinier then a silver zeny! Do ya need anything?";
+			mes "Why your shootin iron looks shinier than a silver zeny! Do ya need anything?";
 			next;
 			if (select("Can you help me get to Einbroch?", "No, thanks.") == 1) {
 				mes "[Lusa]";
@@ -7595,7 +7595,7 @@ iz_ac02,142,85,6	script	Lusa#ac	4_F_GUNSLINGER,{
 			mes "But on the basis of there being no previous Combat Training before, I have agreed to help.";
 			next;
 			mes "[Lusa]";
-			mes "So it was decided that we would use this opporunity to help get rid of some of the monsters near Prontera and Izlude.";
+			mes "So it was decided that we would use this opportunity to help get rid of some of the monsters near Prontera and Izlude.";
 			next;
 			mes "[Lusa]";
 			mes "It should help the people of those areas that are plagued by the same monsters every day.";
@@ -7673,7 +7673,7 @@ iz_ac02,142,85,6	script	Lusa#ac	4_F_GUNSLINGER,{
 					erasequest 5149;
 					getexp 700,450;
 					getitem 7059,1;// Cargo_Free_Ticket
-					mes "After looking over the report, you receive experience and a Kafra Storage Coupon.";
+					mes "After looking over the report, you receive experience and a Free Ticket for Kafra Storage.";
 					next;
 					.@gun_tok = 1;
 				}
@@ -7690,7 +7690,7 @@ iz_ac02,142,85,6	script	Lusa#ac	4_F_GUNSLINGER,{
 					erasequest 5150;
 					getexp 950,590;
 					getitem 7059,1;// Cargo_Free_Ticket
-					mes "After looking over the report, you receive experience and a Kafra Storage Coupon.";
+					mes "After looking over the report, you receive experience and a Free Ticket for Kafra Storage.";
 					next;
 					.@gun_tok = 1;
 				}
@@ -7702,12 +7702,12 @@ iz_ac02,142,85,6	script	Lusa#ac	4_F_GUNSLINGER,{
 						mes "You finished <Assignment C> too?";
 					next;
 					mes "[Lusa]";
-					mes "Wow! You did perfect! I have confirm the 10 Savage Babes. Students who want to develop specialist pets must be very happy.";
+					mes "Wow! You did perfect! I have confirmed the 10 Savage Babes. Students who want to develop specialist pets must be very happy.";
 					next;
 					erasequest 5151;
 					getexp 850,540;
 					getitem 7059,1;// Cargo_Free_Ticket
-					mes "After looking over the report, you receive experience and a Kafra Storage Coupon.";
+					mes "After looking over the report, you receive experience and a Free Ticket for Kafra Storage.";
 					next;
 					.@gun_tok = 1;
 				}
@@ -7724,7 +7724,7 @@ iz_ac02,142,85,6	script	Lusa#ac	4_F_GUNSLINGER,{
 					erasequest 5152;
 					getexp 690,470;
 					getitem 7059,1;// Cargo_Free_Ticket
-					mes "After looking over the report, you receive experience and a Kafra Storage Coupon.";
+					mes "After looking over the report, you receive experience and a Free Ticket for Kafra Storage.";
 					next;
 				}
 				mes "[Lusa]";
@@ -7865,7 +7865,7 @@ iz_ac02,142,85,6	script	Lusa#ac	4_F_GUNSLINGER,{
 			.@gun_quest_04 = checkquest(5152,HUNTING);
 			.@gun_quest_all = .@gun_quest_01 + .@gun_quest_02 + .@gun_quest_03 + .@gun_quest_04;
 			mes "[Lusa]";
-			mes "Times flies, your basic training is coming to an end!";
+			mes "Time flies, your basic training is coming to an end!";
 			next;
 			mes "[Lusa]";
 			mes "You have worked hard during this period! You have become a good marksman.";
@@ -7903,7 +7903,7 @@ iz_ac02,142,85,6	script	Lusa#ac	4_F_GUNSLINGER,{
 					erasequest 5152;
 				if (.@gun_quest_01 == 2 || .@gun_quest_02 == 2 || .@gun_quest_03 == 2 || .@gun_quest_04 == 2) {
 					getitem 7059,1;// Cargo_Free_Ticket
-					mes "After looking over the report, you receive experience and a Kafra Storage Coupon.";
+					mes "After looking over the report, you receive experience and a Free Ticket for Kafra Storage.";
 				}
 				next;
 			}
@@ -7950,7 +7950,7 @@ iz_ac02,142,85,6	script	Lusa#ac	4_F_GUNSLINGER,{
 		mes "You cannot have more than one job. But you seem really serious to learn.";
 		next;
 		mes "[Lusa]";
-		mes "Since this is my job, and because it's no trouble, I will give you a simple explaination!";
+		mes "Since this is my job, and because it's no trouble, I will give you a simple explanation!";
 		next;
 		mes "[Lusa]";
 		mes "Gunslingers is a class with long-range attacks. However, unlike arrows, bullets are expensive. This tends to give beginners some reason for concern.";
@@ -7997,7 +7997,7 @@ iz_ac02,142,85,6	script	Lusa#ac	4_F_GUNSLINGER,{
 				mes "Gatling guns have quite a fast attack speed, but the attack power is low.";
 				next;
 				mes "[Lusa]";
-				mes "Gernade Launchers can be used for strong ground attacks, but the bullets will be consumed quickly.";
+				mes "Grenade Launchers can be used for strong ground attacks, but the bullets will be consumed quickly.";
 				next;
 				break;
 			case 4:
@@ -8100,7 +8100,7 @@ iz_ac02,131,82,4	script	Lusa's Desk#ac	CLEAR_NPC,{
 				}
 			} else if (.@gun_quest_01 == 1) {
 				mes "["+strcharinfo(0)+"]";
-				mes "I am already doing this task currently. Lusa said if I ever wanted to abondon the assignment that I should talk to her.";
+				mes "I am already doing this task currently. Lusa said if I ever wanted to abandon the assignment that I should talk to her.";
 				next;
 			} else if (.@gun_quest_01 == 2) {
 				mes "["+strcharinfo(0)+"]";
@@ -8112,7 +8112,7 @@ iz_ac02,131,82,4	script	Lusa's Desk#ac	CLEAR_NPC,{
 			if (!.@gun_quest_02) {
 				mes "This is the <Assignment B> information.";
 				mes "Client: Resident H";
-				mes "Recently, Roda Frogs have been keeping me awake at night. Get rid of 10 Roda Frogs so I can get a good nights rest.";
+				mes "Recently, Roda Frogs have been keeping me awake at night. Get rid of 10 Roda Frogs so I can get a good night's rest.";
 				next;
 				if (select("Take Assignment", "Look at Other Assignments", "Cancel") == 1) {
 					setquest 5150;
@@ -8121,7 +8121,7 @@ iz_ac02,131,82,4	script	Lusa's Desk#ac	CLEAR_NPC,{
 				}
 			} else if (.@gun_quest_02 == 1) {
 				mes "["+strcharinfo(0)+"]";
-				mes "I am already doing this task currently. Lusa said if I ever wanted to abondon the assignment that I should talk to her.";
+				mes "I am already doing this task currently. Lusa said if I ever wanted to abandon the assignment that I should talk to her.";
 				next;
 			} else if (.@gun_quest_02 == 2) {
 				mes "["+strcharinfo(0)+"]";
@@ -8142,7 +8142,7 @@ iz_ac02,131,82,4	script	Lusa's Desk#ac	CLEAR_NPC,{
 				}
 			} else if (.@gun_quest_03 == 1) {
 				mes "["+strcharinfo(0)+"]";
-				mes "I am already doing this task currently. Lusa said if I ever wanted to abondon the assignment that I should talk to her.";
+				mes "I am already doing this task currently. Lusa said if I ever wanted to abandon the assignment that I should talk to her.";
 				next;
 			} else if (.@gun_quest_03 == 2) {
 				mes "["+strcharinfo(0)+"]";
@@ -8163,7 +8163,7 @@ iz_ac02,131,82,4	script	Lusa's Desk#ac	CLEAR_NPC,{
 				}
 			} else if (.@gun_quest_04 == 1) {
 				mes "["+strcharinfo(0)+"]";
-				mes "I am already doing this task currently. Lusa said if I ever wanted to abondon the assignment that I should talk to her.";
+				mes "I am already doing this task currently. Lusa said if I ever wanted to abandon the assignment that I should talk to her.";
 				next;
 			} else if (.@gun_quest_04 == 2) {
 				mes "["+strcharinfo(0)+"]";
@@ -8248,7 +8248,7 @@ iz_ac02,162,86,4	script	Guild Staff#ac	4W_M_02,{
 		.@now_gun$ = "Grenade Launcher";
 		mes "You want to exchange your Guild issued Grenade Launcher?";
 	} else {
-		mes "The gun you are using is was not provided by the guild.";
+		mes "The gun you are using was not provided by the guild.";
 		close;
 	}
 	next;
@@ -8332,7 +8332,7 @@ iz_ac02,70,85,5	script	Arang#ac	4_F_TAEKWON,{
 							next;
 						} else {
 							mes "[Arang]";
-							mes "If you are really anxious about Taekown, I would like to recommend you a brief introduction. Will you use it?";
+							mes "If you are really anxious about Taekwon, I would like to recommend you a brief introduction. Will you use it?";
 							next;
 							if (select("After I look around more.", "Yes, let's do this!") == 1) {
 								mes "[Arang]";
@@ -8404,7 +8404,7 @@ iz_ac02,70,85,5	script	Arang#ac	4_F_TAEKWON,{
 			} else {
 				cutin "arang01.bmp", 0;
 				mes "[Arang]";
-				mes "If you are interested in being a Taekwon making a healthy body with strong sprit, you can learn a lot here.";
+				mes "If you are interested in being a Taekwon making a healthy body with strong spirit, you can learn a lot here.";
 				next;
 				mes "[Arang]";
 				mes "What do you think? Are you interested in being a Taekwon? I don't push you to do! But if you do, I may become your trainer.. So..";
@@ -8645,10 +8645,10 @@ iz_ac02,65,109,5	script	Archer Teacher#ac	4_M_ARCHER,{
 						mes "At the same time, it will reveal hidden enemies nearby.";
 						next;
 						mes "[Marlbron]";
-						mes "If you want to know more anout skill, then open the skill window by pressing the key  ^0000cdALT+S^000000";
+						mes "If you want to know more about skill, then open the skill window by pressing the key  ^0000cdALT+S^000000";
 						next;
 						mes "[Marlbron]";
-						mes "When you scoll the mouse on the skill icon, there pops up the details about the skill. Please read it.";
+						mes "When you scroll the mouse on the skill icon, there pops up the details about the skill. Please read it.";
 						next;
 						mes "[Marlbron]";
 						mes "To use skills, click the skill icon on the skill window. Then drag and register it on the ^0000cdshortcut window^000000 to use conveniently.";
@@ -8658,7 +8658,7 @@ iz_ac02,65,109,5	script	Archer Teacher#ac	4_M_ARCHER,{
 						next;
 						mes "[Marlbron]";
 						mes "But he may train you with a lot of useful hunting skills for you.";
-						mes "<NAVI>^4D4DFF[Battle Trainer Subino]^000000<INFO>iz_ac01,59,83,</INFO></NAVI>";
+						mes "<NAVI>^4D4DFF[Battle Instructor Subino]^000000<INFO>iz_ac01,59,83,</INFO></NAVI>";
 						mes "You may visit him.";
 						// next;
 						close2;
@@ -8749,7 +8749,7 @@ iz_ac02,65,109,5	script	Archer Teacher#ac	4_M_ARCHER,{
 							mes "Are you coming back after more training?";
 							next;
 							mes "[Marlbron]";
-							mes "Visit <NAVI>^4D4DFF[Battle Trainer Subino]^000000<INFO>iz_ac01,59,83,</INFO></NAVI>";
+							mes "Visit <NAVI>^4D4DFF[Battle Instructor Subino]^000000<INFO>iz_ac01,59,83,</INFO></NAVI>";
 							mes "at Armory on the 1st floor.";
 							close2;
 							cutin "", 255;
@@ -8792,7 +8792,7 @@ iz_ac02,65,109,5	script	Archer Teacher#ac	4_M_ARCHER,{
 		} else {
 			cutin "gnor.bmp", 2;
 			mes "[Marlbron]";
-			mes "Did you directly come here without the entrance application for Critura Academy yet?";
+			mes "Did you directly come here without the entrance application for Criatura Academy yet?";
 			mes "You are too in a hurry. Rush to go to the 1st floor for application, and come back to me.";
 			close2;
 			cutin "", 255;
@@ -8866,9 +8866,9 @@ iz_ac02,60,51,5	script	Swordman Trainer#ac	4_M_SWORDMAN,{
 				close;
 			case 2:
 				mes "[Trainer Adric]";
-				mes "Calm down, lets's start over.";
-				mes "First, I'll give you a ^FF0000Swordman Manual^000000";
-				mes "Read it carefuly before asking any questions.";
+				mes "Calm down, let's start over.";
+				mes "First, I'll give you a ^FF0000Swordsman Manual^000000";
+				mes "Read it carefully before asking any questions.";
 				getitem 2819,1;// Swordman_Manual
 				nov_3_swordman = 1;
 				setquest 1229;
@@ -8904,7 +8904,7 @@ iz_ac02,60,51,5	script	Swordman Trainer#ac	4_M_SWORDMAN,{
 			}
 		} else if (nov_3_swordman == 1) {
 			mes "[Trainer Adric]";
-			mes "If you are equipped with a ^FF0000Swordman Manual^000000";
+			mes "If you are equipped with a ^FF0000Swordsman Manual^000000";
 			mes "You'll be able to experience the basic skills of the swordsman.";
 			mes "Now let's study the basics of Swordsman skills.";
 			next;
@@ -8953,7 +8953,7 @@ iz_ac02,60,51,5	script	Swordman Trainer#ac	4_M_SWORDMAN,{
 				break;
 			}
 			mes "[Trainer Adric]";
-			mes "The study material can be retaught by Neals the assitant trainer.";
+			mes "The study material can be retaught by Neals the assistant trainer.";
 			mes "Remember this.";
 			nov_3_swordman = 2;
 			if (isbegin_quest(1229))
@@ -8964,7 +8964,7 @@ iz_ac02,60,51,5	script	Swordman Trainer#ac	4_M_SWORDMAN,{
 		} else if (nov_3_swordman == 2) {
 			if (JobLevel < 10) {
 				mes "[Trainer Adric]";
-				mes "Using the Swordman Manual I gave you train by hunting monsters.";
+				mes "Using the Swordsman Manual I gave you train by hunting monsters.";
 				mes "Go to the Battle Instructor Subino on the first floor Armory room.";
 				next;
 				mes "[Trainer Adric]";
@@ -9109,26 +9109,26 @@ iz_ac02_d,60,51,5	duplicate(Swordman Trainer#ac)	Swordman Trainer#ac_d	4_M_SWORD
 // -----------------------------------------------------------------------------
 iz_ac02,53,48,5	script	Swordman Assistant#ac	4_M_KY_KNT,{
 	if (isbegin_quest(4269) != 2) {
-		mes "[Assitant Trainer Neals]";
+		mes "[Assistant Trainer Neals]";
 		mes "You want to learn about Swordsman?";
 		mes "If you want to take the class you must register and come back here.";
 		close;
 	}
 	if (Class == Job_Novice && JobLevel >= 10) {
-		mes "[Assitant Trainer Neals]";
+		mes "[Assistant Trainer Neals]";
 		mes "As you are at the enough job level, you don't need any more lecturing.";
 		next;
 		if (select("Then I will stop.", "Become a swordsman right away!") == 1) {
-			mes "[Assitant Trainer Neals]";
+			mes "[Assistant Trainer Neals]";
 			mes "Before the training starts, you already raised your level.";
 			mes "Impressive.";
 			close;
 		}
-		mes "[Assitant Trainer Neals]";
+		mes "[Assistant Trainer Neals]";
 		mes "It seems that you have fully grown.";
 		mes "Head to the Swordsman Guild to become a swordsman!";
 		next;
-		mes "[Assitant Trainer Neals]";
+		mes "[Assistant Trainer Neals]";
 		mes "The Swordsman Guild is located in Izlude square";
 		mes "From the center, go west.";
 		mes "It should be easy to find.";
@@ -9138,41 +9138,41 @@ iz_ac02,53,48,5	script	Swordman Assistant#ac	4_M_KY_KNT,{
 		close;
 	} else {
 		if (Class == Job_Swordman) {
-			mes "[Assitant Trainer Neals]";
+			mes "[Assistant Trainer Neals]";
 			mes "You are now a swordsman!";
 			mes "There's nothing else special to teach you.";
 			close;
 		} else if (Class != Job_Novice) {
-			mes "[Assitant Trainer Neals]";
+			mes "[Assistant Trainer Neals]";
 			mes "You already have another job!";
 			mes "Go away!";
 			close;
 		} else {
 			if (isbegin_quest(1229) == 2) {
-				mes "[Assitant Trainer Neals]";
+				mes "[Assistant Trainer Neals]";
 				mes "Let's repeat the prerequisite of Swordsmanhood, this is a review study!";
 				next;
 				while(1) {
 					switch(select("Swordman key points", "Heightened Attack and defense.", "Related stats","Additional Swordman classes?", "I learned enough already.")) {
 					case 1:
-						mes "[Assitant Trainer Neals]";
+						mes "[Assistant Trainer Neals]";
 						mes "Swordsman uses strong constitution; shrugs off damage easily from foes and when in a party, is a leader and the protector of others.";
 						next;
 						break;
 					case 2:
-						mes "[Assitant Trainer Neals]";
+						mes "[Assistant Trainer Neals]";
 						mes "Swordsman prefer to use spears, two-handed swords or combination sword and shield.";
 						next;
-						mes "[Assitant Trainer Neals]";
+						mes "[Assistant Trainer Neals]";
 						mes "Also the swordsman's vitality is normally high making them able to carry massive amounts of weight.";
 						next;
 						break;
 					case 3:
-						mes "[Assitant Trainer Neals]";
+						mes "[Assistant Trainer Neals]";
 						mes "Desired stats are usually ^0000FFStr^000000, ^0000FFAgi^000000, ^0000FFVit^000000, ^0000FFDex^000000 Of course this is all up to you";
 						next;
-						mes "[Assitant Trainer Neals]";
-						mes "^0000FFVit^000000 affects^FF0000HP recovery rate^000000.";
+						mes "[Assistant Trainer Neals]";
+						mes "^0000FFVit^000000 affects ^FF0000HP recovery rate^000000.";
 						mes "^0000FFStr^000000 affects ^FF0000strength and attacking power^000000.";
 						mes "^0000FFDex^00000 increases ^FF0000accuracy of your attack^000000.";
 						next;
@@ -9182,26 +9182,26 @@ iz_ac02,53,48,5	script	Swordman Assistant#ac	4_M_KY_KNT,{
 						next;
 						break;
 					case 4:
-						mes "[Assitant Trainer Neals]";
+						mes "[Assistant Trainer Neals]";
 						mes "After changing to a Swordsman you can change to a ^0000FFKnight ^000000or ^0000FFCrusader^000000.";
 						next;
-						mes "[Assitant Trainer Neals]";
+						mes "[Assistant Trainer Neals]";
 						mes "Go raise your strength while figuring out if you're offensive or defensive.";
 						mes "This is something you should do.";
 						break;
 					case 5:
-						mes "[Assitant Trainer Neals]";
+						mes "[Assistant Trainer Neals]";
 						mes "Ask again anytime.";
 						mes "I'll answer everything!";
 						close;
 					}
-					mes "[Assitant Trainer Neals]";
-					mes "Let's repeat the prequisite of swordsmanhood,";
+					mes "[Assistant Trainer Neals]";
+					mes "Let's repeat the prerequisite of swordsmanhood,";
 					mes "this is a review study!";
 					next;
 				}
 			} else {
-				mes "[Assitant Trainer Neals]";
+				mes "[Assistant Trainer Neals]";
 				mes "Feeble people like you can become a gallant Swordsman soon.";
 				mes "Yes, you can. Be ambitious.";
 				close;
@@ -9326,12 +9326,12 @@ iz_ac02,148,110,3	script	Mage Chuck#ac	4_M_JOB_WIZARD,{
 							break;
 						case 5:
 							mes "Want a taste of thunder?";
-							mes "^006400Lightening Bolt^000000!!!!";
+							mes "^006400Lightning Bolt^000000!!!!";
 							specialeffect EF_LIGHTBOLT;
 							break;
 						case 6:
 							mes "Get lost in the storm!";
-							mes "^006400Thunder Storm^000000!!!!";
+							mes "^006400Thunderstorm^000000!!!!";
 							specialeffect EF_THUNDERSTORM;
 							break;
 						case 7:
@@ -9619,7 +9619,7 @@ iz_ac02,50,169,3	script	Salim Hamid#ac	1_M_MERCHANT,{
 		mes "At a glance, hey, you like the lost baby sheep.. Here the non registered passengers are prohibited.";
 		next;
 		mes "[Salim Hamid]";
-		mes "If you want to look around this area without physical prohibiton, you would better register first at the info desk at the Academy entrance.";
+		mes "If you want to look around this area without physical prohibition, you would better register first at the info desk at the Academy entrance.";
 		close2;
 		cutin "", 255;
 		end;
@@ -9687,7 +9687,7 @@ iz_ac02,50,169,3	script	Salim Hamid#ac	1_M_MERCHANT,{
 		mes "I am ^0000ffSalim Hamid^000000 in charge with training the merchant course here at the Criatura Academy.";
 		next;
 		mes "[Salim Hamid]";
-		mes "This classroom is for Merchant applicants. In fact, this room is mainly for doing the finacial management of the Criatura Academy.";
+		mes "This classroom is for Merchant applicants. In fact, this room is mainly for doing the financial management of the Criatura Academy.";
 		next;
 		cutin "aca_salim02.bmp", 2;
 		mes "[Salim Hamid]";
@@ -9863,7 +9863,7 @@ iz_ac02,50,169,3	script	Salim Hamid#ac	1_M_MERCHANT,{
 				mes "STR is related to the basic attacking power, DEX is to hit ratio and recovery from damage.";
 				next;
 				mes "[Salim Hamid]";
-				mes "In you future, according to the 2nd and 3rd jobs you choose, you can learn additional attacking stats such ^4d4fffINT or AGI^000000.";
+				mes "In your future, according to the 2nd and 3rd jobs you choose, you can learn additional attacking stats such as ^4d4fffINT or AGI^000000.";
 				next;
 				mes "[Salim Hamid]";
 				mes "To back up your shortage, you can increase LUK a little.";
@@ -9918,7 +9918,7 @@ iz_ac02,50,169,3	script	Salim Hamid#ac	1_M_MERCHANT,{
 		mes "Anyway, due to this reason, it is now being used for the trainees' practice of skills. Please check the prices for Garlet and Zargon.";
 		next;
 		mes "[Salim Hamid]";
-		mes "But! You should come back wit the information about ^4d4fffthe discounted prices equipped with the merchant's manual and applied with the discount rate^000000.";
+		mes "But! You should come back with the information about ^4d4fffthe discounted prices equipped with the merchant's manual and applied with the discount rate^000000.";
 		next;
 		cutin "aca_salim01",2;
 		mes "[Salim Hamid]";
@@ -10016,7 +10016,7 @@ iz_ac02,53,171,3	script	Steward Aydin#ac	4_M_MANAGER,{
 		mes "Mr. Hamid sent you here. Nice to meet you. Being busy in organizing the account book, I will make time for you.";
 		next;
 		mes "[Steward Aydin]";
-		mes "There are many ways to make margin on trading.. A threat, a concillation, black-market dealings, etc.";
+		mes "There are many ways to make margin on trading.. A threat, a conciliation, black-market dealings, etc.";
 		next;
 		mes "[Steward Aydin]";
 		mes "If necessary, even various violent and bloody shortcuts (wow this guy is serious!)";
@@ -10026,7 +10026,7 @@ iz_ac02,53,171,3	script	Steward Aydin#ac	4_M_MANAGER,{
 		mes "These are legally prohibited behaviors. So, Merchants will be given two skills. Those are ^4d4fffOvercharge and Discount^000000..";
 		next;
 		mes "[Steward Aydin]";
-		mes "Besides, there are some other helpful skills such as ^4d4fffPush Cart Vending, Item Appraisal^000000 etc.. Which are not related directly to them though.";
+		mes "Besides, there are some other helpful skills such as ^4d4fffPushcart Vending, Item Appraisal^000000 etc.. Which are not related directly to them though.";
 		next;
 		mes "[Steward Aydin]";
 		mes "Any questions among them?";
@@ -10074,7 +10074,7 @@ iz_ac02,53,171,3	script	Steward Aydin#ac	4_M_MANAGER,{
 					mes "Oppositely, Discount is the skill, on your buying commodities from a merchant NPC, you can purchase it at the price discounted on the regular selling price as per the skill level.";
 					next;
 					mes "[Steward Aydin]";
-					mes "Be carefult that these two skills are to be used only in trading with usual merchant's NPC, not with other manufacturing NPC or among adventurers.";
+					mes "Be careful that these two skills are to be used only in trading with usual merchant's NPC, not with other manufacturing NPC or among adventurers.";
 					next;
 					mes "[Steward Aydin]";
 					mes "Do you have more questions?";
@@ -10082,19 +10082,19 @@ iz_ac02,53,171,3	script	Steward Aydin#ac	4_M_MANAGER,{
 					break;
 				case 3:
 					mes "[Steward Aydin]";
-					mes "Enlarge Weight Limit, Push Cart, Vending. These three skills have close relationships.";
+					mes "Enlarge Weight Limit, Pushcart, Vending. These three skills have close relationships.";
 					next;
 					mes "[Steward Aydin]";
-					mes "First talking about ^4d4fffEnlarge Weight Limit^000000 skill, is the skill to increase th character's basic earned points. It is an automatic operational passive skill when you learn it.";
+					mes "First talking about ^4d4fffEnlarge Weight Limit^000000 skill, is the skill to increase the character's basic earned points. It is an automatic operational passive skill when you learn it.";
 					next;
 					mes "[Steward Aydin]";
-					mes "This earned point skill reaching a certain level, you can use the skill called ^4d4fffPush Cart^000000";
+					mes "This earned point skill reaching a certain level, you can use the skill called ^4d4fffPushcart^000000";
 					next;
 					mes "[Steward Aydin]";
-					mes "But this Push Cart skill has the disadvantage of the slowdown of moving speed, though the advantage of high loading capacity.";
+					mes "But this Pushcart skill has the disadvantage of the slowdown of moving speed, though the advantage of high loading capacity.";
 					next;
 					mes "[Steward Aydin]";
-					mes "When this Push Cart skill reaches at a certain level, you can use the skill called ^4d4fffVending^000000. This is used to sell your own items to other players.";
+					mes "When this Pushcart skill reaches at a certain level, you can use the skill called ^4d4fffVending^000000. This is used to sell your own items to other players.";
 					next;
 					mes "[Steward Aydin]";
 					mes "Besides these, is there any more questions?";
@@ -10105,7 +10105,7 @@ iz_ac02,53,171,3	script	Steward Aydin#ac	4_M_MANAGER,{
 					mes "Item Appraisal skill is a supplementary skill rather than the essential one.";
 					next;
 					mes "[Steward Aydin]";
-					mes "If you learn this skill you can identify items without having to use a Magnifying Glass Item.";
+					mes "If you learn this skill you can identify items without having to use a Magnifier.";
 					next;
 					mes "[Steward Aydin]";
 					mes "Besides these, is there any more questions?";
@@ -10382,7 +10382,7 @@ iz_ac02,52,136,3	script	Guest Lecturer Mayssel#0	4_F_MAYSEL,{
 					mes "I can help you with the 1st step of the job change.";
 					next;
 					mes "[Mayssel]";
-					mes "Thank you for you hard work.";
+					mes "Thank you for your hard work.";
 					completequest 7483;
 					getexp 800,50;
 					getitem 569,30;// Novice_Potion
@@ -10475,7 +10475,7 @@ iz_ac02,52,136,3	script	Guest Lecturer Mayssel#0	4_F_MAYSEL,{
 						mes "Job level is what determines your current job.";
 						next;
 						mes "[Mayssel]";
-						mes "^4d4dffThe 1st job condition condition is job level 10.^000000";
+						mes "^4d4dffThe 1st job condition is job level 10.^000000";
 						mes "You need more experience so fight more and level up first.";
 						close2;
 						cutin "", 255;
@@ -10674,7 +10674,7 @@ iz_ac02,52,136,3	script	Guest Lecturer Mayssel#0	4_F_MAYSEL,{
 				next;
 				mes "[Mayssel]";
 				mes "Someday, you would transfer to the 2nd job.";
-				mes "It would be better to think of whether becoming  a Log or an Assassin now.";
+				mes "It would be better to think of whether becoming a Rogue or an Assassin now.";
 				cutin "gc_mayssel02.bmp", 1;
 				close2;
 				cutin "", 255;
@@ -10753,7 +10753,7 @@ iz_ac02,52,136,3	script	Guest Lecturer Mayssel#0	4_F_MAYSEL,{
 							break;
 						case 5:
 							mes "[Mayssel]";
-							mes "It is good you have enough knwledge.";
+							mes "It is good you have enough knowledge.";
 							mes "Supplementary the field experiences will make you perfect.";
 							close2;
 							cutin "", 255;
@@ -10807,7 +10807,7 @@ iz_ac02,49,134,5	script	Vicente#ac	4_M_HUMAN_02,{
 				cutin "sc_vicente01.bmp", 2;
 				next;
 				mes "[Vicente]";
-				mes "First, ^4d4dffStr power, Agi agility, Dex hit,^000000 these theree elements are all good for a Thief.";
+				mes "First, ^4d4dffStr power, Agi agility, Dex hit,^000000 these three elements are all good for a Thief.";
 				mes "Supplementary elements are Int intelligence, Vit vitality, Luk luck.";
 				next;
 				mes "[Vicente]";
@@ -10829,7 +10829,7 @@ iz_ac02,49,134,5	script	Vicente#ac	4_M_HUMAN_02,{
 				next;
 				mes "[Vicente]";
 				mes "Among the Rogue skills, there is a skill called 'Intimidate' with which you can learn and use other's skills,";
-				mes "there are some who^4d4dffinvest to Intelligence to use the learned magic from this spell^000000.";
+				mes "there are some who ^4d4dffinvest to Intelligence to use the learned magic from this spell^000000.";
 				next;
 				mes "[Vicente]";
 				mes "We I can tell which one is the right choice.";
@@ -10923,7 +10923,7 @@ iz_ac02,49,134,5	script	Vicente#ac	4_M_HUMAN_02,{
 					next;
 					cutin "nov_lumin01.bmp", 2;
 					mes "[Lumin]";
-					mes "Eummm. I won't be a Log.";
+					mes "Eummm. I won't be a Rogue.";
 					mes "How about you?";
 					next;
 					if (select("Eh? Me? I don't want to be.", "Me.. I like... Rogue...") == 1) {
@@ -11211,7 +11211,7 @@ iz_ac02,49,134,5	script	Vicente#ac	4_M_HUMAN_02,{
 					cutin "gc_mayssel03.bmp", 1;
 					mes "[Mayssel]";
 					mes ".... .. ..";
-					mes "I will accept Verkhassel's wish.";
+					mes "I will accept Verkhasel's wish.";
 					mes "Don't worry hohoho...";
 					next;
 					cutin "", 255;
@@ -11386,7 +11386,7 @@ iz_ac02,55,134,3	script	Verkhasel#ac	4_M_GUILLOTINE,{
 						continue;
 					case 3:
 						mes "[Verkhasel]";
-						mes "Thiefs train the skill called ^4d4dffImprove Dodge^000000.";
+						mes "Thieves train the skill called ^4d4dffImprove Dodge^000000.";
 						mes "This makes the enemy powerless by evading its attack.";
 						next;
 						mes "[Verkhasel]";
@@ -11553,8 +11553,8 @@ iz_ac02,55,134,3	script	Verkhasel#ac	4_M_GUILLOTINE,{
 					mes "Now if you were an assassin, shall I let you test the skills related to venom which you may continue to use?";
 					next;
 					mes "[Verkhasel]";
-					mes "Load the thief guide receved by Mayssel and open the skill window by pressing Alt+S key,";
-					mes "Register Envenom regisstered on the ETC compartment,  by pressing shortcut key^000000";
+					mes "Load the thief guide received by Mayssel and open the skill window by pressing Alt+S key,";
+					mes "Register Envenom registered on the ETC compartment,  by pressing shortcut key^000000";
 					next;
 					mes "[Verkhasel]";
 					mes "Then, approach the Poring's cage in the center of this room and";
@@ -11579,7 +11579,7 @@ iz_ac02,55,134,3	script	Verkhasel#ac	4_M_GUILLOTINE,{
 					cutin "nov_lumin03.bmp", 2;
 					next;
 					cutin "", 255;
-					mes "Lumin is betting win or loose.";
+					mes "Lumin is betting win or lose.";
 					close;
 				} else if (isbegin_quest(7485) == 1) {
 					if (checkquest(7485,HUNTING) == 2) {
@@ -11679,8 +11679,8 @@ iz_ac02,55,134,3	script	Verkhasel#ac	4_M_GUILLOTINE,{
 				next;
 				if (select("An Assassin!", "A Rogue!") == 1) {
 					mes "[Lumin]";
-					mes "Welcome to your joining in the way of bloody darness.";
-					mes "My comrad.";
+					mes "Welcome to your joining in the way of bloody darkness.";
+					mes "My comrade.";
 					cutin "nov_lumin03.bmp", 2;
 					next;
 					cutin "gc_verkhasel02.bmp", 0;
@@ -11758,7 +11758,7 @@ iz_ac02,62,139,3	script	Lumin#ac	4_M_NOV_RUMIN,{
 	if (checkquest(7487,HUNTING) == -1) {
 		if (isbegin_quest(7485) == 2) {
 			mes "[Lumin]";
-			mes "Your eagerness and efforst to complete mission moved me to offer something.";
+			mes "Your eagerness and efforts to complete mission moved me to offer something.";
 			cutin "nov_lumin01.bmp", 2;
 			next;
 			mes "[Lumin]";
@@ -11855,7 +11855,7 @@ iz_ac02,62,139,3	script	Lumin#ac	4_M_NOV_RUMIN,{
 			getexp 800,50;
 			getitem 512,22;// Apple
 			next;
-			select("Why are you treating me like this?", "Didn't I loose?");
+			select("Why are you treating me like this?", "Didn't I lose?");
 			mes "[Lumin]";
 			mes "You spent time with me.";
 			mes "Get it free. I stole them from Porings.";
@@ -11868,7 +11868,7 @@ iz_ac02,62,139,3	script	Lumin#ac	4_M_NOV_RUMIN,{
 		if (Class == Job_Novice) {
 			mes "[Lumin]";
 			mes "We may meet again.";
-			mes "Becoming familiar with others is pleasrue and sad.";
+			mes "Becoming familiar with others is pleasure and sad.";
 			cutin "nov_lumin02.bmp", 2;
 			next;
 			mes "[Lumin]";
@@ -12111,10 +12111,10 @@ iz_ac02,156,169,5	script	Acolyte Leader Alice#2	4_F_ACOLYTE,{
 					next;
 					mes "[Alice Yisha]";
 					mes "But  aid type acolyte has a weakness point such as ^ff0000It is difficult to hunt alone^000000.";
-					mes "So it goes huning with ^ff0000party^000000 or use ^ff0000heal^000000 skill to monsters with ^ff0000fire-attribute^000000.";
+					mes "So it goes hunting with ^ff0000party^000000 or use ^ff0000heal^000000 skill to monsters with ^ff0000fire-attribute^000000.";
 					next;
 					mes "[Alice Yisha]";
-					mes "It is like ^ff0000heal skill with holly power is fatal to undead with fire-attribute^000000.";
+					mes "It is like ^ff0000heal skill with holy power is fatal to undead with fire-attribute^000000.";
 					cutin "acact_01.bmp", 2;
 					close2;
 					cutin "", 255;
@@ -12153,7 +12153,7 @@ iz_ac02,156,169,5	script	Acolyte Leader Alice#2	4_F_ACOLYTE,{
 				next;
 				mes "[Alice Yisha]";
 				mes "^ff0000Heal^000000 is for the wounds, It is also used to attack undead with opposite attribute.";
-				mes "Increase the power related to ^ff0000speed^000000 and ^ff0000[Increase Agi]^000000 to increase  ^ff0000movement speed^000000";
+				mes "Increase the power related to ^ff0000speed^000000 and ^ff0000[Increase AGI]^000000 to increase  ^ff0000movement speed^000000";
 				mes "^ff0000[Blessing]^000000 can ^ff0000enhance^000000 ^ff0000STR, INT, DEX^000000 at the same time.";
 				next;
 				mes "[Alice Yisha]";
@@ -12551,13 +12551,13 @@ izlude,153,126,1	script	Refinery Owner Han#iz	4_M_02,{
 			close;
 		}
 		mes "[Refinery Owner Han]";
-		mes "Refining means to strenghthen your equipments with  ^3E86C3rare metal^000000 obtainable from monsters and so on.";
+		mes "Refining means to strengthen your equipments with  ^3E86C3rare metal^000000 obtainable from monsters and so on.";
 		next;
 		mes "[Refinery Owner Han]";
-		mes "If weapons are refined, their attacking power increases. If shields are refined, their defensive power increasesand helps to reduce pain against monster's hits on you.";
+		mes "If weapons are refined, their attacking power increases. If shields are refined, their defensive power increases and helps to reduce pain against monster's hits on you.";
 		next;
 		mes "[Refinery Owner Han]";
-		mes "So you kind of get the jist of it right?";
+		mes "So you kind of get the gist of it right?";
 		next;
 		select("Oh... refining...");
 		mes "[Refinery Owner Han]";
@@ -12570,7 +12570,7 @@ izlude,153,126,1	script	Refinery Owner Han#iz	4_M_02,{
 		mes "Whatever 1st level weapon level can be used it doesn't matter! If you use the ^3E86C3refining machine Wagjak^000000 over there!!";
 		next;
 		mes "[Refinery Owner Han]";
-		mes "^I will give you ^FD4F02just! one refining service free of charge.^000000.";
+		mes "I will give you ^FD4F02just! one refining service free of charge.^000000.";
 		next;
 		select("Only once?");
 		setquest 5153;
@@ -12619,7 +12619,7 @@ izlude,153,126,1	script	Refinery Owner Han#iz	4_M_02,{
 		next;
 		setquest 5154;
 		mes "[Refinery Owner Han]";
-		mes "You can learn from ^3E86C3Mr. Taddae^000000 selling Phracon and Emveteracon";
+		mes "You can learn from ^3E86C3Mr. Tadde^000000 selling Phracon and Emveteracon";
 		close;
 	} else if (.@jerun_tutorial == 3) {
 		mes "[Refinery Owner Han]";
@@ -12722,7 +12722,7 @@ izlude,153,126,1	script	Refinery Owner Han#iz	4_M_02,{
 		completequest 5156;
 		if (Class == Job_Novice)
 			getexp 1200,500;
-		mes "Got a lesson about the refining and Kafra storage free coupon.";
+		mes "Got a lesson about the refining and Free Ticket for Kafra Storage.";
 		getitem 7059,1;// Cargo_Free_Ticket
 		close;
 	} else if (.@jerun_tutorial == 8) {
@@ -12755,7 +12755,7 @@ izlude,153,126,1	script	Refinery Owner Han#iz	4_M_02,{
 			mes "It might be better for you to ask questions of the staff you met before.";
 			next;
 			mes "[Refinery Owner Han]";
-			mes "You can ask the explanations concerning ^FD4F02weapon levels^000000 and ^FD4F02saftey refining ^000000, to ^142CEBMr. Tadde^000000, concerning ^FD4F02refining price^000000 and ^FD4F02refining effect^000000, ^142CEBto Mr. Locas^000000.";
+			mes "You can ask the explanations concerning ^FD4F02weapon levels^000000 and ^FD4F02safety refining ^000000, to ^142CEBMr. Tadde^000000, concerning ^FD4F02refining price^000000 and ^FD4F02refining effect^000000, ^142CEBto Mr. Locas^000000.";
 			next;
 			mes "[Refinery Owner Han]";
 			mes "He will give you kind answers.";
@@ -13103,7 +13103,7 @@ izlude,145,122,7	script	Tadde#iz	4_M_04,{
 		}
 		if ((MaxWeight - Weight) < .@item_weight) {
 			mes "[Tadde]";
-			mes "Er...please sorts your inventory before you take these...";
+			mes "Er...please sort your inventory before you take these...";
 			close;
 		}
 		Zeny -= .@sell;
@@ -13139,7 +13139,7 @@ izlude,145,122,7	script	Tadde#iz	4_M_04,{
 		}
 		if ((MaxWeight - Weight) < .@item_weight) {
 			mes "[Tadde]";
-			mes "Er...please sorts your inventory before you take these...";
+			mes "Er...please sort your inventory before you take these...";
 			close;
 		}
 		getitem 1011,.@amount;// Emveretarcon
@@ -13301,7 +13301,7 @@ izlude,155,132,3	script	Locas#iz	4_M_02,{
 						mes "Refining level 4 weapons requires ^3E86C3Oridecon and 20,000 zeny.^000000.";
 						next;
 						mes "[Locas]";
-						mes "Elunium is as rare a metal as Oridecon, like Oridecon, if you bring me 5 Rough Elunium obtainable from some monsters, I will refine them to make a Elunium for you.";
+						mes "Elunium is as rare a metal as Oridecon, like Oridecon, if you bring me 5 Rough Elunium obtainable from some monsters, I will refine them to make an Elunium for you.";
 						next;
 						continue;
 					case 5:
@@ -13309,7 +13309,7 @@ izlude,155,132,3	script	Locas#iz	4_M_02,{
 						mes "Refining the Armor requires ^3E86C3Elunium and 20000 zeny.^000000.";
 						next;
 						mes "[Locas]";
-						mes "Elunium is as rare a metal as Oridecon, like Oridecon, if you bring me 5 Rough Elunium obtainable from some monsters, I will refine them to make a Elunium for you.";
+						mes "Elunium is as rare a metal as Oridecon, like Oridecon, if you bring me 5 Rough Elunium obtainable from some monsters, I will refine them to make an Elunium for you.";
 						next;
 						continue;
 					case 6:
@@ -13484,7 +13484,7 @@ izlude,155,132,3	script	Locas#iz	4_M_02,{
 						continue;
 					case 2:
 						mes "[Locas]";
-						mes "Refining level 2 weapons requires ^3E86C3Emveretarcon and 20,000 zeny^000000.";
+						mes "Refining level 2 weapons requires ^3E86C3Emveretarcon and 2,000 zeny^000000.";
 						next;
 						mes "[Locas]";
 						mes "Emveretarcon is also a relatively popular metal. You can get it either from monsters or from Tadde at 1000 zeny.";
@@ -13506,7 +13506,7 @@ izlude,155,132,3	script	Locas#iz	4_M_02,{
 						mes "Refining level 4 weapons requires ^3E86C3Oridecon and 20,000 zeny.^000000.";
 						next;
 						mes "[Locas]";
-						mes "Elunium is as rare a metal as Oridecon, like Oridecon, if you bring me 5 Rough Elunium obtainable from some monsters, I will refine them to make a Elunium for you.";
+						mes "Elunium is as rare a metal as Oridecon, like Oridecon, if you bring me 5 Rough Elunium obtainable from some monsters, I will refine them to make an Elunium for you.";
 						next;
 						continue;
 					case 5:
@@ -13514,7 +13514,7 @@ izlude,155,132,3	script	Locas#iz	4_M_02,{
 						mes "Refining the Armor requires ^3E86C3Elunium and 20000 zeny.^000000.";
 						next;
 						mes "[Locas]";
-						mes "Elunium is as rare a metal as Oridecon, like Oridecon, if you bring me 5 Rough Elunium obtainable from some monsters, I will refine them to make a Elunium for you.";
+						mes "Elunium is as rare a metal as Oridecon, like Oridecon, if you bring me 5 Rough Elunium obtainable from some monsters, I will refine them to make an Elunium for you.";
 						next;
 						continue;
 					case 6:
@@ -13528,7 +13528,7 @@ izlude,155,132,3	script	Locas#iz	4_M_02,{
 				continue;
 			case 2:
 				mes "[Locas]";
-				mes "As I think it would be better for you to experience the effect of refining rather than explantion, I really give you a brief explanation about it.";
+				mes "As I think it would be better for you to experience the effect of refining rather than explanation, I really give you a brief explanation about it.";
 				next;
 				mes "[Locas]";
 				mes "Let's start from level 1 weapon.";
@@ -13631,7 +13631,7 @@ izlude,96,125,7	script	Enchanter Mounds#iz	4_CAT_SAILOR2,{
 			switch(select("Socket Enchant?", "Hidden Enchant", "Question finished")) {
 			case 1:
 				mes "[Mounds]";
-				mes "You are curious about the socket enchant.. Here is the explantion.";
+				mes "You are curious about the socket enchant.. Here is the explanation.";
 				next;
 				mes "[Mounds]";
 				mes "From unknown reason, There has been existing ^FD4F02card slots^000000 on the equipments obtainable from monsters.";
@@ -13672,7 +13672,7 @@ izlude,96,125,7	script	Enchanter Mounds#iz	4_CAT_SAILOR2,{
 				mes "Ah ! Are you curious about the hidden enchant?";
 				next;
 				mes "[Mounds]";
-				mes "OK. First, I have to let you know how the hidden enchnat skill was born.";
+				mes "OK. First, I have to let you know how the hidden enchant skill was born.";
 				next;
 				mes "[Mounds]";
 				mes "The original inventor was looking for a way to unlock the 4th slot of a 3 slotted weapon.";
@@ -13733,7 +13733,7 @@ izlude,96,125,7	script	Enchanter Mounds#iz	4_CAT_SAILOR2,{
 		next;
 		setquest 5158;
 		mes "[Mounds]";
-		mes "When you bring the cotton shirt, we will immediately start ^FD4F02the socket enchnat experience^000000 course.";
+		mes "When you bring the cotton shirt, we will immediately start ^FD4F02the socket enchant experience^000000 course.";
 		close;
 	} else if (.@in_tutorial == 2) {
 		mes "[Mounds]";
@@ -13770,7 +13770,7 @@ izlude,96,125,7	script	Enchanter Mounds#iz	4_CAT_SAILOR2,{
 		delitem 2301,1;// Cotton_Shirt
 		getitem 2302,1;// Cotton_Shirt_
 		mes "[Mounds]";
-		mes "You have suceeded in socket enchant.";
+		mes "You have succeeded in socket enchant.";
 		close;
 	} else if (.@in_tutorial == 3) {
 		mes "[Mounds]";
@@ -13802,7 +13802,7 @@ izlude,96,125,7	script	Enchanter Mounds#iz	4_CAT_SAILOR2,{
 		close;
 	} else if (.@in_tutorial == 5) {
 		mes "[Mounds]";
-		mes "Eh? You came earlier than expected? I though it might take time after listening to all the explanations.";
+		mes "Eh? You came earlier than expected? I thought it might take time after listening to all the explanations.";
 		next;
 		select("Explain about the situation.");
 		mes "[Mounds]";
@@ -13830,7 +13830,7 @@ izlude,96,125,7	script	Enchanter Mounds#iz	4_CAT_SAILOR2,{
 		mes "As you have checked it already, my explanation became easy.";
 		next;
 		mes "[Mounds]";
-		mes "As I explained you just before, the hidden enchant is the work to insert to weapoon or Armor a gem with a special option into the equipment.";
+		mes "As I explained you just before, the hidden enchant is the work to insert to weapon or Armor a gem with a special option into the equipment.";
 		next;
 		mes "[Mounds]";
 		mes "As you know it, if you checked, you may notice something new was at the no. 3 and 4 slots at the bottom of item information window.";
@@ -13866,7 +13866,7 @@ izlude,96,125,7	script	Enchanter Mounds#iz	4_CAT_SAILOR2,{
 		completequest 5157;
 		if (Class == Job_Novice) {
 			getexp 1200,500;
-			mes "Received the explanation about the enchants, some experience and Kafra storage free coupon.";
+			mes "Received the explanation about the enchants, some experience and Free Ticket for Kafra Storage.";
 		} else {
 			mes "Received the explanation and Kafra free storage coupon.";
 		}
@@ -13880,7 +13880,7 @@ izlude,96,125,7	script	Enchanter Mounds#iz	4_CAT_SAILOR2,{
 		mes "Welcome to the enchant association. I am Mounds - head of Izlude branch of Enchant association.";
 		next;
 		mes "[Mounds]";
-		mes "Eh? Your appreance is familiar. Have we met before?";
+		mes "Eh? Your appearance is familiar. Have we met before?";
 		next;
 		mes "[Mounds]";
 		mes "As I can't remember all the people I met as they are too many, strangely you have a face not to forget.";
@@ -13966,7 +13966,7 @@ izlude,108,139,7	script	Enchanter Almond J#iz	4_CAT_SAILOR3,{
 	.@in_tutorial = (isbegin_quest(5157) + isbegin_quest(5158) + isbegin_quest(5159));
 	if (.@in_tutorial < 4) {
 		mes "[Almond J]";
-		mes "Hello, I am Almon J of the enchant association.~";
+		mes "Hello, I am Almond J of the enchant association.~";
 		next;
 		mes "[Almond J]";
 		mes "If you have anything to do with the enchant association, please consult with Mounds inside.";
@@ -13976,7 +13976,7 @@ izlude,108,139,7	script	Enchanter Almond J#iz	4_CAT_SAILOR3,{
 		mes "[Almond J]";
 		mes "Welcome.. I have been waiting for you. Are you coming for the hidden enchant service on your cotton shirt?";
 		next;
-		if (select("Ench? Whatis?", "Yes.") == 1) {
+		if (select("Ench? What is?", "Yes.") == 1) {
 			mes "[Almond J]";
 			mes "Eummm?";
 			next;
