@@ -162,7 +162,7 @@ in_rogue,363,122,4	script	Rogue Guildsman#rg	747,{
 				}
 				else {
 					mes "Oh! It's you!";
-					mes "You were actually able to put up with that guy? Good stuff! Must've had a rough time collect all those items, eh?";
+					mes "You were actually able to put up with that guy? Good stuff! Must've had a rough time collecting all those items, eh?";
 					next;
 					mes "[Markie]";
 					mes "Hey hey~";
@@ -346,7 +346,7 @@ in_rogue,363,122,4	script	Rogue Guildsman#rg	747,{
 					set .@assassin_t,.@assassin_t+10;
 
 				mes "[Markie]";
-				mes "2. Choose the monster that detects a characters using the Hiding or Cloaking skill.";
+				mes "2. Choose the monster that detects characters using the Hiding or Cloaking skill.";
 				next;
 				if (select("Worm Tail:Argos:Mummy:Soldier Skeleton") == 2)
 					set .@assassin_t,.@assassin_t+10;
@@ -472,7 +472,7 @@ in_rogue,363,122,4	script	Rogue Guildsman#rg	747,{
 		mes "[Markie]";
 		mes "Hey hey~";
 		mes "Long time no see.";
-		mes "Eh, right now we don't";
+		mes "Eh, right now we don't have";
 		mes "any requests from the";
 		mes "guild for you, so just";
 		mes "check back again later.";
@@ -509,7 +509,7 @@ in_rogue,376,23,1	script	Mr. Smith#rg	57,{
 		mes "What you have to understand is that the Rogue Guild does a lot of business, ^666666sometimes illegally^000000, that needs financial backup.";
 		next;
 		set .@item_need,rand(1,15);
-		if (.@item_need > 0 && .@item_need < 6) callsub S_Req,"10 Skel-bone","6 Blue Herb","10 Decayed Nail","10 Horrendous Mouth",3;
+		if (.@item_need > 0 && .@item_need < 6) callsub S_Req,"10 Skel-Bone","6 Blue Herb","10 Decayed Nail","10 Horrendous Mouth",3;
 		else if (.@item_need > 5 && .@item_need < 11) callsub S_Req,"10 Green Herb","10 Crab Shell","10 Snake Scale","10 Garlet",4;
 		else if (.@item_need > 10 && .@item_need < 15) callsub S_Req,"10 Yellow Herb","10 Shell","10 Grasshopper's Leg","10 Bear's Footskin",5;
 		else if (.@item_need == 15) {
@@ -574,7 +574,7 @@ in_rogue,376,23,1	script	Mr. Smith#rg	57,{
 			mes "[" + strcharinfo(0) + "]";
 			mes "Umm...";
 			mes "Sir...?";
-			mes "I didn't mean to make you upset. I just came here to so I could become a Rogue.";
+			mes "I didn't mean to make you upset. I just came here so I could become a Rogue.";
 			next;
 			mes "[Mr. Smith]";
 			mes "Holy shit on a stick, what the f#$k was I just f!#king talking about, you moron!";
@@ -592,7 +592,7 @@ in_rogue,376,23,1	script	Mr. Smith#rg	57,{
 			mes "Your application fee... ^FF000010,000 zeny^000000!!";
 			next;
 			mes "[Mr. Smith]";
-			mes "^FF00005 Crysalis^000000!";
+			mes "^FF00005 Chrysalis^000000!";
 			mes "^FF00005 Empty Bottle^000000!";
 			mes "^FF00005 Iron Ore^000000!";
 			mes "^FF00005 Stone Heart^000000!!";
@@ -719,7 +719,7 @@ in_rogue,376,23,1	script	Mr. Smith#rg	57,{
 			mes "Listen this time!";
 			mes "Application fee:";
 			mes "^FF000010000 zeny^000000,";
-			mes "^FF00005 Crysalis^000000!";
+			mes "^FF00005 Chrysalis^000000!";
 			mes "^FF00005 Empty Bottle^000000!";
 			mes "^FF00005 Iron Ore^000000!";
 			next;
@@ -754,7 +754,7 @@ in_rogue,376,23,1	script	Mr. Smith#rg	57,{
 		else if (ROGUE_Q == 7) {
 			mes "[Mr. Smith]";
 			mes "Let me see...";
-			mes "Who would should";
+			mes "Who should";
 			mes "I send you to...?";
 			switch(rand(1,3)) {
 			case 1:
@@ -869,7 +869,7 @@ in_rogue,376,23,1	script	Mr. Smith#rg	57,{
 			mes "Alright... Now that I've calmed down, I can inform you of your next destination. *Whew*";
 			next;
 			mes "[Mr. Smith]";
-			mes "Go and find Hermanthorn Junior, who is living near the ^0000FFthe checkpoint of Paros Lighthouse^000000, which is at the border between Morocc and Comodo.";
+			mes "Go and find Hermanthorn Junior, who is living near ^0000FFthe checkpoint of Paros Lighthouse^000000, which is at the border between Morocc and Comodo.";
 			next;
 			mes "[Mr. Smith]";
 			mes "Ah...almost forgot, keep in mind not to mention anything about upgrading items. This is very important.";
@@ -1227,7 +1227,7 @@ OnTouch_:
 
 in_rogue,272,135,1	script	Hermanthorn Jr#rg	85,{
 	if (ROGUE_Q == 8) {
-		mes "[HermanthornJr.]";
+		mes "[Hermanthorn Jr.]";
 		mes "I see...";
 		mes "You must be from";
 		mes "the Rogue guild.";
@@ -1235,25 +1235,25 @@ in_rogue,272,135,1	script	Hermanthorn Jr#rg	85,{
 		mes "ones Mr. Smith wasn't";
 		mes "too happy with...";
 		next;
-		mes "[HermanthornJr.]";
+		mes "[Hermanthorn Jr.]";
 		mes "He threw a fit and you brought him all the items he asked for, didn't you? Well, I can see that you're still pretty naive. Hahaha~";
 		next;
-		mes "[HermanthornJr.]";
+		mes "[Hermanthorn Jr.]";
 		mes "I suppose he suckered you into gathering those items, and then passed you on to me. Sad, really.";
 		next;
-		mes "[HermanthornJr.]";
+		mes "[Hermanthorn Jr.]";
 		mes "Well, since you were tortured by him, I'll try to be especially generous to you. My test for you will be simple, so simple.";
 		next;
-		mes "[HermanthornJr.]";
+		mes "[Hermanthorn Jr.]";
 		mes "All you have to do is go through an underground tunnel, and walk all the way back to the Rogue Guild.";
 		next;
-		mes "[HermanthornJr.]";
+		mes "[Hermanthorn Jr.]";
 		mes "There is one thing I should tell you, though. You might want to be careful inside, alright?";
 		next;
-		mes "[HermanthornJr.]";
-		mes "A bunch of pricks have been throwing Dead Branches and casting Hocus Pocus all over the place...";
+		mes "[Hermanthorn Jr.]";
+		mes "A bunch of pricks have been throwing Dead Branches and casting Hocus-pocus all over the place...";
 		next;
-		mes "[HermanthornJr.]";
+		mes "[Hermanthorn Jr.]";
 		mes "Well...";
 		mes "Just make it back to the Rogue Guild alive. That's all you have to do!";
 		set ROGUE_Q,12;
@@ -1261,12 +1261,12 @@ in_rogue,272,135,1	script	Hermanthorn Jr#rg	85,{
 		close;
 	}
 	else if (ROGUE_Q == 12) {
-		mes "[HermanthornJr.]";
+		mes "[Hermanthorn Jr.]";
 		mes "Oh right. This is really important. You need a password to enter the tunnel. To unlock the door, the four number combination is ^0000FF3019^000000.";
 		close;
 	}
 	else {
-		mes "[HermanthornJr.]";
+		mes "[Hermanthorn Jr.]";
 		mes "Huh...?";
 		mes "What the hell";
 		mes "are you doing here.";
@@ -1297,7 +1297,7 @@ OnTouch_:
 			end;
 		}
 		else {
-			mes "[HermanthornJr.]";
+			mes "[Hermanthorn Jr.]";
 			mes "Well...";
 			mes "Didn't I tell you";
 			mes "that I changed the";
@@ -1467,7 +1467,7 @@ in_rogue,244,39,1	script	Aragham Junior#rg	99,{
 		mes "the Rogue Guild!!";
 		next;
 		mes "[Aragham Jr.]";
-		mes "You've come here to kill me, haven't you? N-no! I'm can't die yet! Get lost! Otherwise, I'll kill you first!";
+		mes "You've come here to kill me, haven't you? N-no! I can't die yet! Get lost! Otherwise, I'll kill you first!";
 		close;
 	}
 	else {

@@ -189,7 +189,7 @@ in_rogue,355,179,0	script	Haijara Greg#rogueguild	46,{
 							mes "I can trust a fellow Stalker";
 						else
 							mes "I can trust a fellow Rogue";
-						mes "with my predictament. Honor";
+						mes "with my predicament. Honor";
 						mes "among thieves and all that.";
 						mes "Alright. Have you ever heard";
 						mes "the legend of Chae Takbae?";
@@ -215,7 +215,7 @@ in_rogue,355,179,0	script	Haijara Greg#rogueguild	46,{
 							mes "Rogue skill in a book that";
 							mes "I was fortunate enough to";
 							mes "obtain. But as soon as I got";
-							mes "it, the blackmailing begain...";
+							mes "it, the blackmailing began...";
 							next;
 							mes "[Haijara Greg]";
 							mes "There are unscrupulous";
@@ -476,7 +476,7 @@ in_rogue,355,179,0	script	Haijara Greg#rogueguild	46,{
 					mes "can be a very useful skill";
 					mes "during Guild War sieges, given";
 					mes "that the target doesn't use the";
-					mes "the Hiding skill to get away.";
+					mes "Hiding skill to get away.";
 					next;
 					mes "[Haijara Greg]";
 					mes "With the exception of Boss";
@@ -565,7 +565,7 @@ in_rogue,152,29,0	script	Louis Greg#rogueguild	84,{
 			mes "[Louis Greg]";
 			mes "Father did warn that";
 			mes "people might come after us";
-			mes "if they're learned about the";
+			mes "if they learned about the";
 			mes "new skill we were learning.";
 			mes "Maybe he went into hiding in";
 			mes "the Rogue Guild's panic room...";
@@ -922,10 +922,10 @@ in_rogue,181,114,3	script	Jay Greg#rogueguild	85,{
 			mes "[Jay Greg]";
 			mes "You're looking for";
 			mes "Louis, my little brother?";
-			mes "He's here in the Rouge Guild,";
+			mes "He's here in the Rogue Guild,";
 			mes "so it shouldn't be too hard to";
 			mes "find him. He's probably just";
-			mes "standing near Hollgrehen Jr.";
+			mes "standing near Hollgrehenn Jr.";
 			close;
 		}
 		else if (ROG_SK == 3) {
@@ -933,7 +933,7 @@ in_rogue,181,114,3	script	Jay Greg#rogueguild	85,{
 			mes "Thor? He should be";
 			mes "around the Rogue Guild";
 			mes "somewhere. Have you tried";
-			mes "looking around Hermathorn Jr.?";
+			mes "looking around Hermanthorn Jr.?";
 			close;
 		}
 		else if (ROG_SK == 4) {
@@ -1027,7 +1027,7 @@ in_rogue,181,114,3	script	Jay Greg#rogueguild	85,{
 	}
 	mes "[Jay Greg]";
 	mes "Ever since I learned";
-	mes "Intimdate, I've gotten";
+	mes "Intimidate, I've gotten";
 	mes "real punchy, maybe even";
 	mes "masochistic. I mean, if they";
 	mes "hit you with a skill, you can";

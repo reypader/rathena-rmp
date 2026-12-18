@@ -206,7 +206,7 @@ OnMobDead2:
 	'skeleton_wave[1]--;
 	if ('skeleton_wave[1] == 0 && 'step == 1) {
 		'step = 2;
-		mapannounce 'map_name$, "Fenrir: Phew! I think we've done here.", bc_map,0xFFFF00,FW_NORMAL,12;
+		mapannounce 'map_name$, "Fenrir: Phew! I think we're done here.", bc_map,0xFFFF00,FW_NORMAL,12;
 		enablenpc instance_npcname("Fenrir#3mir");
 		enablenpc instance_npcname("Iris#3mir");
 		enablenpc instance_npcname("Bijou#2mir");
@@ -620,7 +620,7 @@ OnMobDead:
 	mes "What did you say?!";
 	next;
 	mes "[Bijou]";
-	mes "Whoa...That was a close; call.";
+	mes "Whoa...That was a close call.";
 	mes "How could this happen?";
 	next;
 	cutin "fenrir_a",2;

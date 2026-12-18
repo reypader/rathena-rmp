@@ -193,7 +193,7 @@ glast_01,44,363,3	script	Rune Leader Jungberg	468,2,2,{
 				mes "We have been living in secret here in the deep of Glast Heim for a half century but it's time to let the world know our purpose.";
 				next;
 				mes "[Rune Leader Jungberg]";
-				mes "Now there are many instructors who are looking for talented Sword wielders in various places of Rune-Midgarts. They are looking for a people who will join the true way of the Sword.";
+				mes "Now there are many instructors who are looking for talented Sword wielders in various places of Rune-Midgarts. They are looking for people who will join the true way of the Sword.";
 				next;
 				mes "[Rune Leader Jungberg]";
 				mes "If you wish to join the Rune Knights. Please get a recommendation from one of the guides and come to me again.";
@@ -364,7 +364,7 @@ job3_rune01,80,60,3	script	Rune Knight Captain	470,2,2,{
 			mes "She says so my friend. Actually I don't want to see the next one. So please do well.";
 			next;
 			mes "[Captain Tigris]";
-			mes "Let me see... Manual and Jungberg must have finished the basic verification, then let's start the test right away.";
+			mes "Let me see... Manuel and Jungberg must have finished the basic verification, then let's start the test right away.";
 			next;
 			mes "[Captain Tigris]";
 			mes "Lunarea, proceed with the first test.";
@@ -773,7 +773,7 @@ job3_rune01,55,50,3	script	Rune Knight, Renoa	469,2,2,{
 			mes "I heard a story from the magical scholars about the technology that can substantialize the essence of magic. I began a study to substantialize it to a rune by getting their help.";
 			next;
 			mes "[Rune Knight, Renoa]";
-			mes "Our Rune Knight's were born from the result of that study, which enables practicing both the power of the sword and magic by using runes.";
+			mes "Our Rune Knights were born from the result of that study, which enables practicing both the power of the sword and magic by using runes.";
 			next;
 			mes "[Rune Knight, Renoa]";
 			mes "You look like you don't understand why I'm repeating the teaching of the story already written in the book.";
@@ -915,7 +915,7 @@ job3_rune01,55,50,3	script	Rune Knight, Renoa	469,2,2,{
 
 job3_rune01,58,51,1	script	Rune Furnace	844,{
 	if (job_rune_edq < 15) {
-		mes "[Rune Knight Renoa]";
+		mes "[Rune Knight, Renoa]";
 		mes "You don't want to touch that thing. Believe me, I'm not kidding.";
 		close;
 	} else if (job_rune_edq == 15) {
@@ -955,39 +955,39 @@ job3_rune01,58,51,1	script	Rune Furnace	844,{
 		next;
 		input .@inputstr$;
 		if (.@inputstr$ == .@str$[0]) {
-			mes "[Rune Knight Renoa]";
+			mes "[Rune Knight, Renoa]";
 			mes "Wow! This is great. The image of the rune stone in my head and the modeled rune stone match perfectly. It's well made.";
 			next;
-			mes "[Rune Knight Renoa]";
+			mes "[Rune Knight, Renoa]";
 			mes "1 "+.@str$[0]+" rune was created normally.";
 			set job_rune_edq2, job_rune_edq2+1;
 			close;
 		}
 		if (rand(1,(6 + job_rune_edq3)) == 3) {
-			mes "[Rune Knight Renoa]";
+			mes "[Rune Knight, Renoa]";
 			mes "I was lucky. The image of the rune stone in my head and the modelled rune stone didn't match but it's made normally. This case is rare.";
 			next;
-			mes "[Rune Knight Renoa]";
+			mes "[Rune Knight, Renoa]";
 			mes "1 "+.@str$[0]+" rune was created normally.";
 			set job_rune_edq2, job_rune_edq2+1;
 			close;
 		}
-		mes "[Rune Knight Renoa]";
+		mes "[Rune Knight, Renoa]";
 		mes "It's a natural result. The image of the rune stone in my head and the modeled rune stone didn't match so the success rate just got lower.";
 		next;
-		mes "[Rune Knight Renoa]";
+		mes "[Rune Knight, Renoa]";
 		mes "Refining the rune stone has failed... Please try again.";
 		set job_rune_edq3, job_rune_edq3+1;
 		close;
 	}
-	mes "[Rune Knight Renoa]";
+	mes "[Rune Knight, Renoa]";
 	mes "You don't want to touch that thing. Believe me, I'm not kidding.";
 	close;
 }
 
 job3_rune01,40,54,1	script	Runes and Rune Knights	844,{
 	if (job_rune_edq < 8) {
-		mes "[Rune Knight Renoa]";
+		mes "[Rune Knight, Renoa]";
 		mes "Besides touching stuff in this place without permission. Would you be able to understand the contents of the book?";
 		next;
 		mes "[Captain Tigris]";
@@ -1046,7 +1046,7 @@ job3_rune01,40,54,1	script	Runes and Rune Knights	844,{
 
 job3_rune01,43,44,1	script	The Principles of Runes	844,{
 	if (job_rune_edq < 8) {
-		mes "[Rune Knight Renoa]";
+		mes "[Rune Knight, Renoa]";
 		mes "Besides touching stuff in this place without permission. Would you be able to understand the contents of the book?";
 		next;
 		mes "[Captain Tigris]";
@@ -1068,7 +1068,7 @@ job3_rune01,43,44,1	script	The Principles of Runes	844,{
 			break;
 		case 2:
 			set .@book2,1;
-			mes "The runes are created from a a total of 25 small stones and they are very fragile to physical shock. So they require special care when being handled.";
+			mes "The runes are created from a total of 25 small stones and they are very fragile to physical shock. So they require special care when being handled.";
 			next;
 			mes "The 25 stones have different meanings and among these, 14 when counter-positioned can have entirely different power and meaning from the original so it's essential to study the exceptional aspects.";
 			next;
@@ -1093,7 +1093,7 @@ job3_rune01,43,44,1	script	The Principles of Runes	844,{
 
 job3_rune01,50,36,1	script	Runes, Make & Use	844,{
 	if (job_rune_edq < 8) {
-		mes "[Rune Knight Renoa]";
+		mes "[Rune Knight, Renoa]";
 		mes "Besides touching stuff in this place without permission. Would you be able to understand the contents of the book?";
 		next;
 		mes "[Captain Tigris]";
@@ -1110,7 +1110,7 @@ job3_rune01,50,36,1	script	Runes, Make & Use	844,{
 			next;
 			mes "Ordinary people can also learn this skill and it needs its own machine called a Rune Furnace.";
 			next;
-			mes "When you making a Rune stone with a Rune Furnace, the type of rune is determined by the magical energy put into it, and it cannot be changed.";
+			mes "When you are making a Rune stone with a Rune Furnace, the type of rune is determined by the magical energy put into it, and it cannot be changed.";
 			next;
 			mes "When making a rune stone by using Rune Mastery, it can be made into the rune property that you want but it's classified as a Rune Knights' own ability.";
 			next;
@@ -1143,7 +1143,7 @@ job3_rune01,50,36,1	script	Runes, Make & Use	844,{
 				next;
 				mes "Sowilo - This rune means victory and success and the power of arrangement and cessation. This is shaped into the form of a sky-blue fan-shape in a Rune Furnace.";
 				next;
-				mes "Laguz -This rune means uncertainty and the power that protects the inside. This is shaped into a form of a yellow diamond in a Rune Furnace.";
+				mes "Laguz - This rune means uncertainty and the power that protects the inside. This is shaped into a form of a yellow diamond in a Rune Furnace.";
 				next;
 				mes "Isia - This rune means the power that stops everything. This is shaped into a violet spiral in a Rune Furnace.";
 				next;
@@ -1324,7 +1324,7 @@ mid_camp,235,250,3	script	Sage Serpeone	435,2,2,{
 			mes "Now I'll cast a magic spell on your body so you can gather magic energy from other living things.";
 			next;
 			mes "[Sage Serpeone]";
-			mes "Temporarily you'll able to extract magic energy from evil creatures in the human world. Of course you won't be able to use the energy directly...";
+			mes "Temporarily you'll be able to extract magic energy from evil creatures in the human world. Of course you won't be able to use the energy directly...";
 			next;
 			mes "[Sage Serpeone]";
 			mes "If you store up the energy by getting rid of evil creatures in the human world, I'll convert it to the energy that you can use.";
@@ -1432,7 +1432,7 @@ mid_camp,235,250,3	script	Sage Serpeone	435,2,2,{
 job3_rune01,114,50,3	script	Rune Knight Velpino	468,{
 	if (Class == Job_Rune_Knight || Class == Job_Rune_Knight_T || Class == Job_Baby_Rune_Knight) {
 		mes "[Rune Knight Velpino]";
-		mes "You still smell like a fledging. Bring honor to the Rune Knights and raise your power...";
+		mes "You still smell like a fledgling. Bring honor to the Rune Knights and raise your power...";
 		close;
 	}
 	if (BaseJob == Job_Knight) {
@@ -1702,7 +1702,7 @@ OnTimer200000:
 		monster "job3_rune02",0,0,"Rybio",1483,1,"job_rune_edq#1st_tcmc::OnMyMobDead";
 		end;
 	case 5:
-		monster "job3_rune02",0,0,"Wraith Dead",1475,4,"job_rune_edq#1st_tcmc::OnMyMobDead";
+		monster "job3_rune02",0,0,"Wraith",1475,4,"job_rune_edq#1st_tcmc::OnMyMobDead";
 		end;
 	}
 	end;
@@ -1737,7 +1737,7 @@ OnEnable:
 		monster "job3_rune02",0,0,"Rybio",1483,1,"job_rune_edq#1st_tcmc2::OnMyMobDead";
 		end;
 	case 5:
-		monster "job3_rune02",0,0,"Wraith Dead",1475,4,"job_rune_edq#1st_tcmc2::OnMyMobDead";
+		monster "job3_rune02",0,0,"Wraith",1475,4,"job_rune_edq#1st_tcmc2::OnMyMobDead";
 		end;
 	}
 	end;
@@ -1918,7 +1918,7 @@ job3_rune02,43,34,1	script	Rune Knight Renoa#jrt1	469,2,2,{
 		npcskill "AL_HEAL",8,60,90;
 		break;
 	case 3:
-		mapannounce "job3_rune02","Rune Knight Renoa : I am faster than all of them! Different then the others!",bc_map,"0xFFFF00"; //FW_NORMAL 12 0 0
+		mapannounce "job3_rune02","Rune Knight Renoa : I am faster than all of them! Different than the others!",bc_map,"0xFFFF00"; //FW_NORMAL 12 0 0
 		specialeffect2 EF_PIERCESELF;
 		donpcevent "job_rune_edq#1st_tcmc::OnReset";
 		break;

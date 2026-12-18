@@ -414,3 +414,8 @@ npc/re/instances/RitualOfBlessing.txt
 npc/re/merchants/rgsr_in.txt
 npc/re/other/resetskill.txt
 npc/re/quests/quests_rockridge.txt
+npc/jobs/2-2/rogue.txt
+npc/quests/skills/rogue_skills.txt
+npc/re/instances/RoomOfConsciousness.txt
+npc/re/jobs/3-1/rune_knight.txt
+npc/re/jobs/3-2/royal_guard.txt

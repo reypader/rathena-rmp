@@ -95,7 +95,7 @@ prt_cas,172,275,5	script	Middle-aged Gentleman#rg	1_M_LIBRARYMASTER,{
 		mes "I am Heinrich.";
 		mes "I'm collecting information about King Schmidtz's trace which has disappeared.";
 		next;
-		select("Schmidzt's trace? Is it a treasure?");
+		select("Schmidtz's trace? Is it a treasure?");
 		mes "[Heinrich]";
 		mes "Most archaeologists are eager to get treasure. I'm looking for traces of the ^000099Royal Guard^000000 and their sons who belong to the Schmidtz line.";
 		next;
@@ -180,14 +180,14 @@ prt_cas,172,275,5	script	Middle-aged Gentleman#rg	1_M_LIBRARYMASTER,{
 		mes "If so I will test you to see your asceticism and endurance.";
 		next;
 		mes "[Heinrich]";
-		mes "Long ago King Schmidtz gave a title to a brave soldier who come back with 100 Sacred Marks.";
+		mes "Long ago King Schmidtz gave a title to a brave soldier who came back with 100 Sacred Marks.";
 		next;
 		mes "[Heinrich]";
 		mes "If you want to hear more story, you have to show me your similar attitude.";
 		next;
 		if(select("That's an unfair demand.:I will try.") == 1) {
 			mes "[Heinrich]";
-			mes "Good idea, it would better to find something more worthy.";
+			mes "Good idea, it would be better to find something more worthy.";
 			close;
 		}
 		mes "[Heinrich]";
@@ -261,7 +261,7 @@ prt_cas,172,275,5	script	Middle-aged Gentleman#rg	1_M_LIBRARYMASTER,{
 		mes "The Royal Guard carved the mark of King Schmidtz on their clothes. The trace of this custom is the last clue.";
 		next;
 		mes "[Heinrich]";
-		mes "According to reports from other cities the last trace possibly exists in a monastery inside of Glass Heim.";
+		mes "According to reports from other cities the last trace possibly exists in a monastery inside of Glast Heim.";
 		next;
 		mes "[Heinrich]";
 		mes "But it is too dangerous for me there so I almost gave up.";
@@ -296,7 +296,7 @@ prt_cas,172,275,5	script	Middle-aged Gentleman#rg	1_M_LIBRARYMASTER,{
 		}
 		mes "No, it's not the correct one that I want.";
 		next;
-		mes "[Hainrich]";
+		mes "[Heinrich]";
 		mes "You surprised me. How did you get it? So far no one could get it.";
 		next;
 		mes "[Heinrich]";
@@ -308,7 +308,7 @@ prt_cas,172,275,5	script	Middle-aged Gentleman#rg	1_M_LIBRARYMASTER,{
 		mes "[Heinrich]";
 		mes "Our staff excavated it. They assumed that King Schmidtz used it. But it wasn't used by him.";
 		next;
-		select("Sure it's wasn't used by the King?");
+		select("Sure it wasn't used by the King?");
 		mes "[Heinrich]";
 		mes "I can't be entirely sure.";
 		mes "Maybe you are right but, according to when we did the initial identification we can be sure it wasn't used.";
@@ -425,7 +425,7 @@ glast_01,240,366,5	script	Memory of King Schmidtz	844,{
 			mes "Look at your body before that!";
 			next;
 			mes "[Memory of King Schmidtz]";
-			mes "Are still sentimentally attached to yourself?";
+			mes "Are you still sentimentally attached to yourself?";
 			mes "You cannot inherit the Royal Guard!";
 			close;
 		}
@@ -528,7 +528,7 @@ sec_in02,12,43,3	script	sorcereryal	57,1,1,{
 		next;
 		if (.@input < 1 || .@input > 24) {
 			mes "Set item to adjust the Rune Knight";
-			mes "You can only set a nbumber between 1 to 24.";
+			mes "You can only set a number between 1 to 24.";
 		} else {
 			set job_rune_edq, .@input;
 			mes "Completed";
