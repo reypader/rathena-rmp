@@ -198,7 +198,7 @@ hu_in01,387,245,0	script	Allen Schuwell	849,2,2,{
 			mes "feel it! I think I'm";
 			mes "gonna have another";
 			mes "neutron attack! Argh, it's";
-			mes "already effecting all of the";
+			mes "already affecting all of the";
 			mes "neutrons in my nervous system!";
 			next;
 			mes "[Allen]";
@@ -214,7 +214,7 @@ hu_in01,387,245,0	script	Allen Schuwell	849,2,2,{
 		} else if (hg_herb == 4) {
 			mes "[Allen]";
 			mes "No...!";
-			mes "There's a light at the";
+			mes "There's a light at";
 			mes "the end of the tunnel!";
 			mes "Please, adventurer! C-come";
 			mes "a little closer to me! Don't";
@@ -308,14 +308,14 @@ hu_in01,387,245,0	script	Allen Schuwell	849,2,2,{
 			next;
 			mes "[Postell]";
 			mes "Bunkoll A...?";
-			mes "I thougt you said that";
+			mes "I thought you said that";
 			mes "you wanted Kolbun A?";
 			next;
 			mes "[Allen]";
 			mes "My own son, lying to";
 			mes "me! Are you trying to";
 			mes "trick me, Postell?!";
-			mes "I told you get Bunkoll A!";
+			mes "I told you to get Bunkoll A!";
 			next;
 			mes "[" +strcharinfo(0)+ "]";
 			mes "(^333333Wait, wait...";
@@ -822,7 +822,7 @@ ein_in01,16,36,3	script	Morriphen	86,{
 				mes "...............................";
 				mes "I didn't, I didn't want to";
 				mes "bother you, b-but if you insist";
-				mes "oh h-helping me, then maybe";
+				mes "on h-helping me, then maybe";
 				mes "I'll ask you to do me a favor.";
 				next;
 				mes "[Morriphen]";
@@ -1122,7 +1122,7 @@ ein_in01,16,36,3	script	Morriphen	86,{
 		next;
 		mes "[Morriphen]";
 		mes "The people we met were very";
-		mes "accomdating, welcome, and";
+		mes "accommodating, welcome, and";
 		mes "friendly. They also didn't";
 		mes "ask us any questions: we were";
 		mes "just accepted. The girl I saved didn't know how to speak then...";
@@ -1135,7 +1135,7 @@ ein_in01,16,36,3	script	Morriphen	86,{
 		mes "experiment, but my beloved. Still, we didn't live happily ever after.";
 		next;
 		mes "[Morriphen]";
-		mes "I had to make living for the";
+		mes "I had to make a living for the";
 		mes "two of us to survive, so I found work in Einbroch and Lighthalzen.";
 		mes "Eventually, I bumped into Dono";
 		mes "inside a shabby herb shop in Lighthalzen. I felt so ashamed...";
@@ -1151,7 +1151,7 @@ ein_in01,16,36,3	script	Morriphen	86,{
 		mes "[Morriphen]";
 		mes "You know, Siria was supposed";
 		mes "to become a mass murder weapon.";
-		mes "The reason why Dono's experiment failed was became she resisted";
+		mes "The reason why Dono's experiment failed was because she resisted";
 		mes "their plans. She's more than just an experiment or weapon, you know.";
 		next;
 		mes "[Morriphen]";
@@ -1186,7 +1186,7 @@ ein_in01,16,36,3	script	Morriphen	86,{
 		mes "I get the feeling that Dono";
 		mes "would never tell Rekenber about";
 		mes "me and Siria. I can never repay";
-		mes "him for the helping us now, but";
+		mes "him for helping us now, but";
 		mes "I'm sure that he must hate me";
 		mes "deep down inside.";
 		next;
@@ -1204,7 +1204,7 @@ ein_in01,16,36,3	script	Morriphen	86,{
 		mes "your medicine, right? I'm";
 		mes "sure you can repay him by";
 		mes "visiting him, and living";
-		mes "happily with your Seria.";
+		mes "happily with your Siria.";
 		next;
 		mes "[Morriphen]";
 		mes "^333333*Sob*^000000 You're right...";
@@ -1212,7 +1212,7 @@ ein_in01,16,36,3	script	Morriphen	86,{
 		mes "Thank you so much. If you";
 		mes "ever visit Hugel again, come";
 		mes "by and see me. You've really";
-		mes "helped me and Seria so much.";
+		mes "helped me and Siria so much.";
 		next;
 		mes "["+strcharinfo(0)+"]";
 		mes "Don't worry about it.";
@@ -1390,7 +1390,7 @@ hu_in01,326,307,3	script	Siria	90,{
 	} else if (hg_bio == 7) {
 		mes "^3355FFYou gently administered";
 		mes "the medicine to Siria, who";
-		mes "slow regained consciousness.^000000";
+		mes "slowly regained consciousness.^000000";
 		next;
 		mes "["+strcharinfo(0)+"]";
 		mes "Hey, are you alright?";
@@ -1625,7 +1625,7 @@ lighthalzen,88,79,7	script	Dono	85,{
 		mes "to find Makkie inside the";
 		mes "pub across the street. Hurry";
 		mes "up and bring me some Red";
-		mes "Plant Stem Power from him. Come on, Morriphen's in trouble!";
+		mes "Plant Stem Powder from him. Come on, Morriphen's in trouble!";
 		close;
 	} else if (hg_bio == 5) {
 		mes "[Dono]";
@@ -1946,7 +1946,7 @@ hugel,70,137,5	script	Shede	879,{
 				mes "In fact, Agette and I am competing with each other for the Hugel's best cookie master position.";
 				next;
 				mes "[Shede]";
-				mes "Becoming the best cookie mater is not an easy thing to achieve.";
+				mes "Becoming the best cookie master is not an easy thing to achieve.";
 				mes "Everyone can have the best ingredients and the best cooking utensils,";
 				mes "but that doesn't mean that they can become the best cookie masters.";
 				next;
@@ -1974,7 +1974,7 @@ hugel,70,137,5	script	Shede	879,{
 				next;
 				mes "[Shede]";
 				mes "I am going to compete with her";
-				mes "for the Hugel's best cookie mater position after a while.";
+				mes "for the Hugel's best cookie master position after a while.";
 				mes "So, I have been doing my best in practicing my skills to win her!";
 				next;
 				mes "[Shede]";
@@ -2012,7 +2012,7 @@ hugel,70,137,5	script	Shede	879,{
 				mes "hiding in the bushes. They breed in this season, so they are plump with eggs.";
 				next;
 				mes "[Shede]";
-				mes "When you stew their shells and use the broth to kneed flour,";
+				mes "When you stew their shells and use the broth to knead flour,";
 				mes "you can make fresh and crunch cookies.";
 				next;
 				cutin "siide2.bmp",2;
@@ -2172,7 +2172,7 @@ hu_in01,256,40,3	script	Herico	897,{
 		mes "So I feel like that I am in a different land.";
 		next;
 		mes "[Herico]";
-		mes "Everyone has worries and happyness at the same time.";
+		mes "Everyone has worries and happiness at the same time.";
 		mes "You must have travelled many cities of this country,";
 		mes "and have figured out many things on your own.";
 		mes "Am I right?";
@@ -2256,8 +2256,8 @@ hu_in01,256,40,3	script	Herico	897,{
 			mes "Welcome back. I have been waiting for you with eager anticipation to hear about the secret.";
 			mes "Now, please tell me what you have found out.";
 			next;
-			mes "- You told him what you have seen and heard from the Odin Shirine, -";
-			mes "- such as Giantes, Ymir's Heart and Rekenber. -";
+			mes "- You told him what you have seen and heard from the Odin Shrine, -";
+			mes "- such as Gigantes, Ymir's Heart and Rekenber. -";
 			next;
 			cutin "heri3.bmp",2;
 			mes "[Herico]";
@@ -2357,7 +2357,7 @@ hu_in01,256,40,3	script	Herico	897,{
 		mes "who created their motive power.";
 		next;
 		mes "[Herico]";
-		mes "It is riduculous that the mercenary soldiers were trying to";
+		mes "It is ridiculous that the mercenary soldiers were trying to";
 		mes "make their revenge on Sage Varmunt";
 		mes "for inventing guardians, you know.";
 		mes "But, it is understandable because they lost their jobs to guardians.";
@@ -2514,7 +2514,7 @@ hu_in01,256,40,3	script	Herico	897,{
 		mes "[Herico]";
 		mes "However, the power of the original heart pieces";
 		mes "are too strong for humans to control.";
-		mes "Thus, it is not fiseable to manipulate the power";
+		mes "Thus, it is not feasible to manipulate the power";
 		mes "as energy sources.";
 		mes "That is why ^3131FFthe imitations of Ymir's Heart";
 		mes "Pieces^000000 have been created.";
@@ -2581,7 +2581,7 @@ hu_in01,256,40,3	script	Herico	897,{
 		cutin "heri3.bmp",2;
 		emotion ET_ANGER;
 		mes "[Herico]";
-		mes "What? \"Bio Lab\"? I didn't image that they could";
+		mes "What? \"Bio Lab\"? I didn't imagine that they could";
 		mes "even think of that! I can't express enough of my resentment toward them!";
 		next;
 		mes "[Herico]";
@@ -2603,7 +2603,7 @@ hu_in01,256,40,3	script	Herico	897,{
 		mes "Rekenber has become as powerful as this Schwarzwald Republic.";
 		mes "I don't think that I could destroy the entire corporation.";
 		mes "But even if I could, it could also lead to the fall of my country,";
-		mes "because that's who big Rekenber means to this country.";
+		mes "because that's how big Rekenber means to this country.";
 		next;
 		mes "[Herico]";
 		mes "So, instead, I am thinking to destroy \"Regenschirm\".";
@@ -2669,7 +2669,7 @@ hu_in01,256,40,3	script	Herico	897,{
 	} else if (hg_tre == 52) {
 		mes "[Herico]";
 		mes "Regenschirm is located at the underground level";
-		mes "of Rekenber's Laighthalzen headquarters.";
+		mes "of Rekenber's Lighthalzen headquarters.";
 		mes "Can you sneak into the place and bring me their research data?";
 		close2;
 		cutin "heri1.bmp",255;
@@ -3210,7 +3210,7 @@ hu_in01,317,312,0	script	Book	111,{
 					mes "starting from today and keep everything in record.";
 					mes " ";
 					mes "\"^FF0000Guardian^000000\" is an android";
-					mes "that was created based on the idea of \"^3131FFGiantes^000000\",";
+					mes "that was created based on the idea of \"^3131FFGigantes^000000\",";
 					mes "the giant tribe that was said to live in an ancient age.";
 					mes "It is memorized with various commands,";
 					mes "so it is said to handle difficult things for humans as protecting";
@@ -3293,7 +3293,7 @@ hu_in01,317,312,0	script	Book	111,{
 					mes "Many people were dispatched from Rekenber to investigate this matter, so hopefully they will figure out";
 					mes "what the hell was wrong with that machine.";
 					mes "But, it is not going to change the fact that one of our comrade was taken his life by that merciless machine,";
-					mes "and no once can replace his place for his family.";
+					mes "and no one can replace his place for his family.";
 					next;
 					mes "...............................";
 					mes "...............................";
@@ -3374,7 +3374,7 @@ hu_in01,317,312,0	script	Book	111,{
 					mes "Our leader became desperate, so he sent a request to Schwarzwald Republic for ^3131FFa cease-fire agreement^000000.";
 					mes "I guess that he was frightened by guardians around the Varmunt mansion.";
 					mes "Sadly, Schwarzwald Republic declined our request without hesitation.";
-					mes "They stated through their reponse that ^FF0000they would not tolerate this kind of unacceptable rebellion by any means,";
+					mes "They stated through their response that ^FF0000they would not tolerate this kind of unacceptable rebellion by any means,";
 					mes "and thus, they would take strong action against the rebellion this time.^000000.";
 					mes "I guess that the government is determined to eliminate us, the mercenary soldiers through this event.";
 					mes "People now started showing their resentment toward us, who brought disorder to their country.";
@@ -3392,7 +3392,7 @@ hu_in01,317,312,0	script	Book	111,{
 					mes "Date: **month **day";
 					mes "It has been a while since I wrote a journal last time.";
 					mes "I am in Hugel, a small town at the border of Schwarzwald Republic.";
-					mes "Because of the locational penalty, people of this town seldom see outsiders, and if they see one, they treate them warmheartedly.";
+					mes "Because of the locational penalty, people of this town seldom see outsiders, and if they see one, they treat them warmheartedly.";
 					mes "Although I didn't have a time to write a journal that time, the last fight in the Varmunt mansion turned out to be our miserable defeat...as I was worried.";
 					mes "I was told that Sage Varmunt disappeared after the fight, and all of his documents were taken by Rekenber.";
 					mes "I am afraid that they might create a more powerful version of the existing guardian by using his documents.";
@@ -4413,7 +4413,7 @@ hugel,191,172,3	script	Manainne	892,1,{
 		mes "Manainne...";
 		mes "You don't make jokes";
 		mes "like that about the departed,";
-		mes "especially if it's Kannaine.";
+		mes "especially if it's Kanainne.";
 		mes "You know better than that!";
 		mes "Where the hell's your respect?!";
 		next;
@@ -4520,7 +4520,7 @@ niflheim,90,106,3	script	A Spirit#HQuest	802,{
 		next;
 		mes "[Spirit]";
 		mes "Those names... Yes,";
-		mes "I remember now. Manainee";
+		mes "I remember now. Manainne";
 		mes "was... my younger sister.";
 		mes "El Schatt was... my lover.";
 		mes "M-my name was... Kanainne!";
@@ -4585,7 +4585,7 @@ hugel,100,103,3	script	Perfitz	866,{
 		next;
 		mes "[Perfitz]";
 		mes "It's funny... He used to";
-		mes "deperately fight me when it";
+		mes "desperately fight me when it";
 		mes "came to building shops where";
 		mes "that tree has planted. Yes, I'm";
 		mes "proud that he's grown as a";
@@ -4597,7 +4597,7 @@ hugel,100,103,3	script	Perfitz	866,{
 		mes "something's not right, like";
 		mes "he's too excited about cutting";
 		mes "that tree down. Maybe this old";
-		mes "man is just too suspcious~";
+		mes "man is just too suspicious~";
 		changequest 8059,8060;
 		close;
 	} else if (hg_memory == 4) {
@@ -4610,7 +4610,7 @@ hugel,100,103,3	script	Perfitz	866,{
 	} else {
 		mes "[Perfitz]";
 		mes "Money is very dependable...";
-		mes "But it's value is relative, and";
+		mes "But its value is relative, and";
 		mes "can change at any moment.";
 		mes "Still, at my age, you can't";
 		mes "live without it. Make sure you";
@@ -4793,7 +4793,7 @@ hugel,196,164,3	script	El Schatt	50,{
 		next;
 		mes "[El Schatt]";
 		mes "Kanainne...?";
-		mes "K-Kanaine?";
+		mes "K-Kanainne?";
 		mes "What's happening?";
 		next;
 		mes "[Manainne]";
@@ -5005,7 +5005,7 @@ hugel,107,67,3	script	Torpy	706,{
 			mes "[Torpy]";
 			mes "Would you please hurry";
 			mes "and talk to my Mom? She";
-			mes "should be just outside of?";
+			mes "should be just outside of";
 			mes "this town, where you last";
 			mes "saw her. Bye bye for now~";
 			next;
@@ -5208,7 +5208,7 @@ hugel,100,176,3	script	Suspicious Barrel	111,{
 			mes "Please... cook me...";
 			mes "Steamed... Crab Nippers...!";
 			mes "You... n-need.... 10 Green";
-			mes "Herbs... 1 Yellow Potions...";
+			mes "Herbs... 1 Yellow Potion...";
 			mes "and 10... N-Nippers... to";
 			mes "c-cook th-them. Ugh...";
 			next;
@@ -5272,7 +5272,7 @@ hugel,100,176,3	script	Suspicious Barrel	111,{
 			mes "Please... cook me...";
 			mes "Steamed... Crab Nippers...!";
 			mes "You... n-need.... 10 Green";
-			mes "Herbs... 1 Yellow Potions...";
+			mes "Herbs... 1 Yellow Potion...";
 			mes "and 10... N-Nippers... to";
 			mes "c-cook th-them. Ugh...";
 			next;
@@ -5320,7 +5320,7 @@ hugel,100,176,3	script	Suspicious Barrel	111,{
 			mes "Please... cook me...";
 			mes "Steamed... Crab Nippers...!";
 			mes "You... n-need.... 10 Green";
-			mes "Herbs... 1 Yellow Potions...";
+			mes "Herbs... 1 Yellow Potion...";
 			mes "and 10... N-Nippers... to";
 			mes "c-cook th-them. Ugh...";
 			next;
@@ -5876,7 +5876,7 @@ hugel,76,134,3	script	Neha	101,{
 			mes "Ooh, did I accidentally";
 			mes "whip you twice? Heh heh...";
 			mes "Well, I'm satisfied. I'll go";
-			mes "ahead and tell Celette that";
+			mes "ahead and tell Cellette that";
 			mes "you did a good job... I hope";
 			mes "you come deliver my soup again~";
 			delitem 1960,1; //Whip
@@ -6166,7 +6166,7 @@ yuno,111,156,3	script	Euslan	90,{
 			mes "*Huff Huff*";
 			mes "*Cough Cough*^000000";
 			next;
-			mes "^3355FFEusan is seized";
+			mes "^3355FFEuslan is seized";
 			mes "with emotion: it's";
 			mes "been so long since";
 			mes "someone has tried";
@@ -6360,7 +6360,7 @@ yuno,111,156,3	script	Euslan	90,{
 		mes "waiting for Thierry's return.";
 		mes "You should keep your promise";
 		mes "to her by asking the crewmen on";
-		mes "the Schwaltvalt Republic domestic flights about Euslan's fiancee.^000000";
+		mes "the Schwarzwald Republic domestic flights about Euslan's fiancee.^000000";
 		close;
 	} else if (hg_ma1 == 5) {
 		mes "[Euslan]";
@@ -6393,7 +6393,7 @@ yuno,111,156,3	script	Euslan	90,{
 		mes "for me? If you travel to Hugel,";
 		mes "would you find Thierry and tell";
 		mes "that I'm alright? He must be";
-		mes "so worried about he by now...";
+		mes "so worried about him by now...";
 		next;
 		mes "[Euslan]";
 		mes "^333333*Cough Cough*^000000 It might";
@@ -6723,7 +6723,7 @@ odin_tem01,130,134,4	script	Young Man#Hu_Quest	774,{
 		mes "how to cure Euslan. They told";
 		mes "me that they were a research";
 		mes "team working on a project";
-		mes "related to my dilemna.";
+		mes "related to my dilemma.";
 		next;
 		mes "[Thierry]";
 		mes "I didn't even think twice";
@@ -6768,7 +6768,7 @@ odin_tem01,130,134,4	script	Young Man#Hu_Quest	774,{
 		mes "It doesn't matter what";
 		mes "happens to me, but I must";
 		mes "save Euslan. I only need";
-		mes "^FF00005 Runes of the Darkness^000000 to";
+		mes "^FF00005 Runes of Darkness^000000 to";
 		mes "finish that medicine. Please";
 		mes "help me get them, adventurer...";
 		next;
@@ -6789,14 +6789,14 @@ odin_tem01,130,134,4	script	Young Man#Hu_Quest	774,{
 			mes "I understand that gathering";
 			mes "materials here in the Odin";
 			mes "Shrine is difficult, but try to";
-			mes "get me ^3355FF5 Runes of the Darkness^000000";
+			mes "get me ^3355FF5 Runes of Darkness^000000";
 			mes "as soon as you can. My Euslan";
 			mes "really needs that medicine...";
 			close;
 		}
 		mes "[Thierry]";
 		mes "Oh! You really brought me";
-		mes "the Runes of the Darkness!";
+		mes "the Runes of Darkness!";
 		mes "I can finally make the medicine";
 		mes "that will save my dear Euslan.";
 		mes "I... I can't thank you enough";
@@ -6826,7 +6826,7 @@ odin_tem01,130,134,4	script	Young Man#Hu_Quest	774,{
 		mes "as I can, but I have to wait";
 		mes "until those Rekenber agents";
 		mes "stop searching for me. And let";
-		mes "Eslan know I'll come home soon.";
+		mes "Euslan know I'll come home soon.";
 		next;
 		mes "^3355FFYou received the";
 		mes "medicine that Thierry";
@@ -7561,7 +7561,7 @@ L_MilkCow:
 	mes "3 Concentration Potions";
 	mes "into the comb, it begins";
 	mes "to chime, and Booboo the";
-	mes "cow beings to express her^FFFFFF ^3355FF feelings in the center of Hugel.^000000";
+	mes "cow begins to express her^FFFFFF ^3355FF feelings in the center of Hugel.^000000";
 	delitem 645,3; //Center_Potion
 	soundeffect ""+getarg(0)+"",0;
 	next;
@@ -7649,7 +7649,7 @@ L_MilkCow:
 	next;
 	mes "^3355FFHurry, respond to Booboo's song! Look for the word that is slightly";
 	mes "different than Booboo's normal";
-	mes "song in Burupu's notes, and then tell her the correct world without";
+	mes "song in Burupu's notes, and then tell her the correct word without";
 	mes "the tilde character (''~'').^000000";
 	next;
 	input .@cowanswer$;
@@ -7739,7 +7739,7 @@ hu_in01,19,161,0	script	Alex	803,{
 				mes "[Alex]";
 				mes "Look, I'll reconsider";
 				mes "whether you qualify after";
-				mes "you get train a little more,";
+				mes "you train a little more,";
 				mes "develop your skills, you know,";
 				mes "get stronger. For now, though,";
 				mes "I don't think we can use you.";
@@ -7839,7 +7839,7 @@ hu_in01,19,161,0	script	Alex	803,{
 			mes "[Alex]";
 			mes "Great! In that case, your";
 			mes "first assignment is to bring";
-			mes "me ^3355FF5 Runes of the Darkness^000000";
+			mes "me ^3355FF5 Runes of Darkness^000000";
 			mes "from the shrine. Don't worry,";
 			mes "I'll make sure that you're";
 			mes "rewarded for your efforts.";
@@ -7872,7 +7872,7 @@ hu_in01,19,161,0	script	Alex	803,{
 			mes "You've forgotten";
 			mes "already? I asked you";
 			mes "to bring me ^3355FF5 Runes";
-			mes "of the Darkness^000000. Okay,";
+			mes "of Darkness^000000. Okay,";
 			mes "now hurry up and get to it.";
 			close2;
 			cutin "",255;
@@ -7895,7 +7895,7 @@ hu_in01,19,161,0	script	Alex	803,{
 		mes "Well, it's about";
 		mes "time you came back.";
 		mes "So did you bring me";
-		mes "^3355FF5 Runes of the Darkness^000000?";
+		mes "^3355FF5 Runes of Darkness^000000?";
 		next;
 		switch(select("Er, not yet...:There you go!")) {
 		case 1:
@@ -7945,7 +7945,7 @@ hu_in01,19,161,0	script	Alex	803,{
 			mes "position to make demands";
 			mes "of you... But I would really";
 			mes "appreciate it if you would";
-			mes "bring me 5 Runes of the";
+			mes "bring me 5 Runes of";
 			mes "Darkness as soon as possible.";
 			close2;
 			cutin "",255;
@@ -8007,7 +8007,7 @@ hu_in01,19,161,0	script	Alex	803,{
 			cutin "hu_alex02.bmp",2;
 			mes "[Alex]";
 			mes "Hm? Oh, this isn't";
-			mes "enough Runes of the";
+			mes "enough Runes of";
 			mes "Darkness. I asked you";
 			mes "to bring me 5 of them...";
 			close2;
@@ -8154,7 +8154,7 @@ hu_in01,14,11,4	script	Laura	70,{
 		mes "you for your work. In fact,";
 		mes "we have absolutely nothing to";
 		mes "give you. But you'd be doing";
-		mes "a great service your country,";
+		mes "a great service to your country,";
 		mes "the Rune-Midgarts' Kingdom.";
 		next;
 		cutin "hu_laura04.bmp",2;
@@ -8212,7 +8212,7 @@ hu_in01,14,11,4	script	Laura	70,{
 		case 2:
 			mes "[Laura]";
 			mes "Perfect! Now, you first";
-			mes "you need to go to the shrine";
+			mes "need to go to the shrine";
 			mes "and survey the area for your";
 			mes "own benefit. Talk to the Boatman, and he'll take you there, okay?";
 			mes "Hurry up and come back soon!";
@@ -8249,7 +8249,7 @@ hu_in01,14,11,4	script	Laura	70,{
 			cutin "hu_laura02.bmp",2;
 			mes "[Laura]";
 			mes "...Oh. You must be working";
-			mes "for those rich Schwaltvalt";
+			mes "for those rich Schwarzwald";
 			mes "Republic kids. I can't work";
 			mes "with that impudent girl, at";
 			mes "all, so we're actually working";
@@ -8315,7 +8315,7 @@ hu_in01,14,11,4	script	Laura	70,{
 		cutin "hu_laura04.bmp",2;
 		mes "[Laura]";
 		mes "Anyway, just eavesdrop";
-		mes "on the Schwaltvalt Office";
+		mes "on the Schwarzwald Office";
 		mes "by putting your ear really";
 		mes "close to the door, and listen";
 		mes "to them talk. Will you do that?";
@@ -8421,7 +8421,7 @@ hu_in01,14,11,4	script	Laura	70,{
 			mes "[Ashe]";
 			mes "Ms. Laurence...!";
 			mes "Stop it, please!";
-			mes "It's embarassing to";
+			mes "It's embarrassing to";
 			mes "hear you talk about";
 			mes "a colleague like that.";
 			next;
@@ -8452,7 +8452,7 @@ hu_in01,14,11,4	script	Laura	70,{
 			mes "That's what I've been";
 			mes "waiting to hear! Alright,";
 			mes "please fetch me ^3355FF5 Runes of";
-			mes "the Darkness^000000 from the Odin";
+			mes "Darkness^000000 from the Odin";
 			mes "Shrine. Go now, adventurer~";
 			close2;
 			cutin "hu_laura04.bmp",255;
@@ -8470,7 +8470,7 @@ hu_in01,14,11,4	script	Laura	70,{
 			mes "[Laura]";
 			mes "You're supposed";
 			mes "to bring me ^3355FF5 Runes";
-			mes "of the Darkness^000000. Now,";
+			mes "of Darkness^000000. Now,";
 			mes "don't forget this time!";
 			close2;
 			cutin "hu_laura02.bmp",255;
@@ -8492,7 +8492,7 @@ hu_in01,14,11,4	script	Laura	70,{
 		mes "[Laura]";
 		mes "Oh, you've come back.";
 		mes "So where are the Runes";
-		mes "of the Darkness you brought?";
+		mes "of Darkness you brought?";
 		next;
 		switch(select("Er, I don't have them yet...:Right here!")) {
 		case 1:
@@ -8614,7 +8614,7 @@ hu_in01,14,11,4	script	Laura	70,{
 				mes "And as for you, I'll give";
 				mes "you another chance. Next";
 				mes "time you see me, bring";
-				mes "5 Runes of the Darkness!";
+				mes "5 Runes of Darkness!";
 				close2;
 				cutin "hu_laura02.bmp",255;
 				end;
@@ -8636,7 +8636,7 @@ hu_in01,14,11,4	script	Laura	70,{
 				mes "One, two...";
 				mes "Huh? Th-that's all?!";
 				mes "When I ask for 5 Runes";
-				mes "of the Darkness, I mean";
+				mes "of Darkness, I mean";
 				mes "5, not 2. Now hurry up";
 				mes "and just do what I asked!";
 				close2;
@@ -8648,7 +8648,7 @@ hu_in01,14,11,4	script	Laura	70,{
 				mes "That's it? Don't you";
 				mes "know how to count to 5?";
 				mes "Go and get me more of those";
-				mes "Runes of the Darkness now!";
+				mes "Runes of Darkness now!";
 				next;
 				cutin "hu_laura03.bmp",2;
 				close2;
@@ -8697,7 +8697,7 @@ hu_in01,14,11,4	script	Laura	70,{
 		cutin "hu_laura04.bmp",2;
 		mes "[Laura]";
 		mes "Anyway, just eavesdrop";
-		mes "on the Schwaltvalt Office";
+		mes "on the Schwarzwald Office";
 		mes "by putting your ear really";
 		mes "close to the door, and listen";
 		mes "to them talk. Will you do that?";
@@ -8741,18 +8741,18 @@ hu_in01,14,11,4	script	Laura	70,{
 		cutin "hu_laura01.bmp",2;
 		mes "[Laura]";
 		mes "Frankly, I know I'm paying";
-		mes "you nothing to be spy, but";
+		mes "you nothing to be a spy, but";
 		mes "please tell me what you";
 		mes "learned about the Schwarzwald";
 		mes "Republic Research Team.";
 		next;
-		switch(select("Giantes:Ymir's Heart:Nothing")) {
+		switch(select("Gigantes:Ymir's Heart:Nothing")) {
 			case 1:
 				cutin "hu_laura04.bmp",2;
 				mes "["+strcharinfo(0)+"]";
 				mes "I'm guessing that you're";
 				mes "already familiar with the";
-				mes "creature known as Giantes";
+				mes "creature known as Gigantes";
 				mes "since you're an archaeologist.";
 				next;
 				cutin "hu_laura02.bmp",2;
@@ -8886,7 +8886,7 @@ hu_in01,18,167,4	script	Julian	86,{
 		mes "for someone that's passionate";
 		mes "about ancient history. If you";
 		mes "want to make money, then this";
-		mes "this the wrong place for you~";
+		mes "is the wrong place for you~";
 		next;
 		mes "[Julian]";
 		mes "This is supposed to be";
@@ -8981,7 +8981,7 @@ hu_in01,16,20,4	script	Ashe	95,{
 		
 		case 1:
 			mes "[Ashe]";
-			mes "Oh, you've here in response";
+			mes "Oh, you're here in response";
 			mes "to the recruitment notice?";
 			mes "Well then, let me give you";
 			mes "a brief idea about the work.";
@@ -8998,7 +8998,7 @@ hu_in01,16,20,4	script	Ashe	95,{
 			next;
 			mes "[Ashe]";
 			mes "Now, we should be working";
-			mes "together with the Schwaltvalt";
+			mes "together with the Schwarzwald";
 			mes "Republic's Research Team, but";
 			mes "our leaders aren't getting along at all. There's just a huge";
 			mes "clash of personalities...";
@@ -9470,7 +9470,7 @@ OnTouch_:
 		mes "[???]";
 		mes "Everything you saw and";
 		mes "heard is all true. The ghost";
-		mes "of Giantes still remains within";
+		mes "of Gigantes still remains within";
 		mes "the Odin Shrine. Rekenber wants";
 		mes "it for their ends, as well as";
 		mes "Arunafeltz. It's complicated...";
@@ -9857,7 +9857,7 @@ OnTouch_:
 		mes "Haven't you found it yet?";
 		mes "You said that it'd be here!";
 		mes "You told me so many people";
-		mes "are drawn to his place since";
+		mes "are drawn to this place since";
 		mes "Ymir's Heart might really";
 		mes "be buried in this area!";
 		next;
@@ -9917,7 +9917,7 @@ OnTouch_:
 		mes "yourself, and I can do";
 		mes "everything better than you";
 		mes "can. Forget Ymir's Heart for";
-		mes "now. Giantes is our highest,";
+		mes "now. Gigantes is our highest,";
 		mes "most important priority!";
 		next;
 		mes "[Julian]";
