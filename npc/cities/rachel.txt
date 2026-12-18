@@ -305,7 +305,7 @@ rachel,206,30,3	script	Freya's Priest#play	920,{
 	mes "[Freya's Priest]";
 	mes "Fine, fine~";
 	mes "Let me see what these";
-	mes "item of yours can do...";
+	mes "items of yours can do...";
 	mes "Oh? Oh! That's wonderful!";
 	close2;
 	set .@play,rand(1,10);
@@ -406,7 +406,7 @@ ra_temin,230,303,3	script	Freya's Follower#in2	926,{
 	mes "You have done well,";
 	mes "my brother. I am certain";
 	mes "that Freya would be proud";
-	mes "of all your effots.";
+	mes "of all your efforts.";
 	close;
 }
 
@@ -495,7 +495,7 @@ ra_fild12,283,208,3	script	Apprentice Priestess	914,{
 		mes "Actually, my name is";
 		mes "Papaii, and I'm stationed";
 		mes "here on behalf of the temple";
-		mes "spread awareness of this our";
+		mes "to spread awareness of this our";
 		mes "religion to visiting tourists.";
 		next;
 		mes "[Papaii]";
@@ -563,7 +563,7 @@ rachel,127,117,4	script	Child Follower#2	914,{
 	mes "a little confusing to";
 	mes "an outsider, the idea of";
 	mes "being reliant on our goddess";
-	mes "while relying our ourselves.";
+	mes "while relying on ourselves.";
 	close;
 }
 

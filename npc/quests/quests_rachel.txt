@@ -54,7 +54,7 @@ ra_in01,384,246,3	script	Vincent#ra_in01	47,{
 	}
 	if (lost_boy < 1) {
 		mes "[Vincent]";
-		mes "I am Vincert, steward of";
+		mes "I am Vincent, steward of";
 		mes "this mansion and faithful";
 		mes "servant to its master, Sir";
 		mes "Zhed, the most powerful";
@@ -135,7 +135,7 @@ ra_in01,384,246,3	script	Vincent#ra_in01	47,{
 		mes "H-hello! How are";
 		mes "you still, er... That";
 		mes "look on your face? Did";
-		mes "you happen to find Logan?";
+		mes "you happen to find Rogan?";
 		next;
 		mes "["+strcharinfo(0)+"]";
 		mes "No! I actually got";
@@ -169,7 +169,7 @@ ra_in01,384,246,3	script	Vincent#ra_in01	47,{
 		mes "The native people are";
 		mes "second class citizens that";
 		mes "are looked down upon by the";
-		mes "descendents of the settlers";
+		mes "descendants of the settlers";
 		mes "that developed this city. It";
 		mes "is a sad, undeniable truth.";
 		next;
@@ -446,20 +446,20 @@ rachel,114,232,3	script	Logan#ra_in01	869,{
 		mes "working here in Sir Zhed's";
 		mes "glorious mansion. I've got";
 		mes "a lot of work to do, so don't";
-		mes "don't distract me, please.";
+		mes "distract me, please.";
 		close;
 	}
 	else if (lost_boy == 1) {
 		mes "["+strcharinfo(0)+"]";
 		mes "Excuse me, but do";
-		mes "you know man named";
+		mes "you know a man named";
 		mes "Phobe by any chance?";
 		mes "I heard that he used";
 		mes "to work around here.";
 		next;
 		mes "[Logan]";
 		mes "Er, may I ask";
-		mes "you are? Why are";
+		mes "who you are? Why are";
 		mes "you looking for him?";
 		next;
 		mes "["+strcharinfo(0)+"]";
@@ -525,7 +525,7 @@ ra_in01,372,200,3	script	Manson#ra_in01	929,{
 		mes "You know, considering";
 		mes "that natives like me are";
 		mes "looked down upon and";
-		mes "are kinda of lower class,";
+		mes "are kind of lower class,";
 		mes "I'm really lucky to work for";
 		mes "Sir Zhed here in the mansion.";
 		close;
@@ -550,7 +550,7 @@ ra_in01,372,200,3	script	Manson#ra_in01	929,{
 		mes "of himself, so we won't have";
 		mes "to worry too much. Let's see,";
 		mes "he asked me if I had any";
-		mes "errands to for him to do,";
+		mes "errands for him to do,";
 		mes "so I sent him to the market.";
 		next;
 		mes "[Manson]";
@@ -729,7 +729,7 @@ rachel,48,237,3	script	Jenny#ra_in01	894,{
 			mes "Vincent first and return";
 			mes "this jewel, but I'll deliver";
 			mes "some good news soon,";
-			mes "I promise. Se eyou later~";
+			mes "I promise. See you later~";
 		}
 		else if (lost_boy == 10) {
 			mes "["+strcharinfo(0)+"]";
@@ -895,7 +895,7 @@ rachel,120,47,3	script	Idle Merchant#ra_in01_2	85,{
 		mes "[Idle Merchant]";
 		mes "I'm thinking of quitting";
 		mes "this business... No one";
-		mes "to seems to want whatever";
+		mes "seems to want whatever";
 		mes "I'm selling! I definitely can't";
 		mes "make a living like this.";
 		close;
@@ -1387,7 +1387,7 @@ ra_in01,235,194,5	script	Katinshuell	931,{
 		mes "Did... Did something";
 		mes "happen when Bruspetti";
 		mes "confronted you at Freya's";
-		mes "Spring? What did exactly";
+		mes "Spring? What exactly";
 		mes "did she learn about";
 		mes "you in Lighthalzen?";
 		next;
@@ -1428,7 +1428,7 @@ ra_in01,235,194,5	script	Katinshuell	931,{
 		mes "Did... Did something";
 		mes "happen when Bruspetti";
 		mes "confronted you at Freya's";
-		mes "Spring? What did exactly";
+		mes "Spring? What exactly";
 		mes "did she learn about";
 		mes "you in Lighthalzen?";
 		next;
@@ -1976,7 +1976,7 @@ ra_in01,250,19,3	script	Mr. Shendar	929,{
 		mes "Bruspetti's boyfriend?!";
 		mes "Hmpf! I don't like that";
 		mes "boy already. I haven't";
-		mes "met him yet, but its my";
+		mes "met him yet, but it's my";
 		mes "solemn duty as a father";
 		mes "to hate and distrust him!";
 		close;
@@ -2012,7 +2012,7 @@ ra_in01,250,19,3	script	Mr. Shendar	929,{
 		mes "a mistake. I thought you";
 		mes "were that person that's";
 		mes "been prowling around my";
-		mes "house. I don't know who he,";
+		mes "house. I don't know who he is,";
 		mes "but I'm sure it's not you...";
 		next;
 		mes "[" + strcharinfo(0) + "]";
@@ -2127,7 +2127,7 @@ ra_in01,250,19,3	script	Mr. Shendar	929,{
 		mes "perfume, they had this";
 		mes "distinctively pleasant";
 		mes "scent about them. I guess";
-		mes "it must be pheremonal?";
+		mes "it must be pheromonal?";
 		if (rach_vice == 4) {
 			set rach_vice,5;
 			changequest 8108,8109;
@@ -2464,13 +2464,13 @@ rachel,266,35,3	script	Grandma#rachel	918,{
 	}
 	mes "[Grandma]";
 	mes "I love this place,";
-	mes "its beautiful scenary";
+	mes "its beautiful scenery";
 	mes "and serene atmosphere.";
 	mes "It's so heavenly peaceful.";
 	next;
 	mes "[Grandma]";
 	mes "It brings my heart joy to see";
-	mes "young couples can coming";
+	mes "young couples coming";
 	mes "here and relaxing together.";
 	mes "Isn't love a grand thing?";
 	close;
@@ -2585,7 +2585,7 @@ OnTouch_:
 	else if (rach_vice == 8) {
 		mes "[" + strcharinfo(0) + "]";
 		mes "That old woman told";
-		mes "be to be careful not to";
+		mes "me to be careful not to";
 		mes "slip and fall into the water";
 		mes "around here, so I'd better";
 		mes "make sure I tread carefully.";
@@ -2758,7 +2758,7 @@ rachel,157,183,3	script	Sincere Follower Urstia	916,{
 			mes "one mage that can polish this...";
 			next;
 			mes "[Urstialla]";
-			mes "Maheo, the renown mage with";
+			mes "Maheo, the renowned mage with";
 			mes "access to the most powerful";
 			mes "magic spells in the world,";
 			mes "must be able to clean this";
@@ -2836,7 +2836,7 @@ rachel,157,183,3	script	Sincere Follower Urstia	916,{
 			mes "[Urstialla]";
 			mes "Here, I know it's not much,";
 			mes "but please accept this as a";
-			mes "token of my appreication for";
+			mes "token of my appreciation for";
 			mes " what you have done for me.";
 			delitem 7573,1; //Magic_Necklace_
 			getexp (checkre(3))?90000:700000,0;
@@ -3078,7 +3078,7 @@ ice_dun02,120,105,3	script	Man Stuck in Ice#cave	924,5,5,{
 		mes "[Maheo]";
 		mes "My master may not have";
 		mes "my sheer talent, but he";
-		mes "is very knowledgable in";
+		mes "is very knowledgeable in";
 		mes "the ways of magic. Please...";
 		mes "Ask him for help. He should";
 		mes "be reading near Freya's Spring.";
@@ -3108,7 +3108,7 @@ ice_dun02,120,105,3	script	Man Stuck in Ice#cave	924,5,5,{
 			mes "[Maheo]";
 			mes "My master may not have";
 			mes "my sheer talent, but he";
-			mes "is very knowledgable in";
+			mes "is very knowledgeable in";
 			mes "the ways of magic. Please...";
 			mes "Ask him for help. He should";
 			mes "be reading near Freya's Spring.";
@@ -3415,7 +3415,7 @@ rachel,113,97,5	script	Mohadian	929,10,10,{
 		mes "place to get that ice, right?";
 		next;
 		mes "[Mohadian]";
-		mes "If you bring me Ice Pieces";
+		mes "If you bring me Glacial Hearts";
 		mes "from the Ice Cave, I'll buy";
 		mes "them from you at 375 zeny";
 		mes "each. Think of it as kind of a";
@@ -3512,7 +3512,7 @@ ice_dun03,126,126,3	script	Blazing Fire#ice1	802,{
 				select("Use Freezing Snow Powder.");
 				mes "^3355FFYou sprinkle the Freezing Snow";
 				mes "Powder onto the flame. It";
-				mes "flickers before extinguising.^000000";
+				mes "flickers before extinguishing.^000000";
 				delitem 7574,1; //Freezing Snow Powder
 				hideonnpc "Blazing Fire#ice1";
 				set $@ktullanux_summon,$@ktullanux_summon+1;
@@ -3523,7 +3523,7 @@ ice_dun03,126,126,3	script	Blazing Fire#ice1	802,{
 				select("Use Ice Scale.");
 				mes "^3355FFYou throw the Ice Scale into";
 				mes "the flame, it crackles before";
-				mes "extinguising.^000000";
+				mes "extinguishing.^000000";
 				delitem 7562,1; //Ice Scale
 				hideonnpc "Blazing Fire#ice1";
 				set $@ktullanux_summon,$@ktullanux_summon+1;
@@ -3549,7 +3549,7 @@ ice_dun03,172,126,0	script	Blazing Fire#ice2	802,{
 				select("Use Freezing Snow Powder.");
 				mes "^3355FFYou sprinkle the Freezing Snow";
 				mes "Powder onto the flame. It";
-				mes "flickers before extinguising.^000000";
+				mes "flickers before extinguishing.^000000";
 				delitem 7574,1; //Freezing Snow Powder
 				hideonnpc "Blazing Fire#ice2";
 				set $@ktullanux_summon,$@ktullanux_summon+1;
@@ -3560,7 +3560,7 @@ ice_dun03,172,126,0	script	Blazing Fire#ice2	802,{
 				select("Use Ice Scale.");
 				mes "^3355FFYou throw the Ice Scale into";
 				mes "the flame, it crackles before";
-				mes "extinguising.^000000";
+				mes "extinguishing.^000000";
 				delitem 7562,1; //Ice Scale
 				hideonnpc "Blazing Fire#ice2";
 				set $@ktullanux_summon,$@ktullanux_summon+1;
@@ -3585,7 +3585,7 @@ ice_dun03,172,172,0	script	Blazing Fire#ice3	802,{
 				select("Use Freezing Snow Powder.");
 				mes "^3355FFYou sprinkle the Freezing Snow";
 				mes "Powder onto the flame. It";
-				mes "flickers before extinguising.^000000";
+				mes "flickers before extinguishing.^000000";
 				delitem 7574,1; //Freezing Snow Powder
 				hideonnpc "Blazing Fire#ice3";
 				set $@ktullanux_summon,$@ktullanux_summon+1;
@@ -3596,7 +3596,7 @@ ice_dun03,172,172,0	script	Blazing Fire#ice3	802,{
 				select("Use Ice Scale.");
 				mes "^3355FFYou throw the Ice Scale into";
 				mes "the flame, it crackles before";
-				mes "extinguising.^000000";
+				mes "extinguishing.^000000";
 				delitem 7562,1; //Ice Scale
 				hideonnpc "Blazing Fire#ice3";
 				set $@ktullanux_summon,$@ktullanux_summon+1;
@@ -3621,7 +3621,7 @@ ice_dun03,127,172,0	script	Blazing Fire#ice4	802,{
 				select("Use Freezing Snow Powder.");
 				mes "^3355FFYou sprinkle the Freezing Snow";
 				mes "Powder onto the flame. It";
-				mes "flickers before extinguising.^000000";
+				mes "flickers before extinguishing.^000000";
 				delitem 7574,1; //Freezing Snow Powder
 				hideonnpc "Blazing Fire#ice4";
 				set $@ktullanux_summon,$@ktullanux_summon+1;
@@ -3632,7 +3632,7 @@ ice_dun03,127,172,0	script	Blazing Fire#ice4	802,{
 				select("Use Ice Scale.");
 				mes "^3355FFYou throw the Ice Scale into";
 				mes "the flame, it crackles before";
-				mes "extinguising.^000000";
+				mes "extinguishing.^000000";
 				delitem 7562,1; //Ice Scale
 				hideonnpc "Blazing Fire#ice4";
 				set $@ktullanux_summon,$@ktullanux_summon+1;
@@ -3945,10 +3945,10 @@ ra_temple,116,174,3	script	Nemma#ra_temple	920,{
 				mes "Oh! If you'd like some";
 				mes "information about our temple,";
 				mes "why don't you ask Priestess";
-				mes "Pano at the Help Desk inside?";
+				mes "Panno at the Help Desk inside?";
 				next;
 				mes "[Priestess Nemma]";
-				mes "Penno will also redeem";
+				mes "Panno will also redeem";
 				mes "your Lottery Tickets for";
 				mes "prizes, although she doesn't";
 				mes "really seem to enjoy that job.";
@@ -4034,7 +4034,7 @@ ra_temple,116,174,3	script	Nemma#ra_temple	920,{
 			mes "I was able to get inside";
 			mes "the temple! ^333333*Whew*^000000 I was";
 			mes "getting really worried";
-			mes "about it for awhile.";
+			mes "about it for a while.";
 			next;
 			mes "[Priestess Nemma]";
 			mes "This is the first time that the";
@@ -4501,7 +4501,7 @@ OnTouch:
 			mes "^3355FFYou pull the window,";
 			mes "and it smoothly opens.";
 			mes "This is probably what";
-			mes "those mischevious hits";
+			mes "those mischievous kids";
 			mes "have been using to enter";
 			mes "unnoticed into this temple.^000000";
 			close2;
@@ -4719,7 +4719,7 @@ que_rachel,169,18,0	script	Quest Temple Exit#ra_tem	45,2,2,{
 		mes "^3355FFThere's some strange";
 		mes "machinery installed on";
 		mes "the gate, and a slot where";
-		mes "it looks you you can insert";
+		mes "it looks like you can insert";
 		mes "a card or permit. The lights";
 		mes "are on, so it must be working.^000000";
 		break;
@@ -4832,7 +4832,7 @@ ra_temin,277,159,3	script	High Priest Zhed#rachel	932,{
 		mes "It suits you well. I'll be sure";
 		mes "to remember that. Again, let";
 		mes "me thank you for risking your";
-		mes "life to retrive my belongings.";
+		mes "life to retrieve my belongings.";
 		next;
 		mes "[High Priest Zhed]";
 		mes "I shall be praying for";
@@ -5231,7 +5231,7 @@ ra_temin,277,159,3	script	High Priest Zhed#rachel	932,{
 		mes "try not to let the";
 		mes "other priests catch you";
 		mes "doing anything forbidden.";
-		mes "It'd be a little embarassing";
+		mes "It'd be a little embarrassing";
 		mes "for me, you understand.";
 		next;
 		mes "[High Priest Zhed]";
@@ -5353,7 +5353,7 @@ ra_temin,277,159,3	script	High Priest Zhed#rachel	932,{
 			else if (aru_vol == 0) {
 				cutin "ra_gman",2;
 				mes "[High Priest Zhed]";
-				mes "Ah, it does my heart to";
+				mes "Ah, it does my heart";
 				mes "good to see you again.";
 				mes "Adventurers willing to work";
 				mes "so hard for the sake of world";
@@ -5414,7 +5414,7 @@ ra_temin,277,159,3	script	High Priest Zhed#rachel	932,{
 				mes "violent methods if they believe";
 				mes "it to be the will of Freya, and";
 				mes "are the ones that established";
-				mes "the military camp  at Thor Volcano.";
+				mes "the military camp at Thor Volcano.";
 				next;
 				mes "[High Priest Zhed]";
 				mes "Of course, it's also";
@@ -5547,7 +5547,7 @@ ra_temin,277,159,3	script	High Priest Zhed#rachel	932,{
 				mes "I mean, if they're gearing";
 				mes "up to take the Ymir Heart";
 				mes "Pieces by force, it'll be war";
-				mes "against the Schwalzvalt Republic";
+				mes "against the Schwarzwald Republic";
 				mes "and the Rune-Midgarts Kingdom!";
 				next;
 				mes "[High Priest Zhed]";
@@ -5922,7 +5922,7 @@ ra_temin,277,159,3	script	High Priest Zhed#rachel	932,{
 					mes "[High Priest Zhed]";
 					mes "I actually want to work";
 					mes "very closely with the pope,";
-					mes "in essense, rule together with";
+					mes "in essence, rule together with";
 					mes "her by combining my experience";
 					mes "and her wisdom. It's ambitious,";
 					mes "but what else can I do?";
@@ -6036,7 +6036,7 @@ ra_temin,277,159,3	script	High Priest Zhed#rachel	932,{
 					mes "Who is he?";
 					next;
 					mes "[High Priest Zhed]";
-					mes "My old friend, High Priest";
+					mes "My old friend, High Priestess";
 					mes "Niren. I'm not sure if she'll";
 					mes "help me after all that's";
 					mes "happened between us. She";
@@ -6088,7 +6088,7 @@ ra_temin,277,159,3	script	High Priest Zhed#rachel	932,{
 				else if ((aru_em == 9) || (aru_em == 10)) {
 					mes "[High Priest Zhed]";
 					mes "Please speak to Niren,";
-					mes "and she if she'd be willing";
+					mes "and see if she'd be willing";
 					mes "to help us convince the pope";
 					mes "to enforce peace in our nation.";
 				}
@@ -6172,7 +6172,7 @@ ra_temin,277,159,3	script	High Priest Zhed#rachel	932,{
 					mes "["+strcharinfo(0)+"]";
 					mes "High Priest Zhed,";
 					mes "everything's ready!";
-					mes "High Priest Niren managed";
+					mes "High Priestess Niren managed";
 					mes "to send away all of those";
 					mes "followers that were near the";
 					mes "pope. You won't be interrupted.";
@@ -6236,7 +6236,7 @@ ra_temin,277,159,3	script	High Priest Zhed#rachel	932,{
 					mes "[High Priest Zhed]";
 					mes "I also underestimated our";
 					mes "pope. She is more dignified,";
-					mes "willed that I believed.";
+					mes "willed than I believed.";
 					mes "I owe her my apologies.";
 					next;
 					mes "[High Priest Zhed]";
@@ -6566,7 +6566,7 @@ ra_temin,170,46,3	script	Panno#rachel	920,{
 		mes "and settled here, converting";
 		mes "the desert into green fields.";
 		mes "This temple was supposed";
-		mes "be a shelter from intruders.";
+		mes "to be a shelter from intruders.";
 		next;
 		mes "[Priestess Panno]";
 		mes "My ancestor designed the";
@@ -6596,7 +6596,7 @@ ra_temin,170,46,3	script	Panno#rachel	920,{
 		mes "[Priestess Panno]";
 		mes "Suddenly, the lights went";
 		mes "out, and I could only barely";
-		mes "see distinguish my surroundings.";
+		mes "distinguish my surroundings.";
 		mes "I was about to go outside when";
 		mes "I heard a noise from the stairs.";
 		next;
@@ -7072,7 +7072,7 @@ OnTouch:
 	if (ra_tem_q == 18) {
 		mes "^3355FFIt sounds like they're";
 		mes "still talking. It'd be";
-		mes "best to patient and wait";
+		mes "best to be patient and wait";
 		mes "just a little while longer.";
 		mes "Still... It's awfully boring.^000000";
 		next;
@@ -7092,7 +7092,7 @@ ra_temin,288,151,0	script	hidden1#rachel	-1,1,6,{
 OnTouch:
 	if (ra_tem_q == 18) {
 		mes "^3355FFAt this distance you";
-		mes "can cleartly hear the";
+		mes "can clearly hear the";
 		mes "voices from the other";
 		mes "side of the wall...^000000";
 		next;
@@ -7308,7 +7308,7 @@ que_san04,119,115,0	script	imir1#rachel	-1,2,2,{
 OnTouch:
 	if (ra_tem_q == 21) {
 		mes "^3355FFThis large area looks";
-		mes "like it was artificially build";
+		mes "like it was artificially built";
 		mes "for some reason-- it doesn't";
 		mes "seem like an area naturally";
 		mes "infested by monsters.^000000";
@@ -7426,7 +7426,7 @@ OnTouch:
 	if (ra_tem_q == 22) {
 		mes "^3355FFYou feel a slight headache";
 		mes "after you recollect your senses.";
-		mes "Somehow, you're been brought";
+		mes "Somehow, you've been brought";
 		mes "back to Rachel Town. How long";
 		mes "have you been unconscious?^000000";
 		next;
@@ -7453,7 +7453,7 @@ rachel,142,167,5	script	Seeking Follower#rachel	916,6,6,{
 		mes "would like to see";
 		mes "you right away, "+strcharinfo(0)+".";
 		next;
-		select("May ask why?");
+		select("May I ask why?");
 		mes "[Arunafeltz Follower]";
 		mes "Well, I actually have no";
 		mes "idea. I'm only supposed to";

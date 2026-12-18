@@ -393,3 +393,7 @@ npc/guild/prtg_cas05.txt
 npc/quests/quests_prontera.txt
 npc/re/guides/guides_prontera.txt
 npc/re/warps/cities/prontera.txt
+npc/quests/quests_rachel.txt
+npc/airports/rachel.txt
+npc/cities/rachel.txt
+npc/re/guides/guides_rachel.txt
