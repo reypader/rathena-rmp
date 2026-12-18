@@ -23,7 +23,8 @@ running under Wine with an English translation. The server runs in Docker (Podma
 - **Compile-time switches** go in `src/custom/defines_post.hpp` (tracked, even though
   `src/custom/` is gitignored, so new files there won't be committed). The `RENEWAL_EXP` and
   `RENEWAL_DROP` level penalties are `#undef`'d there. `METALING_NO_REFINE_BREAK` keeps equipment
-  from being destroyed by failed refines (enchant NPCs do the same in their scripts).
+  from being destroyed by failed refines, and `METALING_NO_HD_DOWNGRADE` stops HD ores from lowering the
+  refine level. A failed enchant NPC attempt only costs materials (done in their scripts).
 - **`db/import/` and `npc/custom/`**: `db/import/` is gitignored. If a change belongs there, first
   decide with the user whether to un-ignore that file on `metaling`.
 - This is a **renewal** build: the files that count are `db/re/` and `npc/re/`, in addition to

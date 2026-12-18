@@ -216,9 +216,17 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
     `delequip` or `delitem` before a random roll.
   - Card separation: a card that fails stays in the equipment. Dicastes: "reset" returns a clean item. Infinite
     Space: the reset now really fails 30% of the time (a misspelled variable meant it never did).
-  - Kept as they were: failures that lower the refine level (HD ores, +11 and up), and enchant upgrades that
-    can lower or wipe earlier enchants (Mora, Verus, Nightmare Biolab). HD ores and the Blacksmith Blessing are
-    now worth less, because a failed normal ore costs no refine level below +11. Ask the user about it.
+  - Follow-up (user's decision, same day): a failed enchant **only** costs materials, and HD ores never lower the
+    refine level. `METALING_NO_HD_DOWNGRADE` (status.cpp) covers HD ores in the refine window; `hd_refiner.txt`
+    and `shadow_refiner.txt` match it. Mora, Verus and Nightmare Biolab no longer lower or wipe earlier
+    enchants, the Devil Enchant Master (`enchan_upg.txt`) no longer lowers the refine level, and the Malangdo
+    costume enchanters keep the old enchant. The Eclage Slot Expert (`coin_exchange.txt`) and the Veggie
+    Enchanter (`PoringVillage.txt`) were missed at first and no longer destroy the item.
+  - Still lowers the refine level on failure: normal ores from +11 (3 levels, 80% of failures), and level 5
+    weapons from +7 to +10 (normal ore 3 levels, enriched ore 1). The Blacksmith Blessing is only useful there.
+  - Ore comparison: up to +10, HD and normal ores have the same success rate and HD often costs more, so enriched
+    ore is the better choice. HD ores pay off from +11.
+  - `hd_refiner.txt`'s Basta and Mighty Hammer are unloaded while `feature.refineui` is on.
   - Combat breakage (Acid Terror, Meltdown...) was already repairable and was not touched.
   - Not changed, because they are not loaded: `RWC_2012.txt`, `eden_iro.txt`, `card_remover.txt`.
   - The client's own refine window texts were not checked; they may still mention destruction.
