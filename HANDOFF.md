@@ -17,6 +17,10 @@ is settled, remove it here and record the outcome with the details below.
   "Tomei-Tomas" / "Tomatomas" / "Thomas", "Eden Sabre I/II" / "Eden Saber III" (item DB).
 - **Quest text against quest data:** quest 7538 names other monsters than `quest_db` wants (`mission_main.txt` 374);
   `quests_louyang.txt` 3166 needs 2 Poison Bottles but takes 1.
+- **Script bugs from wave 10:** fix them? See "Content bugs from wave 10" in step 2.
+- **Item 6803 "Fragments Of Gigan":** cut off in the DB. All dialog and the quest title say "shard(s) of Gigantes". Rename
+  the item "Shard Of Gigantes" (client rebuild)?
+- **"Sara" / "Sarah" Irene:** `SaraMemory.txt` (headers included) says Sara, `SarahAndFenrir.txt` and the DB say Sarah.
 - **Item 13078 "Mikacheuki":** the AegisName and the NPC dialog say "Mikatsuki". Fix the DB name (client rebuild), or
   change the dialog (`npc/re/quests/ninja_quests.txt` 215, 235, 249, 305)?
 - **Garbled and untranslated Korean lines:** guess, translate or leave? Listed by wave under "Open" in step 2.
@@ -27,15 +31,17 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
 
 # Step 2: proofreading NPC dialog (typos and names)
 
-## State as of 2026-12-19 (wave 9 done, wave 10 ready to start)
-- **Next: wave 10, batches 001-012.** `mkref.py` and `plan.py` were rerun after the wave 9 commits, so
-  `work/batches.tsv` is the plan to use (26 batches left). Follow "One wave" in the proofread README. If
-  `work/batches.tsv` is missing or `npc/` or `db/` has changed since (the wave 9 script bugs, for example), do
-  step 1 first.
-  - Contents: 001 Payon, Poring War, Poring Village, Priest, Professor; 002-003 Prontera and its castles; 004-005 the
-    two parts of `quests_rachel.txt` (keep them together); 006 PvP, quivers, Rachel, Ranger, Rebellion, refiners,
-    renters; 007-008 Rock Ridge; 009 Rogue, Royal Guard, Rune Knight; 010 Sage, Sarah, seals; 011 Shadow Chaser,
-    Merchant skills, Sky Fortress; 012 Sleipnir seal, socket enchants, Sorcerer, Soul Linker, Spirit Handler, Splendide.
+## State as of 2026-12-19 (wave 10 done, wave 11 ready to start)
+- **Next: wave 11, batches 001-014, which is all that is left** (59 files, about 31k `mes` lines). `mkref.py` and
+  `plan.py` were rerun after the wave 10 commits, so `work/batches.tsv` is the plan to use. Follow "One wave" in the
+  proofread README. If `work/batches.tsv` is missing or `npc/` or `db/` has changed since (the wave 10 script bugs, for
+  example), do step 1 first.
+  - Contents: 001 Stalker, Star Gladiator, Super Novice, Sura, Swordsman; 002-004 the three parts of
+    `the_sign_quest.txt` (keep them together); 005 Taekwon, WoE TE, Temple of Demon God, Thanatos, Thief, Thor; 006-008
+    Tierra, training zone, first class tutorials; 009 Turbo Track, Twilight Garden, Umbala, Valkyrie; 010-011
+    `quests_veins.txt`; 012 Veins and Villa of Deception to Whitesmith; 013-014 the rest.
+  - Wave 10 gave each agent an assignment file (`work/assign/<batch>.md`: ranges plus the lessons below). Every agent
+    read its whole range and saved after each file. Write new ones for wave 11; the old ones have the same numbers.
   - Check the end of each agent's range: in wave 9, batch 005 reported a full read, but its rows stopped 600 lines
     early, and batch 003 missed about half of the errors in its range. `spell.sh` shows the first kind at once.
   - Agents must save their TSV after every file, so a usage limit cannot lose work (wave 6).
@@ -139,8 +145,18 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
   skill rows). `spell.sh` over every range found about 5 misses, all at the end of batch 005; reading batch 003's
   range again found 11 more rows. Precedents settled all but one unsure row ("Mikatsuki", parked). The map server
   load was clean; nothing was played through in game.
-- **Left:** 127 files, about 58k `mes` lines, 26 batches (wave 10 is the first 12). Agents took 1-4
-  min and 75-290k tokens each. Run in waves of 8-12 agents, one region per review and commit. After
+- **Done: wave 10, Payon to Splendide** (commits 642613f-87fa396). 12 Sonnet agents covered 68 files: Payon, Poring War
+  and Village, Priest, Prontera, Rachel, PvP, quivers, Ranger, Rebellion, refiners, renters, Regenschirm, Rock Ridge,
+  Ritual of Blessing, Rogue, Royal Guard, Rune Knight, Sage, Sarah and Fenrir, Sara's Memory, the sealed instances, Shadow
+  Chaser, Merchant skills, Sky Fortress, the Sleipnir seal, socket enchants, Sorcerer, Soul Linker, Spirit Handler and
+  Splendide. 642 rows (59 by the orchestrator) plus 12 hand-fixed lines, on 635 lines (357 typo, 122 NPC, 96 item, 42
+  skill, 11 proper-noun, 9 place and 5 monster rows). `spell.sh` over every range found 3 misses ("descendents",
+  "knowledgable", "dont"); reading the last third of `quests_prontera.txt` found 2 more. `namecheck.py` found nothing real.
+  Item DB names 6269 "A Master's Brush" (was Blush) and 2796/2797 "Magical Stone" (was Rocks) were fixed in place under the
+  AegisName rule; client item names were rebuilt and installed (backup
+  `translation_kit/out/itemInfo_true.before_wave10.lub`). The map server load was clean; nothing was played through in game.
+- **Left:** 59 files, about 31k `mes` lines, 14 batches. Agents took 1-5
+  min and 60-290k tokens each. Run in waves of 8-12 agents, one region per review and commit. After
   each wave, move its proposals to `work/proposals/waveN/`, since batch numbers restart at 001.
 - **Pilot lessons:**
   - Agents must read every line. One pilot agent only spellchecked its range; the full-read rerun
@@ -329,6 +345,38 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
   - Display or GM only: `NightmarishJitterbug.txt` 721 (bubble says "man", dialog "woman") and 3104 (wrong Ferre
     speaks); `OldGlastHeim_merchants.txt` 514 speaker tag; `partyrelay.txt` 1959-1960 "Understood?" twice;
     `quests_mora.txt` 1459 `ep4_1_bs` in a GM menu.
+- **Content bugs from wave 10: NOT fixed yet, waiting for the user's approval.** All were checked against the code. Line
+  numbers are from commit 87fa396.
+  - `SkyFortress.txt` 1233 and 1305: `mobcount` looks at `'sthd_map$`, but the Cursed Knight and the Wind Ghost are on
+    `'sthc_map$`, so "Fell down..." is announced 2 seconds after they appear.
+  - `rune_knight.txt` 895: with more than 20 rune stones, Renoa passes the player without `changequest 3214,3215`, so the
+    next quest change (479) fails and the quest log stays stuck. Drop the `== 20` condition.
+  - `quests_rockridge.txt` 3774: `getexp 95630,4_M_CACTUSMAN20` gives a sprite number as Job EXP. The other three give
+    about 95-106% of the Base EXP (95970/90930, 76280/80770, 50800/47160), so the right number is a guess (about 90600).
+  - `rogue.txt`: 627 and 746 ask for 10 Raccoon Leaf, the check and `delitem` use 5. 1720 `killmonster` has `OnMyMObDead`
+    (case-sensitive), so room 3's Zombies are never cleared.
+  - `okolnir.txt` 720: the one-hour timeout warps players to their own Okolnir map instead of their castle (same cause as
+    the wave 9 fix).
+  - Checks that can never be true (`countitem(...) < 0`, should be `< 1`), so the "you don't have it" line never shows:
+    `npc/re/quests/skills/merchant_skills.txt` 109 (Cute Cart Remodel Coupon), `quests_prontera.txt` 946 (Karlomoff's Report).
+  - `sage.txt` 1788: the third monster study sets quest 2054 instead of 2055.
+  - `npc/merchants/quivers.txt` 103 and 133: having exactly the price is not enough. `SealedShrine.txt` 886 and 897: the
+    torches give an 11th Essence of Fire (10 are needed).
+  - `old_pharmacist.txt` 60-68: the Orange Potion maximum ignores the smaller herb stack, so "as many as I can" refuses.
+  - Display only: `shadow_refiner.txt` 55 says 20,000 zeny (the fee is 200,000); `sleipnir_seal.txt` 1352 shows `.@input`
+    instead of `.@input$`; `quests_rachel.txt` 5849 tags Zhed's line with the player's name; `quests_nameless.txt` 7413
+    always says "Even"; `guides_payon.txt` 251 has a stray comma in the navigation target.
+  - Claimed by an agent, but fine: `OnTouch_` in `warps/cities/prontera.txt` is a valid label; Rock Ridge's two shops share
+    one door.
+- **Parked in wave 10:**
+  - Garbled or cut off: `rune_knight.txt` 214 "....1.S..." and 1309 "it's the magical power made with".
+  - `refine.txt` 73 "Ringgel" and 350 "Linggell" are the same anvil maker, one use each.
+  - `quests_rachel.txt` speaker tag "[Urstialla]" vs header "Sincere Follower Urstia": left as a longer form.
+  - Rune names in `rune_knight.txt` (Hagalas, Verkana, Rhydo, Urj...) differ from the rune stones in the DB (Hagalaz,
+    Berkana, Raido, Uruz...). Left: the dialog names the runes, not the items.
+  - Items 12575/12576 "Arrow Of Elf Cntr" and "Hunting Arrow Cntr" are shortened DB names; the NPC says "An Elven Quiver" and
+    "A Hunting Quiver".
+  - `sage.txt` quiz: "Naffleheim" and "Iggdrassil" are wrong answers on purpose.
 - **Parked in wave 9:**
   - Garbled or cut off: `quests_nameless.txt` 11157 and 11239 "adventurer, but that sounds" (the start is missing);
     `quests_moscovia.txt` 819 and 825 "Let's ready to leave hurry up", 1696-1697, 2229 and 2260, 2591;

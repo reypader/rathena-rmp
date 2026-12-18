@@ -147,6 +147,15 @@ repo root. Generated files go in `work/` (gitignored).
   - Biolab: "Warrior's Will", "Chills Of Death", "Energy Fragment". Also "Sharp Branch" (7882), "Iron Boots"
     (2429/2430), "Empty Test Tube" (1092), "Jitterbug's Tooth" (6719), "Octopus Hunting Skewer" (6442).
   - "Kobold" (not Cobold), "Csar Alexsay", "Marozka", "Morebna", "Momotoro" (header), "Moonho Ahn", "Magnifier".
+- **Settled in wave 10 (2026-12-19, precedents applied by the orchestrator):**
+  - "Seiyablem" (header, not Seyablem), "Mischna" (header, not Mishuna), "Hermanthorn Jr.", "Father Peter" (Priest quest, not
+    Brother Peter), "Maia" (Soul Linker), "Karacas", "Vicente", "Heinrich", "Schmidtz", "Fenrith Fenrir", "Combat Square".
+  - "Bomb Poring" and "Bomb Poring Box" (12258, not Bombring Capsule), "Job Change Flute" (12380), "Sky Fortress Ticket"
+    (14505, not Dungeon Pass), "Sheriff's Left/Right Badge" (28495/28496), "Purple Ore Crate" (25248), "Juice Mix Package"
+    (25246), "Emergency Magic Gear" (23277), "Majestic Goat" (2256), "Key Of Gaiety" (6268), "Yggdrasil Berry" (607).
+  - Skills: "Create Elemental Converter", "Elemental Change Fire" (and Water, Earth, Wind), "Decorate Cart",
+    "Thunderstorm", "Lightning Bolt", "Signum Crucis". Fenrir's shouted spells use the DB names too.
+  - A misspelled **wrong answer** in a quiz is deliberate ("Naffleheim").
 - **"Swordsman"** (not Swordman; also "Swordsmen", "Swordsmanship") and **"Wootan"** (not Utan), everywhere,
   item names and NPC headers included. (User decision, 2026-12-18.)
 - When searching for a word, remember that a color code can sit right before it: `\b` does not match in
