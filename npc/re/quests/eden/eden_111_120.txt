@@ -105,7 +105,7 @@ moc_para01,17,95,5	script	Mingmin#1	4_F_GENETIC,{
 		mes "Theory will only take you so far in this world.";
 		next;
 		mes "[Mingmin]";
-		mes "Morever, an adventurer who travelled outside of Rune-Midgarts should be experienced enough to know themselves.";
+		mes "Moreover, an adventurer who travelled outside of Rune-Midgarts should be experienced enough to know themselves.";
 		next;
 		mes "[Mingmin]";
 		mes "This is ^ff0000my opinion^000000 only so do not concern thyself.";
@@ -117,7 +117,7 @@ moc_para01,17,95,5	script	Mingmin#1	4_F_GENETIC,{
 	}
 	else if (para_110lv01 == 2) {
 		cutin "min02",0;
-		mes "Oh, "+ strcharinfo(0) +" its you... it is good you have ed, I was bored.";
+		mes "Oh, "+ strcharinfo(0) +" it's you... it is good you have ed, I was bored.";
 		next;
 		mes "[Mingmin]";
 		mes "Where was I? I just finished talking about the Eden Group's duty to protect others from danger.";
@@ -203,7 +203,7 @@ moc_para01,17,95,5	script	Mingmin#1	4_F_GENETIC,{
 				mes "It is because this mission has very dangerous requests.";
 				next;
 				mes "[Mingmin]";
-				mes "Lets see. If you can handle all requests from rohtert standing there, then I will reconsider.";
+				mes "Let's see. If you can handle all requests from Rohtert standing there, then I will reconsider.";
 				next;
 				mes "[Mingmin]";
 				mes "I will reconsider if you turn to base level 111.";
@@ -239,7 +239,7 @@ moc_para01,17,95,5	script	Mingmin#1	4_F_GENETIC,{
 					mes "[Mingmin]";
 					mes "Question...! Art thou my servant?";
 					next;
-					select("Yes, my leige...");
+					select("Yes, my liege...");
 					cutin "min02",0;
 					mes "[Mingmin]";
 					mes "............";
@@ -288,7 +288,7 @@ moc_para01,17,95,5	script	Mingmin#1	4_F_GENETIC,{
 						mes "I was careful for public requests because I have to be polite to adventurers.";
 						next;
 						mes "[Mingmin]";
-						mes "I tried to be poilte . But it just doesn't suit my personality.";
+						mes "I tried to be polite. But it just doesn't suit my personality.";
 						next;
 						cutin "min02",0;
 						mes "[Mingmin]";
@@ -315,7 +315,7 @@ moc_para01,17,95,5	script	Mingmin#1	4_F_GENETIC,{
 					case 1:
 						mes "I heard something is going on in Glastheim. Monsters are afoot.";
 						next;
-						switch( select( "Raydric Research", "Khalitzberg Research", "Wanderer Research" ) ) {
+						switch( select( "Raydric Research", "Khalitzburg Research", "Wanderer Research" ) ) {
 							mes "[Mingmin]";
 						case 1:
 							if (checkquest(13068,PLAYTIME) == 0)
@@ -372,7 +372,7 @@ moc_para01,17,95,5	script	Mingmin#1	4_F_GENETIC,{
 							}
 							else {
 								cutin "스켈나이트카드",3;  //skullknight_card
-								mes "Maybe Khalitzburg is linked to what is happening in glastheim so lets research it.";
+								mes "Maybe Khalitzburg is linked to what is happening in Glastheim so let's research it.";
 								next;
 								mes "[Mingmin]";
 								mes "I need information and document no matter what happens. Come back to me after dealing with ^FF000030 Khalitzburg's^000000";
@@ -424,7 +424,7 @@ moc_para01,17,95,5	script	Mingmin#1	4_F_GENETIC,{
 					case 2:
 						mes "We need to research monsters in Thanatos tower.";
 						next;
-						switch( select( "Ancient Mimic research", "Deathword research", "Owl Baron research", "Bloody Page research" ) ) {
+						switch( select( "Ancient Mimic research", "Death Word research", "Owl Baron research", "Bloody Page research" ) ) {
 							mes "[Mingmin]";
 						case 1:
 							if (checkquest(13074,PLAYTIME) == 0)
@@ -463,7 +463,7 @@ moc_para01,17,95,5	script	Mingmin#1	4_F_GENETIC,{
 							break;
 						case 2:
 							if (checkquest(13076,PLAYTIME) == 0)
-								mes "Deathword's research is going well. It is better off having more samples for the research!";
+								mes "Death Word's research is going well. It is better off having more samples for the research!";
 							else if (checkquest(13075,HUNTING) == 1) {
 								mes "Thanatos tower will be more dangerous than you thought. You might want to organize a party before going there.";
 								next;
@@ -482,7 +482,7 @@ moc_para01,17,95,5	script	Mingmin#1	4_F_GENETIC,{
 								mes "That is the reason why I chose Thanatos tower to research. Do not be surprised. This one is an old book that became a monster!";
 								next;
 								mes "[Mingmin]";
-								mes "I want to research the background of those creatures. Please check ^FF000030 Deathwords^000000.";
+								mes "I want to research the background of those creatures. Please check ^FF000030 Death Words^000000.";
 								next;
 								cutin "min01",0;
 								if (select( "Take the request.", "Quit" ) == 1) {
@@ -540,7 +540,7 @@ moc_para01,17,95,5	script	Mingmin#1	4_F_GENETIC,{
 								}
 								else {
 									cutin "데스워드",3;  //deathword_card
-									mes "3rd floor of thanatos has Deathword monsers that drop these bloody pages.";
+									mes "3rd floor of thanatos has Death Word monsters that drop these bloody pages.";
 									next;
 									mes "[Mingmin]";
 									mes "I think if thou shalt collect 20 of these it should be enough for my research. It's barbaric, but it is a job!";
@@ -552,7 +552,7 @@ moc_para01,17,95,5	script	Mingmin#1	4_F_GENETIC,{
 							}
 							else {
 								cutin "데스워드",3;  //deathword_card
-								mes "The fact that I decided to travel to Thanatos has the reason. Haha, I heard that I can get Bloody Pages from Deathword monsters.";
+								mes "The fact that I decided to travel to Thanatos has the reason. Haha, I heard that I can get Bloody Pages from Death Word monsters.";
 								next;
 								mes "[Mingmin]";
 								mes "I know they're gross and bloody but just imagine the centuries of stories preserved in those pages...";
@@ -576,7 +576,7 @@ moc_para01,17,95,5	script	Mingmin#1	4_F_GENETIC,{
 							mes "[Mingmin]";
 						case 1:
 							if (checkquest(13082,PLAYTIME) == 0)
-								mes "Pinguicula dark's research is ongoing. Please come back to me next time.!";
+								mes "Dark Pinguicula's research is ongoing. Please come back to me next time.!";
 							else if (checkquest(13081,HUNTING) == 1) {
 								cutin "핀귀큘라다크카드",3;  //pinguicula_dark_card
 								mes "I think this research is easy. They are not too dangerous from the initial reports I've received.";
@@ -672,7 +672,7 @@ moc_para01,17,95,5	script	Mingmin#1	4_F_GENETIC,{
 								mes "I'm still researching the Centipede Larva. Please come and help me next time.";
 							else if (checkquest(13087,HUNTING) == 1) {
 								cutin "센티페데유충카드",3;  //centipede_larva_card
-								mes "Oh... No Lets take a deep breath. For me, I want to exterminate more than 20 for research.";
+								mes "Oh... No Let's take a deep breath. For me, I want to exterminate more than 20 for research.";
 								next;
 								emotion ET_CRY;
 								mes "[Mingmin]";
@@ -808,7 +808,7 @@ moc_para01,17,95,5	script	Mingmin#1	4_F_GENETIC,{
 							break;
 						case 2:
 							if (checkquest(13096,PLAYTIME) == 0)
-								mes "Geffenia's research has just started. It is beginning so go slowly. Lets research.";
+								mes "Geffenia's research has just started. It is beginning so go slowly. Let's research.";
 							else if (checkquest(13095,HUNTING) == 1) {
 								cutin "서큐버스카드",3;  //succubus_card
 								mes "I do not expect a lot because it is very dangerous and not easy to access.";
@@ -827,7 +827,7 @@ moc_para01,17,95,5	script	Mingmin#1	4_F_GENETIC,{
 								mes "This is pre-survey for precious research because Geffenia is easy to access.";
 								next;
 								mes "[Mingmin]";
-								mes "The request starts from how to find a way in. Please take a look what kind of monsters are in there. first of all, start by hunting ^FF000010^000000 Incubus, Succubus and Violy. Then lets research the details later.";
+								mes "The request starts from how to find a way in. Please take a look what kind of monsters are in there. first of all, start by hunting ^FF000010^000000 Incubus, Succubus and Violy. Then let's research the details later.";
 								next;
 								cutin "min01",0;
 								if (select( "Take the request.", "Quit" ) == 1) {
@@ -867,7 +867,7 @@ moc_para01,17,95,5	script	Mingmin#1	4_F_GENETIC,{
 								cutin "min01",0;
 								if (select( "Take the request.", "Quit" ) == 1) {
 									mes "[Mingmin]";
-									mes "It wil not be easy to be alone. But looking for a fellow for adventure is what an adventurer does.";
+									mes "It will not be easy to be alone. But looking for a fellow for adventure is what an adventurer does.";
 									callsub S_Quest,13098,13097;
 								}
 							}
@@ -930,7 +930,7 @@ moc_para01,17,95,5	script	Mingmin#1	4_F_GENETIC,{
 					13069,200000,"Khalitzburg",
 					13071,200000,"Wanderer",
 					13073,300000,"Ancient Mimic",
-					13075,300000,"Deathword",
+					13075,300000,"Death Word",
 					13077,300000,"Owl Baron";
 				callsub S_Gathering,13079,300000,"Bloody Page",7449,20;
 				callsub S_Hunting,
@@ -1018,7 +1018,7 @@ moc_para01,17,95,5	script	Mingmin#1	4_F_GENETIC,{
 						mes "I'm hoping to create some type of small hand-held storage device.";
 						next;
 						mes "[Mingmin]";
-						mes "I wil be rich if I complete this research! I am sure.";
+						mes "I will be rich if I complete this research! I am sure.";
 					}
 					else {
 						cutin "min01",0;

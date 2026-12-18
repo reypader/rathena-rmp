@@ -152,3 +152,12 @@ npc/re/quests/quests_dungeons_200.txt
 npc/merchants/dye_maker.txt
 npc/re/instances/EddaHalfMoonInTheDaylight.txt
 npc/re/merchants/enchan_edda_half_moon.txt
+npc/re/quests/eden/eden_100_111.txt
+npc/re/quests/eden/eden_111_120.txt
+npc/re/quests/eden/eden_121_130.txt
+npc/re/quests/eden/eden_131_140.txt
+npc/re/quests/eden/eden_common.txt
+npc/re/quests/eden/eden_quests.txt
+npc/re/quests/eden/eden_service.txt
+npc/re/quests/eden/eden_tutorial.txt
+npc/re/merchants/eden_market.txt

@@ -95,7 +95,7 @@ moc_para01,37,95,5	script	Gelkah#1	4_F_GELKA,{
 				mes "It is easy to find from monsters at Turtle Island or at Glastheim.";
 				next;
 				mes "[Gelkah]";
-				mes "Lets do the real request after clearing the simple one.";
+				mes "Let's do the real request after clearing the simple one.";
 				setquest 13002;// Brigan collecting
 				para_100lv01 = 1;
 				para_100lv02 += 1;
@@ -160,7 +160,7 @@ moc_para01,37,95,5	script	Gelkah#1	4_F_GELKA,{
 				case 1:
 					mes "Here are the requests from the Glastheim area.";
 					next;
-					switch( select( "Carat Hunting", "Arclouse Hunting", "Anolian Hunting", "Sting Hunting", "Majoruros Hunting" ) ) {
+					switch( select( "Carat Hunting", "Arclouze Hunting", "Anolian Hunting", "Sting Hunting", "Majoruros Hunting" ) ) {
 						mes "[Gelkah]";
 					case 1:
 						if (checkquest(13004,PLAYTIME) == 0)
@@ -191,7 +191,7 @@ moc_para01,37,95,5	script	Gelkah#1	4_F_GELKA,{
 							mes "You just finished a request. Please take a rest. There will always be a request for you.";
 						else if (checkquest(13005,HUNTING) == 1) {
 							cutin "아크라우스카드",3;  //arclouse_card
-							mes "Please clear ^FF000022 Arclouse^000000.";
+							mes "Please clear ^FF000022 Arclouze^000000.";
 							next;
 							cutin "gelca01",2;
 							mes "[Gelkah]";
@@ -204,13 +204,13 @@ moc_para01,37,95,5	script	Gelkah#1	4_F_GELKA,{
 						}
 						else {
 							cutin "아크라우스카드",3;  //arclouse_card
-							mes "Do you know there are beans used as food here in Midgard? When an Arclouse rolls, it resembles a bean.";
+							mes "Do you know there are beans used as food here in Midgard? When an Arclouze rolls, it resembles a bean.";
 							next;
 							mes "[Gelkah]";
-							mes "Eden Group Headquarters wants to investigate the Arclouse as a possible mascot.";
+							mes "Eden Group Headquarters wants to investigate the Arclouze as a possible mascot.";
 							next;
 							mes "[Gelkah]";
-							mes "Please clear ^FF000022 Arclouse^000000.";
+							mes "Please clear ^FF000022 Arclouze^000000.";
 							if (callsub( S_Quest,13006,13005 ) == 0) {
 								mes "[Gelkah]";
 								mes "That is too bad. It was an interesting request.";
@@ -295,7 +295,7 @@ moc_para01,37,95,5	script	Gelkah#1	4_F_GELKA,{
 							mes "The monk's pilgrimage destination is on the 2nd floor of the Glastheim castle underground cave. It is not an easy journey but will be a good experience.";
 							next;
 							mes "[Gelkah]";
-							mes "Majoururos is not easy to hunt so be careful. The request is to clear ^FF000030 Majoruros^000000 in the underground cave second floor.";
+							mes "Majoruros is not easy to hunt so be careful. The request is to clear ^FF000030 Majoruros^000000 in the underground cave second floor.";
 							callsub S_Quest,13012,13011;
 						}
 					}
@@ -469,7 +469,7 @@ moc_para01,37,95,5	script	Gelkah#1	4_F_GELKA,{
 							mes "Please inform me when you've cleared this request.";
 						}
 						else if (checkquest(13023,HUNTING) == 2) {
-							mes "Consider the memory of others. There is stil abeauty in the world. It would be a good experience for you.";
+							mes "Consider the memory of others. There is still a beauty in the world. It would be a good experience for you.";
 							callsub S_Quest,13023,13024,106000,148000;
 						}
 						else {
@@ -593,7 +593,7 @@ moc_para01,37,95,5	script	Gelkah#1	4_F_GELKA,{
 							mes "The request from Sphinx is done. Please take a rest.";
 						else if (checkquest(13044,HUNTING) == 1) {
 							cutin "아누비스카드",3;  //anubis_card
-							mes "I shoud investigate about the client by myself but for now please clear ^FF000020 Anubis^000000 on the 4th floor of Sphinx dungeon.";
+							mes "I should investigate about the client by myself but for now please clear ^FF000020 Anubis^000000 on the 4th floor of Sphinx dungeon.";
 							next;
 							cutin "gelca01",2;
 							mes "[Gelkah]";
@@ -651,7 +651,7 @@ moc_para01,37,95,5	script	Gelkah#1	4_F_GELKA,{
 					}
 					else {
 						cutin "gelca03",2;
-						mes "I am busy but clearing a lot of requests "+ strcharinfo(0) +" I appreciate it. Lets see. I got some good food from an adventurer that he received during a request.";
+						mes "I am busy but clearing a lot of requests "+ strcharinfo(0) +" I appreciate it. Let's see. I got some good food from an adventurer that he received during a request.";
 						next;
 						mes "[Gelkah]";
 						mes "Oops I ate all? Okay just one left. Please drop by later!";
@@ -724,7 +724,7 @@ moc_para01,37,95,5	script	Gelkah#1	4_F_GELKA,{
 						}
 						cutin "gelca01",2;
 						mes "[Gelkah]";
-						mes "As you see, master made it himself and put his picture on it. He used to travel aroung for looking for the paper material to make the card.";
+						mes "As you see, master made it himself and put his picture on it. He used to travel around for looking for the paper material to make the card.";
 						next;
 						cutin "gelca02",2;
 						mes "[Gelkah]";
@@ -738,7 +738,7 @@ moc_para01,37,95,5	script	Gelkah#1	4_F_GELKA,{
 						mes "Give the story about adventure or trophy by using 1,10,20 and 30 cards.";
 						next;
 						mes "[Gelkah]";
-						mes "It will be agood experience if you listen to the story of adventurer. There are so much adventure that we heard from a master.";
+						mes "It will be a good experience if you listen to the story of adventurer. There are so much adventure that we heard from a master.";
 						next;
 						mes "[Gelkah]";
 						mes "If you are matured enough not to need a request Make sure that you are not allowed to use a pass.";
@@ -815,7 +815,7 @@ moc_para01,37,95,5	script	Gelkah#1	4_F_GELKA,{
 										cutin "gelca02",2;
 										mes "Have you seen the sunken ship near Alberta?";
 										next;
-										mes "Master Rohter and I traveled deep into the ship and battled a monster known as ^FF0000Drake^000000. That day I was determined that I would be the best adventurer.";
+										mes "Master Rohtert and I traveled deep into the ship and battled a monster known as ^FF0000Drake^000000. That day I was determined that I would be the best adventurer.";
 										.@exp = 200000;
 										.@jexp = 148000;
 									}
@@ -926,7 +926,7 @@ moc_para01,37,95,5	script	Gelkah#1	4_F_GELKA,{
 		if (para_100lv02 < 101)
 			mes "I do not think you are suitable to the request I can give. Please find other adventures.";
 		callsub S_Hunting,13003,106000,148000,"Carat";// <quest id>, <job exp if joblevel < 6>, <job exp>, <quest name>
-		callsub S_Hunting,13005,106000,148000,"Arclouse";
+		callsub S_Hunting,13005,106000,148000,"Arclouze";
 		callsub S_Hunting,13007,112000,186500,"Anolian";
 		callsub S_Hunting,13009,112000,186500,"Sting";
 		callsub S_Hunting,13011,112000,252000,"Majoruros";
@@ -1059,7 +1059,7 @@ moc_para01,41,95,5	script	Rohtert#12	4_M_ROTERT,{
 			if (select( "A Spoon what?", "You're a bad person." ) == 1) {
 				cutin "rote03",2;
 				mes "[Rohtert]";
-				mes "You know? A Spoon Stub. Zombie Prisoners drop them and they seem like they're usefull but really they're kinda worthless.";
+				mes "You know? A Spoon Stub. Zombie Prisoners drop them and they seem like they're useful but really they're kinda worthless.";
 				next;
 				mes "[Rohtert]";
 				mes "Anyway, I guess you seem like the loyal type... sort of...";
@@ -1112,7 +1112,7 @@ moc_para01,41,95,5	script	Rohtert#12	4_M_ROTERT,{
 					cutin "rote02",2;
 					mes "Tens Drillion I think we should teach it more lessons to show it who's boss!";
 					next;
-					if (select( "Lets give a good lesson for sure.", "I think once is enough." ) == 2) {
+					if (select( "Let's give a good lesson for sure.", "I think once is enough." ) == 2) {
 						mes "[Rohtert]";
 						mes "It is fine there are still many adventurers that can do this.";
 					}
@@ -1160,7 +1160,7 @@ moc_para01,41,95,5	script	Rohtert#12	4_M_ROTERT,{
 					next;
 					cutin "gelca03",2;
 					mes "[^FF0000Gelkah^000000]";
-					mes "Oops! Its actually ^FF0000Tendrilion^000000!! Master!";
+					mes "Oops! It's actually ^FF0000Tendrillion^000000!! Master!";
 					next;
 					cutin "rote04",2;
 					mes "[Rohtert]";
@@ -1186,7 +1186,7 @@ moc_para01,41,95,5	script	Rohtert#12	4_M_ROTERT,{
 					mes "But to my surprise, the beast got back up. I was forced to beat it down 12 more times before it stayed down. This was not a normal Tens Drillion.";
 					next;
 					mes "[Rohtert]";
-					mes "I heard it is still wandering place to palce but I am kind of busy now.";
+					mes "I heard it is still wandering place to place but I am kind of busy now.";
 					next;
 					mes "[Rohtert]";
 					mes "I want you to take care of it. For me it was fine to be there alone. But for you.. I recommend you to bring more adventurers.";
@@ -1209,7 +1209,7 @@ moc_para01,41,95,5	script	Rohtert#12	4_M_ROTERT,{
 					next;
 					cutin "gelca01",2;
 					mes "[^FF0000Gelkah^000000]";
-					mes "If you find it don't be scared. Master did not have to fight the Tendrilion 12 times.";
+					mes "If you find it don't be scared. Master did not have to fight the Tendrillion 12 times.";
 					next;
 					cutin "gelca03",2;
 					mes "[^FF0000Gelkah^000000]";
@@ -1217,11 +1217,11 @@ moc_para01,41,95,5	script	Rohtert#12	4_M_ROTERT,{
 					next;
 					cutin "gelca04",2;
 					mes "[^FF0000Gelkah^000000]";
-					mes "I just left it alone because it was a little bit cute that a master was fighting with one Tendrilion. Now its becoming a problem.";
+					mes "I just left it alone because it was a little bit cute that a master was fighting with one Tendrillion. Now it's becoming a problem.";
 					next;
 					cutin "gelca01",2;
 					mes "[^FF0000Gelkah^000000]";
-					mes "Please come back after clearing one Tendrilion. Oh and please keep this a secret from master.";
+					mes "Please come back after clearing one Tendrillion. Oh and please keep this a secret from master.";
 					setquest 13046;// Tendrilion Request
 				}
 			}

@@ -636,8 +636,8 @@ paramk,70,31,3	script	Nelsha#wp02	4_M_SITDOWN,{
 	mes "This is 'Strong Friends', where a range of basic weapons are available for your perusal.";
 	next;
 	setarray .@shopname$[0], "para_wp01", "para_wp02", "para_wp03", "para_wp04", "para_wp05";
-	setarray .@shopdesc$[0], "Maces, Rods and Knuckles", "One-Handed Swords and Two-Handed Sword", "Bows, Innstruments and Whips", "Daggers and Katars", "Axes and Spears";
-	.@s = select("Maces, Rods, Knuckles:One-Handed Swords, Two-Handed Sword:Bows, Innstruments, Whips:Daggers, Katars:Axes, Spears:Cancel") - 1;
+	setarray .@shopdesc$[0], "Maces, Rods and Knuckles", "One-Handed Swords and Two-Handed Sword", "Bows, Instruments and Whips", "Daggers and Katars", "Axes and Spears";
+	.@s = select("Maces, Rods, Knuckles:One-Handed Swords, Two-Handed Sword:Bows, Instruments, Whips:Daggers, Katars:Axes, Spears:Cancel") - 1;
 	if (.@s == 5) {
 		mes "[Nelsha]";
 		mes "Thank you for shopping.";
@@ -845,7 +845,7 @@ paramk,106,27,3	script	Brewer Wyn#ptn03	4_M_ALCHE_A,{
 	if ($event_paramk > 0) {
 		mes "[Wyn]";
 		mes "..Hello...";
-		mes "This is 'For Meds Pharmacists'....";
+		mes "This is 'Meds for Pharmacists'....";
 		mes "Do you need Blue Potions...?";
 		mes "I make 100 of them each day... yes... just me.";
 		next;
@@ -897,7 +897,7 @@ paramk,114,30,3	script	Lucky Day Napeed#itm01	4_F_03,{
 		next;
 		if (select("Look at items.:Cancel.")) {
 			mes "[Napeed]";
-			mes "The popular choices are, 'Box of accessories', 'Gift-wrapped Mask', 'Worn Album', 'Presents to take to your Hometown'...";
+			mes "The popular choices are, 'Jewelry Box', 'Wrapped Mask', 'Old Card Album', 'Hometown Gift'...";
 			mes "If you do not see anything, it means we are sold out. Come back on next weekend~";
 			close2;
 			callshop "para_itm00";
@@ -1025,7 +1025,7 @@ paramk,129,33,3	script	Blackphone#seed02	4_M_MERCAT2,{
 		mes "[Blackphone]";
 		mes "Meow~ We do not open on holidays.";
 		mes "Meow~ Today is the day we have our products shipped from Malangdo.";
-		mes "Meow~ If you need bottles or cans of of Doram, or Yggdrasil fruits, come back tomorrow.";
+		mes "Meow~ If you need bottles or cans of Doram, or Yggdrasil fruits, come back tomorrow.";
 		close;
 	}
 }
@@ -1226,7 +1226,7 @@ paramk,127,88,3	script	Sobok the Cook#fd01	4_M_CHNCOOK,{
 	mes "I am called Sobok, of the Sobokru, Eden Market Group's leading restaurant.";
 	mes "Do you wish to order? The dishes cost 3000 Zeny each - The weekend special is 5000 Zeny.";
 	next;
-	switch( select("Goose Soup.:Maccaroni Noodles.:Weekend Special.:Cancel.") ) {
+	switch( select("Goose Soup.:Macaroni Noodles.:Weekend Special.:Cancel.") ) {
 	case 1:
 		.@hp = 100;
 		.@sp = 0;
@@ -1237,7 +1237,7 @@ paramk,127,88,3	script	Sobok the Cook#fd01	4_M_CHNCOOK,{
 		.@hp = 0;
 		.@sp = 100;
 		.@zeny = 3000;
-		.@talk$ = "Maccaroni Noodles shall refresh your spirit.";
+		.@talk$ = "Macaroni Noodles shall refresh your spirit.";
 		break;
 	case 3:
 		.@hp = 100;
@@ -1305,9 +1305,9 @@ paramk,75,86,3	script	Pomegranate#mora01	4_F_RAFLE_PK,{
 paramk,65,86,3	script	Cocktail Master#mora01	4_M_RAFLE_VI,{
 	if ($event_paramk > 1) {
 		mes "[Cocktail Master]";
-		mes "Welcome to Mora Cafe.";
-		mes "We offer fruits and drinksfrom Mora.";
-		mes "They are ^4d4dffRafflechino, Mora Hip Tea, Mora Mandarin, and Mora Berry^000000. We may run out of stock.";
+		mes "Welcome to Cafe Mora.";
+		mes "We offer fruits and drinks from Mora.";
+		mes "They are ^4d4dffRafflecino, Mora Hip Tea, Mora Mandarin, and Mora Berry^000000. We may run out of stock.";
 		next;
 		if (select("Look at items.:Cancel.") == 1) {
 			mes "[Cocktail Master]";
@@ -1411,7 +1411,7 @@ paramk,69,102,3	script	Aurora#jew01	4_F_02,{
 	if ($event_paramk > 0) {
 		mes "[Aurora]";
 		mes "Welcome~";
-		mes "This is 'Rain of Gems'. Our items range from pure gold to uncut gemstones like rosestone!";
+		mes "This is 'Rain of Gems'. Our items range from pure gold to uncut gemstones like Rose Quartz!";
 		mes "We sell gold, opals, phlogopite, muscovite, et cetera.";
 		mes "They are rare and hard to come by, therefore pricey!";
 		next;
@@ -1498,7 +1498,7 @@ paramk,80,104,3	script	Earl the Alchemist#alc02	4_TOWER_16,{
 	if ($event_paramk > 0) {
 		mes "[Earl the Alchemist]";
 		mes "Ingredients to make reagents, potions, ";
-		mes "and elemental stones for magical experiements, all sold here!";
+		mes "and elemental stones for magical experiments, all sold here!";
 		next;
 		mes "[Earl the Alchemist]";
 		mes "Not sure how much remains of our stock, since our supply is limited, but...";
@@ -1517,7 +1517,7 @@ paramk,80,104,3	script	Earl the Alchemist#alc02	4_TOWER_16,{
 			end;
 		case 2:
 			mes "[Earl the Alchemist]";
-			mes "Stardust, and Star Crumb here.";
+			mes "Star Dust, and Star Crumb here.";
 			mes "Not sure if we have any left.";
 			close2;
 			callshop "para_alc30";
@@ -1542,7 +1542,7 @@ paramk,80,104,3	script	Earl the Alchemist#alc02	4_TOWER_16,{
 paramk,83,98,3	script	[Manbok Groceries]#fod00	HIDDEN_NPC,{
 	mes " == Manbok Groceries == ";
 	mes "We offer amazing cooking ingredients!";
-	mes "Wolf blood and Petite's Tails!";
+	mes "Blood Of Wolf and Petite's Tails!";
 	mes "";
 	mes "[Days of Operation]";
 	mes "Every day except for holidays";
@@ -1556,11 +1556,11 @@ paramk,87,101,3	script	Manbok#fod01	1_M_03,{
 		mes "Welcome.";
 		mes "If you need cooking ingredients, you have come to the right place.";
 		next;
-		switch (select("Advanced cooking ingredients.:Sauces and spies.:Sell items.:Cancel.")) {
+		switch (select("Advanced cooking ingredients.:Sauces and spices.:Sell items.:Cancel.")) {
 		case 1:
 			mes "[Manbok]";
 			mes "Not sure how many we have left.";
-			mes "Well,^4d4dffif you see nothing, that means everything is sold out^000000.";
+			mes "Well, ^4d4dffif you see nothing, that means everything is sold out^000000.";
 			mes "Peruse at your pleasure.";
 			close2;
 			callshop "para_fod10";
@@ -1623,7 +1623,7 @@ paramk,95,102,3	script	Madoha#mag01	4_M_SAGE_A,{
 		next;
 		if (select("Look at items.:Cancel.") == 1) {
 			mes "[Madoha]";
-			mes "Blue, red, yellow gems. Magic scrolls like Meteor Storm, Stormgust, Lord of Vermillion...";
+			mes "Blue, red, yellow gems. Magic scrolls like Meteor Storm, Storm Gust, Lord of Vermilion...";
 			mes "^4d4dffIf there is nothing, it means everything is sold out^000000, please be aware.";
 			close2;
 			callshop "para_mag10";
@@ -1890,7 +1890,7 @@ paramk,130,98,3	script	Mist the Hunter#unm03	4_M_JOB_HUNTER,{
 			mes "Ha ha ha!";
 			next;
 			mes "[Mist, the Hunter]";
-			mes "Of course, you'll need the Skill ^ff0000Falcon Mastery^000000.";
+			mes "Of course, you'll need the Skill ^ff0000Falconry Mastery^000000.";
 			mes "I don't have the Skill, so I don't know how to handle Falcons.";
 			mes "As it's for now, I may never have a Falcon.";
 			next;
@@ -1929,7 +1929,7 @@ paramk,130,98,3	script	Mist the Hunter#unm03	4_M_JOB_HUNTER,{
 				next;
 				mes "[Mist, the Hunter]";
 				mes "Just a reminder.";
-				mes "You need the Skill ^ff0000Falcon Mastery^000000 in order to use it!";
+				mes "You need the Skill ^ff0000Falconry Mastery^000000 in order to use it!";
 				close;
 			}
 			mes "[Mist, the Hunter]";

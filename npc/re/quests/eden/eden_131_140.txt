@@ -230,7 +230,7 @@ moc_para01,41,76,3	script	Ragi#1	4_M_RAGI,{
 							mes "According to that book, some magic by 25 years olds can be stronger than older wizards.";
 							next;
 							mes "[Ragi]";
-							mes "What are you listening to seriously? Let's finish the request about Laurell Weinders story!";
+							mes "What are you listening to seriously? Let's finish the request about Laurell Weinder's story!";
 							cutin "ragi01",0;
 						}
 						else if (checkquest(13153,HUNTING) == 2) {
@@ -400,7 +400,7 @@ moc_para01,41,76,3	script	Ragi#1	4_M_RAGI,{
 							mes "We talk about Horn Scaraba? There is one more we should mention.. That is Horn Scaraba!";
 							next;
 							mes "[Ragi]";
-							mes "I do no know why. I just heard from people. I need to make a song so please take a look at their world!";
+							mes "I do not know why. I just heard from people. I need to make a song so please take a look at their world!";
 							next;
 							cutin "ragi01",0;
 							if (select( "Take the request", "Quit." ) == 1) {
@@ -457,7 +457,7 @@ moc_para01,41,76,3	script	Ragi#1	4_M_RAGI,{
 						}
 						else {
 							cutin "스카라바카드",3;  //scaraba_card
-							mes "I'm starting to get confused. I am going to make a song of the Rake Horn Scarabas story.";
+							mes "I'm starting to get confused. I am going to make a song of the Rake Horn Scaraba's story.";
 							next;
 							mes "[Ragi]";
 							mes "A song begins with Uni-horn Scaraba then sing along with Rake Horn Scaraba. Will you help me?";
@@ -567,7 +567,7 @@ S_Erasequest:
 			mes "[Ragi]";
 			switch( getarg(.@i+1) ) {
 			case 1:
-				mes "Did you hear the story of "+ getarg(.@i+2) +"? Thanks you. I promise to make a good song.";
+				mes "Did you hear the story of "+ getarg(.@i+2) +"? Thank you. I promise to make a good song.";
 				getexp 1100000,300000;
 				break;
 			case 2:

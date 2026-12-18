@@ -39,7 +39,7 @@ moc_para01,34,178,3	script	Tutorial Instructor	904,{
 		mes "made my own way to ^006400Enchant^000000!";
 		next;
 		mes "[Tutorial Instructor]";
-		mes "But in order do to this";
+		mes "But in order to do this";
 		mes "I need some special materials.";
 		mes "If you're okay with it...";
 		mes "Do you think you can";
@@ -111,7 +111,7 @@ moc_para01,34,178,3	script	Tutorial Instructor	904,{
 		mes "Seeing you with a ^006400Mercenary^000000 definitely makes me trust you more.";
 		next;
 		mes "[Tutorial Instructor]";
-		mes "If a 006400Mercenary^000000 gives you direct effect";
+		mes "If a ^006400Mercenary^000000 gives you direct effect";
 		mes "by fighting for you";
 		mes "then a ^006400Pet^000000 helps you indirectly with their";
 		mes "abilities and varied appearances,";
@@ -195,17 +195,17 @@ moc_para01,34,178,3	script	Tutorial Instructor	904,{
 				mes "Also, there is one thing";
 				mes "I absolutely think you need to try.";
 				mes "And that is...";
-				mes "the ^006400Universal Silver Catalog^000000.";
+				mes "the ^006400Universal Catalog Silver^000000.";
 				next;
 				mes "[Tutorial Instructor]";
-				mes "The ^006400Universal Silver Catalog^000000";
+				mes "The ^006400Universal Catalog Silver^000000";
 				mes "can be obtained from";
 				mes "the ^0000FFCatalogue Wizard^000000";
 				mes "that is located in the Eden Group Headquarter.";
 				next;
 				mes "[Tutorial Instructor]";
 				mes "Now, go and obtain";
-				mes "a ^006400Universal Silver Catalog^000000";
+				mes "a ^006400Universal Catalog Silver^000000";
 				mes "then come back and talk to me.";
 				completequest 9168;
 				setquest 9169;
@@ -246,23 +246,23 @@ moc_para01,34,178,3	script	Tutorial Instructor	904,{
 			mes "[Tutorial Instructor]";
 			mes "Hmm? So I noticed that";
 			mes "you haven't gone and picked up a";
-			mes "^006400Universal Silver Catalog^000000 yet!";
+			mes "^006400Universal Catalog Silver^000000 yet!";
 			next;
 			mes "[Tutorial Instructor]";
 			mes "You can get the";
-			mes "^006400Universal Silver Catalog^000000";
+			mes "^006400Universal Catalog Silver^000000";
 			mes "from the ^0000FFCatalogue Wizard^000000";
 			mes "who is located in the Eden Group Headquarter.";
 			next;
 			mes "[Tutorial Instructor]";
 			mes "So, go and get the";
-			mes "^006400Universal Silver Catalog^000000";
+			mes "^006400Universal Catalog Silver^000000";
 			mes "then come back to me.";
 			close;
 		}
 		mes "[Tutorial Instructor]";
 		mes "Oh! You managed to get a";
-		mes "^006400Universal Silver Catalog^000000!";
+		mes "^006400Universal Catalog Silver^000000!";
 		next;
 		mes "[Tutorial Instructor]";
 		mes "This lets you browse and search";
@@ -278,7 +278,7 @@ moc_para01,34,178,3	script	Tutorial Instructor	904,{
 		next;
 		mes "[Tutorial Instructor]";
 		mes "So, go to the area you want";
-		mes "and try out the ^006400Universal Silver Catalog^000000";
+		mes "and try out the ^006400Universal Catalog Silver^000000";
 		mes "then come and find me";
 		mes "after you've done this.";
 		completequest 9169;
@@ -288,12 +288,12 @@ moc_para01,34,178,3	script	Tutorial Instructor	904,{
 		if (countitem(12580)) {
 			mes "[Tutorial Instructor]";
 			mes "Hmm... It seems that you still have";
-			mes "the ^006400Universal Silver Catalog^000000 in your inventory.";
+			mes "the ^006400Universal Catalog Silver^000000 in your inventory.";
 			mes "Since you're saying you forgot how to use it";
 			mes "I'll explain it to you again.";
 			next;
 			mes "[Tutorial Instructor]";
-			mes "You see... the ^006400Universal Silver Catalog^000000";
+			mes "You see... the ^006400Universal Catalog Silver^000000";
 			mes "lets you browse and search";
 			mes "through all the various stores";
 			mes "that are on the same map and";
@@ -301,14 +301,14 @@ moc_para01,34,178,3	script	Tutorial Instructor	904,{
 			next;
 			mes "[Tutorial Instructor]";
 			mes "So, go to the area you want";
-			mes "and try out the ^006400Universal Silver Catalog^000000";
-			mes "them come and find me";
+			mes "and try out the ^006400Universal Catalog Silver^000000";
+			mes "then come and find me";
 			mes "after you've done this.";
 			close;
 		}
 		mes "[Tutorial Instructor]";
 		mes "How do you feel after trying out";
-		mes "the ^006400Universal Silver Catalog^000000?";
+		mes "the ^006400Universal Catalog Silver^000000?";
 		mes "It feels a lot easier than";
 		mes "going through each individual";
 		mes "vendor and finding the item";
@@ -367,7 +367,7 @@ moc_para01,34,178,3	script	Tutorial Instructor	904,{
 				mes "You seem to have too much stuff";
 				mes "in your inventory... Go put some";
 				mes "stuff away then come back to me";
-				mes "when you have less suff on you.";
+				mes "when you have less stuff on you.";
 				close;
 			}
 		}
@@ -450,7 +450,7 @@ moc_para01,34,178,3	script	Tutorial Instructor	904,{
 		case 1:
 			if (checkquest(9173,PLAYTIME) == 0 || checkquest(9173,PLAYTIME) == 1) {
 				mes "[Tutorial Instructor]";
-				mes "The one method to do the same quests repeatdedly is to do the ^006400Daily Quests^000000.";
+				mes "The one method to do the same quests repeatedly is to do the ^006400Daily Quests^000000.";
 				next;
 				mes "[Tutorial Instructor]";
 				mes "Once you complete a ^006400Daily Quest^000000 and turn it in, wait about a day then come back to get the request and do it all over again!";
@@ -502,17 +502,17 @@ moc_para01,34,178,3	script	Tutorial Instructor	904,{
 			mes "The people who do the ^006400SOCKET ENCHANT^000000 can be found in ^8B4513Prontera, Morocc, Payon,^000000. ^8B4513Rhitalzen^000000 is in the Refinery and ^0000FFSeiyablem^000000 and ^0000FFReiablem^000000 can be found near the entrance.";
 			next;
 			mes "[Tutorial Instructor]";
-			mes "The one who does ^006400HIDDEN SOCKET ENCHANT^000000 is found at the 6 o'clock location of ^8B4513Prontera^000000. Look for the ^0000FFCraftman Apprentice^000000.";
+			mes "The one who does ^006400HIDDEN SOCKET ENCHANT^000000 is found at the 6 o'clock location of ^8B4513Prontera^000000. Look for the ^0000FFApprentice Craftsman^000000.";
 			next;
 			mes "[Tutorial Instructor]";
 			mes "Do you think you understand a little bit more about ^006400ENCHANT^000000?";
 			close;
 		case 4:
 			mes "[Tutorial Instructor]";
-			mes "^006400Vend Search^000000 can be utilized by the ^006400Universal Silver Catalog^000000 item. Since you search through as vends on that map, it'll make it easier for you to find the item that you're looking for.";
+			mes "^006400Vend Search^000000 can be utilized by the ^006400Universal Catalog Silver^000000 item. Since you search through as vends on that map, it'll make it easier for you to find the item that you're looking for.";
 			next;
 			mes "[Tutorial Instructor]";
-			mes "The ^006400Universal Silver Catalog^000000";
+			mes "The ^006400Universal Catalog Silver^000000";
 			mes "can be obtained from ";
 			mes "the ^0000FFCatalogue Wizard^000000";
 			mes "that is located in the Eden Group Headquarter.";
@@ -531,7 +531,7 @@ moc_para01,34,178,3	script	Tutorial Instructor	904,{
 			mes "Depending on what you need, ^006400Mercenary^000000 and ^006400Pet^000000 can be used in various ways.";
 			next;
 			mes "[Tutorial Instructor]";
-			mes "If a 006400Mercenary^000000 gives you direct effect";
+			mes "If a ^006400Mercenary^000000 gives you direct effect";
 			mes "by fighting for you";
 			mes "then a ^006400Pet^000000 helps you indirectly with their";
 			mes "abilities and varied appearances,";
@@ -611,7 +611,7 @@ moc_para01,32,179,4	script	Tutorial Goal	895,{
 	} else if (checkquest(4166) == 0 || checkquest(4166) == 1) {
 		mes "[Tutorial Goal]";
 		mes "You passed ^006400Map Expert^000000's test! Congrats!";
-		mes "I'm so glad that you were to pass all the Experts' tests! You're better than I expected!!";
+		mes "I'm so glad that you were able to pass all the Experts' tests! You're better than I expected!!";
 		next;
 		mes "[Tutorial Goal]";
 		mes "Now, even you are an ^006400Expert^000000!! Such a fitting nick name for you!";
@@ -857,7 +857,7 @@ moc_para01,21,172,4	script	Party Recruiting Expert	878,{
 		}
 	} else if (.@checkquest == 0 || .@checkquest == 1) {
 		mes "[Party Recruiting Expert]";
-		mes "I am the ^006400Party Recruiting^000000 expert because I did research about Party Recruting for 16 years! It seems that the ^006400Siege Expert^000000 sent you my way since you passed his tests, hmm?";
+		mes "I am the ^006400Party Recruiting^000000 expert because I did research about Party Recruiting for 16 years! It seems that the ^006400Siege Expert^000000 sent you my way since you passed his tests, hmm?";
 		next;
 		mes "[Party Recruiting Expert]";
 		mes "You may have already heard but if you pass all the Experts' quizzes, you'll get an awesome prize!";
@@ -913,7 +913,7 @@ moc_para01,21,172,4	script	Party Recruiting Expert	878,{
 						if(select("party:guild:booking:skill") == 3)
 							set .@correct, .@correct+10;
 						mes "[Party Recruiting Expert]";
-						mes "If you want to know more about commands for Party Recruiting, you have to press the [] button on the Party Recruting List window.";
+						mes "If you want to know more about commands for Party Recruiting, you have to press the [] button on the Party Recruiting List window.";
 						mes "What words go in the empty spaces of []?";
 						next;
 						if(select("Basic Information:Help:Party:Confirm") == 2)
@@ -1043,7 +1043,7 @@ moc_para01,12,179,6	script	Battleground Master	419,{
 		mes "It seems that the ^006400Party Recruiting Expert^000000 sent you to me since you passed his quiz.";
 		next;
 		mes "[Battleground Expert]";
-		mes "You may already know but if you get pass all the quizzes from the Experts, you'll get a prize!";
+		mes "You may already know but if you pass all the quizzes from the Experts, you'll get a prize!";
 		next;
 		mes "[Battleground Expert]";
 		mes "I will tell you about the ^006400Battleground^000000s! I will tell you everything I know! How about it? Wanna hear about it?";
@@ -1127,7 +1127,7 @@ moc_para01,12,179,6	script	Battleground Master	419,{
 						mes "If you ever want to go over anything about ^006400Battleground^000000s, feel free to come talk to me!";
 						next;
 						mes "[Battleground Expert]";
-						mes "Go on and find and talk to the 0000FFMemorial Dungeon Expert^000000!";
+						mes "Go on and find and talk to the ^0000FFMemorial Dungeon Expert^000000!";
 						completequest 4163;
 						setquest 4164;
 						getexp 2000,1000;
@@ -1210,7 +1210,7 @@ moc_para01,28,167,3	script	Memorial Dungeon Expert	868,{
 		case 1:
 			callsub L_Info;
 			mes "[Memorial Dungeon Expert]";
-			mes "Now that you've listend to an expert, it's easy to understand, right? If you want to hear about it again, come find me.";
+			mes "Now that you've listened to an expert, it's easy to understand, right? If you want to hear about it again, come find me.";
 			close;
 		case 2:
 			mes "[Memorial Dungeon Expert]";
@@ -1233,7 +1233,7 @@ moc_para01,28,167,3	script	Memorial Dungeon Expert	868,{
 		case 1:
 			callsub L_Info;
 			mes "[Memorial Dungeon Expert]";
-			mes "Now that you've listend to an expert, it's easy to understand, right? If you want to hear about it again, come find me.";
+			mes "Now that you've listened to an expert, it's easy to understand, right? If you want to hear about it again, come find me.";
 			mes "Okay, now I'm gonna give you a quiz. You have to get all the questions right to pass. Ready?";
 			while(1) {
 				set .@correct,0;
@@ -1348,7 +1348,7 @@ moc_para01,28,167,3	script	Memorial Dungeon Expert	868,{
 
 L_Info:
 	mes "[Memorial Dungeon Expert]";
-	mes "The ^006400Memorial Dungeon^000000is not a dungeon that is open to everyone. It only opens to ^0000FFYou and your Party Members^000000.";
+	mes "The ^006400Memorial Dungeon^000000 is not a dungeon that is open to everyone. It only opens to ^0000FFYou and your Party Members^000000.";
 	next;
 	mes "[Memorial Dungeon Expert]";
 	mes "Therefore, in order to enter ^006400Memorial Dungeon^000000, the Party Leader must apply to enter. Since you enter in the order you apply, you must be on stand-by to enter.";
@@ -1510,14 +1510,14 @@ moc_para01,14,168,6	script	Map Expert	743,{
 					break;
 				case 3:
 					mes "[Map Expert]";
-					mes "I'm the last Expert! Dont' give up! Come find me again when you're ready!";
+					mes "I'm the last Expert! Don't give up! Come find me again when you're ready!";
 					close;
 				}
 			}
 			close;
 		case 2:
 			mes "[Map Expert]";
-			mes "You're gonna give up without even trying? But I'm the last Expert! Dont' give up! Come find me again when you're ready!";
+			mes "You're gonna give up without even trying? But I'm the last Expert! Don't give up! Come find me again when you're ready!";
 			close;
 		}
 		close;

@@ -24,7 +24,7 @@ moc_para01,44,81,3	script	Melody-Jack#1	4_M_MELODY,8,8,{
 	else if (para_120lv01 == 0)
 		mes "What? do not bother me. I am busy now.";
 	else if (para_120lv01 == 1) {
-		mes "You got a request from that little girl? The small, talktive and half-naked one over there?";
+		mes "You got a request from that little girl? The small, talkative and half-naked one over there?";
 		next;
 		select("Say yes.", "Avoid answering.");
 		mes "[Melody-Jack]";
@@ -48,7 +48,7 @@ moc_para01,44,81,3	script	Melody-Jack#1	4_M_MELODY,8,8,{
 		mes "Take my mission and solve the request of Aigu. I will compensate you.";
 		next;
 		mes "[Melody-Jack]";
-		mes "Our deal will be kept as a secret to Aigu. If you do not have 9 lives. Lets start.";
+		mes "Our deal will be kept as a secret to Aigu. If you do not have 9 lives. Let's start.";
 		para_120lv01 = 2;
 	}
 	else if (para_120lv01 > 1) {
@@ -73,7 +73,7 @@ moc_para01,44,81,3	script	Melody-Jack#1	4_M_MELODY,8,8,{
 				mes "To be honest I don't think there is anyone worthy of trust. Trust or promises are both silly.";
 				next;
 				mes "[Melody-Jack]";
-				mes "I trust only me and my deal. Trust or promises are empty if they ar broken but if a deal is broken there is compensation or revenge.";
+				mes "I trust only me and my deal. Trust or promises are empty if they are broken but if a deal is broken there is compensation or revenge.";
 				close;
 			case 4:
 				mes "Who're all of these kids?";
@@ -108,7 +108,7 @@ moc_para01,44,81,3	script	Melody-Jack#1	4_M_MELODY,8,8,{
 						next;
 						cutin "",255;
 						mes "[Melody-Jack]";
-						mes "Of course you can trust me. Because I believe in real deals. Lets sweep the creatures away.";
+						mes "Of course you can trust me. Because I believe in real deals. Let's sweep the creatures away.";
 					}
 					else if (checkquest(13119,HUNTING) == 2) {
 						mes "Did you clear them? So that does not bother that little boy for a day. Good job.";
@@ -243,10 +243,10 @@ moc_para01,44,81,3	script	Melody-Jack#1	4_M_MELODY,8,8,{
 						mes "Someone who believes they are right are the most dangerous. This world is full of fools.";
 						next;
 						mes "[Melody-Jack]";
-						mes "Finally force others to believe what they believe. Lets clear Vanberk and Isilla.";
+						mes "Finally force others to believe what they believe. Let's clear Vanberk and Isilla.";
 						next;
 						mes "[Melody-Jack]";
-						mes "It is not my business. But this time is different. A little boy might be in a danger so lets hurry to clear these monsters.";
+						mes "It is not my business. But this time is different. A little boy might be in a danger so let's hurry to clear these monsters.";
 						cutin "",255;
 					}
 					else if (checkquest(13127,HUNTING) == 2) {
@@ -271,7 +271,7 @@ moc_para01,44,81,3	script	Melody-Jack#1	4_M_MELODY,8,8,{
 					close;
 				case 2:
 					if (checkquest(13130,PLAYTIME) == 0)
-						mes "Unknown mosters are dangerous so clear them first. I will inform you if something happens.";
+						mes "Unknown monsters are dangerous so clear them first. I will inform you if something happens.";
 					else if (checkquest(13129,HUNTING) == 1) {
 						cutin "호드렘린카드",3;  //hodremlin_card
 						mes "Cold teeth might be approaching. Its teeth are faster than your hands.";
@@ -317,7 +317,7 @@ moc_para01,44,81,3	script	Melody-Jack#1	4_M_MELODY,8,8,{
 						cutin "",255;
 					}
 					else if (checkquest(13131,HUNTING) == 2) {
-						mes "Found anyone? I wouldn't worry. A promise ia a promise and a deal is a deal.";
+						mes "Found anyone? I wouldn't worry. A promise is a promise and a deal is a deal.";
 						callsub S_Quest,13131,13132,1;
 					}
 					else {
@@ -325,7 +325,7 @@ moc_para01,44,81,3	script	Melody-Jack#1	4_M_MELODY,8,8,{
 						mes "It is true that it is getting more dangerous inside of Rachel sanctuary, but Aigu will not care for things we are not sure.";
 						next;
 						mes "[Melody-Jack]";
-						mes "That was not that bad. But someone needs to help? Lets clear ^FF0000Agav^000000 and ^FF0000Echio^000000 inside of Rachel Shrine.";
+						mes "That was not that bad. But someone needs to help? Let's clear ^FF0000Agav^000000 and ^FF0000Echio^000000 inside of Rachel Shrine.";
 						next;
 						cutin "",255;
 						if (select( "Take the request.", "Stop." ) == 1) {
@@ -358,7 +358,7 @@ moc_para01,44,81,3	script	Melody-Jack#1	4_M_MELODY,8,8,{
 					}
 					else {
 						cutin "누더기좀비카드",3;  //ragged_zombie_card
-						mes "The dead come back at night. Comes back sounds strange. Lets cut the crap.";
+						mes "The dead come back at night. Comes back sounds strange. Let's cut the crap.";
 						next;
 						mes "[Melody-Jack]";
 						mes "Wish to clear ^FF0000Ragged Zombie^000000. It is easy because they show up everywhere.";
@@ -433,7 +433,7 @@ moc_para01,44,81,3	script	Melody-Jack#1	4_M_MELODY,8,8,{
 					close;
 				}
 			case 4:
-				mes "Abyss Lake has requests from a little girl. Very dilligent.";
+				mes "Abyss Lake has requests from a little girl. Very diligent.";
 				next;
 				if (select( "Ferus and Bewler are cleared.", "Gold and Blue Acidus are cleared." ) == 1) {
 					mes "[Melody-Jack]";
@@ -676,7 +676,7 @@ moc_para01,17,77,5	script	Aigu#1	4_F_IU,{
 					if (select( "Begin the search.", "Stop." ) == 1) {
 						cutin "igu01",2;
 						mes "[Aigu]";
-						mes "I wil ask you to search the 1st underground of the monastery on Nameless Island. I cannot make you take that risk unless you volunteer.";
+						mes "I will ask you to search the 1st underground of the monastery on Nameless Island. I cannot make you take that risk unless you volunteer.";
 						callsub S_Quest,13117,13109;// Unknown island Search
 					}
 				}
@@ -764,7 +764,7 @@ S_Erasequest2:
 	.@quest = 13106 + atoi(strnpcinfo(2));
 	.@delay = 13110 + atoi(strnpcinfo(2));
 	if (isbegin_quest(.@quest) == 1) {
-		mes "I found traces of someone who was here but I cannot find a clue. Lets go back and report to Aigu.";
+		mes "I found traces of someone who was here but I cannot find a clue. Let's go back and report to Aigu.";
 		erasequest .@quest;
 		setquest .@delay;
 	}

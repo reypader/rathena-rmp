@@ -28,7 +28,7 @@ moc_para01,25,35,4	script	Instructor Boya#para01	4_M_KNIGHT_GOLD,{
 		mes "If you want something register with my group.";
 		next;
 		mes "[Boya]";
-		mes "To register with the Eden Group ask Laime Evenor next to me.";
+		mes "To register with the Eden Group ask Lime Evenor next to me.";
 		close;
 	}
 	if (para_suv01 == 0) {
@@ -47,7 +47,7 @@ moc_para01,25,35,4	script	Instructor Boya#para01	4_M_KNIGHT_GOLD,{
 			mes "The members that prove themselves will even get a reward.";
 			next;
 			mes "[Boya]";
-			mes "We gave them special equipmant that we have made.";
+			mes "We gave them special equipment that we have made.";
 			mes "These gifts are for people who are really doing their best.";
 			next;
 			mes "[Boya]";
@@ -118,7 +118,7 @@ moc_para01,25,35,4	script	Instructor Boya#para01	4_M_KNIGHT_GOLD,{
 		mes "I will explain again please concentrate.";
 		next;
 		mes "[Boya]";
-		mes "An oasis souteast of Morocc.";
+		mes "An oasis southeast of Morocc.";
 		mes "There is a big dog in the center.";
 		mes "The detailed story is written in the log, see?";
 	}
@@ -143,7 +143,7 @@ moc_para01,25,35,4	script	Instructor Boya#para01	4_M_KNIGHT_GOLD,{
 		completequest 7132;
 	}
 	else if (para_suv01 < 10) {
-		mes "The training name was 'Conquer the Culvert!.";
+		mes "The training name was 'Conquer the Culvert!'.";
 		mes "Did you explore the culvert fully?";
 		next;
 		mes "[Boya]";
@@ -320,7 +320,7 @@ moc_para01,25,35,4	script	Instructor Boya#para01	4_M_KNIGHT_GOLD,{
 		completequest 7155;
 	}
 	else if (para_suv01 < 36) {
-		mes "First take a ship toward to Bayalan from Izlude!";
+		mes "First take a ship toward to Byalan from Izlude!";
 		mes "There is an underground cave. Go in and get to the bottom floor where you will find a historic underwater city..";
 		next;
 		mes "[Boya]";
@@ -407,7 +407,7 @@ S_Quest1:
 		next;
 		mes "[Boya]";
 		mes "If you go there, you will find a dog around the oasis.";
-		mes "He is really mysterious and he can speak so don't be suprised.";
+		mes "He is really mysterious and he can speak so don't be surprised.";
 		next;
 		mes "[Boya]";
 		mes "Tell the dog ^4d4dffBoya is really great.^000000";
@@ -439,7 +439,7 @@ S_Quest1:
 		next;
 		mes "[Boya]";
 		mes "Tell the cat ^4d4dffBoya's help is like a giant and beautiful tuna^000000.";
-		mes "He is really mysterious and he can speak so don't be suprised.";
+		mes "He is really mysterious and he can speak so don't be surprised.";
 		mes "He will give you a battle target when you tell him that.";
 		mes "If you have any questions ask the cat.";
 		next;
@@ -449,7 +449,7 @@ S_Quest1:
 		next;
 		mes "[Boya]";
 		mes "Anyway...";
-		mes "That place is nor far from here so, it is a reasonable place for a beginner like you.";
+		mes "That place is not far from here so, it is a reasonable place for a beginner like you.";
 		mes "Ok, may Freya bless you~!";
 		para_suv01 = 6;
 		setquest 7133;
@@ -589,7 +589,7 @@ S_Quest3:
 		mes "There is an underground cave. Go in and get to the bottom floor where you will find a historic underwater city..";
 		next;
 		mes "[Boya]";
-		mes "Although it's underwater, you can breath so don't worry.";
+		mes "Although it's underwater, you can breathe so don't worry.";
 		mes "There is a dispatched trainee around the entrance of the Ocean City.";
 		next;
 		mes "[Boya]";
@@ -689,7 +689,7 @@ moc_fild11,180,253,5	script	Talking Dog#para03	972,{
 		mes "[Talking Dog]";
 		mes "First lets follow the bald and noisy bird.";
 		mes "Yes Condors.";
-		mes "Kill 10 Condors. It seems to easy, right?";
+		mes "Kill 10 Condors. It seems too easy, right?";
 		mes "Oh, if you are tired I will help you.";
 		next;
 		mes "-When the dog barked, your HP and SP recovered.-";
@@ -724,7 +724,7 @@ moc_fild11,180,253,5	script	Talking Dog#para03	972,{
 		}
 		mes "[Talking Dog]";
 		mes "I don't want you to show any pity.";
-		mes "I am dog with a golden heart.";
+		mes "I am a dog with a golden heart.";
 		next;
 		mes "[Talking Dog]";
 		mes "After hunting the 10 Desert Wolves come back again.";
@@ -890,7 +890,7 @@ prt_sewb1,131,262,3	script	Timid Cat#para04	422,{
 			mes "I really don't like those nasty crawlers...";
 			mes "Meow~!";
 			next;
-			mes "^4d4dffThe cat was suprised by";
+			mes "^4d4dffThe cat was surprised by";
 			mes "a thief bug and froze in";
 			mes "place. Hunt those";
 			mes "Thief Bugs around here.^000000";
@@ -920,7 +920,7 @@ prt_sewb1,131,262,3	script	Timid Cat#para04	422,{
 			mes "Because it's just a training mission.";
 			next;
 			mes "[Timid Cat]";
-			mes "Training missions are hard and anoying.";
+			mes "Training missions are hard and annoying.";
 			mes "So go hurry and hunt 10 Tarou.";
 			set para_suv01,8;
 			changequest 7134,7135;
@@ -970,7 +970,7 @@ prt_sewb1,131,262,3	script	Timid Cat#para04	422,{
 		next;
 		mes "[Timid Cat]";
 		mes "I will help you a little.";
-		mes "Here, I have recovered your strengh meow..";
+		mes "Here, I have recovered your strength meow..";
 		npcskill "AL_HEAL",11,99,60;
 		percentheal 100,100;
 		close;
@@ -1005,7 +1005,7 @@ prt_sewb1,131,262,3	script	Timid Cat#para04	422,{
 		mes "[Timid Cat]";
 		mes "It's the last course so cheer up.";
 		mes "I will help you a little.";
-		mes "Here, I have recovered your strengh meow..";
+		mes "Here, I have recovered your strength meow..";
 		npcskill "AL_HEAL",11,99,60;
 		percentheal 100,100;
 		close;
@@ -1022,7 +1022,7 @@ prt_sewb1,131,262,3	script	Timid Cat#para04	422,{
 	mes "[Timid Cat]";
 	mes "How are you meeow?";
 	mes "Did you volunteer to conquer the Culvert?";
-	mes "You are a member of the Edgen Group for sure.";
+	mes "You are a member of the Eden Group for sure.";
 	mes "You are helping to make the world a better place.";
 	close;
 }
@@ -1065,7 +1065,7 @@ pay_arche,41,136,3	script	Eden Member Karl#para05	904,{
 		mes "To you the 1st floor is enough.";
 		next;
 		mes "[Karl]";
-		mes "Lets conquer the dangerous ghost cave...";
+		mes "Let's conquer the dangerous ghost cave...";
 		mes "Kill the bone Skeletons in there.";
 		next;
 		mes "[Karl]";
@@ -1183,7 +1183,7 @@ anthell01,29,264,5	script	Eden Member Cloud#para06	899,{
 			mes "Be careful when exploring here.";
 			close;
 		}
-		mes "[Cloud ]";
+		mes "[Cloud]";
 		mes "What are you looking at?";
 		mes "We are not related to each other, are we...";
 		close;
@@ -1218,12 +1218,12 @@ anthell01,29,264,5	script	Eden Member Cloud#para06	899,{
 			next;
 			mes "[Cloud]";
 			mes "Ok let's try to hunt the weakest ant first.";
-			mes "Pierre is the name of the weakest ant.";
+			mes "Piere is the name of the weakest ant.";
 			mes "They are just down here.";
 			next;
 			mes "[Cloud]";
-			mes "In the case of ants, they assist eachother when attacked.";
-			mes "Be careful and kill 15 Pierre ants.";
+			mes "In the case of ants, they assist each other when attacked.";
+			mes "Be careful and kill 15 Piere ants.";
 			set para_suv01,18;
 			changequest 7142,7143;
 			close;
@@ -1240,7 +1240,7 @@ anthell01,29,264,5	script	Eden Member Cloud#para06	899,{
 		case 3:
 			mes "[Cloud]";
 			mes "Where you are?";
-			mes "You are in Anth Hell southwest of Morocc.";
+			mes "You are in Ant Hell southwest of Morocc.";
 			mes "Morocc is the closest city, northeast of here.";
 			close;
 		}
@@ -1249,10 +1249,10 @@ anthell01,29,264,5	script	Eden Member Cloud#para06	899,{
 		if (checkquest(7143,HUNTING) == 2) {
 			mes "[Cloud]";
 			mes "Hey, what was it?";
-			mes "Maybe you saw an Andre when you were hunting Pierre.";
+			mes "Maybe you saw an Andre when you were hunting Piere.";
 			next;
 			mes "[Cloud]";
-			mes "Well, now let's hunt Andre aswel.";
+			mes "Well, now let's hunt Andre as well.";
 			mes "Ahah the way you're looking at me, ''why didn't I ask you to do this all at once'' right?";
 			next;
 			mes "[Cloud]";
@@ -1270,7 +1270,7 @@ anthell01,29,264,5	script	Eden Member Cloud#para06	899,{
 		mes "[Cloud]";
 		mes "What do you think of Ant Hell?";
 		mes "Can you stay longer?";
-		mes "Ok, I will recover your strengh so, keep going.";
+		mes "Ok, I will recover your strength so, keep going.";
 		npcskill "AL_HEAL",11,99,60;
 		percentheal 100,100;
 		close;
@@ -1290,7 +1290,7 @@ anthell01,29,264,5	script	Eden Member Cloud#para06	899,{
 			mes "[Cloud]";
 			mes "Vitata!";
 			mes "How can I say... He seems like honey.";
-			mes "Pierre is a worker. Andre is a guardian and so... Vitata is like a mother.";
+			mes "Piere is a worker. Andre is a guardian and so... Vitata is like a mother.";
 			next;
 			mes "[Cloud]";
 			mes "They are really kind to kids and women but don't show any pity to ants.";
@@ -1317,7 +1317,7 @@ anthell01,29,264,5	script	Eden Member Cloud#para06	899,{
 	if (para_suv01 == 20) {
 		if (checkquest(7145,HUNTING) == 2) {
 			mes "[Cloud]";
-			mes "Oh... it might have been an anoying fight.";
+			mes "Oh... it might have been an annoying fight.";
 			mes "You finished so fast.";
 			next;
 			mes "[Cloud]";
@@ -1350,7 +1350,7 @@ anthell01,29,264,5	script	Eden Member Cloud#para06	899,{
 		mes "[Cloud]";
 		mes "Go back to the headquarters and report that you completed the mission, hurry up";
 		mes "you will receive good news.";
-		mes "You will receive the Eden Group uniform aswel.";
+		mes "You will receive the Eden Group uniform as well.";
 		close;
 	}
 	mes "[Cloud]";
@@ -1795,10 +1795,10 @@ moc_para01,112,96,5	script	Administrator Michael	4_M_RUSMAN1,{
 			mes "As for the Boots and the Uniforms, you will receive better quality ones based on your course grades.";
 			next;
 			mes "[Michael]";
-			mes "One Eden Group Hat.";
-			mes "One Eden Group Uniform I.";
-			mes "One pair of Eden Group Boots I.";
-			mes "One Eden Group Manteau.";
+			mes "One Eden Team Hat I.";
+			mes "One Eden Team Uniform I.";
+			mes "One pair of Eden Team Boots I.";
+			mes "One Eden Team Manteau I.";
 			mes "A total of 4 supplies, that's all.";
 			para_suv01 = 12;
 			para_suv02 = 1;
@@ -1840,7 +1840,7 @@ moc_para01,112,96,5	script	Administrator Michael	4_M_RUSMAN1,{
 			if (Class == Job_Swordman || Class == Job_Swordman_High || Class == Job_Knight || Class == Job_Crusader) {
 				callsub S_Select,"We have one and Two-handed swords",
 					1192,"Eden Slayer I","Two-handed sword","Attack 162","",//P_Slayer1
-					13423,"Eden Saber I","One-handed sword","Attack 147","This is what we strive for.";//P_Sabre1
+					13423,"Eden Sabre I","One-handed sword","Attack 147","This is what we strive for.";//P_Sabre1
 			}
 			if (Class == Job_Thief || Class == Job_Thief_High || Class == Job_Assassin || Class == Job_Rogue || Class == Job_Ninja || Class == Job_Novice || Class == Job_Novice_High) {
 				callsub S_Select,"",
@@ -1848,7 +1848,7 @@ moc_para01,112,96,5	script	Administrator Michael	4_M_RUSMAN1,{
 			}
 			if (Class == Job_Merchant || Class == Job_Merchant_High || Class == Job_Blacksmith || Class == Job_Alchemist) {
 				callsub S_Select,"We have a mace and a One-handed sword",
-					13423,"Eden Saber I","One-handed sword","Attack 147","This is what we strive for.",// P_Sabre1
+					13423,"Eden Sabre I","One-handed sword","Attack 147","This is what we strive for.",// P_Sabre1
 					16004,"Eden Mace I","Mace","Attack 142","";// P_Mace1
 			}
 			if (Class == Job_Archer || Class == Job_Archer_High || Class == Job_Hunter || Class == Job_Dancer || Class == Job_Bard) {
@@ -1870,10 +1870,10 @@ moc_para01,112,96,5	script	Administrator Michael	4_M_RUSMAN1,{
 			}
 			if (Class == Job_Summoner) {
 				callsub S_Select,"",
-					1699,"Eden Foxtail Staff I","Staff","MATK+135, attack 120","";//P_Foxtail1
+					1699,"Eden Group Foxtail I","Staff","MATK+135, attack 120","";//P_Foxtail1
 			}
 			mes "Let me see... you will receive..";
-			mes "the Eden Group Boots II and Uniform II.";
+			mes "the Eden Team Boots II and Uniform II.";
 			next;
 			mes "[Michael]";
 			para_suv01 = 23;
@@ -1883,7 +1883,7 @@ moc_para01,112,96,5	script	Administrator Michael	4_M_RUSMAN1,{
 			if (para_suv02 == 0) {
 				mes "I don't know what weapon will suit you so, you'll get a Dagger.";
 				mes "You don't have a record of receiving any supplies";
-				mes "so, you'll receive the Eden Group Hat and Manteau aswell.";
+				mes "so, you'll receive the Eden Team Hat I and Manteau I as well.";
 				getitem 5583,1; //Para_Team_Hat
 				getitem 2560,1; //Para_Team_Manteau
 				para_suv02 = 2;
@@ -1910,7 +1910,7 @@ moc_para01,112,96,5	script	Administrator Michael	4_M_RUSMAN1,{
 			mes "So, I can't offer them to higher jobs.";
 			next;
 			mes "[Michael]";
-			mes "^4d4dffPlease check you inventory to get those supplies.^000000";
+			mes "^4d4dffPlease check your inventory to get those supplies.^000000";
 			next;
 			if (select("I'll come back.:I have enough room.") == 1) {
 				mes "[Michael]";
@@ -1920,7 +1920,7 @@ moc_para01,112,96,5	script	Administrator Michael	4_M_RUSMAN1,{
 			mes "[Michael]";
 			if (Class == Job_Swordman || Class == Job_Swordman_High || Class == Job_Knight || Class == Job_Crusader) {
 				callsub S_Select,"We have one and Two-handed swords",
-					13424,"Eden Saber II","One-handed sword","Attack 170","",///P_Sabre2
+					13424,"Eden Sabre II","One-handed sword","Attack 170","",///P_Sabre2
 					1193,"Eden Slayer II","Two-handed sword","Attack 185","";//P_Slayer2
 			}
 			if (Class == Job_Thief || Class == Job_Thief_High || Class == Job_Assassin || Class == Job_Rogue || Class == Job_Novice || Class == Job_Novice_High || Class == Job_Super_Novice || Class == Job_Soul_Linker || Class == Job_Ninja) {
@@ -1942,7 +1942,7 @@ moc_para01,112,96,5	script	Administrator Michael	4_M_RUSMAN1,{
 			}
 			if (Class == Job_Merchant || Class == Job_Merchant_High || Class == Job_Blacksmith || Class == Job_Alchemist) {
 				callsub S_Select,"We have a mace and a One-handed sword",
-					13424,"Eden Saber II","One-handed sword","Attack 170","",//P_Sabre2
+					13424,"Eden Sabre II","One-handed sword","Attack 170","",//P_Sabre2
 					16005,"Eden Mace II","Mace","Attack 163","";// P_Mace2
 			}
 			if (Class == Job_Gunslinger) {
@@ -1951,10 +1951,10 @@ moc_para01,112,96,5	script	Administrator Michael	4_M_RUSMAN1,{
 			}
 			if (Class == Job_Summoner) {
 				callsub S_Select,"",
-					26100,"Eden Foxtail Staff II","Staff","MATK+165, attack 135","";//P_Foxtail1
+					26100,"Eden Group Foxtail Staff II","Staff","MATK+165, attack 135","";//P_Foxtail1
 			}
 			mes "Let me see... you will receive..";
-			mes "the Eden Group Boots III and Uniform III.";
+			mes "the Eden Team Boots III and Uniform III.";
 			next;
 			para_suv01 = 38;
 			getitem 2458,1; //Para_Team_Boots3
@@ -1962,7 +1962,7 @@ moc_para01,112,96,5	script	Administrator Michael	4_M_RUSMAN1,{
 			mes "[Michael]";
 			if (para_suv02 == 0) {
 				mes "You don't have a record of receiving any supplies";
-				mes "so, you'll receive the Eden Group Hat and Manteau aswell.";
+				mes "so, you'll receive the Eden Team Hat I and Manteau I as well.";
 				para_suv02 = 3;
 				getitem 5583,1; //Para_Team_Hat
 				getitem 2560,1; //Para_Team_Manteau
@@ -1993,8 +1993,8 @@ moc_para01,112,96,5	script	Administrator Michael	4_M_RUSMAN1,{
 		mes "We also have a lot of special stuff.";
 		next;
 		mes "[Michael]";
-		mes "To prepare for emergencies, we hav enough equipment and supplies for an entire army.";
-		mes "Frankly... we don't have a use for it now but in case soemthing happens like in Morocc.";
+		mes "To prepare for emergencies, we have enough equipment and supplies for an entire army.";
+		mes "Frankly... we don't have a use for it now but in case something happens like in Morocc.";
 		next;
 		mes "[Michael]";
 		mes "Just take a look around and don't touch anything.";
@@ -2021,7 +2021,7 @@ moc_para01,112,96,5	script	Administrator Michael	4_M_RUSMAN1,{
 				case 6: callsub S_Upgrade,"LUK",4751;
 				case 7:
 					mes "[Michael]";
-					mes "Why? It'll be beter than it is.";
+					mes "Why? It'll be better than it is.";
 					mes "Anyway, we can only offer you one Hat.";
 					next;
 					mes "[Michael]";
@@ -2112,14 +2112,14 @@ S_Select:
 		mes "You've chosen the "+ getarg(.@i+1) +".";
 	}
 	if (para_suv01 == 22) {
-		mes "Additionally you'll receive the Eden Group Boots II and Uniform II.";
+		mes "Additionally you'll receive the Eden Team Boots II and Uniform II.";
 		next;
 		getitem 2457,1;	// Para_Team_Boots2
 		getitem 15010,1;// Para_Team_Uniform2
 		para_suv01 = 23;
 	}
 	else {
-		mes "Additionally you'll receive the Eden Group Boots III and Uniform III.";
+		mes "Additionally you'll receive the Eden Team Boots III and Uniform III.";
 		next;
 		getitem 2458,1;// Para_Team_Boots3
 		getitem 15011,1;// Para_Team_Uniform3
@@ -2129,7 +2129,7 @@ S_Select:
 	mes "[Michael]";
 	if (para_suv02 == 0) {
 		mes "You don't have a record of receiving any supplies";
-		mes "so, you'll receive the Eden Group Hat and Manteau aswell.";
+		mes "so, you'll receive the Eden Team Hat I and Manteau I as well.";
 		getitem 5583,1;// Para_Team_Hat
 		getitem 2560,1;// Para_Team_Manteau
 		if (para_suv01 == 22)
@@ -2174,7 +2174,7 @@ moc_para01,179,44,3	script	Chef	820,{
 			switch (select("About course meal A.:About course meal B.:About course meal C.:End Conversation.")) {
 			case 1:
 				mes "[Chef]";
-				mes "Course meal A is for nomal people.";
+				mes "Course meal A is for normal people.";
 				mes "It has three kinds of dishes and the main is....";
 				mes " ";
 				mes "-Chef is trying to point to a dish in the picture. There is a black roll.-";
@@ -2221,7 +2221,7 @@ moc_para01,179,44,3	script	Chef	820,{
 				mes "[Chef]";
 				mes "Do you need more information?";
 				mes "Don't worry.";
-				mes "I use the besk oak to smoke it.";
+				mes "I use the best oak to smoke it.";
 				mes "Ah, it's 5,000 Zeny. Cheap isn't it? I only use the best meat so don't worry.";
 				close;
 			case 4:
@@ -2272,7 +2272,7 @@ moc_para01,179,44,3	script	Chef	820,{
 		case 3:
 			mes "[Chef]";
 			mes "Course meal B?";
-			mes "This food with meat and vegetables in hot soup has it's origins from nomadic life under the cold and dry nature.";
+			mes "This food with meat and vegetables in hot soup has its origins from nomadic life under the cold and dry nature.";
 			next;
 			if (callfunc("F_HasEdenGroupMark")) {
 				if (Zeny > 3599) {
@@ -2405,7 +2405,7 @@ moc_para01,179,44,3	script	Chef	820,{
 			mes "[Chef]";
 			mes "Ahah..especially the hat.";
 			mes "To.. me.. the hat... um.";
-			mes "It goes well with Laime but with Luke... I don't know..";
+			mes "It goes well with Lime but with Luke... I don't know..";
 			next;
 			switch (select("What about the hat?:Luke?")) {
 			case 1:
@@ -2427,7 +2427,7 @@ moc_para01,179,44,3	script	Chef	820,{
 				next;
 				mes "[Chef]";
 				mes "Almost everyone just hired wonders about him.";
-				mes "But Laime and Luke are totally different.";
+				mes "But Lime and Luke are totally different.";
 				next;
 				mes "[Chef]";
 				mes "The leaders have worked together for a long time.";
@@ -2436,7 +2436,7 @@ moc_para01,179,44,3	script	Chef	820,{
 				mes "[Chef]";
 				mes "What I guess is... he might be a son of a rich family.";
 				mes "Rumor is that Luke was the family guard.";
-				mes "Laime was a servant? Wasn't she?";
+				mes "Lime was a servant? Wasn't she?";
 				mes "What do you think about my story?";
 				next;
 				select(".....");
@@ -2449,7 +2449,7 @@ moc_para01,179,44,3	script	Chef	820,{
 		}
 		mes "[Chef]";
 		mes "Uh? Missions. Did you find the right place?";
-		mes "Also let me se... you are not one of our members. How can I give you work?";
+		mes "Also let me see... you are not one of our members. How can I give you work?";
 		next;
 		mes "[Chef]";
 		mes "Just eat in the restaurant.";
@@ -2532,7 +2532,7 @@ moc_para01,23,35,5	script	Instructor Ur#2nd01	4_M_KNIGHT_BLACK,{
 			mes "You know? As in Romeo, Romeo, wherefore art thou Romeo.";
 			next;
 			mes "[Instructor Ur]";
-			mes "Go there are get the mission from him.";
+			mes "Go there and get the mission from him.";
 			mes "Well, then come back here alive when you're done!";
 			para_2nd01 = 1;
 			setquest 7214;// Advanced Training at Comodo
@@ -2547,7 +2547,7 @@ moc_para01,23,35,5	script	Instructor Ur#2nd01	4_M_KNIGHT_BLACK,{
 			mes "If there was a tragic accident now, the capital of the Rune-Midgarts Kingdom could revert back to there.";
 			next;
 			mes "[Instructor Ur]";
-			mes "Well, if it wasn't infested with undead monsters, it would become the new capitol of Rune-Midgarts.";
+			mes "Well, if it wasn't infested with undead monsters, it would become the new capital of Rune-Midgarts.";
 			next;
 			mes "[Instructor Ur]";
 			mes "Please, come back alive.";
@@ -2559,7 +2559,7 @@ moc_para01,23,35,5	script	Instructor Ur#2nd01	4_M_KNIGHT_BLACK,{
 			mes "Hmm where do I send you?";
 			next;
 			mes "[Instructor Ur]";
-			mes "There an industrial city called Einbroch.";
+			mes "There is an industrial city called Einbroch.";
 			mes "You know it? It's a city covered in smog.";
 			mes "It's a pretty gloomy city come to think of it.";
 			next;
@@ -2611,7 +2611,7 @@ moc_para01,23,35,5	script	Instructor Ur#2nd01	4_M_KNIGHT_BLACK,{
 					mes "the capital of Rune-Midgarts, not Prontera.";
 					next;
 					mes "[Instructor Ur]";
-					mes "Anyways, that ancient castle is now full of undead monsters .";
+					mes "Anyways, that ancient castle is now full of undead monsters.";
 					mes "It's especially bad around the Abbey in the south.";
 					next;
 					mes "[Instructor Ur]";
@@ -2853,7 +2853,7 @@ S_Quest89100:
 		mes "Do you see him over there?";
 		next;
 		mes "[Instructor Ur]";
-		mes "Through him, you can get to Ash Vacuum pretty easily .";
+		mes "Through him, you can get to Ash Vacuum pretty easily.";
 		mes "Since there is a Expedition Camp there...";
 		next;
 		mes "[Instructor Ur]";
@@ -2906,7 +2906,7 @@ comodo,173,354,5	script	Dispatched Instructor#02	1_M_JOBTESTER,{
 		next;
 		mes "[Romeo]";
 		mes "The thing about this cave is that, many monsters are created from stones.";
-		mes "If you stay cautious, they shouldn't be too threatning...";
+		mes "If you stay cautious, they shouldn't be too threatening...";
 		next;
 		mes "[Romeo]";
 		mes "But most of them have range attacks..";
@@ -2917,7 +2917,7 @@ comodo,173,354,5	script	Dispatched Instructor#02	1_M_JOBTESTER,{
 		mes "Let's try taking on one of the big monsters";
 		next;
 		mes "[Romeo]";
-		mes "'They are called 'Stalactic Golem'.";
+		mes "They are called 'Stalactic Golem'.";
 		mes "Try defeating some of them.";
 		mes "Not too difficult, right?";
 		para_2nd01 = 2;
@@ -2930,7 +2930,7 @@ comodo,173,354,5	script	Dispatched Instructor#02	1_M_JOBTESTER,{
 			mes "You've fought these before, so clearing this cave should be possible.";
 			next;
 			mes "[Romeo]";
-			mes "As I said before, since Komodo is a city inside a cave..";
+			mes "As I said before, since Comodo is a city inside a cave..";
 			mes "Access to the outside world is mostly done through the east entrance, but...";
 			next;
 			mes "[Romeo]";
@@ -3001,7 +3001,7 @@ um_fild01,34,280,5	script	Instructor Romeo#2nd02	1_M_JOBTESTER,{
 			mes "Bring me the following from the monsters.";
 			next;
 			mes "[Romeo]";
-			mes "5 Wootan Fighter's Shoulderguard";
+			mes "5 Wootan Fighter's Shoulder Protector";
 			mes "7 Dryad's Sharp Leaf";
 			next;
 			mes "[Romeo]";
@@ -3043,7 +3043,7 @@ um_fild01,34,280,5	script	Instructor Romeo#2nd02	1_M_JOBTESTER,{
 			mes "Defeat the monsters in this forest, and bring me the items I asked for.";
 			next;
 			mes "[Romeo]";
-			mes "5 Wootan Fighter's Shoulderguard";
+			mes "5 Wootan Fighter's Shoulder Protector";
 			mes "7 Dryad's Sharp Leaf";
 			mes "You must bring me those to pass this test.";
 			next;
@@ -3089,8 +3089,8 @@ glast_01,195,131,5	script	Dispatched Instructor#03	4_F_SISTER,{
 		mes "Hahaha...";
 		next;
 		mes "[Johan]";
-		mes "This abbey is our responsibilty.";
-		mes "Just like other monasteries, this one has an underground graveryad as well, but..";
+		mes "This abbey is our responsibility.";
+		mes "Just like other monasteries, this one has an underground graveyard as well, but..";
 		next;
 		mes "[Johan]";
 		mes "As you well know, this castle... is not at a normal state.";
@@ -3155,7 +3155,7 @@ glast_01,195,131,5	script	Dispatched Instructor#03	4_F_SISTER,{
 			next;
 			mes "[Johan]";
 			mes "Hehe, I'll put in a good word to Ur!";
-			mes "You're a valient and skilled exorcist!";
+			mes "You're a valiant and skilled exorcist!";
 			next;
 			mes "[Johan]";
 			mes "You can go back to Eden now";
@@ -3214,7 +3214,7 @@ ein_fild08,172,359,3	script	Dispatched Instructor#04	4_M_4THPRIN1,{
 		mes "But there are some that bother me.";
 		next;
 		mes "[Kiren]";
-		mes "Do you know Porcellios are?";
+		mes "Do you know what Porcellios are?";
 		mes "Ugly looking insects... They steal too..";
 		next;
 		mes "[Kiren]";
@@ -3268,7 +3268,7 @@ ein_fild08,172,359,3	script	Dispatched Instructor#04	4_M_4THPRIN1,{
 			getexp 30000,30000;
 		}
 		else {
-			mes "So, have you punished those Porcellio's yet?";
+			mes "So, have you punished those Porcellios yet?";
 			mes "I don't think you're done yet right?";
 			next;
 			mes "[Kiren]";
@@ -3773,7 +3773,7 @@ moc_para01,111,83,3	script	Blacksmith Thorn#2nd10	2_M_OLDBLSMITH,{
 			mes "[Thorn]";
 			mes "So what equipment do you want to enhance?";
 			next;
-			switch( select( "Eden Group Manteau II", "Eden Group Armor IV", "Eden Group Boots IV" ) ) {
+			switch( select( "Eden Team Manteau II", "Paradise Uniform IV", "Eden Team Boots IV" ) ) {
 				case 1: callsub S_Enchant,2571,"Manteau";// Para_Team_Manteau2
 				case 2: callsub S_Enchant,15031,"Armor";// Para_Team_Armor
 				case 3: callsub S_Enchant,2473,"Boots";// Para_Team_Boots4
@@ -3872,7 +3872,7 @@ moc_para01,111,83,3	script	Blacksmith Thorn#2nd10	2_M_OLDBLSMITH,{
 			next;
 			mes "[Thorn]";
 			mes "If you have one of these bring them to me.";
-			mes "Eden Group Manteau II, Eden Group Armor IV, Eden Group Boots IV.";
+			mes "Eden Team Manteau II, Paradise Uniform IV, Eden Team Boots IV.";
 		}
 		else if (para_2nd04 == 4) {
 			if (checkquest(7241,PLAYTIME) == 0) {
@@ -3909,64 +3909,64 @@ moc_para01,111,83,3	script	Blacksmith Thorn#2nd10	2_M_OLDBLSMITH,{
 			mes "[Thorn]";
 			if (BaseJob == Job_Knight || BaseJob == Job_Crusader) {
 				callsub L_Select,"One-handed sword, two-handed sword or spear.",
-					1197,"Eden Group Slayer III","Two-handed Sword, Attack 200",
-					13434,"Eden Group Saber III","One-handed Sword, Attack 185",
-					1434,"Eden Group Spear I","One-handed, Attack 165";
+					1197,"Eden Slayer III","Two-handed Sword, Attack 200",
+					13434,"Eden Saber III","One-handed Sword, Attack 185",
+					1434,"Eden Spear I","One-handed, Attack 165";
 			}
 			else if (BaseJob == Job_Assassin) {
 				callsub L_Select,"You have your choice of dagger or katar.",
-					13066,"Eden Group Dagger III","Dagger, MATK +80, ATK 165",
-					1289,"Eden Group Katar I","Katar, ATK 155";
+					13066,"Eden Dagger III","Dagger, MATK +80, ATK 165",
+					1289,"Eden Katar I","Katar, ATK 155";
 			}
 			else if (BaseJob == Job_Rogue || BaseClass == Job_Novice)
 				getitem 13066,1;// P.Dagger III
 			else if (BaseJob == Job_Alchemist || BaseJob == Job_Blacksmith) {
 				callsub L_Select,"Your options are Mace, Saber and Axe.",
-					16014,"Eden Group Mace III","Mace, Attack 172",// P_Mace3
-					13434,"Eden Group Saber III","Sword, Attack 185",//P.Saber III
-					1391,"Eden Group Axe I","Axe, Attack 195"; //P.Two-Handed Axe I
+					16014,"Eden Mace III","Mace, Attack 172",// P_Mace3
+					13434,"Eden Saber III","Sword, Attack 185",//P.Saber III
+					1391,"Eden Two-Handed Axe I","Axe, Attack 195"; //P.Two-Handed Axe I
 			}
 			else if (BaseJob == Job_Wizard)
 				getitem 1658,1;// P.Staff III
 			else if (BaseJob == Job_Sage) {
 				callsub L_Select,"",
-					1658,"Eden Group Staff III","Staff, MATK + 170, INT +4, Attack 60", //P.Staff III
-					1583,"Eden Group Dictionary I","Book, MATK +100, Attack 135"; //P.Book I
+					1658,"Eden Staff III","Staff, MATK + 170, INT +4, Attack 60", //P.Staff III
+					1583,"Eden Book I","Book, MATK +100, Attack 135"; //P.Book I
 			}
 			else if (BaseJob == Job_Priest) {
 				callsub L_Select,"",
-					1658,"Eden Group Staff III","Staff, MATK + 170, INT +4, Attack 60", //P.Staff III
-					1583,"Eden Group Dictionary I","Book, MATK +100, Attack 135", //P.Book I
-					16014,"Eden Group Mace III","Mace, Attack 172"; //P.Mace III
+					1658,"Eden Staff III","Staff, MATK + 170, INT +4, Attack 60", //P.Staff III
+					1583,"Eden Book I","Book, MATK +100, Attack 135", //P.Book I
+					16014,"Eden Mace III","Mace, Attack 172"; //P.Mace III
 			}
 			else if (BaseJob == Job_Monk) {
 				callsub L_Select,"",
-					1831,"Eden Group Knuckles I","Knuckle, Attack 120", //P.Knuckle I
-					16014,"Eden Group Mace III","Mace, Attack 172"; //P.Mace III
+					1831,"Eden Knuckle I","Knuckle, Attack 120", //P.Knuckle I
+					16014,"Eden Mace III","Mace, Attack 172"; //P.Mace III
 			}
 			else if (BaseJob == Job_Hunter)
 				getitem 18106,1;// P.Bow III
 			else if (BaseJob == Job_Bard) {
 				callsub L_Select,"",
-					18106,"Eden Group Bow III","Bow, Attack 140", //P.Bow III
-					1931,"Eden Group Guitar I","Guitar, Attack 125"; //P.Guitar I
+					18106,"Eden Bow III","Bow, Attack 140", //P.Bow III
+					1931,"Eden Guitar I","Guitar, Attack 125"; //P.Guitar I
 			}
 			else if (BaseJob == Job_Dancer) {
 				callsub L_Select,"",
-					18106,"Eden Group Bow III","Bow, Attack 140", //P.Bow III
-					1986,"Eden Group Whip I","Whip, Attack 125"; //P.Tail I
+					18106,"Eden Bow III","Bow, Attack 140", //P.Bow III
+					1986,"Eden Tail I","Whip, Attack 125"; //P.Tail I
 			}
 			else if (Class == Job_Ninja) {
 				callsub L_Select,"",
-					13066,"Eden Group Dagger III","Dagger, MATK +80, ATK 165", //P.Dagger III
-					13310,"Eden Group Huuma Shuriken I","Huuma Suriken, MATK +50, ATK 170"; //P.Huuma Suriken I
+					13066,"Eden Dagger III","Dagger, MATK +80, ATK 165", //P.Dagger III
+					13310,"Eden Huuma Shuriken I","Huuma Shuriken, MATK +50, ATK 170"; //P.Huuma Suriken I
 			}
 			else if (Class == Job_Star_Gladiator)
 				getitem 1583,1; //P.Book I
 			else if (Class == Job_Soul_Linker) {
 				callsub L_Select,"",
-					13066,"Eden Group Dagger III","Dagger, MATK +80, ATK 165", //P.Dagger III
-					1658,"Eden Group Staff III","Staff, MATK +170, INT +4, ATK 60"; //P.Staff III
+					13066,"Eden Dagger III","Dagger, MATK +80, ATK 165", //P.Dagger III
+					1658,"Eden Staff III","Staff, MATK +170, INT +4, ATK 60"; //P.Staff III
 			}
 			else if (Class == Job_Gunslinger)
 				getitem 13114,1; //P.Revolver III
@@ -4015,7 +4015,7 @@ L_Select:
 	}
 	next;
 	.@i = (select(.@menu$) -1) *3 +1;
-	mes "[Toren]";
+	mes "[Thorn]";
 	getitem getarg(.@i),1;
 	return;
 S_Enchant:
@@ -4118,22 +4118,22 @@ moc_para01,112,79,3	script	Weapons Expert BK#2nd11	4_M_REPAIR,{
 		26101;	// P_Foxtail III
 	.@wplist_size = getarraysize(.@wplist);
 
-	.@menu$ = "Eden Group Slayer III:" +
-		"Eden Group Saber III:" +
-		"Eden Group Dagger III:" +
-		"Eden Group Katar I:" +
-		"Eden Group Axe I:" +
-		"Eden Group Spear I:" +
-		"Eden Group Staff III:" +
-		"Eden Group Mace III:" +
-		"Eden Group Bow III:" +
-		"Eden Group Dictionary I:" +
-		"Eden Group Guitar I:" +
-		"Eden Group Whip I:" +
-		"Eden Group Revolver III:" +
-		"Eden Group Knuckles I:" +
-		"Eden Group Huuma Shuriken I:" +
-		"Eden Group Foxtail III";
+	.@menu$ = "Eden Slayer III:" +
+		"Eden Saber III:" +
+		"Eden Dagger III:" +
+		"Eden Katar I:" +
+		"Eden Two-Handed Axe I:" +
+		"Eden Spear I:" +
+		"Eden Staff III:" +
+		"Eden Mace III:" +
+		"Eden Bow III:" +
+		"Eden Book I:" +
+		"Eden Guitar I:" +
+		"Eden Tail I:" +
+		"Eden Revolver III:" +
+		"Eden Knuckle I:" +
+		"Eden Huuma Shuriken I:" +
+		"Eden Group Foxtail Staff III";
 	mes "[BK]";
 	mes "What's happening?";
 	mes "No way?!";
@@ -4297,7 +4297,7 @@ moc_para01,112,79,3	script	Weapons Expert BK#2nd11	4_M_REPAIR,{
 			next;
 			mes "[BK]";
 			mes "The card added from the previous step will be doubled.";
-			mes "And if you have a healing weapon it will increase it's healing efficiency.";
+			mes "And if you have a healing weapon it will increase its healing efficiency.";
 			mes "You understand?";
 			next;
 			mes "[BK]";
