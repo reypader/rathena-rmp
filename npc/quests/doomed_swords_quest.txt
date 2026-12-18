@@ -55,7 +55,7 @@ mjolnir_02,186,193,4	script	Middle-Aged Man#magum1	57,{
 			mes "happened, and we had";
 			mes "to close shop. Well, that's";
 			mes "my story. Not a very happy";
-			mes "one, I gu ess, but otherwise";
+			mes "one, I guess, but otherwise";
 			mes "I've lived a long, good life.";
 			next;
 			mes "[Middle-Aged Man]";
@@ -185,7 +185,7 @@ mjolnir_02,186,193,4	script	Middle-Aged Man#magum1	57,{
 			mes "[Walker]";
 			mes "Back when I was 15, my other";
 			mes "two brothers were taught by";
-			mes "Dwarves to create the pentragram that will release a doomed sword.";
+			mes "Dwarves to create the pentagram that will release a doomed sword.";
 			mes "However, they taught each of us different parts of the pentagram.";
 			next;
 			mes "[Walker]";
@@ -214,7 +214,7 @@ mjolnir_02,186,193,4	script	Middle-Aged Man#magum1	57,{
 			mes "[Walker]";
 			mes "Desperate for help, the";
 			mes "Dwarves traveled to meet";
-			mes "my father, a renown smith";
+			mes "my father, a renowned smith";
 			mes "and adventurer at the time. He";
 			mes "was sympathetic to their plight";
 			mes "and gave them what they needed.";
@@ -357,7 +357,7 @@ payon,248,159,1	script	Old Man#magum1	120,{
 		next;
 		mes "["+strcharinfo(0)+"]";
 		mes "Um, excuse me, but are";
-		mes "you Morf? I'm been sent";
+		mes "you Morf? I've been sent";
 		mes "by your brother, Walker,";
 		mes "to ask if you can help";
 		mes "me with this pentagram.";
@@ -368,7 +368,7 @@ payon,248,159,1	script	Old Man#magum1	120,{
 		mes "work alright. Y-you really";
 		mes "want a doomed sword, huh?";
 		mes "A-and that's really the Seal";
-		mes "of Muriel you have there?";
+		mes "of Muriniel you have there?";
 		next;
 		mes "["+strcharinfo(0)+"]";
 		mes "Oh, the Seal!";
@@ -423,7 +423,7 @@ payon,248,159,1	script	Old Man#magum1	120,{
 			mes "^FF00001 Coal^000000,";
 			mes "^FF00003 Trunks^000000,";
 			mes "^FF00003 Old Hilts^000000,";
-			mes "^FF000050 Orge Teeth^000000, and";
+			mes "^FF000050 Ogre Teeth^000000, and";
 			mes "^FF00001 Foolishness of the Blind^000000.";
 			next;
 			mes "[Old Man]";
@@ -572,7 +572,7 @@ payon,248,159,1	script	Old Man#magum1	120,{
 		mes "^FF00001 Coal^000000,";
 		mes "^FF00003 Trunks^000000,";
 		mes "^FF00003 Old Hilts^000000,";
-		mes "^FF000050 Orge Teeth^000000, and";
+		mes "^FF000050 Ogre Teeth^000000, and";
 		mes "^FF00001 Foolishness of the Blind^000000.";
 		close;
 	}
@@ -642,7 +642,7 @@ payon,248,159,1	script	Old Man#magum1	120,{
 			mes "god. It can't be reproduced...";
 			next;
 			mes "[Morf]";
-			mes "However, the fascimile is";
+			mes "However, the facsimile is";
 			mes "incredibly powerful, and you";
 			mes "must make sure that you wield";
 			mes "it responsibly. Now, I know";
@@ -701,7 +701,7 @@ payon,248,159,1	script	Old Man#magum1	120,{
 			mes "neck while I'm working,";
 			mes "you might as well be useful.";
 			next;
-			mes "[Mork]";
+			mes "[Morf]";
 			mes "Bring me some";
 			mes "snacks or something,";
 			mes "or get the hell out of";
@@ -861,9 +861,9 @@ morocc,248,159,4	script	Young Man#magum1	86,{
 		mes "[Huey]";
 		mes "Please bring me";
 		mes "^FF00009 Rubies^000000,";
-		mes "^FF00006 Blades of Darkness^000000,";
+		mes "^FF00006 Blades Lost in Darkness^000000,";
 		mes "^FF00009 Bloody Edges^000000, and";
-		mes "^FF00001 Loki's Whisper^000000.";
+		mes "^FF00001 Loki's Whispers^000000.";
 		next;
 		mes "[Huey]";
 		mes "While you gather the";
@@ -908,9 +908,9 @@ morocc,248,159,4	script	Young Man#magum1	86,{
 		mes "[Huey]";
 		mes "Please bring me";
 		mes "^FF00009 Rubies^000000,";
-		mes "^FF00006 Blades of Darkness^000000,";
+		mes "^FF00006 Blades Lost in Darkness^000000,";
 		mes "^FF00009 Bloody Edges^000000, and";
-		mes "^FF00001 Loki's Whisper^000000.";
+		mes "^FF00001 Loki's Whispers^000000.";
 		mes "Well, I'll be waiting~";
 		close;
 	}
@@ -923,7 +923,7 @@ morocc,248,159,4	script	Young Man#magum1	86,{
 		mes "There's just one last step...";
 		next;
 		mes "[Huey]";
-		mes "Would you put the Seal of Murinel to the pentagram? That will unlock";
+		mes "Would you put the Seal of Muriniel to the pentagram? That will unlock";
 		mes "the seal, causing the doomed sword best suited for you to manifest.";
 		mes "Soon, Grimtooth, Mysteltainn,";
 		mes "or Executioner will be yours...";
@@ -932,7 +932,7 @@ morocc,248,159,4	script	Young Man#magum1	86,{
 		mes "Seal of Muriniel to the";
 		mes "pentagram. A few parts of";
 		mes "the pentagram immediately";
-		mes "begin to quitely pulse with";
+		mes "begin to quietly pulse with";
 		mes "a soft and gentle glow.^000000";
 		next;
 		mes "[Huey]";
@@ -1074,7 +1074,7 @@ S_GetSword:
 	}
 	else if (.@num == 2) {
 		mes "Th-that's...!";
-		mes "The Executionier has";
+		mes "The Executioner has";
 		mes "chosen you to wield it?";
 		mes "You must have an extremely";
 		mes "strong will, or something...";

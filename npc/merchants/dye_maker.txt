@@ -60,7 +60,7 @@ morocc_in,146,99,3	script	Java Dullihan	58,{
 			mes "[Dye Maker Java Dullihan]";
 			mes "Heh... How do I know this? Well, that's the way I feel right now. Since a couple years ago, I've been able to hear what the colors were saying...";
 			next;
-			mes "[Dye Maker Java Dullian]";
+			mes "[Dye Maker Java Dullihan]";
 			mes "Just watch. Someday, I'm going to succeed in making the color my father wanted to, but never got the chance to make.";
 			close;
 		}
@@ -104,14 +104,14 @@ S_MakeDye:
 	mes "[Dye Maker Java Dullihan]";
 	switch(getarg(0)) {
 	case 1:
-		mes "Mmm... I need 30 Red Herbs, 1 Counteragent, and 1 Empty Bottle to make Red Dyestuffs. The fee is only 3000 zeny to make it.";
+		mes "Mmm... I need 30 Red Herbs, 1 Counteragent, and 1 Empty Bottle to make Scarlet Dyestuffs. The fee is only 3000 zeny to make it.";
 		setarray .@item[0], 507, 973, 713;
 		setarray .@count[0], 30,   1,   1;
 		set .@cost,3000;
 		set .@dyestuff,975;
 		break;
 	case 2:
-		mes "Mmm... I need 30 Yellow Herbs, 1 Couneragent, and 1 Empty Bottle to make Lemon Dyestuffs. The fee is only 3000 zeny to make it.";
+		mes "Mmm... I need 30 Yellow Herbs, 1 Counteragent, and 1 Empty Bottle to make Lemon Dyestuffs. The fee is only 3000 zeny to make it.";
 		setarray .@item[0], 508, 973, 713;
 		setarray .@count[0], 30,   1,   1;
 		set .@cost,3000;
@@ -146,7 +146,7 @@ S_MakeDye:
 		set .@dyestuff,981;
 		break;
 	case 7:
-		mes "Mmm... I need 30 White Herbs, 1 Counteragent, and 1 Empty bottle to make White Dyestuffs. The fee will be 3000 zeny.";
+		mes "Mmm... I need 30 White Herbs, 1 Counteragent, and 1 Empty Bottle to make White Dyestuffs. The fee will be 3000 zeny.";
 		setarray .@item[0], 509, 973, 713;
 		setarray .@count[0], 30,   1,   1; 
 		set .@cost,3000;

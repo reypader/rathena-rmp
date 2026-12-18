@@ -334,7 +334,7 @@ function	script	F_VoteKafra	{
 		mes "limitations, only one company";
 		mes "can serve as provider for this";
 		mes "Dungeon Teleport Service at a";
-		mes "time. There, both companies have agreed to hold special elections.";
+		mes "time. Therefore, both companies have agreed to hold special elections.";
 		next;
 		mes "[Kafra Voting Staff]";
 		mes "Each company has its own";

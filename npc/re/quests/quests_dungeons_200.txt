@@ -91,7 +91,7 @@ pub_cat,94,43,5	script	Yulma#rudus4	4_F_ANYA,{
 	if (isbegin_quest(16522) == 1) {
 		mes "[Yulma]";
 		mes "Oh, you went down to the 4th floor of Rudus. How was it?";
-		mes "Is Pian doing well? Did the subjects feel a bit worthy of a fight?";
+		mes "Is Pion doing well? Did the subjects feel a bit worthy of a fight?";
 		next;
 		mes "[Yulma]";
 		mes "Then help me study the people from the Secret Wing.";
@@ -153,7 +153,7 @@ pub_cat,94,43,5	script	Yulma#rudus4	4_F_ANYA,{
 			next;
 			emotion ET_PROFUSELY_SWAT;
 			mes "[Yulma]";
-			mes "How much more has it lost it's original form, and whether it has changed itself after the experiment.";
+			mes "How much more has it lost its original form, and whether it has changed itself after the experiment.";
 			mes "<FONT SIZE = 9>Um... these researchers look a little dangerous too? I think that's how all researchers are, to a person like me.</FONT>";
 			next;
 			mes "[Yulma]";
@@ -374,7 +374,7 @@ sp_rudus3,380,42,3	script	Pion#rudus4	4_M_REBELLION3,{
 		next;
 		select("I'm not an ordinary person." );
 		mes "[Pion]";
-		mes "Yes? Ah... ah no! " + strcharinfo(0) + " !";
+		mes "Yes? Ah... ah no! " + strcharinfo(0) + "!";
 		mes "That... Still, I can't let you in on my own.";
 		close;
 	case 1:

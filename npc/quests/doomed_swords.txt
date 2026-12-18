@@ -164,7 +164,7 @@ morocc,281,178,2	script	Cetsu#magum	97,{
 		mes "I keep thinking about";
 		mes "Grimtooth, and it occurred";
 		mes "to me that the spell used to";
-		mes "to endow that dagger with its";
+		mes "endow that dagger with its";
 		mes "strength probably isn't magic";
 		mes "that we're familiar with.";
 		next;
@@ -379,7 +379,7 @@ pay_fild08,218,283,2	script	Mysterious Man#magum	89,{
 					mes "[Mysterious Blacksmith]";
 					mes "When Loki, out of jealousy,";
 					mes "decided to kill Baldur, the";
-					mes "goddess Freyja had a dream";
+					mes "goddess Freya had a dream";
 					mes "about Baldur's death. Fearing";
 					mes "the realization of her dream,";
 					mes "she counseled with the gods.";
@@ -396,7 +396,7 @@ pay_fild08,218,283,2	script	Mysterious Man#magum	89,{
 					mes "Of all the beings and objects";
 					mes "in the universe, Freya only";
 					mes "neglected to ask one tree to";
-					mes "make this oath: the Mysteltainn. Freyja believed it was far too";
+					mes "make this oath: the Mysteltainn. Freya believed it was far too";
 					mes "small and insignificant to ask.";
 					next;
 					mes "[Mysterious Blacksmith]";
@@ -410,13 +410,13 @@ pay_fild08,218,283,2	script	Mysterious Man#magum	89,{
 					mes "[Mysterious Blacksmith]";
 					mes "However, Loki was determined";
 					mes "to kill Baldur and, disguising";
-					mes "himself, politely asked Freyja";
+					mes "himself, politely asked Freya";
 					mes "if there was any object in the";
 					mes "world that did not take the";
 					mes "oath to not harm Baldur.";
 					next;
 					mes "[Mysterious Blacksmith]";
-					mes "Freyja suspected nothing and";
+					mes "Freya suspected nothing and";
 					mes "told Loki about the secret of";
 					mes "Mysteltainn. The next time the gods played their game of throwing";
 					mes "objects at Baldur, Loki was there with a small Mysteltainn twig.";
@@ -486,7 +486,7 @@ pay_fild08,218,283,2	script	Mysterious Man#magum	89,{
 					mes "wondering how such a small";
 					mes "dagger can contain such power.";
 					mes "It's simple. I cast forbidden";
-					mes "curse magic to inbue the dagger with its awesome destructiveness.";
+					mes "curse magic to imbue the dagger with its awesome destructiveness.";
 					next;
 					mes "[Mysterious Blacksmith]";
 					mes "The curse I cast is so";
@@ -514,9 +514,9 @@ pay_fild08,218,283,2	script	Mysterious Man#magum	89,{
 					mes "I will need...";
 					mes "^0099FF1 Emperium^000000,";
 					mes "^0099FF100 Ogre Teeth^000000,";
-					mes "^0099FF10 Blades of Darkness^000000,";
+					mes "^0099FF10 Blades Lost in Darkness^000000,";
 					mes "^0099FF5 Cursed Rubies^000000 and";
-					mes "^0099FF1 Broken Sword Handle^000000.";
+					mes "^0099FF1 Old Hilt^000000.";
 					next;
 					mes "[Mysterious Blacksmith]";
 					mes "I don't need the";
@@ -571,7 +571,7 @@ pay_fild08,218,283,2	script	Mysterious Man#magum	89,{
 					mes "Just bring me...";
 					mes "^0099FF50 Amulets^000000,";
 					mes "^0099FF1 Emperium^000000,";
-					mes "^0099FF2 Executioner's Gloves^000000,";
+					mes "^0099FF2 Executioner's Mittens^000000,";
 					mes "^0099FF10 Bloody Edges^000000 and";
 					mes "^0099FF3 Necklaces of Oblivion^000000.";
 					next;
@@ -642,9 +642,9 @@ pay_fild08,218,283,2	script	Mysterious Man#magum	89,{
 					mes "I will need...";
 					mes "^0099FF1 Emperium^000000,";
 					mes "^0099FF100 Ogre Teeth^000000,";
-					mes "^0099FF10 Blades of Darkness^000000,";
+					mes "^0099FF10 Blades Lost in Darkness^000000,";
 					mes "^0099FF5 Cursed Rubies^000000 and";
-					mes "^0099FF1 Broken Sword Handle^000000.";
+					mes "^0099FF1 Old Hilt^000000.";
 					close;
 				}
 				mes "[Mysterious Blacksmith]";
@@ -660,7 +660,7 @@ pay_fild08,218,283,2	script	Mysterious Man#magum	89,{
 					mes "Just bring me...";
 					mes "^0099FF50 Amulets^000000,";
 					mes "^0099FF1 Emperium^000000,";
-					mes "^0099FF2 Executioner's Gloves^000000,";
+					mes "^0099FF2 Executioner's Mittens^000000,";
 					mes "^0099FF10 Bloody Edges^000000 and";
 					mes "^0099FF3 Necklaces of Oblivion^000000.";
 					close;
@@ -670,7 +670,7 @@ pay_fild08,218,283,2	script	Mysterious Man#magum	89,{
 				mes "about the Executioner. Learn";
 				mes "more about that sword before";
 				mes "you consider asking me to";
-				mes "forge that monstrocity.";
+				mes "forge that monstrosity.";
 				close;
 			case 4:
 				mes "[Mysterious Blacksmith]";
@@ -795,7 +795,7 @@ pay_fild08,218,283,2	script	Mysterious Man#magum	89,{
 					mes "[Mysterious Blacksmith]";
 					mes "When Loki, out of jealousy,";
 					mes "decided to kill Baldur, the";
-					mes "goddess Freyja had a dream";
+					mes "goddess Freya had a dream";
 					mes "about Baldur's death. Fearing";
 					mes "the realization of her dream,";
 					mes "she counseled with the gods.";
@@ -812,7 +812,7 @@ pay_fild08,218,283,2	script	Mysterious Man#magum	89,{
 					mes "Of all the beings and objects";
 					mes "in the universe, Freya only";
 					mes "neglected to ask one tree to";
-					mes "make this oath: the Mysteltainn. Freyja believed it was far too";
+					mes "make this oath: the Mysteltainn. Freya believed it was far too";
 					mes "small and insignificant to ask.";
 					next;
 					mes "[Mysterious Blacksmith]";
@@ -826,13 +826,13 @@ pay_fild08,218,283,2	script	Mysterious Man#magum	89,{
 					mes "[Mysterious Blacksmith]";
 					mes "However, Loki was determined";
 					mes "to kill Baldur and, disguising";
-					mes "himself, politely asked Freyja";
+					mes "himself, politely asked Freya";
 					mes "if there was any object in the";
 					mes "world that did not take the";
 					mes "oath to not harm Baldur.";
 					next;
 					mes "[Mysterious Blacksmith]";
-					mes "Freyja suspected nothing and";
+					mes "Freya suspected nothing and";
 					mes "told Loki about the secret of";
 					mes "Mysteltainn. The next time the gods played their game of throwing";
 					mes "objects at Baldur, Loki was there with a small Mysteltainn twig.";
@@ -889,7 +889,7 @@ pay_fild08,218,283,2	script	Mysterious Man#magum	89,{
 			case 2:
 				if (dmdswrd_Q2 & 16) {
 					mes "[Mysterious Blacksmith]";
-					mes "You want to me";
+					mes "You want me";
 					mes "to forge Grimtooth.";
 					mes "First, let me check";
 					mes "if you brought all";
@@ -918,8 +918,8 @@ pay_fild08,218,283,2	script	Mysterious Man#magum	89,{
 					if (countitem(7023) < 10) {
 						mes "[Mysterious Blacksmith]";
 						mes "Hm. I still need";
-						mes "^0099FF10 Blades of Darkness^000000";
-						mes "in order to for me to forge";
+						mes "^0099FF10 Blades Lost in Darkness^000000";
+						mes "in order for me to forge";
 						mes "the Grimtooth. Bring those";
 						mes "here as soon as you can.";
 						close;
@@ -928,8 +928,8 @@ pay_fild08,218,283,2	script	Mysterious Man#magum	89,{
 						mes "[Mysterious Blacksmith]";
 						mes "Hm. You almost have";
 						mes "everything ready, but";
-						mes "I'll need ^0099FF1 Broken Sword";
-						mes "Handle^000000 in order to forge";
+						mes "I'll need ^0099FF1 Old";
+						mes "Hilt^000000 in order to forge";
 						mes "the Grimtooth. Hurry and";
 						mes "bring me one of those...";
 						close;
@@ -982,7 +982,7 @@ pay_fild08,218,283,2	script	Mysterious Man#magum	89,{
 					mes "wondering how such a small";
 					mes "dagger can contain such power.";
 					mes "It's simple. I cast forbidden";
-					mes "curse magic to inbue the dagger with its awesome destructiveness.";
+					mes "curse magic to imbue the dagger with its awesome destructiveness.";
 					next;
 					mes "[Mysterious Blacksmith]";
 					mes "The curse I cast is so";
@@ -1010,9 +1010,9 @@ pay_fild08,218,283,2	script	Mysterious Man#magum	89,{
 					mes "I will need...";
 					mes "^0099FF1 Emperium^000000,";
 					mes "^0099FF100 Ogre Teeth^000000,";
-					mes "^0099FF10 Blades of Darkness^000000,";
+					mes "^0099FF10 Blades Lost in Darkness^000000,";
 					mes "^0099FF5 Cursed Rubies^000000 and";
-					mes "^0099FF1 Broken Sword Handle^000000.";
+					mes "^0099FF1 Old Hilt^000000.";
 					next;
 					mes "[Mysterious Blacksmith]";
 					mes "I don't need the";
@@ -1045,7 +1045,7 @@ pay_fild08,218,283,2	script	Mysterious Man#magum	89,{
 						mes "Hm. In order for me";
 						mes "to forge the Executioner,";
 						mes "I need you to bring me";
-						mes "^0099FF2 Executioner's Gloves^000000.";
+						mes "^0099FF2 Executioner's Mittens^000000.";
 						close;
 					}
 					if (countitem(7024) < 10) {
@@ -1143,7 +1143,7 @@ pay_fild08,218,283,2	script	Mysterious Man#magum	89,{
 					mes "Just bring me...";
 					mes "^0099FF50 Amulets^000000,";
 					mes "^0099FF1 Emperium^000000,";
-					mes "^0099FF2 Executioner's Gloves^000000,";
+					mes "^0099FF2 Executioner's Mittens^000000,";
 					mes "^0099FF10 Bloody Edges^000000 and";
 					mes "^0099FF3 Necklaces of Oblivion^000000.";
 					next;

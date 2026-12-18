@@ -145,3 +145,8 @@ npc/re/warps/other/dimensional_gap.txt
 npc/re/quests/quests_dewata.txt
 npc/re/merchants/diamond.txt
 npc/other/divorce.txt
+npc/quests/doomed_swords.txt
+npc/quests/doomed_swords_quest.txt
+npc/kafras/dts_warper.txt
+npc/re/quests/quests_dungeons_200.txt
+npc/merchants/dye_maker.txt
