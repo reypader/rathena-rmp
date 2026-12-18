@@ -101,7 +101,7 @@ OnInit:
 	sleep2 2000;
 	npctalk "Miriam: Everyone, please move carefully.", .@miriam1$;
 	sleep2 2000;
-	npctalk "Magi: Something hot and dusty...", .@maggi1$;
+	npctalk "Maggi: Something hot and dusty...", .@maggi1$;
 	cutin "4job_maggi_02.PNG",2;
 	cloakoffnpcself( .@maggi1$ );
 	cloakoffnpcself( .@mark1$ );
@@ -181,7 +181,7 @@ OnInstanceInit:
 	cloakoffnpcself( .@mark3$ );
 	cloakoffnpcself( .@tamarin3$ );
 	sleep2 2000;
-	npctalk "Magi: My legs look really worn out...", .@maggi3$;
+	npctalk "Maggi: My legs look really worn out...", .@maggi3$;
 	sleep2 2000;
 	npctalk "Mark: Everyone be careful.", .@mark3$;
 	sleep2 2000;
@@ -240,7 +240,7 @@ OnEvent5:
 	enablenpc .@tamarin4$;
 	sleep2 500;
 	enablenpc .@ashtoad2$;
-	mapannounce 'map_name$, "Magi: Aaaah!!!", bc_map, 0xB7EE,FW_NORMAL,16;
+	mapannounce 'map_name$, "Maggi: Aaaah!!!", bc_map, 0xB7EE,FW_NORMAL,16;
 	sleep2 500;
 	enablenpc .@maggi4$;
 	enablenpc .@mark4$;
@@ -277,14 +277,14 @@ OnMobDead:
 	npctalk "Tamarin: I did it!!!", .@tamarin4$;
 	disablenpc .@ashtoad2$;
 	sleep2 2000;
-	npctalk "Magi: This way too!!", .@maggi4$;
+	npctalk "Maggi: This way too!!", .@maggi4$;
 	disablenpc .@ashtoad3$;
 	sleep2 2000;
 	npctalk "Miriam: Huh... It wasn't a great monster, but it would have been dangerous for ordinary merchants.", .@miriam4$;
 	disablenpc .@ashtoad1$;
 	sleep2 2000;
 	cloakoffnpcself( .@maram4$ );
-	npctalk "Maram : " + strcharinfo(0) + ", are you okay?", .@maram4$;
+	npctalk "Maram: " + strcharinfo(0) + ", are you okay?", .@maram4$;
 	sleep2 2000;
 	npctalk "Miriam: You're late! Maram!!!", .@miriam4$;
 	sleep2 2000;
@@ -324,7 +324,7 @@ OnMobDead:
 	sleep2 2000;
 	npctalk "Miriam: What do you mean...", .@miriam4$;
 	sleep2 2000;
-	npctalk "Miriam : " + strcharinfo(0) + " , from now on, just keep going down until you reach a fork in the road.", .@miriam4$;
+	npctalk "Miriam: " + strcharinfo(0) + ", from now on, just keep going down until you reach a fork in the road.", .@miriam4$;
 	sleep2 2000;
 	npctalk "Miriam: It would be nice if monsters didn't appear, but...", .@miriam4$;
 	sleep2 1000;
@@ -367,7 +367,7 @@ OnMobDead:
 	sleep2 2000;
 	npctalk "Maram: How long will the maze of Oz endure...", .@maram$;
 	sleep2 3000;
-	mapannounce 'map_name$, "??? : Ugh!!!!!", bc_map, 0x00B7EE,FW_NORMAL,16;
+	mapannounce 'map_name$, "???: Ugh!!!!!", bc_map, 0x00B7EE,FW_NORMAL,16;
 	sleep2 2000;
 	npctalk "Maram: What is this voice?!?!?!?!?", .@maram$;
 	sleep2 2000;
@@ -421,7 +421,7 @@ OnStart:
 	'mob_count_oz = 0;
 	.@npc_name$ = instance_npcname("Imril#ozmd6");
 	monster 'map_name$,64,164,"Ash Toad",21295,1, .@npc_name$ + "::OnMobDead"; // EP18_ASH_TOAD
-	monster 'map_name$,62,161,"rake hand",21296,1, .@npc_name$ + "::OnMobDead"; // EP18_RAKEHAND
+	monster 'map_name$,62,161,"Rakehand",21296,1, .@npc_name$ + "::OnMobDead"; // EP18_RAKEHAND
 	end;
 
 OnMobDead:
@@ -573,7 +573,7 @@ OnInstanceInit:
 OnTouch_:
 	getmapxy .@map$,.@x,.@y, BL_NPC;
 	monster 'map_name$,.@x-1,.@y,"Ash Toad",21295,1;	// EP18_ASH_TOAD
-	monster 'map_name$,.@x+1,.@y,"Rake Hand",21296,1;	// EP18_RAKEHAND
+	monster 'map_name$,.@x+1,.@y,"Rakehand",21296,1;	// EP18_RAKEHAND
 	cloakonnpcself();
 	end;
 }

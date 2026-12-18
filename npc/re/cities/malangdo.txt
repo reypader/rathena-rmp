@@ -294,7 +294,7 @@ malangdo,147,117,3	script	Innkeeper#malang	554,{
 	case 1:
 		mes "[Innkeeper]";
 		mes "Eh?";
-		mes "Uh, sure you can use this hammock if you give me ^FF00005 Malangdo Cans^000000.";
+		mes "Uh, sure you can use this hammock if you give me ^FF00005 Malangdo Canned Specialties^000000.";
 		next;
 		switch(select("Here you go.:Never mind.")) {
 		case 1:
@@ -383,7 +383,7 @@ malangdo,216,168,3	script	Cat Trainer#mal1	558,0,8,{
 	mes "[Cat Trainer]";
 	mes "It is such a rare item!";
 	mes "I can barely get it.";
-	mes "But these cudly cats can't resist it~";
+	mes "But these cuddly cats can't resist it~";
 	next;
 	select("Where can I get ^FF0000Silvervine Fruit^000000?");
 	mes "[Cat Trainer]";

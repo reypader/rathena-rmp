@@ -36,7 +36,7 @@ prt_church,97,100,4	script	Wedding Staff#w	71,{
 			mes "[Marry Happy]";
 			mes "Sorry but you can't get married right now.";
 			mes "The wedding is only available for subscribed players.";
-			mes "But if you have a ^FF0000Marriage Covenant^000000, then you'll be able to get married!";
+			mes "But if you have a ^FF0000Written Oath Of Marriage^000000, then you'll be able to get married!";
 			goto L_End;
 		}
 
@@ -86,7 +86,7 @@ prt_church,97,100,4	script	Wedding Staff#w	71,{
 		mes "conduct wedding ceremonies,";
 		mes "but he's no longer able to do";
 		mes "so because of his royal duties";
-		mes "and freneticly paced schedule.";
+		mes "and frenetically paced schedule.";
 		next;
 		mes "[Marry Happy]";
 		mes "Bishop Vomars, the bishop";
@@ -201,7 +201,7 @@ prt_church,97,100,4	script	Wedding Staff#w	71,{
 		if (VIP_SCRIPT) {
 			mes "[Marry Happy]";
 			mes "^FF0000Wait!^000000";
-			mes "^FF0000If your account in not a premium, you must have a Marriage Covenant to get married.^000000";
+			mes "^FF0000If your account is not a premium, you must have a Written Oath Of Marriage to get married.^000000";
 			mes "^FF0000Please check the current state of your account, and the one of your lover, before register for a wedding.^000000";
 			next;
 		}
@@ -210,9 +210,9 @@ prt_church,97,100,4	script	Wedding Staff#w	71,{
 			mes "So you'd like to get married?";
 			mes "As a groom, you need to prepare";
 			if (.@covenant) {
-				mes "^3377FF1 Tuxedo^000000 and give me your ^3377FF1 Marriage Covenant^000000.";
+				mes "^3377FF1 Tuxedo^000000 and give me your ^3377FF1 Written Oath Of Marriage^000000.";
 				mes "Brides have to provide their own Wedding Dresses and pay a fee";
-				mes "of 1,200,000 zeny or also bring a Marriage Covenant.";
+				mes "of 1,200,000 zeny or also bring a Written Oath Of Marriage.";
 			} else {
 				mes "^3377FF1 Tuxedo^000000 and pay ^3377FF1,300,000 zeny^000000.";
 				mes "Brides have to provide their own Wedding Dresses and pay a fee";
@@ -223,9 +223,9 @@ prt_church,97,100,4	script	Wedding Staff#w	71,{
 			mes "So you'd like to get married?";
 			mes "As a bride, you need to prepare";
 			if (.@covenant) {
-				mes "^3377FF1 Wedding Dress^000000 and give me your ^3377FFMarriage Covenant^000000.";
+				mes "^3377FF1 Wedding Dress^000000 and give me your ^3377FFWritten Oath Of Marriage^000000.";
 				mes "Grooms must bring a Tuxedo and pay";
-				mes "1,300,000 zeny or also bring a Marriage Covenant.";
+				mes "1,300,000 zeny or also bring a Written Oath Of Marriage.";
 			} else {
 				mes "^3377FF1 Wedding Dress^000000 and pay a fee of 1,200,000 zeny. Grooms must";
 				mes "bring a Tuxedo and pay 1,300,000 zeny to get married.";
@@ -242,7 +242,7 @@ prt_church,97,100,4	script	Wedding Staff#w	71,{
 		next;
 		mes "[Marry Happy]";
 		mes "The prospective bride and";
-		mes "groom must both complete";
+		mes "groom must both complete the";
 		mes "application process before";
 		mes "the wedding can take place.";
 		mes "Now, would you like to";
@@ -295,8 +295,8 @@ prt_church,97,100,4	script	Wedding Staff#w	71,{
 					mes "[Marry Happy]";
 					mes "I'm sorry, but all brides";
 					mes "must pay the 1,200,000";
-					mes "zeny fee or bring a Marriage";
-					mes "Covenant to proceed with the";
+					mes "zeny fee or bring a Written Oath Of";
+					mes "Marriage to proceed with the";
 					mes "wedding ceremony. Perhaps";
 					mes "you could ask your partner";
 					mes "to help you with the funds?";
@@ -318,7 +318,7 @@ prt_church,97,100,4	script	Wedding Staff#w	71,{
 					mes "[Marry Happy]";
 					mes "I'm sorry, but you don't";
 					mes "have the 1,300,000 zeny";
-					mes "or the Marriage Covenant";
+					mes "or the Written Oath Of Marriage";
 					mes "that all grooms must pay";
 					mes "for the wedding ceremony.";
 					mes "Did you misplace your money?";
@@ -666,9 +666,9 @@ prt_church,100,128,4	script	Bishop#w	60,{
 			}
 			mes "[Vomars]";
 			mes "You must apply for";
-			mes "marriage with Happy Marry";
+			mes "marriage with Marry Happy";
 			mes "before you can get married.";
-			mes "Happy Marry will let you know";
+			mes "Marry Happy will let you know";
 			mes "what else you'll need to do";
 			mes "to prepare for marriage.";
 			goto L_End;
@@ -791,7 +791,7 @@ prt_church,100,128,4	script	Bishop#w	60,{
 			if (strcharinfo(0) == $@wed_bride$) {
 				mes "[Vomars]";
 				mes "Hm? It appears that";
-				mes "Happy Marry still hasn't";
+				mes "Marry Happy still hasn't";
 				mes "received your marriage";
 				mes "application. Please speak";
 				mes "to her so that we can begin";

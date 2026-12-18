@@ -67,14 +67,14 @@ geffen_in,176,105,4	script	Master Velofos	1_M_WIZARD,{
 	mes "[Master Velofos]";
 	mes "By the way, what brings you to me today?";
 	next;
-	switch (select("Nothing.:Do you know the Reading Spell Book?:What's the Freezing Spell?:Can I have a Magic Book?:Can I use the Reading Spell Book without the Freezing Spell?:About the Ultimate Magic Book")) {
+	switch (select("Nothing.:Do you know the Reading Spellbook?:What's the Freeze Spell?:Can I have a Magic Book?:Can I use the Reading Spellbook without the Freeze Spell?:About the Ultimate Magic Book")) {
 	case 1:
 		mes "[Master Velofos]";
 		mes "Hah! You're silly.";
 		close;
 	case 2:
 		mes "[Master Velofos]";
-		mes "Reading Spell Book literally means 'read a spell book.' Do you know how to use Magic Books?";
+		mes "Reading Spellbook literally means 'read a spell book.' Do you know how to use Magic Books?";
 		next;
 		switch (select("Yes, I do.:No, I don't.")) {
 		case 1:
@@ -89,7 +89,7 @@ geffen_in,176,105,4	script	Master Velofos	1_M_WIZARD,{
 			mes "Let's compare a spell on a scroll to a wire. When the wire is used to open a door or do something else, it's bent and crushed, losing its original shape. A spell from a Magic Book is more like a shape memory alloy.";
 			next;
 			mes "[Master Velofos]";
-			mes "Huh, don't you now what shape memory alloy is? Eh, just remember this: a wire made from shape memory alloy restores its shape over time.";
+			mes "Huh, don't you know what shape memory alloy is? Eh, just remember this: a wire made from shape memory alloy restores its shape over time.";
 			next;
 			mes "[Master Velofos]";
 			mes "Like the alloy, a spell on a Magic Book remains after a use, although reusing the spell has a downtime for its restoration.";
@@ -147,15 +147,15 @@ geffen_in,176,105,4	script	Master Velofos	1_M_WIZARD,{
 			mes "Even if you create one, its power will be beyond your capacity.";
 			next;
 			mes "[Master Velofos]";
-			mes "In order to use the Reading Spell Book, you must learn the Freezing Spell to bind magic.";
+			mes "In order to use the Reading Spellbook, you must learn the Freeze Spell to bind magic.";
 			close;
 		}
 	case 3:
 		mes "[Master Velofos]";
-		mes "The Freezing Spell is used for Magic Binding. It helps you to insert a magic spell to a circle.";
+		mes "The Freeze Spell is used for Magic Binding. It helps you to insert a magic spell to a circle.";
 		next;
 		mes "[Master Velofos]";
-		mes "Circles of magic work organically with each other. When you use the Freezing Spell to bind a spell, the spell won't activate until you cast the release spell.";
+		mes "Circles of magic work organically with each other. When you use the Freeze Spell to bind a spell, the spell won't activate until you cast the release spell.";
 		next;
 		mes "[Master Velofos]";
 		mes "Of course, binding a spell continuously consumes your mana, but it consumes less mana than conventional magic spells.";
@@ -240,10 +240,10 @@ geffen_in,176,105,4	script	Master Velofos	1_M_WIZARD,{
 				mes "He's been taking a great interest in the ancient Magic Books.";
 				next;
 				mes "[Master Velofos]";
-				mes "I didn't support him or give him any advice for his research since I thought he'd give on it pretty quickly, but...";
+				mes "I didn't support him or give him any advice for his research since I thought he'd give up on it pretty quickly, but...";
 				next;
 				mes "[Master Velofos]";
-				mes "If he's discovered anything useful, maybe it can helpful to you.";
+				mes "If he's discovered anything useful, maybe it can be helpful to you.";
 				next;
 				select("Where's Galfos now?");
 				mes "[Master Velofos]";
@@ -298,7 +298,7 @@ geffen_in,175,112,4	script	Lea	2_F_MAGICMASTER,{
 			mes "[Lea]";
 			mes "What kind of Magic Book do you want?";
 			next;
-			set .@i, select("Let me think.:Magic Book (Storm Gust):Magic Book (Lord of Vermillion):Magic Book (Meteor Storm)")-1;
+			set .@i, select("Let me think.:Spell Book(Storm Gust):Spell Book(Lord of Vermilion):Spell Book(Meteor Storm)")-1;
 			mes "[Lea]";
 			if (!.@i) {
 				mes "No problem.";
@@ -331,7 +331,7 @@ geffen_in,175,112,4	script	Lea	2_F_MAGICMASTER,{
 			mes "[Lea]";
 			mes "What kind of Magic Book do you want?";
 			next;
-			set .@i, select("Let me think.:Magic Book (Drain Life):Magic Book (Jack Frost):Magic Book (Earth Strain):Magic Book (Crimson Rock):Magic Book (Chain Lightning)")-1;
+			set .@i, select("Let me think.:Spell Book(Drain Life):Spell Book(Jack Frost):Spell Book(Earth Strain):Spell Book(Crimson Rock):Spell Book(Chain Lightning)")-1;
 			mes "[Lea]";
 			if (!.@i) {
 				mes "No problem.";
@@ -386,7 +386,7 @@ geffen_in,175,112,4	script	Lea	2_F_MAGICMASTER,{
 			mes "Well... why don't you practice a little longer before that?";
 			next;
 			mes "[Lea]";
-			mes "In order to obtain the Ultimate Magic Book, you must reach Level 140 and learn Tetera Bolt and Comet.";
+			mes "In order to obtain the Ultimate Magic Book, you must reach Level 140 and learn Tetra Vortex and Comet.";
 			next;
 			mes "[Lea]";
 			mes "That book can't be used by just anyone, you know?";
@@ -442,7 +442,7 @@ mid_camp,255,244,4	script	Galfos	4_M_JOB_WIZARD,{
 		mes "Why, are you interested too?";
 		mes "I didn't know someone would actually take an interest in that book. Yes, I'm studying that magic book. How did you find that out?";
 		next;
-		select("You're Velof's brother, right?");
+		select("You're Velofos's brother, right?");
 		mes "[Galfos]";
 		mes "Yes, I'm Galfos, and Velofos is my brother.";
 		next;
@@ -620,7 +620,7 @@ dic_in01,25,190,0	script	Mysterious Documents	CLEAR_NPC,{
 					mes "You already own this document.";
 					close;
 				}
-				mes "^660066The essence of flame can be refined on stable ground on the 1st floor of the Thor's Volcano Dungeon. 10 Love Coals are necessary to refine the essence.^000000";
+				mes "^660066The essence of flame can be refined on stable ground on the 1st floor of the Thor's Volcano Dungeon. 10 Live Coals are necessary to refine the essence.^000000";
 				mes "^660066According to Humans' information, this essence constitutes one of the four natural elements.^000000";
 				next;
 				mes "You have discovered the ^990099Flame Essence Creation Method^000000. Please check your Quest window for more details.";
@@ -638,7 +638,7 @@ dic_in01,25,190,0	script	Mysterious Documents	CLEAR_NPC,{
 					mes "You already own this document.";
 					close;
 				}
-				mes "^660066I succeeded in refining the essence of glacier deep inside the 3rd floor of the Ice Cave. If you'd like to try, prepare 10 Ice Hearts and go to the following location.^000000";
+				mes "^660066I succeeded in refining the essence of glacier deep inside the 3rd floor of the Ice Cave. If you'd like to try, prepare 10 Glacial Hearts and go to the following location.^000000";
 				next;
 				mes "You have discovered the ^990099Glacier Essence Creation Method^000000. Please check your Quest window for more details.";
 				specialeffect2 EF_STEAL;

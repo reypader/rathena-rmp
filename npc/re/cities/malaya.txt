@@ -408,7 +408,7 @@ malaya,270,59,4	script	Port Guard#ma03	570,{
 	mes "Buwaya don't come to the village often but there are cases when they snatch people in the boxes they carry at night.";
 	next;
 	mes "[Port Guard]";
-	mes "Huh?! And it says here that a monster named Wokwok especially visits the village often at night and should be avoided.";
+	mes "Huh?! And it says here that a monster named Wakwak especially visits the village often at night and should be avoided.";
 	next;
 	switch(select("I see.:Is there any way to prevent them from coming?")) {
 	case 1:
@@ -420,7 +420,7 @@ malaya,270,59,4	script	Port Guard#ma03	570,{
 		mes "They say you can attack Buwaya's weak point inside the box they carry if you ever get caught in one.";
 		next;
 		mes "[Port Guard]";
-		mes "And you should run into the nearest building when you hear Wokwoks wings fluttering from afar.";
+		mes "And you should run into the nearest building when you hear Wakwak's wings fluttering from afar.";
 		next;
 		emotion ET_SCRATCH;
 		mes "[Port Guard]";
@@ -454,7 +454,7 @@ malaya,88,252,4	script	Little Girl#ma04	576,{
 	next;
 	select("What is this fairy?");
 	mes "[Little Girl]";
-	mes "Encan'to! Encan'to fairies live in big trees or rocks in the forest. There are boy fairies and girl fairies...";
+	mes "Engkanto! Engkanto fairies live in big trees or rocks in the forest. There are boy fairies and girl fairies...";
 	next;
 	mes "[Little Girl]";
 	mes "But boy fairies are prettier. Why is that?";
@@ -464,7 +464,7 @@ malaya,88,252,4	script	Little Girl#ma04	576,{
 malaya,219,92,6	script	Little Kid#ma05	577,{
 	if (malaya_hi < 10) {
 		mes "[Little Kid]";
-		mes "My mom told me not to play outside because its dangerous. Why?";
+		mes "My mom told me not to play outside because it's dangerous. Why?";
 		close;
 	} else if (malaya_hi < 20) {
 		mes "[Little Kid]";
@@ -476,13 +476,13 @@ malaya,219,92,6	script	Little Kid#ma05	577,{
 	}
 	if (rand(1,3) == 2) {
 		mes "[Little Kid]";
-		mes "I heard someone took Jejelings hat in Baryo Mahiwaga.";
+		mes "I heard someone took Jejeling's hat in Baryo Mahiwaga.";
 		next;
 		mes "[Little Kid]";
 		mes "Why would someone steal a monster's hat? "+getd("$ma_name0"+rand(1,6)+"$")+" must be desperate.";
 		next;
 		mes "[Little Kid]";
-		mes "Oh wait! This was suppose to be a secret. Shsh! Please pretend you didn't hear me.";
+		mes "Oh wait! This was supposed to be a secret. Shsh! Please pretend you didn't hear me.";
 		close;
 	}
 	mes "[Little Kid]";
@@ -505,7 +505,7 @@ malaya,363,283,4	script	Local#ma06	582,{
 		mes "Hmm... is it time to be careful of the witches' curse?";
 		next;
 		mes "[Local]";
-		mes "Beware of Mongkukurums needle, foreigner.";
+		mes "Beware of Mangkukulam's needle, foreigner.";
 		close;
 	} else if (malaya_hi < 20) {
 		mes "[Local]";
@@ -519,7 +519,7 @@ malaya,363,283,4	script	Local#ma06	582,{
 	switch(rand(1,6)) {
 	case 1:
 		mes "[Local]";
-		mes "Be careful walking around the village at night. "+.@name$+" was taken down by Wokwok.";
+		mes "Be careful walking around the village at night. "+.@name$+" was taken down by Wakwak.";
 		close;
 	case 2:
 		mes "[Local]";
@@ -527,35 +527,35 @@ malaya,363,283,4	script	Local#ma06	582,{
 		close;
 	case 3:
 		mes "[Local]";
-		mes "Have you ever seen Bongisungisu? I heard "+.@name$+" is hunting down Bongisungisus.";
+		mes "Have you ever seen Bungisngis? I heard "+.@name$+" is hunting down Bungisngis.";
 		close;
 	case 4:
 		mes "[Local]";
-		mes "If you plan to go out of the village, be careful of Tiucknuc. "+.@name$+" is said to be tricked by Tiucknuc and had to go to the hospital.";
+		mes "If you plan to go out of the village, be careful of Tiyanak. "+.@name$+" is said to be tricked by Tiyanak and had to go to the hospital.";
 		close;
 	case 5:
 	case 6:
 		break;
 	}
 	mes "[Local]";
-	mes "The village is chaotic these days. Looks like Mongkukurum is back in the village.";
+	mes "The village is chaotic these days. Looks like Mangkukulam is back in the village.";
 	next;
-	select("Mongkukurum?");
+	select("Mangkukulam?");
 	mes "[Local]";
 	mes "A monster that is also called witch. Looks like a person and also wears clothes.";
 	next;
 	mes "[Local]";
-	mes "Mongkukurum makes a doll out of the people it sees and curses it with needles.";
+	mes "Mangkukulam makes a doll out of the people it sees and curses it with needles.";
 	next;
 	select("Is there a way to recognize this monster?");
 	mes "[Local]";
-	mes "There is one way. All Mongkukurum have red eyes.";
+	mes "There is one way. All Mangkukulam have red eyes.";
 	next;
 	mes "[Local]";
 	mes "You can recognize them by their eyes but! You must remember one thing.";
 	next;
 	mes "[Local]";
-	mes "You will be captivated by Mongkukurum if you stare at their eyes too long.";
+	mes "You will be captivated by Mangkukulam if you stare at their eyes too long.";
 	next;
 	mes "[Local]";
 	mes "Never ever stare into their eyes for too long.";
@@ -609,7 +609,7 @@ malaya,63,185,4	script	Woman#ma08	583,{
 		close;
 	} else if (malaya_hi < 20) {
 		mes "[Woman]";
-		mes "Im worried about the children. I hope they aren't terrified from whats going on in the village.";
+		mes "I'm worried about the children. I hope they aren't terrified from what's going on in the village.";
 		close;
 	}
 	if (rand(1,3) == 2) {
@@ -638,7 +638,7 @@ malaya,63,185,4	script	Woman#ma08	583,{
 			break;
 		case 4:
 			mes "[Woman]";
-			mes "At the Tool Store, 'Ill buy the needle and thread! You buy the hay to lose the needle in.'";
+			mes "At the Tool Store, 'I'll buy the needle and thread! You buy the hay to lose the needle in.'";
 			next;
 			mes "[Woman]";
 			mes .@name$+" said that and was kicked out of the Tool Store.";
@@ -671,7 +671,7 @@ malaya,63,185,4	script	Woman#ma08	583,{
 	next;
 	select("Why?");
 	mes "[Woman]";
-	mes "There is a monster named Tiucknuc that roams around outside of the village and cries after transforming himself into a baby.";
+	mes "There is a monster named Tiyanak that roams around outside of the village and cries after transforming himself into a baby.";
 	next;
 	mes "[Woman]";
 	mes "But when kind travelers pick up the baby, it turns back into its original form and attacks.";

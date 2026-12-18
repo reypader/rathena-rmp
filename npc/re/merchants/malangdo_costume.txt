@@ -1366,7 +1366,7 @@ mal_in01,20,107,3	script	Lace La Zard#cos_ect	4_FROG,{
 		break;
 	default:
 		mes "[Lace La Zard]";
-		mes "I need to have a look at it to check for upgrading posibility..";// custom
+		mes "I need to have a look at it to check for upgrading possibility..";// custom
 		close;
 	}
 
@@ -1404,11 +1404,11 @@ mal_in01,20,107,3	script	Lace La Zard#cos_ect	4_FROG,{
 		25842, 29654, "Increases damage of Eswhoo by 20%.",	// SoulReaperStone_Robe	Soulreaper_Robe
 		25849, 29658, "Increases damage of Falling Star, Solar Burst and Full Moon Kick by 20%.",	// StarEmperorStone_Garment	Staremperor_Robe
 		25853, 29662, "Increases damage of Swirling Petal by 25%.",	// KagerouStone_Robe	KagerouStone_Robe_
-		25854, 29663, "Increases damage of Flaming Petals by 20%.",	// OboroStone_Robe	OboroStone_Robe_
+		25854, 29663, "Increases damage of Crimson Fire Petal by 20%.",	// OboroStone_Robe	OboroStone_Robe_
 		25858, 29667, "Increases damage of Hammer of God and Round Trip by 20%.",	// GunslingerStone_Robe	Rebellion_Robe
 		25862, 29671, "Increases damage of Picky Peck and Catnip Meteor by 20%.",	// DoramStone_Robe	DoramStone_Robe_
 		1000011, 310003, "Increases damage of Aimed Bolt by 15%.",	// RangerStone_II_Garment	Ranger_Robe2
-		1000015, 310007, "Increases damage of Arms Cannon by 15%.",	// MechanicStone_II_Garment	Mechanic_Robe2
+		1000015, 310007, "Increases damage of Arm Cannon by 15%.",	// MechanicStone_II_Garment	Mechanic_Robe2
 		1000019, 310011, "Increases damage of Judex by 15%.",	// ArchbishopStone_II_Garment	Archbishop_Robe2
 		1000213, 310180, "Increases damage of Comet by 15%.",	// WarlockStone_Robe2	Warlock_Robe2
 		1000217, 310184, "Increases damage of Ray of Genesis by 15%.",	// RoyalGuardStone_Robe2	RoyalGuard_Robe2
@@ -1456,7 +1456,7 @@ mal_in01,20,107,3	script	Lace La Zard#cos_ect	4_FROG,{
 		delequip .@part;
 		mes "[Lace La Zard]";
 		mes "Beautiful!!";
-		mes "Did I really made this myself?!!!";
+		mes "Did I really make this myself?!!!";
 		.@card[0] = .@enchant;
 	}
 	else {

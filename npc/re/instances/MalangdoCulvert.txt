@@ -33,14 +33,14 @@ mal_in01,172,28,2	script	Albo#mal	561,{
 	if (BaseLevel < 90) {
 		mes "[Albo]";
 		mes "Who are you?";
-		mes "We don't need a weaking!!";
+		mes "We don't need a weakling!!";
 		close;
 	}
 	setarray .@quests[0],12271,12272,12273,12274;
 	setarray .@names$[0],
 		"General Culvert Daily Service","^990000Hard Culvert Daily Service^000000",
 		"General Culvert Weekly Service","^990000Hard Culvert Weekly Service^000000";
-	set .@menu$,"Why are doing this job?:";
+	set .@menu$,"Why are you doing this job?:";
 	for(set .@i,0; .@i<4; set .@i,.@i+1) {
 		if (checkquest(.@quests[.@i],PLAYTIME) > -1) {
 			set .@status[.@i],2;
@@ -63,7 +63,7 @@ mal_in01,172,28,2	script	Albo#mal	561,{
 		mes "We used to be the henchmen of Mr. Missing! We almost became guards of such a historic site.";
 		next;
 		mes "[Albo]";
-		mes "However, when sea water flooded all precious the resources, my dream... all my dreams melted away...";
+		mes "However, when sea water flooded all the precious resources, my dream... all my dreams melted away...";
 		next;
 		mes "[Albo]";
 		mes "We do not forgive the seafood that invaded our territory. I'll eat them with spicy paste!!!";
@@ -369,17 +369,17 @@ mal_in01,160,34,4	script	Missing, the Cleaner	545,{
 		next;
 		mes "[Missing, the Cleaner]";
 		mes "What is also important is you must";
-		mes "have a Seagod Protection with you.";
+		mes "have a Sea God's Call with you.";
 		next;
 		mes "[Missing, the Cleaner]";
 		mes "Don't forget! I will not open the";
-		mes "door if you do not have Seagod Protection!";
+		mes "door if you do not have Sea God's Call!";
 		set in_canal_n,1;
 		close;
 	}
 	if (rentalcountitem(6436) == 0) {
 		mes "[Missing, the Cleaner]";
-		mes "You don't look like you have Seagod Protection. I can't open door at the moment!";
+		mes "You don't look like you have Sea God's Call. I can't open door at the moment!";
 		close;
 	}
 	set .@party_id,getcharid(1);
@@ -586,7 +586,7 @@ function	script	F_mal_missing	{
 	switch(select("Wait! Not yet!:Okay, let's start again!")) {
 	case 1:
 		mes "[Missing, the Cleaner]";
-		mes "You're still slow! Talk to me again whenever your're ready.";
+		mes "You're still slow! Talk to me again whenever you're ready.";
 		close;
 	case 2:
 		mes "[Missing, the Cleaner]";
@@ -730,12 +730,12 @@ OnEnable:
 		case 5: setarray .@c[0],71,76,79,84; break;
 		case 6: setarray .@c[0],54,97,62,105; break;
 	}
-	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Abysmal Crab",2176,rand(1,3),.@label$;
-	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Abysmal Marse",2175,rand(1,3),.@label$;
-	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Ancient Vadon",2174,rand(1,3),.@label$;
-	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Abysmal Shellfish",2178,rand(1,3),.@label$;
-	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Ancient Kukre",2179,rand(1,3),.@label$;
-	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Abysmal Cornutus",2177,rand(1,3),.@label$;
+	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Deep Sea Crab",2176,rand(1,3),.@label$;
+	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Deep Sea Marse",2175,rand(1,3),.@label$;
+	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Deep Sea Vadon",2174,rand(1,3),.@label$;
+	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Deep Sea Shellfish",2178,rand(1,3),.@label$;
+	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Deep Sea Kukre",2179,rand(1,3),.@label$;
+	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Deep Sea Cornutus",2177,rand(1,3),.@label$;
 	specialeffect EF_MAPPILLAR2,ALL_SAMEMAP; //currently broken
 	getmapxy(.@map$,.@x,.@y,BL_NPC);
 	getpartymember 'party_id,2;
@@ -855,7 +855,7 @@ OnMyMobDead:
 		mes "That funny-looking fish seems to be one of Coelacanths living around here. This is my first time seeing one coming here alone!";
 		next;
 		mes "[Missing, the Cleaner]";
-		mes "I'll clean up the remains. Go pack and leave! Enterance is located on the other side, look for it!";
+		mes "I'll clean up the remains. Go pack and leave! Entrance is located on the other side, look for it!";
 		next;
 	} else if (.@i$ == "h") {
 		mes "[Missing, the Cleaner]";
@@ -994,12 +994,12 @@ OnEnable:
 		case 9: setarray .@c[0],96,70,104,78; break;
 		case 10: setarray .@c[0],111,46,119,54; break;
 	}
-	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Ancient Marc",2182,rand(2,3),.@label$;
-	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Ancient Sword Fish",2181,rand(2,3),.@label$;
-	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Ancient Strouf",2180,rand(2,3),.@label$;
-	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Mutant Anolian",2183,rand(2,3),.@label$;
-	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Abysmal Obeaune",2184,rand(2,3),.@label$;
-	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Metamorphous Kapha",2185,rand(2,3),.@label$;
+	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Deep Sea Marc",2182,rand(2,3),.@label$;
+	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Deep Sea Sword Fish",2181,rand(2,3),.@label$;
+	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Deep Sea Strouf",2180,rand(2,3),.@label$;
+	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Deep Sea Anolian",2183,rand(2,3),.@label$;
+	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Deep Sea Obeaune",2184,rand(2,3),.@label$;
+	areamonster .@map$,.@c[0],.@c[1],.@c[2],.@c[3],"Deep Sea Kapha",2185,rand(2,3),.@label$;
 	specialeffect EF_MAPPILLAR2,ALL_SAMEMAP; //currently broken
 	initnpctimer;
 	end;

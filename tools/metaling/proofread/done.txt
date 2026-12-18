@@ -303,3 +303,16 @@ npc/quests/skills/mage_skills.txt  # wave 8
 npc/quests/mage_solution.txt  # wave 8
 npc/re/quests/quests_malangdo.txt  # wave 8
 npc/re/quests/quests_malaya.txt  # wave 8
+npc/re/quests/magic_books.txt  # wave 8
+npc/other/mail.txt  # wave 8
+npc/re/cities/malangdo.txt  # wave 8
+npc/re/guides/guides_malangdo.txt  # wave 8
+npc/re/merchants/malangdo_costume.txt  # wave 8
+npc/re/instances/MalangdoCulvert.txt  # wave 8
+npc/re/cities/malaya.txt  # wave 8
+npc/re/guides/guides_malaya.txt  # wave 8
+npc/re/warps/cities/malaya.txt  # wave 8
+npc/cities/manuk.txt  # wave 8
+npc/other/marriage.txt  # wave 8
+npc/re/instances/MazeofOz.txt  # wave 8
+npc/re/jobs/3-1/mechanic.txt  # wave 8
