@@ -226,7 +226,7 @@ lighthalzen,321,218,4	script	Ohno Tohiro#1	4_M_RASWORD,{
 			mes "Hush, speak quietly. People around here may hear us. Do you have it or not?";
 			next;
 			mes "[Ohno Tohiro]";
-			mes "Don't ask me why I need it. Just bring me 10 research charts. Then, I'll send you to the tomb of honor for nothing. What you do think?";
+			mes "Don't ask me why I need it. Just bring me 10 research charts. Then, I'll send you to the tomb of honor for nothing. What do you think?";
 			next;
 			if (select( "Go back to the previous menu.", "Hand over 10 research charts." ) == 1) {
 				mes "[Ohno Tohiro]";
@@ -418,7 +418,7 @@ lighthalzen,319,213,4	script	Veteran Adventurer#JCv2	4_M_MELODY,2,2,{
 		6471,300;	// Ghost Chill
 	.@color$[0] = countitem(6820) < 200 ? "^777777" : "^000000";
 	.@color$[1] = countitem(6820) < 300 ? "^777777" : "^000000";
-	.@s = select( "Listen to the story.", .@color$[0] + "1 Will of Warrior (200 Energy pieces)", .@color$[0] + "1 Blood Thirst (200 energy pieces)", .@color$[1] + "1 Ghost Chill (300 energy pieces)^000000" ) - 2;
+	.@s = select( "Listen to the story.", .@color$[0] + "1 Warrior's Will (200 Energy Fragments)", .@color$[0] + "1 Blood Thirst (200 Energy Fragments)", .@color$[1] + "1 Chills Of Death (300 Energy Fragments)^000000" ) - 2;
 	if (.@s == -1) {
 		emotion ET_QUESTION;
 		mes "[Veteran Adventurer]";
@@ -453,7 +453,7 @@ lighthalzen,319,213,4	script	Veteran Adventurer#JCv2	4_M_MELODY,2,2,{
 	}
 	.@s *= 2;
 	mes "[Veteran Adventurer]";
-	mes "^3300661 " + getitemname(.@items[.@s]) + "^000000 is exchanged with ^CC3333" + .@items[.@s+1] + " Energy Pieces^000000.";
+	mes "^3300661 " + getitemname(.@items[.@s]) + "^000000 is exchanged with ^CC3333" + .@items[.@s+1] + " Energy Fragments^000000.";
 	next;
 	if (select( "Exchange.", "Do not exchange." ) == 2) {
 		emotion ET_OTL;
@@ -485,11 +485,11 @@ lighthalzen,319,213,4	script	Veteran Adventurer#JCv2	4_M_MELODY,2,2,{
 OnTouch:
 	.@r = rand(4);
 	if (.@r == 0)
-		npctalk "I would like to exchange 1 Will of Warrior for 200 energy pieces.", "", bc_self;
+		npctalk "I would like to exchange 1 Warrior's Will for 200 Energy Fragments.", "", bc_self;
 	else if (.@r == 1)
-		npctalk "I would like to exchange 1 Ghost Chill with 300 energy pieces.", "", bc_self;
+		npctalk "I would like to exchange 1 Chills Of Death with 300 Energy Fragments.", "", bc_self;
 	else if (.@r == 2)
-		npctalk "I would like to exchange 1 Blood Thirst with 200 energy pieces.", "", bc_self;
+		npctalk "I would like to exchange 1 Blood Thirst with 200 Energy Fragments.", "", bc_self;
 	else {
 		emotion ET_OHNO;
 		npctalk "Oh!... Why is it so difficult to find pieces?", "", bc_self;
@@ -500,7 +500,7 @@ OnTouch:
 lighthalzen,312,296,4	script	Bully#JCv2	4_M_LGTPOOR,{
 	disable_items;
 	mes "[Bully]";
-	mes "Hey, buddy. Do you have some remaining Energy pieces? I'll exchange them with something appropriate if you want.";
+	mes "Hey, buddy. Do you have some remaining Energy Fragments? I'll exchange them with something appropriate if you want.";
 	next;
 	.@s = select(
 		"Listen to the story.",
@@ -796,7 +796,7 @@ lhz_dun_n,134,265,2	script	Wandering Mind#JCv2	4_CENERE,{
 				// custom text
 			default:
 				mes "Krr hehe... It's impossible... to reinforce... this power... The only way left is... to reset...";
-				mes "^FF0000*Mettle, Magic Spirit, Vigor, Bull's Eye, Adamantine, Benevolence";
+				mes "^FF0000*Mettle, Magic Essence, Acute, Master Archer, Adamantine, Affection";
 				mes "You can reinforce the enchantment level only when the equipment is enchanted.*^000000";
 				close;
 			}
@@ -1377,7 +1377,7 @@ lhz_dun_n,136,269,6	script	Sorrowful Soul's Mind#1	4_M_DEATH,{
 				mes "^006400ASPD + 1 per 5 refinement level increase^000000";
 				mes "^006400Increases MHP, MSP by 1% per 2 refinement level increase^000000";
 				mes "^006400Increases Arm Cannon damage by 5% per 2 refinement level increase.^000000";
-				mes "^006400Reduces Suicidal Destruction cooldown by 10 seconds per 4 refinement level increase.^000000";
+				mes "^006400Reduces Self Destruction cooldown by 10 seconds per 4 refinement level increase.^000000";
 				mes "^006400Type: Helmet Defense: 10^000000";
 				mes "^006400Location: Top Weight: 10^000000";
 				mes "^006400SLOT: 1^000000";
@@ -1394,13 +1394,13 @@ lhz_dun_n,136,269,6	script	Sorrowful Soul's Mind#1	4_M_DEATH,{
 				mes "^006400ATK + 4, MATK + 4 per each refinement level increase.^000000";
 				mes "^006400Increases MHP, MSP by 1% per 2 refinement level increase^000000";
 				mes "^006400Increases Triangle Shot damage by 25% per 2 refinement level increase.^000000";
-				mes "^006400Reduces Masquerade-unlock key, Enervation cooldown by 1 second when your character's refinement level reaches 6.^000000";
+				mes "^006400Reduces Masquerade-Unlucky, Enervation cooldown by 1 second when your character's refinement level reaches 6.^000000";
 				mes "^006400Reduces Masquerade-Laziness, Weakness cooldown by 1 second when your character's refinement level reaches 8.^000000";
 				mes "^006400Reduces Masquerade-Ignorance, Gloomy cooldown by 1 second when your character's refinement level reaches 10.^000000";
 				mes "^006400Type: Helmet Defense: 10^000000";
 				mes "^006400Location: Top Weight: 10^000000";
 				mes "^006400SLOT: 1^000000";
-				mes "^006400Required Level: 170 Job: Shadow_Chaser^000000";
+				mes "^006400Required Level: 170 Job: Shadow Chaser^000000";
 				callsub S_Make,
 					18975,	// Old_Shadow_Handicraft
 					19965,	// C_Shadow_Handicraft
@@ -1412,7 +1412,7 @@ lhz_dun_n,136,269,6	script	Sorrowful Soul's Mind#1	4_M_DEATH,{
 				mes "^006400All State + 1^000000";
 				mes "^006400Increases ranged physical damage by 1% per each refinement level increase.^000000";
 				mes "^006400Increases MHP, MSP by 1% per 2 refinement level increase^000000";
-				mes "^006400Increases Arrow Vulcan damage by 20% per 2 refinement level increase.^000000";
+				mes "^006400Increases Vulcan Arrow damage by 20% per 2 refinement level increase.^000000";
 				mes "^006400Increases Severe Rainstorm damage by 5% per 2 refinement level increase.^000000";
 				mes "^006400Type: Helmet Defense: 10^000000";
 				mes "^006400Location: Top Weight: 10^000000";
@@ -1466,7 +1466,7 @@ lhz_dun_n,136,269,6	script	Sorrowful Soul's Mind#1	4_M_DEATH,{
 				mes "^006400ATK + 4, CRI + 2 per each refinement level increase.^000000";
 				mes "^006400Increases MHP, MSP by 1% per 2 refinement level increase^000000";
 				mes "^006400Increases Rampage Blaster damage by 15% per 2 refinement level increase.^000000";
-				mes "^006400Increases Lightning Shot damage by 20% per 2 refinement level increase.^000000";
+				mes "^006400Increases Ride In Lightening damage by 20% per 2 refinement level increase.^000000";
 				mes "^006400Type: Helmet Defense: 10^000000";
 				mes "^006400Location: Top Weight: 10^000000";
 				mes "^006400SLOT: 1^000000";
@@ -1482,7 +1482,7 @@ lhz_dun_n,136,269,6	script	Sorrowful Soul's Mind#1	4_M_DEATH,{
 				mes "^006400All State + 1 MDEF+ 5.^000000";
 				mes "^006400MATK + 1%, ATK + 4 per each refinement level increase.^000000";
 				mes "^006400Increases MHP, MSP by 1% per 2 refinement level increase^000000";
-				mes "^006400Increases Poison Burst damage by 15% per 2 refinement level increase.^000000";
+				mes "^006400Increases Poison Buster damage by 15% per 2 refinement level increase.^000000";
 				mes "^006400Increases Varetyr Spear damage by 20% per 2 refinement level increase.^000000";
 				mes "^006400Type: Helmet Defense: 10^000000";
 				mes "^006400Location: Top Weight: 10^000000";
@@ -1499,7 +1499,7 @@ lhz_dun_n,136,269,6	script	Sorrowful Soul's Mind#1	4_M_DEATH,{
 				mes "^006400All State + 1^000000";
 				mes "^006400Increases ranged physical damage by 1% per each refinement level increase.^000000";
 				mes "^006400Increases MHP, MSP by 1% per 2 refinement level increase^000000";
-				mes "^006400Increases Arrow Vulcan damage by 20% per 2 refinement level increase.^000000";
+				mes "^006400Increases Vulcan Arrow damage by 20% per 2 refinement level increase.^000000";
 				mes "^006400Increases Severe Rainstorm damage by 5% per 2 refinement level increase.^000000";
 				mes "^006400Type: Helmet Defense: 10^000000";
 				mes "^006400Location: Top Weight: 10^000000";
@@ -1535,11 +1535,11 @@ lhz_dun_n,136,269,6	script	Sorrowful Soul's Mind#1	4_M_DEATH,{
 				mes "^006400Increases critical damage by 1% and attack speed per each refinement level increase (Reduces attack delay 1%)^000000";
 				mes "^006400Increases MHP, MSP by 1% per 2 refinement level increase^000000";
 				mes "^006400Increases Cross Impact damage by 10% per 2 refinement level increase.^000000";
-				mes "^006400Increases Cross Reaper Slash damage by 20% per 2 refinement level increase.^000000";
+				mes "^006400Increases Cross Ripper Slasher damage by 20% per 2 refinement level increase.^000000";
 				mes "^006400Type: Helmet Defense: 10^000000";
 				mes "^006400Location: Top Weight: 10^000000";
 				mes "^006400SLOT: 1^000000";
-				mes "^006400Required Level: 170 Job: Guillotine_Cross^000000";
+				mes "^006400Required Level: 170 Job: Guillotine Cross^000000";
 				callsub S_Make,
 					18982,	// Old_Circlet_Of_Bone
 					19973,	// C_Circlet_Of_Bone
@@ -1565,7 +1565,7 @@ lhz_dun_n,136,269,6	script	Sorrowful Soul's Mind#1	4_M_DEATH,{
 				continue;
 			case 16:
 				mes "- " + .@item_name$[14] + "[1] -";
-				mes "^006400Legendary clock known to have been worn by those^000000 ^006400who fought bravely and were killed in the battle.";
+				mes "^006400Legendary cloak known to have been worn by those^000000 ^006400who fought bravely and were killed in the battle.";
 				mes "Increases MHP, MSP by 1% per 2 refinement level increase";
 				mes "ATK + 10 when your character's pure STR reaches 90.";
 				mes "(Additional ATK + 2 per each refinement level increase)";
@@ -1798,7 +1798,7 @@ OnTimer1000:
 	else if (.@npc_name$ == "#Chen_Liu_A2") {
 		.@talker_name$ = "#lhz_dun_talk_A20";
 		switch (rand(4)) {
-			case 0:  .@msg$ = "Enemies' faces... That's collegues' faces..."; break;
+			case 0:  .@msg$ = "Enemies' faces... That's colleagues' faces..."; break;
 			case 1:  .@msg$ = "St Capitolina Abbey... There's still a work to be done..."; break;
 			case 2:	 .@msg$ = "My wound is sewed up... What the hell they have done to me?.."; break;
 			default: .@msg$ = "Holy power... Power of the mind..."; break;
@@ -1819,7 +1819,7 @@ OnTimer1000:
 		switch (rand(5)) {
 			case 0:  .@msg$ = "Is Katrinn all right... I must protect..."; break;
 			case 1:  .@msg$ = "I must complete my mission... My orders..."; break;
-			case 2:	 .@msg$ = "Assasin Guild waits for me..."; break;
+			case 2:	 .@msg$ = "Assassin Guild waits for me..."; break;
 			case 3: .@msg$ = "I cannot believe I fell into a trap like this..."; break;
 			default: .@msg$ = "My eyes are blurred... I won't last long..."; break;
 		}
@@ -1837,7 +1837,7 @@ OnTimer1000:
 	else if (.@npc_name$ == "#Flamel_Emule_A2") {
 		.@talker_name$ = "#lhz_dun_talk_A16";
 		switch (rand(5)) {
-			case 0:  .@msg$ = "My family... Geneticists... gonna be so embarassed..."; break;
+			case 0:  .@msg$ = "My family... Geneticists... gonna be so embarrassed..."; break;
 			case 1:  .@msg$ = "I feel like... my consciousness... is no longer me..."; break;
 			case 2:	 .@msg$ = "My consciousness... is fading..."; break;
 			case 3:	 .@msg$ = "Now with the last remaining strength..."; break;
@@ -1867,7 +1867,7 @@ OnTimer1000:
 		.@talker_name$ = "#lhz_dun_talk_A9";
 		switch (rand(5)) {
 			case 0:  .@msg$ = "What moves my body now... Is it really my will..?"; break;
-			case 1:  .@msg$ = "Where is this plase?.. I was told nothing..."; break;
+			case 1:  .@msg$ = "Where is this place?.. I was told nothing..."; break;
 			case 2:  .@msg$ = "I won't go anywhere... I'll be by your side..."; break;
 			case 3:  .@msg$ = "I must look for my sister Cecil... no matter what..."; break;
 			default: .@msg$ = "Dangerous... My mind shuts down..."; break;
@@ -1878,7 +1878,7 @@ OnTimer1000:
 		switch (rand(3)) {
 			case 0:	 .@msg$ = "I cannot see my future anymore..."; break;
 			case 1: .@msg$ = "My eyes... just keep... closing..."; break;
-			default: .@msg$ = "Damn it... Cheer up... Don't loose the will..."; break;
+			default: .@msg$ = "Damn it... Cheer up... Don't lose the will..."; break;
 		}
 	}
 	else if (.@npc_name$ == "#Magaleta_Sorin_A1") {
@@ -1895,7 +1895,7 @@ OnTimer1000:
 		.@talker_name$ = "#lhz_dun_talk_A4";
 		switch (rand(4)) {
 			case 0:  .@msg$ = "Dear Odin, be my strength remaining..."; break;
-			case 1:  .@msg$ = "My body keeps loosing its strength..."; break;
+			case 1:  .@msg$ = "My body keeps losing its strength..."; break;
 			case 2:	 .@msg$ = "Holy powers keep weakening..."; break;
 			default: .@msg$ = "My Seyren... Where are you..."; break;
 		}
@@ -1963,7 +1963,7 @@ OnTimer1000:
 		switch (rand(5)) {
 			case 0:  .@msg$ = "I can feel where he is..."; break;
 			case 1:  .@msg$ = "What do I do now?.. My head aches too much..."; break;
-			case 2:	 .@msg$ = "It's my fault... I shoul break up with Alphoccio in the end..."; break;
+			case 2:	 .@msg$ = "It's my fault... I should break up with Alphoccio in the end..."; break;
 			case 3:	 .@msg$ = "It's an end, it's an oppression... That's the result..."; break;
 			default: .@msg$ = "I miss you... Very much..."; break;
 		}
@@ -1972,7 +1972,7 @@ OnTimer1000:
 		.@talker_name$ = "#lhz_dun_talk_A26";
 		switch (rand(4)) {
 			case 0:  .@msg$ = "Is anybody there?.. Friends, please... Ah..."; break;
-			case 1:  .@msg$ = "That Taro reading was terrifying..."; break;
+			case 1:  .@msg$ = "That Tarot reading was terrifying..."; break;
 			case 2:	 .@msg$ = "I liked all their voices so much..."; break;
 			default: .@msg$ = "My body won't move at all..."; break;
 		}

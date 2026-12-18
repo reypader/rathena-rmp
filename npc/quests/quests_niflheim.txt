@@ -223,7 +223,7 @@ OnTouch_:
 	if (nif_esc == 0 && (MISC_QUEST & 32) == 0) {
 		mes "^3355FFYou see a big, heavy piano.";
 		mes "You get the feeling that";
-		mes "its music would sound magnificient.^000000";
+		mes "its music would sound magnificent.^000000";
 		next;
 		mes "^3355FFAs you examine the piano,";
 		mes "you find that 7 keys";
@@ -423,7 +423,7 @@ prt_in,161,20,3	script	Erious#nif	92,{
 				next;
 				mes "[Erious]";
 				mes "Anyway, I appreciate your";
-				mes "generousity. I want to pay";
+				mes "generosity. I want to pay";
 				mes "you back for all the trouble";
 				mes "I caused you, but I only have";
 				mes "the medicine I found for her";
@@ -431,7 +431,7 @@ prt_in,161,20,3	script	Erious#nif	92,{
 				next;
 				mes "[Erious]";
 				mes "I hope you will take this medicine";
-				mes "as a token of my gratitute.";
+				mes "as a token of my gratitude.";
 				next;
 				if (checkweight(610,26)) {
 					set MISC_QUEST,MISC_QUEST | 16384;
@@ -456,7 +456,7 @@ prt_in,161,20,3	script	Erious#nif	92,{
 			}
 			else if (nif_revive == 6 && countitem(934) < 1) {
 				mes "[Erious]";
-				mes "Hmm...this is odd. I'm sure she would give you something as a token of meeting her. By any chance, is there anything that you've forgetten to bring me?";
+				mes "Hmm...this is odd. I'm sure she would give you something as a token of meeting her. By any chance, is there anything that you've forgotten to bring me?";
 				close;
 			}
 			mes "[Erious]";
@@ -476,7 +476,7 @@ prt_in,161,20,3	script	Erious#nif	92,{
 			mes "You've really gone out of your way";
 			mes "to help me, so I want to give you";
 			mes "something as a token of my";
-			mes "gratitute.";
+			mes "gratitude.";
 			next;
 			if (checkweight(610,10)) {
 				set MISC_QUEST,MISC_QUEST | 16384;
@@ -559,7 +559,7 @@ umbala,215,181,3	script	Billik	733,{
 		mes "[Billik]";
 		mes "Hahaha~ I guess you like adventure";
 		mes "as much as I do. Although it's a";
-		mes "very dangrous place, you will be";
+		mes "very dangerous place, you will be";
 		mes "paid back for your effort after";
 		mes "you get there. But be careful.";
 		close;
@@ -647,7 +647,7 @@ niflheim,153,215,3	script	Feylin	794,{
 			mes "suppose I will help you.";
 			mes "But let me warn you.";
 			mes "The price that I demand may be";
-			mes "more that you expect...";
+			mes "more than you expect...";
 			next;
 			if (select("I'm willing to do this.:I don't think I can do this.") == 1) {
 				if (BaseLevel > 79) {

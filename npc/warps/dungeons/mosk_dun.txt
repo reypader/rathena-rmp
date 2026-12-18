@@ -64,7 +64,7 @@ OnTouch:
 			warp "mosk_dun02",100,100;
 		}
 		else {
-			mes "-I explain what happend until now.-";
+			mes "-I explain what happened until now.-";
 			next;
 			mes "[Soldier]";
 			mes "If you have something to say, speak";
@@ -144,7 +144,7 @@ mosk_dun02,168,28,3	script	Milestone#2-1	HIDDEN_NPC,{
 	mes "- There is writing on a big rock. -";
 	next;
 	mes "^3131FF- Those who advance may get hurt but are valorous of heart and those who move back will remain safe.";
-	mes "If you valorous, then take a step forward. Otherwise, step back. -^000000";
+	mes "If you are valorous, then take a step forward. Otherwise, step back. -^000000";
 	next;
 	if(select("Go back.:Stay.") == 1) {
 		mes "- You sense danger and decide to go back -";

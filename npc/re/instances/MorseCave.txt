@@ -1199,22 +1199,22 @@ OnTimer7000:
 		.@wRand = rand(1,40);
 		monster 'map_rev$,102,48, "Morocc's Ghoul", 3001,1, .@label$;
 		if (.@wRand < 11) {
-			monster 'map_rev$,120,54, "Morroc's Pumpkin Soul", 3006,1, .@label$;
+			monster 'map_rev$,120,54, "Morocc's Lude", 3006,1, .@label$;
 			donpcevent instance_npcname("#Battle_3RZ6") + "::OnStart";
 			.@string$ = "Morocc Necromancer: You are alive and can't go back!";
 		}
 		else if (.@wRand < 21) {
-			monster 'map_rev$,119,40, "Morroc's Pumpkin Soul", 3006,1, .@label$;
+			monster 'map_rev$,119,40, "Morocc's Lude", 3006,1, .@label$;
 			donpcevent instance_npcname("#Battle_3RZ7") + "::OnStart";
 			.@string$ = "Morocc Necromancer: You are alive and can't go back!";
 		}
 		else if (.@wRand < 31) {
-			monster 'map_rev$,104,40, "Morroc's Pumpkin Soul", 3006,1, .@label$;
+			monster 'map_rev$,104,40, "Morocc's Lude", 3006,1, .@label$;
 			donpcevent instance_npcname("#Battle_3RZ7") + "::OnStart";
 			.@string$ = "Morocc Necromancer: You are gradually entering death!";
 		}
 		else {
-			monster 'map_rev$,104,54, "Morroc's Pumpkin Soul", 3006,1, .@label$;
+			monster 'map_rev$,104,54, "Morocc's Lude", 3006,1, .@label$;
 			donpcevent instance_npcname("#Battle_3RZ7") + "::OnStart";
 			.@string$ = "Morocc Necromancer: Let me pray for your impending death!";
 		}
@@ -1240,7 +1240,7 @@ OnTimer7000:
 			.@string$ = "Morocc Necromancer: Even I can't cope with it and dare to fight against Morocc!";
 		}
 		else {
-			monster 'map_rev$,119,40, "Morroc's Pumpkin Soul", 3006,1, .@label$;	// EP14_MORS_MOB6
+			monster 'map_rev$,119,40, "Morocc's Lude", 3006,1, .@label$;	// EP14_MORS_MOB6
 			monster 'map_rev$,104,40, "Morocc's Wraith", 3004,1, .@label$;
 			monster 'map_rev$,104,54, "Morocc's Wraith", 3004,1, .@label$;
 			if (.@wRand < 61)

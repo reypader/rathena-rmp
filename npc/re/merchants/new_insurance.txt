@@ -74,7 +74,7 @@ prontera,82,108,5	script	Heart Merchant#life01	4_M_NFDEADMAN2,5,5,{
 		input .@amount;
 		if (.@amount == 0) {
 			mes "[Heart Merchant]";
-			mes "Hm? Are you not interested? This is a great product, and it's really good for someone like you. But if you don't want to protect your live, I won't force you either.";
+			mes "Hm? Are you not interested? This is a great product, and it's really good for someone like you. But if you don't want to protect your life, I won't force you either.";
 			close;
 		}
 		if (.@amount > 10) {

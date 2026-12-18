@@ -338,3 +338,15 @@ npc/re/quests/quests_morocc.txt
 npc/re/guides/guides_morroc.txt
 npc/quests/quests_moscovia.txt
 npc/quests/quests_nameless.txt
+npc/re/instances/MorseCave.txt
+npc/cities/moscovia.txt
+npc/re/guides/guides_moscovia.txt
+npc/warps/dungeons/mosk_dun.txt
+npc/quests/mrsmile.txt
+npc/re/merchants/mysterious_cookie_shop.txt
+npc/re/guides/navigation.txt
+npc/re/merchants/new_insurance.txt
+npc/cities/niflheim.txt
+npc/quests/quests_niflheim.txt
+npc/re/guides/guides_niflheim.txt
+npc/re/merchants/nightmare_biolab.txt

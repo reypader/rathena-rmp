@@ -37,7 +37,7 @@ moscovia,161,76,3	script	Moscovia Guide#01mosc	959,{
 			break;
 		case 2:
 			mes "[Moscovia Guide]";
-			mes "In the "+F_Navi("Palace","moscovia,255,140","^006400")+" you will find our Lord the Czar and other servants.";
+			mes "In the "+F_Navi("Palace","moscovia,255,140","^006400")+" you will find our Lord the Csar and other servants.";
 			mes .@str$;
 			viewpoint 1,255,140,1,0x0A82FF;
 			break;

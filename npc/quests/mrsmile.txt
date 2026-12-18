@@ -63,7 +63,7 @@
 			next;
 			mes "The fact mentioned above";
 			mes "was announced by";
-			mes "the Public Information Bureau of the Rune-Midgarts Kingom.";
+			mes "the Public Information Bureau of the Rune-Midgarts Kingdom.";
 			close;
 		}
 		else {
@@ -89,7 +89,7 @@
 		mes "We sincerely ask you";
 		mes "to cooperate.";
 		mes "The fact mentioned above";
-		mes "was announced by the Public Information Bureau of the Rune-Midgarts Kingom.";
+		mes "was announced by the Public Information Bureau of the Rune-Midgarts Kingdom.";
 		close;
 	}
 }
