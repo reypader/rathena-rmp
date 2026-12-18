@@ -4,15 +4,16 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
 
 # Step 2: proofreading NPC dialog (typos and names)
 
-## State as of 2026-12-18 (wave 4 done, wave 5 ready to start)
-- **Next: wave 5, batches 001-011.** Set up on 2026-12-18: wave 4's proposals are in
-  `work/proposals/wave4/`, and `mkref.py` and `plan.py` were rerun after the last script change, so
+## State as of 2026-12-18 (wave 5 done, wave 6 ready to start)
+- **Next: wave 6, batches 001-012.** Set up on 2026-12-18: wave 5's proposals are in
+  `work/proposals/wave5/`, and `mkref.py` and `plan.py` were rerun after the last script change, so
   `work/batches.tsv` is current. Start at step 2 of "One wave" in the proofread README. If
   `work/batches.tsv` is missing or `npc/` has changed since, do step 1 first.
-  - Contents: 001-002 the two halves of `quests_dicastes.txt` (keep them together); 003 Dewata
-    quest, El Dicastes, doomed swords; 004 doomed swords quest to dye maker; 005 Edda Half Moon, Eden
-    100-140; 006 Eden market; 007 Eden quests; 008-009 the two halves of `quests_ein.txt` (keep them
-    together); 010 Eden tutorial, Einbech, Einbroch; 011 enchant NPCs, Endless Tower.
+  - Contents: 001 Eye of Hellion, Faceworm's Nest, Flavius; 002 fortune, Friday Dungeon, Garden of
+    Time, guild dungeon events; 003 Geffen, Genetic, Ghost Palace, god item seals; 004 Gonryun; 005
+    guild relay; 006 Guillotine Cross, Gunslinger; 007 gym pass to Horror Toy Factory; 008-010 the three
+    parts of `quests_hugel.txt` (keep them together); 011-012 the two halves of
+    `quests_illusion_dungeons.txt` (keep them together).
   - After the wave, run `namecheck.py` as a cross-check (its arguments are in its docstring).
   - The map, char, login and db containers were left running. If they are down, `docker compose up -d
     db login char map` in `tools/docker/`.
@@ -59,8 +60,17 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   load was clean; nothing was played through in game. The user had skill 531 renamed in the DB from
   "Cicada Skin Sheeding" to "Cicada Skin Shedding" (e38c0d0); the client skill names were rebuilt and
   installed in `new.grf` (backup `new.grf.bak-2026-12-18`).
-- **Left:** 362 files, about 194k `mes` lines, 85 batches (wave 5 is the first 11). Agents took 1-3
-  min and 90-275k tokens each. Run in waves of 8-12 agents, one region per review and commit. After
+- **Done: wave 5, Dicastes to Endless Tower** (commits 66fe77b-9cf04b0). 11 Sonnet agents covered 49
+  files: El Dicastes, Dewata quest, doomed swords, dungeon warper, dye maker, Edda Half Moon, Eden
+  100-140, Eden quests, tutorial and market, Einbech and Einbroch, the enchant NPCs, Endless Tower and
+  the 175 quests. 700 rows were proposed; 699 lines changed. `spell.sh` over every range found 3
+  misses. The user decided: item 6304 is "Proof Of Sapha's Honor" everywhere, and item DB names 6024
+  "17 Carat Diamond", 11520 "Mora Mandarin" and 13310 "Eden Huuma Shuriken I" were fixed in place. 2844
+  "Light Of El Dicastes" and 13112/13113 "Eden Revolver I/II" were fixed under the same rule. Client
+  item names were rebuilt and installed (backup `translation_kit/out/itemInfo_true.before_2026-12-18.lub`).
+  The map server load was clean; nothing was played through in game.
+- **Left:** 313 files, about 170k `mes` lines, 74 batches (wave 6 is the first 12). Agents took 1-3
+  min and 85-285k tokens each. Run in waves of 8-12 agents, one region per review and commit. After
   each wave, move its proposals to `work/proposals/waveN/`, since batch numbers restart at 001.
 - **Pilot lessons:**
   - Agents must read every line. One pilot agent only spellchecked its range; the full-read rerun
@@ -138,6 +148,25 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   no longer hurts) and `hideonnpc "Berling#1"`. `books.txt`: "Cancel" in three dungeon encyclopedias.
   `counteragent_mixture.txt`: a garbled duplicate line, 3 places. `cooking_quest.txt`: Chulsoo moved
   back to Payon. Checked by a clean map server load only.
+- **Content bugs from wave 5: fixed 2026-12-18** (commit 9cf04b0, approved by the user).
+  `quests_dicastes.txt`: Jalapeno's reset and failure lines (misspelled comparisons).
+  `eden_100_111.txt`: quest 130010 -> 13010. `eden_common.txt`: blank "Mission Map". `dts_warper.txt`:
+  two dungeons printed on one line. `quests_ein.txt`: Megass's "You again?!" scene could never play; he
+  now throws players out with -90% HP at steps 4 and 5 of the love quest. Checked by a clean map server
+  load only.
+- **Parked in wave 5:**
+  - Garbled or cut off: `quests_ein.txt` 4271 "How dare you treat"; `eden_111_120.txt` 120 "it is good
+    you have ed,"; `quests_exp_175.txt` 20 (raw Korean bytes after "destined opponent-").
+  - Untranslated Korean: `enchan_sage_legacy_17_2.txt` "Child Manager" header and speaker tags (225-261).
+  - "Bewler" (`eden_121_130.txt` 438, 459) is no mob name: both dragons are "Ferus" (1714, 1717).
+  - Scaraba names in `eden_131_140.txt` ("Uni-Horn", "Horn", "Rake Horn") vs DB "One-Horned",
+    "Two-Horned", "Rake" (2083-2086). Left as written, as on the signposts.
+  - `quests_dicastes.txt` 1048 on: the document list uses its own story names ("Frog Eggs" for Spawn).
+  - Misspelled NPC headers, not changed: "Spledide Soldier" (`dimensional_gap.txt` 68) and "Serious
+    Venknicka" (`cities/dicastes.txt` 405).
+  - "Freyja" is still used in `AirshipAssault.txt` and `VillaofHighPriest.txt` (precedent: Freya).
+  - `quest_db` title at line 3785 still says "Sapha Certifications?"; the client's quest text was not checked.
+  - Item DB inconsistency: "Eden Sabre I/II" (13423, 13424) but "Eden Saber III" (13434).
 - **Parked in wave 4:**
   - "Swordman" (332 uses in dialog) vs "Swordsman" (53, and the server's own job name in
     `map_msg.conf`): left as written everywhere. Ask the user before settling it.

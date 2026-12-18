@@ -40,8 +40,9 @@ repo root. Generated files go in `work/` (gitignored).
 6. Put the `sure` rows plus the accepted unsure ones in `work/review/<wave>_final.tsv` (set their
    confidence to `sure`). Run `apply.py . --apply` on it, and do the hand fixes (below).
 7. `stringdiff.py` must report 0 problems. Then restart the map server (`docker compose restart
-   map` in `tools/docker/`) and check `docker compose logs map` for `[Error]`/`[Warning]` lines
-   naming the changed files.
+   map` in `tools/docker/`) and check its log for `[Error]`/`[Warning]` lines naming the changed
+   files. A load takes about 11 seconds. The log has color codes inside `Server is 'ready'`, so strip
+   them before searching: `docker logs --since 2m rathena-map 2>&1 | sed 's/\x1b\[[0-9;]*[mK]//g'`.
 8. Commit per region, adding the finished files to `done.txt` in the same commit.
 
 ## Precedents (user decisions, Eclage pilot 2026-12-16)
@@ -93,6 +94,19 @@ repo root. Generated files go in `work/` (gitignored).
   - "Niflheim" (not Niffheim: 136 vs 5), "Geffenia" (not Gefenia), "Pharos Lighthouse", "Luanda",
     "Murnak Mijoul", "Mariposum", "Buy Market Permit", "Spiral Pierce" (not Clashing Spiral).
   - Check an agent's "most scripts spell it X" claim with a count: one had it backwards.
+- **Settled in wave 5 (2026-12-18):**
+  - Item 6304 is "Proof Of Sapha's Honor" (plural "Proofs Of Sapha's Honor") everywhere, story talk
+    included. (User decision.)
+  - An **incomplete item DB name** is fixed in place like a misspelled one ("17Carat Diamond", "Mora
+    Mandar", "P.Huuma Suriken I"). (User decision.)
+  - A **boss-floor spawn name** for a different mob (Endless Tower "Bone Guardian", "Wind Guardian",
+    "Sword Edge Guardian") is deliberate. An old name of the same mob is not ("Sword Master" → Sword
+    Guardian).
+  - A name that tells two same-named mobs apart stays ("Flying Deleter").
+  - A source hint before an item name stays ("Wootan Fighter's Shoulder Protector").
+  - "Jaty Tribe" (not Dayak), "Kapellthaine", "Muriniel", "Ktullanux", "Lime Evenor" (not Laime),
+    "Byalan", "Gold Trickle" (2843, not Golden Bell), "Keris" (13067, not Caress).
+  - Check a short `old` against the whole word: "aswel" → "as well" inside "aswell" gives "as welll".
 - **Plural of an "X of Y" item name** pluralizes the head noun: "10 Communication Chips of
   Automatic Doll", "10 Stones That Contained Sea".
 - A **literal " ? "** where a dash was lost in conversion becomes " - ". Mojibake of CP949

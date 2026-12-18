@@ -137,52 +137,52 @@ npc/re/cities/dewata.txt  # wave 4
 npc/re/guides/guides_dewata.txt  # wave 4
 npc/re/instances/DeepForest.txt  # wave 4
 npc/re/instances/DevilTower.txt  # wave 4
-npc/re/quests/quests_dicastes.txt
-npc/re/cities/dicastes.txt
-npc/re/guides/guides_dicastes.txt
-npc/re/other/dimensional_gap.txt
-npc/re/warps/other/dimensional_gap.txt
-npc/re/quests/quests_dewata.txt
-npc/re/merchants/diamond.txt
-npc/other/divorce.txt
-npc/quests/doomed_swords.txt
-npc/quests/doomed_swords_quest.txt
-npc/kafras/dts_warper.txt
-npc/re/quests/quests_dungeons_200.txt
-npc/merchants/dye_maker.txt
-npc/re/instances/EddaHalfMoonInTheDaylight.txt
-npc/re/merchants/enchan_edda_half_moon.txt
-npc/re/quests/eden/eden_100_111.txt
-npc/re/quests/eden/eden_111_120.txt
-npc/re/quests/eden/eden_121_130.txt
-npc/re/quests/eden/eden_131_140.txt
-npc/re/quests/eden/eden_common.txt
-npc/re/quests/eden/eden_quests.txt
-npc/re/quests/eden/eden_service.txt
-npc/re/quests/eden/eden_tutorial.txt
-npc/re/merchants/eden_market.txt
-npc/quests/quests_ein.txt
-npc/cities/einbech.txt
-npc/re/warps/cities/einbech.txt
-npc/airports/einbroch.txt
-npc/cities/einbroch.txt
-npc/re/guides/guides_einbroch.txt
-npc/re/warps/cities/einbroch.txt
-npc/merchants/elemental_trader.txt
-npc/re/merchants/Emperium_Seller.txt
-npc/merchants/enchan_arm.txt
-npc/re/merchants/enchan_illusion_17_1.txt
-npc/re/merchants/enchan_illusion_dungeons.txt
-npc/re/merchants/enchan_ko.txt
-npc/re/merchants/enchan_mal.txt
-npc/re/merchants/enchan_mora.txt
-npc/re/merchants/enchan_rockridge.txt
-npc/re/merchants/enchan_sage_legacy_17_2.txt
-npc/re/merchants/enchan_upg.txt
-npc/re/merchants/enchan_verus.txt
-npc/re/merchants/enchantgrade.txt
-npc/re/merchants/quests_exp_175.txt
-npc/re/merchants/Extended_Ammunition.txt
-npc/re/merchants/Extended_Stylist.txt
-npc/instances/EndlessTower.txt
-npc/re/quests/quests_exp_175.txt
+npc/re/quests/quests_dicastes.txt  # wave 5
+npc/re/cities/dicastes.txt  # wave 5
+npc/re/guides/guides_dicastes.txt  # wave 5
+npc/re/other/dimensional_gap.txt  # wave 5
+npc/re/warps/other/dimensional_gap.txt  # wave 5
+npc/re/quests/quests_dewata.txt  # wave 5
+npc/re/merchants/diamond.txt  # wave 5
+npc/other/divorce.txt  # wave 5
+npc/quests/doomed_swords.txt  # wave 5
+npc/quests/doomed_swords_quest.txt  # wave 5
+npc/kafras/dts_warper.txt  # wave 5
+npc/re/quests/quests_dungeons_200.txt  # wave 5
+npc/merchants/dye_maker.txt  # wave 5
+npc/re/instances/EddaHalfMoonInTheDaylight.txt  # wave 5
+npc/re/merchants/enchan_edda_half_moon.txt  # wave 5
+npc/re/quests/eden/eden_100_111.txt  # wave 5
+npc/re/quests/eden/eden_111_120.txt  # wave 5
+npc/re/quests/eden/eden_121_130.txt  # wave 5
+npc/re/quests/eden/eden_131_140.txt  # wave 5
+npc/re/quests/eden/eden_common.txt  # wave 5
+npc/re/quests/eden/eden_quests.txt  # wave 5
+npc/re/quests/eden/eden_service.txt  # wave 5
+npc/re/quests/eden/eden_tutorial.txt  # wave 5
+npc/re/merchants/eden_market.txt  # wave 5
+npc/quests/quests_ein.txt  # wave 5
+npc/cities/einbech.txt  # wave 5
+npc/re/warps/cities/einbech.txt  # wave 5
+npc/airports/einbroch.txt  # wave 5
+npc/cities/einbroch.txt  # wave 5
+npc/re/guides/guides_einbroch.txt  # wave 5
+npc/re/warps/cities/einbroch.txt  # wave 5
+npc/merchants/elemental_trader.txt  # wave 5
+npc/re/merchants/Emperium_Seller.txt  # wave 5
+npc/merchants/enchan_arm.txt  # wave 5
+npc/re/merchants/enchan_illusion_17_1.txt  # wave 5
+npc/re/merchants/enchan_illusion_dungeons.txt  # wave 5
+npc/re/merchants/enchan_ko.txt  # wave 5
+npc/re/merchants/enchan_mal.txt  # wave 5
+npc/re/merchants/enchan_mora.txt  # wave 5
+npc/re/merchants/enchan_rockridge.txt  # wave 5
+npc/re/merchants/enchan_sage_legacy_17_2.txt  # wave 5
+npc/re/merchants/enchan_upg.txt  # wave 5
+npc/re/merchants/enchan_verus.txt  # wave 5
+npc/re/merchants/enchantgrade.txt  # wave 5
+npc/re/merchants/quests_exp_175.txt  # wave 5
+npc/re/merchants/Extended_Ammunition.txt  # wave 5
+npc/re/merchants/Extended_Stylist.txt  # wave 5
+npc/instances/EndlessTower.txt  # wave 5
+npc/re/quests/quests_exp_175.txt  # wave 5
