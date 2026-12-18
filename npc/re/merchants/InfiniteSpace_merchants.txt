@@ -127,7 +127,7 @@ cmd_fild07,60,275,3	script	Artifact Enhancer#pa0829_01	4_F_JOB_BLACKSMITH,{
 	switch (select("How do I enchant my equipment?:Enchant equipment.:Initialize equipment's enchant.")) {
 		case 1:
 			mes "[ Artifact Enhancer ]";
-			mes "You'll be able to obtain " + getitemname(.@stone_id) + ", if you explore the space under the Paros Lighthouse.";
+			mes "You'll be able to obtain " + getitemname(.@stone_id) + ", if you explore the space under the Pharos Lighthouse.";
 			next;
 			mes "[ Artifact Enhancer ]";
 			mes "For that material, I can reinforce the equipment that you got from the Infinite Space.";
@@ -290,7 +290,7 @@ cmd_fild07,60,275,3	script	Artifact Enhancer#pa0829_01	4_F_JOB_BLACKSMITH,{
 				close;
 			}
 			mes "[ Artifact Enhancer ]";
-			mes "There is a chance that your infinite space equipment will be destroyed on the initializion process. Are you still willing to proceed?";
+			mes "There is a chance that your infinite space equipment will be destroyed on the initialization process. Are you still willing to proceed?";
 			next;
 			if (select("Quit:Proceed") == 1) {
 				mes "[ Artifact Enhancer ]";

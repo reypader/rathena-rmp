@@ -180,7 +180,7 @@ pay_d03_i,149,34,5	script	Girocker#ziroker	4_M_ORIENT02,{
 		mes "Hello!!";
 		next;
 		mes "[Girocker]";
-		mes "I am J-Girocker from the Illusion Investigation Corps.";
+		mes "I am Girocker from the Illusion Investigation Corps.";
 		next;
 		mes "[Girocker]";
 		mes "Ugh... to really come to a place like this... I wish adventurers would help me too...";
@@ -200,7 +200,7 @@ pay_d03_i,149,34,5	script	Girocker#ziroker	4_M_ORIENT02,{
 		mes "Hello!!";
 		next;
 		mes "[Girocker]";
-		mes "I am J-Girocker from the Illusion Investigation Corps.";
+		mes "I am Girocker from the Illusion Investigation Corps.";
 		next;
 		mes "[Girocker]";
 		mes "Ugh... To come to a place like this...";
@@ -357,19 +357,19 @@ ice_dun02,142,18,5	script	Elysia#elisia	4_F_OPERATION,{
 		mes "It's really cold here...";
 		next;
 		mes "[Elysia]";
-		mes "I never thought I would be sent to such a dangerous place alone... I wanted to come with Jirocker...";
+		mes "I never thought I would be sent to such a dangerous place alone... I wanted to come with Girocker...";
 		next;
 		mes "[Elysia]";
-		mes "Well, even if there was a Jirocker, he's a coward, so I'd be in a position to protect him...";
+		mes "Well, even if there was a Girocker, he's a coward, so I'd be in a position to protect him...";
 		next;
 		mes "[Elysia]";
 		mes "You pretended to be brave... but I already noticed";
 		next;
 		mes "[Elysia]";
-		mes "Is Jirocker doing his investigation safely in the abandoned village? I'm worried.";
+		mes "Is Girocker doing his investigation safely in the abandoned village? I'm worried.";
 		next;
 		mes "[Elysia]";
-		mes "Hmm... Actually, now is not the time to worry about Jirocker, Adventurer. Can you help me?";
+		mes "Hmm... Actually, now is not the time to worry about Girocker, Adventurer. Can you help me?";
 		next;
 		mes "[Elysia]";
 		mes "Did you hear that this is an investigation into how the monster population is maintained? Many adventurers come here to hunt, but it's a bit lacking.";
@@ -798,7 +798,7 @@ tur_d03_i,125,186,5	script	Orian#orian	4_M_LGTPOOR,{
 		mes "I'm Orian, a contract worker in the Illusion Investigation Corps.";
 		next;
 		mes "[Orian]";
-		mes "The Illumination Investigation Team is a newly formed organization, so it must have been a little understaffed. I saw an announcement that they would hire part-time contract workers.";
+		mes "The Illusion Investigation Team is a newly formed organization, so it must have been a little understaffed. I saw an announcement that they would hire part-time contract workers.";
 		next;
 		mes "[Orian]";
 		mes "Actually, I'm not interested in illusions... I'm busy making a living.";
@@ -1413,7 +1413,7 @@ iz_d04_i,127,224,5	script	Lister#ristar	4_F_01,{
 		mes "Hello~";
 		next;
 		mes "[Lister]";
-		mes "I am Lista who is active in the Illusion Investigation Team.";
+		mes "I am Lister who is active in the Illusion Investigation Team.";
 		next;
 		mes "[Lister]";
 		mes "It's been a while since I came down to the deep sea with Master.";
@@ -1442,7 +1442,7 @@ iz_d04_i,127,224,5	script	Lister#ristar	4_F_01,{
 		mes "Hello~";
 		next;
 		mes "[Lister]";
-		mes "I am Lista who is active in the Illusion Investigation Team.";
+		mes "I am Lister who is active in the Illusion Investigation Team.";
 		next;
 		mes "[Lister]";
 		mes "It's been a while since I came down to the deep sea with Master.";

@@ -86,7 +86,7 @@ prt_fild08d,350,219,4	duplicate(Guard_izlude)	Guard#izlude_d	8W_SOLDIER
 //============================================================
 function	script	F_IzludeChannel	{
 	mes "[Channel Warp Official]";
-	mes "Izlude is a verly lively place is it not?";
+	mes "Izlude is a very lively place is it not?";
 	mes "I am here to help make Izlude feel more smooth!";
 	mes "I can send you to another copy of Izlude.";
 	mes "Do you want to go to another copy?";
@@ -140,7 +140,7 @@ OnTimer284000:
 	end;
 
 OnTimer344000:
-	npctalk "Talkative Kid : Then do you want to go Criatura Academy with me? I'm learning how to battle from Instructor Subino!";
+	npctalk "Talkative Kid : Then do you want to go to Criatura Academy with me? I'm learning how to battle from Instructor Subino!";
 	end;
 
 OnTimer348000:

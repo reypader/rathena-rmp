@@ -175,7 +175,7 @@ pay_arche,109,169,3	script	Arpesto	712,{
 				mes "Alright, I used a special";
 				mes "technique to teach you the";
 				mes "skill-- directly into your brain. You should be able to use it";
-				mes "now. Why don't give it a try?";
+				mes "now. Why don't you give it a try?";
 				next;
 				mes "^3355FF*Swwwwwww!*";
 				mes "*Bang!*^000000";
@@ -289,7 +289,7 @@ pay_arche,109,169,3	script	Arpesto	712,{
 					mes "[Reidin Corse]";
 					mes "Hey! You liar!";
 					mes "I was there when you";
-					mes "accidently made up that";
+					mes "accidentally made up that";
 					mes "skill when you were bored";
 					mes "and just messing around";
 					mes "with one of the Bows!";

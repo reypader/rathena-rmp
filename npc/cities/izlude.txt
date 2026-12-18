@@ -151,7 +151,7 @@
 	mes "[Dega]";
 	switch(rand(3)) {
 	case 1:
-		mes "Mt. Mjornir, located north of Prontera, is a tough";
+		mes "Mt. Mjolnir, located north of Prontera, is a tough";
 		mes "and steep climb.";
 		next;
 		mes "[Dega]";
@@ -390,7 +390,7 @@
 		mes "You wanna know some useful information? Okay, okay lemme tell ya! The explosion from 'Magnum Break' has the Fire Property.";
 		next;
 		mes "[Cebalis]";
-		mes "So it won't be very effective against Water property monsters, but this is THE skill to use against Undead and Earth property monsters.!";
+		mes "So it won't be very effective against Water property monsters, but this is THE skill to use against Undead and Earth property monsters!";
 		next;
 		mes "[Cebalis]";
 		mes "And most importantly, look around before you use it. Otherwise you'll be in BIG trouble~ ";
@@ -466,14 +466,14 @@ izlude_in,125,164,2	script	Aaron#izlude	65,{
 	next;
 	mes "[Aaron]";
 	mes "If you train your skills very hard, you can even see your HP recovering. The amount";
-	mes "recovered depends";
+	mes "recovered depends on";
 	mes "vitality, or VIT.";
 	next;
 	mes "[Aaron]";
 	mes "So if you invest more of your stats in VIT, you'll recover more HP overall when resting.";
 	next;
 	mes "[Aaron]";
-	mes "But of course, it'd be good to have high Attack, wouldn't it? You can either acquire a good weapon or bring up your STR to support you Attack.";
+	mes "But of course, it'd be good to have high Attack, wouldn't it? You can either acquire a good weapon or bring up your STR to support your Attack.";
 	next;
 	mes "[Aaron]";
 	mes "You know you'll need some strength anyway to swing good weapons easily, anyway.";

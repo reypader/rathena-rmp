@@ -23,8 +23,8 @@
 		mes "[Airship Staff]";
 		mes "The boarding fee is";
 		mes "1,200 zeny. However, this";
-		mes "charged is waived if you use";
-		mes "a Free Ticket for Airship. Now,";
+		mes "charge is waived if you use";
+		mes "a Free Ticket for Flyship. Now,";
 		mes "would you still like to board?";
 		next;
 		if (select("Yes:No") == 1) {

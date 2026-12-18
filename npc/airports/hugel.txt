@@ -15,7 +15,7 @@
 hugel,178,142,0	script	toairplane#hugel	45,1,1,{
 	end;
 OnTouch:
-	mes "To use the airship, you are required to pay 1,200 zeny or a Free Airship Ticket.";
+	mes "To use the airship, you are required to pay 1,200 zeny or a Free Ticket for Flyship.";
 	mes "Would you like to use the service?";
 	next;
 	if (select("Yes:No") == 1) {

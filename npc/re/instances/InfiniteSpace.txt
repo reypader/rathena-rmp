@@ -20,7 +20,7 @@ cmd_fild07,58,278,3	script	Reckless Explorer#pa0829_01	4_F_GON,{
 	}
 	if (isbegin_quest(12364) != 2) {
 		mes "[ Reckless Explorer ]";
-		mes "Ah, no, I didn't meant to go inside. I didn't meant to violate any laws.";
+		mes "Ah, no, I didn't mean to go inside. I didn't mean to violate any laws.";
 		next;
 		select("What are you talking about?");
 		mes "[ Reckless Explorer ]";
@@ -32,7 +32,7 @@ cmd_fild07,58,278,3	script	Reckless Explorer#pa0829_01	4_F_GON,{
 		select("I'm an ordinary adventurer.");
 		mes "[ Reckless Explorer ]";
 		mes "Phew~ That's a relief.";
-		mes "I've never soon you before, so I thought you are one of the suppression squad of the palace.";
+		mes "I've never seen you before, so I thought you are one of the suppression squad of the palace.";
 		next;
 		if (select("What if I am one of the suppression squad?:What's the matter?") == 1) {
 			mes "[ Reckless Explorer ]";
@@ -40,14 +40,14 @@ cmd_fild07,58,278,3	script	Reckless Explorer#pa0829_01	4_F_GON,{
 			close;
 		}
 		mes "[ Reckless Explorer ]";
-		mes "Have you heard about the Paros Lighthouse collapse?";
+		mes "Have you heard about the Pharos Lighthouse collapse?";
 		next;
 		mes "[ Reckless Explorer ]";
 		mes "^777700(She moved close to me)^000000";
-		mes "The Paros Lighthouse here collapsed for some unknown reason some time ago, and there's a lot of stuff underneath it.";
+		mes "The Pharos Lighthouse here collapsed for some unknown reason some time ago, and there's a lot of stuff underneath it.";
 		next;
 		mes "[ Reckless Explorer ]";
-		mes "Some of the restoration workers and guards that were sent to the palace went missing. Rumors has it that monsters are crawling down there.";
+		mes "Some of the restoration workers and guards that were sent to the palace went missing. Rumor has it that monsters are crawling down there.";
 		next;
 		mes "[ Reckless Explorer ]";
 		mes "Because its depth is seemingly endless, the people here became afraid of this place and started calling it Infinite Space.";
@@ -556,7 +556,7 @@ OnMobKill:
 			enablenpc instance_npcname("#w" + 'floor + "_t");
 
 		if ('floor == 50) {
-			mapannounce 'map$,"Reckless Explorer : It seems there are no other way from here. It's dangerous, so you'd better return outside.",0xFFFF00;
+			mapannounce 'map$,"Reckless Explorer : It seems there is no other way from here. It's dangerous, so you'd better return outside.",0xFFFF00;
 			enablenpc instance_npcname("#w50_ppl");
 		}
 		if ('floor < 50) {
@@ -576,7 +576,7 @@ OnPoringKill:
 1@infi,42,8,1	script	#w0_0	4_F_GON,{
 	if (is_party_leader() && !'mode && 'sanity == 0) {
 		mes "[ Reckless Explorer ]";
-		mes "I have went in and out of this place many times and figured out a way to provoke the monsters in here. You can get more rewards if you're going to deal with heated ones.";
+		mes "I have gone in and out of this place many times and figured out a way to provoke the monsters in here. You can get more rewards if you're going to deal with heated ones.";
 		next;
 		mes "[ Reckless Explorer ]";
 		mes "What do you think? Would you like to try something challenging?";

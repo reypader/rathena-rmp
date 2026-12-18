@@ -114,10 +114,10 @@ function	script	F_Invest_Status	{
 //callfunc "F_Invest_Abyss","<variable>","<NPC name>"{,"<addon message>"};
 function	script	F_Invest_Abyss	{
 	.@npc_name$ = getarg(1);
-	mes "There are 2 ways to invest, by Zeny or the Investment Certificate given out by the Cat Paw Merchant Guild.";
+	mes "There are 2 ways to invest, by Zeny or the Cats Invest Certificate given out by the Cat Paw Merchant Guild.";
 	mes "Which way would you like to make your investment?";
 	next;
-	switch(select("Invest with Zeny.:Invest with Investment Certificates.:Cancel")) {
+	switch(select("Invest with Zeny.:Invest with Cats Invest Certificates.:Cancel")) {
 	case 1:
 		mes .@npc_name$;
 		mes "So you've decided to invest in Zeny.";
@@ -172,10 +172,10 @@ function	script	F_Invest_Abyss	{
 		close;
 	case 2:
 		mes .@npc_name$;
-		mes "Wow, you've brought Investment Certificates.";
+		mes "Wow, you've brought Cats Invest Certificates.";
 		mes "How many certificates will you submit?";
 		next;
-		switch(select("1 Investment Certificate:5 Investment Certificates:Another amount:Cancel")) {
+		switch(select("1 Cats Invest Certificate:5 Cats Invest Certificates:Another amount:Cancel")) {
 		case 1:
 			set .@tickets,1;
 			break;
@@ -184,7 +184,7 @@ function	script	F_Invest_Abyss	{
 			break;
 		case 3:
 			mes .@npc_name$;
-			mes "Please enter the number of Investment Certificates you want to submit.";
+			mes "Please enter the number of Cats Invest Certificates you want to submit.";
 			mes "Please choose between 1 to 20.";
 			mes "Please enter 0 to cancel.";
 			next;
@@ -207,12 +207,12 @@ function	script	F_Invest_Abyss	{
 		}
 		if (countitem(6489) < .@tickets) {
 			mes .@npc_name$;
-			mes "Looks like you have fewer Investment Certificates than you want to submit.";
+			mes "Looks like you have fewer Cats Invest Certificates than you want to submit.";
 			close;
 		}
 		set .@units, .@tickets * 10;
 		mes .@npc_name$;
-		mes .@tickets+" Investment Certificate"+((.@tickets == 1)?" is":"s are")+" the same as an investment of "+.@units+" units ("+((.@units < 100)?.@units:insertchar(""+.@units,",",1))+"0,000z)"+getarg(2,"")+".";
+		mes .@tickets+" Cats Invest Certificate"+((.@tickets == 1)?" is":"s are")+" the same as an investment of "+.@units+" units ("+((.@units < 100)?.@units:insertchar(""+.@units,",",1))+"0,000z)"+getarg(2,"")+".";
 		mes "Not much but this is a small gift. You can exchange it with items in Malangdo.";
 		delitem 6489,.@tickets; //Cats_Invest_Certif
 		setd getarg(0), getd(getarg(0)) + .@units;
@@ -582,7 +582,7 @@ prt_gld,164,98,3	script	Revoting Manager#Invest2	421,{
 	}
 	mes "[Revoting Manager]";
 	mes "You can vote once and won't need to invest for your choice.";
-	mes "Plesae choose one WOE area.";
+	mes "Please choose one WOE area.";
 	next;
 
 	// Create menu.
@@ -837,7 +837,7 @@ OnAgitInvest:
 			next;
 			mes .@n$;
 			mes "Provide the items in need to Namis in Malangdo who is in charge of general affairs in our guild.";
-			mes "Bring back your Investment Certificate to add it to the investment tribute.";
+			mes "Bring back your Cats Invest Certificate to add it to the investment tribute.";
 			next;
 			mes .@n$;
 			mes "You must visit and invest at the region you want in order for your investment to be counted as a tribute.";
@@ -882,7 +882,7 @@ OnAgitInvest:
 		}
 		if (countitem(6488) >= 4800) {
 			mes .@n$;
-			mes "You have too many Thank You Tickets to receive any more.";
+			mes "You have too many Thanks Invest Tickets to receive any more.";
 			mes "Cannot give you any more tickets. Please use your ticket and come back.";
 			mes "The ticket can be exchanged with various items in Malangdo.";
 			close;
@@ -922,7 +922,7 @@ OnAgitInvest:
 				close;
 			}
 			mes .@n$;
-			mes "Invest under "+.@castle_name$[.@i]+"'s"+.@owner_name$[.@i]+" guild name.";
+			mes "Invest under "+.@castle_name$[.@i]+"'s "+.@owner_name$[.@i]+" guild name.";
 			callfunc "F_Invest_Abyss","$fund_"+.@npc$+"0"+.@i,.@n$;
 			end;
 		} else {
@@ -1113,13 +1113,13 @@ OnAgitInvest:
 	case 1:
 		if (checkweight(1201,1) == 0 || MaxWeight - Weight < 1000) {
 			mes "[Gate Manager]";
-			mes "You have too many items to receive the Thank You Ticket as a small gift for your investment.";
+			mes "You have too many items to receive the Thanks Invest Ticket as a small gift for your investment.";
 			mes "Please come back after making room in your inventory.";
 			close;
 		}
 		if (countitem(6488) >= 4800) {
 			mes "[Gate Manager]";
-			mes "You have too many Thank You Tickets to receive any more.";
+			mes "You have too many Thanks Invest Tickets to receive any more.";
 			mes "Cannot give you any more tickets. Please use your ticket and come back.";
 			mes "The ticket can be exchanged with various items in Malangdo.";
 			close;
@@ -1265,7 +1265,7 @@ malangdo,218,126,4	script	Cat Paw Merchants Notice	857,{
 		mes "Hello all Cat Paw Merchants customers! With your love, we Cat Paw Merchants are growing every day. All executives and staff members promise to do our best to further our frontier and development.";
 		next;
 		mes "- Event Notice! -";
-		mes " An Event called '^C379CEInvest Unused Items for Prizes!^000000' is under way, where you could exchange unused items in your storage for Investment Certificate of the Cat Paw Merchants.";
+		mes " An Event called '^C379CEInvest Unused Items for Prizes!^000000' is under way, where you could exchange unused items in your storage for Cats Invest Certificate of the Cat Paw Merchants.";
 		next;
 		mes "Exchangeable items will be announced on a separate sheet. Thank you for your time.";
 		mes "- From all the employees of Cat Paw Merchants -";
@@ -1289,21 +1289,21 @@ malangdo,218,126,4	script	Cat Paw Merchants Notice	857,{
 			set .@i, select(.@menu$)-1;
 			switch(.@i) {
 				case 0: close;
-				case 1: set .@str$,"2 Pieces of Queen's Wing"; break;
+				case 1: set .@str$,"2 Queen Wing Pieces"; break;
 				case 2: set .@str$,"2 Broken Crowns"; break;
 				case 3: set .@str$,"2 Fire Dragon Scales"; break;
 				case 4: set .@str$,"3 Mother's Nightmares"; break;
 				case 5: set .@str$,"5 Gemstones"; break;
 				case 6: set .@str$,"5 Heroic Emblems"; break;
-				case 7: set .@str$,"3 Taeguk Plates"; break;
-				case 8: set .@str$,"3 Broken Pharaoh Symbols and 3 Tutankhamen's Masks"; break;
+				case 7: set .@str$,"3 Ba Gua"; break;
+				case 8: set .@str$,"3 Broken Pharaoh Emblems and 3 Masques of Tutankhamen"; break;
 				case 9: set .@str$,"2 Pocket Watches"; break;
 				case 10: set .@str$,"3 Young Twigs"; break;
-				case 11: set .@str$,"5 Rossata Pieces"; break;
-				case 12: set .@str$,"5 Fangs of Garm"; break;
+				case 11: set .@str$,"5 Fragments of Rossata Stone"; break;
+				case 12: set .@str$,"5 Fangs of Hatii"; break;
 				case 13: set .@str$,"3 Baphomet Dolls"; break;
 				case 14: set .@str$,"1 Tiger's Footskin and 5 Tiger Skins"; break;
-				case 15: set .@str$,"3 Broken Shield Pieces and 3 Shining Spear Blades"; break;
+				case 15: set .@str$,"3 Pieces of Shield and 3 Shining Spear Blades"; break;
 				case 16: set .@str$,"3 Osiris Dolls"; break;
 				case 17: set .@str$,"1 Ice Scale"; break;
 				case 18: set .@str$,"1 Skeletal Armor Piece"; break;
@@ -1312,7 +1312,7 @@ malangdo,218,126,4	script	Cat Paw Merchants Notice	857,{
 				case 21: set .@str$,"2 Foolishness of the Blind"; break;
 			}
 			mes "["+.@event1$[.@i-1]+"]";
-			mes .@str$+" for one Cat Paw Merchants Investment Certificate.";
+			mes .@str$+" for one Cats Invest Certificate.";
 			next;
 		}
 	case 3:
@@ -1349,7 +1349,7 @@ malangdo,218,123,1	script	Namis#invest	545,4,4,{
 		mes "We, the Cat Paw Merchants have planned an event for loyal workers like yourself.";
 		next;
 		mes "[Namis]";
-		mes "Run along to your storage and bring back rotting antiques to us and we'll exchange them for the oh-so valuable 'Cat Paw Merchants Investment Certificate'.";
+		mes "Run along to your storage and bring back rotting antiques to us and we'll exchange them for the oh-so valuable 'Cats Invest Certificate'.";
 		next;
 		mes "[Namis]";
 		mes "It will be wise for you to do so because the Cat Paw Merchants are doing this at a loss!";
@@ -1387,21 +1387,21 @@ malangdo,218,123,1	script	Namis#invest	545,4,4,{
 			"Piece of Thanatos' armor","I hear Dragon Scales are tough 02","The identity of the creepy eye","If only I could see!";
 		set .@i, select(implode(.@event1$[0],":"))-1;
 		switch(.@i+1) {
-			case 1: callsub L_Check,"2 Pieces of Queen's Wing",6326,2,"Wings of the Insect Queen? What a pitiful name. I would've given some cool names!",.@event1$[.@i];
+			case 1: callsub L_Check,"2 Queen Wing Pieces",6326,2,"Wings of the Insect Queen? What a pitiful name. I would've given some cool names!",.@event1$[.@i];
 			case 2: callsub L_Check,"2 Broken Crowns",7754,2,"For crying out loud! Those cats working on these events must be playing around. Can't they think of a better name?",.@event1$[.@i];
 			case 3: callsub L_Check,"2 Fire Dragon Scales",7451,2,"Dragon scales? Well... I guess they are tough. But what are they going to use them for?",.@event1$[.@i];
 			case 4: callsub L_Check,"3 Mother's Nightmares",7020,3,"Even though I don't have the authority to find out, I wonder what they're doing with the collected items?",.@event1$[.@i];
 			case 5: callsub L_Check,"5 Gemstones",7300,5,"Something useful for a change. The ore will end up as nice pieces of jewelry.",.@event1$[.@i];
 			case 6: callsub L_Check,"5 Heroic Emblems",968,5,"Good, good. This is the kind of name I wanted!",.@event1$[.@i];
-			case 7: callsub L_Check,"3 Taeguk Plates",7169,3,"Taking in something like this, maybe they're up to something dangerous.",.@event1$[.@i];
-			case 8: callsub L_Check,"3 Broken Pharaoh Symbols and 3 Tutankhamen's Masks",7113,3,"I hear the pyramids are in Morocc, but I've never been there. Some humans call it Morco.",.@event1$[.@i],7114,3;
+			case 7: callsub L_Check,"3 Ba Gua",7169,3,"Taking in something like this, maybe they're up to something dangerous.",.@event1$[.@i];
+			case 8: callsub L_Check,"3 Broken Pharaoh Emblems and 3 Masques of Tutankhamen",7113,3,"I hear the pyramids are in Morocc, but I've never been there. Some humans call it Morco.",.@event1$[.@i],7114,3;
 			case 9: callsub L_Check,"2 Pocket Watches",7513,2,"Those lazy merchants, why do they need pocket watches they don't even use?",.@event1$[.@i];
 			case 10: callsub L_Check,"3 Young Twigs",7018,3,"Mellow Island has a climate like with where we cats used to live. But the trees die out sometimes due to it being an island.",.@event1$[.@i];
-			case 11: callsub L_Check,"5 Rossata Pieces",7211,5,"I guess they collect these because humans have them, but what's the use of researching ancient languages?",.@event1$[.@i];
-			case 12: callsub L_Check,"5 Fangs of Garm",7036,5,"Weak humans need sharp weapons, but cats already have nice and sharp claws, so why are we collecting these!!",.@event1$[.@i];
+			case 11: callsub L_Check,"5 Fragments of Rossata Stone",7211,5,"I guess they collect these because humans have them, but what's the use of researching ancient languages?",.@event1$[.@i];
+			case 12: callsub L_Check,"5 Fangs of Hatii",7036,5,"Weak humans need sharp weapons, but cats already have nice and sharp claws, so why are we collecting these!!",.@event1$[.@i];
 			case 13: callsub L_Check,"3 Baphomet Dolls",750,3,"Baphomet dolls are great for playing around with.",.@event1$[.@i];
 			case 14: callsub L_Check,"1 Tiger's Footskin and 5 Tiger Skins",1030,1,"Did you know that tigers are cats too? Therefore, cats are better than tigers.",.@event1$[.@i],1029,5;
-			case 15: callsub L_Check,"3 Broken Shield Pieces and 3 Shining Spear Blades",7108,3,"I don't know what they want with these.",.@event1$[.@i],7109,3;
+			case 15: callsub L_Check,"3 Pieces of Shield and 3 Shining Spear Blades",7108,3,"I don't know what they want with these.",.@event1$[.@i],7109,3;
 			case 16: callsub L_Check,"3 Osiris Dolls",751,3,"Shame~ I never got to play with an Osiris doll.",.@event1$[.@i];
 			case 17: callsub L_Check,"1 Ice Scale",7562,1,"Mellow Island is a fabulous place to live. But the ships are too hot.",.@event1$[.@i];
 			case 18: callsub L_Check,"1 Skeletal Armor Piece",7450,1,"Ewww... Why would they collect something so creepy?",.@event1$[.@i];
@@ -1427,7 +1427,7 @@ L_Check:
 	if (countitem(getarg(1)) < getarg(2) || .@items == 1) {
 		mes "[Namis]";
 		mes "You don't have the items?";
-		mes getarg(0)+" exchange for one Cat Paw Merchants Investment Certificate.";
+		mes getarg(0)+" exchange for one Cats Invest Certificate.";
 		next;
 		mes "[Namis]";
 		mes "Don't bother me and look up the details on the board over there!";
@@ -1471,7 +1471,7 @@ malangdo,215,119,4	script	Thanks Ticket Machine	564,{
 	}
 	mes "[Vending Machine Notice]";
 	mes "^6815EA1. Don't kick the machine please. @_@";
-	mes "2. You can only insert Invest Thanks Ticket.";
+	mes "2. You can only insert Thanks Invest Ticket.";
 	mes "3. About the Jelly Box, if you open it, it gives you a random item.";
 	mes "4. Hope you enjoy~^000000";
 	mes "- Mr. Cat, the Machine Owner -";
@@ -1482,7 +1482,7 @@ malangdo,215,119,4	script	Thanks Ticket Machine	564,{
 	case 2:
 		mes "The Vending Machine is selling items in the following list.";
 		next;
-		switch(select("Finish:1 Siege Arrow Quiver A (2 Tickets):1 Siege Arrow Quiver S (2 Tickets):30 White Potion (12 Tickets):30 White Slim Potion (14 Tickets):10 Dark Water (20 Tickets):20 Siege_Violet_Potion (30 Tickets):10 Coldproof Potion (30 Tickets):10 Thunderproof Potion (30 Tickets):10 Earthproof Potion (30 Tickets):10 Fireproof Potion (30 Tickets):10 Elemental Converter[Fire] (30 Tickets):10 Elemental Converter[Water] (30 Tickets):10 Elemental Converter[Wind] (30 Tickets):10 Elemental Converter[Earth] (30 Tickets)")) {
+		switch(select("Finish:1 Siege Arrow Quiver A (2 Tickets):1 Siege Arrow Quiver S (2 Tickets):30 White Potion (12 Tickets):30 Condensed White Potion (14 Tickets):10 Cursed Water (20 Tickets):20 Siege Purple Potion (30 Tickets):10 Coldproof Potion (30 Tickets):10 Thunderproof Potion (30 Tickets):10 Earthproof Potion (30 Tickets):10 Fireproof Potion (30 Tickets):10 Elemental Converter[Fire] (30 Tickets):10 Elemental Converter[Water] (30 Tickets):10 Elemental Converter[Wind] (30 Tickets):10 Elemental Converter[Earth] (30 Tickets)")) {
 			case 1: close;
 			case 2: callsub L_Purchase,2,12678,1; //Siege_Arrow_Quiver_A
 			case 3: callsub L_Purchase,2,12677,1; //Siege_Arrow_Quiver_S
@@ -1501,10 +1501,10 @@ malangdo,215,119,4	script	Thanks Ticket Machine	564,{
 		}
 		end;
 	case 3:
-		mes "Red Paw Jelly Bag Button chosen. Need to insert 5 ^FF0000Invest Thanks Ticket^000000 and a random item will appear.";
+		mes "Red Paw Jelly Bag Button chosen. Need to insert 5 ^FF0000Thanks Invest Ticket^000000 and a random item will appear.";
 		next;
 		if (countitem(6488) < 5) {
-			mes "You don't have enough ^FF0000Invest Thanks Ticket^000000 to proceed.";
+			mes "You don't have enough ^FF0000Thanks Invest Ticket^000000 to proceed.";
 			close;
 		}
 		delitem 6488,5; //Thanks_Invest_Ticket
@@ -1523,7 +1523,7 @@ malangdo,215,119,4	script	Thanks Ticket Machine	564,{
 		else if (.@i <= 1150) callsub L_Bag,12293,5; //Dried_Yggdrasilberry
 		else if (.@i <= 1250) callsub L_Bag,12679,1; //Sg_White_Potion_Box
 		else if (.@i <= 1471) callsub L_Bag,603,1; //Old_Blue_Box
-		else if (.@i <= 1571) callsub L_Bag,12550,1,"Poison Bottle Box(30)"; //Poison_Bottle_Box2
+		else if (.@i <= 1571) callsub L_Bag,12550,1,"Deadly Poison Box"; //Poison_Bottle_Box2
 		else if (.@i <= 1671) callsub L_Bag,12020,10; //Water_Of_Darkness
 		else if (.@i <= 1871) callsub L_Bag,12030,5; //Box_Of_Grudge
 		else if (.@i <= 2071) callsub L_Bag,12031,5; //Sleepy_Box
@@ -1570,10 +1570,10 @@ malangdo,215,119,4	script	Thanks Ticket Machine	564,{
 		else callsub L_Bag,12016,10; //Speed_Up_Potion
 		end;
 	case 4:
-		mes "Black Paw Jelly Bag Button chosen. Need to insert 50 ^FF0000Invest Thanks Ticket^000000 and a random item will appear.";
+		mes "Black Paw Jelly Bag Button chosen. Need to insert 50 ^FF0000Thanks Invest Ticket^000000 and a random item will appear.";
 		next;
 		if (countitem(6488) < 50) {
-			mes "You don't have enough ^FF0000Invest Thanks Ticket^000000 to proceed.";
+			mes "You don't have enough ^FF0000Thanks Invest Ticket^000000 to proceed.";
 			close;
 		}
 		delitem 6488,50; //Thanks_Invest_Ticket
@@ -1592,7 +1592,7 @@ malangdo,215,119,4	script	Thanks Ticket Machine	564,{
 		else if (.@i <= 840) callsub L_Bag,12293,10; //Dried_Yggdrasilberry
 		else if (.@i <= 940) callsub L_Bag,12679,1; //Sg_White_Potion_Box
 		else if (.@i <= 1140) callsub L_Bag,603,1; //Old_Blue_Box
-		else if (.@i <= 1240) callsub L_Bag,12550,1,"Poison Bottle Box(30)"; //Poison_Bottle_Box2
+		else if (.@i <= 1240) callsub L_Bag,12550,1,"Deadly Poison Box"; //Poison_Bottle_Box2
 		else if (.@i <= 1340) callsub L_Bag,12020,20; //Water_Of_Darkness
 		else if (.@i <= 1440) callsub L_Bag,12030,10; //Box_Of_Grudge
 		else if (.@i <= 1540) callsub L_Bag,12031,10; //Sleepy_Box
@@ -1652,7 +1652,7 @@ malangdo,215,119,4	script	Thanks Ticket Machine	564,{
 //callsub L_Purchase,<ticket cost>,<reward ID>,<reward amount>{,<reward name>};
 L_Purchase:
 	if (countitem(6488) < getarg(0)) {
-		mes "You don't have enough ^FF0000Invest Thanks Ticket^000000 to proceed.";
+		mes "You don't have enough ^FF0000Thanks Invest Ticket^000000 to proceed.";
 		close;
 	}
 	delitem 6488,getarg(0); //Thanks_Invest_Ticket

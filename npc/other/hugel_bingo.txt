@@ -673,9 +673,9 @@ OnTimer5000:
 
 OnTimer10000:
 	if ($@bingoresult == 16)
-		mapannounce "que_bingo","Eukran: Congratulations, "+$@bingowinner$+"! You will be rewarded with 50 Marvelous Medals.",1,0xFFAB54;
+		mapannounce "que_bingo","Eukran: Congratulations, "+$@bingowinner$+"! You will be rewarded with 50 Prize Medals.",1,0xFFAB54;
 	else
-		mapannounce "que_bingo","Eukran: Congratulations, "+$@bingowinner$+"! You will be rewarded with 1 Marvelous Medal.",1,0xFFAB54;
+		mapannounce "que_bingo","Eukran: Congratulations, "+$@bingowinner$+"! You will be rewarded with 1 Prize Medal.",1,0xFFAB54;
 	end;
 
 OnTimer15000:
@@ -888,7 +888,7 @@ que_bingo,54,17,5	script	Arcade Owner	712,{
 	mes "bingo? If you have any";
 	mes "questions, feel free to ask.";
 	next;
-	switch(select("Rules for Bingo:Bingo Room:Marvelous Medals")) {
+	switch(select("Rules for Bingo:Bingo Room:Prize Medals")) {
 	case 1:
 		mes "[Arcade Owner]";
 		mes "The rules for playing bingo";
@@ -948,12 +948,12 @@ que_bingo,54,17,5	script	Arcade Owner	712,{
 		mes "[Arcade Owner]";
 		mes "When you win a bingo";
 		mes "game, you will be rewarded";
-		mes "with ''Marvelous Medals,''";
+		mes "with ''Prize Medals,''";
 		mes "which can only be used within";
 		mes "this arcade. You also can't trade medals with other players.";
 		next;
 		mes "[Arcade Owner]";
-		mes "You usually get 1 Marvelous";
+		mes "You usually get 1 Prize";
 		mes "Medal for winning a bingo game,";
 		mes "but you can win 50 at one time";
 		mes "under special conditions. You";
@@ -961,7 +961,7 @@ que_bingo,54,17,5	script	Arcade Owner	712,{
 		mes "games to win more medals.";
 		next;
 		mes "[Arcade Owner]";
-		mes "Collect as many Marvelous";
+		mes "Collect as many Prize";
 		mes "Medals as you can, and trade";
 		mes "them for products in the Monster Racing Arena. I hear there's also";
 		mes "a place in Einbroch where you can use them, but I wouldn't know.";

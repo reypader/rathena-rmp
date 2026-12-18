@@ -44,7 +44,7 @@ hugel,189,143,5	script	Young Man	898,{
 hugel,126,151,3	script	Emily	90,{
 	mes "[Emily]";
 	mes "I feel so blessed to";
-	mes "live in this quant, little";
+	mes "live in this quaint, little";
 	mes "town. It's so beautiful, and";
 	mes "everyone here is so nice~";
 	next;

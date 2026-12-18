@@ -105,7 +105,7 @@ moro_cav,45,60,5	script	Wandering Old Man#sara	4_M_EINOLD,{
 		mes "The same nightmare has been plaguing me for a long time.";
 		next;
 		mes "[Wandering Old Man]";
-		mes "In my nightmare, Demon King Morocc awakens from his century-long slumber and fills the world with darkness and horror.";
+		mes "In my nightmare, Demon God Morocc awakens from his century-long slumber and fills the world with darkness and horror.";
 		next;
 		mes "[Wandering Old Man]";
 		mes "I couldn't shake off the vivid images I saw in that nightmare. I've wandered off and around like a madman and finally arrived here.";
@@ -350,7 +350,7 @@ OnMyMobDead:
 	if ('reward == 1) {
 		mes "[Vrid]";
 		mes "I came by";
-		mes "this Hero Token by accident.";
+		mes "this Token Of Hero by accident.";
 		mes "I want to give it to you. You deserve it.";
 		next;
 		mes "[Vrid]";
