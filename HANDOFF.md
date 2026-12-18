@@ -4,7 +4,19 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
 
 # Step 2: proofreading NPC dialog (typos and names)
 
-## State as of 2026-12-17 (after wave 3)
+## State as of 2026-12-18 (wave 3 done, wave 4 ready to start)
+- **Next: wave 4, batches 001-011.** Set up on 2026-12-18: wave 3's proposals are in
+  `work/proposals/wave3/`, and `mkref.py` and `plan.py` were rerun after the last script change, so
+  `work/batches.tsv` is current. Start at step 2 of "One wave" in the proofread README. If
+  `work/batches.tsv` is missing or `npc/` has changed since, do step 1 first.
+  - Contents, 70 files and about 26k `mes` lines: 001 arena, Assassin, auction; 002 Ayothaya,
+    Bakonawa Lake, Bangungot Hospital, Bard; 003 Bard quest and skills, battlegrounds; 004 Bio 4
+    rewards, Blacksmith; 005 `books.txt`; 006 Brasilis; 007 Brisingamen seal; 008 bulletin boards to
+    Comodo city; 009 Comodo quests; 010 cooking quest to Crusader; 011 Crusader skills to Dewata.
+  - Batches 012 and 013 are the two halves of `quests_dicastes.txt`; keep them together in wave 5.
+  - After the wave, run `namecheck.py` as a cross-check (wave 3 did).
+  - The map, char, login and db containers were left running. If they are down, `docker compose up -d
+    db login char map` in `tools/docker/`.
 - **Scope, by the user:** typos and names only (items, monsters, skills, NPCs, places, proper
   nouns). No rewording or style changes in this pass.
 - **Method:** Sonnet agents read the scripts in batches and propose changes as TSV rows; they
@@ -40,11 +52,9 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   floor lists now use the DB monster names, since players type what they see over the monster. The
   Rare Poison Herb Collector (`3rd_trader.txt` 75) now takes Ment (708), as its menu says, instead of
   Anodyne (605).
-- **Left:** 432 files, about 220k `mes` lines, 96 batches. Rerun `mkref.py` and `plan.py`
-  (batch numbers shift once `done.txt` grows). The next batches start with the arena, Assassin,
-  Ayothaya and Bard. Agents took 1–3 min and 75–245k tokens each. Run in waves of
-  8–12 agents, one region per review and commit. Move old proposals to `work/proposals/waveN/`
-  first, since batch numbers restart at 001 (wave 3's are still in `work/proposals/`).
+- **Left:** 432 files, about 220k `mes` lines, 96 batches (wave 4 is the first 11). Agents took 1-3
+  min and 75-245k tokens each. Run in waves of 8-12 agents, one region per review and commit. After
+  each wave, move its proposals to `work/proposals/waveN/`, since batch numbers restart at 001.
 - **Pilot lessons:**
   - Agents must read every line. One pilot agent only spellchecked its range; the full-read rerun
     found 7 more real errors on the same lines.
@@ -109,15 +119,22 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   envelopes; by the user's decision it now pays 1:1, like the first exchange. The 5 Doom Prayers spawned
   as mob 3157 are the ones that speak the "Doom Prayers Executive" lines, so the user had them renamed to
   "Doom Prayers Executive" (`quests_15_1` 6623).
-- **Content bugs seen in wave 3, not fixed yet:** `academy.txt` 4520 `.@count[i]` (should be
-  `.@count[.@i]`); 6838, 6985, 6993 read `thief_p`, `ninja_p`, `archer_p` without `.@`, and 7123
-  `.@agician_p`, so those quiz scores never count; 6845/6846 print `.@question_02_01` without `$`
-  (shows 0 instead of he/she). `eden/41-55.txt` 41 offers 12 hunts but the switch has 16 cases, so
-  Phen, Orc Skeleton, Zenorc and Mummy are unreachable. `archbishop.txt` 1218 `delitem 2798,(2798)`
-  should be `countitem(2798)`. `2004_headgears.txt` 883 lacks its `[Hatbyr Mhore]` speaker tag.
-  `archbishop.txt` 602 says Priest Dayan is "from Prontera" (he is in Umbala). `adven_boards.txt` 464
-  lists Anolian without a search key, and 1368 gives Ghostring the Mastering's description.
-  `academy.txt` NPC header "Quite Trainee#ac" (6420) is a typo; its speaker tag says Quiet.
+- **Content bugs from wave 3: fixed 2026-12-18** (commit 48e214b). `academy.txt`: `.@count[i]`, four
+  quiz answers that never scored, he/she in the quiz story, and the "Quite Trainee" header (now Quiet;
+  no script refers to it, but the client's `SystemEN/Navi_Data.lub` still says "Quite").
+  `eden/41-55.txt`: the Phen, Orc Skeleton, Zenorc and Mummy missions are in the menu.
+  `archbishop.txt`: the `delitem` amount, and Dayan "in Umbala". `2004_headgears.txt`: speaker tag.
+  `adven_boards.txt`: Anolian key (placeholder tip text) and Ghostring's description. Checked by a
+  clean map server load only, not played through in game.
+- **Content bugs found 2026-12-18, not fixed yet** (a scan for menus with fewer options than `case`s;
+  it only reads single-line `switch(select("..."))` menus with literal text):
+  - `npc/quests/seals/brisingamen_seal.txt` 3351 (batch 007): 3 options, 4 cases. "Poke the snow" runs
+    the puzzle-cube remark (case 2), and "Cancel" runs case 3, which hurts the player for 20% HP. The
+    missing second option's text is unknown. Ask the user whether to drop case 2 or write an option.
+  - `npc/other/books.txt` 1686, 2257, 2757 (batch 005): the last case is `close`, but the menu has no
+    "Cancel" option. The other encyclopedias have one.
+  - `academy.txt` 6880/6885: "Happening" gives Thief two points and neither answer gives Archer any.
+    Probably one was meant for Archer, but that is a guess.
 - **Checked and left as written:** `quests_eclage` 6096 vs 6102 (15 vs 13 bottles) is the story: the
   thief drank two. `quests_13_1` 1812 spawns mob 1851 "Mobster" (an event mob) as "Allied Soldier" on
   purpose; the Head of the Alliance sends his soldiers.
