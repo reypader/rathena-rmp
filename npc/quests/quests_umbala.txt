@@ -41,7 +41,7 @@
 
 // Umbalian Language Quest :: um_trans
 //============================================================
-um_in,39,122,5	script	Utan Chief	784,{
+um_in,39,122,5	script	Wootan Chief	784,{
 	if (event_umbala == 0) {
 		mes "[Karkatan]";
 		mes "Huh huh, a Rune-Midgartsian.";
@@ -65,7 +65,7 @@ um_in,39,122,5	script	Utan Chief	784,{
 		next;
 		mes "[Karkatan]";
 		mes "My name is Karkatan, and I";
-		mes "am the chief of the Utan tribe.";
+		mes "am the chief of the Wootan tribe.";
 		mes "You must be wondering how";
 		mes "I can speak your language.";
 		next;
@@ -82,17 +82,17 @@ um_in,39,122,5	script	Utan Chief	784,{
 		mes "and language.";
 		next;
 		mes "[Karkatan]";
-		mes "Sometimes, I teach the Utan";
+		mes "Sometimes, I teach the Wootan";
 		mes "language, but I do not give";
 		mes "everyone that privilege.";
 		mes "If unscrupulous outsiders";
-		mes "learn the Utan language, they";
+		mes "learn the Wootan language, they";
 		mes "may bring harm to my tribe.";
 		next;
 		mes "[Karkatan]";
-		mes "Before you can learn the Utan";
+		mes "Before you can learn the Wootan";
 		mes "language, first try to learn";
-		mes "Utan culture by exploring our";
+		mes "Wootan culture by exploring our";
 		mes "village.";
 		next;
 		mes "[Karkatan]";
@@ -106,7 +106,7 @@ um_in,39,122,5	script	Utan Chief	784,{
 		mes "Pay attention to the dress,";
 		mes "appearance and life style of the";
 		mes "local people. When you think";
-		mes "you understand enough about Utan";
+		mes "you understand enough about Wootan";
 		mes "culture, come back to me and show me what you have learned.";
 		set event_umbala,1;
 		close;
@@ -114,7 +114,7 @@ um_in,39,122,5	script	Utan Chief	784,{
 	else if (event_umbala == 1) {
 		mes "[Karkatan]";
 		mes "Oh, it's you again. So...";
-		mes "Have you learned about Utan";
+		mes "Have you learned about Wootan";
 		mes "culture? I want to hear your";
 		mes "opinion, as well as your impression.";
 		next;
@@ -132,12 +132,12 @@ um_in,39,122,5	script	Utan Chief	784,{
 		mes "a problem looking around the";
 		mes "village, but it seems you have something to ask of me.";
 		next;
-		switch(select("I want to learn Utan language.:Umbabah Umbabah?:Nothing.")) {
+		switch(select("I want to learn Wootan language.:Umbabah Umbabah?:Nothing.")) {
 		case 1:
 			if (isequipped(2278) || isequipped(2297) || isequipped(2288) || isequipped(2292) || isequipped(5005) || isequipped(2281) || isequipped(5043)) {
 				mes "[Karkatan]";
 				mes "Hmmm...That's an awesome mask";
-				mes "you're wearing. We Utans like";
+				mes "you're wearing. We Wootans like";
 				mes "wearing masks to keep from";
 				mes "showing our facial expressions.";
 				next;
@@ -149,9 +149,9 @@ um_in,39,122,5	script	Utan Chief	784,{
 				next;
 				mes "[Karkatan]";
 				mes "Alright. I am sure you are";
-				mes "qualified to learn the Utan";
+				mes "qualified to learn the Wootan";
 				mes "language. I will teach you how";
-				mes "speak and to read in Utan from";
+				mes "speak and to read in Wootan from";
 				mes "now on.";
 				next;
 				mes "[Karkatan]";
@@ -181,7 +181,7 @@ um_in,39,122,5	script	Utan Chief	784,{
 				next;
 				mes "[Karkatan]";
 				mes "When you have that expression on";
-				mes "your face, Utans will be";
+				mes "your face, Wootans will be";
 				mes "intimidated... Since we do";
 				mes "not show our faces to others,";
 				mes "we are actually very";
@@ -195,7 +195,7 @@ um_in,39,122,5	script	Utan Chief	784,{
 				mes "[Karkatan]";
 				mes "In any case, what do you think";
 				mes "about my mask? It's the current";
-				mes "trend among us Utans...don't you";
+				mes "trend among us Wootans...don't you";
 				mes "think it's awesome?";
 				close;
 			}
@@ -219,7 +219,7 @@ um_in,39,122,5	script	Utan Chief	784,{
 			mes "sad that such bigotry still exists...";
 			next;
 			mes "[Karkatan]";
-			mes "If you are interested in Utan";
+			mes "If you are interested in Wootan";
 			mes "language, try to understand our";
 			mes "culture better and come back";
 			mes "when you're ready. I will";
@@ -242,7 +242,7 @@ um_in,39,122,5	script	Utan Chief	784,{
 			mes "Okay, I guess we're good to go.";
 			mes "Let's get the lesson started.";
 			mes "I hope you will communicate better";
-			mes "with Utans when we are done.";
+			mes "with Wootans when we are done.";
 			next;
 			mes "[Karkatan]";
 			mes "..............";
@@ -258,9 +258,9 @@ um_in,39,122,5	script	Utan Chief	784,{
 			next;
 			mes "[Karkatan]";
 			mes "Alright, that's all. Just forget";
-			mes "about how you've felt about Utans";
+			mes "about how you've felt about Wootans";
 			mes "before you learned the language.";
-			mes "Now go try to talk to Utans.";
+			mes "Now go try to talk to Wootans.";
 			mes "Conversation is a very important method in understanding others.";
 			delitem 7151,10; //Oil_Paper
 			delitem 7111,5; //Smooth_Paper
@@ -299,7 +299,7 @@ um_in,39,122,5	script	Utan Chief	784,{
 			mes "Puchuchartan must have sent you to";
 			mes "me. I need to check whether or not";
 			mes "you are qualified to request";
-			mes "her help...We Utans do not want";
+			mes "her help...We Wootans do not want";
 			mes "to help evil people.";
 			next;
 			mes "[Karkatan]";
@@ -309,7 +309,7 @@ um_in,39,122,5	script	Utan Chief	784,{
 			next;
 			mes "[Karkatan]";
 			mes "I wish to have ^3377FF1 Mr. Smile^000000.";
-			mes "To Utans, receiving a mask as a";
+			mes "To Wootans, receiving a mask as a";
 			mes "present is considered an";
 			mes "honor. Maybe Puchuchartan";
 			mes "wants you to show us your respect by doing so.";
@@ -364,7 +364,7 @@ um_in,39,122,5	script	Utan Chief	784,{
 
 // Create Essence/Dismantle Stone Quest :: um_npc
 //============================================================
-um_in,44,71,2	script	Utan Shaman	782,{
+um_in,44,71,2	script	Wootan Shaman	782,{
 	if (checkweight(908,600) == 0) {
 		mes "^3355FFWait a second!";
 		mes "Right now, you're carrying";
@@ -377,7 +377,7 @@ um_in,44,71,2	script	Utan Shaman	782,{
 	switch(event_umbala) {
 	default:
 		mes "[??????????]";
-		mes "Umbah umbah umbabah Utan umbah";
+		mes "Umbah umbah umbabah Wootan umbah";
 		mes "Umbah mookala umbabah..";
 		mes "Umbabahumbah umbabah";
 		mes "Umbabah umbaba umbaumbah umbah";

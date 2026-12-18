@@ -4784,7 +4784,7 @@ moc_ruins,152,147,5	script	Ibrahim	732,3,3,{
 				else if (BaseClass == Job_Swordman) {
 					mes "[Ibrahim]";
 					mes "I've got a few buddies";
-					mes "in the Swordman Association.";
+					mes "in the Swordsman Association.";
 					mes "They dropped your name when";
 					mes "I mentioned I was looking";
 					mes "for someone smart and strong.";
@@ -10731,7 +10731,7 @@ yuno_in04,38,48,3	script	Archeologist	55,{
 		mes "old soldier and get the";
 		mes "full story on record.";
 		mes "It'll be a really good history";
-		mes "lesson for Swordmen everywhere.";
+		mes "lesson for Swordsmen everywhere.";
 		mes "Thank you for letting me know.";
 		close;
 	}

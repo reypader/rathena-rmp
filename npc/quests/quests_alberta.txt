@@ -1597,7 +1597,7 @@ tur_dun02,132,251,4	script	Turtle Tree Roots#tur	111,{
 		mes "^FF3355my village,^000000";
 		mes "^FF3355I've come^000000";
 		mes "^FF3355to improve my^000000";
-		mes "^FF3355swordmanship...^000000";
+		mes "^FF3355swordsmanship...^000000";
 		next;
 		mes "[Old scroll]";
 		mes "^FF3355Only one who^000000";

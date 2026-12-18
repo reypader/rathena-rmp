@@ -45,7 +45,7 @@ prt_in,162,24,3	script	Splendid-Looking Knight	470,2,2,{
 		}
 		mes "[Rune Knight Manuel]";
 		if (BaseJob == Job_Knight) {
-			mes "You walk the way of sword too don't you? Then we can understand each other. Drinks taste better when it's with a fellow Swordman.";
+			mes "You walk the way of sword too don't you? Then we can understand each other. Drinks taste better when it's with a fellow Swordsman.";
 			next;
 			mes "[Rune Knight Manuel]";
 			mes "I'll buy this round.";
@@ -62,7 +62,7 @@ prt_in,162,24,3	script	Splendid-Looking Knight	470,2,2,{
 				mes "If you want to walk on your new way and surpass your current limits, I'm willing to help you.";
 				next;
 				mes "[Rune Knight Manuel]";
-				mes "The true way of a Swordman who learned harmony to break the limit of a sword is a Rune Knight.";
+				mes "The true way of a Swordsman who learned harmony to break the limit of a sword is a Rune Knight.";
 				next;
 				mes "[Rune Knight Manuel]";
 				mes "Won't you join our brethren? You look like you're fully qualified to become one of us.";
@@ -998,7 +998,7 @@ job3_rune01,40,54,1	script	Runes and Rune Knights	844,{
 		switch(select("The birth of Rune Knights:Runes and Magic Energy:Stop Reading")) {
 		case 1:
 			set .@book1,1;
-			mes "Rune Knights are the gathering of evolved swordmen who have achieved the harmony of sword and magic.";
+			mes "Rune Knights are the gathering of evolved swordsmen who have achieved the harmony of sword and magic.";
 			next;
 			mes "It had been achieved by the legendary swordsman Beljeve who's been known as a Sword Master and a founder of dispensable expenditure.";
 			next;

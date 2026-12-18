@@ -1452,7 +1452,7 @@ OnTouch_:
 		mes "I don't think you understood what I just offered. Think about it again. I mean, this is your one and only chance to undo your life mistakes. I mean, becoming an Acolyte?";
 		next;
 		mes "[Doppelganger]";
-		mes "Just don't become a Priest. I won't ask you more than once. Then you can choose a better job... perhaps a Swordman like me.";
+		mes "Just don't become a Priest. I won't ask you more than once. Then you can choose a better job... perhaps a Swordsman like me.";
 		next;
 		if (select("I don't want to be a Priest!:I'll never listen to you!") == 1) {
 			mes "[Doppelganger]";

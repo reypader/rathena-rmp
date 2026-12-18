@@ -171,8 +171,8 @@ prt_church,103,88,3	script	Praying Minister#arch	60,{
 	close;
 }
 
-umbala,137,227,5	script	Utan Boy#arch	787,{
-	mes "[Utan Boy]";
+umbala,137,227,5	script	Wootan Boy#arch	787,{
+	mes "[Wootan Boy]";
 	mes "........";
 	close;
 }
@@ -186,7 +186,7 @@ umbala,139,227,3	script	Priest#arch	60,{
 		mes "[Priest]";
 		mes "Un...ba... Umba?";
 		next;
-		mes "[Utan Boy]";
+		mes "[Wootan Boy]";
 		mes "...............";
 		next;
 		mes "[Priest]";
@@ -195,7 +195,7 @@ umbala,139,227,3	script	Priest#arch	60,{
 		mes "Um...ma? Umau...ma?";
 		emotion ET_SWEAT;
 		next;
-		mes "[Utan Boy]";
+		mes "[Wootan Boy]";
 		mes "...............";
 		next;
 		mes "[Priest]";

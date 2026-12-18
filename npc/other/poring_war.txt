@@ -105,7 +105,7 @@ poring_w01,100,97,3	script	Poring Vending Machine#w	909,{
 				mes "Please be aware before you make a purchase~";
 				mes "Item name - Poring Coin(P.Co)";
 				next;
-				switch(select("Novice Figure - 50 P.Co:Swordman Figure - 100 P.Co:Thief Figure - 100 P.Co:Merchant Figure - 100 P.Co:Acolyte Figure - 100 P.Co:Mage Figure - 100 P.Co:Archer Figure - 100 P.Co:Random Draw - 50 P.Co:Cancel")) {
+				switch(select("Novice Figure - 50 P.Co:Swordsman Figure - 100 P.Co:Thief Figure - 100 P.Co:Merchant Figure - 100 P.Co:Acolyte Figure - 100 P.Co:Mage Figure - 100 P.Co:Archer Figure - 100 P.Co:Random Draw - 50 P.Co:Cancel")) {
 				case 1:
 					callsub S_PoringVending,2765,50;
 				case 2:
@@ -183,9 +183,9 @@ poring_w01,100,97,3	script	Poring Vending Machine#w	909,{
 	mes " : A fine figure of a Novice. Can be equiped as an '^4d4dffaccessory^000000'.";
 	mes " HP + 70, extra effect of HP + 30 when equipped by a Novices.";
 	mes " ";
-	mes "[Swordman Figure]";
-	mes " : A nice figure of a Swordman. Can be equipped as an '^4d4dffaccessory^000000'.";
-	mes " VIT + 1, extra effect of DEF + 2 when equipped by Swordman classes.";
+	mes "[Swordsman Figure]";
+	mes " : A nice figure of a Swordsman. Can be equipped as an '^4d4dffaccessory^000000'.";
+	mes " VIT + 1, extra effect of DEF + 2 when equipped by Swordsman classes.";
 	mes " ";
 	mes "[Merchant Figure]";
 	mes " : A fine figure of a Merchant. Can be equipped as an '^4d4dffaccessory^000000'.";

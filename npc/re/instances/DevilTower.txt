@@ -543,7 +543,7 @@ OnTimer26000:
 			'devil_tower = 2;
 			npctalk "Healer Fama: Assassins?!", instance_npcname("Healer Fama#feima");
 			enablenpc instance_npcname("Lucile#tnm01");
-			enablenpc instance_npcname("Magic Swordman#tnm01");
+			enablenpc instance_npcname("Magic Swordsman#tnm01");
 			enablenpc instance_npcname("Assassin Huey#tnm01");
 			enablenpc instance_npcname("Assassin Louie#tnm01");
 		}
@@ -670,14 +670,14 @@ OnTouch:
 		npctalk "Officer Heim: How did you know that? Yes, the demons have stopped their attack from upstairs.", .@heim$;
 		sleep2 3000;
 		emotion ET_SMILE, getnpcid(0, .@lucile$);
-		npctalk "Lucile: What do you think about the situation Magic Swordman?", .@lucile$;
+		npctalk "Lucile: What do you think about the situation Magic Swordsman?", .@lucile$;
 		cutin "tnm_lucile01.bmp",0;
 		sleep2 3000;
-		npctalk "Magic swordman: Hmm, I will go and investigate.", instance_npcname("Magic Swordman#tnm01");
+		npctalk "Magic swordsman: Hmm, I will go and investigate.", instance_npcname("Magic Swordsman#tnm01");
 		cutin "tnm_loki.bmp",2;
 		sleep2 2000;
 		cutin "",255;
-		disablenpc instance_npcname("Magic Swordman#tnm01");
+		disablenpc instance_npcname("Magic Swordsman#tnm01");
 		sleep2 1000;
 		npctalk "Lucile: How are you so fast?", .@lucile$;
 		cutin "tnm_lucile01.bmp",2;
@@ -706,7 +706,7 @@ OnTouch:
 	}
 }
 
-1@tnm1,52,104,2	duplicate(Officer Heim#heim0)	Magic Swordman#tnm01	4_M_ROKI
+1@tnm1,52,104,2	duplicate(Officer Heim#heim0)	Magic Swordsman#tnm01	4_M_ROKI
 1@tnm1,42,104,4	duplicate(Officer Heim#heim0)	Assassin Huey#tnm01	4_TOWER_15
 1@tnm1,44,101,5	duplicate(Officer Heim#heim0)	Assassin Louie#tnm01	4_M_ACROSS
 
@@ -903,7 +903,7 @@ OnMobDead:
 		if ('devil_tower == 6) {
 			disablenpc instance_npcname("Lucile#tnm02");
 			enablenpc instance_npcname("Lucile#tnm03");
-			enablenpc instance_npcname("Magic Swordman#tnm02");
+			enablenpc instance_npcname("Magic Swordsman#tnm02");
 			enablenpc instance_npcname("Demon Morocc#tnm01");
 			'devil_tower = 7;
 		}
@@ -990,8 +990,8 @@ OnMobDead:
 }
 
 // Morocc - Thanatos Battle
-1@tnm2,136,139,3	script	Magic Swordman#tnm02	THANATOS_KEEP,{
-	mes "[Magic Swordman Thanatos]";
+1@tnm2,136,139,3	script	Magic Swordsman#tnm02	THANATOS_KEEP,{
+	mes "[Magic Swordsman Thanatos]";
 	mes "I am sorry but I have been through tough time...";
 	close;
 }
@@ -1019,14 +1019,14 @@ OnMobDead:
 			if (isbegin_quest(7573) == 0)
 				setquest 7573;// Magic Swordman Thanatos
 			'demon$ = instance_npcname("Demon Morocc#tnm01");
-			'thanatos$ = instance_npcname("Magic Swordman#tnm02");
+			'thanatos$ = instance_npcname("Magic Swordsman#tnm02");
 			initnpctimer;
 			'devil_tower = 8;
 		}
 		close3;
 	}
 	mes "[Lucile]";
-	mes "We need to hold this spot until the trap is set by the Magic Swordman.";
+	mes "We need to hold this spot until the trap is set by the Magic Swordsman.";
 	cutin "tnm_lucile01.bmp",2;
 	close3;
 
@@ -2137,7 +2137,7 @@ OnInstanceInit:
 	for ( .@i = 1; .@i < 8; .@i++ )
 		disablenpc instance_npcname( "Injured Soldier#" + .@i );
 	disablenpc instance_npcname("Lucile#tnm01");
-	disablenpc instance_npcname("Magic Swordman#tnm01");
+	disablenpc instance_npcname("Magic Swordsman#tnm01");
 	disablenpc instance_npcname("Assassin Huey#tnm01");
 	disablenpc instance_npcname("Assassin Louie#tnm01");
 	disablenpc instance_npcname("Assassin Dewey#tnm01");
@@ -2151,7 +2151,7 @@ OnInstanceInit:
 	disablenpc instance_npcname("Huey#hui02");
 
 	// Morocc - Thanatos Battle
-	disablenpc instance_npcname("Magic Swordman#tnm02");
+	disablenpc instance_npcname("Magic Swordsman#tnm02");
 	disablenpc instance_npcname("Demon Morocc#tnm01");
 	disablenpc instance_npcname("Lucile#tnm03");
 	disablenpc instance_npcname("Lucile#tnm04");

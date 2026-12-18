@@ -195,13 +195,13 @@
 				mes "Ghostring is a grayish Poring that floats around in the air like a ghost. Just like other ghosts, physical attacks can't do any damage to it.";
 				next;
 				mes "[Dega]";
-				mes "Those whose main attack methods are physical like Swordman and Archer might have to run for their lives when facing Ghostrings.";
+				mes "Those whose main attack methods are physical like Swordsman and Archer might have to run for their lives when facing Ghostrings.";
 				next;
 				mes "[Dega]";
 				mes "But don't leave just yet~! There is great news for people with those jobs. Making a weapon of some elemental property is the key.";
 				next;
 				mes "[Dega]";
-				mes "This way, even a Swordman or an Archer can inflict damage, the way Magic does, on Ghostrings.";
+				mes "This way, even a Swordsman or an Archer can inflict damage, the way Magic does, on Ghostrings.";
 				next;
 				break;
 			case 2:
@@ -256,10 +256,10 @@
 
 -	script	::Red_izlude	-1,{
 	mes "[Red]";
-	mes "The only skill that's needed for a Swordman is ^FF2400Bash^000000! Bash, Bash and ONLY ^FF2400Bash^000000! No need to waste time and effort for smaller skills! Everything else is for cowards and wusses!";
+	mes "The only skill that's needed for a Swordsman is ^FF2400Bash^000000! Bash, Bash and ONLY ^FF2400Bash^000000! No need to waste time and effort for smaller skills! Everything else is for cowards and wusses!";
 	next;
 	mes "[Cebalis]";
-	mes "What are you talking about!? The ideal Swordman resolutely stands alone, surrounded by countless enemies and smashing them all with one awesome attack.";
+	mes "What are you talking about!? The ideal Swordsman resolutely stands alone, surrounded by countless enemies and smashing them all with one awesome attack.";
 	next;
 	mes "[Cebalis]";
 	mes "^EE0000MAGNUM BREAK!^000000";
@@ -268,16 +268,16 @@
 	mes "the job right~!!";
 	next;
 	mes "[Cebalis]";
-	mes "Well... Sometimes the explosive damage might accidentally hit some wandering monsters, and those guys end up coming after you, but that's a risk a Swordman should be willing to take!!";
+	mes "Well... Sometimes the explosive damage might accidentally hit some wandering monsters, and those guys end up coming after you, but that's a risk a Swordsman should be willing to take!!";
 	next;
 	mes "[Red]";
-	mes "That's exactly why you're dumb, you idiot! And what's this about the 'the ideal Swordman?' I still remember the last time you used Magnum Break...";
+	mes "That's exactly why you're dumb, you idiot! And what's this about the 'the ideal Swordsman?' I still remember the last time you used Magnum Break...";
 	next;
 	mes "[Red]";
 	mes "You ended up running away from all those monsters you hit with that stupid skill! Weakling! All those Porings around you got hit and they all tried to kill you. ";
 	next;
 	mes "[Cebalis]";
-	mes "Hmpf. As I recall, you were running away too, apparently too busy to use your precious Bash. In any case, Magnum Break is THE skill for a Swordman~!!";
+	mes "Hmpf. As I recall, you were running away too, apparently too busy to use your precious Bash. In any case, Magnum Break is THE skill for a Swordsman~!!";
 	next;
 	mes "[Cebalis]";
 	mes "Something simplistic like Bash";
@@ -295,14 +295,14 @@
 	if (select("Bash:Magnum Break") == 1)  {
 		if (BaseClass == Job_Swordman) {
 			mes "[Red]";
-			mes "Hahahaha!!! I knew you'd see things my way!! You ARE a great guy!! Undoubtedly, only ^FF2400Bash^000000 suits a Swordman. Please tell that to this BONEHEAD over here~ Hahaha!";
+			mes "Hahahaha!!! I knew you'd see things my way!! You ARE a great guy!! Undoubtedly, only ^FF2400Bash^000000 suits a Swordsman. Please tell that to this BONEHEAD over here~ Hahaha!";
 			next;
 			mes "[Red]";
 			mes "Hmm, let me give you a bit of advice. After you achieve level 5 'Bash', the amount of SP consumed by the skill increases greatly, so watch out for your SP.";
 			close;
 		}
 		mes "[Red]";
-		mes "Hahahaha!! See!? Someone who pursues a different job agrees with me~! You really are a great guy! Hahaha!! Undoubtedly, only ^FF2400Bash^000000 suits a Swordman. Please tell that to this NIMROD over here~ Hahaha!";
+		mes "Hahahaha!! See!? Someone who pursues a different job agrees with me~! You really are a great guy! Hahaha!! Undoubtedly, only ^FF2400Bash^000000 suits a Swordsman. Please tell that to this NIMROD over here~ Hahaha!";
 		close;
 	}
 	if (BaseClass == Job_Swordman) {
@@ -326,26 +326,26 @@
 
 -	script	::Cebalis_izlude	-1,{
 	mes "[Red]";
-	mes "The only skill that's needed for a Swordman is ^FF2400Bash^000000! Bash, Bash and ONLY ^FF2400Bash^000000! No need to waste time and effort on smaller skills~~ Everything else is for cowards and wusses!";
+	mes "The only skill that's needed for a Swordsman is ^FF2400Bash^000000! Bash, Bash and ONLY ^FF2400Bash^000000! No need to waste time and effort on smaller skills~~ Everything else is for cowards and wusses!";
 	next;
 	mes "[Cebalis]";
-	mes "What are you talking about!? The ideal Swordman resolutely stands alone, surrounded by countless foes, smashing them all with one awesome attack...";
+	mes "What are you talking about!? The ideal Swordsman resolutely stands alone, surrounded by countless foes, smashing them all with one awesome attack...";
 	next;
 	mes "[Cebalis]";
 	mes "^EE0000MAGNUM BREAK!^000000";
 	mes "That's right, Magnum Break";
 	mes "is the perfect";
-	mes "Swordman skill.";
+	mes "Swordsman skill.";
 	next;
 	mes "[Cebalis]";
 	mes "Well...";
 	mes "Sometimes the explosion accidentally hits some monsters that are just wandering around.";
 	next;
 	mes "[Cebalis]";
-	mes "Then they all end up coming after you, but that's a risk a true Swordman should be willing to take.";
+	mes "Then they all end up coming after you, but that's a risk a true Swordsman should be willing to take.";
 	next;
 	mes "[Red]";
-	mes "That's exactly why you're dumb, you idiot! And what was that about the 'ideal Swordman?' You remember the last time you used Magnum Break?!";
+	mes "That's exactly why you're dumb, you idiot! And what was that about the 'ideal Swordsman?' You remember the last time you used Magnum Break?!";
 	next;
 	mes "[Red]";
 	mes "You had to run away from all those Porings hit by that stupid skill! You weakling! All those Porings that you hit tried to kill you! ";
@@ -354,7 +354,7 @@
 	mes "Oh shut up. And those were Poporings. As I recall, you were running away too, apparently too busy to use your precious Bash.";
 	next;
 	mes "[Cebalis]";
-	mes "In any case, Magnum Break is THE skill for a Swordman~!! Something simplistic like Bash is just one of those little steps towards Magnum Break.";
+	mes "In any case, Magnum Break is THE skill for a Swordsman~!! Something simplistic like Bash is just one of those little steps towards Magnum Break.";
 	next;
 	mes "[Red]";
 	mes "Oh man~";
@@ -368,7 +368,7 @@
 	if (select("Bash:Magnum Break") == 1) {
 		if (BaseClass == Job_Swordman) {
 			mes "[Red]";
-			mes "Hahahaha!!! I knew you'd see things my way!! You ARE a great guy!! Without a doubt, only ^FF2400Bash^000000 suits a Swordman. Please tell that to FUNBOY over here!! Hahaha.";
+			mes "Hahahaha!!! I knew you'd see things my way!! You ARE a great guy!! Without a doubt, only ^FF2400Bash^000000 suits a Swordsman. Please tell that to FUNBOY over here!! Hahaha.";
 			next;
 			mes "[Red]";
 			mes "Hmm, let me give you a bit of advice. After you achieve level 5 Bash, the amount of SP consumed by the skill increases greatly, so watch out for your SP.";
@@ -379,7 +379,7 @@
 		mes "See!? Someone who pursues a different job agrees with me~! You really are a great guy! Hahaha!!";
 		next;
 		mes "[Red]";
-		mes "Without a doubt, only ^FF2400Bash^000000 suits a Swordman. Please tell that to this MORON over here!! Hahaha~";
+		mes "Without a doubt, only ^FF2400Bash^000000 suits a Swordsman. Please tell that to this MORON over here!! Hahaha~";
 		close;
 	}
 	if (BaseClass == Job_Swordman) {
@@ -462,7 +462,7 @@
 //============================================================
 izlude_in,125,164,2	script	Aaron#izlude	65,{
 	mes "[Aaron]";
-	mes "Don't you think Strong VIT and training in a unique breathing method which enables quick HP recovery are the greatest advantages for a Swordman?";
+	mes "Don't you think Strong VIT and training in a unique breathing method which enables quick HP recovery are the greatest advantages for a Swordsman?";
 	next;
 	mes "[Aaron]";
 	mes "If you train your skills very hard, you can even see your HP recovering. The amount";

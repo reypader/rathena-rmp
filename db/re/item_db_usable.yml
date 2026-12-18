@@ -23366,7 +23366,7 @@ Body:
       /*getitem 4297,1; getitem 4234,1; getitem 4199,1; getitem 4178,1; getitem 4252,1;*/
   - Id: 13874
     AegisName: Swordman_Card_Box
-    Name: Swordman Card Box
+    Name: Swordsman Card Box # metaling: upstream has "Swordman Card Box"
     Type: Cash
     Buy: 20
     Weight: 10
@@ -24670,7 +24670,7 @@ Body:
       getgroupitem(IG_GOGO_BOX_1M);
   - Id: 13945
     AegisName: BRO_SM_Package
-    Name: Swordman Package
+    Name: Swordsman Package # metaling: upstream has "Swordman Package"
     Type: Cash
     Buy: 20
     Weight: 10
@@ -49720,7 +49720,7 @@ Body:
       UniqueId: true
   - Id: 17057
     AegisName: Swordman_Card_Album
-    Name: Swordman Card Album
+    Name: Swordsman Card Album # metaling: upstream has "Swordman Card Album"
     Type: Usable
     Buy: 20
     Weight: 10

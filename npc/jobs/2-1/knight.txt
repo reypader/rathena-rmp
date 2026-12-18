@@ -63,24 +63,24 @@ prt_in,88,101,4	script	Chivalry Captain#knt	56,{
 			mes "Prontera Chivalry.";
 			mes "What brings you here?";
 			next;
-			switch(select("I want to change my job to Swordman.:I want to change my job to a Knight.:Just visiting.")) {
+			switch(select("I want to change my job to Swordsman.:I want to change my job to a Knight.:Just visiting.")) {
 			case 1:
 				mes "[Captain Herman]";
 				mes "A-ha~";
-				mes "A Swordman, you say?";
+				mes "A Swordsman, you say?";
 				mes "I'm sorry, "+((Sex==SEX_MALE)?"lad":"lass")+", but you've";
 				mes "come to the wrong place!";
 				next;
 				mes "[Captain Herman]";
-				mes "This isn't the Swordsman guild, it's the Prontera Chivalry! If you wish to become a Swordman, visit the Swordman Guild located in Izlude.";
+				mes "This isn't the Swordsman guild, it's the Prontera Chivalry! If you wish to become a Swordsman, visit the Swordsman Guild located in Izlude.";
 				close;
 			case 2:
 				mes "[Captain Herman]";
-				mes "Ah, I see that you have great ambition. But you must first become a Swordman before becoming";
+				mes "Ah, I see that you have great ambition. But you must first become a Swordsman before becoming";
 				mes "a Knight. One step at a time...";
 				next;
 				mes "[Captain Herman]";
-				mes "First, visit the Swordman guild in Izlude. Then, come visit us again once you have become a well experienced Swordman.";
+				mes "First, visit the Swordsman guild in Izlude. Then, come visit us again once you have become a well experienced Swordsman.";
 				close;
 			case 3:
 				mes "[Captain Herman]";
@@ -111,7 +111,7 @@ prt_in,88,101,4	script	Chivalry Captain#knt	56,{
 			mes "First of all, I am the captain of the Prontera Chivalry, Herman Phon Efesirsus. I'm pleased to meet young people eager to join the Prontera Chivalry.";
 			next;
 			mes "[Captain Herman]";
-			mes "We only accept Swordmen";
+			mes "We only accept Swordsmen";
 			mes "who are at least Job Level 40.";
 			mes "We cannot consider applicants that are not yet experienced enough to become Knights.";
 			next;
@@ -167,7 +167,7 @@ prt_in,88,101,4	script	Chivalry Captain#knt	56,{
 			close;
 		}
 		mes "[Captain Herman]";
-		mes "Come to think of it, aren't you a Swordman? It looks like you've encountered many foes in battle.";
+		mes "Come to think of it, aren't you a Swordsman? It looks like you've encountered many foes in battle.";
 		next;
 		mes "[Captain Herman]";
 		mes "You should consider changing jobs to a Knight. Come and talk to me if you are interested.";
@@ -198,7 +198,7 @@ prt_in,88,101,4	script	Chivalry Captain#knt	56,{
 	else if (KNIGHT_Q == 3) callsub L_Mission,0;
 	else if (KNIGHT_Q == 4) {
 		callsub L_Mission,1;
-		mes "It appears that you have finished one test. Let's see. Sir Andrew, who must this Swordman visit next?";
+		mes "It appears that you have finished one test. Let's see. Sir Andrew, who must this Swordsman visit next?";
 		next;
 		mes "[Sir Andrew]";
 		mes "I said to";
@@ -216,7 +216,7 @@ prt_in,88,101,4	script	Chivalry Captain#knt	56,{
 		callsub L_Mission,1;
 		mes "Let's see...";
 		mes "You've completed two tests.";
-		mes "Sir Siracuse, who must this Swordman visit next?";
+		mes "Sir Siracuse, who must this Swordsman visit next?";
 		next;
 		mes "[Sir Siracuse]";
 		mes "Oh...!";
@@ -233,7 +233,7 @@ prt_in,88,101,4	script	Chivalry Captain#knt	56,{
 		callsub L_Mission,1;
 		mes "Sir Windsor...?";
 		mes "Who must this";
-		mes "Swordman visit";
+		mes "Swordsman visit";
 		mes "next?";
 		next;
 		mes "[Sir Windsor]";
@@ -256,7 +256,7 @@ prt_in,88,101,4	script	Chivalry Captain#knt	56,{
 		callsub L_Mission,1;
 		mes "Let's see...";
 		mes "Lady Amy, who";
-		mes "must this Swordman";
+		mes "must this Swordsman";
 		mes "visit next?";
 		next;
 		mes "[Lady Amy]";
@@ -451,7 +451,7 @@ prt_in,88,101,4	script	Chivalry Captain#knt	56,{
 	}
 L_Mission:
 	mes "Mmm?";
-	mes "Swordman " + strcharinfo(0) + ".";
+	mes "Swordsman " + strcharinfo(0) + ".";
 	mes "How are the tests?";
 	if (getarg(0)) {
 		mes "Ah~ You do not know";
@@ -560,7 +560,7 @@ prt_in,75,107,4	script	Sir Andrew#knt	65,{
 				mes "be tested.";
 				next;
 				mes "[Sir Andrew]";
-				mes "Please go to my fellow Knight, Sir Siracuse, as he will give you your next test. Well done in mastering the Swordman job.";
+				mes "Please go to my fellow Knight, Sir Siracuse, as he will give you your next test. Well done in mastering the Swordsman job.";
 				set KNIGHT_Q,4;
 				changequest 9000,9003;
 				close;
@@ -705,7 +705,7 @@ prt_in,71,91,0	script	Sir Siracuse#knt	65,{
 			mes "[Sir Siracuse]";
 			mes "First, you have";
 			mes "to become a well";
-			mes "experienced Swordman";
+			mes "experienced Swordsman";
 			mes "before you can consider";
 			mes "becoming a Knight.";
 			close;
@@ -1828,7 +1828,7 @@ prt_in,70,99,6	script	Sir Edmond#knt	734,{
 	}
 	else if (KNIGHT_Q >= 1 && KNIGHT_Q <= 9) {
 		mes "What is it...";
-		mes "Wandering Swordman?";
+		mes "Wandering Swordsman?";
 		next;
 		if (select("I would like to take the test to change jobs.:Oh, nothing.") == 1) {
 			mes "[Sir Edmond]";
@@ -1857,7 +1857,7 @@ prt_in,70,99,6	script	Sir Edmond#knt	734,{
 	}
 	else if (KNIGHT_Q == 10) {
 		mes "What is it...";
-		mes "Wandering Swordman.";
+		mes "Wandering Swordsman.";
 		next;
 		if (select("Lady Amy sent me.:Oh, nothing.") == 1) {
 			mes "[Sir Edmond]";
@@ -1898,7 +1898,7 @@ prt_in,70,99,6	script	Sir Edmond#knt	734,{
 	}
 	else if (KNIGHT_Q == 11) {
 		mes "What is it...";
-		mes "Wandering Swordman?";
+		mes "Wandering Swordsman?";
 		next;
 		if (select("I'm sorry, I didn't mean to...:Oh, nothing.") == 1) {
 			mes "[Sir Edmond]";
@@ -2120,7 +2120,7 @@ prt_in,87,92,4	script	Sir Gray#knt	119,{
 	else if ((KNIGHT_Q == 12) || (KNIGHT_Q == 13)) {
 		if (KNIGHT_Q == 12) {
 			mes "Oh...";
-			mes "A young Swordman.";
+			mes "A young Swordsman.";
 			mes "Yes, what can";
 			mes "I do for you?";
 			next;
@@ -2260,12 +2260,12 @@ prt_in,87,92,4	script	Sir Gray#knt	119,{
 			mes "[Sir Gray]";
 			mes "Satisfaction, you say.";
 			mes "It seems like you are";
-			mes "already a fine Swordman.";
+			mes "already a fine Swordsman.";
 			mes "Is there a particular reason you wish to be a Knight?";
 			next;
 			mes "[Sir Gray]";
 			mes "I don't know about";
-			mes "Swordmen, but Knights do not allow self-indulgence. There are those so obsessed with gaining strength that they cannot control themselves.";
+			mes "Swordsmen, but Knights do not allow self-indulgence. There are those so obsessed with gaining strength that they cannot control themselves.";
 			next;
 			mes "[Sir Gray]";
 			mes "So...";
@@ -2291,7 +2291,7 @@ prt_in,87,92,4	script	Sir Gray#knt	119,{
 				set .@knight_t,.@knight_t+5;
 				mes "[Sir Gray]";
 				mes "Oh no...";
-				mes "What you see isn't what really counts. A Swordman may be stronger than a Knight, and even a Knight may grow weak if he becomes lazy.";
+				mes "What you see isn't what really counts. A Swordsman may be stronger than a Knight, and even a Knight may grow weak if he becomes lazy.";
 				next;
 				break;
 			}
@@ -2306,7 +2306,7 @@ prt_in,87,92,4	script	Sir Gray#knt	119,{
 		mes "Those are the ones who instigate problems and shame the honor of Knights, bringing irreversible results.";
 		next;
 		mes "[Sir Gray]";
-		mes "The same goes for you as well. Once you become a Knight, you can never become a Swordman again. The duties and responsibilities of a Knight will always be with you.";
+		mes "The same goes for you as well. Once you become a Knight, you can never become a Swordsman again. The duties and responsibilities of a Knight will always be with you.";
 		next;
 		mes "[Sir Gray]";
 		mes "If you become a Knight right away, what are you going to do first?";
@@ -2458,7 +2458,7 @@ prt_in,87,92,4	script	Sir Gray#knt	119,{
 			mes "is always enjoyable...";
 			next;
 			mes "[Sir Gray]";
-			mes "But it seems as though your dream is elsewhere, or that your focus is hazy. Spend more time as a Swordman, and come back";
+			mes "But it seems as though your dream is elsewhere, or that your focus is hazy. Spend more time as a Swordsman, and come back";
 			mes "to me later.";
 			next;
 			mes "[Sir Gray]";
@@ -2480,7 +2480,7 @@ prt_in,87,92,4	script	Sir Gray#knt	119,{
 	}
 	else {
 		mes "Oh...";
-		mes "A young Swordman.";
+		mes "A young Swordsman.";
 		mes "What can I do for you?";
 		next;
 		if (select("I would like to take the test to change jobs.:Oh, nothing.") == 1) {

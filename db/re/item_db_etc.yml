@@ -22238,7 +22238,7 @@ Body:
       NoDrop: true
   - Id: 6814
     AegisName: Soul_Of_Swordman
-    Name: Swordman Soul
+    Name: Swordsman Soul # metaling: upstream has "Swordman Soul"
     Type: Etc
     Buy: 10
     Weight: 10
@@ -32059,13 +32059,13 @@ Body:
       BuyingStore: true
   - Id: 11025
     AegisName: Swordman_Book_Basic
-    Name: Swordman Book Basic
+    Name: Swordsman Book Basic # metaling: upstream has "Swordman Book Basic"
     Type: Etc
     Buy: 20
     Weight: 10
   - Id: 11026
     AegisName: Swordman_Book_Practice
-    Name: Swordman Book Practice
+    Name: Swordsman Book Practice # metaling: upstream has "Swordman Book Practice"
     Type: Etc
     Buy: 20
     Weight: 10

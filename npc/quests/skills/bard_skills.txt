@@ -136,7 +136,7 @@ prontera,174,328,3	script	Young Man#bard_q1	89,3,3,{
 							mes "traveling through Umbala and";
 							mes "met a strange Bard who was";
 							mes "studying under the tutelage";
-							mes "of Puchuchartan, the Utan";
+							mes "of Puchuchartan, the Wootan";
 							mes "Shaman of the village.";
 							next;
 							mes "[Timid Young Man]";
@@ -230,7 +230,7 @@ prontera,174,328,3	script	Young Man#bard_q1	89,3,3,{
 							mes "traveling through Umbala and";
 							mes "met a strange Bard who was";
 							mes "studying under the tutelage";
-							mes "of Puchuchartan, the Utan";
+							mes "of Puchuchartan, the Wootan";
 							mes "Shaman of the village.";
 							next;
 							mes "[Timid Young Man]";
@@ -470,7 +470,7 @@ morocc_in,169,72,7	script	Spiteful-Looking Bard#bs	741,3,3,{
 				mes "bargain, I shall now teach";
 				mes "you my special skill. Now,";
 				mes "I developed this by listening";
-				mes "to incantations by the Utan";
+				mes "to incantations by the Wootan";
 				mes "Shaman in Umbala.";
 				next;
 				mes "[Riott]";
@@ -552,7 +552,7 @@ morocc_in,169,72,7	script	Spiteful-Looking Bard#bs	741,3,3,{
 				mes "bargain, I shall now teach";
 				mes "you my special skill. Now,";
 				mes "I developed this by listening";
-				mes "to incantations by the Utan";
+				mes "to incantations by the Wootan";
 				mes "Shaman in Umbala.";
 				next;
 				mes "[Riott]";
@@ -767,7 +767,7 @@ morocc_in,169,72,7	script	Spiteful-Looking Bard#bs	741,3,3,{
 						mes "like I did just now? Well,";
 						mes "I invented this skill, though";
 						mes "I did have a lot of help from";
-						mes "the Utan Shaman. Let's see...";
+						mes "the Wootan Shaman. Let's see...";
 						next;
 						mes "[Riott]";
 						mes "Alright. If you want me";

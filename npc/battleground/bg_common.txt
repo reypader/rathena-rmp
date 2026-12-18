@@ -499,7 +499,7 @@ bat_room,160,150,3	script	Erundek	109,{
 			mes "You can exchange the Medal of Honors with your Badges according to the job classes, as follows:";
 			next;
 			setarray .@Items[0],2733,500,2720,500,2721,500,2722,500,2723,500,2724,500,2725,500;
-			set .@menu1$,"Gunslinger:Swordman/Taekwon Master:Thief:Acolyte:Magician:Archer:Merchant";
+			set .@menu1$,"Gunslinger:Swordsman/Taekwon Master:Thief:Acolyte:Magician:Archer:Merchant";
 			break;
 		case 4:
 			mes "[Erundek]";
@@ -525,7 +525,7 @@ bat_room,160,150,3	script	Erundek	109,{
 	mes "[Erundek]";
 	mes "You chose ^3131FF"+getitemname(.@Items[.@i])+"^000000.";
 	switch(.@Items[.@i]) {
-		case 2720: mes "This item is for Swordman and Taekwon Master Class only."; break;
+		case 2720: mes "This item is for Swordsman and Taekwon Master Class only."; break;
 		case 2721: mes "This item is for Thief Class only."; break;
 		case 2722: mes "This item is for Acolyte Class only."; break;
 		case 2723: mes "This item is for Magician Class only."; break;

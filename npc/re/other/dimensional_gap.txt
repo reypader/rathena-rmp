@@ -146,7 +146,7 @@ OnTimer4000:
 	npctalk "Anyone have an opinion?", "Party Leader#dali2";
 	end;
 OnTimer6000:
-	npctalk "I heard rumors about some magic swordman. Let's go find him.", "Party Member#MONK";
+	npctalk "I heard rumors about some magic swordsman. Let's go find him.", "Party Member#MONK";
 	end;
 OnTimer7500:
 	npctalk "We heard about a magic competition being held here!", "Party Member#WANDERER";

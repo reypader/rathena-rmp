@@ -779,7 +779,7 @@ L_AskQuestions:
 				set .@sage_t,.@sage_t+5;
 			mes "17. Choose the class that cannot equip Padded Armor.";
 			next;
-			if (select("Swordman:Merchant:Thief:Archer") == 4)
+			if (select("Swordsman:Merchant:Thief:Archer") == 4)
 				set .@sage_t,.@sage_t+5;
 			mes "18. Choose the item that cures all abnormal status and restores full HP and SP at the same time.";
 			next;
@@ -861,7 +861,7 @@ L_AskQuestions:
 				set .@sage_t,.@sage_t+5;
 			mes "17. Choose the class that cannot equip Saint Robe.";
 			next;
-			if (select("Swordman:Merchant:Thief:Acolyte") == 3)
+			if (select("Swordsman:Merchant:Thief:Acolyte") == 3)
 				set .@sage_t,.@sage_t+5;
 			mes "18. Choose the abnormal status that cannot be cured by Green Potion.";
 			next;
@@ -929,7 +929,7 @@ L_AskQuestions:
 			next;
 			if (select("Blue Gemstone:Red Gemstone:Yellow Gemstone:1 carat Diamond") == 4)
 				set .@sage_t,.@sage_t+5;
-			mes "14. Choose the correct attack strength and SP consumption for Bash lvl 6, the Swordman skill.";
+			mes "14. Choose the correct attack strength and SP consumption for Bash lvl 6, the Swordsman skill.";
 			next;
 			if (select("250% / 8:280% / 8:280% / 15:310% / 15") == 3)
 				set .@sage_t,.@sage_t+5;
@@ -943,7 +943,7 @@ L_AskQuestions:
 				set .@sage_t,.@sage_t+5;
 			mes "17. Choose the class that cannot equip Coat.";
 			next;
-			if (select("Swordman:Merchant:Thief:Novice") == 4)
+			if (select("Swordsman:Merchant:Thief:Novice") == 4)
 				set .@sage_t,.@sage_t+5;
 			mes "18. Choose the item that is not an ingredient for Blue Dyestuffs.";
 			next;

@@ -731,7 +731,7 @@ prontera,269,326,3	script	Clanux Heffron#hellion	50,{
 				mes "That old coot hid these real";
 				mes "good. But yeah, I doubt you'd";
 				mes "find anything, but would you try";
-				mes "checking out the old Swordman";
+				mes "checking out the old Swordsman";
 				mes "Training ground for more clues?";
 				next;
 				mes "[Clanux Heffron]";
@@ -754,7 +754,7 @@ prontera,269,326,3	script	Clanux Heffron#hellion	50,{
 			next;
 			mes "[Clanux Heffron]";
 			mes "If you're gonna help me,";
-			mes "go search the old Swordman";
+			mes "go search the old Swordsman";
 			mes "Training Grounds over here in";
 			mes "Prontera. I doubt it, but there's";
 			mes "a chance I mighta missed";
@@ -792,7 +792,7 @@ prontera,269,326,3	script	Clanux Heffron#hellion	50,{
 			mes "[Clanux Heffron]";
 			mes "Alright, fine.";
 			mes "First, look through";
-			mes "the old Swordman Training";
+			mes "the old Swordsman Training";
 			mes "Grounds here in Prontera.";
 			mes "There might be some clues left over there for you to find...";
 			set HELLIONQ,39;
@@ -813,7 +813,7 @@ prontera,269,326,3	script	Clanux Heffron#hellion	50,{
 	else if (HELLIONQ == 39) {
 		mes "[Clanux Heffron]";
 		mes "Look pal, I found this broken";
-		mes "sword, a bonafide clue if I ever saw one, in the old Swordman";
+		mes "sword, a bonafide clue if I ever saw one, in the old Swordsman";
 		mes "Training Grounds in Prontera.";
 		mes "You should be able to find";
 		mes "something else there... maybe.";
@@ -843,7 +843,7 @@ prontera,269,326,3	script	Clanux Heffron#hellion	50,{
 			mes "Aw nuts! Alright, if you";
 			mes "go back to the old man, let";
 			mes "him know that I found a broken";
-			mes "sword from the old Swordman";
+			mes "sword from the old Swordsman";
 			mes "Training Grounds and this";
 			mes "cogwheel from the Tool Shop.";
 			next;
@@ -870,7 +870,7 @@ prontera,269,326,3	script	Clanux Heffron#hellion	50,{
 		mes "found? Huh. I'm even";
 		mes "more confused. Alright.";
 		mes "Well, I found a broken";
-		mes "sword in the Swordman";
+		mes "sword in the Swordsman";
 		mes "Training Grounds.";
 		next;
 		mes "[Clanux Heffron]";
@@ -1068,8 +1068,8 @@ prontera,223,82,0	script	#prt_key-1	111,{
 	}
 	mes "^3355FFIt's a training dummy";
 	mes "that was used to hone the";
-	mes "skills of new Swordmen...";
-	mes "But the Swordman Training";
+	mes "skills of new Swordsmen...";
+	mes "But the Swordsman Training";
 	mes "Grounds have moved to Izlude.";
 	close;
 }

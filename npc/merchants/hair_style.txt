@@ -93,7 +93,7 @@ alberta,33,141,7	script	Roving Hair Dresser	87,{
 		mes "[Rui Vishop]";
 		mes "Do you understand? I mean, don't";
 		mes "let her ruin your hair needlessly!";
-		mes "You could get a Swordman to hack";
+		mes "You could get a Swordsman to hack";
 		mes "away at your hair if you want a";
 		mes "hairstyle that horrible~!";
 		close;

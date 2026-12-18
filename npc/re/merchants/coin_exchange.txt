@@ -626,7 +626,7 @@ malangdo,162,146,5	script	Wandering Merchant#mal	495,{
 		case 10: //Tuna_Box2
 			mes "This is a very popular fish";
 			mes "which is used in various dishes.";
-			mes "Swordman, Merchant, and Acolyte classes can use it";
+			mes "Swordsman, Merchant, and Acolyte classes can use it";
 			mes "as a ^DC143CMace^000000.";
 			next;
 			mes "[Wandering Merchant]";
@@ -646,7 +646,7 @@ malangdo,162,146,5	script	Wandering Merchant#mal	495,{
 			next;
 			mes "[Wandering Merchant]";
 			mes "This is a ^DC143CTwo-Handed Sword^000000";
-			mes "which most swordmen can use.";
+			mes "which most swordsmen can use.";
 			mes "It increases 50% of critical damage when attacking and CRI + 20.";
 			mes "Base ATK is 220.";
 			next;

@@ -49,7 +49,7 @@ moc_para01,41,76,3	script	Ragi#1	4_M_RAGI,{
 				case 1:
 					mes "Lighthalzen has many stories that I'm sure are sad and lost. Their stories should not be forgotten so please tell me what you can.";
 					next;
-					switch( select( "Egnigem Cenia (Swordman Monster)",
+					switch( select( "Egnigem Cenia (Swordsman Monster)",
 									"Armeyer Dinze (Merchant Monster)",
 									"Wickebine Tres (Thief Monster)",
 									"Kavach Icarus (Archer Monster)",
@@ -61,7 +61,7 @@ moc_para01,41,76,3	script	Ragi#1	4_M_RAGI,{
 							mes "Some adventurers tell me stories a little bit but they are not enough to make a song out of.";
 						else if (checkquest(13143,HUNTING) == 1) {
 							cutin "이그니젬세니아카드",3;  //ygnizem_card
-							mes "She is a sad swordman in such a far away place. What brought here there do you think?";
+							mes "She is a sad swordsman in such a far away place. What brought here there do you think?";
 							next;
 							mes "[Ragi]";
 							mes "These are very important stories to someone. I want to make a song with these stories. Please help me.";
@@ -73,7 +73,7 @@ moc_para01,41,76,3	script	Ragi#1	4_M_RAGI,{
 						}
 						else {
 							cutin "이그니젬세니아카드",3;  //ygnizem_card
-							mes "A sword woman who is stronger than any swordmen. Egnigem Cenia. That is her name. I am not sure if that is her or someone else.";
+							mes "A sword woman who is stronger than any swordsmen. Egnigem Cenia. That is her name. I am not sure if that is her or someone else.";
 							next;
 							mes "[Ragi]";
 							mes "I can not lose her story. I really wish you to stop by.";

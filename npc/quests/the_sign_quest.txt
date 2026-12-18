@@ -3979,7 +3979,7 @@ geffen_in,61,72,7	script	Aaron#sign	754,{
 			mes "5. Choose the job class";
 			mes "that cannot equip Silk Robe.";
 			next;
-			if (select("Swordman:Merchant:Hunter:Mage") == 3) set .@user_p,.@user_p+1;
+			if (select("Swordsman:Merchant:Hunter:Mage") == 3) set .@user_p,.@user_p+1;
 			break;
 		case 3:
 			mes "[Aaron]";

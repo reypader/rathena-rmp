@@ -238,7 +238,7 @@ cmd_in01,164,115,1	script	Niels#um	731,{
 	close;
 }
 
-umbala,70,106,3	script	Utan Kid#um	781,{
+umbala,70,106,3	script	Wootan Kid#um	781,{
 	if (event_umbala >= 3) {
 		mes "[???]";
 		mes "Huh?";
@@ -266,7 +266,7 @@ umbala,70,106,3	script	Utan Kid#um	781,{
 		mes "Can donate some money for";
 		mes "re-constructing my parents' house?";
 		mes "You Rune-Midgartsians are all";
-		mes "richer than Utans! I beg you!";
+		mes "richer than Wootans! I beg you!";
 		emotion ET_SMILE;
 		next;
 		if (select("(Nod head):(Shake head)") == 1) {
@@ -363,7 +363,7 @@ umbala,70,106,3	script	Utan Kid#um	781,{
 	close;
 }
 
-umbala,59,243,5	script	Utan Kid#1	787,{
+umbala,59,243,5	script	Wootan Kid#1	787,{
 	if (event_umbala >= 3) {
 		mes "[Kotan]";
 		mes "............";
@@ -514,7 +514,7 @@ umbala,80,146,4	script	Yuwooki#um	753,{
 	mes "[Yuwooki]";
 	mes "Umbah umbah woogawoo...";
 	mes "oops, sorry! I'm so used";
-	mes "to speaking in Utan by now.";
+	mes "to speaking in Wootan by now.";
 	mes "It's a pleasure to meet you.";
 	next;
 	mes "[Yuwooki]";
@@ -534,19 +534,19 @@ umbala,80,146,4	script	Yuwooki#um	753,{
 	mes "Well, now I am kind of used to my";
 	mes "circumstances. Even though it";
 	mes "took me a while to used to";
-	mes "Utan culture. Hahahaha~!";
+	mes "Wootan culture. Hahahaha~!";
 	next;
 	mes "[Yuwooki]";
 	mes "But you know what was the weirdest";
-	mes "thing I found out about Utan";
-	mes "culture? At first the Utan men";
+	mes "thing I found out about Wootan";
+	mes "culture? At first the Wootan men";
 	mes "seemed to have, shall we say, a";
 	mes "strong species preservation instinct.";
 	next;
 	mes "[Yuwooki]";
-	mes "There are many Utan playboys in";
+	mes "There are many Wootan playboys in";
 	mes "this village. Some may think";
-	mes "the Utans are primitive in";
+	mes "the Wootans are primitive in";
 	mes "this respect, but...";
 	next;
 	mes "[Yuwooki]";
@@ -559,17 +559,17 @@ umbala,80,146,4	script	Yuwooki#um	753,{
 	mes "[Yuwooki]";
 	mes "It's really quite fascinating.";
 	mes "I'm actually still learning";
-	mes "quite much from the Utan";
+	mes "quite much from the Wootan";
 	mes "playboys and their awesome methods.";
 	close;
 }
 
-umbala,140,157,6	script	Utan Man#1	785,{
+umbala,140,157,6	script	Wootan Man#1	785,{
 	if (event_umbala >= 3) {
 		mes "[Jertan]";
 		mes "Bungee jumping can be dangerous,";
 		mes "and you can risk your life doing";
-		mes "it. We Utans have consider";
+		mes "it. We Wootans have consider";
 		mes "bungee jumping an important";
 		mes "part of the ceremony of";
 		mes "becoming an adult.";
@@ -584,7 +584,7 @@ umbala,140,157,6	script	Utan Man#1	785,{
 	}
 }
 
-umbala,146,157,4	script	Utan Man#2	786,{
+umbala,146,157,4	script	Wootan Man#2	786,{
 	if (event_umbala >= 3) {
 		mes "[Arotan]";
 		mes "Completing the bungee jump";
@@ -602,7 +602,7 @@ umbala,146,157,4	script	Utan Man#2	786,{
 	}
 }
 
-umbala,149,165,4	script	Utan Kid#3	781,{
+umbala,149,165,4	script	Wootan Kid#3	781,{
 	if (event_umbala >= 3) {
 		mes "[Klumatan]";
 		mes "It's really scary, falling from";
@@ -824,7 +824,7 @@ umbala,92,159,4	script	Bertan#um	785,{
 	close;
 }
 
-umbala,194,104,4	script	Utan Kid#2	787,{
+umbala,194,104,4	script	Wootan Kid#2	787,{
 	if (event_umbala >= 3) {
 		mes "[Boorkatan]";
 		mes "Huh? You're from Rune-Midgarts,";
@@ -842,7 +842,7 @@ umbala,194,104,4	script	Utan Kid#2	787,{
 		mes "[Boorkatan]";
 		mes "Er, I see...";
 		mes "As part of the ceremony of";
-		mes "adulthood, all Utans have to do";
+		mes "adulthood, all Wootans have to do";
 		mes "a bungee jump. When I grow up,";
 		mes "I'm gonna do it too, and prove";
 		mes "to everybody that I am a man!";
@@ -867,7 +867,7 @@ umbala,194,104,4	script	Utan Kid#2	787,{
 	}
 }
 
-umbala,193,208,6	script	Utan Man#3	789,{
+umbala,193,208,6	script	Wootan Man#3	789,{
 	if (event_umbala >= 3) {
 		mes "[Weitan]";
 		mes "I too did the bungee jump when I";
@@ -880,7 +880,7 @@ umbala,193,208,6	script	Utan Man#3	789,{
 		mes "[Weitan]";
 		mes "But after I made it, I was so";
 		mes "proud of myself~";
-		mes "Some Utans may not agree, but";
+		mes "Some Wootans may not agree, but";
 		mes "I think bungee jumping is an";
 		mes "important part of the ceremony";
 		mes "of adulthood.";
@@ -895,7 +895,7 @@ umbala,193,208,6	script	Utan Man#3	789,{
 	}
 }
 
-umbala,139,205,4	script	Utan Man#5	785,{
+umbala,139,205,4	script	Wootan Man#5	785,{
 	if (event_umbala >= 3) {
 		mes "[Jooltan]";
 		mes "It's been a long time since I last";
@@ -903,8 +903,8 @@ umbala,139,205,4	script	Utan Man#5	785,{
 		mes "Welcome, stranger.";
 		next;
 		mes "[Jooltan]";
-		mes "We Utans use this place for";
-		mes "bungee jumping. Many Utan";
+		mes "We Wootans use this place for";
+		mes "bungee jumping. Many Wootan";
 		mes "youngsters have shown their";
 		mes "bravery, earned their";
 		mes "self-respect, and became";
@@ -936,7 +936,7 @@ umbala,139,205,4	script	Utan Man#5	785,{
 		mes "[???]";
 		mes "Umbah umbah!";
 		mes "Umbaumbah bababah umbah.";
-		mes "Babaumm Utan umbah umbabah";
+		mes "Babaumm Wootan umbah umbabah";
 		mes "Umbaba hum.";
 		mes "Umumhumbah umbaumbah umbabah.";
 		next;
@@ -950,7 +950,7 @@ umbala,139,205,4	script	Utan Man#5	785,{
 	}
 }
 
-um_in,158,71,3	script	Utan villager#um	787,{
+um_in,158,71,3	script	Wootan villager#um	787,{
 	if (event_umbala >= 3) {
 		mes "[Mutakutan]";
 		mes "Umbala has many many trees!";

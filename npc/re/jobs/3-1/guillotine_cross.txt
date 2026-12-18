@@ -3777,7 +3777,7 @@ L_Info:
 	next;
 	mes "[Bercasell]";
 	mes "Who is an assassin's natural enemy?";
-	mes "Swordman? Priest?";
+	mes "Swordsman? Priest?";
 	mes "Wizard?";
 	mes "Things of evil in great abundance?";
 	next;

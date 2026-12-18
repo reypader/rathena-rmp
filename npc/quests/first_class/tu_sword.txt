@@ -32,14 +32,14 @@ izlude_in,82,163,3	script	Shurank	733,{
 		mes "If I may be so bold,";
 		mes "I suggest that you follow";
 		mes "the path of strength.";
-		mes "Become... A Swordman.";
+		mes "Become... A Swordsman.";
 		next;
 		mes "[Shurank]";
-		mes "If you wish to stake your life on the way of the sword, speak to the Swordman Association representative to the left.";
+		mes "If you wish to stake your life on the way of the sword, speak to the Swordsman Association representative to the left.";
 		next;
 		mes "[Shurank]";
 		mes "Whatever you do,";
-		mes "I hope that you live out your life without any regrets. And if you do happen to become a Swordman,";
+		mes "I hope that you live out your life without any regrets. And if you do happen to become a Swordsman,";
 		mes "come back to me...";
 		close;
 	}
@@ -54,17 +54,17 @@ izlude_in,82,163,3	script	Shurank	733,{
 		mes "you've seen many a battle.";
 		next;
 		mes "[Shurank]";
-		mes "There's nothing that I can actually offer to teach you. But if you know any new Swordmen that show potential, please direct them to me.";
+		mes "There's nothing that I can actually offer to teach you. But if you know any new Swordsmen that show potential, please direct them to me.";
 		close;
 	}
 	if(BaseClass != Job_Swordman){
 		mes "Greetings adventurer.";
 		mes "If you happen to know";
-		mes "any new Swordmen,";
+		mes "any new Swordsmen,";
 		mes "please direct them to me.";
 		next;
 		mes "[Shurank]";
-		mes "My specialty happens to be teaching the fundamentals of the Swordman job to green recruits that have just made the job change.";
+		mes "My specialty happens to be teaching the fundamentals of the Swordsman job to green recruits that have just made the job change.";
 		next;
 		mes "[Shurank]";
 		mes "Although it would be great if everyone can wield a sword,";
@@ -103,7 +103,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 		set .@chk_magnum, getskilllv("SM_MAGNUM");
 		if(.@chk_magnum > 5){
 			mes "[Shurank]";
-			mes "I see that you've been training in the use of Magnum Break. Although it is an awesome skill, it's not for every Swordman. Still, there's no harm in learning it.";
+			mes "I see that you've been training in the use of Magnum Break. Although it is an awesome skill, it's not for every Swordsman. Still, there's no harm in learning it.";
 			next;
 			mes "[Shurank]";
 			mes "Here is a humble reward for";
@@ -117,7 +117,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			getitem 1113,1; //Scimiter
 			next;
 			mes "[Shurank]";
-			mes "That is all I have to teach you about Swordman skills. Hopefully, I've been able to clear up anything you haven't understood about your job and skills.";
+			mes "That is all I have to teach you about Swordsman skills. Hopefully, I've been able to clear up anything you haven't understood about your job and skills.";
 			next;
 			mes "[Shurank]";
 			mes "As for the matter concerning";
@@ -138,11 +138,11 @@ izlude_in,82,163,3	script	Shurank	733,{
 			next;
 			mes "[Shurank]";
 			mes "Well...";
-			mes "We Swordmen typically aren't prone to being sentimental, but I'm glad to have met you. Do your best and become a splendid Swordman.";
+			mes "We Swordsmen typically aren't prone to being sentimental, but I'm glad to have met you. Do your best and become a splendid Swordsman.";
 			close;
 		}
 		mes "[Shurank]";
-		mes "That is all I have to teach you about Swordman skills. Hopefully, I've been able to clear up anything you haven't understood about your job and skills.";
+		mes "That is all I have to teach you about Swordsman skills. Hopefully, I've been able to clear up anything you haven't understood about your job and skills.";
 		next;
 		mes "[Shurank]";
 		mes "As for the matter concerning";
@@ -162,7 +162,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 		next;
 		mes "[Shurank]";
 		mes "Well...";
-		mes "We Swordmen typically aren't prone to being sentimental, but I'm glad to have met you. Do your best and become a splendid Swordman.";
+		mes "We Swordsmen typically aren't prone to being sentimental, but I'm glad to have met you. Do your best and become a splendid Swordsman.";
 		next;
 		mes "[Shurank]";
 		mes "Before you go, please take this.";
@@ -176,7 +176,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 		mes "Dequ'ee. It seems you've been working very hard and that you've made the most of this experience.";
 		next;
 		mes "[Shurank]";
-		mes "For now, I believe you'll benefit from learning some more about Swordman skills. First, let me tell you more about the Sword Masteries.";
+		mes "For now, I believe you'll benefit from learning some more about Swordsman skills. First, let me tell you more about the Sword Masteries.";
 		next;
 		mes "[Shurank]";
 		mes "There are two different kinds:";
@@ -312,7 +312,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 		} else {
 			mes "[Shurank]";
 			mes "No...?";
-			mes "I recommend that you learn it as soon as you can. Endure is an invaluable skill for any Swordman to have!";
+			mes "I recommend that you learn it as soon as you can. Endure is an invaluable skill for any Swordsman to have!";
 			close;
 		}
 	case 10:
@@ -334,7 +334,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "skill, the longer Endure's effect will last. Also, remember that Endure also has a skill delay.";
 			next;
 			mes "[Shurank]";
-			mes "Alright. Now I want you to train in the use of the Endure skill. You can become a great Swordman";
+			mes "Alright. Now I want you to train in the use of the Endure skill. You can become a great Swordsman";
 			mes "if you can endure attacks";
 			mes "from your enemies!";
 			set tu_swordman, 11;
@@ -414,7 +414,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "Provoke? Impressive!";
 			mes "I see that you've made";
 			mes "up your mind to become";
-			mes "an outstanding Swordman.";
+			mes "an outstanding Swordsman.";
 			mes "Here is a small reward...";
 			set tu_swordman, 10;
 			if (checkre(3))
@@ -483,7 +483,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "Provoke? Impressive!";
 			mes "I see that you've made";
 			mes "up your mind to become";
-			mes "an outstanding Swordman.";
+			mes "an outstanding Swordsman.";
 			mes "Here is a small reward...";
 			set tu_swordman, 10;
 			if (checkre(3))
@@ -495,18 +495,18 @@ izlude_in,82,163,3	script	Shurank	733,{
 			close;
 		} else {
 			mes "[Shurank]";
-			mes "Still haven't learned Provoke, eh? As a Swordman, I believe that it's important that you at least be able to use Provoke!";
+			mes "Still haven't learned Provoke, eh? As a Swordsman, I believe that it's important that you at least be able to use Provoke!";
 			close;
 		}
 	case 7:
-		mes "Ah, you've returned. For a new Swordman, you are doing quite";
+		mes "Ah, you've returned. For a new Swordsman, you are doing quite";
 		mes "well. So what is the message";
 		mes "from Dequ'ee?";
 		next;
 		mes "[Shurank]";
 		mes "I see...";
 		mes "Well, now that we taken care";
-		mes "of that, let me continue your instruction on Swordman skills. This time, we'll cover Provoke.";
+		mes "of that, let me continue your instruction on Swordsman skills. This time, we'll cover Provoke.";
 		next;
 		set .@chk_provoke, getskilllv("SM_PROVOKE");
 		if(.@chk_provoke == 0){
@@ -585,7 +585,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "Provoke? Impressive!";
 			mes "I see that you've made";
 			mes "up your mind to become";
-			mes "an outstanding Swordman.";
+			mes "an outstanding Swordsman.";
 			mes "Here is a small reward...";
 			set tu_swordman, 10;
 			completequest 8218;
@@ -652,7 +652,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 		close;
 	case 4:
 		mes "Since you've mastered Bash,";
-		mes "I feel that you're ready to learn more about Swordman skills.";
+		mes "I feel that you're ready to learn more about Swordsman skills.";
 		next;
 		mes "[Shurank]";
 		mes "Now, you must be familiar with the ^5D478BIncrease HP Recovery Skill^000000. When";
@@ -676,7 +676,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			next;
 			mes "[Shurank]";
 			mes "I strongly suggest that you";
-			mes "learn this skill! Of course, there are other Swordman skills that are just as important, though...";
+			mes "learn this skill! Of course, there are other Swordsman skills that are just as important, though...";
 			set tu_swordman, 5;
 			next;
 		} else if(.@chk_hp == 10){
@@ -716,13 +716,13 @@ izlude_in,82,163,3	script	Shurank	733,{
 		mes "power of the Bash skill,";
 		mes "you better have mastered it";
 		mes "if you want me to acknowledge";
-		mes "you as a fellow Swordman.";
+		mes "you as a fellow Swordsman.";
 		next;
 		set .@chk_bash, getskilllv("SM_BASH");
 		if(.@chk_bash == 10){
 			mes "[Shurank]";
 			mes "Those calluses...!";
-			mes "Only a master of the Bash skill has those kinds of hands. Great work, Swordman. I'm very impressed.";
+			mes "Only a master of the Bash skill has those kinds of hands. Great work, Swordsman. I'm very impressed.";
 			next;
 			mes "[Shurank]";
 			mes "Here's a small prize in recognition of your efforts thus far. But don't relax yet! You still have a long way to go before grasping";
@@ -744,7 +744,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 	case 2:
 		mes "I hope you've been";
 		mes "training yourself in using";
-		mes "Bash. If you want to grow as a Swordman, you will have great";
+		mes "Bash. If you want to grow as a Swordsman, you will have great";
 		mes "need to master this skill.";
 		next;
 		set .@chk_bash, getskilllv("SM_BASH");
@@ -776,7 +776,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 		} else if(.@chk_bash == 10){
 			mes "[Shurank]";
 			mes "Those calluses...!";
-			mes "Only a master of the Bash skill has those kinds of hands. Great work, Swordman. I'm very impressed.";
+			mes "Only a master of the Bash skill has those kinds of hands. Great work, Swordsman. I'm very impressed.";
 			next;
 			mes "[Shurank]";
 			mes "Here's a small prize in recognition of your efforts thus far. But don't relax yet! You still have a long way to go before grasping";
@@ -797,7 +797,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 		}
 	case 1:
 		mes "Have you been learning";
-		mes "the art of using Bash? I fervently believe that the Bash skill is the essense of Swordmanship!";
+		mes "the art of using Bash? I fervently believe that the Bash skill is the essense of Swordsmanship!";
 		next;
 		set .@chk_bash, getskilllv("SM_BASH");
 		if((.@chk_bash > 0) && (.@chk_bash < 5)){
@@ -861,12 +861,12 @@ izlude_in,82,163,3	script	Shurank	733,{
 				getexp 830,0;
 			next;
 			mes "[Shurank]";
-			mes "I believe that every true Swordman should master the Bash skill. If you ever do master the skill as a Swordman, come back to me.";
+			mes "I believe that every true Swordsman should master the Bash skill. If you ever do master the skill as a Swordsman, come back to me.";
 			close;
 		} else if(.@chk_bash == 10){
 			mes "[Shurank]";
 			mes "Those calluses...!";
-			mes "Only a master of the Bash skill has those kinds of hands. Great work, Swordman. I'm very impressed.";
+			mes "Only a master of the Bash skill has those kinds of hands. Great work, Swordsman. I'm very impressed.";
 			next;
 			mes "[Shurank]";
 			mes "Here's a small prize in recognition of your efforts thus far. But don't relax yet! You still have a long way to go before grasping";
@@ -891,11 +891,11 @@ izlude_in,82,163,3	script	Shurank	733,{
 		mes "Allow me to introduce myself. I am Shurank Chainlier, a Knight in the service of the Prontera Chivalry.";
 		next;
 		mes "[Shurank]";
-		mes "It concerns me deeply that the Swordmen of today may not truly understand the way of the sword. And to think that they may become Knights later...";
+		mes "It concerns me deeply that the Swordsmen of today may not truly understand the way of the sword. And to think that they may become Knights later...";
 		next;
 		mes "[Shurank]";
 		mes "Have you been training";
-		mes "to be an expert Swordman?";
+		mes "to be an expert Swordsman?";
 		mes "If so, you must learn the";
 		mes "fundamentals, the first of";
 		mes "which is the ^5D478BBash^000000 skill.";
@@ -907,7 +907,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "Those soft, delicate hands! You've never learned how to use Bash, haven't you?! How do you expect to lead battles without knowing Bash?";
 			next;
 			mes "[Shurank]";
-			mes "Now, if you wish to become a true Swordman, you must learn the Bash skill. There's no question about it: You've got to know these basics! Take this, and learn to Bash!";
+			mes "Now, if you wish to become a true Swordsman, you must learn the Bash skill. There's no question about it: You've got to know these basics! Take this, and learn to Bash!";
 			set tu_swordman, 1;
 			if (checkre(3))
 				getexp 49,0;
@@ -969,12 +969,12 @@ izlude_in,82,163,3	script	Shurank	733,{
 				getexp 830,0;
 			next;
 			mes "[Shurank]";
-			mes "But if you wish to become an expert Swordman in my eyes, you must master Bash!";
+			mes "But if you wish to become an expert Swordsman in my eyes, you must master Bash!";
 			close;
 		} else if(.@chk_bash == 10){
 			mes "[Shurank]";
 			mes "Those calluses...!";
-			mes "Only a master of the Bash skill has those kinds of hands. Great work, Swordman. I'm very impressed.";
+			mes "Only a master of the Bash skill has those kinds of hands. Great work, Swordsman. I'm very impressed.";
 			next;
 			mes "[Shurank]";
 			mes "Here's a small prize in recognition of your efforts thus far. But don't relax yet! You still have a long way to go before grasping";
@@ -1011,11 +1011,11 @@ geffen,154,143,3	script	Dequ'ee	734,{
 		next;
 		mes "[Dequ'ee]";
 		mes "If you want to become stronger,";
-		mes "why don't you consider becoming a Swordman? It'll require discipline on your part, but that job will shape you into a tough warrior.";
+		mes "why don't you consider becoming a Swordsman? It'll require discipline on your part, but that job will shape you into a tough warrior.";
 		next;
 		mes "[Dequ'ee]";
 		mes "It's ultimately your decision.";
-		mes "I don't know how you want to live your life, but you should give the Swordman job some serious thought...";
+		mes "I don't know how you want to live your life, but you should give the Swordsman job some serious thought...";
 		close;
 	}
 	if(BaseClass == Job_Swordman && (eaclass()&(EAJL_2|EAJL_UPPER))){
@@ -1068,7 +1068,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 		next;
 		mes "[Dequ'ee]";
 		mes "Well, you've done a good job.";
-		mes "As for the other three suspects, I'll make sure that they're monitored by members of the Swordman Association.";
+		mes "As for the other three suspects, I'll make sure that they're monitored by members of the Swordsman Association.";
 		next;
 		mes "[Dequ'ee]";
 		mes "Still, I don't think we'll learn anything new from those three.";
@@ -1076,7 +1076,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 		next;
 		mes "[Dequ'ee]";
 		mes "Why don't you report back to Shurank now? I guess he still";
-		mes "wants to show you the ropes of Swordmanship.";
+		mes "wants to show you the ropes of Swordsmanship.";
 		set tu_swordman, 21;
 		changequest 8226,8227;
 		close2;
@@ -1984,7 +1984,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 		mes "from our suspects.";
 		next;
 		mes "[Dequ'ee]";
-		mes "Also, keep in mind that this is a special mission for the Swordman Association. So keep everything you learn a secret. Understood?";
+		mes "Also, keep in mind that this is a special mission for the Swordsman Association. So keep everything you learn a secret. Understood?";
 		next;
 		mes "[Dequ'ee]";
 		mes "Now go and see if you can learn anything from Muetro, Geil, Hans and Bankley. We've got to figure out the killer's identity as soon as we can!";
@@ -2008,7 +2008,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 		next;
 		mes "[Dequ'ee]";
 		mes "That's great.";
-		mes "Swordmen nowadays are getting sloppier and sloppier. Someone has to keep the new guys in line and on their toes!";
+		mes "Swordsmen nowadays are getting sloppier and sloppier. Someone has to keep the new guys in line and on their toes!";
 		close;
 	}
 	if(tu_swordman == 7){
@@ -2029,7 +2029,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 	if(tu_swordman == 6){
 		mes "[Dequ'ee]";
 		mes "Ah...!";
-		mes "Are you the Swordman";
+		mes "Are you the Swordsman";
 		mes "sent by Shurank? Good,";
 		mes "I've been waiting...";
 		next;
@@ -2197,7 +2197,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 					mes "[Dequ'ee]";
 					mes "Take care";
 					mes "of yourself,";
-					mes "brave Swordman.";
+					mes "brave Swordsman.";
 					next;
 					if (checkre(0))
 						warp "izlude",127,100;

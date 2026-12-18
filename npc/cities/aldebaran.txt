@@ -352,7 +352,7 @@ aldebaran,86,228,4	script	Little Kid#alde	62,{
 
 aldebaran,159,242,4	script	Insect Guy#alde	119,{
 	mes "[Stromme]";
-	mes "Even to a strong Swordman, the Insects of Mt. Mjolnir pose a considerable threat. You've got to know your enemy before engaging it in battle!";
+	mes "Even to a strong Swordsman, the Insects of Mt. Mjolnir pose a considerable threat. You've got to know your enemy before engaging it in battle!";
 	next;
 	if (select("About Insects:End Conversation") == 1) {
 		mes "[Stromme]";

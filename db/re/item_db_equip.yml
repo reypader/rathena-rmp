@@ -36591,7 +36591,7 @@ Body:
          bonus bMaxHP,30;
   - Id: 2766
     AegisName: Swordman_Figure
-    Name: Swordman Figure
+    Name: Swordsman Figure # metaling: upstream has "Swordman Figure"
     Type: Armor
     Locations:
       Both_Accessory: true
@@ -126245,7 +126245,7 @@ Body:
       bonus bDelayrate,(.@r<7)?-1:((.@r<9)?-2:-3);
   - Id: 24246
     AegisName: S_Swordman_earring
-    Name: Swordman Shadow Earring
+    Name: Swordsman Shadow Earring # metaling: upstream has "Swordman Shadow Earring"
     Type: Shadowgear
     Locations:
       Shadow_Right_Accessory: true
@@ -126295,7 +126295,7 @@ Body:
       bonus2 bVariableCastrate,"MG_LIGHTNINGBOLT",-20-(5*.@r);
   - Id: 24250
     AegisName: S_Swordman_Pendant
-    Name: Swordman Shadow Pendant
+    Name: Swordsman Shadow Pendant # metaling: upstream has "Swordman Shadow Pendant"
     Type: Shadowgear
     Locations:
       Shadow_Left_Accessory: true
@@ -221320,7 +221320,7 @@ Body:
       bonus bBaseAtk,30;
   - Id: 490094
     AegisName: Record_Sward_TW
-    Name: Record of Destroy (Swordman)
+    Name: Record of Destroy (Swordsman) # metaling: upstream has "Record of Destroy (Swordman)"
     Type: Armor
     Weight: 200
     Slots: 1
@@ -222552,7 +222552,7 @@ Body:
       bonus bVariableCastrate,-10;
   - Id: 490173
     AegisName: Record_Sward2_TW
-    Name: Record of Wrath (Swordman)
+    Name: Record of Wrath (Swordsman) # metaling: upstream has "Record of Wrath (Swordman)"
     Type: Armor
     Weight: 100
     Slots: 1

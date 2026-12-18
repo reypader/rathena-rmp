@@ -2569,7 +2569,7 @@ dicastes01,211,178,2	script	Moltuka#pa0829	453,{
 		mes "[Moltuka]";
 		mes "But I never heard of any adventurers from Midgard who were fond of his food. Anyway he says that he will try, so get 100 apples for him.";
 		next;
-		mes "I got you a request named ^880088Swordmanship Practice^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.";
+		mes "I got you a request named ^880088Swordsmanship Practice^000000. You can check details of the request and who to report back to by opening the ^990099Quest Window^000000.";
 		close2;
 		setquest 12149;
 		setquest 12164;

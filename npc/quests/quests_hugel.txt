@@ -6900,7 +6900,7 @@ hugel,56,104,3	script	Kurupe	709,3,3,{
 		mes "from me again? He's been";
 		mes "wanting to ditch work more";
 		mes "and more ever since he wanted";
-		mes "to become a Swordman. If only";
+		mes "to become a Swordsman. If only";
 		mes "I could hire someone else...";
 		next;
 		mes "[Kurupe]";
@@ -6949,7 +6949,7 @@ hugel,56,104,3	script	Kurupe	709,3,3,{
 		mes "You wouldn't happen to know";
 		mes "how much Rapiers cost, do you?";
 		mes "Why does Burupu want to become";
-		mes "a Swordman so much, huh?";
+		mes "a Swordsman so much, huh?";
 		close;
 	} else if (hg_milk == 6) {
 		mes "[Kurupe]";
@@ -7233,13 +7233,13 @@ hu_fild06,217,270,3	script	Burupu	896,3,3,{
 		mes "Man, does it look like I want";
 		mes "to milk Booboo all my life?";
 		mes "Forget that, I'm gonna be";
-		mes "a Swordman! Tally-hoooe!";
+		mes "a Swordsman! Tally-hoooe!";
 		next;
 		mes "[Burupu]";
 		mes "Yeah, ever since that";
 		mes "Airship landed in our";
 		mes "town, and I saw all those";
-		mes "Swordmen, I knew it'd be";
+		mes "Swordsmen, I knew it'd be";
 		mes "my destiny! Forget ranching, I'm gonna wield a frickin' sword!";
 		set hg_milk,4;
 		close;
@@ -7249,13 +7249,13 @@ hu_fild06,217,270,3	script	Burupu	896,3,3,{
 		mes "yours looks plenty expensive.";
 		mes "I think I'll need something";
 		mes "like that if I wanna become";
-		mes "a Swordman. Hey, I know";
+		mes "a Swordsman. Hey, I know";
 		mes "how we can help each other~";
 		next;
 		mes "[Burupu]";
 		mes "I'll help you with milking";
 		mes "Booboo the cow if you can get";
-		mes "me some proper Swordman";
+		mes "me some proper Swordsman";
 		mes "equipment. Let's see... Why not";
 		mes "give me 1 Rapier with 2 Slots? That's not too much to ask, right?";
 		next;
@@ -7305,7 +7305,7 @@ hu_fild06,217,270,3	script	Burupu	896,3,3,{
 		mes "You know what?";
 		mes "I've changed my mind.";
 		mes "Screw milking that dumb cow!";
-		mes "Still, a Swordman is supposed";
+		mes "Still, a Swordsman is supposed";
 		mes "to keep his promises, huh?";
 		mes "Okay then, how about this?";
 		next;
@@ -7335,7 +7335,7 @@ hu_fild06,217,270,3	script	Burupu	896,3,3,{
 	} else {
 		mes "[Burupu]";
 		mes "I'm gonna become the";
-		mes "best Swordman in the";
+		mes "best Swordsman in the";
 		mes "world! But first, I gotta";
 		mes "learn how to use this thing!";
 		mes "Heeeeee-YAH! How's that? That was almost a Magnum Break, right?";

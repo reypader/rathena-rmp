@@ -2714,13 +2714,13 @@ payon,181,172,3	script	Bard#4	51,{
 
 				case 2:
 					mes "[Gunther Doubleharmony]";
-					mes "I was passing Prontera the other day at the place where it used to be the Swordman training ground.";
+					mes "I was passing Prontera the other day at the place where it used to be the Swordsman training ground.";
 					next;
 					mes "[Gunther Doubleharmony]";
 					mes "I saw some kid training really really hard and he didn't notice me watching him, so I guess he was really really serious!";
 					next;
 					mes "[Gunther Doubleharmony]";
-					mes "He looked like he wanted to be a professional Swordman, but he was also giving his gear away to other Novices.";
+					mes "He looked like he wanted to be a professional Swordsman, but he was also giving his gear away to other Novices.";
 					next;
 					mes "[Gunther Doubleharmony]";
 					mes "I got bored watching him do the same thing over and over and over again, but I think the Monster Research Organization would like him if I introduced him.";

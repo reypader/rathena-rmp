@@ -1187,7 +1187,7 @@ izlude,120,207,4	script	Information Staff#0	8W_SOLDIER,{
 			switch(select("[ Main facilities ]", "[ Guide & Helper ]", "Mini map marking removal", "End Conversation")) {
 			case 1:
 				while (1) {
-					switch(select("[ Criatura Academy ]", "[ Wharf ]", "[ Airship (International) ]", "[ Arena ]", "[ Shop ]", "[ Swordman Guild ]", "[ Enchant Association ]", "[ Blacksmith's Workshop ]", "Go back to the previous menu")) {
+					switch(select("[ Criatura Academy ]", "[ Wharf ]", "[ Airship (International) ]", "[ Arena ]", "[ Shop ]", "[ Swordsman Guild ]", "[ Enchant Association ]", "[ Blacksmith's Workshop ]", "Go back to the previous menu")) {
 					case 1:
 						mes "[Information Staff]";
 						mes "If you are the first time adventurer,";
@@ -1239,8 +1239,8 @@ izlude,120,207,4	script	Information Staff#0	8W_SOLDIER,{
 						continue;
 					case 6:
 						mes "[Information Staff]";
-						mes "<NAVI>[Swordman guild]<INFO>izlude,51,172,</INFO></NAVI> is the place to manage the job transfer to a swordman.";
-						mes "I will mark the location of the swordman guild on the mini map.";
+						mes "<NAVI>[Swordsman guild]<INFO>izlude,51,172,</INFO></NAVI> is the place to manage the job transfer to a swordsman.";
+						mes "I will mark the location of the swordsman guild on the mini map.";
 						mes "Do you need additional directions?";
 						viewpoint 1, 52, 172, 5, 0xFFDA70;
 						next;
@@ -1453,7 +1453,7 @@ izlude,120,207,4	script	Information Staff#0	8W_SOLDIER,{
 			switch(select("[ Main facilities ]", "[ Guide & Helper ]", "Mini map marking removal", "End Conversation")) {
 			case 1:
 				while (1) {
-					switch(select("[ Criatura Academy ]:[ Wharf ]:[ Airship (International) ]:[ Arena ]:[ Shop ]:[ Swordman Guild ]:[ Enchant Association ]:[ Blacksmith's Workshop ]:Go back to the previous menu")) {
+					switch(select("[ Criatura Academy ]:[ Wharf ]:[ Airship (International) ]:[ Arena ]:[ Shop ]:[ Swordsman Guild ]:[ Enchant Association ]:[ Blacksmith's Workshop ]:Go back to the previous menu")) {
 					case 1:
 						mes "[Information Staff]";
 						mes "If you are the first time adventurer,";
@@ -1505,8 +1505,8 @@ izlude,120,207,4	script	Information Staff#0	8W_SOLDIER,{
 						continue;
 					case 6:
 						mes "[Information Staff]";
-						mes "<NAVI>[Swordman guild]<INFO>izlude,51,172,</INFO></NAVI> is the place to manage the job transfer to a swordman.";
-						mes "I will mark the location of the swordman guild on the mini map.";
+						mes "<NAVI>[Swordsman guild]<INFO>izlude,51,172,</INFO></NAVI> is the place to manage the job transfer to a swordsman.";
+						mes "I will mark the location of the swordsman guild on the mini map.";
 						mes "Do you need additional directions?";
 						viewpoint 1, 52, 172, 5, 0xFFDA70;
 						next;
@@ -2731,7 +2731,7 @@ iz_ac01,100,39,5	script	Academy Receptionist#1	4_F_01,{
 					mes "[Receptionist]";
 					mes "Left-Click your mouse on the name of the trainer you are looking for and I will guide you to them.";
 					next;
-					mes "Swordman Instructor <NAVI>[Adric]<INFO>iz_ac02,62,51</INFO></NAVI>";
+					mes "Swordsman Instructor <NAVI>[Adric]<INFO>iz_ac02,62,51</INFO></NAVI>";
 					mes "Acolyte Instructor <NAVI>[Alice]<INFO>iz_ac02,156,169</INFO></NAVI>";
 					mes "Archer Instructor <NAVI>[Marlbron]<INFO>iz_ac02,65,109</INFO></NAVI>";
 					mes "Mage Instructor <NAVI>[Chuck]<INFO>iz_ac02,148,110</INFO></NAVI> ";
@@ -6683,11 +6683,11 @@ iz_ac02_b,213,62,3	duplicate(ac_board)	[Gunslinger Classroom]#b	2_BULLETIN_BOARD
 iz_ac02_c,213,62,3	duplicate(ac_board)	[Gunslinger Classroom]#c	2_BULLETIN_BOARD
 iz_ac02_d,213,62,3	duplicate(ac_board)	[Gunslinger Classroom]#d	2_BULLETIN_BOARD
 
-iz_ac02,202,46,5	duplicate(ac_board)	[Swordman Classroom]#2	2_BULLETIN_BOARD
-iz_ac02_a,202,46,5	duplicate(ac_board)	[Swordman Classroom]#2_a	2_BULLETIN_BOARD
-iz_ac02_b,202,46,5	duplicate(ac_board)	[Swordman Classroom]#2_b	2_BULLETIN_BOARD
-iz_ac02_c,202,46,5	duplicate(ac_board)	[Swordman Classroom]#2_c	2_BULLETIN_BOARD
-iz_ac02_d,202,46,5	duplicate(ac_board)	[Swordman Classroom]#2_d	2_BULLETIN_BOARD
+iz_ac02,202,46,5	duplicate(ac_board)	[Swordsman Classroom]#2	2_BULLETIN_BOARD
+iz_ac02_a,202,46,5	duplicate(ac_board)	[Swordsman Classroom]#2_a	2_BULLETIN_BOARD
+iz_ac02_b,202,46,5	duplicate(ac_board)	[Swordsman Classroom]#2_b	2_BULLETIN_BOARD
+iz_ac02_c,202,46,5	duplicate(ac_board)	[Swordsman Classroom]#2_c	2_BULLETIN_BOARD
+iz_ac02_d,202,46,5	duplicate(ac_board)	[Swordsman Classroom]#2_d	2_BULLETIN_BOARD
 
 iz_ac02,213,46,3	duplicate(ac_board)	[Lounge]#ac	2_BULLETIN_BOARD
 iz_ac02_a,213,46,3	duplicate(ac_board)	[Lounge]#ac_a	2_BULLETIN_BOARD
@@ -7153,7 +7153,7 @@ iz_ac02,143,55,3	script	Cream Puff#ac	4_M_KID1,{
 	next;
 	mes "[Cream Puff]";
 	if (.@who_job == 1) {
-		.@job_name$ = "Swordman";
+		.@job_name$ = "Swordsman";
 		mes "The one who wants to be a hero with strong belief and wants to influence on the world.";
 		next;
 		mes "[Cream Puff]";
@@ -8823,7 +8823,7 @@ iz_ac02_d,65,109,5	duplicate(Archer Teacher#ac)	Archer Teacher#ac_d	4_M_ARCHER
 // - Swordman Trainer (Adric)
 // - Teaches the player about the Swordman class.
 // -----------------------------------------------------------------------------
-iz_ac02,60,51,5	script	Swordman Trainer#ac	4_M_SWORDMAN,{
+iz_ac02,60,51,5	script	Swordsman Trainer#ac	4_M_SWORDMAN,{
 	if (!checkweight(1301,3)) {
 		mes "- Quest cannot be continued due to your overfilled inventory. -";
 		close;
@@ -8877,7 +8877,7 @@ iz_ac02,60,51,5	script	Swordman Trainer#ac	4_M_SWORDMAN,{
 			case 3:
 				if (JobLevel < 10) {
 					mes "[Trainer Adric]";
-					mes "If you want to become a Swordman,";
+					mes "If you want to become a Swordsman,";
 					mes "You should reach over ^006400Base level 10^000000,";
 					mes "And become more than ^006400beginner's skill level 9^000000.";
 					next;
@@ -8909,7 +8909,7 @@ iz_ac02,60,51,5	script	Swordman Trainer#ac	4_M_SWORDMAN,{
 			mes "Now let's study the basics of Swordsman skills.";
 			next;
 			while(1) {
-				switch(select("Swordman key points", "Heightened Attack and defense.", "Related stats", "Additional Swordman classes?", "I learned enough already.")) {
+				switch(select("Swordsman key points", "Heightened Attack and defense.", "Related stats", "Additional Swordsman classes?", "I learned enough already.")) {
 				case 1:
 					mes "[Trainer Adric]";
 					mes "Swordsman uses strong constitution; shrugs off damage easily from foes and when in a party, is a leader and the protector of others.";
@@ -9050,7 +9050,7 @@ iz_ac02,60,51,5	script	Swordman Trainer#ac	4_M_SWORDMAN,{
 		} else if (nov_3_swordman == 3) {
 			if (JobLevel < 10) {
 				mes "[Trainer Adric]";
-				mes "You still don't have enough to become a Swordman.";
+				mes "You still don't have enough to become a Swordsman.";
 				next;
 				mes "[Trainer Adric]";
 				mes "If you need some battle training find Subino on the first floor Armory of the Academy.";
@@ -9100,14 +9100,14 @@ iz_ac02,60,51,5	script	Swordman Trainer#ac	4_M_SWORDMAN,{
 	}
 }
 
-iz_ac02_a,60,51,5	duplicate(Swordman Trainer#ac)	Swordman Trainer#ac_a	4_M_SWORDMAN
-iz_ac02_b,60,51,5	duplicate(Swordman Trainer#ac)	Swordman Trainer#ac_b	4_M_SWORDMAN
-iz_ac02_c,60,51,5	duplicate(Swordman Trainer#ac)	Swordman Trainer#ac_c	4_M_SWORDMAN
-iz_ac02_d,60,51,5	duplicate(Swordman Trainer#ac)	Swordman Trainer#ac_d	4_M_SWORDMAN
+iz_ac02_a,60,51,5	duplicate(Swordsman Trainer#ac)	Swordsman Trainer#ac_a	4_M_SWORDMAN
+iz_ac02_b,60,51,5	duplicate(Swordsman Trainer#ac)	Swordsman Trainer#ac_b	4_M_SWORDMAN
+iz_ac02_c,60,51,5	duplicate(Swordsman Trainer#ac)	Swordsman Trainer#ac_c	4_M_SWORDMAN
+iz_ac02_d,60,51,5	duplicate(Swordsman Trainer#ac)	Swordsman Trainer#ac_d	4_M_SWORDMAN
 
 // - Swordman Assistant (Neals)
 // -----------------------------------------------------------------------------
-iz_ac02,53,48,5	script	Swordman Assistant#ac	4_M_KY_KNT,{
+iz_ac02,53,48,5	script	Swordsman Assistant#ac	4_M_KY_KNT,{
 	if (isbegin_quest(4269) != 2) {
 		mes "[Assistant Trainer Neals]";
 		mes "You want to learn about Swordsman?";
@@ -9153,7 +9153,7 @@ iz_ac02,53,48,5	script	Swordman Assistant#ac	4_M_KY_KNT,{
 				mes "Let's repeat the prerequisite of Swordsmanhood, this is a review study!";
 				next;
 				while(1) {
-					switch(select("Swordman key points", "Heightened Attack and defense.", "Related stats","Additional Swordman classes?", "I learned enough already.")) {
+					switch(select("Swordsman key points", "Heightened Attack and defense.", "Related stats","Additional Swordsman classes?", "I learned enough already.")) {
 					case 1:
 						mes "[Assistant Trainer Neals]";
 						mes "Swordsman uses strong constitution; shrugs off damage easily from foes and when in a party, is a leader and the protector of others.";
@@ -9210,10 +9210,10 @@ iz_ac02,53,48,5	script	Swordman Assistant#ac	4_M_KY_KNT,{
 	}
 }
 
-iz_ac02_a,53,48,5	duplicate(Swordman Assistant#ac)	Swordman Assistant#ac_a	4_M_KY_KNT
-iz_ac02_b,53,48,5	duplicate(Swordman Assistant#ac)	Swordman Assistant#ac_b	4_M_KY_KNT
-iz_ac02_c,53,48,5	duplicate(Swordman Assistant#ac)	Swordman Assistant#ac_c	4_M_KY_KNT
-iz_ac02_d,53,48,5	duplicate(Swordman Assistant#ac)	Swordman Assistant#ac_d	4_M_KY_KNT
+iz_ac02_a,53,48,5	duplicate(Swordsman Assistant#ac)	Swordsman Assistant#ac_a	4_M_KY_KNT
+iz_ac02_b,53,48,5	duplicate(Swordsman Assistant#ac)	Swordsman Assistant#ac_b	4_M_KY_KNT
+iz_ac02_c,53,48,5	duplicate(Swordsman Assistant#ac)	Swordsman Assistant#ac_c	4_M_KY_KNT
+iz_ac02_d,53,48,5	duplicate(Swordsman Assistant#ac)	Swordsman Assistant#ac_d	4_M_KY_KNT
 
 // =============================================================================
 // = Magician

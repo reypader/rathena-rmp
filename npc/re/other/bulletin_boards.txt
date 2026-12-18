@@ -22,7 +22,7 @@
 	mes "The main buildings here are to accommodate the growth of the Criatura Academy.";
 	next;
 	mes "[Izlude: The Satellite City]";
-	mes "Points of interest include the Swordman Association building which allows adventurers to change their job to Swordman, and the Battle Area that is East of Izlude.";
+	mes "Points of interest include the Swordsman Association building which allows adventurers to change their job to Swordsman, and the Battle Area that is East of Izlude.";
 	next;
 	mes "[Izlude: The Satellite City]";
 	mes "At the docks, you may take a ship and travel to ^003399Alberta^000000 or ^660000Byalan Island^000000.";

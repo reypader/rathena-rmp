@@ -202,31 +202,31 @@ comodo,210,148,5	script	Bulletin Board#12	837,{
 }
 
 umbala,137,94,5	script	Bulletin Board#13	837,{
-	mes "[Umbala: The Utan Village]";
+	mes "[Umbala: The Wootan Village]";
 	mes "Welcome to Umbala,";
-	mes "the village of the Utan tribe.";
+	mes "the village of the Wootan tribe.";
 	next;
-	mes "[Umbala: The Utan Village]";
-	mes "Umbala, as well as the Utan tribe";
+	mes "[Umbala: The Wootan Village]";
+	mes "Umbala, as well as the Wootan tribe";
 	mes "which speak their own unique";
 	mes "language, was recently discovered";
 	mes "by a few intrepid adventurers.";
 	next;
-	mes "[Umbala: The Utan Village]";
+	mes "[Umbala: The Wootan Village]";
 	mes "Scholars believe that Umbala may be";
 	mes "the border between our world";
 	mes "and another realm. They believe the";
 	mes "junction between the worlds might";
 	mes "be the Yggdrasil tree to the North.";
 	next;
-	mes "[Umbala: The Utan Village]";
+	mes "[Umbala: The Wootan Village]";
 	mes "Points of interest include the";
 	mes "Chief's House, the Shaman's House,";
 	mes "and the Bungee Jump Area. Thousands";
 	mes "of tourists visit the Bungee Jump";
 	mes "Area to test their courage.";
 	next;
-	mes "[Umbala: The Utan Village]";
+	mes "[Umbala: The Wootan Village]";
 	mes "From Umbala, head South to go to";
 	mes "^D91B73Comodo^000000. Please enjoy your";
 	mes "stay here in Umbala.";

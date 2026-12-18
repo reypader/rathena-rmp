@@ -105,7 +105,7 @@ payon,103,113,3	script	Ledrion#payon::RelayLedrion	109,{
 	if (party_relay == 23) {
 		mes "[Ledrion]";
 		mes "Aren't you supposed to";
-		mes "ask one a Swordman or";
+		mes "ask one a Swordsman or";
 		mes "Mage Class member of ";
 		mes "your group to bring a ticket";
 		mes "over to Gatan right now?";
@@ -137,7 +137,7 @@ payon,103,113,3	script	Ledrion#payon::RelayLedrion	109,{
 		mes "[Ledrion]";
 		mes "Please give that ticket";
 		mes "to someone in your guild";
-		mes "that's a Swordman or Mage";
+		mes "that's a Swordsman or Mage";
 		mes "Class character, and tell";
 		mes "him to deliver it to Gatan.";
 		mes "Okay? I'll be seeing you.";
@@ -237,7 +237,7 @@ payon,103,113,3	script	Ledrion#payon::RelayLedrion	109,{
 		mes "[Ledrion]";
 		mes "Heh! Let's start with you!";
 		mes "Here, take this ticket, and";
-		mes "give it to a Swordman Class";
+		mes "give it to a Swordsman Class";
 		mes "member of your guild, and";
 		mes "ask him to bring it to Gatan.";
 		mes "The relay has started~";
@@ -321,7 +321,7 @@ payon,103,113,3	script	Ledrion#payon::RelayLedrion	109,{
 	next;
 	mes "[Ledrion]";
 	mes "Thirdly, you must have a";
-	mes "Swordman Class, Mage Class,";
+	mes "Swordsman Class, Mage Class,";
 	mes "Acolyte Class, Archer Class,";
 	mes "Thief Class, and Merchant";
 	mes "Class character to complete";
@@ -1496,7 +1496,7 @@ payon,83,327,3	script	Gatan#payon::RelayGatan	86,{
 		next;
 		mes "[Gatan]";
 		mes "Ledrion wanted me to give";
-		mes "a little test if any Swordman";
+		mes "a little test if any Swordsman";
 		mes "Class guys brought me a ticket,";
 		mes "and were working with a group.";
 		mes "Ready? Increasing your Base";
@@ -1645,7 +1645,7 @@ payon,83,327,3	script	Gatan#payon::RelayGatan	86,{
 		next;
 		mes "[Gatan]";
 		mes "Ledrion wanted me to give";
-		mes "a little test if any Swordman";
+		mes "a little test if any Swordsman";
 		mes "Class guys brought me a ticket,";
 		mes "and were working with a group.";
 		mes "Ready? Increasing your Base";

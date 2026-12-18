@@ -17,7 +17,7 @@
 umbala,128,94,3	script	Umbala Guide#01umbala::GuideUmbala	702,{
 	mes "[Umbala Guide]";
 	mes "Welcome to ^8B4513Umbala^000000,";
-	mes "the Village of the Utan Tribe.";
+	mes "the Village of the Wootan Tribe.";
 	next;
 	mes "[Umbala Guide]";
 	mes "Since I have been exploring here for several months.";

@@ -2271,7 +2271,7 @@ alberta,196,146,0	script	Crusader#megin2	751,{
 		if (god_eremes == 18) {
 			mes "[Jack O]";
 			mes "^333333*Yawn...*^000000";
-			mes "It's quiet and boring, as per usual. Let's see if there's any Swordmen I can recruit today.";
+			mes "It's quiet and boring, as per usual. Let's see if there's any Swordsmen I can recruit today.";
 			next;
 			mes "[Jack O]";
 			mes "Eh...?";
@@ -2284,7 +2284,7 @@ alberta,196,146,0	script	Crusader#megin2	751,{
 			case 2:
 				mes "[Jack O]";
 				mes "Me? Yeah, I'm always busy recruiting future Crusaders.";
-				mes "We always welcome Swordmen";
+				mes "We always welcome Swordsmen";
 				mes "of great ability!";
 				next;
 				mes "[Jack O]";
@@ -2301,7 +2301,7 @@ alberta,196,146,0	script	Crusader#megin2	751,{
 			if (god_megin_3 == 0 || god_megin_3 == 1) {
 				mes "[Jack O]";
 				mes "^333333*Yawn...*^000000";
-				mes "It's quiet and boring, as per usual. Let's see if there's any Swordmen I can recruit today.";
+				mes "It's quiet and boring, as per usual. Let's see if there's any Swordsmen I can recruit today.";
 				next;
 				mes "[Jack O]";
 				mes "Eh...?";
@@ -2361,7 +2361,7 @@ alberta,196,146,0	script	Crusader#megin2	751,{
 				case 2:
 					mes "[Jack O]";
 					mes "Me? Yeah, I'm not doing so bad. Keeping busy recruiting future Crusaders. We welcome all";
-					mes "Swordmen if they show potential~";
+					mes "Swordsmen if they show potential~";
 					close;
 				case 3:
 					mes "[Jack O]";
@@ -2407,7 +2407,7 @@ alberta,196,146,0	script	Crusader#megin2	751,{
 			else {
 				mes "[Jack O]";
 				mes "^333333*Yawn...*^000000";
-				mes "It's quiet and boring, as per usual. Let's see if there's any Swordmen I can recruit today.";
+				mes "It's quiet and boring, as per usual. Let's see if there's any Swordsmen I can recruit today.";
 				close;
 			}
 		}
@@ -2440,7 +2440,7 @@ alberta,196,146,0	script	Crusader#megin2	751,{
 		else {
 			mes "[Jack O]";
 			mes "^333333*Yawn...*^000000";
-			mes "It's quiet and boring, as per usual. Let's see if there's any Swordmen I can recruit today.";
+			mes "It's quiet and boring, as per usual. Let's see if there's any Swordsmen I can recruit today.";
 			next;
 			mes "[Jack O]";
 			mes "Huh...?";

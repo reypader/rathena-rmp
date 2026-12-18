@@ -859,7 +859,7 @@ izlude,1,1,0	script	Shorty#fgtg01	4_GALAPAGO,{
 					mes "And there is Lighthalzen, where the headquarters of Rekenber is located, there is the mining town of Einbroch, the mines of Einbech, and there is also the rural village of Hugel.";
 					next;
 					mes "[Shorty]";
-					mes "There are other Utan villages such as Umbala, or Niflheim, the land of the dead. It's a place I've always wanted to visit!";
+					mes "There are other Wootan villages such as Umbala, or Niflheim, the land of the dead. It's a place I've always wanted to visit!";
 					break;
 				case 2:
 					mes "[Shorty]";

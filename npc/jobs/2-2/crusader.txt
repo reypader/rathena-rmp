@@ -395,7 +395,7 @@
 	}
 	else if(CRUS_Q == 5) {
 		mes "What is it...?";
-		mes "You're the Swordman from before. What happened, did you fail?";
+		mes "You're the Swordsman from before. What happened, did you fail?";
 		next;
 		if (select("Let me retake the test.:What kind of test was that?!") == 1) {
 			mes "[Murnak Mijoul]";
@@ -470,7 +470,7 @@ prt_church,95,127,3	script	Crusader	745,{
 			mes "that is to come.";
 			next;
 			mes "[Gabriel Valentine]";
-			mes "If you are interested in becoming a Crusader, you must train first as a Swordman. Come and visit us again when you believe that you have learned enough as a Swordman...";
+			mes "If you are interested in becoming a Crusader, you must train first as a Swordsman. Come and visit us again when you believe that you have learned enough as a Swordsman...";
 			next;
 			mes "[Gabriel Valentine]";
 			mes "We are located in the Prontera Central Palace, so if you have time, it wouldn't hurt to stop by.";
