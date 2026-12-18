@@ -37298,7 +37298,7 @@ Body:
       }
   - Id: 2796
     AegisName: Magical_Stone
-    Name: Rocks
+    Name: Magical Stone    # metaling: upstream has "Rocks"
     Type: Armor
     Weight: 200
     Jobs:
@@ -37325,7 +37325,7 @@ Body:
       bonus3 bAddMonsterIdDropItem,6152,2047,70;
   - Id: 2797
     AegisName: Magical_Stone_
-    Name: Rocks
+    Name: Magical Stone    # metaling: upstream has "Rocks"
     Type: Armor
     Weight: 200
     Jobs:

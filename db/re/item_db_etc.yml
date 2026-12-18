@@ -18095,7 +18095,7 @@ Body:
       NoAuction: true
   - Id: 6269
     AegisName: Master_Brush
-    Name: A Master's Blush
+    Name: A Master's Brush    # metaling: upstream has "A Master's Blush"
     Type: Etc
     Trade:
       NoDrop: true
