@@ -1760,7 +1760,7 @@ L_End:
 				mes "[Madeleine Chu]";
 				mes "However, he became frustrated";
 				mes "with the culinary classes and";
-				mes "moved back to Prontera. Would";
+				mes "moved back to Payon. Would";
 				mes "you mind asking him to taste";
 				mes "them? Here, I'll wrap your";
 				mes "food in this handy cloth...";

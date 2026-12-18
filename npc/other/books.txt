@@ -1683,7 +1683,7 @@ prt_in,164,96,4	script	Monster Encyclopedia#5pr	HIDDEN_NPC,{
 	mes "This is an Encyclopedia describing";
 	mes "Monsters living in Dungeons.";
 	next;
-	switch(select("Orc Dungeon:Byalan Cave near Izlude:Prontera Culvert")){
+	switch(select("Orc Dungeon:Byalan Cave near Izlude:Prontera Culvert:Cancel")){
 	case 1:
 		while(1) {
 			switch(select("1F:2F:Cancel")) {
@@ -2254,7 +2254,7 @@ prt_in,172,102,4	script	Monster Encyclopedia#6pr	HIDDEN_NPC,{
 	mes "This is an Encyclopedia describing";
 	mes "Monsters living in Dungeons.";
 	next;
-	switch(select("Mjolnir Dead Pit:Payon Cave:Pyramid")) {
+	switch(select("Mjolnir Dead Pit:Payon Cave:Pyramid:Cancel")) {
 	case 1:
 		while(1) {
 			switch(select("1F:2F:3F:Cancel")) {
@@ -2754,7 +2754,7 @@ prt_in,164,102,4	script	Monster Encyclopedia#7pr	HIDDEN_NPC,{
 	mes "This is an Encyclopedia describing";
 	mes "Monsters living in Dungeons.";
 	next;
-	switch(select("Sunken Ship near Alberta:Prontera Maze")) {
+	switch(select("Sunken Ship near Alberta:Prontera Maze:Cancel")) {
 	case 1:
 		while(1) {
 			switch(select("1F:2F:Cancel")) {

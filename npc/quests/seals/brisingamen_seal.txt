@@ -3472,19 +3472,11 @@ xmas,38,105,0	script	#brisindwarf1	111,3,3,{
 				close;
 			}
 		case 2:
-			mes "["+ strcharinfo(0) +"]";
-			mes "This...";
-			mes "This better not";
-			mes "be just some regular";
-			mes "puzzle cube that someone";
-			mes "just dropped in the snow!";
-			close;
-		case 3:
 			mes "^3355FFYou use your finger to poke the pile of snow. However, you hurt your finger a little bit after hitting something really solid.^000000";
 			emotion ET_ANGER, playerattached();
 			percentheal -20,0;
 			close;
-		case 4:
+		case 3:
 			close;
 		}
 	}
@@ -4171,7 +4163,7 @@ mjolnir_09,87,129,3	script	Berling#1	826,{
 		mes "[Berling]";
 		mes "We are indebted to you for reviving us. Okay, I know what you want, and will help you obtain the power of the gods.";
 		close2;
-		hideonnpc "OnBerling#1";
+		hideonnpc "Berling#1";
 		end;
 	}
 	else if (god_brising == 43) {
