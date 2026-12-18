@@ -16,7 +16,7 @@ rachel,174,138,6	script	High Priestess Niren#HM	4_F_MADAME,{
 		mes "Sorry. I am busy at the moment.";
 		next;
 		mes "[Niren]";
-		mes "May Freyja's blessing be with you.";
+		mes "May Freya's blessing be with you.";
 		close3;
 	}
 	.@player_name$ = strcharinfo(0);
@@ -129,10 +129,10 @@ rachel,174,138,6	script	High Priestess Niren#HM	4_F_MADAME,{
 		mes "And there is one, someone who has doubts.";
 		next;
 		mes "[Niren]";
-		mes "The Pope's ^0000cdtwin brother^000000, who was sealed in ice by ^0000ffKthullanax^000000 in the depths of the ^0000ffIce Cave^000000.";
+		mes "The Pope's ^0000cdtwin brother^000000, who was sealed in ice by ^0000ffKtullanux^000000 in the depths of the ^0000ffIce Cave^000000.";
 		next;
 		mes "[Niren]";
-		mes "According to a recent investigation report, it was due to the influence of Kthullanax that it was given a weak magical power.";
+		mes "According to a recent investigation report, it was due to the influence of Ktullanux that it was given a weak magical power.";
 		next;
 		mes "[Niren]";
 		mes "In one instance, there must be a special connection as the twins born at one day and at one o'clock.";
@@ -159,7 +159,7 @@ rachel,174,138,6	script	High Priestess Niren#HM	4_F_MADAME,{
 		mes "But why do I have to go, not the temple officials?";
 		next;
 		mes "[Niren]";
-		mes "I can't give you more details, but the situation in Arunafelz is not very good, especially inside the temple.";
+		mes "I can't give you more details, but the situation in Arunafeltz is not very good, especially inside the temple.";
 		next;
 		mes "[Niren]";
 		mes "It is a situation in which the current state of the Pope may be politically exploited.";
@@ -171,7 +171,7 @@ rachel,174,138,6	script	High Priestess Niren#HM	4_F_MADAME,{
 		mes "I was inevitably asked to do this because I had to keep my position and take care of the Pope.";
 		next;
 		mes "[Niren]";
-		mes "The Pope is Arunafelz's hope and dream.";
+		mes "The Pope is Arunafeltz's hope and dream.";
 		next;
 		mes "[Niren]";
 		mes "If her dreaming duration continually increase, then one day she won't wake up and sleep forever...";
@@ -204,7 +204,7 @@ rachel,174,138,6	script	High Priestess Niren#HM	4_F_MADAME,{
 		mes "- You describe the dream of the Pope and Luwmin in detail -";
 		next;
 		mes "[Niren]";
-		mes "That's bizzare. So you found out that her dream was due to her anxiety in daily life?";
+		mes "That's bizarre. So you found out that her dream was due to her anxiety in daily life?";
 		next;
 		mes "[Niren]";
 		mes "I'm sure she came to her senses.";
@@ -437,7 +437,7 @@ rachel,176,145,6	script	Dream#poent	PORTAL,{
 	mes "It's too late to find Tilibi.";
 	next;
 	mes "[" + .@player_name$ + "]";
-	mes "Tilbi does not seem to be here, so how about looking for it elsewhere?";
+	mes "Tilibi does not seem to be here, so how about looking for it elsewhere?";
 	next;
 	mes "[" + .@player_name$ + "]";
 	mes "Let's find it together.";
@@ -502,8 +502,8 @@ OnTouch:
 	npctalk "We have been waiting.", instance_npcname("Devotee#1hmoon01");
 	next;
 	mes "[Devotee]";
-	mes "It is also a blasphemy of Freyja to not honour one's time. Please act with discretion.";
-	npctalk "It is also a blasphemy of Freyja to not honour one's time. Please act with discretion.", instance_npcname("Devotee#1hmoon03");
+	mes "It is also a blasphemy of Freya to not honour one's time. Please act with discretion.";
+	npctalk "It is also a blasphemy of Freya to not honour one's time. Please act with discretion.", instance_npcname("Devotee#1hmoon03");
 	next;
 	mes "[Devotee]";
 	mes "Pope, please behave yourself in public.";
@@ -947,7 +947,7 @@ OnMyMobDead:
 	setpcblock PCBLOCK_NPC, true;
 	unittalk getcharid(3), "This is dangerous. Are you sure about leaving...?";
 	sleep2 2000;
-	npctalk "It's aready too late, you know.";
+	npctalk "It's already too late, you know.";
 	sleep2 2000;
 	npctalk "Come on, we need to get out of here.";
 	sleep2 2000;
@@ -1014,7 +1014,7 @@ OnMyMobDead:
 	next;
 	cutin "loo_nor",0;
 	mes "[Luwmin]";
-	mes "These clothes attract attention. Lets get you a change of attire.";
+	mes "These clothes attract attention. Let's get you a change of attire.";
 	next;
 	cutin "pop_nor", 2;
 	mes "[Pope]";
@@ -1169,7 +1169,7 @@ OnMyMobDead:
 	next;
 	cutin "loo_nor", 255;
 	mes "[" + strcharinfo(0) + "]";
-	mes "I will survey the parameter of this guy's residence.";
+	mes "I will survey the perimeter of this guy's residence.";
 	next;
 	enablenpc instance_npcname("Guard#2hmoon01");
 	enablenpc instance_npcname("Guard#2hmoon02");
@@ -1193,10 +1193,10 @@ OnMyMobDead:
 	next;
 	cutin "RA_GMAN2", 255;
 	mes "[Guards]";
-	mes "High Priest, your enemes have sent children assassins to harm you!";
+	mes "High Priest, your enemies have sent children assassins to harm you!";
 	next;
 	mes "[Guards]";
-	mes "Intuders have broken into the mansion compound!!";
+	mes "Intruders have broken into the mansion compound!!";
 	next;
 	mes "[Guards]";
 	mes "We will handle this situation.";
@@ -1278,7 +1278,7 @@ OnMyMobDead:
 	next;
 	cutin "ra_gman2", 0;
 	mes "[High Priest Zhed]";
-	mes "Guards, sieze that boy!";
+	mes "Guards, seize that boy!";
 	next;
 	cutin "loo_smi", 0;
 	mes "[Luwmin]";
@@ -1374,7 +1374,7 @@ OnMyMobDead:
 	npctalk "All of you! Shut up!", instance_npcname("Guard#2hmoon04");
 	next;
 	mes "[Guards]";
-	mes "The adventurer is a hostle target. Eliminate him with prejudice!";
+	mes "The adventurer is a hostile target. Eliminate him with prejudice!";
 	next;
 	mes "[Guards]";
 	mes "Remember, don't hurt the Pope!";
@@ -1484,7 +1484,7 @@ OnMyMobDead:
 	next;
 	cutin "loo_smi", 255;
 	mes "[Friend]";
-	mes "Since this is a rare opporutnity, let's play together. Then we will visit each other's home~";
+	mes "Since this is a rare opportunity, let's play together. Then we will visit each other's home~";
 	next;
 	mes "[Friend]";
 	mes "Sure, let's do that.";
@@ -1625,11 +1625,11 @@ OnMyMobDead:
 	sleep2 2000;
 	npctalk "Both of you can become Popes!";
 	sleep2 2000;
-	npctalk "It's eating time, come and get your delicous food!", instance_npcname("#2mum02");
+	npctalk "It's eating time, come and get your delicious food!", instance_npcname("#2mum02");
 	sleep2 1000;
 	npctalk "Yeah ~", instance_npcname("Friend#2hmoon08");
 	sleep2 2000;
-	npctalk "How about we just play hide-and-seek tommorow?";
+	npctalk "How about we just play hide-and-seek tomorrow?";
 	sleep2 2000;
 	npctalk "Agreed, it's easier that way~", instance_npcname("Friend#2hmoon08");
 	sleep2 2000;
@@ -1916,17 +1916,17 @@ OnMyMobDead:
 	next;
 	cutin "ra_gwoman", 0;
 	mes "[High Priest]";
-	mes "How do you know my...name? Is this Freyja's will?";
+	mes "How do you know my...name? Is this Freya's will?";
 	next;
 	mes "[High Priest]";
-	mes "This girl is undoubtly the true Pope.";
-	npctalk "This girl is undoubtly the true Pope.", instance_npcname("High Priest#2hmoon01");
+	mes "This girl is undoubtedly the true Pope.";
+	npctalk "This girl is undoubtedly the true Pope.", instance_npcname("High Priest#2hmoon01");
 	next;
 	enablenpc instance_npcname("Townsfolk#2hmoon21");
 	npctalk "I know that kid! I know !!", instance_npcname("Townsfolk#2hmoon21");
 	mes "[High Priest]";
-	mes "It is Freyja's will, to be reincarnated in such a vessel.";
-	npctalk "It is Freyja's will, to be reincarnated in such a vessel.", instance_npcname("High Priest#2hmoon01");
+	mes "It is Freya's will, to be reincarnated in such a vessel.";
+	npctalk "It is Freya's will, to be reincarnated in such a vessel.", instance_npcname("High Priest#2hmoon01");
 	next;
 	enablenpc instance_npcname("Townsfolk#2hmoon11");
 	npctalk "This is a historical moment!", instance_npcname("Townsfolk#2hmoon11");
@@ -2004,7 +2004,7 @@ OnMyMobDead:
 	next;
 	cutin "ra_gwoman", 0;
 	mes "[High Priest]";
-	mes "A boy with the same citeria but knows nothing is useless...";
+	mes "A boy with the same criteria but knows nothing is useless...";
 	next;
 	cutin "ra_gman2", 2;
 	mes "[High Priest]";
@@ -2012,7 +2012,7 @@ OnMyMobDead:
 	next;
 	cutin "ra_gwoman", 0;
 	mes "[High Priest]";
-	mes "What does that mean? Or does Freyja want to have her words communicated through this boy?.";
+	mes "What does that mean? Or does Freya want to have her words communicated through this boy?.";
 	next;
 	cutin "ra_gman2", 2;
 	mes "[High Priest]";
@@ -2127,7 +2127,7 @@ OnMyMobDead:
 	mes "[Devotee]";
 	mes "It is unforgivable to defy the will of the Goddess!";
 	npctalk "It is unforgivable to defy the will of the Goddess!", instance_npcname("Devotee#2hmoon01");
-	instance_announce 0, "Townsfolk: Pope, we are all looking foward to seeing you in the temple...", bc_map, "0xFFFF00";
+	instance_announce 0, "Townsfolk: Pope, we are all looking forward to seeing you in the temple...", bc_map, "0xFFFF00";
 	sleep2 500;
 	donpcevent instance_npcname("#mob2hmoon") + "::OnStart";
 	disablenpc instance_npcname("Pope#2hmoon06");
@@ -2560,7 +2560,7 @@ OnMyMobDead:
 		enablenpc instance_npcname("Pope#2hmoon07");
 		sleep2 2000;
 		enablenpc instance_npcname("Luwmin#2hmoon06");
-		npctalk "I'm not waiting for it. I came to take her. Let's go before the come back. Hurry up!", instance_npcname("Luwmin#2hmoon06");
+		npctalk "I'm not waiting for it. I came to take her. Let's go before they come back. Hurry up!", instance_npcname("Luwmin#2hmoon06");
 		sleep2 2000;
 		disablenpc instance_npcname("Luwmin#2hmoon06");
 		npctalk "Adventurer, come with us.", instance_npcname("Pope#2hmoon07");
@@ -2578,7 +2578,7 @@ OnMyMobDead:
 		sleep2 2000;
 		unittalk getcharid(3), "Who are you?";
 		sleep2 2000;
-		unittalk getcharid(3), "Why do you have the Pope's appearence and why are you following us?";
+		unittalk getcharid(3), "Why do you have the Pope's appearance and why are you following us?";
 		sleep2 2000;
 		npctalk "I ... I ... I ... I am ...", instance_npcname("Pope#2hmoon13");
 		sleep2 2000;

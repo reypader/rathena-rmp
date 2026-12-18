@@ -150,3 +150,5 @@ npc/quests/doomed_swords_quest.txt
 npc/kafras/dts_warper.txt
 npc/re/quests/quests_dungeons_200.txt
 npc/merchants/dye_maker.txt
+npc/re/instances/EddaHalfMoonInTheDaylight.txt
+npc/re/merchants/enchan_edda_half_moon.txt

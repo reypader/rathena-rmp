@@ -40,7 +40,7 @@ rachel,177,139,3	script	Temple Item Manager#0hmoon	4_M_TRAINEE,{
 		mes "I've always been a fan of the ^0000cdGoddess^000000. As I entered the temple and started my life as a devoted follower, my life began to blossom.";
 		next;
 		mes "[Temple Item Manager]";
-		mes "One day before I went to sleep, I had a ^0000cddream^000000 while I way praying to the Goddess.";
+		mes "One day before I went to sleep, I had a ^0000cddream^000000 while I was praying to the Goddess.";
 		next;
 		mes "[Temple Item Manager]";
 		mes "I heard the ^0000cdvoice^000000 of Goddess Freya in the full light.";
@@ -87,7 +87,7 @@ rachel,177,139,3	script	Temple Item Manager#0hmoon	4_M_TRAINEE,{
 		emotion ET_SWEAT;
 		next;
 		mes "[Temple Item Manager]";
-		mes "As I was walking through the Pope's dream, I accidentally found a ^0000cdPriest's Necklace^000000 from the priest and a special energetic ^0000cdFragment^000000 from the faceless shrine there.";
+		mes "As I was walking through the Pope's dream, I accidentally found a ^0000cdBishop Necklace^000000 from the priest and a special energetic ^0000cdFragment^000000 from the faceless shrine there.";
 		next;
 		mes "[Temple Item Manager]";
 		mes "And I went around trying to find out as much as I could in my dreams, but when the Pope found me, she rejected me fiercely in fear.";
@@ -99,7 +99,7 @@ rachel,177,139,3	script	Temple Item Manager#0hmoon	4_M_TRAINEE,{
 		mes "So I was thrown out of the Pope's dream.";
 		next;
 		mes "[Temple Item Manager]";
-		mes "By the way. When I woke up from my dream, I had the Priest's Necklace from the shrine and the strange fragment still in my hands. What do you think?";
+		mes "By the way. When I woke up from my dream, I had the Bishop Necklace from the shrine and the strange fragment still in my hands. What do you think?";
 		next;
 		mes "[" + strcharinfo(0) + "]";
 		mes "Amazing.";
@@ -113,7 +113,7 @@ rachel,177,139,3	script	Temple Item Manager#0hmoon	4_M_TRAINEE,{
 		emotion ET_SWEAT;
 		next;
 		mes "[Temple Item Manager]";
-		mes "I began to study the necklace and the strange fragment of the shrine. The strange fragment was named the ^0000cdDream Fragment^000000, meaning the fragment obtained in a dream. Kyah- Name Sense!";
+		mes "I began to study the necklace and the strange fragment of the shrine. The strange fragment was named the ^0000cdFragment of Dreams^000000, meaning the fragment obtained in a dream. Kyah- Name Sense!";
 		next;
 		mes "[Temple Item Manager]";
 		mes "They seemed normal when being separated, however I felt a subtle energy when I stacked them on top of each other.";
@@ -122,7 +122,7 @@ rachel,177,139,3	script	Temple Item Manager#0hmoon	4_M_TRAINEE,{
 		mes "From then on, I entered the Pope's dream and began to study by collecting them one by one, without being noticed by the Pope.";
 		next;
 		mes "[Temple Item Manager]";
-		mes "I discovered that by collecting about ^0000cd100 Dream Fragments^000000, compressing them with force, and putting them into the ^0000cdPriest's Necklace^000000, I can grant it ^0000cdspecial powers^000000.";
+		mes "I discovered that by collecting about ^0000cd100 Fragments of Dreams^000000, compressing them with force, and putting them into the ^0000cdBishop Necklace^000000, I can grant it ^0000cdspecial powers^000000.";
 		next;
 		mes "[Temple Item Manager]";
 		mes "And by continuously researching and researching, I've succeeded in separating that power into three degrees.";
@@ -134,10 +134,10 @@ rachel,177,139,3	script	Temple Item Manager#0hmoon	4_M_TRAINEE,{
 		mes "I gave these powers the names of ^0000cdGoddess of Justice, Goddess of Mercy, Goddess of Insight^000000, respectively. Isn't that plausible?";
 		next;
 		mes "[Temple Item Manager]";
-		mes "But what's even more surprising is that if you put a larger amount of ^0000cdDream Fragments^000000, that's about ^0000cd1000pcs^000000 or so, you can enchant an even more ^0000cdpowerful power^000000.";
+		mes "But what's even more surprising is that if you put a larger amount of ^0000cdFragments of Dreams^000000, that's about ^0000cd1000pcs^000000 or so, you can enchant an even more ^0000cdpowerful power^000000.";
 		next;
 		mes "[Temple Item Manager]";
-		mes "Any more than that, the Priest's Necklace couldn't hold up to, so all the items I've gathered were destroyed. I'm still working on it, so I'm sure I'll succeed someday.";
+		mes "Any more than that, the Bishop Necklace couldn't hold up to, so all the items I've gathered were destroyed. I'm still working on it, so I'm sure I'll succeed someday.";
 		next;
 		mes "[" + strcharinfo(0) + "]";
 		mes "So, give me a three-line summary.";
@@ -146,10 +146,10 @@ rachel,177,139,3	script	Temple Item Manager#0hmoon	4_M_TRAINEE,{
 		mes "Oh my, what should I do with this person? Still, I'm a kind Lamb of the Goddess, so I'll tell you briefly.";
 		next;
 		mes "[Temple Item Manager]";
-		mes "If you bring me ^0000cd1 Priest's Necklace and 100 Dream Fragments^000000 obtained in a dream, your ^0000cdPriest's Necklace will be enchanted with the Power of the Goddess^000000.";
+		mes "If you bring me ^0000cd1 Bishop Necklace and 100 Fragments of Dreams^000000 obtained in a dream, your ^0000cdBishop Necklace will be enchanted with the Power of the Goddess^000000.";
 		next;
 		mes "[Temple Item Manager]";
-		mes "And if you bring an enchanted ^0000ffPriest's Necklace with Goddess Power^000000 and ^0000ff1000 pieces of Dream Fragments^000000, you'll get even more power.";
+		mes "And if you bring an enchanted ^0000ffBishop Necklace with Goddess Power^000000 and ^0000ff1000 Fragments of Dreams^000000, you'll get even more power.";
 		next;
 		mes "[Temple Item Manager]";
 		mes "That's it!";
