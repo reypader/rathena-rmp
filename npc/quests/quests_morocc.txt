@@ -980,7 +980,7 @@ moc_fild20,354,183,3	script	Continental Guard#01::MocConGuard	707,3,3,{
 				}
 				else if (countitem(7826) < 1) {
 					mes "[Continental Guard]";
-					mes "Only members of the Continental Guards with Continental Guard Certificates are allowed to proceed beyond this point.";
+					mes "Only members of the Continental Guards with Continental Guard Papers are allowed to proceed beyond this point.";
 					close;
 				}
 				else {
@@ -1041,7 +1041,7 @@ moc_fild20,354,183,3	script	Continental Guard#01::MocConGuard	707,3,3,{
 			}
 			else if (countitem(7826) < 1) {
 				mes "[Continental Guard]";
-				mes "Only members of the Continental Guards with Continental Guard Certificates are allowed to proceed beyond this point.";
+				mes "Only members of the Continental Guards with Continental Guard Papers are allowed to proceed beyond this point.";
 				close;
 			}
 			else {
@@ -1074,7 +1074,7 @@ moc_fild20,354,183,3	script	Continental Guard#01::MocConGuard	707,3,3,{
 			}
 			else if (countitem(7826) < 1) {
 				mes "[Continental Guard]";
-				mes "Only members of the Continental Guards with Continental Guard Certificates are allowed to proceed beyond this point.";
+				mes "Only members of the Continental Guards with Continental Guard Papers are allowed to proceed beyond this point.";
 				close;
 			}
 			else {
@@ -1250,7 +1250,7 @@ aldebaran,135,128,3	duplicate(ConMessenger)	Continental Messenger#05	998,3,3
 				mes "I applaud you for your courage, but you will need more than just courage to help us.";
 				next;
 				mes "[Continental Guard Official]";
-				mes "Satan Morocc is most powerful evil that exists in the mortal world. Snuffing out your life would be so trivial to him.";
+				mes "Satan Morocc is the most powerful evil that exists in the mortal world. Snuffing out your life would be so trivial to him.";
 				next;
 				mes "[Continental Guard Official]";
 				mes "I strongly recommend that you just think about your own safety for now. When the final battle comes, I am sure that no place will be safe.";
@@ -1298,7 +1298,7 @@ morocc,159,113,3	script	Chief Balrog	752,{
 		case 1:
 			mes "[Chief Balrog]";
 			mes "The damage that Satan Morocc's resurrection has caused is obvious just by taking a look around this area.";
-			mes "What's scary is that all this was caused just by breaking out from it's prison. Just think of the damage it could do if it was left to roam around freely...";
+			mes "What's scary is that all this was caused just by breaking out from its prison. Just think of the damage it could do if it was left to roam around freely...";
 			next;
 			mes "[Chief Balrog]";
 			mes "Morocc Village is completely devastated, and Satan Morocc has now claimed possession of the Sograt Desert.";
@@ -1616,7 +1616,7 @@ morocc,159,113,3	script	Chief Balrog	752,{
 			mes "[Chief Balrog]";
 			mes "I've prepared a few things to give as a reward for you. Let's see... I have three items. Which one do you like to receive?";
 			next;
-			switch(select("1. Seal of Continental Guard:2. Morocc Charm Stone:3. Morocc Ring")) {
+			switch(select("1. Seal of Continental Guard:2. Rune Spellstone:3. Death Loop")) {
 			case 1:
 				mes "[Chief Balrog]";
 				mes "The Seal of Continental Guard is an extremely valuable reward given directly from the kingdom court. It is a symbol of strength.";
@@ -1651,18 +1651,18 @@ morocc,159,113,3	script	Chief Balrog	752,{
 				}
 			case 2:
 				mes "[Chief Balrog]";
-				mes "The Morocc Charm Stone is an extremely valuable reward given directly from the kingdom court, and it is a symbol of prosperity and mana.";
+				mes "The Rune Spellstone is an extremely valuable reward given directly from the kingdom court, and it is a symbol of prosperity and mana.";
 				next;
 				mes "[Chief Balrog]";
 				mes "The accessory's options are: ^0000FF MSP+50, -1% Casting Speed^000000.";
 				next;
 				mes "[Chief Balrog]";
-				mes "Do you really want a Morocc Charm Stone?";
+				mes "Do you really want a Rune Spellstone?";
 				next;
 				switch(select("1. Yes.:2. No.")) {
 				case 1:
 					mes "[Chief Balrog]";
-					mes "Great, then I'll reward you with a Morocc Charm Stone. Congratulations.";
+					mes "Great, then I'll reward you with a Rune Spellstone. Congratulations.";
 					next;
 					getitem 2731,1; //Morocc_Charm_Stone
 					set rebirth_moc_edq,8;
@@ -1683,18 +1683,18 @@ morocc,159,113,3	script	Chief Balrog	752,{
 				}
 			case 3:
 				mes "[Chief Balrog]";
-				mes "The Morocc Ring is an extremely valuable reward given directly from the kingdom court that symbolizes critical power.";
+				mes "The Death Loop is an extremely valuable reward given directly from the kingdom court that symbolizes critical power.";
 				next;
 				mes "[Chief Balrog]";
 				mes "The accessory's option is: ^0000FF CRI + 5^000000.";
 				next;
 				mes "[Chief Balrog]";
-				mes "Do you really want a Morocc Ring?";
+				mes "Do you really want a Death Loop?";
 				next;
 				switch(select("1. Yes.:2. No.")) {
 				case 1:
 					mes "[Chief Balrog]";
-					mes "Great, then I'll reward you with a Morocc Ring. Congratulations.";
+					mes "Great, then I'll reward you with a Death Loop. Congratulations.";
 					next;
 					getitem 2732,1; //Morocc_Ring
 					set rebirth_moc_edq,8;
@@ -1728,7 +1728,7 @@ morocc,159,113,3	script	Chief Balrog	752,{
 		mes "[Chief Balrog]";
 		mes "I've prepared a few things to give as a reward for you. Let's see... I have three items. Which one do you like to receive?";
 		next;
-		switch(select("1. Seal of Continental Guard:2. Morocc Charm Stone:3. Morocc Ring")) {
+		switch(select("1. Seal of Continental Guard:2. Rune Spellstone:3. Death Loop")) {
 		case 1:
 			mes "[Chief Balrog]";
 			mes "The Seal of Continental Guard is an extremely valuable reward given directly from the kingdom court. It is a symbol of strength.";
@@ -1763,18 +1763,18 @@ morocc,159,113,3	script	Chief Balrog	752,{
 			}
 		case 2:
 			mes "[Chief Balrog]";
-			mes "The Morocc Charm Stone is an extremely valuable reward given directly from the kingdom court, and it is a symbol of prosperity and mana.";
+			mes "The Rune Spellstone is an extremely valuable reward given directly from the kingdom court, and it is a symbol of prosperity and mana.";
 			next;
 			mes "[Chief Balrog]";
 			mes "The accessory's options are: ^0000FF MSP+50, -1% Casting Speed^000000.";
 			next;
 			mes "[Chief Balrog]";
-			mes "Do you really want a Morocc Charm Stone?";
+			mes "Do you really want a Rune Spellstone?";
 			next;
 			switch(select("1. Yes.:2. No.")) {
 			case 1:
 				mes "[Chief Balrog]";
-				mes "Great, then I'll reward you with a Morocc Charm Stone. Congratulations.";
+				mes "Great, then I'll reward you with a Rune Spellstone. Congratulations.";
 				next;
 				getitem 2731,1; //Morocc_Charm_Stone
 				set rebirth_moc_edq,8;
@@ -1795,18 +1795,18 @@ morocc,159,113,3	script	Chief Balrog	752,{
 			}
 		case 3:
 			mes "[Chief Balrog]";
-			mes "The Morocc Ring is an extremely valuable reward given directly from the kingdom court that symbolizes critical power.";
+			mes "The Death Loop is an extremely valuable reward given directly from the kingdom court that symbolizes critical power.";
 			next;
 			mes "[Chief Balrog]";
 			mes "The accessory's option is: ^0000FF CRI + 5^000000.";
 			next;
 			mes "[Chief Balrog]";
-			mes "Do you really want a Morocc Ring?";
+			mes "Do you really want a Death Loop?";
 			next;
 			switch(select("1. Yes.:2. No.")) {
 			case 1:
 				mes "[Chief Balrog]";
-				mes "Great, then I'll reward you with a Morocc Ring. Congratulations.";
+				mes "Great, then I'll reward you with a Death Loop. Congratulations.";
 				next;
 				getitem 2732,1; //Morocc_Ring
 				set rebirth_moc_edq,8;
@@ -1987,7 +1987,7 @@ OnDisable:
 OnMyMobDead:
 	set $@re_moc,3;
 	set $@re_moc_time$, gettimestr("%H%M%S",7);
-	mapannounce "moc_fild21","I'll let live just a little longer. You'll never find me through this time-space gap!",bc_map,"0xFFFF00";
+	mapannounce "moc_fild21","I'll let you live just a little longer. You'll never find me through this time-space gap!",bc_map,"0xFFFF00";
 	donpcevent "Time-Space Gap#edq::OnEnable";
 	donpcevent "Satan Broadcast#edq::OnDisable";
 	disablenpc "Group of Evil#edq";
@@ -2112,7 +2112,7 @@ moc_ruins,137,70,3	script	Book-Touching Man#garas	48,{
 			mes "[Book-Touching Man]";
 			mes "Your smile outshines the aura of the gods of Valhalla. You are a living gospel. Your smile even makes Goddess Freya hide in the shadows in shame! Ah.... Mammi, my Mammi!";
 			next;
-			mes "^660000You wave your hand close to his face to get his attention. He seems, however, to be in his own dreams, completely oblivious of your presense.^000000";
+			mes "^660000You wave your hand close to his face to get his attention. He seems, however, to be in his own dreams, completely oblivious of your presence.^000000";
 			next;
 			switch(select("Speak:Pass Him By")) {
 			case 1:
@@ -2241,7 +2241,7 @@ moc_ruins,137,70,3	script	Book-Touching Man#garas	48,{
 			mes "[Benjamin]";
 			mes "Oh... Mammi... My Mammi...";
 			next;
-			mes "^660000Just like the last time that you saw him, Bejamin is living in his dreams, rubbing a book on his face.^000000";
+			mes "^660000Just like the last time that you saw him, Benjamin is living in his dreams, rubbing a book on his face.^000000";
 			next;
 			mes "^660000You carefully approached him, and then gave him a pat on the shoulder.^000000";
 			next;
@@ -2301,7 +2301,7 @@ moc_ruins,137,70,3	script	Book-Touching Man#garas	48,{
 			mes "Wait, when did people start calling Comodo the City of Lovers? Hmm... This guy really thinks weird things!'";
 			next;
 			mes "[Benjamin]";
-			mes "I've decided to give you this <Angel Mammi's Special picture book: In Comodo> which is full of her beautiful pictures in return of your favor. Ahem... What do you say?";
+			mes "I've decided to give you this <Mammi's Photo Album> which is full of her beautiful pictures in return of your favor. Ahem... What do you say?";
 			next;
 			mes "^660000He is staring at you arrogantly. Obviously, he doesn't care if you like the book or not.^000000";
 			next;
@@ -2501,14 +2501,14 @@ prt_in,179,92,3	script	Library Curator#garas	57,{
 			mes "[Curator Guys]";
 			mes "Haha... But I have bad news for you.";
 			mes "The book has become so popular that you can't even find it from Schwarzwald, the author's country.";
-			mes "We tried to get a hold of the book, but it was too late. It'll take a while for the next editon to be published, so why don't you read a different book for now?";
+			mes "We tried to get a hold of the book, but it was too late. It'll take a while for the next edition to be published, so why don't you read a different book for now?";
 			next;
 			mes "[Curator Guys]";
 			mes "If you are not busy and really want to read the book, I have a suggestion: try Juno Library.";
 			mes "You can find every book published in Schwarzwald from the library. Chances are, you'll find it there.";
 			next;
 			mes "[Curator Guys]";
-			mes "Well, Juno is quite far from here, but if you're really enthusiastic about reading such a popular book, it should be worthwile.";
+			mes "Well, Juno is quite far from here, but if you're really enthusiastic about reading such a popular book, it should be worthwhile.";
 			next;
 			mes "^660000The book isn't for you, but you believe in 100% customer satisfaction. Let's go to Juno Library now.^000000";
 			set barmunt_crow,2;
@@ -2517,7 +2517,7 @@ prt_in,179,92,3	script	Library Curator#garas	57,{
 		case 2:
 			mes "[Curator Guys]";
 			mes "Each book tells you a story of life, wisdom, happiness, and sensation.";
-			mes "Look around! They are the witnesses of mankind. And everyday, we have new ones joining them.";
+			mes "Look around! They are the witnesses of mankind. And every day, we have new ones joining them.";
 			close;
 		}
 	}
@@ -2623,7 +2623,7 @@ yuno,333,210,5	script	Library Master#garas	57,{
 		next;
 		mes "[Library Master]";
 		mes "Try to drink hot Jellopy broth mixed with honey. My mother used to make that for me whenever I caught cold.";
-		mes "I gurantee you that you'll get better quickly.";
+		mes "I guarantee you that you'll get better quickly.";
 		next;
 		mes "^660000He sounded sincere, but it doesn't sound like that kind of broth would even be effective...^000000";
 		emotion ET_THINK, playerattached();
@@ -2722,7 +2722,7 @@ OnTouch:
 		next;
 		mes "[Library Master]";
 		mes "Try to drink hot Jellopy broth mixed with honey. My mother used to make that for me whenever I caught cold.";
-		mes "I gurantee you that you'll get better quickly.";
+		mes "I guarantee you that you'll get better quickly.";
 		next;
 		mes "^660000He sounded sincere, but it doesn't sound like that kind of broth would even be effective...^000000";
 		emotion ET_THINK, playerattached();
@@ -2937,7 +2937,7 @@ OnTouch:
 		next;
 		mes "^660000...................................^000000";
 		next;
-		mes "^660000The books was telling the exact scene that you have seen in your dream.^000000";
+		mes "^660000The book was telling the exact scene that you have seen in your dream.^000000";
 		next;
 		mes "["+ strcharinfo(0) +"]";
 		mes "Deja Vu? Am I having Deja Vu?";
@@ -2964,7 +2964,7 @@ OnTouch:
 
 yuno_in04,117,102,3	script	Old News Scrapbook	844,{
 	if (barmunt_crow == 7) {
-		mes "^660000It is a folder with an wooden frame holding a thick pile of old newspapers.^000000";
+		mes "^660000It is a folder with a wooden frame holding a thick pile of old newspapers.^000000";
 		next;
 		mes "^660000You carefully looked through the newspapers to see if you could find any articles about fire accidents.^000000";
 		next;
@@ -2995,7 +2995,7 @@ yuno_in04,117,102,3	script	Old News Scrapbook	844,{
 				mes "saying, 'This is ridiculous.";
 				mes "Assassins must live alone under the shadows.'";
 				mes "Hopefully the fans' reaction won't cause too much worry";
-				mes "to Siglinde and his soon-to-be wife.";
+				mes "to Sieglinde and his soon-to-be wife.";
 				mes " ";
 				next;
 			}
@@ -3010,7 +3010,7 @@ yuno_in04,117,102,3	script	Old News Scrapbook	844,{
 				mes "careless behavior, and it seems";
 				mes "that his patience finally ran out last night.";
 				mes "It seems the fight started when Mr. A put his bare sweaty feet on Mr. B's thigh,";
-				mes "saying that his feet are too sweaty.'";
+				mes "saying that his feet are too sweaty.";
 				mes "Blame the hot weather, people!";
 				mes " ";
 				next;
@@ -3270,7 +3270,7 @@ yuno_in04,169,123,3	script	Suspicious Man#oliver_h	407,{
 			next;
 			mes "["+ strcharinfo(0) +"]";
 			mes "Argh, that was all because of the library master!";
-			mes "Luckily the feather is gone, so hopefuly I won't suffer any more disaster.";
+			mes "Luckily the feather is gone, so hopefully I won't suffer any more disaster.";
 			next;
 			break;
 		case 2:
@@ -3357,7 +3357,7 @@ yuno_in04,167,120,3	script	Worn-out Book#garas	111,{
 		mes "- What's your name? -";
 		mes "-......Al.-";
 		mes "- Do you know why you're on the street? Where do you live? Your parents must be dying to see you.-";
-		mes "Haeji's comment instantly brought the monsterous image of Eva to Al's mind. Inwardly, he screamed in fear.";
+		mes "Haeji's comment instantly brought the monstrous image of Eva to Al's mind. Inwardly, he screamed in fear.";
 		mes "- I live nowhere, and I don't have parents. -";
 		mes "Al had to lie no matter how long, he thought. The old man seemed to understand him: his eyes showed sympathy for the little boy. Haeji insisted that Al could stay in his mansion as long as he wanted.";
 		mes "Later, after learning that Haeji was a professor of Juno City University, Al was convinced that the fates were on his side.>";
@@ -3572,7 +3572,7 @@ OnTouch:
 		next;
 		mes "^660000Startled by a terrifying scream, you regained consciousness. It seems that you were lost in time for quite a while.^000000";
 		next;
-		mes "^660000You scrambled to stand on you feet, and then followed the sound of the scream to an old and abandoned building.^000000";
+		mes "^660000You scrambled to stand on your feet, and then followed the sound of the scream to an old and abandoned building.^000000";
 		next;
 		mes "^660000The old, huge and somehow intimidating building was expelling dark red smoke out of broken and open windows.^000000";
 		close;
@@ -3758,7 +3758,7 @@ OnTouch:
 		mes "[Mysterious Man]";
 		mes ".....................";
 		mes "After all, God has trifled with me...";
-		mes "This was his plan all long...";
+		mes "This was his plan all along...";
 		mes "Even my best friends were his puppets...";
 		next;
 		mes "[Mysterious Man]";
@@ -3838,7 +3838,7 @@ OnTouch:
 	mes "[Mysterious Man]";
 	mes "Shut up!";
 	next;
-	mes "^660000The raging man drew a sword, and pointed it at her. She then suddenly transformed into a crow and flew away. The echos of her laughter could be heard outside the window.^000000";
+	mes "^660000The raging man drew a sword, and pointed it at her. She then suddenly transformed into a crow and flew away. The echoes of her laughter could be heard outside the window.^000000";
 	disablenpc "#barmut_onna";
 	specialeffect EF_BAT;
 	next;
@@ -3889,7 +3889,7 @@ cave,82,97,3	script	Cave Settler#g1	996,3,3,{
 			mes "I have a goal to achieve in here... Ahchoo!";
 			specialeffect2 EF_VENOMDUST;
 			next;
-			mes "^660000Although you a bit intimidated by this guard, and your sneezing definitely not helping, you continue.^000000";
+			mes "^660000Although you're a bit intimidated by this guard, and your sneezing definitely not helping, you continue.^000000";
 			next;
 			mes "["+ strcharinfo(0) +"]";
 			mes "I'm here to find somebody!";
@@ -4125,7 +4125,7 @@ cave,22,186,3	script	Monsterous Man#zid	999,{
 			case 2:
 				mes "[Zid]";
 				mes "I was a normal man once, but poverty made me lose my pride, self-esteem, and identity.";
-				mes "I was sick and tired of worrying about food everyday, and I volunteered to be a test subject in some experiment.";
+				mes "I was sick and tired of worrying about food every day, and I volunteered to be a test subject in some experiment.";
 				mes "I no longer had to worry about starving, but my life as a 'human' ended that day.";
 				next;
 				mes "[Zid]";

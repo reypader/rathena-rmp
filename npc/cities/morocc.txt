@@ -107,7 +107,7 @@ morocc,223,102,0	script	Volunteer - Morocc#06::MocVolunteer	741,{
 	mes "Ugh.. It's kinda spooky, here.. Even this dry wind of the desert seems to have a dark nature.";
 	next;
 	mes "[Morocc Volunteer]";
-	mes "Ooh!! Something... I can feel something! The dark and gloomy air flowing around this town is actually giving me a musical motiff!";
+	mes "Ooh!! Something... I can feel something! The dark and gloomy air flowing around this town is actually giving me a musical motif!";
 	next;
 	mes "[Morocc Volunteer]";
 	mes "Right, I think you should hear it! The title is.. 'The Rhapsody of Morocc Satan's Rebirth'!!";
@@ -148,7 +148,7 @@ moc_ruins,123,154,0	script	Young Man#moc01	99,{
 	mes "The town's completely destroyed, but that giant triangular structure hasn't been harmed at all. Maybe it's protected by some kinda special power.";
 	next;
 	mes "[Young Man]";
-	mes "You know...Those giant, triangular buildings at the NorthWest corner of Morocc known are known to us as Pyramids...";
+	mes "You know...Those giant, triangular buildings at the NorthWest corner of Morocc known to us as Pyramids...";
 	next;
 	mes "[Young Man]";
 	mes "Those things have been around here for thousands and thousands of years. No one knows when and why they were built, or who built them.";
@@ -157,7 +157,7 @@ moc_ruins,123,154,0	script	Young Man#moc01	99,{
 	mes "All we know is that tons of monsters live inside those weird buildings. You might wanna stay away from those really dangerous places.";
 	next;
 	mes "[Young Man]";
-	mes "Those monsters in the Pyramid would be very, very sensitive to sweet flash smell of people....";
+	mes "Those monsters in the Pyramid would be very, very sensitive to sweet flesh smell of people....";
 	close;
 }
 
@@ -232,7 +232,7 @@ morocc,54,251,0	script	Young Man#moc02	89,{
 	mes "Ah... I kinda wanna see that Satan with my own eyes, but! I really shouldn't. I shouldn't even dream of seeing that Satan in person.";
 	next;
 	mes "[Drunken Young Man]";
-	mes "But I think there'd be nothing to lose if you, a person of bravery, who came through the wile desert try to find it, don't you think? Teehee~ Don't forget to buy me a drink when you find it!";
+	mes "But I think there'd be nothing to lose if you, a person of bravery, who came through the wild desert try to find it, don't you think? Teehee~ Don't forget to buy me a drink when you find it!";
 	mes "Hic!";
 	next;
 	mes "[Drunken Young Man]";
@@ -329,7 +329,7 @@ moc_ruins,121,116,4	script	Picky Lady#moc	66,{
 		next;
 		mes "[Syvia]";
 		mes "Ghostring is a high-leveled monster with the Ghost property, so it can withstand all physical attacks.";
-		mes "Damage can only be caused to Ghostring through magic spells or weapons with an a specific property.";
+		mes "Damage can only be caused to Ghostring through magic spells or weapons with a specific property.";
 		next;
 		mes "[Syvia]";
 		mes "Hehe~ Don't you think I know a lot about Porings? I love them soooo much~";
@@ -413,7 +413,7 @@ moc_ruins,143,43,4	script	Assassin Boy#moc	118,{
 		mes "Are they really that invisible?!";
 		next;
 		mes "[Slayer Kid]";
-		mes "Well.. Maybe it'd too late now..";
+		mes "Well.. Maybe it'd be too late now..";
 		mes "Now that the whole town's destroyed... I don't even care what happens next...";
 		close;
 	case 2:
@@ -555,7 +555,7 @@ moc_ruins,173,70,4	script	Uncle Morocc#moc	48,{
 		mes "Damn you!";
 		next;
 		mes "[Phlanette]";
-		mes "But our of all this hatred, I didn't want it to be completely destroyed...";
+		mes "But out of all this hatred, I didn't want it to be completely destroyed...";
 		next;
 		mes "[Phlanette]";
 		mes "How come it's never possible to know its value while it's still around?";
@@ -625,7 +625,7 @@ moc_fild16,199,212,4	script	 Uncle Assassin#moc	55,{
 
 moc_fild16,211,254,4	script	Assassin#07rhea_30	118,{
 	mes "[La Conte]";
-	mes "Once Thiefs are promoted";
+	mes "Once Thieves are promoted";
 	mes "to Assassins, which is very professional";
 	mes "they will be able to vary their battle style.";
 	mes "their battle style.";

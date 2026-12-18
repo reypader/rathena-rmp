@@ -60,7 +60,7 @@ mid_camp,148,222,4	script	Theore#ep14_1_bs	982,3,3,{
 		next;
 		mes "[Theore]";
 		mes "Odin!!!";
-		mes "Freyja!!!!";
+		mes "Freya!!!!";
 		mes "Sazarim!!!";
 		mes "Thank you!!";
 		mes "It's not all over!!";
@@ -682,7 +682,7 @@ splendide,119,138,4	script	Kusmi#ep14_1_bs	440,{
 			mes "[Kusmi]";
 			mes "You can't say this to anybody okayy~?";
 			mes "Recently,";
-			mes "the supplies from our the mainland have been cutt!";
+			mes "the supplies from the mainland have been cutt!";
 			mes "Or rather, the supply route is being blocked and we can't get our suppliess?";
 			next;
 			mes "[Kusmi]";
@@ -1543,7 +1543,7 @@ dic_dun01,274,114,0	script	Stacked Boxes of Goods	844,{
 				next;
 				mes "The piece of paper is marked with some mysterious symbol, and below it is written ^4d4dffTo: The Crevice of Bifrost^000000 in small letters.";
 				next;
-				mes "This must the box Cheshire was talking about.";
+				mes "This must be the box Cheshire was talking about.";
 				mes "You decide to take it to the location shown on the piece of paper.";
 				completequest 7206;
 				setquest 7207;
@@ -1642,7 +1642,7 @@ bif_fild01,335,168,3	script	Cheshire#ep14_1_xq04	497,{
 				next;
 				mes "[Cheshire]";
 				mes ".......What? Why are you staring at me like that?";
-				mes "his is all for Ahat's good.";
+				mes "This is all for Ahat's good.";
 				next;
 				switch(select("I guess I have no choice.:I have a lot of things to do!")) {
 				case 1:
@@ -1658,7 +1658,7 @@ bif_fild01,335,168,3	script	Cheshire#ep14_1_xq04	497,{
 					mes "Things to do?";
 					mes "What things?";
 					mes "This is one of the things you must do.";
-					mes "Don't forget you're are loyal to Ahat.";
+					mes "Don't forget you're loyal to Ahat.";
 					next;
 					break;
 				}
@@ -1920,7 +1920,7 @@ dicastes02,103,190,3	script	Cheshire#ep14_extra	497,{
 			mes "[Cheshire]";
 			mes "What? The ears?";
 			mes "Well, it's no wonder because I'm a beastman.";
-			mes "... Why... Why are you staring me like that?";
+			mes "... Why... Why are you staring at me like that?";
 			next;
 			select("Are you responsible for the report?!");
 			mes "[Cheshire]";
@@ -2827,7 +2827,7 @@ mora,31,138,6	script	Raffle Researcher#ep14	522,{
 		next;
 		mes "[Raffle Researcher]";
 		mes "Go to the bath water";
-		mes "with the sample tube that I give you,";
+		mes "with the Empty Test Tube that I give you,";
 		mes "and gather some samples.";
 		next;
 		mes "[Raffle Researcher]";
@@ -2839,12 +2839,12 @@ mora,31,138,6	script	Raffle Researcher#ep14	522,{
 		if (MaxWeight - Weight < 100 || checkweight(1092,10) == 0) {
 			mes "[Raffle Researcher]";
 			mes "You are carrying too much weight.";
-			mes "I can't give you the sample tube.";
+			mes "I can't give you the Empty Test Tube.";
 			mes "Why don't you lighten your load and come back?";
 			close;
 		}
 		mes "[Raffle Researcher]";
-		mes "Here is the sample tube for collecting.";
+		mes "Here is the Empty Test Tube for collecting.";
 		mes "Go and collect 10 samples!";
 		set ep14_1_muk,7;
 		getitem 1092,10; //Empty_Cylinder
@@ -3421,7 +3421,7 @@ L_ShowReport:
 	mes "*** Temperature ***** 33.5¡Æ";
 	mes "*** PH ************ 9.8";
 	mes "*** Solid residues *** 176";
-	mes "*** K+ ************ 0,23";
+	mes "*** K+ ************ 0.23";
 	mes "*** Ca++ ********** 1.83";
 	mes "*** Cl- *********** 26.2";
 	mes "*** HCO3- ********* 31.0";
@@ -3444,7 +3444,7 @@ L_CheckWeight:
 	if (MaxWeight - Weight < 100 || checkweight(1092,1) == 0) {
 		mes "[Raffle Researcher]";
 		mes "You are carrying too much weight.";
-		mes "I can't give you the sample tube.";
+		mes "I can't give you the Empty Test Tube.";
 		mes "Why don't you lighten your load and come back?";
 		close;
 	}
@@ -3614,7 +3614,7 @@ mora,114,79,0	script	Black Shadow#ep14_muk	844,{
 	set .@weapon$, ((getequipisequiped(EQI_HAND_R))?getequipname(EQI_HAND_R):"Bare handed");
 	set .@pc_hp, 200;
 	set .@npc_hp, 200;
-	setarray .@skills$[0],"Midsection punch","Headbutt","Wiggle wiggle","Screw punch","Mumble muble";
+	setarray .@skills$[0],"Midsection punch","Headbutt","Wiggle wiggle","Screw punch","Mumble mumble";
 	mes "The unidentified creature is attacking. What will you do?";
 	next;
 	while(1) {
@@ -3705,7 +3705,7 @@ mora,114,79,0	script	Black Shadow#ep14_muk	844,{
 				mes "When you attempt to run away, the unidentified creature sees you and attacks. You fail to escape.";
 				next;
 				specialeffect2 EF_HIT1;
-				mes "The creature slams you with its tail. It's so painful that a tear rolls out of your eyes. ^FF000010^000000 damaged received.";
+				mes "The creature slams you with its tail. It's so painful that a tear rolls out of your eyes. ^FF000010^000000 damage received.";
 				set .@pc_hp, .@pc_hp - 10;
 				next;
 				// Unofficial check, but it's needed here.
@@ -3729,7 +3729,7 @@ mora,114,79,0	script	Black Shadow#ep14_muk	844,{
 					donpcevent "Black Shadow#ep14_muk::OnDisable";
 					end;
 				}
-				mes "Found Researcher Raffle's ^0000FF Research tool ^000000.";
+				mes "Found Raffle Researcher's ^0000FF Research Tool Bag ^000000.";
 				set ep14_1_goki, ep14_1_goki+1;
 				getitem 6385,1; //Research_Tool_Bag
 				setquest 5029;
@@ -4031,7 +4031,7 @@ mora,114,79,0	script	Black Shadow#ep14_muk	844,{
 				mes "When you attempt to run away, the unidentified creature sees you and attacks.";
 				mes "You fail to escape.";
 				next;
-				mes "The creature slams you with its tail. It's so painful that a tear rolls out of your eyes. ^FF000010^000000 damaged received.";
+				mes "The creature slams you with its tail. It's so painful that a tear rolls out of your eyes. ^FF000010^000000 damage received.";
 				set .@pc_hp, .@pc_hp - 10;
 				next;
 			}
@@ -4097,7 +4097,7 @@ OnFullon:
 			end;
 		}
 		if (countitem(1092) == 0) {
-			mes "To obtain a sample, you need a sample tube.";
+			mes "To obtain a sample, you need an Empty Test Tube.";
 			close2;
 			donpcevent strnpcinfo(0)+"::OnDisable";
 			end;
@@ -4239,7 +4239,7 @@ mora,118,86,0	duplicate(???#mora)	???#ep14_muk05	844,2,2
 			if(select("Collect a sample.:Don't collect a sample.") == 2)
 				close;
 			if (countitem(1092) == 0) {
-				mes "You have no empty sample tubes.";
+				mes "You have no Empty Test Tubes.";
 				close;
 			}
 			progressbar "ffff00",5;
@@ -4995,21 +4995,21 @@ mora,170,101,4	script	Soul Guide#pa0829	515,{
 		setquest 12243;
 		setquest 12253;
 		mes "^660066Age 32. Comes from Midgard. Has been missing for 3 months since he went to the Maze of the Hazy Forest in order to collect the native plants. Low chance of survival.^000000";
-		set .@n$,"Tazar";
+		set .@n$,"Tazaar";
 		break;
 	case 2:
 		setquest 12244;
 		setquest 12253;
 		mes "^660066Age 19. Adventurer who came from a far, unknown place by ship. Been missing for 2 months since he went to explore the Maze dressed in thin tights, despite dissuasion of all Mora residents.";
 		mes "Even if he's alive, he would cause trouble to the rescue team.^000000";
-		set .@n$,"Niger";
+		set .@n$,"Naizar";
 		break;
 	case 3:
 		setquest 12245;
 		setquest 12253;
 		mes "^660066Age unknown. Has some mental illness. Went alone in order to purify the Maze of the Hazy forest. He insists that he has good ancestry but no one trusts him.";
 		mes "Disappearance period : 12 years. Not much chance of survival.^000000";
-		set .@n$,"Messil";
+		set .@n$,"Meshir";
 		break;
 	case 4:
 		setquest 12246;
@@ -5023,7 +5023,7 @@ mora,170,101,4	script	Soul Guide#pa0829	515,{
 		setquest 12253;
 		mes "^660066Age 22. An apprentice of an airship pilot. He has gone missing while drinking in Mora town, where he went for a break.";
 		mes "Rumor has it that he fled after signing somewhere. Disappearance period : 4 months. Low chance of survival.^000000";
-		set .@n$,"Pajama Sin";
+		set .@n$,"Pajama God";
 		break;
 	case 6:
 		setquest 12248;
@@ -5042,19 +5042,19 @@ mora,170,101,4	script	Soul Guide#pa0829	515,{
 		setquest 12253;
 		mes "^660066Age 29. A young man with an unknown background.";
 		mes "Fled to the forest of maze after scamming 1200 Mora coins from Mora residents while pretending to start a lot of business and adapting himself in Mora. Survival uncertain.^000000";
-		set .@n$,"Kunmoon";
+		set .@n$,"Kunmun";
 		break;
 	case 9:
 		setquest 12251;
 		setquest 12253;
 		mes "^660066Age 34. Flirted with several women in Mora. Fled from Mora villagers to the forest of maze. Survival uncertain.^000000";
-		set .@n$,"Chaihokin";
+		set .@n$,"Tsaihokin";
 		break;
 	case 10:
 		setquest 12252;
 		setquest 12253;
-		mes "^660066Age Unknown. Disappered with coins which were joint controlled by the villagers. Low chance of survival.^000000";
-		set .@n$,"Tual";
+		mes "^660066Age Unknown. Disappeared with coins which were joint controlled by the villagers. Low chance of survival.^000000";
+		set .@n$,"Tuar";
 		break;
 	}
 	next;
@@ -5278,7 +5278,7 @@ mora,114,163,5	script	Knights Head#mo	522,{
 		case 2:
 			mes "[Order of the Knights Head]";
 			mes "It was worthwhile to have trained you after all.";
-			mes "I'm proud of you,"+strcharinfo(0)+" Soldier!";
+			mes "I'm proud of you, "+strcharinfo(0)+" Soldier!";
 			next;
 			mes "[Other Heads]";
 			mes "I think you'll make a great right-hand man, the Chief.";
