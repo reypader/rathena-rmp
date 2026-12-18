@@ -31,7 +31,7 @@ prontera,137,125,4	script	Cash Sales Guide#prontera::cashmall_warper	4_M_HUMAN_0
 	mes "Yeah~ You're really ready.";
 	mes "Well then, get some good stuff~";
 	mes "Oops, I forgot. When you come out be sure to come back here.";
-	mes "Rember this~";
+	mes "Remember this~";
 	close2;
 	setarray .@maparray$[0], "prontera", "morocc", "moc_ruins", "geffen", "payon", "lighthalzen", "rachel";
 	.@return = inarray(.@maparray$[0], strcharinfo(3));
@@ -226,7 +226,7 @@ itemmall,19,74,5	script	Stylist#cash	91,{
 	mes "I'm here to start a new";
 	mes "trend by introducing my";
 	mes "special new hairstyles!";
-	mes "Give me a ^FF0000New Style Coupon^000000,";
+	mes "Give me a ^FF0000Hairstyle Coupon^000000,";
 	mes "and I'll change your hair~";
 	next;
 	if (Sex == SEX_MALE) {
@@ -264,7 +264,7 @@ itemmall,19,74,5	script	Stylist#cash	91,{
 		cutin "hair_f_24.bmp",4;
 		mes "[Kaniki]";
 		mes "This is the Assumptio";
-		mes "Perm. It'd really good";
+		mes "Perm. It's really good";
 		mes "on you, wouldn't it?";
 		next;
 		cutin "",255;
@@ -294,15 +294,15 @@ itemmall,19,74,5	script	Stylist#cash	91,{
 		mes "[Kaniki]";
 		mes "I'm sorry, but I can";
 		mes "only provide my hairstyling";
-		mes "service if you bring a New";
-		mes "Style Coupon. Please come";
+		mes "service if you bring a Hairstyle";
+		mes "Coupon. Please come";
 		mes "back to me after you manage to";
 		mes "get one of those coupons, okay?";
 		close;
 	}
 	mes "[Kaniki]";
 	mes "Great, you brought";
-	mes "a New Style Coupon!";
+	mes "a Hairstyle Coupon!";
 	mes "Alright, which hairstyle";
 	mes "did you want to have?";
 	next;

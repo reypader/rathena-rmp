@@ -38,7 +38,7 @@ ma_fild02,312,317,5	script	Guard#buwaya_cave	570,{
 	if (is_party_leader() == true) {
 		mes "[Guard]";
 		mes "This place is dangerous. Please go back.";
-		mes "If you dont have any business here, please go back.";
+		mes "If you don't have any business here, please go back.";
 		next;
 		while(1) {
 			switch(select("Why is it so dangerous?:I'm here to hunt down Buwaya.:End conversation.")) {
@@ -189,14 +189,14 @@ OnTouch:
 		mes "[Kidnapped Residents]";
 		mes "We don't have enough power to destroy it but Buwaya has a weakness.";
 		mes "Look at the wall over there.";
-		mes "If you knock there, Buywaya will feel pain and spit you out.";
+		mes "If you knock there, Buwaya will feel pain and spit you out.";
 		donpcevent instance_npcname("#box_mob_call")+"::OnEnable";
 		close2;
 		disablenpc instance_npcname("Kidnapped People#1");
 		end;
 	case 2:
 		mes "[Kidnapped People]";
-		mes "Somthing is wrong here...";
+		mes "Something is wrong here...";
 		mes "Have you experienced this before?";
 		close;
 	}

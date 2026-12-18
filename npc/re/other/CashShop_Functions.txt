@@ -16,12 +16,12 @@ function	script	VIP_Third_Class	{
 		next;
 		if (countitem(6320) < 1) {
 			mes "[Voice from nowhere]";
-			mes "In order to change to third class, you must bring 1 ^0000CCReset Stone^000000 or have a Premium account.";
+			mes "In order to change to third class, you must bring 1 ^0000CCPremium Reset Stone^000000 or have a Premium account.";
 			//mes "Please visit our iShop to purchase the ^0000CCReset Stone^000000.";
 			close;
 		} else {
 			mes "[Voice from nowhere]";
-			mes "Would you like to participate in this quest for 1 ^0000CCReset Stone^000000?";
+			mes "Would you like to participate in this quest for 1 ^0000CCPremium Reset Stone^000000?";
 			next;
 			switch(select("Yes:No")) {
 			case 1:

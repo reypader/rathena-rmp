@@ -19,7 +19,7 @@ prt_in,253,168,4	script	Alora	862,{
 // Mysterious Dyestuff
 	set .@dyeID, 6220;
 // Headgear Choices
-	setarray .@hgn$[1], "Mage Hat","Beanie","Drooping Cat","Deviruchi Hat","Wig","Ribbon","Magestic Goat";
+	setarray .@hgn$[1], "Mage Hat","Beanie","Drooping Cat","Deviruchi Hat","Wig","Ribbon","Majestic Goat";
 // Mage Hats - Normal, Yellow, Blue, Brown, Gray, Red
 	setarray .@hg_1[1], 5027, 5242, 5241, 5240, 5239, 5238;
 // Beanies - Normal, Pink, Blue, Brown

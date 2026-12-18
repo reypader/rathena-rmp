@@ -35,7 +35,7 @@ prt_in,33,114,5	script	Raffam Oranpere	10058,{
 			switch( select( "What are Clans?:About the Sword Clan:Cancel." ) ){
 				case 1:
 					mes "[Raffam Oranpere]";
-					mes "The ^3131FFClans^000000 are a type of guild ran by the Kingdom.";
+					mes "The ^3131FFClans^000000 are a type of guild run by the Kingdom.";
 					mes "They don't participate in the Siege, so members are free to join/leave anytime.";
 					next;
 					mes "[Raffam Oranpere]";
@@ -177,7 +177,7 @@ prt_in,35,114,5	script	Devon Aire	10059,{
 			switch( select( "What are Clans?:About the Arc Wand Clan:Cancel." ) ){
 				case 1:
 					mes "[Devon Aire]";
-					mes "The ^3131FFClans^000000 are ran by the Kingdom, not privately like others.";
+					mes "The ^3131FFClans^000000 are run by the Kingdom, not privately like others.";
 					mes "And I manage one of them.";
 					next;
 					cutin "debon02.bmp", 2;

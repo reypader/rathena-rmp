@@ -100,3 +100,23 @@ npc/quests/quests_brasilis.txt  # wave 4
 npc/re/guides/guides_brasilis.txt  # wave 4: no errors found
 npc/quests/seals/brisingamen_seal.txt  # wave 4
 npc/re/quests/seals/brisingamen_seal.txt  # wave 4: no errors found
+npc/cities/comodo.txt  # wave 4
+npc/jobs/2-2a/Champion.txt  # wave 4: no errors found
+npc/jobs/2-2a/Clown.txt  # wave 4
+npc/merchants/buying_shops.txt  # wave 4
+npc/merchants/cashheadgear_dye.txt  # wave 4
+npc/merchants/coin_exchange.txt  # wave 4: no errors found
+npc/other/bulletin_boards.txt  # wave 4
+npc/other/CashShop_Functions.txt  # wave 4
+npc/quests/bunnyband.txt  # wave 4
+npc/re/instances/BuwayaCave.txt  # wave 4
+npc/re/instances/CentralLaboratory.txt  # wave 4
+npc/re/instances/CharlestonCrisis.txt  # wave 4
+npc/re/merchants/card_separation.txt  # wave 4
+npc/re/merchants/cashmall.txt  # wave 4
+npc/re/merchants/catalog.txt  # wave 4: no errors found
+npc/re/merchants/clothing_buff_removal.txt  # wave 4: no errors found
+npc/re/merchants/coin_exchange.txt  # wave 4
+npc/re/other/bulletin_boards.txt  # wave 4
+npc/re/other/CashShop_Functions.txt  # wave 4
+npc/re/other/clans.txt  # wave 4

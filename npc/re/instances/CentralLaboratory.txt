@@ -24,7 +24,7 @@ verus01,153,155,5	script	Temporary Dimension-mov#pa0829_01	PORTAL,{
 			mes "The passage for dimensional moving has not been vitalized.";
 			close;
 		case IE_OTHER:
-			mes "[Temporary Dimension-mov]";
+			mes "[Temporary Dimension-mover]";
 			mes "Unknown Error.";
 			close;
 		case IE_OK:
@@ -76,7 +76,7 @@ verus01,149,155,5	script	Civilization Explorer#pa0829_01	4_LGTSCIENCE,{
 		mes "Mm that's right. There definitely was the word Chicken. I don't know what kind of combination of technology that may be...";
 		next;
 		mes "[Civilization Explorer]";
-		mes "It is referrenced in the records of people who seem to 'root' amongst the many traces of technology.";
+		mes "It is referenced in the records of people who seem to 'root' amongst the many traces of technology.";
 		next;
 		if (select( "It is not a topic I would be interested in.", "Interesting. Have there been any results?" ) == 1) {
 			mes "[Civilization Explorer]";
@@ -90,7 +90,7 @@ verus01,149,155,5	script	Civilization Explorer#pa0829_01	4_LGTSCIENCE,{
 		mes "If I had it my way I would use the dimension mover to see for myself but there's too much work. Besides I am not an adventurer...";
 		next;
 		mes "[Civilization Explorer]";
-		mes "By any chance, would you interested in traveling to the past?";
+		mes "By any chance, would you be interested in traveling to the past?";
 		next;
 		mes "[Civilization Explorer]";
 		mes "Even better if you show me around if you find an interesting object.";
@@ -818,7 +818,7 @@ OnStart:
 	specialeffect EF_SUI_EXPLOSION, AREA, 'silvia$;
 	disablenpc 'silvia$;
 	mapannounce 'map_name$, "MA-4885: Dimension move at 78% progress. Most of the dimension encroached by demi-plane.", bc_map, 0xffff00,FW_NORMAL,13,0;
-	npctalk "Artemia : Ha... whose going to eat the chicken now?", 'artemia$;
+	npctalk "Artemia : Ha... who's going to eat the chicken now?", 'artemia$;
 	sleep 5000;
 	specialeffect EF_SUI_EXPLOSION, AREA, 'artemia$;
 	disablenpc 'artemia$;

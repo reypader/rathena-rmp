@@ -40,7 +40,7 @@
 		setarray .@equip_slot[0],   EQI_HAND_L,   EQI_HAND_R;
 
 		mes .@n$;
-		mes "Silly Jeremy does not want to touch weapons and shields because of picking several cards that might be damaged. That is why I prepared a card separaion skill for weapons and shields...";
+		mes "Silly Jeremy does not want to touch weapons and shields because of picking several cards that might be damaged. That is why I prepared a card separation skill for weapons and shields...";
 	}
 	next;
 	mes .@n$;
@@ -84,10 +84,10 @@
 		mes "However, after a revitalizing refining process, this fish oil became valuable to use for old equipment care and industrial lubricant.";
 		next;
 		mes .@n$;
-		mes "In addition, this oil is so useful to separate relics from equipped weapons that we can't buy Premium Lubricant and Ordinary Lubricant with Zeny.";
+		mes "In addition, this oil is so useful to separate relics from equipped weapons that we can't buy Advanced Lubrication and General Lubrication with Zeny.";
 		next;
 		mes .@n$;
-		mes "Well, don't worry about money. Surely the Premium Lubricant is expensive. If you pay some zeny, I can give you cheaper lubricant.";
+		mes "Well, don't worry about money. Surely the Advanced Lubrication is expensive. If you pay some zeny, I can give you cheaper lubricant.";
 		next;
 		mes .@n$;
 		mes "I'm not sure about the quality of success. Anyway, this is so cheap, right?";
@@ -180,8 +180,8 @@
 		set .@menu$,
 			"Next time...:"+
 			((Zeny >= 1000000)?"Use 1,000,000z (Do not use special item):":"^999999Use 1,000,000z (Insufficient)^000000:")+
-			((countitem(6441))?"Use Premium Lubricant:":"^999999Premium Lubricant (Insufficient)^000000:")+
-			((countitem(6440))?"Use Ordinary Lubricant":"^999999Ordinary Lubricant (Insufficient)^000000");
+			((countitem(6441))?"Use Advanced Lubrication:":"^999999Advanced Lubrication (Insufficient)^000000:")+
+			((countitem(6440))?"Use General Lubrication":"^999999General Lubrication (Insufficient)^000000");
 		switch(select(.@menu$)) {
 		case 1:
 			mes .@n$;
@@ -209,11 +209,11 @@
 		case 3:
 			if (countitem(6441) == 0) {
 				mes .@n$;
-				mes "You don't have Premium Lubricant.";
+				mes "You don't have Advanced Lubrication.";
 				close;
 			}
 			mes .@n$;
-			mes "If you use the Premium Lubricant, the rate of destruction will be decreased highly, but I can't give you a 100% guarantee. Are you sure you want to continue?";
+			mes "If you use the Advanced Lubrication, the rate of destruction will be decreased highly, but I can't give you a 100% guarantee. Are you sure you want to continue?";
 			next;
 			if(select("Next time...:Continue") == 1) {
 				mes .@n$;
@@ -228,11 +228,11 @@
 		case 4:
 			if (countitem(6440) == 0) {
 				mes .@n$;
-				mes "You don't have Ordinary Lubricant.";
+				mes "You don't have General Lubrication.";
 				close;
 			}
 			mes .@n$;
-			mes "If you use the Ordinary Lubricant, the rate of destruction will be decreased highly, but I can't give you a 100% guarantee. Are you sure you want to continue?";
+			mes "If you use the General Lubrication, the rate of destruction will be decreased highly, but I can't give you a 100% guarantee. Are you sure you want to continue?";
 			next;
 			if(select("Next time...:Continue") == 1) {
 				mes .@n$;
@@ -247,9 +247,9 @@
 		}
 	} else if (.@boss_chk == 1) {
 		mes .@n$;
-		mes "This equipment contains a precious MVP card. This card can't be separated with lubricant. If you bring the super surfactant ^0000ffSillit Pong^000000, I will be able to work.";
+		mes "This equipment contains a precious MVP card. This card can't be separated with lubricant. If you bring the super surfactant ^0000ffSillit Pong Bottle^000000, I will be able to work.";
 		next;
-		switch(select("Next time...:I have a Sillit Pong.")) {
+		switch(select("Next time...:I have a Sillit Pong Bottle.")) {
 		case 1:
 			mes .@n$;
 			mes "Whenever you need the work, visit me here.";
@@ -257,7 +257,7 @@
 		case 2:
 			if (countitem(6443) == 0) {
 				mes .@n$;
-				mes "You don't have Sillit Pong.";
+				mes "You don't have Sillit Pong Bottle.";
 				close;
 			}
 			break;

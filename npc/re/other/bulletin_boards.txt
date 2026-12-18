@@ -16,10 +16,10 @@
 /*
 -	script	::BulletinBoard_iz	-1,{
 	mes "[Izlude: The Satellite City]";
-	mes "Welcome to Izlude, the satellite of Prontera. Izlude was built to support Prontera's defense and to accomodate its burgeoning population.";
+	mes "Welcome to Izlude, the satellite of Prontera. Izlude was built to support Prontera's defense and to accommodate its burgeoning population.";
 	next;
 	mes "[Izlude: The Satellite City]";
-	mes "The main buildings here are to accomodate the growth of the Cryptura Academy.";
+	mes "The main buildings here are to accommodate the growth of the Criatura Academy.";
 	next;
 	mes "[Izlude: The Satellite City]";
 	mes "Points of interest include the Swordman Association building which allows adventurers to change their job to Swordman, and the Battle Area that is East of Izlude.";

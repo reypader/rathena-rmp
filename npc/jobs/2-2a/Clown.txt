@@ -64,7 +64,7 @@ valkyrie,53,54,3	script	Minstrel#Valkyrie	741,{
 		mes "[Minstrel]";
 		mes "Congratulations!";
 		mes "As a Minstrel, your";
-		mes "your songs will bring";
+		mes "songs will bring";
 		mes "hope to your allies, and";
 		mes "desperation to your foes.";
 		close;

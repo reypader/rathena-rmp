@@ -56,7 +56,7 @@ geffen,124,65,5	script	Bulletin Board#2	837,{
 	mes "Underneath the Geffen Tower lies a dungeon in which dreadful monsters are rumored to appear.";
 	next;
 	mes "[Geffen: The City of Magic]";
-	mes "It is said that the lost city of Gefenia, a place of elven lore and legend, is hidden within the depths of this dungeon.";
+	mes "It is said that the lost city of Geffenia, a place of elven lore and legend, is hidden within the depths of this dungeon.";
 	next;
 	mes "[Geffen: The City of Magic]";
 	mes "From Geffen, the ^828E28Orc Village^000000 is located to the South, ^4C6055Glast Heim^000000 to the West, ^6D6FE0Prontera^000000 to the far East, and ^744B2DMt. Mjolnir^000000 to the North. Enjoy your stay here in Geffen.";
@@ -121,7 +121,7 @@ prontera,148,49,5	script	Bulletin Board#09	837,{
 	next;
 	mes "[Prontera: Capital of the]";
 	mes "[Rune-Midgarts Kingdom]";
-	mes "In this city, you can fint the Sanctuary, where people can change their jobs to Acolyte and Priest.";
+	mes "In this city, you can find the Sanctuary, where people can change their jobs to Acolyte and Priest.";
 	next;
 	mes "[Prontera: Capital of the]";
 	mes "[Rune-Midgarts Kingdom]";
@@ -144,7 +144,7 @@ prontera,148,49,5	script	Bulletin Board#09	837,{
 
 morocc,152,110,5	script	Bulletin Board#11	837,{
 	mes "[Morocc: The Frontier Town]";
-	mes "Welcome to Morocc, the City of the Desert. Morocc was built on an oasis, so this town can accomodate its many visitors and travelers.";
+	mes "Welcome to Morocc, the City of the Desert. Morocc was built on an oasis, so this town can accommodate its many visitors and travelers.";
 	next;
 	mes "[Morocc: The Frontier Town]";
 	mes "Morocc Castle lies in the center of this city. Please feel free to explore this town, and enjoy its unique atmosphere. However, watch your pockets and beware of Rogues and Thieves.";
@@ -172,7 +172,7 @@ comodo,210,148,5	script	Bulletin Board#12	837,{
 	next;
 	mes "[Comodo: The Beach City]";
 	mes "You can also visit the Casino,";
-	mes "which is a popular as a tourist";
+	mes "which is popular as a tourist";
 	mes "attraction and place to lounge";
 	next;
 	mes "[Comodo: The Beach City]";
@@ -374,7 +374,7 @@ niflheim,200,191,5	script	Bulletin Board#25	837,{
 	next;
 	mes "[City of the Dead, Niflheim]";
 	mes "Especially, please be attentive with a boss monster";
-	mes "called ^6B1312Lord of the Death^000000.";
+	mes "called ^6B1312Lord of the Dead^000000.";
 	next;
 	mes "[City of the Dead, Niflheim]";
 	mes "When you go ahead west, you will arrive at ^6B1312Valley of Gyoll^000000";

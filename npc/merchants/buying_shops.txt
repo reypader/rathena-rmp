@@ -34,7 +34,7 @@ que_job01,68,84,1	script	Black Marketeer#Buying	881,{
 	mes "You must need something badly to come to find me.";
 	mes "What do you want?";
 	next;
-	switch(select("Bulk Buyer Shop License:Who are you?:Nothing, nothing!")) {
+	switch(select("Buy Market Permit:Who are you?:Nothing, nothing!")) {
 	case 1:
 		mes "[Mr. Jass]";
 		mes "I knew it!";
@@ -88,7 +88,7 @@ que_job01,68,84,1	script	Black Marketeer#Buying	881,{
 		next;
 		mes "[Mr. Jass]";
 		mes "Aw, I drank too much... (*Hic*)";
-		mes "That's just the alohol talking.";
+		mes "That's just the alcohol talking.";
 		mes "Please forget anything I said.";
 		close;
 	case 3:
@@ -112,14 +112,14 @@ alberta_in,58,52,4	script	Purchasing Team#Buying	59,{
 			mes "I'm Hugh from the Purchasing Team.";
 			mes "How may I help you today?";
 			next;
-			if(select("Purchase Bulk Buyer Shop License:Quit") == 2) {
+			if(select("Purchase Buy Market Permit:Quit") == 2) {
 				mes "[Mr. Hugh]";
-				mes "Please feel free to ask me if you need any Bulk Buyer Shop Licenses.";
+				mes "Please feel free to ask me if you need any Buy Market Permits.";
 				mes "Come again~";
 				close;
 			}
 			mes "[Mr. Hugh]";
-			mes "It's 200 zeny for each Bulk Buyer Shop License, and you may purchase up to 50 at a time.";
+			mes "It's 200 zeny for each Buy Market Permit, and you may purchase up to 50 at a time.";
 			mes "How many licenses do you need?";
 			next;
 			while(1) {
@@ -196,7 +196,7 @@ alberta_in,58,52,4	script	Purchasing Team#Buying	59,{
 			next;
 			mes "[Mr. Hugh]";
 			mes "Of course, we charge 10,000 zeny as a one-time registration fee.";
-			mes "You will need the ^4A4AFFBulk Buyer Shop License^000000 every time you open the shop.";
+			mes "You will need the ^4A4AFFBuy Market Permit^000000 every time you open the shop.";
 			next;
 			mes "[Mr. Hugh]";
 			mes "Say, would you like to register now?";
@@ -231,13 +231,13 @@ alberta_in,58,52,4	script	Purchasing Team#Buying	59,{
 				mes "Currently, only normal items ^8C2121EXCEPT^000000 equipment, certain potions, and hand-crafted items can be purchased in bulk, but this can still be very beneficial to you, depending on how you use it.";
 				next;
 				mes "[Mr. Hugh]";
-				mes "Oh, and you need at least one of the item that you want to buy in your inventory because you have to show it to other through your shop.";
+				mes "Oh, and you need at least one of the item that you want to buy in your inventory because you have to show it to others through your shop.";
 				next;
 				mes "[Mr. Hugh]";
 				mes "Your skill should now be registered in your skill window. If you can't see it you probably have to minimize your Skill List and check the 3rd Job Tab.";
 				next;
 				mes "[Mr. Hugh]";
-				mes "I've given you 5 Bulk Buyer Shop Licenses for your trial.";
+				mes "I've given you 5 Buy Market Permits for your trial.";
 				mes "Enjoy shopping!";
 				close;
 			}

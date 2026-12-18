@@ -443,7 +443,7 @@ moc_fild12,35,303,4	script	Serutero#cmd	59,{
 		mes "There were a few people";
 		mes "remaining in Sandaruman,";
 		mes "but they revolted and some";
-		mes "fledging government came into";
+		mes "fledgling government came into";
 		mes "power there. The monsters took";
 		mes "the chance to take over...";
 		next;

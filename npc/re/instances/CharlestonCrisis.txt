@@ -540,8 +540,8 @@ OnTimer300:
 		mes "Err? This isn't right.";
 		next;
 		mes "[Charleston 1]";
-		mes "I'm afraid there's a problem with the power generators. Could you check all the all three power generators? I'll tell you their locations.";
-		npctalk "Charleston 1: I'm afraid there's a problem with the power generators. Could you check all the all three power generators? I'll tell you their locations.";
+		mes "I'm afraid there's a problem with the power generators. Could you check all three power generators? I'll tell you their locations.";
+		npctalk "Charleston 1: I'm afraid there's a problem with the power generators. Could you check all three power generators? I'll tell you their locations.";
 		viewpoint 1,86,231,8,0xFF00FF;
 		viewpoint 1,172,196,9,0xFF00FF;
 		viewpoint 1,126,84,10,0xFF00FF;
@@ -777,7 +777,7 @@ OnTimer300:
 	if ('ep15_1_mcd01 == 8) {
 		cutin "dalle01.bmp",2;
 		mes "[Charleston 1]";
-		mes "Charleston 2 is on the verge of break;down. Could you help her?";
+		mes "Charleston 2 is on the verge of breakdown. Could you help her?";
 		close3;
 	}
 	cutin "dalle01.bmp",2;
@@ -1005,8 +1005,8 @@ OnTimer300:
 		cutin "dalle01.bmp",2;
 		delitem 6213,1;	// Explosive_Powder
 		mes "[Charleston 1]";
-		mes "Oh, thank you. With this,I'll be able to access the Core.";
-		npctalk "Charleston 1: Oh, thank you. With this,I'll be able to access the Core.";
+		mes "Oh, thank you. With this, I'll be able to access the Core.";
+		npctalk "Charleston 1: Oh, thank you. With this, I'll be able to access the Core.";
 		next;
 		mes "[Charleston 1]";
 		mes "If I use the explosives to intensify the electric current...";
@@ -1337,7 +1337,7 @@ OnMyMobDead:
 		mes "Come to think of it, everything about Dr. Ve was suspicious. I mean, he relied on his assistant Charleston 1 for everything.";
 		next;
 		mes "[Charleston 2]";
-		mes "Only Dr. Ve know can answer my question. I must find him. He must be in the lab.";
+		mes "Only Dr. Ve can answer my question. I must find him. He must be in the lab.";
 		close2;
 		cutin "",255;
 		if ('ep15_1_mcd01 == 14) {
@@ -1622,7 +1622,7 @@ OnTimer300:
 	case 1:
 		if ('ep15_1_mcd01 == 17) {
 			mes "[Shalosh]";
-			mes "After break;ing up with Newoz in a nightmare and thinking about wandering around, I was born of demons but lost my goal.";
+			mes "After breaking up with Newoz in a nightmare and thinking about wandering around, I was born of demons but lost my goal.";
 			next;
 			mes "[Shalosh]";
 			mes "I didn't do anything, I just talked to Charleston 2.";
