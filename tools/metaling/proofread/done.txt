@@ -137,3 +137,8 @@ npc/re/cities/dewata.txt  # wave 4
 npc/re/guides/guides_dewata.txt  # wave 4
 npc/re/instances/DeepForest.txt  # wave 4
 npc/re/instances/DevilTower.txt  # wave 4
+npc/re/quests/quests_dicastes.txt
+npc/re/cities/dicastes.txt
+npc/re/guides/guides_dicastes.txt
+npc/re/other/dimensional_gap.txt
+npc/re/warps/other/dimensional_gap.txt

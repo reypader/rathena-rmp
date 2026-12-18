@@ -66,13 +66,13 @@ dali,122,60,4	script	Morocc Soldier	4_M_MOC_SOLDIER,{
 }
 
 dali,51,104,6	script	Spledide Soldier	4_M_FAIRYSOLDIER2,{
-	mes "[Spledide Soldier]";
+	mes "[Splendide Soldier]";
 	mes "This dimensional rift is connected to the south of ^0000FFBifrost^000000.  It enables quick travel to the Splendide frontline.";
 	next;
-	mes "[Spledide Soldier]";
+	mes "[Splendide Soldier]";
 	mes "If we use it properly, it enables us to advance more easily to the capital of the Sapha.";
 	next;
-	mes "[Spledide Soldier]";
+	mes "[Splendide Soldier]";
 	mes "The Mayor has asked us to cooperate as best we can instead of fighting, so I'm under orders not to do anything.  Since we have a common enemy we won't fight the Sapha... for now...";
 	close;
 }
@@ -140,7 +140,7 @@ OnTimer2000:
 	npctalk "Here, here. Everybody be quiet and line up!", "Party Leader#dali2";
 	end;
 OnTimer3000:
-	npctalk "We have now entered the inside of the Dimensional Crack. Where should be go first?", "Party Leader#dali2";
+	npctalk "We have now entered the inside of the Dimensional Crack. Where should we go first?", "Party Leader#dali2";
 	end;
 OnTimer4000:
 	npctalk "Anyone have an opinion?", "Party Leader#dali2";

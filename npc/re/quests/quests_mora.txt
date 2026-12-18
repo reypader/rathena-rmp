@@ -1746,7 +1746,7 @@ bif_fild01,335,168,3	script	Cheshire#ep14_1_xq04	497,{
 				getexp 50000,40000;
 				next;
 				mes "[Cheshire]";
-				mes "In compensation for your efforts, I'll give you an Exploit Certification of Sapha and a little cash.";
+				mes "In compensation for your efforts, I'll give you a Proof Of Sapha's Honor and a little cash.";
 				mes "Now, leave this place before the Laphines grow suspicious.";
 				close2;
 				cutin "",255;
