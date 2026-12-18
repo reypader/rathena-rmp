@@ -281,3 +281,4 @@ npc/battleground/kvm/kvm01.txt  # wave 7
 npc/battleground/kvm/kvm02.txt  # wave 7
 npc/battleground/kvm/kvm03.txt  # wave 7
 npc/battleground/kvm/kvm_enter.txt  # wave 7
+npc/re/custom/lasagna/lasagna_npcs.txt  # wave 7
