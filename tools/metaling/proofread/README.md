@@ -128,6 +128,17 @@ repo root. Generated files go in `work/` (gitignored).
   - "Prize Medal" (7515, not Marvelous Medal), "Cats Invest Certificate" (6489), "Thanks Invest Ticket"
     (6488), "Free Ticket for Flyship" (7311), "Malangdo Canned Specialties" (12636).
   - Story talk about imitation "Ymir Heart Pieces" and the spawn names "Thug" (1592) and "Bomb" (1745) stay.
+- **Settled in wave 8 (2026-12-18):**
+  - Port Malaya item names follow the monsters and dialog: "Buwaya", "Bakonawa" (not Bakunawa), "Silver Cross",
+    "Cast Iron Cauldron", all fixed in the item DB. (User decision.)
+  - The rest are precedents applied by the orchestrator:
+  - Malaya monsters use the DB names: "Bungisngis" (not Bongisungisu), "Wakwak" (not Wokwok), "Mangkukulam" (not
+    Mongkukurum), "Tiyanak" (not Tiucknuc), "Engkanto". Culvert spawns are "Deep Sea ..." like the quest text.
+  - "Monster Ticket" (7514, not Racing Ticket), "Malangdo Canned Specialties" (12636, not Malangdo Can), "Ice Cubic"
+    (7066, not Ice Pieces), "G Honor Certificate" (2872), "Written Oath Of Marriage" (6026, not Marriage
+    Covenant), "Book of the Devil" (642), "Daenggie" (901), "Spell Book(...)" (100065-100072).
+  - Skill quests use the DB skill names: "Ki Translation", "Ki Explosion", "Freeze Spell", "Reading Spellbook".
+  - "Tomas" (Malangdo, not Thomas), "Maggi" in Maze of Oz (header), "Jotunheim", "Britoniah", "Dhong".
 - **"Swordsman"** (not Swordman; also "Swordsmen", "Swordsmanship") and **"Wootan"** (not Utan), everywhere,
   item names and NPC headers included. (User decision, 2026-12-18.)
 - When searching for a word, remember that a color code can sit right before it: `\b` does not match in

@@ -4,20 +4,19 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
 
 # Step 2: proofreading NPC dialog (typos and names)
 
-## State as of 2026-12-18 (wave 7 done, wave 8 ready to start)
-- **Next: wave 8, batches 001-012.** `mkref.py` and `plan.py` were rerun after the last script and DB change, so
+## State as of 2026-12-18 (wave 8 done, wave 9 ready to start)
+- **Next: wave 9, batches 001-012.** `mkref.py` and `plan.py` were rerun after the last script and DB change, so
   `work/batches.tsv` is current, and `work/proposals/` holds only finished waves. Start at step 2 of "One wave"
   in the proofread README. If `work/batches.tsv` is missing or `npc/` or `db/` has changed since, do step 1 first.
-  - Contents: 001 Lost Farm, Louyang; 002 Louyang quests; 003 Lutie, level 4 weapon quest, Mage; 004-005
-    the two halves of `quests_malangdo.txt` (keep them together); 006-007 the two halves of
-    `quests_malaya.txt` (keep them together); 008 Malangdo, Malaya, Manuk, marriage, Maze of Oz, Mechanic;
-    009 Megingjard seal, mercenaries, Merchant; 010 Minstrel, Mjolnir seal; 011 Monk, monster museum; 012
-    monster race, monster tamers, Mora.
+  - Contents: 001 Mora quests, Morocc exchange; 002 Morocc; 003-005 the three parts of `quests_moscovia.txt`
+    (keep them together); 006-008 the three parts of `quests_nameless.txt` (keep them together); 009 Morse Cave,
+    Moscovia, Niflheim, Nightmare Biolab; 010 Nightmarish Jitterbug, Ninja; 011 novice exchange, Nydhogg's Nest,
+    Okolnir; 012 Old Glast Heim, Orc's Memory, party relay, Payon castles.
   - Agents must save their TSV after every file, so a usage limit cannot lose work (wave 6).
+  - Tell each agent to write only rows for its own files. In wave 8 the batch 008 file briefly held copies of batch
+    002's rows; merge by file, not only by batch.
   - Check agents' claims before using them. In wave 7 one had a spelling count backwards, and several reported
     script bugs were harmless or misread. Collect real script bugs and ask the user before fixing them.
-  - Some wave 8 files (`quests_malangdo.txt`, `malangdo_costume.txt`, `mjolnir_seal.txt`) were reworded for "No
-    equipment breakage" (see "Open"). Their "fails" wording is deliberate.
   - The map, char, login and db containers were left running. If they are down, `docker compose up -d
     db login char map` in `tools/docker/`.
   - To wait for a map server restart, give `--since` a time zone, or old log lines match or none do:
@@ -96,8 +95,17 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   skill, 24 proper-noun, 17 monster and 12 place rows). `spell.sh` over every range found 2 misses
   ("descendents", "Lullabye"). `namecheck.py` found 11 candidates: the agents had covered the real ones.
   Precedents settled every unsure row. The map server load was clean; nothing was played through in game.
-- **Left:** 209 files, about 114k `mes` lines, 50 batches (wave 8 is the first 12). Agents took 1-3
-  min and 85-290k tokens each. Run in waves of 8-12 agents, one region per review and commit. After
+- **Done: wave 8, Lost Farm to Mora** (commits 3a6be4e-cef3ef5). 12 Sonnet agents covered 40 files: Lost Farm,
+  Louyang, Lutie, the level 4 weapon quest, Mage, Malangdo, Port Malaya, marriage, Maze of Oz, Mechanic, the
+  Megingjard and Mjolnir seals, Merchant, Minstrel, Monk, the monster museum, race and tamers, and Mora. 597 rows
+  (70 by the orchestrator) plus 2 hand fixes, on 578 lines (325 typo, 134 item, 48 monster, 42 skill, 34 NPC, 13
+  proper-noun and 1 place rows). `spell.sh` over every range found 1 miss ("drawed"). The user decided the item DB
+  names 2907 "Buwaya Agimat Tattoo", 2910/15051/15052 "Bakonawa ...", 6502 "Silver Cross" and 6504 "Cast Iron
+  Cauldron"; client item names were rebuilt and installed (backup
+  `translation_kit/out/itemInfo_true.before_wave8.lub`). The map server load was clean; nothing was played
+  through in game.
+- **Left:** 169 files, about 87k `mes` lines, 38 batches (wave 9 is the first 12). Agents took 1-4
+  min and 75-290k tokens each. Run in waves of 8-12 agents, one region per review and commit. After
   each wave, move its proposals to `work/proposals/waveN/`, since batch numbers restart at 001.
 - **Pilot lessons:**
   - Agents must read every line. One pilot agent only spellchecked its range; the full-read rerun
@@ -217,6 +225,19 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   - `juno_monster_society.txt`: 1100 and 1499 test another examiner's quests for the quest marker.
   - `InfiniteSpace.txt` 121: the party name is stored in an integer variable, so the announcement lacks it.
   - `guides_juno.txt` 81: Juphero Plaza navigates to 115,57; the map mark is at 115,157.
+- **Content bugs from wave 8: fixed 2026-12-18** (commit e34b114, approved by the user). Checked by a clean map
+  server load only.
+  - `quests_louyang.txt`: the Poison King quest changed to nonexistent quest 11802 (now 11082).
+  - `monk.txt`: "Yes" could not quit the mushroom test, and a recitation menu listed one line twice.
+    `quests_malaya.txt`: Imelda's extra errand could not be accepted, the flower check let Beautiful Flowers be
+    missing, and the third Lost Child spot was never used. The first two were `switch(select(...) == N)` without a
+    `case`: the body always runs. Look for that pattern elsewhere.
+  - `quests_malangdo.txt`: Paa's rolls 12 and 13 set no quest, and three cats asked for 25 Milk (30 is needed).
+    `MalangdoCulvert.txt`: `OnClear` cleared only the last hole.
+  - `mjolnir_seal.txt`: `god_mjo_10` and two variables without `.@` (Sudri). `monster_race.txt`: Staff offered the
+    Book list. `mercenary_rent.txt`: the Base Level 90 cap never applied.
+  - Display only: Lost Farm party name, the win counts in `lvl4_weapon_quest.txt`, a map mark in
+    `guides_malangdo.txt`, and three speaker lines.
 - **"Swordsman" and "Wootan" everywhere (user's decision, 2026-12-18).** 369 lines in `npc/` (not `pre-re`),
   including NPC headers ("Wootan Chief", "Swordsman Trainer", "Magic Swordsman#tnm01") and the script references
   to them, and 11 item names in `db/re/item_db_*.yml`. Client item names were rebuilt and installed (backup
@@ -252,6 +273,18 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   - Combat breakage (Acid Terror, Meltdown...) was already repairable and was not touched.
   - Not changed, because they are not loaded: `RWC_2012.txt`, `eden_iro.txt`, `card_remover.txt`.
   - The client's own refine window texts were not checked; they may still mention destruction.
+- **Parked in wave 8:**
+  - Garbled: `quests_malangdo.txt` 1561-1562 "only the harvest of fussy"; `monster_race.txt` 2244-2245 (Ei'felle,
+    "physical development."); `lvl4_weapon_quest.txt` 1964-1965. Raw CP949 bytes at `quests_malangdo.txt` 813 and
+    the "Tip !!" lines near 9645 and 9691.
+  - `mission_main.txt` 374: quest 7538's text names "Heavy Metaling and Cobalt Mineral", but `quest_db` wants
+    Skeleton General and Am Mut. The header "Britoria Training Instructor" (`mission_npc.txt`) is unchanged; the
+    dialog now says Britoniah. "Kafragaten" (7 uses) vs "Kafragarten" (50) is not settled.
+  - Misspelled NPC headers, not changed: the "Suspious Dealer"s in `quests_malangdo.txt`.
+  - "Meoneonuncle" (`cities/malaya.txt`) may be the Manananggal. "Dragon Teeth" (`magic_books.txt` 677) is item
+    7266 "Denture from Dragon Mask". Both left.
+  - `quest_db` titles still say "Cast-Iron Caldron", and Bakonawa Lake spawns mob 2328 (DB "Drum") as "Caldron".
+  - `quests_louyang.txt` 3166 needs 2 Poison Bottles but takes 1. Possibly deliberate.
 - **Parked in wave 7:**
   - Garbled or cut off: `quests_lighthalzen.txt` 486-488 (the start of Fishbone's sentence is missing),
     927-929 "you find a key / Key inside the box. You / to keep this Yellow Key" and 4908 "your brother's
