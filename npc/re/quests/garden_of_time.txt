@@ -742,7 +742,7 @@ t_garden,166,235,3	script(CLOAKED)	Sealing Spirit Stone#life2	HEROS_OUT_ORB,{
 		mes "[Rigel]";
 		mes "It's the worst kind of being that doesn't just mimic abilities or appearances, but devours the soul of the target being and turns into that being itself.";
 		next;
-		select( "Whose image do it take on now?" );
+		select( "Whose image does it take on now?" );
 		cutin "rigel_annoying01.png",2;
 		mes "[Rigel]";
 		mes "It's me.";
@@ -757,12 +757,12 @@ t_garden,166,235,3	script(CLOAKED)	Sealing Spirit Stone#life2	HEROS_OUT_ORB,{
 		next;
 		cutin "rigel_annoying01.png",2;
 		mes "[Rigel]";
-		mes "Although we succeeded in sealing the guy who couldn't use it power properly. It might succeed in breaking the seal someday.";
+		mes "Although we succeeded in sealing the guy who couldn't use its power properly. It might succeed in breaking the seal someday.";
 		next;
 		select( "Why don't you take down the criminal yourself?" );
 		cutin "rigel01.png",2;
 		mes "[Rigel]";
-		mes "I don't know what the error is, but the world recognizes it as another constellation of life. If a constellation attacks the same constellation, it violates the rules of the dimension and immediately loses it powers.";
+		mes "I don't know what the error is, but the world recognizes it as another constellation of life. If a constellation attacks the same constellation, it violates the rules of the dimension and immediately loses its powers.";
 		next;
 		mes "[Rigel]";
 		mes "And, if by any chance it takes over my existence, then it will be in an irreversible situation.";
@@ -782,7 +782,7 @@ t_garden,166,235,3	script(CLOAKED)	Sealing Spirit Stone#life2	HEROS_OUT_ORB,{
 		mes "Well, I don't agree with that opinion at all, but I'll ease your worries. It's surrounded by layers of seals I've placed on it.";
 		next;
 		mes "[Rigel]";
-		mes "Even if it wanted to take over your and it friends' bodies, it wouldn't be able to exert that kind of power.";
+		mes "Even if it wanted to take over your and its friends' bodies, it wouldn't be able to exert that kind of power.";
 		next;
 		cutin "rigel_close01.png",2;
 		mes "[Rigel]";
@@ -1463,7 +1463,7 @@ t_garden,132,120,2	script(CLOAKED)	Subspace vending machine#2	HEROS_IN_ORB_2,{
 		close;
 	}
 	npctalk "This place specializes in equipment. What kind of deal do you want?", "", bc_self;
-	switch( select( "Cancel", "Purchase Circulation of Life Accessories", "Purchase Divine Beast's Cloak", "Upgrade Divine Beast's Cloak" ) ) {
+	switch( select( "Cancel", "Purchase Circulation of Life Accessories", "Purchase Manteau of Mystical Beast", "Upgrade Manteau of Mystical Beast" ) ) {
 	case 1:
 		end;
 	case 2:
@@ -1491,7 +1491,7 @@ t_garden,135,117,2	script(CLOAKED)	Subspace vending machine#3	HEROS_IN_ORB_3,{
 		close;
 	}
 	npctalk "We carefully enchant the equipment obtained from the Lake of Fire. Is there a menu you would like?", "", bc_self;
-	switch( select( "Divine Beast's Cloak - Spring", "Divine Beast's Cloak - Summer", "Divine Beast's Cloak - Fall", "Divine Beast's Cloak - Winter" ) ) {
+	switch( select( "Manteau of Mystical Beast - Spring", "Manteau of Mystical Beast - Summer", "Manteau of Mystical Beast - Autumn", "Manteau of Mystical Beast - Winter" ) ) {
 	case 1:
 		item_enchant(117);
 		break;
@@ -1520,7 +1520,7 @@ t_garden,138,114,2	script(CLOAKED)	Subspace vending machine#4	HEROS_IN_ORB_4,{
 		close;
 	}
 	npctalk "We put great effort into enchanting circulating equipment. Is there a menu you would like?", "", bc_self;
-	switch( select( "Circle of Life Accessories", "Circle of Life-Spring", "Circle of Life-Summer", "Circle of Life-Autumn", "Circle of Life-Winter" ) ) {
+	switch( select( "Circulation of Life Accessories", "Circulation of Life - Spring", "Circulation of Life - Summer", "Circulation of Life - Autumn", "Circulation of Life - Winter" ) ) {
 	case 1:
 		item_enchant(142);
 		break;
@@ -1540,7 +1540,7 @@ t_garden,138,114,2	script(CLOAKED)	Subspace vending machine#4	HEROS_IN_ORB_4,{
 	end;
 
 OnInit:
-	setunittitle( getnpcid(0), "<Circle of Life Ingent>" );
+	setunittitle( getnpcid(0), "<Circulation of Life Enchantment>" );
 	end;
 }
 

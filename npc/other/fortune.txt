@@ -163,7 +163,7 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			break;
 		case 10: // Dracula Card
 			mes " The one you love will give you a kiss of death. ";
-			mes " The irresistable kiss.. It is up to you to decide whether to avoid it or not. ";
+			mes " The irresistible kiss.. It is up to you to decide whether to avoid it or not. ";
 			next;
 			mes "[Lhimetorra]";
 			mes " Charisma... is the sweetest poison. ";
@@ -214,7 +214,7 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			break;
 		case 18:// Marina Card
 			mes " This is praising the type of love that is always there, yet barely has a form as it does not exist. ";
-			mes " Are you involved this type of love? ";
+			mes " Are you involved in this type of love? ";
 			next;
 			mes "[Lhimetorra]";
 			mes " Love's form is obscure. ";
@@ -253,7 +253,7 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " Your loved one can't be worse than a doll, can they? ";
 			break;
 		case 24:
-			mes " you are afraid to look into a doll's eyes, that is because there is a dark shadow covering your love. ";
+			mes " If you are afraid to look into a doll's eyes, that is because there is a dark shadow covering your love. ";
 			mes " Rid yourselves of that shadow. Then the doll will smile as well. ";
 			next;
 			mes "[Lhimetorra]";
@@ -300,7 +300,7 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			break;
 		case 31:
 			mes " A scythe may seem burdensome but a strong Baphomet can freely use it. ";
-			mes " It is the same concept. you are ready, any type of love is possible. There is no such thing as impossible. ";
+			mes " It is the same concept. If you are ready, any type of love is possible. There is no such thing as impossible. ";
 			next;
 			mes "[Lhimetorra]";
 			mes " Love requires preparation as well! ";
@@ -396,7 +396,7 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " You know the smile of Mona Lisa.. Perhaps the person you are looking at has the same expression? ";
 			next;
 			mes "[Lhimetorra]";
-			mes " Don't try to gaze straight them. Make an effort to approach them. ";
+			mes " Don't try to gaze straight at them. Make an effort to approach them. ";
 			break;
 		case 47:
 			mes " A knight on a horse is a fantasy in every person's heart. Make it so that this fantasy becomes real. ";
@@ -440,7 +440,7 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " I can tell what it was doing from the way it is crying while holding an axe with blood. It is deeply wounded by love. ";
 			next;
 			mes "[Lhimetorra]";
-			mes " that wound isn't cured soon, it will become as Anubis wanted. ";
+			mes " If that wound isn't cured soon, it will become as Anubis wanted. ";
 			break;
 		case 54:
 			mes " The pattern of the clothes symbolizes a warning. It is saying to be careful of love. ";
@@ -455,7 +455,7 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " That's bad! You will be punished! ";
 			break;
 		case 56:
-			mes " Who is he so fiercly gazing at with those grand muscles? He is looking at someone else for sure. ";
+			mes " Who is he so fiercely gazing at with those grand muscles? He is looking at someone else for sure. ";
 			next;
 			mes "[Lhimetorra]";
 			mes " Don't get sidetracked and look elsewhere! You will be cursed! ";
@@ -464,7 +464,7 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " Strengthen your body and observe the target. That is the step to success. ";
 			next;
 			mes "[Lhimetorra]";
-			mes " you want love as well, why don't you take the card's advice and prepare yourself first? ";
+			mes " If you want love as well, why don't you take the card's advice and prepare yourself first? ";
 			break;
 		case 58:
 			mes " His navel is very pretty. You have to meet someone with that type of navel to be happy. ";
@@ -473,7 +473,7 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " Ok? Keep that in mind~ ";
 			break;
 		case 59:// Jakk Card
-			mes " You'll get hurt you mess around. This card is giving you a piece of advice. ";
+			mes " You'll get hurt if you mess around. This card is giving you a piece of advice. ";
 			next;
 			mes "[Lhimetorra]";
 			mes " You did something wrong to your loved one, didn't you? Make an effort to make up for it~! ";
@@ -492,10 +492,10 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " Did you do something absurd to that person? Are you sure? Think about it~ ";
 			break;
 		case 62:
-			mes " the lover does something wrong he pokes them with a needle. How scary.. ";
+			mes " If the lover does something wrong, he pokes them with a needle. How scary.. ";
 			break;
 		case 63:// Joker Card
-			mes " A person's heart is like this card. you flip it over nobody can tell what is behind it. Try turning the person's card over. ";
+			mes " A person's heart is like this card. If you flip it over, nobody can tell what is behind it. Try turning the person's card over. ";
 			next;
 			mes "[Lhimetorra]";
 			mes " You must approach their true heart. Understand? ";
@@ -511,7 +511,7 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " The joker can't use any of his strength because he is tied to a card. Perhaps the person is caught in something and can't show their true merit? ";
 			next;
 			mes "[Lhimetorra]";
-			mes " you love them, free them from the chains tying them down.. That is consideration.. and love ";
+			mes " If you love them, free them from the chains tying them down.. That is consideration.. and love ";
 			break;
 		case 66:
 			mes " Don't get fooled by tricks. They are a person, too. They know how to lie once in a while. Search for the trick calmly and carefully. ";
@@ -570,8 +570,8 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 		}
 		next;
 		mes "[Lhimetorra]";
-		mes " You seeked advice about love. ";
-		mes " Even if you may not pleased with it, consider it calmly and make an effort to find true happiness. ";
+		mes " You sought advice about love. ";
+		mes " Even if you may not be pleased with it, consider it calmly and make an effort to find true happiness. ";
 		cutin "",255;
 		next;
 		mes "[Lhimetorra]";
@@ -761,7 +761,7 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " That is what it believes to be wealth. Oooh! ";
 			break;
 		case 28:
-			mes " The Medusa does not enjoy playing with money. you are attempting to use money other than the way it should be used, you should stop. Why? ";
+			mes " The Medusa does not enjoy playing with money. If you are attempting to use money other than the way it should be used, you should stop. Why? ";
 			next;
 			mes "[Lhimetorra]";
 			mes " Because there can be a curse of the Medusa. ";
@@ -773,7 +773,7 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " It's a good sign! Congratulations! ";
 			break;
 		case 30:
-			mes " The scythe of the Baphomet means a strong tool to gather wealth. you have a strong tool like his, it should be easy to gather wealth. ";
+			mes " The scythe of the Baphomet means a strong tool to gather wealth. If you have a strong tool like his, it should be easy to gather wealth. ";
 			next;
 			mes "[Lhimetorra]";
 			mes " What the Baphomet is trying to say is, find a mean that can help you like his tool. ";
@@ -782,7 +782,7 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " How about getting involved in raising cattle? It seems like you can gather much wealth through it. ";
 			break;
 		case 32:
-			mes " The Baphomet would like a tribute. He is saying that you do, he will return great benefits. ";
+			mes " The Baphomet would like a tribute. He is saying that if you do, he will return great benefits. ";
 			next;
 			mes "[Lhimetorra]";
 			mes " So try offering a part of your assets to the Baphomet. ";
@@ -800,13 +800,13 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " I wonder.. Aren't you curious? ";
 			break;
 		case 35:
-			mes " The Sandman's body is empty inside. Your wallet seems to be emtpy, too. You should save up some money. ";
+			mes " The Sandman's body is empty inside. Your wallet seems to be empty, too. You should save up some money. ";
 			next;
 			mes "[Lhimetorra]";
 			mes " The Sandman likes to save, too. Even a monster likes to save, but when a human doesn't... ";
 			break;
 		case 36:
-			mes " Money is like sand. Even you save it, once the wind blows, it disappears. This card shows the emptiness of money. ";
+			mes " Money is like sand. Even if you save it, once the wind blows, it disappears. This card shows the emptiness of money. ";
 			next;
 			mes "[Lhimetorra]";
 			mes " Indeed, money is futile. ";
@@ -824,13 +824,13 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " That type of stinginess will spite other people. Use money when it is necessary. ";
 			break;
 		case 39:
-			mes " Sohee dislikes the wealthy. They try to gather money, but never use it for others. you don't want to be cursed by Sohee, you need to learn how to be generous with money. ";
+			mes " Sohee dislikes the wealthy. They try to gather money, but never use it for others. If you don't want to be cursed by Sohee, you need to learn how to be generous with money. ";
 			next;
 			mes "[Lhimetorra]";
-			mes " So you have malicious desires, forget them. An ill heart easily gathers misfortune. ";
+			mes " So if you have malicious desires, forget them. An ill heart easily gathers misfortune. ";
 			break;
 		case 40:
-			mes " Sohee likes foreign money. They are cute and pretty. you have foreign currency, Sohee will love you. ";
+			mes " Sohee likes foreign money. They are cute and pretty. If you have foreign currency, Sohee will love you. ";
 			next;
 			mes "[Lhimetorra]";
 			mes " Keep an eye out for foreign currency. It will bring you luck. ";
@@ -863,10 +863,10 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " A knight is a job that requires a lot of money. A hint of a big expense. You might want to tighten your belt. ";
 			next;
 			mes "[Lhimetorra]";
-			mes " That is, you don't want go to bankrupt. ";
+			mes " That is, you don't want to go bankrupt. ";
 			break;
 		case 46:
-			mes " Knights do not fight for money. they did, they would be a mercenary. A knight reaches for something higher. What the knight wants to tell you is the way to live. ";
+			mes " Knights do not fight for money. If they did, they would be a mercenary. A knight reaches for something higher. What the knight wants to tell you is the way to live. ";
 			next;
 			mes "[Lhimetorra]";
 			mes " Set a goal higher than money and wealth. Do you understand, young one? ";
@@ -899,19 +899,19 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " The Anubis is very interested in the sacrifices offered. The offerings he likes are youth and effort. ";
 			next;
 			mes "[Lhimetorra]";
-			mes " you offer these two things, the Anubis says he will bring you wealth. ";
+			mes " If you offer these two things, the Anubis says he will bring you wealth. ";
 			break;
 		case 52:
 			mes " The Anubis is giving a warning of the west. There is a being there that can break away your wealth. ";
 			next;
 			mes "[Lhimetorra]";
-			mes " you want to protect your assets, beware of the west. ";
+			mes " If you want to protect your assets, beware of the west. ";
 			break;
 		case 53:
 			mes " The Anubis hates those who try to gather money for his death. He believes it's a waste of money. Don't make the mistake of gathering money for death. ";
 			next;
 			mes "[Lhimetorra]";
-			mes " This is the true advice of a Anubis. ";
+			mes " This is the true advice of an Anubis. ";
 			break;
 		case 54:// Orc Lord Card
 			mes " The Orc Lord possesses much wealth. It's because of greed. Greed is essential in collecting money. The desire and greediness to make money is not something to be ashamed about. Be diligent and go make money. ";
@@ -941,31 +941,31 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " Gold is rather peculiar compared to other assets. ";
 			break;
 		case 58: // Jakk Card
-			mes " Jack makes money through jokes. Others' happiness is the key to his wealth. ";
+			mes " Jakk makes money through jokes. Others' happiness is the key to his wealth. ";
 			next;
 			mes "[Lhimetorra]";
 			mes " Why don't you learn how to make others happy? It should be of great help. ";
 			break;
 		case 59:
-			mes " Jack likes fun money. He detests sad and burdensome money. ";
-			mes " He always says this. Light-hearted and easy money isn't dangerous even it piles up. ";
+			mes " Jakk likes fun money. He detests sad and burdensome money. ";
+			mes " He always says this. Light-hearted and easy money isn't dangerous even if it piles up. ";
 			next;
 			mes "[Lhimetorra]";
-			mes " As Jack's advice says, stay closer to light money. It is safer and better. ";
+			mes " As Jakk's advice says, stay closer to light money. It is safer and better. ";
 			break;
 		case 60:
-			mes " Jack thinks of money as a foolish item. But somehow he makes that kind of money. ";
+			mes " Jakk thinks of money as a foolish item. But somehow he makes that kind of money. ";
 			mes " That's why those who are controlled by fools consider the other a fool, too. ";
 			next;
 			mes "[Lhimetorra]";
-			mes " you don't want to be considered a fool by Jack, don't be controlled by money. ";
-			mes " Or else, Jack will attack. ";
+			mes " If you don't want to be considered a fool by Jakk, don't be controlled by money. ";
+			mes " Or else, Jakk will attack. ";
 			break;
 		case 61:
-			mes " Jack is asking for money. Don't be stingy about paying those who bring entertainment and fun. ";
+			mes " Jakk is asking for money. Don't be stingy about paying those who bring entertainment and fun. ";
 			next;
 			mes "[Lhimetorra]";
-			mes " Then, Jack will reward you in return. ";
+			mes " Then, Jakk will reward you in return. ";
 			break;
 		case 62:// Joker Card
 			mes " Do you know what a joker's specialty is? It is tricking others and making money. Be wary of the joker. ";
@@ -974,11 +974,11 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " Jokers do not exist in one form. They will aim for your money in several different ways. ";
 			break;
 		case 63:
-			mes " The Joker says you let him borrow money, he will repay you with more. You're going to refuse, right? But the Joker's temptation does not end after one try. ";
+			mes " The Joker says if you let him borrow money, he will repay you with more. You're going to refuse, right? But the Joker's temptation does not end after one try. ";
 			mes " He will linger around you as a neighbor, or a rare item and ask for money. ";
 			next;
 			mes "[Lhimetorra]";
-			mes " Act wisely! You'll be in trouble you are tricked easily! ";
+			mes " Act wisely! You'll be in trouble if you are tricked easily! ";
 			break;
 		case 64:
 			mes " Even a joker asks for change, never give any to him. He will ask for change, then end up ask for a big sum of money. ";
@@ -1407,27 +1407,27 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " Respect his opinion young one. You have nothing to lose. ";
 			break;
 		case 52:// Jakk Card
-			mes " Jack says something interesting will happen in the future. According to him, the future will be more fun than the present. ";
+			mes " Jakk says something interesting will happen in the future. According to him, the future will be more fun than the present. ";
 			next;
 			mes "[Lhimetorra]";
 			mes " Are you looking forward to it? ";
 			break;
 		case 53:
-			mes " Jack says, in order to prepare for the future, a delightful preparation is necessary. ";
+			mes " Jakk says, in order to prepare for the future, a delightful preparation is necessary. ";
 			mes " Delightful preparation? I don't understand.. I suppose I am too old. Maybe young ones get it.. ";
 			next;
 			mes "[Lhimetorra]";
 			mes " What do you think? Any assumptions? ";
 			break;
 		case 54:
-			mes " Jack is jealous because a splendid person is headed your way in the future. ";
-			mes " I wonder what type of person it is to make that Jack jealous! ";
+			mes " Jakk is jealous because a splendid person is headed your way in the future. ";
+			mes " I wonder what type of person it is to make that Jakk jealous! ";
 			next;
 			mes "[Lhimetorra]";
 			mes " One thing for sure is that you will be very happy! Congratulations young one! ";
 			break;
 		case 56:
-			mes " Jack says you may be frustrated in the future. ";
+			mes " Jakk says you may be frustrated in the future. ";
 			mes " He says to overcome the frustration, it is necessary to think of happy thoughts. ";
 			next;
 			mes "[Lhimetorra]";
@@ -1466,7 +1466,7 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " Effort into oneself puts great power into the mere existence of one. ";
 			next;
 			mes "[Lhimetorra]";
-			mes " Don't forget that you must think about yorsrelf the most. ";
+			mes " Don't forget that you must think about yourself the most. ";
 			break;
 		case 62:
 			mes " Hodes do not know about tomorrow, but they still know about death. ";
@@ -1480,7 +1480,7 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " You can gain a lot simply through the will to hold on to life. ";
 			next;
 			mes "[Lhimetorra]";
-			mes " Be thankful that you are alive. Thankfullness itself should help greatly. ";
+			mes " Be thankful that you are alive. Thankfulness itself should help greatly. ";
 			break;
 		case 63:
 			mes " Hodes are afraid of crises. You should try not to be afraid of crises either. ";
@@ -1519,7 +1519,7 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 		}
 		next;
 		mes "[Lhimetorra]";
-		mes " Speaking of the future is as dangerous act. ";
+		mes " Speaking of the future is a dangerous act. ";
 		mes " Humans may face disaster if speaking of the future carelessly. That's why we ask cards about the future. ";
 		next;
 		cutin "",255;
@@ -1796,7 +1796,7 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			next;
 			mes "[Lhimetorra]";
 			mes " This knight is warning you from the bottom of his heart, ";
-			mes " so that you don't repeat his mistake. Be ware of hastiness. ";
+			mes " so that you don't repeat his mistake. Beware of hastiness. ";
 			break;
 		case 47:
 			mes " This knight is warning you of loneliness. He doesn't have a person to help his horse, ";
@@ -1845,7 +1845,7 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " He knows about the danger of freedom as a lord. ";
 			break;
 		case 54:
-			mes " The Orc Lord warning you of the opposite sex. Yes. They are poisonous. Keep your distance. ";
+			mes " The Orc Lord is warning you of the opposite sex. Yes. They are poisonous. Keep your distance. ";
 			next;
 			mes "[Lhimetorra]";
 			mes " Especially a young one like you... You are too close to one. Cough. ";
@@ -1857,23 +1857,23 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes " That's why he knows about the danger and misfortune destruction brings. Don't destroy thoughtlessly. You will end up destroying yourself as well. ";
 			break;
 		case 56:// Jakk Card
-			mes " Jack is warning you of lame jokes. When he finds one saying them, he tends to hit them with his stick. ";
+			mes " Jakk is warning you of lame jokes. When he finds one saying them, he tends to hit them with his stick. ";
 			next;
 			mes "[Lhimetorra]";
 			mes " If you don't want to be hit, stop your lame jokes! ";
 			break;
 		case 57:
-			mes " Jack is warning you about others' anger and that anger takes away happiness and kills a joke. ";
+			mes " Jakk is warning you about others' anger and that anger takes away happiness and kills a joke. ";
 			next;
 			mes "[Lhimetorra]";
-			mes " Anger only exhausts you. Keep your distance from anger and befriend jokes. Jack's word. ";
+			mes " Anger only exhausts you. Keep your distance from anger and befriend jokes. Jakk's word. ";
 			break;
 		case 58:
-			mes " It seems like Jack is worried about excessive jokes. ";
+			mes " It seems like Jakk is worried about excessive jokes. ";
 			mes " Jokes are fun, but too much will turn you into a ghost like him. ";
 			next;
 			mes "[Lhimetorra]";
-			mes " Be careful. When Jack speaks like this, he playfulness is gone. ";
+			mes " Be careful. When Jakk speaks like this, his playfulness is gone. ";
 			break;
 		case 59:// Joker Card
 			mes " Jokers enjoy giving opposite warnings. He says to enjoy sleeping in.";
@@ -2011,7 +2011,7 @@ payon_in03,75,129,5	script	Poring Fortune Teller	4_M_BIBI,{
 	switch(select(" (I'm curious about love!) : (I would like to do well in school!) : (Will my friendship be intact?) : (I want to know about my future self!) : (Will I make a lot of money?) ")) {
 	case 1:
 		mes "[Chocarle]";
-		mes " Ohh! Cute love fortune! Heh! Lets look at the cards! ";
+		mes " Ohh! Cute love fortune! Heh! Let's look at the cards! ";
 		next;
 		.@card_2_love = rand(1,33);
 		callsub L_displaycutin, .@card_2_love;
@@ -2121,7 +2121,7 @@ payon_in03,75,129,5	script	Poring Fortune Teller	4_M_BIBI,{
 		next;
 		mes "[Chocarle]";
 		mes " A fortune of love was told! What do you think! Do you like it? ";
-		mes " Even if you did not get the fortune you wished for, don't be do upset and simply go for your love! ";
+		mes " Even if you did not get the fortune you wished for, don't be so upset and simply go for your love! ";
 		cutin "",255;
 		next;
 		mes "[Chocarle]";
@@ -2129,7 +2129,7 @@ payon_in03,75,129,5	script	Poring Fortune Teller	4_M_BIBI,{
 		close;
 	case 2:// Study
 		mes "[Chocarle]";
-		mes " Issues about studying is a serious matter! Lets take a look! Yap! ";
+		mes " Issues about studying is a serious matter! Let's take a look! Yap! ";
 		next;
 		.@card_2_study = rand(1,33);
 		callsub L_displaycutin, .@card_2_study;
@@ -2469,7 +2469,7 @@ payon_in03,75,129,5	script	Poring Fortune Teller	4_M_BIBI,{
 			mes " Green symbolizes peace! Your future seems as if it will be very peaceful! It's a good thing, right? ";
 			break;
 		case 33:
-			mes " Romance lays ahead in your future! Relax yourself and prepare yourself! ";
+			mes " Romance lies ahead in your future! Relax yourself and prepare yourself! ";
 			break;
 		}
 		next;

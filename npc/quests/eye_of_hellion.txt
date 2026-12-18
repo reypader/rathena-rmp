@@ -37,7 +37,7 @@ morocc_in,116,101,3	script	Old Scholar Tyus#hellion	735,3,3,{
 		mes "My name is Sir Chilias'Tyus.";
 		mes "I've lived a long time here in";
 		mes "Rune-Midgarts and I've come";
-		mes "to see and know a lot of things. Power, jealously, hardship...";
+		mes "to see and know a lot of things. Power, jealousy, hardship...";
 		next;
 		mes "[" + strcharinfo(0) + "]";
 		mes "So what exactly";
@@ -81,7 +81,7 @@ morocc_in,116,101,3	script	Old Scholar Tyus#hellion	735,3,3,{
 			mes "I suppose I should tell you";
 			mes "first about my grandfather,";
 			mes "who was once a young and";
-			mes "feareless adventurer, much";
+			mes "fearless adventurer, much";
 			mes "like yourself. Yes, he traveled the world with his three friends...";
 			next;
 			mes "[Sir Chilias'Tyus]";
@@ -310,7 +310,7 @@ morocc_in,116,101,3	script	Old Scholar Tyus#hellion	735,3,3,{
 		mes "[Sir Chilias'Tyus]";
 		mes "Now that I think about";
 		mes "it, there's a guy in Payon";
-		mes "that I know named Grout'the";
+		mes "that I know named Grout'he";
 		mes "Tuccok who knew my grandfather.";
 		mes "He might know something, but";
 		mes "he's a little, well... Hmm...";
@@ -332,7 +332,7 @@ morocc_in,116,101,3	script	Old Scholar Tyus#hellion	735,3,3,{
 			mes "While you were gone,";
 			mes "I felt a little bad that you";
 			mes "were searching for the";
-			mes "tablets pieces on your own,";
+			mes "tablet pieces on your own,";
 			mes "so I managed to find this";
 			mes "piece here in Morocc. But...";
 			next;
@@ -406,7 +406,7 @@ morocc_in,116,101,3	script	Old Scholar Tyus#hellion	735,3,3,{
 			mes "to Welshyun? I know it's";
 			mes "a hassle, but he is probably";
 			mes "the only one who can combine";
-			mes "the tablet pieces into the its";
+			mes "the tablet pieces into its";
 			mes "complete form. Thank you...";
 			set HELLIONQ,67;
 			close;
@@ -428,7 +428,7 @@ morocc_in,116,101,3	script	Old Scholar Tyus#hellion	735,3,3,{
 		mes "to Welshyun? I know it's";
 		mes "a hassle, but he is probably";
 		mes "the only one who can combine";
-		mes "the tablet pieces into the its";
+		mes "the tablet pieces into its";
 		mes "complete form. Thank you...";
 		close;
 	}
@@ -463,9 +463,9 @@ morocc_in,116,101,3	script	Old Scholar Tyus#hellion	735,3,3,{
 			next;
 			mes "[" + strcharinfo(0) + "]";
 			mes "The tablet had a map that";
-			mes "let me to the chamber where";
+			mes "led me to the chamber where";
 			mes "your grandfather locked himself";
-			mes "up before he completed turned";
+			mes "up before he completely turned";
 			mes "into the Hellion Revenant.";
 			mes "It was horrible...";
 			next;
@@ -642,7 +642,7 @@ morocc_in,116,101,3	script	Old Scholar Tyus#hellion	735,3,3,{
 			mes "to prevent the evil power within from being released.";
 			next;
 			mes "[Sir Chilias'Tyus]";
-			mes "You still have the Hellion's Eye.";
+			mes "You still have the Eye of Hellion.";
 			mes "I can see the pain in your eyes.";
 			mes "Let me lighten your burden. It will be better this way.";
 			delitem 7337,countitem(7337); //Eye_Of_Hellion
@@ -803,7 +803,7 @@ prontera,269,326,3	script	Clanux Heffron#hellion	50,{
 		mes "I don't need";
 		mes "your help!";
 		next;
-		mes "[Clannux Heffron]";
+		mes "[Clanux Heffron]";
 		mes "Yeah right!";
 		mes "You'll be back!";
 		mes "...They always";
@@ -884,7 +884,7 @@ prontera,269,326,3	script	Clanux Heffron#hellion	50,{
 		mes "[Clanux Heffron]";
 		mes "But once you do";
 		mes "learn anything new,";
-		mes "to me and let me know!";
+		mes "come to me and let me know!";
 		mes "That's an order, got it?";
 		set HELLIONQ,41;
 		getitem 7093,1; //Wheel
@@ -1215,7 +1215,7 @@ prt_in,128,79,0	script	Unknown Machine#prt_key	111,{
 					mes "^3355FFThe message is signed";
 					mes "by someone named Tyus.";
 					mes "It would be best to bring";
-					mes "this back to Sir Chilia'Tyus";
+					mes "this back to Sir Chilias'Tyus";
 					mes "and confirm that this was";
 					mes "made by his grandfather...^000000";
 					set HELLIONQ,45;
@@ -1266,7 +1266,7 @@ prt_in,128,79,0	script	Unknown Machine#prt_key	111,{
 			mes "^3355FFThe message is signed";
 			mes "by someone named Tyus.";
 			mes "It would be best to bring";
-			mes "this back to Sir Chilia'Tyus";
+			mes "this back to Sir Chilias'Tyus";
 			mes "and confirm that this was";
 			mes "made by his grandfather...^000000";
 			set HELLIONQ,45;

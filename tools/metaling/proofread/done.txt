@@ -217,3 +217,15 @@ npc/re/quests/quests_glastheim.txt  # wave 6
 npc/jobs/1-1e/gunslinger.txt  # wave 6
 npc/quests/gunslinger_quests.txt  # wave 6
 npc/re/jobs/3-1/guillotine_cross.txt  # wave 6
+npc/battleground/flavius/flavius01.txt  # wave 6
+npc/battleground/flavius/flavius02.txt  # wave 6
+npc/battleground/flavius/flavius_enter.txt  # wave 6
+npc/events/gdevent_aru.txt  # wave 6
+npc/events/gdevent_sch.txt  # wave 6
+npc/kafras/functions_kafras.txt  # wave 6
+npc/other/fortune.txt  # wave 6
+npc/quests/eye_of_hellion.txt  # wave 6
+npc/re/instances/FacewormsNest.txt  # wave 6
+npc/re/instances/FridayDungeon.txt  # wave 6
+npc/re/merchants/flute.txt  # wave 6
+npc/re/quests/garden_of_time.txt  # wave 6

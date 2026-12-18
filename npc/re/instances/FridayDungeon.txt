@@ -212,7 +212,7 @@ OnInstanceInit:
 	next;
 	mes "[Adventurer's Log]";
 	mes "On the first day, I curiously put my hand on the slab of a strange Sculpture nearby.";
-	mes "...and I awokened something that I should not have.";
+	mes "...and I awakened something that I should not have.";
 	next;
 	mes "[Adventurer's Log]";
 	mes "Right now the revived ancient king is wandering in front of me.";
@@ -228,7 +228,7 @@ OnInstanceInit:
 	if ('freestones != 0)
 		close;
 	next;
-	mes "Several craft stones fall from his body. They were probably collected while exploring this place.";
+	mes "Several Crafted Stones fall from his body. They were probably collected while exploring this place.";
 	close2;
 	if ('freestones == 0) {
 		'freestones = 1;
@@ -248,22 +248,22 @@ OnInstanceInit:
 		close;
 	}
 	if ('boss_actv >= 1) {
-		mes "Craft Stones have been melted by a powerful force into the sockets.";
+		mes "Crafted Stones have been melted by a powerful force into the sockets.";
 		mes "Seems like the sockets can't be used for a while.";
 		close;
 	}
 	mes "At some point, the accumulated dust scatters, and 10 hollow holes are visible on the slab under the sculpture.";
 	next;
-	mes "Each of the 10 hollow sockets seem to perfectly fit a craft stone.";
+	mes "Each of the 10 hollow sockets seem to perfectly fit a Crafted Stone.";
 	next;
-	if (select( "Ignore", "Try inserting craft stones" ) == 1)
+	if (select( "Ignore", "Try inserting Crafted Stones" ) == 1)
 		end;
 	if (countitem(25235) < 10) {
-		mes "Craft Stones have been melted by a powerful force into the sockets.";
+		mes "Crafted Stones have been melted by a powerful force into the sockets.";
 		mes "Seems like the sockets can't be used for a while.";
 		close;
 	}
-	mes "When you insert a craft stone into a hole, it emits a bright light and melts.";
+	mes "When you insert a Crafted Stone into a hole, it emits a bright light and melts.";
 	next;
 	delitem 25235,10;
 	specialeffect EF_ANGELUS;
@@ -273,7 +273,7 @@ OnInstanceInit:
 		instance_announce 0, "Lord of the Dead: Who Awakened Me? I will meet you in person and ask you why.", bc_map, "0xFFFF00";
 		if ('boss_actv == 0) {
 			'boss_actv = 1;
-			monster 'map_md_gef$,210,110,"Lich King",'mob[1],1;
+			monster 'map_md_gef$,210,110,"Lich Lord",'mob[1],1;
 		}
 	}
 	else {
@@ -358,7 +358,7 @@ gef_tower,57,167,3	script	Amateur Collector#pa0829	1_F_01,{
 	mes "[Amateur Collector]";
 	mes "If you bring me a " + mesitemlink(25235, false) + ", I can enchant a wonderful effect on your accessory!";
 	next;
-	switch( select( "What can you do with the Crafting Stone?", "Accessory Enchantment", "Reset Enchant" ) ) {
+	switch( select( "What can you do with the Crafted Stone?", "Accessory Enchantment", "Reset Enchant" ) ) {
 	case 1:
 		mes "[Amateur Collector]";
 		mes "I trade expensive stones from the dungeon in exchange for my craftsmanship. I'm still a beginner, but my skills are passable.";
@@ -370,7 +370,7 @@ gef_tower,57,167,3	script	Amateur Collector#pa0829	1_F_01,{
 			close;
 		}
 		mes "[Amateur Collector]";
-		mes "By using the Craft Stone, I can enchant one of your accessories with abilities.";
+		mes "By using the Crafted Stone, I can enchant one of your accessories with abilities.";
 		next;
 		mes "[Amateur Collector]";
 		mes "I need 10 x " + mesitemlink(25235, false) + " and 100,000 Zeny.";
@@ -381,12 +381,12 @@ gef_tower,57,167,3	script	Amateur Collector#pa0829	1_F_01,{
 		next;
 		select( "Anything else?" );
 		mes "[Amateur Collector]";
-		mes "Cards slotted to the accessory will remain after the enchantement.";
+		mes "Cards slotted to the accessory will remain after the enchantment.";
 		next;
 		mes "[Amateur Collector]";
 		mes "A reset is possible, but I can't say that I'm experienced.";
 		mes "My success rate is:";
-		mes "Royal Ring: 80%";
+		mes "Royal Guardian Ring: 80%";
 		mes "Other Accessory: 20%";
 		next;
 		mes "[Amateur Collector]";
@@ -577,7 +577,7 @@ gef_tower,57,167,3	script	Amateur Collector#pa0829	1_F_01,{
 			if (.@pos == 2) {
 				mes "[Amateur Collector]";
 				mes "Are you sure to enhance the " + mesitemlink(.@equip_id, false) + "?";
-				mes "^0000FFThere is a no chance of failure^000000.";
+				mes "^0000FFThere is no chance of failure^000000.";
 				next;
 				if (select( "Yes, please proceed", "Cancel" ) == 2)
 					end;
@@ -615,7 +615,7 @@ gef_tower,57,167,3	script	Amateur Collector#pa0829	1_F_01,{
 			}
 			mes "[Amateur Collector]";
 			mes "Are you sure you want to enhance the " + mesitemlink(.@equip_id, false) + "?";
-			mes "^0000FFThere is a no chance of failure^000000.";
+			mes "^0000FFThere is no chance of failure^000000.";
 			next;
 			if (select( "Yes, please proceed", "Cancel") == 2)
 				end;

@@ -485,7 +485,7 @@ OnTimer1803000:
 	end;
 
 OnTimer1808000:
-	mapannounce "bat_b01", "Marollo VII : This battle of Flavian is such a waste of time. I will decide victory and defeat by your progress.",bc_map,"0x99CC00";
+	mapannounce "bat_b01", "Marollo VII : This battle of Flavius is such a waste of time. I will decide victory and defeat by your progress.",bc_map,"0x99CC00";
 	end;
 
 OnTimer1822000:

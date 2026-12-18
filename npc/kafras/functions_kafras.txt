@@ -96,7 +96,7 @@ function	script	F_Kafra	{
 	case 2:// Guild Castle Kafra message
 		mes "[Kafra Employee]";
 		mes "Welcome. ^ff0000" + getguildname( getcharid(2) ) + "^000000 Member.";
-		mes "The Kafra Coporation will stay with you wherever you go.";
+		mes "The Kafra Corporation will stay with you wherever you go.";
 		break;
 	case 3:// Amatsu specific message (obsolete)
 		mes "[Kafra Employee]";

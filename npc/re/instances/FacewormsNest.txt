@@ -37,7 +37,7 @@ payon,157,54,5	script	An Old Woman#pa0829	8_F_GRANDMOTHER,{
 		mes "I used to tease his Peco Peco and wanted him to notice that I was interested. This went on and on for a while.";
 		next;
 		mes "[Jeum-sun]";
-		mes "Then we started dating somehow. It's still embarrasing to talk about it.";
+		mes "Then we started dating somehow. It's still embarrassing to talk about it.";
 		next;
 		mes "[Jeum-sun]";
 		mes "Anyway, we got married when we became old enough to marry. He used to say sorry for not being able to afford to buy a ring for me.";
@@ -347,7 +347,7 @@ dali,80,60,4	script	Magic Scholar	4_M_SAGE_C,{
 				case -2:
 				case -1:
 					mes "[Magic Scholar]";
-					mes "Oops, my hands are slip off. It is required to activate the craks again.";
+					mes "Oops, my hands are slip off. It is required to activate the cracks again.";
 					close;
 				}
 				mes "[Magic Scholar]";
@@ -2018,7 +2018,7 @@ OnInstanceInit:
 
 1@face,215,159,4	script	Dimensional Device#6	PORTAL,{
 	mes "[Dimensional Device]";
-	mes "Your time is finished here. You may look arround or go leave. What do you want to do?";
+	mes "Your time is finished here. You may look around or go leave. What do you want to do?";
 	next;
 	if (select("Stop:Return to Dimensional Gap") == 2)
 		warp "dali",85,62;

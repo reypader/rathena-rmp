@@ -24,7 +24,7 @@ OnInit:
 OnTimer3600000:
 	donpcevent "Monster Controler1#sch::OnEnable";
 	mapannounce "schg_dun01", "Kublin: Aargh!",bc_map,"0x99CC00";
-	mapannounce "schg_dun01", "Morestone: Stop righ there! You thief!",bc_map,"0x99CC00";
+	mapannounce "schg_dun01", "Morestone: Stop right there! You thief!",bc_map,"0x99CC00";
 	stopnpctimer;
 	end;
 }
@@ -97,7 +97,7 @@ schg_dun01,194,148,5	script	Dwarf#sch_gd	826,{
 				mes "[Morestone]";
 				mes "No, but it was worth quite a lot.";
 				mes "But we did not have much time to celebrate. Suddenly, a monster appeared that stole my pickaxe.";
-				mes "His name was^3131FFKublin^000000!";
+				mes "His name was ^3131FFKublin^000000!";
 				next;
 				mes "[Morestone]";
 				mes "He stole my Pickaxe!";
@@ -197,7 +197,7 @@ schg_dun01,194,148,5	script	Dwarf#sch_gd	826,{
 				case 2:
 					mes "[Morestone]";
 					mes "If you need my assistance, just ask.";
-					mes "Ah! Dont forget, I hate monsters! So I don't want to see them. It will be better if you ask for another favour.";
+					mes "Ah! Don't forget, I hate monsters! So I don't want to see them. It will be better if you ask for another favour.";
 					close;
 				}
 			}
@@ -230,7 +230,7 @@ schg_dun01,194,148,5	script	Dwarf#sch_gd	826,{
 					mes "[Morestone]";
 					mes "No, but it was worth quite a lot.";
 					mes "But we did not have much time to celebrate. Suddenly, a monster appeared that stole my pickaxe.";
-					mes "His name was^3131FFKublin^000000!";
+					mes "His name was ^3131FFKublin^000000!";
 					next;
 					mes "[Morestone]";
 					mes "He stole my Pickaxe!";
@@ -340,7 +340,7 @@ schg_dun01,194,148,5	script	Dwarf#sch_gd	826,{
 				case 2:
 					mes "[Morestone]";
 					mes "If you need my assistance, just ask.";
-					mes "Ah! Dont forget, I hate monsters! So I don't want to see them. It will be better if you ask for another favour.";
+					mes "Ah! Don't forget, I hate monsters! So I don't want to see them. It will be better if you ask for another favour.";
 					close;
 				}
 			}
@@ -373,7 +373,7 @@ schg_dun01,194,148,5	script	Dwarf#sch_gd	826,{
 					mes "[Morestone]";
 					mes "No, but it was worth quite a lot.";
 					mes "But we did not have much time to celebrate. Suddenly, a monster appeared that stole my pickaxe.";
-					mes "His name was^3131FFKublin^000000!";
+					mes "His name was ^3131FFKublin^000000!";
 					next;
 					mes "[Morestone]";
 					mes "He stole my Pickaxe!";
@@ -422,7 +422,7 @@ schg_dun01,194,148,5	script	Dwarf#sch_gd	826,{
 							set $@gdeventv_s1,0;
 							set $@gdevents_s$,"";
 							mes "[Morestone]";
-							mes "Take your time, and find a place to gather you friends.";
+							mes "Take your time, and find a place to gather your friends.";
 							close;
 						case 2:
 							mes "[Morestone]";
@@ -512,7 +512,7 @@ schg_que01,100,81,3	script	Pierrot Pier#sch_gd	715,{
 				next;
 				mes "When looked at closely, the clown is just a puppet that looks like a human.";
 				next;
-				mes "The clown stops, then starts moving in accordance to your movements, noises start to emit from it's mouth.";
+				mes "The clown stops, then starts moving in accordance to your movements, noises start to emit from its mouth.";
 				next;
 				mes "[Pierrot Pier]";
 				mes "Beep beep beep.";
@@ -566,8 +566,8 @@ schg_que01,100,81,3	script	Pierrot Pier#sch_gd	715,{
 					close;
 				}
 				mes "[Pierrot Pier]";
-				mes "^3131FF<You're someone who can only think about nonsense everyday, you have no focus at all.>^000000";
-				mapannounce "schg_que01", "Pierrot Pier: <You're someone who can only think about nonsense everyday, you have no focus at all.>",bc_map,"0x99CC00";
+				mes "^3131FF<You're someone who can only think about nonsense every day, you have no focus at all.>^000000";
+				mapannounce "schg_que01", "Pierrot Pier: <You're someone who can only think about nonsense every day, you have no focus at all.>",bc_map,"0x99CC00";
 				next;
 				emotion ET_DELIGHT;
 				mes "[Pierrot Pier]";
@@ -581,7 +581,7 @@ schg_que01,100,81,3	script	Pierrot Pier#sch_gd	715,{
 				mapannounce "schg_que01", "Pierrot Pier: Haha, I'm just kidding. Beep beep. You are the one my master speaks of.",bc_map,"0x99CC00";
 				next;
 				mes "[Pierrot Pier]";
-				mes "Come, the Gergath has left a message for you.";
+				mes "Come, Gergath has left a message for you.";
 				mes "It's a bit old, but it should still be legible.";
 				next;
 				mes "[Pierrot Pier]";
@@ -597,7 +597,7 @@ schg_que01,100,81,3	script	Pierrot Pier#sch_gd	715,{
 			}
 			else {
 				mes "[Pierrot Pier]";
-				mes "My master Gergath sincerely wishes you joy for you and your family everyday.";
+				mes "My master Gergath sincerely wishes you joy for you and your family every day.";
 				next;
 				mes "[Pierrot Pier]";
 				mes "Alright, would you like to play the game Gergath has prepared for you?";
@@ -621,7 +621,7 @@ schg_que01,100,81,3	script	Pierrot Pier#sch_gd	715,{
 					mes "[Pierrot Pier]";
 					mes "The game instruction is just to find the treasure map within the time limit.";
 					mes "Sounds easy, right?";
-					mapannounce "schg_que01", "Pierrot Pier: The game instruction is just to find the treasure map within the time limit. ounds easy, right?",bc_map,"0x99CC00";
+					mapannounce "schg_que01", "Pierrot Pier: The game instruction is just to find the treasure map within the time limit. Sounds easy, right?",bc_map,"0x99CC00";
 					next;
 					break;
 				case 2:
@@ -725,8 +725,8 @@ schg_que01,100,81,3	script	Pierrot Pier#sch_gd	715,{
 				break;
 			}
 			mes "[Pierrot Pier]";
-			mes "I, Pierrot Piere, am not a heartless clown! Beep beep.";
-			mapannounce "schg_que01", "Pierrot Pier: I, Pierrot Piere, am not a heartless clown! Beep beep.",bc_map,"0x99CC00";
+			mes "I, Pierrot Pier, am not a heartless clown! Beep beep.";
+			mapannounce "schg_que01", "Pierrot Pier: I, Pierrot Pier, am not a heartless clown! Beep beep.",bc_map,"0x99CC00";
 			next;
 			mes "[Pierrot Pier]";
 			mes "Your success is my happiness!";
@@ -782,8 +782,8 @@ schg_que01,100,81,3	script	Pierrot Pier#sch_gd	715,{
 			mapannounce "schg_que01", "Pierrot Pier: You managed to find a needle in a haystack! Amazing!!",bc_map,"0x99CC00";
 			next;
 			mes "[Pierrot Pier]";
-			mes "You've completeled an unbelievable task, I will give you the wonderful gift master has prepared!! Ha!";
-			mapannounce "schg_que01", "Pierrot Pier: You've completeled an unbelievable task, I will give you the wonderful gift my master has prepared!! Ha!",bc_map,"0x99CC00";
+			mes "You've completed an unbelievable task, I will give you the wonderful gift master has prepared!! Ha!";
+			mapannounce "schg_que01", "Pierrot Pier: You've completed an unbelievable task, I will give you the wonderful gift my master has prepared!! Ha!",bc_map,"0x99CC00";
 			mapannounce "schg_que01", "Pierrot Pier: Here, take Pierre's Treasure Boxes.",bc_map,"0x99CC00";
 			donpcevent "eff_mvp#sch_gd::Onmvp";
 			set $@gdeventv_s2,5;
@@ -851,7 +851,7 @@ schg_que01,100,81,3	script	Pierrot Pier#sch_gd	715,{
 			next;
 			mes "When looked at closely, the clown is just a puppet that looks like a human.";
 			next;
-			mes "The clown stops, then starts moving in accordance to your movements, noises start to emit from it's mouth.";
+			mes "The clown stops, then starts moving in accordance to your movements, noises start to emit from its mouth.";
 			next;
 			mes "[Pierrot Pier]";
 			mes "Beep beep beep.";
@@ -864,7 +864,7 @@ schg_que01,100,81,3	script	Pierrot Pier#sch_gd	715,{
 			mapannounce "schg_que01", "Pierrot Pier: I am happy to hear all the laughter, but without my master's permission, I can't do anything.",bc_map,"0x99CC00";
 			next;
 			mes "[Pierrot Pier]";
-			mes "Did you get permission from the Gergath?";
+			mes "Did you get permission from Gergath?";
 			mapannounce "schg_que01", "Pierrot Pier: Did you get permission from Gergath?",bc_map,"0x99CC00";
 			next;
 			switch(select("I need to check that.:No.")) {
@@ -1389,7 +1389,7 @@ OnTimer5000:
 	end;
 
 OnTimer10000:
-	mapannounce "schg_que01", "Gergath : Do you still remember when we were young? We fought everyday like we were sworn enemies.",bc_map,"0xFFFF00";
+	mapannounce "schg_que01", "Gergath : Do you still remember when we were young? We fought every day like we were sworn enemies.",bc_map,"0xFFFF00";
 	end;
 
 OnTimer15000:

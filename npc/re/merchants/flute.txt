@@ -39,7 +39,7 @@
 		next;
 		mes "[Falcon Flute Trader]";
 		mes "But I can't give you one for free!";
-		mes "I have to make money since i also need to eat!";
+		mes "I have to make money since I also need to eat!";
 		next;
 		mes "[Falcon Flute Trader]";
 		mes "If you need a Falcon Flute I will sell them for 12,500 zeny. Or is that too expensive?";
@@ -98,7 +98,7 @@ tur_dun01,89,170,5	script	Expert Flute Crafter	59,{
 		if (countitem(6124)) {
 			mes "[Expert Flute Crafter]";
 			mes "The Wolf Flute you have is crafted by myself, with wood.";
-			mes "You can come back here and find me if you lose your Wolf flute!";
+			mes "You can come back here and find me if you lose your Wolf Flute!";
 			next;
 			mes "[Expert Flute Crafter]";
 			mes "The flute can only be crafted by me.";
@@ -126,10 +126,10 @@ tur_dun01,89,170,5	script	Expert Flute Crafter	59,{
 				close;
 			}
 			mes "[Expert Flute Crafter]";
-			mes "If you want to craft a new Wolf Flute, I need you to bring me ^4d4dff1 Bamboo Cut and 100,000 zeny.^000000";
+			mes "If you want to craft a new Wolf Flute, I need you to bring me ^4d4dff1 Piece of Bamboo and 100,000 zeny.^000000";
 			next;
 			mes "[Expert Flute Crafter]";
-			mes "^4d4dffBamboo Cut can be obtained from Kapha or Karakasa.^000000";
+			mes "^4d4dffPiece of Bamboo can be obtained from Kapha or Karakasa.^000000";
 			close;
 		case 2:
 			mes "[Expert Flute Crafter]";
