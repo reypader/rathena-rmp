@@ -313,7 +313,7 @@ function	script	F_GetArmorType	{
 		case EQP_COSTUME_HEAD_TOP:
 			return "Costume Upper Headgear";
 		case EQP_COSTUME_HEAD_MID:
-			return "Costume Midle Headgear";
+			return "Costume Middle Headgear";
 		case EQP_COSTUME_HEAD_LOW:
 			return "Costume Lower Headgear";
 		case EQP_COSTUME_GARMENT:

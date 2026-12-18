@@ -67,7 +67,7 @@ yuno,118,192,5	script	Rmimi Ravies#gq_fes01	891,{
 			mes "Me and my sister Rhehe...";
 			next;
 			mes "[Rmimi Ravies]";
-			mes "We are totllly different, but we can...";
+			mes "We are totally different, but we can...";
 			next;
 			mes "[Rmimi Ravies]";
 			mes "...................................";
@@ -105,7 +105,7 @@ yuno,118,192,5	script	Rmimi Ravies#gq_fes01	891,{
 				next;
 				mes "[Rmimi Ravies]";
 				mes "I'll be waiting until you are ready.";
-				mes "It is just business afterall.";
+				mes "It is just business after all.";
 				close;
 			case 2:
 				break;
@@ -115,7 +115,7 @@ yuno,118,192,5	script	Rmimi Ravies#gq_fes01	891,{
 			next;
 			if ($@gqse_festival == 0) {
 				mes "[Rmimi Ravies]";
-				mes "Ok, we would ge started to summon monsters.";
+				mes "Ok, we would get started to summon monsters.";
 				delitem 7840,1; //Valkyrie's_Gift
 				next;
 				mes "[Rmimi Ravies]";
@@ -347,7 +347,7 @@ OnTimer2708000:
 	end;
 
 OnTimer3000000:
-	announce "The first0 'Valkyrie's Present' has been summoned here in Juno by the Wish maiden.",bc_all,"0x70dbdb";
+	announce "The tenth 'Valkyrie's Present' has been summoned here in Juno by the Wish maiden.",bc_all,"0x70dbdb";
 	donpcevent "Rmimi Ravies#gq_fes01::Oncall";
 	end;
 
@@ -433,16 +433,16 @@ rachel,132,117,3	script	Rhehe Ravies#gq_fes03	891,{
 			mes "[Rhehe Ravies]";
 			mes "Eeeeh, so young and yet you're a guild master? Your guildsmen must be jealous.";
 			next;
-			mes "[Reumimi Ravies]";
+			mes "[Rhehe Ravies]";
 			mes "I'm not sure if you understand the uses for that flower, so I'll briefly explain.";
 			next;
-			mes "[Reumimi Ravies]";
+			mes "[Rhehe Ravies]";
 			mes "That flower has been passed down as a gift from the Valkyrie Wish Maiden herself.";
 			mes "It may be used to summon special monsters through summoners in special areas.";
 			next;
 			mes "[Rhehe Ravies]";
 			mes "There are only two summoners in existence who are capable of using that flower.";
-			mes "One is me, and the other is my twin sister Reumimi.";
+			mes "One is me, and the other is my twin sister Rmimi.";
 			next;
 			mes "[Rhehe Ravies]";
 			mes "Twin sisters, but we do not have much alike, little fingers in front of you ...";

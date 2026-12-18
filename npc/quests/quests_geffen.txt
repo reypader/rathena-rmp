@@ -42,13 +42,13 @@ geffen_in,144,166,4	script	Blacksmith	63,{
 		mes "It works by covering your face with a fat metal plate. Truly, it's an item that everyone should want! If not yourself, it'd be a good idea to give this to a friend who is studying smithing.";
 		next;
 		mes "[Blacksmith]";
-		mes "So how about it ? If you give me ^2244FF50 Steel^000000 and ^4422FFonly 2000 Zeny^000000, I will make it for you right away~!!";
+		mes "So how about it? If you give me ^2244FF50 Steel^000000 and ^4422FFonly 2000 Zeny^000000, I will make it for you right away~!!";
 		next;
 		switch(select("Hm... Not bad. Alright.:How does it work again?")) {
 		case 1:
 			if ((countitem(999) > 49) && (Zeny > 1999)){
 				mes "[Blacksmith]";
-				mes "Ah, I see that you appreciate a Blacksmith's work! Alright, I'll do it right away !!";
+				mes "Ah, I see that you appreciate a Blacksmith's work! Alright, I'll do it right away!!";
 				next;
 				delitem 999,50;  //Steel
 				set Zeny,Zeny-2000;
@@ -63,7 +63,7 @@ geffen_in,144,166,4	script	Blacksmith	63,{
 				mes "You do not have the items I require.";
 				next;
 				mes "[Blacksmith]";
-				mes "A common Blacksmith would interpret this as a sign of disrepect, but I will forgive you. Just don't forget what I need if you want me to make you this mask.";
+				mes "A common Blacksmith would interpret this as a sign of disrespect, but I will forgive you. Just don't forget what I need if you want me to make you this mask.";
 				close;
 			}
 		case 2:

@@ -22,18 +22,18 @@
 	mes "Select the desired item and insert as many coins as necessary.";
 	next;
 	while(1) {
-		switch(select("View exchangeable items","Trade for Investment Certificates","Trade for Good Medicines","Trade for Gifts","Kvasir's Ring","Leave")) {
+		switch(select("View exchangeable items","Trade for Cats Invest Certificates","Trade for Good Medicines","Trade for Gifts","Kvasir's Ring","Leave")) {
 			case 1:
 				mes "[ClickClick MeowMeow-GX]";
 				mes "Thank you for choosing ClickClick MeowMeow!";
 				mes "Here is a list of items you can purchase with Commemorative Siege Guild Coins.";
 				next;
-				mes "= Blood of Frost Giant =";
+				mes "= Frost Giant Blood =";
 				mes "New medicine developed by the joint effort of Alchemy Union of 3 countries. Gives the user supernatural powers for a short period of time.";
 				mes "^4d4dffDrains 3000 HP, but increases physical and magical damage to the user's counterpart players by 100% for 10 seconds.";
 				mes "Required Level: 80 or higher^000000";
 				next;
-				mes "= Core of Golem =";
+				mes "= Golem Stone =";
 				mes "New medicine developed by the joint effort of Alchemy Union of 3 countries. Gives the user supernatural powers for a short period of time.";
 				mes "^4d4dffDrains 300 SP, but decreases the damage taken from the user's counterpart players by 50% for 10 seconds.";
 				mes "Required Level: 80 or higher^000000";
@@ -41,7 +41,7 @@
 				setarray .@status$, "Stun", "Petrify", "Frozen", "Sleep", "Curse", "Silence", "Blind";
 				.@size = getarraysize(.@status$);
 				for(.@i = 0; .@i < .@size; ++.@i) {
-					mes "= Fairy's Tear (" + .@status$[.@i] + ") =";
+					mes "= Elf Tear (" + .@status$[.@i] + ") =";
 					mes "A potion developed by Vicent, a pharmaceutical genius. Gives the user supernatural powers for a short period of time.";
 					mes "^4d4dffDrains 3000 HP, but allows the user to become immune to " + (.@i == 1 ? "Petrification" : .@status$[.@i]) + " status for 10 seconds.^000000";
 					next;
@@ -51,7 +51,7 @@
 				mes "^4d4dffMDEF + 1, Decreases the damage taken from the user's counterpart players by 10%.";
 				mes "Card Slot [1], available to all job classes except for Novices.";
 				next;
-				mes "= Feather Beret Costume =";
+				mes "= Costume Feather Beret =";
 				mes "A comfortable, sky blue-colored hat decorated with feathers.";
 				mes "^4d4dffCostume Equipment, available to all job classes.^000000";
 				next;
@@ -60,7 +60,7 @@
 
 			case 2:
 				mes "[ClickClick MeowMeow-GX]";
-				mes "We exchange the ^4d4dff1Investment Certificate^000000 of Cat's Paw Merchant Group for ^4d4dff10Commemorative Coins!^000000";
+				mes "We exchange the ^4d4dff1 Cats Invest Certificate^000000 of Cat's Paw Merchant Group for ^4d4dff10 Commemorative Coins!^000000";
 				mes "Do you want to exchange?";
 				next;
 				switch(select("Yes.","View other items.")) {
@@ -71,8 +71,8 @@
 							delitem 6615,10; // Siege_Guild_Coin
 							getitem 6489,1; // Cats_Invest_Certif
 						} else {
-							mes "You don't have enough coins for Investment Certificates.";
-							mes "1 Investment Certificate is worth 10 coins.";
+							mes "You don't have enough coins for Cats Invest Certificates.";
+							mes "1 Cats Invest Certificate is worth 10 coins.";
 						}
 						break;
 
@@ -88,33 +88,33 @@
 				mes "You have selected a list of good medicines!";
 				mes "All items listed below are worth ^4d4dff300 coins each^000000, meow!";
 				next;
-				switch(select("Blood of Frost Giants", "Core of Golem", "Fairy's Tear (Stun)", "Fairy's Tear (Frozen)", "Fairy's Tear (Sleep)", "Fairy's Tear (Curse)", "Fairy's Tear (Petrify)", "Fairy's Tear (Silence)", "Fairy's Tear (Blind)", "View other items.")) {
+				switch(select("Frost Giant Blood", "Golem Stone", "Elf Tear Stun", "Elf Tear Freezing", "Elf Tear Sleep", "Elf Tear Curse", "Elf Tear Stone Curse", "Elf Tear Silence", "Elf Tear Blind", "View other items.")) {
 					case 1:
-						callsub S_PurchaseMedicine, "Blood of Frost Giant", 12874;
+						callsub S_PurchaseMedicine, "Frost Giant Blood", 12874;
 						break;
 					case 2:
-						callsub S_PurchaseMedicine, "Core of Golem", 12875;
+						callsub S_PurchaseMedicine, "Golem Stone", 12875;
 						break;
 					case 3:
-						callsub S_PurchaseMedicine, "Fairy's Tear(Stun)", 12876;
+						callsub S_PurchaseMedicine, "Elf Tear Stun", 12876;
 						break;
 					case 4:
-						callsub S_PurchaseMedicine, "Fairy's Tear(Frozen)", 12878;
+						callsub S_PurchaseMedicine, "Elf Tear Freezing", 12878;
 						break;
 					case 5:
-						callsub S_PurchaseMedicine, "Fairy's Tear(Sleep)", 12879;
+						callsub S_PurchaseMedicine, "Elf Tear Sleep", 12879;
 						break;
 					case 6:
-						callsub S_PurchaseMedicine, "Fairy's Tear(Curse)", 12880;
+						callsub S_PurchaseMedicine, "Elf Tear Curse", 12880;
 						break;
 					case 7:
-						callsub S_PurchaseMedicine, "Fairy's Tear(Petrify)", 12877;
+						callsub S_PurchaseMedicine, "Elf Tear Stone Curse", 12877;
 						break;
 					case 8:
-						callsub S_PurchaseMedicine, "Fairy's Tear(Silence)", 12881;
+						callsub S_PurchaseMedicine, "Elf Tear Silence", 12881;
 						break;
 					case 9:
-						callsub S_PurchaseMedicine, "Fairy's Tear(Blind)", 12882;
+						callsub S_PurchaseMedicine, "Elf Tear Blind", 12882;
 						break;
 					case 10:
 						mes "You've decided to view other items.";
@@ -132,7 +132,7 @@
 						callsub S_PurchaseGift, "Old Card Album", 616, 500;
 						break;
 					case 2:
-						callsub S_PurchaseGift, "Old Purple box", 617, 300;
+						callsub S_PurchaseGift, "Old Purple Box", 617, 300;
 						break;
 					case 3:
 						callsub S_PurchaseGift, "Old Blue Box", 603, 100;
@@ -148,7 +148,7 @@
 						mes "You have selected a nice beret decorated with feathers!";
 						mes "We have Feather Berets and Feather Beret Costumes to which you can install cards, meow!";
 						next;
-						switch(select("Feather Beret[1] -1500 Coins","Feather Beret Costume -800 Coins","Purchase a Beret","View other items.")) {
+						switch(select("Feather Beret[1] -1500 Coins","Costume Feather Beret -800 Coins","Purchase a Beret","View other items.")) {
 							case 1:
 								mes "[ClickClick MeowMeow-GX]";
 								mes "It's a feather beret to which you can install cards!";
@@ -225,42 +225,42 @@
 				mes "This is the category of Kvasir's Rings.";
 				mes "You can view the description for each ring and purchase one here.";
 				next;
-				switch(select("Trade for Kvasir's Ring (Blue)", "Trade for Kvasir's Ring (Red)", "Trade for Kvasir's Ring (Green)", "Trade for Kvasir's Ring (Brown)", "Leave")) {
+				switch(select("Trade for Kvasir Ring Blue", "Trade for Kvasir Ring Red", "Trade for Kvasir Ring Green", "Trade for Kvasir Ring Brown", "Leave")) {
 					case 1:
-						mes "= Kvasir's Ring (Blue) =";
+						mes "= Kvasir Ring Blue =";
 						mes "A ring that is rumored to be filled with the power of Kvasir, a sage god. ";
 						mes "^4d4dffMSP + 30. 'Snow Flip' 1Lv available^000000";
 						mes "Accessory. Available to all job classes. Required Level: 1";
 						next;
 						mes "[ClickClick MeowMeow-GX]";
-						mes "Kvasir's Ring (Blue) can be purchased with ^4d4dff20Blood of Frost Giant and 20 Core of Golem^000000";
-						mes "or ^4d4dff1Kvasir's Ring in different color and 10 Commemorative Coins!^000000";
+						mes "Kvasir Ring Blue can be purchased with ^4d4dff20 Frost Giant Blood and 20 Golem Stone^000000";
+						mes "or ^4d4dff1 Kvasir's Ring in different color and 10 Commemorative Coins!^000000";
 						mes "Do you want to purchase it?";
 						next;
-						switch(select("Pay with Blood and Core","Pay with Kvasir's Ring (Red)","Pay with Kvasir's Ring (Green)","Pay with Kvasir's Ring (Brown)","Leave")) {
+						switch(select("Pay with Frost Giant Blood and Golem Stone","Pay with Kvasir Ring Red","Pay with Kvasir Ring Green","Pay with Kvasir Ring Brown","Leave")) {
 							case 1:
 								mes "[ClickClick MeowMeow-GX]";
 								if ((countitem(12874) > 19) & (countitem(12875) > 19)) {
-									mes "Kvasir's Ring (Blue) has been purchased.";
+									mes "Kvasir Ring Blue has been purchased.";
 									delitem 12874,20; // Frost_Giant_Blood
 									delitem 12875,20; // Golem_Stone
 									getitem 2951,1; // Kvasir_Ring_Blue
 								} else {
-									mes "Looks like Kvasir's Ring (Blue) can be purchased with ^4d4dff20Blood of Frost Giant and 20 Core of Golem.^000000";
+									mes "Looks like Kvasir Ring Blue can be purchased with ^4d4dff20 Frost Giant Blood and 20 Golem Stone.^000000";
 									mes "You don't have enough items to complete the purchase. View other items.";
 								}
 								break;
 
 							case 2:
-								callsub S_Kvasir, "Kvasir's Ring (Red)", 2952, "Kvasir's Ring (Blue)", 2951;
+								callsub S_Kvasir, "Kvasir Ring Red", 2952, "Kvasir Ring Blue", 2951;
 								break;
 
 							case 3:
-								callsub S_Kvasir, "Kvasir's Ring (Green)", 2953, "Kvasir's Ring (Blue)", 2951;
+								callsub S_Kvasir, "Kvasir Ring Green", 2953, "Kvasir Ring Blue", 2951;
 								break;
 
 							case 4:
-								callsub S_Kvasir, "Kvasir's Ring (Brown)", 2954, "Kvasir's Ring (Blue)", 2951;
+								callsub S_Kvasir, "Kvasir Ring Brown", 2954, "Kvasir Ring Blue", 2951;
 								break;
 
 							case 5:
@@ -271,26 +271,26 @@
 					break;
 
 					case 2:
-						mes "= Kvasir's Ring (Red) =";
+						mes "= Kvasir Ring Red =";
 						mes "A ring that is rumored to be filled with the power of Kvasir, a sage god. ";
 						mes "^4d4dffMSP + 30. 'Peony Mamy' 1Lv available^000000";
 						mes "Accessory. Available to all job classes. Required Level: 1";
 						next;
 						mes "[ClickClick MeowMeow-GX]";
-						mes "Kvasir's Ring (Red) can be purchased with ^4d4dff1Kvasir's Ring and 10 Commemorative Coins.^000000";
-						mes "Which of the followings do you want to trade for Kvasir's Ring (Red)?";
+						mes "Kvasir Ring Red can be purchased with ^4d4dff1 Kvasir's Ring and 10 Commemorative Coins.^000000";
+						mes "Which of the followings do you want to trade for Kvasir Ring Red?";
 						next;
-						switch(select("Kvasir's Ring (Blue)","Kvasir's Ring (Green)","Kvasir's Ring (Brown)","Leave")) {
+						switch(select("Kvasir Ring Blue","Kvasir Ring Green","Kvasir Ring Brown","Leave")) {
 							case 1:
-								callsub S_Kvasir, "Kvasir's Ring (Blue)", 2951, "Kvasir's Ring (Red)", 2952;
+								callsub S_Kvasir, "Kvasir Ring Blue", 2951, "Kvasir Ring Red", 2952;
 								break;
 
 							case 2:
-								callsub S_Kvasir, "Kvasir's Ring (Green)", 2953, "Kvasir's Ring (Red)", 2952;
+								callsub S_Kvasir, "Kvasir Ring Green", 2953, "Kvasir Ring Red", 2952;
 								break;
 
 							case 3:
-								callsub S_Kvasir, "Kvasir's Ring (Brown)", 2954, "Kvasir's Ring (Red)", 2952;
+								callsub S_Kvasir, "Kvasir Ring Brown", 2954, "Kvasir Ring Red", 2952;
 								break;
 
 							case 4:
@@ -301,26 +301,26 @@
 						break;
 
 					case 3:
-						mes "= Kvasir's Ring (Green) =";
+						mes "= Kvasir Ring Green =";
 						mes "A ring that is rumored to be filled with the power of Kvasir, a sage god. ";
 						mes "^4d4dffMSP + 100. 'Sada Ear' 1Lv available^000000";
 						mes "Accessory. Available to all job classes. Required Level: 1";
 						next;
 						mes "[ClickClick MeowMeow-GX]";
-						mes "Kvasir's Ring (Green) can be purchased with ^4d4dff1Kvasir's Ring and 10 Commemorative Coins.^000000";
-						mes "Which of the followings do you want to trade for Kvasir's Ring (Red)?";
+						mes "Kvasir Ring Green can be purchased with ^4d4dff1 Kvasir's Ring and 10 Commemorative Coins.^000000";
+						mes "Which of the followings do you want to trade for Kvasir Ring Green?";
 						next;
-						switch(select("Kvasir's Ring (Blue)","Kvasir's Ring (Red)","Kvasir's Ring (Brown)","Leave")) {
+						switch(select("Kvasir Ring Blue","Kvasir Ring Red","Kvasir Ring Brown","Leave")) {
 							case 1:
-								callsub S_Kvasir, "Kvasir's Ring (Blue)", 2951, "Kvasir's Ring (Green)", 2953;
+								callsub S_Kvasir, "Kvasir Ring Blue", 2951, "Kvasir Ring Green", 2953;
 								break;
 
 							case 2:
-								callsub S_Kvasir, "Kvasir's Ring (Red)", 2952, "Kvasir's Ring (Green)", 2953;
+								callsub S_Kvasir, "Kvasir Ring Red", 2952, "Kvasir Ring Green", 2953;
 								break;
 
 							case 3:
-								callsub S_Kvasir, "Kvasir's Ring (Brown)", 2954, "Kvasir's Ring (Green)", 2953;
+								callsub S_Kvasir, "Kvasir Ring Brown", 2954, "Kvasir Ring Green", 2953;
 								break;
 
 							case 4:
@@ -337,20 +337,20 @@
 						mes "Accessory. Available to all job classes. Required Level: 1";
 						next;
 						mes "[ClickClick MeowMeow-GX]";
-						mes "Kvasir's Ring (Brown) can be purchased with ^4d4dff1Kvasir's Ring and 10 Commemorative Coins.^000000";
-						mes "Which of the followings do you want to trade for Kvasir's Ring (Red)?";
+						mes "Kvasir Ring Brown can be purchased with ^4d4dff1 Kvasir's Ring and 10 Commemorative Coins.^000000";
+						mes "Which of the followings do you want to trade for Kvasir Ring Brown?";
 						next;
-						switch(select("Kvasir's Ring (Blue)","Kvasir's Ring (Red)","Kvasir's Ring (Green)","Leave")) {
+						switch(select("Kvasir Ring Blue","Kvasir Ring Red","Kvasir Ring Green","Leave")) {
 							case 1:
-								callsub S_Kvasir, "Kvasir's Ring (Blue)", 2951, "Kvasir's Ring (Brown)", 2954;
+								callsub S_Kvasir, "Kvasir Ring Blue", 2951, "Kvasir Ring Brown", 2954;
 								break;
 
 							case 2:
-								callsub S_Kvasir, "Kvasir's Ring (Red)", 2952, "Kvasir's Ring (Brown)", 2954;
+								callsub S_Kvasir, "Kvasir Ring Red", 2952, "Kvasir Ring Brown", 2954;
 								break;
 
 							case 3:
-								callsub S_Kvasir, "Kvasir's Ring (Green)", 2953, "Kvasir's Ring (Brown)", 2954;
+								callsub S_Kvasir, "Kvasir Ring Green", 2953, "Kvasir Ring Brown", 2954;
 								break;
 
 							case 4:

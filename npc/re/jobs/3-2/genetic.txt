@@ -108,10 +108,10 @@ job3_gen01,25,58,3	script	Devries#gen	865,{
 		mes "Your look tells me that you are doing Alchemy as well right?";
 		next;
 		mes "[Devries]";
-		mes "People say the number of alchemists is increasing nowadays though there aren't may who study this field properly!";
+		mes "People say the number of alchemists is increasing nowadays though there aren't many who study this field properly!";
 		next;
 		mes "[Devries]";
-		mes "They're all too worried about saying things like, ''Look at my bomb damage!'' or ''isn?t my homunculus prettier?''";
+		mes "They're all too worried about saying things like, ''Look at my bomb damage!'' or ''isn't my homunculus prettier?''";
 		next;
 		mes "[Devries]";
 		mes "The Alchemist Union was saying they'd support the researchers but actually what you get from the studying is just 'Spores Which Can Be Easily Raised'!";
@@ -333,7 +333,7 @@ job3_gen01,25,58,3	script	Devries#gen	865,{
 		mes "Oh, right. Plants are very important in Alchemy.";
 		next;
 		mes "[Devries]";
-		mes "Alchemy can make Flora's and Geographers grow immensely fast, so they can help in battle, like those Alchemists...";
+		mes "Alchemy can make Floras and Geographers grow immensely fast, so they can help in battle, like those Alchemists...";
 		next;
 		mes "- Boom!! Boom!! Boom!! Boom!! -";
 		next;
@@ -379,7 +379,7 @@ job3_gen01,25,58,3	script	Devries#gen	865,{
 	} else if (job_gen == 6) {
 		mes "[Devries]";
 		mes "The subject is <The Perfect Soundproof System>!";
-		mes "Please think of a way to save me from Demi Calbereine's noise, using plants and experimental equipment that are here on the 1st floor of the lab.";
+		mes "Please think of a way to save me from Demi Calberine's noise, using plants and experimental equipment that are here on the 1st floor of the lab.";
 		next;
 		mes "[Devries]";
 		mes "There are some guides in the cabinet that you may use.";
@@ -493,7 +493,7 @@ job3_gen01,25,58,3	script	Devries#gen	865,{
 		if (checkquest(2223,HUNTING) == 2) {
 			mes "[Devries]";
 			mes "Oh, wait a second.";
-			mes "It seems that the mail's has arrived.";
+			mes "It seems that the mail has arrived.";
 			set job_gen,76;
 			completequest 2223;
 			close;
@@ -507,7 +507,7 @@ job3_gen01,25,58,3	script	Devries#gen	865,{
 		mes "I've got good news for you!";
 		next;
 		if (checkweight(1201,2) == 0 || MaxWeight - Weight < 2000) {
-			mes "- Wait a minute !! -";
+			mes "- Wait a minute!! -";
 			mes "- Currently you're carrying -";
 			mes "- too many items with you. -";
 			mes "- Please try again -";
@@ -544,7 +544,7 @@ job3_gen01,25,58,3	script	Devries#gen	865,{
 		next;
 		mes "<Myself and many other Alchemists from the Alchemist union are taking great interest in this.>";
 		next;
-		mes "<We are looking forward to more volumes of study papers and outcomes, especially from other Geneticists who?ve heard this news.>";
+		mes "<We are looking forward to more volumes of study papers and outcomes, especially from other Geneticists who've heard this news.>";
 		next;
 		mes "<Miss. Devries>";
 		mes "<I think that "+strcharinfo(0)+" has enough ability and talent to be a Geneticist.>";
@@ -688,7 +688,7 @@ job3_gen01,42,55,3	script	Bogi Vine#gen	844,{
 	end;
 }
 job3_gen01,30,58,3	script	Aolatura#gen	844,{
-	callfunc "Genetic_Job_Plant",2212,"Aolatura","This is known to blossom then thousand flowers as it only blooms once per lifetime.";
+	callfunc "Genetic_Job_Plant",2212,"Aolatura","This is known to blossom ten thousand flowers as it only blooms once per lifetime.";
 	end;
 }
 job3_gen01,30,63,3	script	Congra#gen	844,{
@@ -797,7 +797,7 @@ job3_gen01,91,48,3	script	Demi Calberine#gen	982,{
 		next;
 		mes "[Demi Calberine]";
 		mes "Er~ Where's the bolt?";
-		mes "Why aren't their enough screws? Didn't I order new ones just recently?";
+		mes "Why aren't there enough screws? Didn't I order new ones just recently?";
 		next;
 		select("Hello~?");
 		mes "[Demi Calberine]";
@@ -809,7 +809,7 @@ job3_gen01,91,48,3	script	Demi Calberine#gen	982,{
 		mes "Hey! Please help me!";
 		next;
 		mes "[Demi Calberine]";
-		mes "I need to complete and ordered mini cannon today, but I can't find the parts!";
+		mes "I need to complete an ordered mini cannon today, but I can't find the parts!";
 		next;
 		mes "[Demi Calberine]";
 		mes "Ugh~ I think they dropped around here somewhere.";
@@ -846,7 +846,7 @@ job3_gen01,91,48,3	script	Demi Calberine#gen	982,{
 		mes "[Demi Calberine]";
 		mes "Okay, I've connected the cannon to the cart... Now shall we test the performance?";
 		next;
-		mes "- Sizlle... -";
+		mes "- Sizzle... -";
 		next;
 		mes "- Pop! Pop! Pop! Pop! -";
 		next;
@@ -886,7 +886,7 @@ job3_gen01,91,48,3	script	Demi Calberine#gen	982,{
 		mes "[Demi Calberine]";
 		mes "See this mini-mini cannon.";
 		mes "This is the smallest and the lightest cannon in the world.";
-		mes "This is what I made but isn?t this so cute? Yipee~";
+		mes "This is what I made but isn't this so cute? Yipee~";
 		emotion ET_COOL;
 		next;
 		select("Can I get my cart remodeled?");
@@ -900,7 +900,7 @@ job3_gen01,91,48,3	script	Demi Calberine#gen	982,{
 		mes "Hohoho.";
 		next;
 		mes "[Demi Calberine]";
-		mes "And what's more, you can?t so the cart remodeling to just any cart.";
+		mes "And what's more, you can't do the cart remodeling to just any cart.";
 		mes "It can only be done on quality certified carts that've been polished for a long time.";
 		next;
 		mes "[Demi Calberine]";
@@ -930,7 +930,7 @@ job3_gen01,91,48,3	script	Demi Calberine#gen	982,{
 		end;
 	} else if (job_gen == 75) {
 		if (checkquest(2223,HUNTING) == 2) {
-			mes "It seem Miss Devries found out that I put you in her spore pen.";
+			mes "It seems Miss Devries found out that I put you in her spore pen.";
 			mes "It's funny when you look at her face. After you've killed all those spores.";
 			close;
 		}
@@ -950,7 +950,7 @@ job3_gen01,91,48,3	script	Demi Calberine#gen	982,{
 			close;
 		}
 	} else if (job_gen > 75) {
-		mes "It seem Miss Devries found out that I put you in her spore pen.";
+		mes "It seems Miss Devries found out that I put you in her spore pen.";
 		mes "It's funny when you look at her face. After you've killed all those spores.";
 		close;
 	}

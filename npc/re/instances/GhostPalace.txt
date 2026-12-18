@@ -65,7 +65,7 @@ dali02,43,129,5	script	Unpleasant Royal Guard#	4_M_SAKRAYROYAL,{
 dali02,40,134,5	script	Interdimensional Device#dk	PORTAL,{
 	if (BaseLevel < 120) {
 		mes "[Unpleasant Royal Guard]";
-		mes "Althought I need help with a task, you are not strong enough to assist me, noob~!";
+		mes "Although I need help with a task, you are not strong enough to assist me, noob~!";
 		next;
 		mes "[Unpleasant Royal Guard]";
 		mes "Come back later when you have done some training and are at least level 120!";
@@ -94,7 +94,7 @@ dali02,40,134,5	script	Interdimensional Device#dk	PORTAL,{
 		mes "let's try to re-enter.";
 		close;
 	case 2:
-		mes "^0000ffThe time limit for entering to the Curse of the Swordsman is finished. Please try to talk to the Unpleasent Royal Guard again..^000000";
+		mes "^0000ffThe time limit for entering to the Curse of the Swordsman is finished. Please try to talk to the Unpleasant Royal Guard again..^000000";
 		erasequest 1261;// Cursed Swordman
 		close;
 	}
@@ -111,7 +111,7 @@ dali02,40,134,5	script	Interdimensional Device#dk	PORTAL,{
 		mes "An unknown error occurred.";
 		close;
 	case IE_NOINSTANCE:
-		mes "^ff0000Inside the devices you see a dark hole. If you wish to enter you must to talk to the Unpleasent Royal Guard first.^000000";
+		mes "^ff0000Inside the devices you see a dark hole. If you wish to enter you must talk to the Unpleasant Royal Guard first.^000000";
 		close;
 	case IE_NOMEMBER:
 		mes "Only registered members can enter the " + .@md_name$ + " instance.";
@@ -252,7 +252,7 @@ OnSpawn2:
 	end;
 OnMyMobDead3:
 	if (mobcount('map_spa$, instance_npcname("#gp_control_1") + "::OnMyMobDead3") < 1) {
-		mapannounce 'map_spa$, "The passage on the 2nd floor in the palace of ghost is open .", bc_map,0xFFFF00;
+		mapannounce 'map_spa$, "The passage on the 2nd floor in the palace of ghost is open.", bc_map,0xFFFF00;
 		enablenpc instance_npcname("The second floor of Palace");
 		enablenpc instance_npcname("Lurid Royal Guard#dk1");
 		enablenpc instance_npcname("Princess Tiara#dk");
@@ -408,7 +408,7 @@ OnTimer12000:
 	npctalk "Lurid Royal Guard: Who are you? Show yourself!", instance_npcname("Lurid Royal Guard#dk3");
 	end;
 OnTimer15000:
-	npctalk "Ominous Voice: Ah... so you do you hear me?";
+	npctalk "Ominous Voice: Ah... so you do hear me?";
 	end;
 OnTimer20000:
 	npctalk "Lurid Royal Guard: ...?", instance_npcname("Lurid Royal Guard#dk3");
@@ -907,10 +907,10 @@ OnTimer28500:
 	mes "Please help me save the soul of Sakray.";
 	next;
 	setarray .@item_name$[0],
-		"Thanos Sword", "Thanos Broadsword", "Thanos Spear", "Thanos Two-Handed Spear", "Thanos Staff",
-		"Thanos Two-handed Staff", "Thanos Bow", "Thanos Dagger", "Thanos Katar", "Thanos Knuckle",
+		"Thanos Sword", "Thanos Great Sword", "Thanos Spear", "Thanos Long Spear", "Thanos Staff",
+		"Thanos Two-Handed Staff", "Thanos Bow", "Thanos Dagger", "Thanos Katar", "Thanos Knuckle",
 		"Thanos Hammer", "Thanos Axe", "Thanos Violin", "Thanos Whip",
-		"Gray Shield", "Gray Armor", "Gray Robe", "Gray Cloak", "Gray Shoes", "Gray Helmet";
+		"Shield of Gray", "Armor of Gray", "Gray Robe", "Cloak of Gray", "Boots of Gray", "Gray Helmet";
 	setarray .@items_list[0],13441,21009,1438,1496,1669,2023,18119,13093,28000,1836,16028,28100,1933,1988,2187,15090,15091,20721,22033,18820;
 
 	for ( .@i = 0; .@i < 20; .@i++ )
