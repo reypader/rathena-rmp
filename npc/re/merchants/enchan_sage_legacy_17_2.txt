@@ -194,7 +194,7 @@ ba_in01,87,370,3	script	Lisa#ep172_merchant	20698,{
 		close;
 	}
 	mes "[Lisa]";
-	mes "Are you sure you want to enchance your ^FF0000" + .@equip_name$ + "^000000 with ^0000CD" + getitemname(.@module_id) + "^000000? This process cannot be reversed.";
+	mes "Are you sure you want to enhance your ^FF0000" + .@equip_name$ + "^000000 with ^0000CD" + getitemname(.@module_id) + "^000000? This process cannot be reversed.";
 	next;
 	if (select( "Wait... Don't", "I'm sure. Do it." ) == 1) {
 		mes "[Lisa]";
@@ -234,7 +234,7 @@ ba_in01,87,386,3	script	Child Manager ©¬#ep172_pet	EP17_2_CHILD_ADMIN1,{
 	switch( select( "Little Manager", "Cloud Cotton", "Little Headress", "Cancel" ) ) {
 	case 1:
 		mes "[Child Manager ©¬]";
-		mes "If you want to play with the little manager, it would cost you 30 Barmeal Tickets.";
+		mes "If you want to play with the little manager, it would cost you 30 Barmil Tickets.";
 		next;
 		if (select( "Exchange.", "Stop." ) == 2) {
 			mes "[Child Manager ©¬]";
@@ -243,7 +243,7 @@ ba_in01,87,386,3	script	Child Manager ©¬#ep172_pet	EP17_2_CHILD_ADMIN1,{
 		}
 		if (countitem(1000103) < 30) {
 			mes "[Child Manager ©¬]";
-			mes "Like I said, if you want to play with the little manager, you'll need 30 Barmeal Tickets!";
+			mes "Like I said, if you want to play with the little manager, you'll need 30 Barmil Tickets!";
 			close;
 		}
 		mes "[Child Manager ©¬]";
@@ -294,16 +294,16 @@ ba_in01,87,383,3	script	Yeoncheong#equipment_exchange	4_EP17_CLEANER_W,{
 	disable_items;
 	cutin "ep172_omega",2;
 	mes "[Yeoncheong]";
-	mes "We accept Barmeal Tickets for upgrading your Illusion Equipment into Automatic Requipments.";
+	mes "We accept Barmil Tickets for upgrading your Illusion Equipment into Automatic Equipment.";
 	mes "What would you like to exchange?";
 	next;
 	switch( select( "Exchange Information", "Automatic Equipment Exchange", "Automatic Accessory Exchange", "Quit" ) ) {
 	case 1:
 		mes "[Yeoncheong]";
-		mes "You can exchange your ^0000CD+9 Illusion Armor, Engine, or Leg and 900 Barmeal Tickets^000000 to ^FF0000Automatic Armor, Engine, or Leg^000000.";
+		mes "You can exchange your ^0000CD+9 Illusion Armor, Engine, or Leg and 900 Barmil Tickets^000000 to ^FF0000Automatic Armor, Engine, or Leg^000000.";
 		next;
 		mes "[Yeoncheong]";
-		mes "The ^FF0000Automatic Accessories^000000 can be exchanged for ^0000CDIllusion Accessories and 1500 Barmeal Tickets^000000.";
+		mes "The ^FF0000Automatic Accessories^000000 can be exchanged for ^0000CDIllusion Accessories and 1500 Barmil Tickets^000000.";
 		next;
 		mes "[Yeoncheong]";
 		mes "The equipment you want to exchange must be in your inventory and talk to me.";
@@ -340,17 +340,17 @@ ba_in01,87,380,3	script	Yecheon#ep172module_trader	4_EP17_CLEANER_W,{
 	disable_items;
 	cutin "ep172_omega",2;
 	mes "[Yecheon]";
-	mes "I can provide you an Automatic Module, Physical Automatic Improvement Device, and Magical Automatic Improvement Device. It will help you the improve abilites of your automatic equipments.";
+	mes "I can provide you an Automatic Module, Physical Automatic Improvement Device, and Magical Automatic Improvement Device. It will help you the improve abilities of your automatic equipments.";
 	next;
 	cutin "",255;
 	switch( select( "More information.", "Get Automatic Module", "Get Physical Automatic Improvement Device", "Get Magical Automatic Improvement Device", "Cancel" ) ) {
 	case 1:
 		cutin "ep172_omega",2;
 		mes "[Yecheon]";
-		mes "You can get an ^FF0000automatic module^000000 for ^0000CD90 Barmeal Tickets^000000. I will give you a random automatic module excluding the epic grade modules.";
+		mes "You can get an ^FF0000automatic module^000000 for ^0000CD90 Barmil Tickets^000000. I will give you a random automatic module excluding the epic grade modules.";
 		next;
 		mes "[Yecheon]";
-		mes "I'm also providing ^FF0000Physical Automatic Improvement Device and Magical Automatic Improvement Device^000000. You can exchange it for ^0000CD45 Barmeal Tickets^000000, or ^0000CD1500000 Zeny^000000.";
+		mes "I'm also providing ^FF0000Physical Automatic Improvement Device and Magical Automatic Improvement Device^000000. You can exchange it for ^0000CD45 Barmil Tickets^000000, or ^0000CD1500000 Zeny^000000.";
 		next;
 		mes "[Yecheon]";
 		mes "Then, combat-specialized guest, do safely improve your abilities.";
@@ -362,7 +362,7 @@ ba_in01,87,380,3	script	Yecheon#ep172module_trader	4_EP17_CLEANER_W,{
 		mes "I will exchange 1 random Automatic Module excluding the epic grade modules for " + .@price + " " + mesitemlink(1000103) + ".";
 		next;
 		cutin "",255;
-		if (select( "Exchange Barmeal Ticket.", "Do not exchange" ) == 2) {
+		if (select( "Exchange Barmil Ticket.", "Do not exchange" ) == 2) {
 			mes "[Yecheon]";
 			mes "Transaction ended.";
 			close3;
@@ -370,7 +370,7 @@ ba_in01,87,380,3	script	Yecheon#ep172module_trader	4_EP17_CLEANER_W,{
 		cutin "ep172_omega",2;
 		if (countitem(1000103) < .@price) {
 			mes "[Yecheon]";
-			mes "You don't have enough Barmeal tickets for the exchange.";
+			mes "You don't have enough Barmil Tickets for the exchange.";
 			close3;
 		}
 		mes "[Yecheon]";
@@ -386,12 +386,12 @@ ba_in01,87,380,3	script	Yecheon#ep172module_trader	4_EP17_CLEANER_W,{
 		mes "I will exchange ^FF00001 Physical Automatic Improvement Device^000000 for " + .@price + " " + mesitemlink(1000103) + " or " + .@zeny + " Zeny.";
 		next;
 		cutin "",255;
-		switch( select( "Exchange for Barmeal Ticket.", "Exchange for 1500000 Zeny.", "Do not exchange." ) ) {
+		switch( select( "Exchange for Barmil Ticket.", "Exchange for 1500000 Zeny.", "Do not exchange." ) ) {
 		case 1:
 			cutin "ep172_omega",2;
 			if (countitem(1000103) < .@price) {
 				mes "[Yecheon]";
-				mes "You don't have enough Barmeal tickets for the exchange.";
+				mes "You don't have enough Barmil Tickets for the exchange.";
 				close3;
 			}
 			delitem 1000103,.@price;
@@ -428,12 +428,12 @@ ba_in01,87,380,3	script	Yecheon#ep172module_trader	4_EP17_CLEANER_W,{
 		mes "I will exchange ^FF00001 Magical Automatic Improvement Device^000000 for " + .@price + " " + mesitemlink(1000103) + " or " + .@zeny + " Zeny.";
 		next;
 		cutin "",255;
-		switch( select( "Exchange for Barmeal Ticket.", "Exchange for 1500000 Zeny.", "Do not exchange." ) ) {
+		switch( select( "Exchange for Barmil Ticket.", "Exchange for 1500000 Zeny.", "Do not exchange." ) ) {
 		case 1:
 			cutin "ep172_omega",2;
 			if (countitem(1000103) < .@price) {
 				mes "[Yecheon]";
-				mes "You don't have enough Barmeal tickets for the exchange.";
+				mes "You don't have enough Barmil Tickets for the exchange.";
 				close3;
 			}
 			delitem 1000103,.@price;

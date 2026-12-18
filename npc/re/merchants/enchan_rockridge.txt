@@ -274,8 +274,8 @@ har_in01,24,69,3	script	Affable Lady#rockridge0	1_F_MERCHANT_02,{
 		next;
 		.@cost = 3000000;
 		setarray .@item_id[0],20820,20821,20822;
-		setarray .@item_name$[0], "Elemental Cape", "Golden Scarf", "Mine Worker Backpack";
-		.@s = select( "Elemental Cape", "Golden Scarf", "Mine Worker Backpack", "I have no idea what you're talking about." ) - 1;
+		setarray .@item_name$[0], "Elemental Cape", "Golden Scarf", "Mine Worker's Backpack";
+		.@s = select( "Elemental Cape", "Golden Scarf", "Mine Worker's Backpack", "I have no idea what you're talking about." ) - 1;
 		break;
 	case 3:
 		mes "[Affable Lady]";
@@ -356,7 +356,7 @@ har_in01,34,81,5	script	Howard#rr	4_M_TATIO,{
 		 24, 15176, "Vigilante Suit",	// <cost>, <item ID>, <item name>
 		 24, 15177, "Elemental Robe",
 		 24, 15178, "Golden Ninja Suit",
-		 24, 15179, "Mine Worker Vest",
+		 24, 15179, "Mine Worker's Vest",
 		 24, 15180, "Hippie Clothes",
 		150, 20834, "Drifter's Cape",
 		150, 22131, "Spurred Boots",
@@ -480,7 +480,7 @@ har_in01,16,86,4	script	Armor Dealer#rockridge02	1_M_04,{
 		.@string$ = "Cigarettes, Pipes, and Grampa Beards";
 	mes "[Armor Dealer]";
 	mes "Hello. Welcome to the Rock Ridge Armor Shop.";
-	mes "Today," +.@string$ + "are in stock.";
+	mes "Today, " +.@string$ + " are in stock.";
 	next;
 	mes "[Armor Dealer]";
 	mes "Armor is bulkier than weapons, so I can only have a set number of products delivered every week.";

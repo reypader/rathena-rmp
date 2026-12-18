@@ -41,11 +41,11 @@ que_ng,75,20,3	script	Artisan Tene#ko	762,{
 			next;
 			mes "[Artisan Tene]";
 			mes "The weapons I work on are ";
-			mes "^ff0000Raksasa Dagger [1]^000000";
-			mes "^ff0000Mikatsuki[1]^000000";
-			mes "^ff0000Huuma Swirling Petal [2]^000000";
-			mes "^ff0000Huuma Fluttering Snow^000000";
-			mes "^ff0000Huuma Thunderstorm^000000";
+			mes "^ff0000Nachal Sword [1]^000000";
+			mes "^ff0000Mikacheuki [1]^000000";
+			mes "^ff0000Flower Huuma Shuriken [2]^000000";
+			mes "^ff0000Wave Huuma Shuriken^000000";
+			mes "^ff0000Thunderstorm Huuma Shuriken^000000";
 			next;
 			break;
 		case 2:
@@ -54,8 +54,8 @@ que_ng,75,20,3	script	Artisan Tene#ko	762,{
 			next;
 			mes "[Artisan Tene]";
 			mes "The armor I work on is";
-			mes "^ff0000Wolf Armguard [1]^000000";
-			mes "^ff0000Crescent Armguard [1]^000000";
+			mes "^ff0000Wolf Wrist Guard [1]^000000";
+			mes "^ff0000Crescent Wrist Guard [1]^000000";
 			mes "^ff0000Ninja Scale Armor [1]^000000";
 			mes "^ff0000Tenebris Latitantes [1]^000000";
 			mes "^ff0000Special Ninja Suit [1]^000000";
@@ -93,7 +93,7 @@ que_ng,75,20,3	script	Artisan Tene#ko	762,{
 			mes "[Artisan Tene]";
 			mes "Which weapon do you want to add an option to?";
 			next;
-			switch(select("Later...:Raksasa Dagger [1]:Mikatsuki [1]:Huuma Swirling Petal [2]:Huuma Fluttering Snow:Huuma Thunderstorm")) {
+			switch(select("Later...:Nachal Sword [1]:Mikacheuki [1]:Flower Huuma Shuriken [2]:Wave Huuma Shuriken:Thunderstorm Huuma Shuriken")) {
 			case 1:
 				mes "[Artisan Tene]";
 				mes "Changed your mind? Very well. Hope to see you later.";
@@ -123,7 +123,7 @@ que_ng,75,20,3	script	Artisan Tene#ko	762,{
 			mes "[Artisan Tene]";
 			mes "Which armor do you want to add an option to?";
 			next;
-			switch(select("Later...:Wolf Armguard [1]:Crescent Armguard [1]:Ninja Scale Armor [1]:Tenebris Latitantes [1]:Special Ninja Suit [1]")) {
+			switch(select("Later...:Wolf Wrist Guard [1]:Crescent Wrist Guard [1]:Ninja Scale Armor [1]:Tenebris Latitantes [1]:Special Ninja Suit [1]")) {
 			case 1:
 				mes "[Artisan Tene]";
 				mes "Changed your mind? Very well. Hope to see you later.";
@@ -166,7 +166,7 @@ que_ng,75,20,3	script	Artisan Tene#ko	762,{
 		mes "[Artisan Tene]";
 		mes "^ff0000Removing an option will be 100,000 Zeny.^000000 Which option from the list of items do you want to remove?";
 		next;
-		switch(select("Later...:Raksasa Dagger [1]:Mikatsuki [1]:Huuma Swirling Petal [2]:Huuma Fluttering Snow:Huuma Thunderstorm:Wolf Armguard [1]:Crescent Armguard [1]:Ninja Scale Armor [1]:Tenebris Latitantes [1]:Special Ninja Suit [1]")) {
+		switch(select("Later...:Nachal Sword [1]:Mikacheuki [1]:Flower Huuma Shuriken [2]:Wave Huuma Shuriken:Thunderstorm Huuma Shuriken:Wolf Wrist Guard [1]:Crescent Wrist Guard [1]:Ninja Scale Armor [1]:Tenebris Latitantes [1]:Special Ninja Suit [1]")) {
 		case 1:
 			mes "[Artisan Tene]";
 			mes "Removing options is expensive, isn't it? Sorry. I will work harder in developing my skills and bring down costs as well.";
@@ -265,14 +265,14 @@ que_ng,75,20,3	script	Artisan Tene#ko	762,{
 		if (.@sot03_ck) {// reset only 3rd slot
 			if (getiteminfo(.@equip_card[2], ITEMINFO_SUBTYPE) != CARD_ENCHANT) { // Armor Enchant System
 				mes "[Artisan Tene]";
-				mes "The third slot is is not enchanted. Please check again."; //custom translation
+				mes "The third slot is not enchanted. Please check again."; //custom translation
 				close;
 			}
 			set .@equip_card[2],0;
 		} else {
 			if (getiteminfo(.@equip_card[3], ITEMINFO_SUBTYPE) != CARD_ENCHANT) { // Armor Enchant System
 				mes "[Artisan Tene]";
-				mes "This equipment is is not enchanted. Please check again."; //custom translation
+				mes "This equipment is not enchanted. Please check again."; //custom translation
 				close;
 			}
 			set .@equip_card[2],0;

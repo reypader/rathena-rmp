@@ -42,7 +42,7 @@ malangdo,213,167,4	script	Mayomayo#mal	555,{
 		next;
 		if (select( "I've seen it before.", "I haven't seen it before." ) == 2) {
 			mes "[Mayomayo]";
-			mes "That builiding is located to the southeast of where I am. Why don't you go on a field trip there?";
+			mes "That building is located to the southeast of where I am. Why don't you go on a field trip there?";
 			close;
 		}
 		mes "[Mayomayo]";

@@ -41,7 +41,7 @@ glast_01,191,273,3	script	Magician Nillem#glabyss01	4_M_JOB_WIZARD,{
 		mes "I came here to investigate and found it.";
 		next;
 		mes "[Nillem]";
-		mes "A week crack of dimension!";
+		mes "A weak crack of dimension!";
 		mes "You know, this genius wizard is good at connecting the crack of dimensions.";
 		next;
 		mes "[Nillem]";
@@ -88,7 +88,7 @@ glast_01,191,273,3	script	Magician Nillem#glabyss01	4_M_JOB_WIZARD,{
 				mes "Instead, you're sharing another new discovery tomorrow. O - K - A - Y -?";
 				close;
 			case 2:
-				mes "^4d4dff - You can take this mission again. Speak to Mage Nillem once again to accept it. - ^000000";
+				mes "^4d4dff - You can take this mission again. Speak to Magician Nillem once again to accept it. - ^000000";
 				erasequest 8542;
 				break;
 			}
@@ -149,7 +149,7 @@ glast_01,191,273,3	script	Magician Nillem#glabyss01	4_M_JOB_WIZARD,{
 				mes "Instead, you're sharing another new discovery tomorrow. O - K - A - Y -?";
 				close;
 			case 2:
-				mes "^4d4dff - You can take this mission again. Speak to Mage Nillem once again to accept it. - ^000000";
+				mes "^4d4dff - You can take this mission again. Speak to Magician Nillem once again to accept it. - ^000000";
 				erasequest 8545;
 				break;
 			}
@@ -211,7 +211,7 @@ glast_01,191,273,3	script	Magician Nillem#glabyss01	4_M_JOB_WIZARD,{
 				mes "Instead, you're sharing another new discovery tomorrow. O - K - A - Y -?";
 				close;
 			case 2:
-				mes "^4d4dff - You can take this mission again. Speak to Mage Nillem once again to accept it. - ^000000";
+				mes "^4d4dff - You can take this mission again. Speak to Magician Nillem once again to accept it. - ^000000";
 				erasequest 8548;
 				break;
 			}

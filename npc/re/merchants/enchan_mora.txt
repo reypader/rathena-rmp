@@ -162,7 +162,7 @@ mora,96,74,5	script	Master of Relics#pa0829	495,{
 		mes "Even though this relic was already enchanted, we will re-enchant it without checking its status.";
 		next;
 		mes "[Relice]";
-		mes "So it you have already enchanted relic, please put it some place safe and come back.";
+		mes "So if you have already enchanted relic, please put it some place safe and come back.";
 		next;
 		mes "[Relice]";
 		mes "Ah, one more thing! It is possible I can fail though and if that happens the relic is lost forever.";
@@ -174,7 +174,7 @@ mora,96,74,5	script	Master of Relics#pa0829	495,{
 		mes "[Relice]";
 		mes "If you have a ritual for luck, you should use it now!";
 		next;
-		set .@select, select("Wait a minute!:Light of Cure:Seal of Cathedral:Ring of Archbishop:Shoes of Affection:Shoes of Judgement:Shawl of Affection:Shawl of Judgement:Robe of Affection:Robe of Judgement:Bible of Promise 1st Vol:Wand of Affection:Mace of Judgement");
+		set .@select, select("Wait a minute!:Light of Cure:Seal of Cathedral:Ring of Archbishop:Shoes of Affection:Shoes of Judgement:Shawl of Affection:Shawl of Judgement:Robe of Affection:Robe of Judgement:Bible of Promise(1st Vol.):Wand of Affection:Mace of Judgement");
 		switch(.@select) {
 		case 1:
 			mes "[Relice]";
@@ -1260,7 +1260,7 @@ mora,124,82,4	script	Artifact Collector#blan	522,{
 		mes "- Aqua Staff -";
 		mes "- Crimson Staff -";
 		mes "- Forest Staff -";
-		mes "- Staff of Mercy -";
+		mes "- Wand Of Affection -";
 		mes "- Mace of Judgement -";
 		next;
 		select("Anything else?");
@@ -1287,7 +1287,7 @@ mora,124,82,4	script	Artifact Collector#blan	522,{
 		setarray .@artifacts[0],1657,16013,2007,2008,2009,2010;
 		setarray .@empowered[0],1660,16018,2011,2012,2013,2014;
 		while(1) {
-			set .@i, select("I don't think I'm interested:Staff of Mercy:Mace of Judgement:Golden Rod Staff:Aqua Staff:Crimson Staff:Forest Staff")-2;
+			set .@i, select("I don't think I'm interested:Wand Of Affection:Mace of Judgement:Golden Rod Staff:Aqua Staff:Crimson Staff:Forest Staff")-2;
 			if (.@i == -1) {
 				emotion ET_QUESTION;
 				mes "[Artifact Collector]";
@@ -1434,8 +1434,8 @@ L_ShowInfo:
 		mes "MATK + 180, INT + 4.";
 		mes "Adds 20% Heal Bonus.";
 		mes "If worn with Robes, Shoes, and Robe of Mercy Increase Heal Bonus by an additional 45% and SP consumption of 'Heal' by 50.";
-		mes "When receives close physical attack, Lv.1 Silentium will be excuted at a certain rate.";
-		mes "Recuces 3 seconds of delay after excuting Clearance, Laudaramus, and Laudaagnus skills.";
+		mes "When receives close physical attack, Lv.1 Silentium will be executed at a certain rate.";
+		mes "Reduces 3 seconds of delay after executing Clearance, Laudaramus, and Laudaagnus skills.";
 		break;
 	case 16018: //Mace_Of_Judgement2
 		mes "Mace / Attack : 170";
@@ -1444,7 +1444,7 @@ L_ShowInfo:
 		mes "Weapon Level : 4 / ^ff0000Required Level: 130^000000";
 		mes "MATK + 180, STR + 2, INT + 2.";
 		mes "Physical and Magical Attacks have a chance to increase damage by 40% to Demon monsters for 7 seconds.";
-		mes "If worn with Judgement Golves, Shoes and Shawl, increase Damage against Undead by 30%.";
+		mes "If worn with Judgement Gloves, Shoes and Shawl, increase Damage against Undead by 30%.";
 		mes "Increase damage of Adoramus by 200%, and increase SP cost of Adoramus by 30.";
 		break;
 	case 2011: //Golden_Rod_Staff2
@@ -1633,33 +1633,33 @@ mora,123,177,6	script	Pendant Crafter#pa0829	509,{
 	}
 	if (countitem(6380) < 5 || countitem(2858) == 0) {
 		mes "[Pendant Crafter]";
-		mes "My job is to polish the stone in a Guardian's Pendant, and then carve a symbol with special power on it.";
+		mes "My job is to polish the stone in a Pendant Of Guardian, and then carve a symbol with special power on it.";
 		next;
 		mes "[Pendant Crafter]";
-		mes "The process gives the Guardian's Pendant more power than an ordinary accessory.";
+		mes "The process gives the Pendant Of Guardian more power than an ordinary accessory.";
 		next;
 		mes "[Pendant Crafter]";
-		mes "If you're interested, I can work on your pendant for ^ff00005 Mora Coins^000000. Of course you need to have a Guardian's Pendant so I can work on with you.";
+		mes "If you're interested, I can work on your pendant for ^ff00005 Mora Coins^000000. Of course you need to have a Pendant Of Guardian so I can work on with you.";
 		close;
 	}
 	mes "[Pendant Crafter]";
-	mes "Have you come to have your Guardian's Pendant upgraded?";
+	mes "Have you come to have your Pendant Of Guardian upgraded?";
 	next;
 	switch(select("Please tell me more.:Yes, I have.")) {
 	case 1:
 		mes "[Pendant Crafter]";
-		mes "My job is to polish the stone in a Guardian's Pendant, and then carve a symbol with special power on it.";
+		mes "My job is to polish the stone in a Pendant Of Guardian, and then carve a symbol with special power on it.";
 		next;
 		mes "[Pendant Crafter]";
-		mes "The process gives the Guardian's Pendant more power than an ordinary accessory.";
+		mes "The process gives the Pendant Of Guardian more power than an ordinary accessory.";
 		next;
 		mes "[Pendant Crafter]";
-		mes "If you're interested, I can work on your pendant for ^ff00005 Mora Coins^000000. Of course you need to have a Guardian's Pendant so I can work on with you.";
+		mes "If you're interested, I can work on your pendant for ^ff00005 Mora Coins^000000. Of course you need to have a Pendant Of Guardian so I can work on with you.";
 		close;
 	case 2:
 		mes "[Pendant Crafter]";
 		mes "I'm telling you just in case - ";
-		mes "If I work on a Guardian's Pendant that's been upgraded before, it loses its original power.";
+		mes "If I work on a Pendant Of Guardian that's been upgraded before, it loses its original power.";
 		next;
 		mes "[Pendant Crafter]";
 		mes "And worse, it can lose its power and become an ordinary pendant. Of course, stone is not as susceptible to damage as cloth, so you won't lose the pendant itself.";
@@ -1675,7 +1675,7 @@ mora,123,177,6	script	Pendant Crafter#pa0829	509,{
 				mes "It looks like you don't have everything you need.";
 				next;
 				mes "[Pendant Crafter]";
-				mes "You must have 5 Mora Coins and a Guardian's Pendant with you before I can do my work.";
+				mes "You must have 5 Mora Coins and a Pendant Of Guardian with you before I can do my work.";
 				close;
 			}
 			if (callfunc("F_Mora_Enchant",2858) == 0) {
@@ -1717,7 +1717,7 @@ mora,134,166,4	script	Bulberry Westhood#pa0829	509,{
 		close;
 	}
 	mes "[Bulberry Westhood]";
-	mes "So you have a Loki's Scarf 1042 Special Edition. You really have an eye for quality. Can I start working on it right away?";
+	mes "So you have a Loki's Muffler 1042 Special Edition. You really have an eye for quality. Can I start working on it right away?";
 	next;
 	switch(select("I don't get it.:Yes, please.")) {
 	case 1:
@@ -1725,7 +1725,7 @@ mora,134,166,4	script	Bulberry Westhood#pa0829	509,{
 		mes "Like I said, I only handle quality items - not random scarfs from a marketplace.";
 		next;
 		mes "[Bulberry Westhood]";
-		mes "This Loki's Scarf you have is awesome. It's a limited edition product with Loki's crest on it!";
+		mes "This Loki's Muffler you have is awesome. It's a limited edition product with Loki's crest on it!";
 		next;
 		mes "[Bulberry Westhood]";
 		mes "My specialty is bringing out the hidden power at the small cost of... ";
@@ -1737,13 +1737,13 @@ mora,134,166,4	script	Bulberry Westhood#pa0829	509,{
 	case 2:
 		mes "[Bulberry Westhood]";
 		mes "I'm telling you just in case - ";
-		mes "If I work on a Loki's Scarf that's been upgraded before, it loses its original power.";
+		mes "If I work on a Loki's Muffler that's been upgraded before, it loses its original power.";
 		next;
 		mes "[Bulberry Westhood]";
 		mes "And worse, it can lose all its power becoming an ordinary scarf.";
 		next;
 		mes "[Bulberry Westhood]";
-		mes "Of course, the Loki's Scarf is a quality item, so you won't lose the scarf itself in the process.";
+		mes "Of course, the Loki's Muffler is a quality item, so you won't lose the scarf itself in the process.";
 		next;
 		switch(select("Maybe later, sir...:I'd like to own a quality item!")) {
 		case 1:
@@ -1754,17 +1754,17 @@ mora,134,166,4	script	Bulberry Westhood#pa0829	509,{
 		case 2:
 			if (countitem(6380) < 5 || countitem(2568) == 0) {
 				mes "[Bulberry Westhood]";
-				mes "It looks like you don't everything you need.";
+				mes "It looks like you don't have everything you need.";
 				next;
 				mes "[Bulberry Westhood]";
-				mes "You must have 5 Mora Coins and a Loki's Scarf with you before you can have the best quality item.";
+				mes "You must have 5 Mora Coins and a Loki's Muffler with you before you can have the best quality item.";
 				close;
 			}
 			if (callfunc("F_Mora_Enchant",2568) == 0) {
 				getitem 2568,1; //Muffler_Of_Roki
 				mes "[Bulberry Westhood]";
 				mes "Aaarrgghh, this is impossible!";
-				mes "My! My Loki's Scarf!....";
+				mes "My! My Loki's Muffler!....";
 				next;
 				mes "[Bulberry Westhood]";
 				mes "Oh, I apologize for my disgraceful behavior. I was too upset.";

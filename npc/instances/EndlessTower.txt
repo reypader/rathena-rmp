@@ -88,7 +88,7 @@ alberta,214,77,6	script	Captain Janssen	709,{
 		mes "[Captain Janssen]";
 		mes "In our desperation to survive, we abandoned all our goods, and left the tower only with a little bit of the water and edible plants we'd found around the tower. When we finally reached land, I was the only one alive...";
 		next;
-		mes "^0000ffYou could imagine the heartwretching scene of the dying fleet on their last voyage, even if he didn't explain it any further. A look of somber regret swept over his face as he remained silent a while, and then he said:^000000";
+		mes "^0000ffYou could imagine the heartwrenching scene of the dying fleet on their last voyage, even if he didn't explain it any further. A look of somber regret swept over his face as he remained silent a while, and then he said:^000000";
 		next;
 		mes "[Captain Janssen]";
 		mes "I have something I must do before I die. I must retrieve the remains of my crew that died in the tower, and give them a proper burial.";
@@ -277,7 +277,7 @@ e_tower,81,105,0	script	Tower Protection Stone	406,{
 			set .@dun_m,(.@dun_ent_t - (.@dun_h * 3600)) / 60;
 			set .@dun_s,.@dun_ent_t - ((.@dun_h * 3600) + (.@dun_m * 60));
 
-			mes "Due to the tower's aftereffects, you cannot enter the dungeon right now, " + .@dun_h + "hours " + .@dun_m + "minutes " + .@dun_s + "seconds left to enter the next dungeon.";
+			mes "Due to the tower's aftereffects, you cannot enter the dungeon right now, " + .@dun_h + " hours " + .@dun_m + " minutes " + .@dun_s + " seconds left to enter the next dungeon.";
 			next;
 			mes "It is dangerous here. Let me move you to Alberta.";
 			close2;
@@ -417,7 +417,7 @@ function	script	F_Tower_Monster	{
 		break;
 	case 3:
 		areamonster .@map$,181,351,191,387,"Archer Skeleton",1016,5,.@label$;
-		areamonster .@map$,181,351,191,387,"Skel Worker",1169,5,.@label$;
+		areamonster .@map$,181,351,191,387,"Skeleton Worker",1169,5,.@label$;
 		areamonster .@map$,181,351,191,387,"Soldier Skeleton",1028,5,.@label$;
 		areamonster .@map$,181,351,191,387,"Orc Skeleton",1152,5,.@label$;
 		areamonster .@map$,181,351,191,387,"Pirate Skeleton",1071,5,.@label$;
@@ -448,7 +448,7 @@ function	script	F_Tower_Monster	{
 		areamonster .@map$,93,267,103,303,"Explosion",1383,15,.@label$;
 		areamonster .@map$,93,267,103,303,"Drainliar",1111,15,.@label$;
 		areamonster .@map$,93,267,103,303,"Anopheles",1627,15,.@label$;
-		areamonster .@map$,93,267,103,303,"Farmiliar",1005,15,.@label$;
+		areamonster .@map$,93,267,103,303,"Familiar",1005,15,.@label$;
 		break;
 	case 8:
 		areamonster .@map$,181,267,191,303,"Firelock Soldier",1403,15,.@label$;
@@ -475,8 +475,8 @@ function	script	F_Tower_Monster	{
 		areamonster .@map$,93,180,103,216,"Punk",1199,25,.@label$;
 		break;
 	case 13:
-		areamonster .@map$,181,180,191,216,"Yao Yun",1512,15,.@label$;
-		areamonster .@map$,181,180,191,216,"Bongunn",1188,15,.@label$;
+		areamonster .@map$,181,180,191,216,"Yao Jun",1512,15,.@label$;
+		areamonster .@map$,181,180,191,216,"Bongun",1188,15,.@label$;
 		areamonster .@map$,181,180,191,216,"Munak",1026,10,.@label$;
 		break;
 	case 14:
@@ -490,7 +490,7 @@ function	script	F_Tower_Monster	{
 		areamonster .@map$,352,180,362,216,"Maya",1147,1,.@label$;
 		areamonster .@map$,352,180,362,216,"Phreeoni",1159,1,.@label$;
 		areamonster .@map$,352,180,362,216,"Deniro",1105,15,.@label$;
-		areamonster .@map$,352,180,362,216,"Pierre",1160,15,.@label$;
+		areamonster .@map$,352,180,362,216,"Piere",1160,15,.@label$;
 		areamonster .@map$,352,180,362,216,"Andre",1095,15,.@label$;
 		areamonster .@map$,352,180,362,216,"Ant Egg",1097,5,.@label$;
 		break;
@@ -549,7 +549,7 @@ function	script	F_Tower_Monster	{
 		break;
 	case 25:
 		areamonster .@map$,352,9,362,45,"Cat o' Nine Tails",1307,15,.@label$;
-		areamonster .@map$,352,9,362,45,"Moonlight",1150,1,.@label$;
+		areamonster .@map$,352,9,362,45,"Moonlight Flower",1150,1,.@label$;
 		areamonster .@map$,352,9,362,45,"Nine Tail",1180,15,.@label$;
 		break;
 	case 26:
@@ -635,10 +635,10 @@ function	script	F_Tower_Monster	{
 		break;
 	case 39:
 		areamonster .@map$,267,180,277,216,"Evil Nymph",1416,10,.@label$;
-		areamonster .@map$,267,180,277,216,"Mao Gui",1513,10,.@label$;
+		areamonster .@map$,267,180,277,216,"Mao Guai",1513,10,.@label$;
 		areamonster .@map$,267,180,277,216,"Taoist Hermit",1412,10,.@label$;
 		areamonster .@map$,267,180,277,216,"Zhu Po Long",1514,10,.@label$;
-		areamonster .@map$,267,180,277,216,"Jin Guai",1517,5,.@label$;
+		areamonster .@map$,267,180,277,216,"Jing Guai",1517,5,.@label$;
 		break;
 	case 40:
 		areamonster .@map$,352,180,362,216,"Samurai Specter",1492,1,.@label$;
@@ -660,12 +660,12 @@ function	script	F_Tower_Monster	{
 		break;
 	case 43:
 		areamonster .@map$,181,96,191,132,"Medusa",1148,10,.@label$;
-		areamonster .@map$,181,96,191,132,"Sidewinder",1037,40,.@label$;
+		areamonster .@map$,181,96,191,132,"Side Winder",1037,40,.@label$;
 		areamonster .@map$,181,96,191,132,"Anacondaq",1030,5,.@label$;
 		areamonster .@map$,181,96,191,132,"Boa",1025,5,.@label$;
 		break;
 	case 44:
-		areamonster .@map$,267,96,277,132,"Hatii Baby",1515,20,.@label$;
+		areamonster .@map$,267,96,277,132,"Baby Hatii",1515,20,.@label$;
 		areamonster .@map$,267,96,277,132,"Baphomet Jr.",1101,20,.@label$;
 		areamonster .@map$,267,96,277,132,"Orc Baby",1686,1,.@label$;
 		areamonster .@map$,267,96,277,132,"Baby Desert Wolf",1107,10,.@label$;
@@ -732,11 +732,11 @@ function	script	F_Tower_Monster	{
 		areamonster .@map$,352,351,362,387,"Medusa",1148,25,.@label$;
 		areamonster .@map$,352,351,362,387,"Evil Snake Lord",1418,1,.@label$;
 		areamonster .@map$,352,351,362,387,"Isis",1029,15,.@label$;
-		areamonster .@map$,352,351,362,387,"Sidewinder",1037,15,.@label$;
+		areamonster .@map$,352,351,362,387,"Side Winder",1037,15,.@label$;
 		break;
 	case 56:
 		areamonster .@map$,9,267,19,303,"Freezer",1319,10,.@label$;
-		areamonster .@map$,9,267,19,303,"Hatii Baby",1515,10,.@label$;
+		areamonster .@map$,9,267,19,303,"Baby Hatii",1515,10,.@label$;
 		areamonster .@map$,9,267,19,303,"Ice Titan",1777,15,.@label$;
 		areamonster .@map$,9,267,19,303,"Snowier",1775,10,.@label$;
 		areamonster .@map$,9,267,19,303,"Gazeti",1778,10,.@label$;
@@ -762,14 +762,14 @@ function	script	F_Tower_Monster	{
 	case 59:
 		areamonster .@map$,267,267,277,303,"Ancient Mimic",1699,30,.@label$;
 		areamonster .@map$,267,267,277,303,"Mimic",1191,20,.@label$;
-		areamonster .@map$,267,267,277,303,"Mystcase",1249,10,.@label$;
+		areamonster .@map$,267,267,277,303,"Myst Case",1249,10,.@label$;
 		break;
 	case 60:
 		areamonster .@map$,352,267,362,303,"Egnigem Cenia",1658,1,.@label$;
 		areamonster .@map$,352,267,362,303,"Doppelganger",1046,1,.@label$;
 		areamonster .@map$,352,267,362,303,"Armeyer Dinze",1654,10,.@label$;
 		areamonster .@map$,352,267,362,303,"Wickebine Tres",1653,10,.@label$;
-		areamonster .@map$,352,267,362,303,"Laurell Winder",1657,10,.@label$;
+		areamonster .@map$,352,267,362,303,"Laurell Weinder",1657,10,.@label$;
 		areamonster .@map$,352,267,362,303,"Kavach Icarus",1656,10,.@label$;
 		areamonster .@map$,352,267,362,303,"Errende Ebecee",1655,10,.@label$;
 		areamonster .@map$,352,267,362,303,"Egnigem Cenia",1652,10,.@label$;
@@ -885,7 +885,7 @@ function	script	F_Tower_Monster	{
 		areamonster .@map$,93,351,103,387,"Wind Ghost",1263,10,.@label$;
 		break;
 	case 78:
-		areamonster .@map$,181,351,191,387,"Sword Master",1829,5,.@label$;
+		areamonster .@map$,181,351,191,387,"Sword Guardian",1829,5,.@label$;
 		areamonster .@map$,181,351,191,387,"Bloody Knight",1268,10,.@label$;
 		areamonster .@map$,181,351,191,387,"Abysmal Knight",1219,5,.@label$;
 		areamonster .@map$,181,351,191,387,"Dullahan",1504,10,.@label$;
@@ -963,7 +963,7 @@ function	script	F_Tower_Monster	{
 		break;
 	case 91:
 		areamonster .@map$,9,96,19,132,"Cecil Damon",1638,10,.@label$;
-		areamonster .@map$,9,96,19,132,"Bow Master",1830,10,.@label$;
+		areamonster .@map$,9,96,19,132,"Bow Guardian",1830,10,.@label$;
 		areamonster .@map$,9,96,19,132,"Kavach Icarus",1656,30,.@label$;
 		break;
 	case 92:
@@ -980,14 +980,14 @@ function	script	F_Tower_Monster	{
 		areamonster .@map$,181,96,191,132,"Wanderer",1208,10,.@label$;
 		break;
 	case 94:
-		areamonster .@map$,267,96,277,132,"Sword Master",1829,15,.@label$;
-		areamonster .@map$,267,96,277,132,"Bow Master",1830,15,.@label$;
+		areamonster .@map$,267,96,277,132,"Sword Guardian",1829,15,.@label$;
+		areamonster .@map$,267,96,277,132,"Bow Guardian",1830,15,.@label$;
 		break;
 	case 95:
 		areamonster .@map$,352,96,362,132,"Beelzebub",1873,1,.@label$;
 		areamonster .@map$,352,96,362,132,"Hunter Fly",1035,30,.@label$;
 		areamonster .@map$,352,96,362,132,"Steel Chonchon",1042,5,.@label$;
-		areamonster .@map$,352,96,362,132,"Dragon FLy",1091,5,.@label$;
+		areamonster .@map$,352,96,362,132,"Dragon Fly",1091,5,.@label$;
 		areamonster .@map$,352,96,362,132,"Chonchon",1011,5,.@label$;
 		break;
 	case 96:
@@ -1047,9 +1047,9 @@ function	script	F_Tower_Monster	{
 			else if (.@mob_ran == 17) 
 				areamonster .@map$,267,9,277,45,"Wanderer",1208,10,.@label$;
 			else if (.@mob_ran == 18) 
-				areamonster .@map$,267,9,277,45,"Sword Master",1829,15,.@label$;
+				areamonster .@map$,267,9,277,45,"Sword Guardian",1829,15,.@label$;
 			else if (.@mob_ran == 19) 
-				areamonster .@map$,267,9,277,45,"Bow Master",1830,15,.@label$;
+				areamonster .@map$,267,9,277,45,"Bow Guardian",1830,15,.@label$;
 			else if (.@mob_ran == 20) 
 				areamonster .@map$,267,9,277,45,"Kathryne Keyron",1639,15,.@label$;
 			else if (.@mob_ran == 21) 
@@ -1063,7 +1063,7 @@ function	script	F_Tower_Monster	{
 			else if (.@mob_ran == 25) 
 				areamonster .@map$,267,9,277,45,"Cecil Damon",1638,10,.@label$;
 			else if (.@mob_ran == 26) 
-				areamonster .@map$,267,9,277,45,"Bow Master",1830,10,.@label$;
+				areamonster .@map$,267,9,277,45,"Bow Guardian",1830,10,.@label$;
 			else if (.@mob_ran == 27) 
 				areamonster .@map$,267,9,277,45,"Kavach Icarus",1656,30,.@label$;
 			else if (.@mob_ran == 28) 
@@ -1486,7 +1486,7 @@ OnTouch_:
 	set .@i, callfunc("F_GM_NPC","dmc2008",1);
 	next;
 	if (.@i == 1) {
-		mes "This NPC manages the tower from the 26st to the 50th Level.";
+		mes "This NPC manages the tower from the 26th to the 50th Level.";
 		mes "Please enter the Level number to open.";
 		mes "(i.g.: 26F->26, 50F->50)";
 		input .@input,26,50;
@@ -1867,7 +1867,7 @@ OnEnable:
 	set .@map$, instance_mapname("5@tower");
 	monster .@map$,72,93,"Thorny Skeleton",1958,1;
 	monster .@map$,70,87,"Thorn of Magic",1960,1;
-	monster .@map$,68,83,"Thorn of Pureness",1961,1;
+	monster .@map$,68,83,"Thorn of Purification",1961,1;
 	monster .@map$,70,80,"Thorny Skeleton",1958,1;
 	monster .@map$,74,81,"Thorn of Magic",1960,1;
 	monster .@map$,78,72,"Thorn of Magic",1960,1;
@@ -1875,10 +1875,10 @@ OnEnable:
 	monster .@map$,78,84,"Thorn of Recovery",1959,1;
 	monster .@map$,85,72,"Thorn of Magic",1960,1;
 	monster .@map$,91,74,"Thorny Skeleton",1958,1;
-	monster .@map$,79,77,"Thorn of Pureness",1961,1;
+	monster .@map$,79,77,"Thorn of Purification",1961,1;
 	monster .@map$,82,80,"Thorn of Recovery",1959,1;
 	monster .@map$,87,83,"Thorn of Recovery",1959,1;
-	monster .@map$,80,92,"Thorn of Pureness",1961,1;
+	monster .@map$,80,92,"Thorn of Purification",1961,1;
 	monster .@map$,81,89,"Thorny Skeleton",1958,1;
 	monster .@map$,85,93,"Thorn of Magic",1960,1;
 	monster .@map$,86,90,"Thorn of Recovery",1959,1;
@@ -1886,19 +1886,19 @@ OnEnable:
 	monster .@map$,91,87,"Thorn of Magic",1960,1;
 	monster .@map$,95,94,"Thorn of Magic",1960,1;
 	monster .@map$,91,96,"Thorny Skeleton",1958,1;
-	monster .@map$,90,82,"Thorn of Pureness",1961,1;
+	monster .@map$,90,82,"Thorn of Purification",1961,1;
 	monster .@map$,96,98,"Thorn of Magic",1960,1;
 	monster .@map$,83,76,"Thorny Skeleton",1958,1;
 	monster .@map$,74,85,"Thorny Skeleton",1958,1;
 	switch(rand(1,3)) {
 		case 1: monster .@map$,82,85,"Thorny Skeleton",1958,1; break;
 		case 2: monster .@map$,82,85,"Thorn of Magic",1960,1; break;
-		case 3: monster .@map$,82,85,"Thorn of Pureness",1961,1; break;
+		case 3: monster .@map$,82,85,"Thorn of Purification",1961,1; break;
 	}
 	switch(rand(1,3)) {
 		case 1: monster .@map$,84,85,"Thorny Skeleton",1958,1; break;
 		case 2: monster .@map$,84,85,"Thorn of Magic",1960,1; break;
-		case 3: monster .@map$,84,85,"Thorn of Pureness",1961,1; break;
+		case 3: monster .@map$,84,85,"Thorn of Purification",1961,1; break;
 	}
 	end;
 }
@@ -2135,7 +2135,7 @@ OnMyMobDead:
 		switch(select("Make a Two-Handed Sword.:No, thanks.")) {
 		case 1:
 			mes "[Lost Souls]";
-			mes "If it is already upgraded or has a card inside, those effects will be disappear. Is this ok with you?";
+			mes "If it is already upgraded or has a card inside, those effects will disappear. Is this ok with you?";
 			next;
 			switch(select("It's fine with me. Please make one.:No way!")) {
 			case 1:
