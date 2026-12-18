@@ -154,7 +154,7 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   "Doom Prayers Executive" (`quests_15_1` 6623).
 - **Content bugs from wave 3: fixed 2026-12-18** (commit 48e214b). `academy.txt`: `.@count[i]`, four
   quiz answers that never scored, he/she in the quiz story, and the "Quite Trainee" header (now Quiet;
-  no script refers to it, but the client's `SystemEN/Navi_Data.lub` still says "Quite").
+  no script refers to it, `SystemEN/Navi_Data.lub` still says "Quite", but the client never loads it).
   `eden/41-55.txt`: the Phen, Orc Skeleton, Zenorc and Mummy missions are in the menu.
   `archbishop.txt`: the `delitem` amount, and Dayan "in Umbala". `2004_headgears.txt`: speaker tag.
   `adven_boards.txt`: Anolian key (placeholder tip text) and Ghostring's description. Checked by a
@@ -211,7 +211,12 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   to them, and 11 item names in `db/re/item_db_*.yml`. Client item names were rebuilt and installed (backup
   `translation_kit/out/itemInfo_true.before_swordsman.lub`); 7 of the 11 exist in the client. The map server load
   was clean. Left alone: `quest_db` titles ("Job Change to Swordman", "Cursed Swordman", "Evidence of Fighting the
-  Utans"), and the client's `SystemEN/Navi_Data.lub`, which still says "Swordman Trainer/Assistant/Guild".
+  Utans").
+  - **Client text: done the same day.** Job name, messages, map names, quest text, item descriptions, tips and
+    books, in `System/` and `new.grf`. Details and backups: the client's `SystemEN/HANDOFF.md`. Not yet checked in
+    game.
+  - **The client's navigation search (NPC, monster, map names) is still Korean**, in `data.grf`'s
+    `navi_*_krpri.lub`. `SystemEN/Navi_Data.lub` is never loaded. Relevant to the quest guidance milestone.
 - **No equipment breakage (user's decision, 2026-12-18).** A failed refine, enchant, slot or reset uses up the
   materials and zeny, and the equipment stays as it was. Checked by a clean build and map server load only;
   nothing was tried in game.

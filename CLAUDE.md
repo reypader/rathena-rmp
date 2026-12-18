@@ -58,10 +58,13 @@ Read `SystemEN/CLAUDE.md` and `SystemEN/HANDOFF.md` there before touching client
 - Skill names: since 2026-12-15 generated from this repo's `db/re/skill_db.yml` `Description` by
   `translation_kit/gen_rathena_skills.py` and patched into `new.grf` (it overrides `data.grf`). After
   changing a `Description:` here, rerun `build` and reinstall (see the client's `SystemEN/HANDOFF.md`).
-- Job and monster names are inside the GRFs too (`new.grf`, then `data.grf`;
-  `data\luafiles514\lua files\...`). They haven't been extracted or audited yet.
-- Quest text and navigation data: `System/OngoingQuestInfoList_True.lub`,
-  `RecommendedQuestInfoList*.lub`, `SystemEN/Navi_Data.lub`.
+- Job names are in `new.grf` (`data\luafiles514\lua files\datainfo\pcjobname.lub`). Monster names are inside the
+  GRFs too and haven't been audited.
+- Quest text: `System/OngoingQuestInfoList_True.lub`, `RecommendedQuestInfoList*.lub`, and `questid2display.txt`
+  in `new.grf`. Navigation data: `data.grf`'s `navigation\navi_*_krpri.lub`, still Korean
+  (`SystemEN/Navi_Data.lub` is never loaded).
+- House spellings "Swordsman" and "Wootan" are applied on both sides (client: `build.lua` and
+  `gen_spelling_grf.py`).
 
 ## Current milestone
 Work through these in order:
