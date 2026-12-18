@@ -1816,7 +1816,7 @@ izlude,207,167,3	script	Arena#iz	4_BULLETIN_BOARD2,3,3,{
 				mes "Muahahaha.";
 				cutin "nov_lumin03.bmp", 2;
 				next;
-				switch(select("Are you kidding me?!", "Where's the treasure?") == 1) {
+				if (select("Are you kidding me?!", "Where's the treasure?") == 1) {
 					mes "[Lumin]";
 					mes "No...";
 					mes "Meeting three times in one day must be destiny.";
