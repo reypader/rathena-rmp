@@ -154,7 +154,7 @@ dew_in01,22,48,3	script	Sage Kasyapa#dew	541,{
 		mes "And also the sparkling light...";
 		next;
 		mes "[Sage Kasyapa]";
-		mes "The symbol of Dayak Tribe";
+		mes "The symbol of Jaty Tribe";
 		mes "and a famous mystical creature.";
 		mes "Find 15 of ^006400Cendrawasih Feather^000000";
 		mes "and bring them to Chief ^0000FFPaiko^000000.";
@@ -307,7 +307,7 @@ dew_in01,15,49,4	script	Tribal Chief Paiko#dew	540,{
 			mes "It seems that you have yet to find the materials to make the ^006400Jaty Crown^000000.";
 			next;
 			mes "[Tribal Chief Paiko]";
-			mes "The symbol of the Dayak Tribe is also a famous mystical creature.";
+			mes "The symbol of the Jaty Tribe is also a famous mystical creature.";
 			mes "Find 15 ^006400Cendrawasih Feather^000000s and bring them to me.";
 			close;
 		}
@@ -573,7 +573,7 @@ dew_fild01,185,300,6	script	Tribe Manager#dew	541,{
 	mes "I didn't know that there was";
 	mes "such an effort being put forth";
 	mes "and that you took a key role in the effort...";
-	mes "You are the hero of the^8B4513Jaty Tribe^000000.";
+	mes "You are the hero of the ^8B4513Jaty Tribe^000000.";
 	next;
 	mes "[Tribe Manager]";
 	mes "Wow~ the savory scent of";
@@ -593,7 +593,7 @@ dew_fild01,185,300,6	script	Tribe Manager#dew	541,{
 	next;
 	mes "[Tribe Manager]";
 	mes "But with new culture and foreigners flowing in";
-	mes "^8B4513Dewata Island^000000 has became a tourist attraction and we have lost touch with them.";
+	mes "^8B4513Dewata Island^000000 has become a tourist attraction and we have lost touch with them.";
 	next;
 	mes "[Tribe Manager]";
 	mes "The tourist attraction has expanded continuously but the reason it hasn't influenced us here is due to this small temple which I am managing.";
@@ -809,7 +809,7 @@ dewata,109,262,4	script	Memo#dew_drink	534,{
 		next;
 		mes "[Memo]";
 		mes "Especially this traditional wine, which has been made for four generations! But ^FF0000Ark^000000 is short of supply.";
-		mes "Ark needs ^0000FFPalm Oils^000000, made from Oil Palm Fruit.";
+		mes "Ark needs ^0000FFPalm Oils^000000, made from Palm Oil Fruit.";
 		next;
 		mes "[Memo]";
 		mes "Unfortunately, we haven't been getting ^0000FFPalm Oil^000000 from the Jaty tribe village lately.";
@@ -817,7 +817,7 @@ dewata,109,262,4	script	Memo#dew_drink	534,{
 		next;
 		select("Sounds like a big problem.");
 		mes "[Memo]";
-		mes "It is more of a problem than you think. Sales are credit, but if we do not make due today, we'll lose the credit, the ingredients, and the tourists who do not get the Ark. So it's quite damaging.";
+		mes "It is more of a problem than you think. Sales are credit, but if we do not make do today, we'll lose the credit, the ingredients, and the tourists who do not get the Ark. So it's quite damaging.";
 		next;
 		mes "[Memo]";
 		mes "... ...";
@@ -1116,7 +1116,7 @@ dew_fild01,114,275,4	script	Lero#dew_drink	536,{
 		mes "Find Poby.";
 		next;
 		mes "[Lero]";
-		mes "Poby might in ^0000FFPalm Forest^000000. The crop is best at the southern part of the forest.";
+		mes "Poby might be in ^0000FFPalm Forest^000000. The crop is best at the southern part of the forest.";
 		set dew_drink,2;
 		changequest 5035,5036;
 		close;
@@ -1148,7 +1148,7 @@ dew_fild01,114,275,4	script	Lero#dew_drink	536,{
 		mes "Hmm... Sorry I couldn't get the Palm Oil right now.";
 		next;
 		mes "[Lero]";
-		mes "Will you deliver the message to Mr. Memo that it is impossible to get the oil due do to a lack of ingredients?";
+		mes "Will you deliver the message to Mr. Memo that it is impossible to get the oil due to a lack of ingredients?";
 		mes "No artisans can create anything without ingredients.";
 		next;
 		select("Why don't I get the ingredients?");
@@ -1551,7 +1551,7 @@ dew_fild01,259,48,4	script	Poby#dew_drink	538,{
 		break;
 	case 6:
 	case 7:
-		mes "a ^FF0000Great Leaf^000000 falls out.";
+		mes "a ^FF0000Huge Leaf^000000 falls out.";
 		getitem 7198,1; //Great_Leaf
 		break;
 	case 8:
@@ -1564,7 +1564,7 @@ dew_fild01,259,48,4	script	Poby#dew_drink	538,{
 	case 11:
 	case 12:
 	case 13:
-		mes "an ^0000FFOil Palm Fruit^000000 falls out.";
+		mes "an ^0000FFPalm Oil Fruit^000000 falls out.";
 		getitem 6402,1; //Oil_Palm_F
 		break;
 	case 14:
@@ -1586,14 +1586,14 @@ dew_fild01,259,48,4	script	Poby#dew_drink	538,{
 	case 10:
 	case 17:
 		if (countitem(6402) <= .@count-5) {
-			mes "tons of ^0000FFOil Palm Fruit^000000 crashes down from the tree.";
+			mes "tons of ^0000FFPalm Oil Fruit^000000 crashes down from the tree.";
 			getitem 6402,1; //Oil_Palm_F
 			getitem 6402,1; //Oil_Palm_F
 			getitem 6402,1; //Oil_Palm_F
 			getitem 6402,1; //Oil_Palm_F
 			getitem 6402,1; //Oil_Palm_F
 		} else {
-			mes "an ^0000FFOil Palm Fruit^000000 falls out.";
+			mes "an ^0000FFPalm Oil Fruit^000000 falls out.";
 			getitem 6402,1; //Oil_Palm_F
 		}
 		break;
@@ -1972,7 +1972,7 @@ dew_fild01,127,240,4	script	Gatti#weapon	813,{
 		next;
 		if (countitem(6403) < 100 || countitem(999) < 20 || countitem(984) < 10 || countitem(6404) < 1) {
 			mes "[Gatti]";
-			mes "Hmm... I need more of those. If my ship didn't get wrecked, I could made it on my own, but...";
+			mes "Hmm... I need more of those. If my ship didn't get wrecked, I could have made it on my own, but...";
 			next;
 			mes "- Gatti mumbles to himself. -";
 			next;
@@ -1991,7 +1991,7 @@ dew_fild01,127,240,4	script	Gatti#weapon	813,{
 		emotion ET_PROFUSELY_SWEAT;
 		next;
 		mes "[Gatti]";
-		mes "I finished making the weapon. This is called Caress according to the blueprint.";
+		mes "I finished making the weapon. This is called Keris according to the blueprint.";
 		next;
 		mes "[Gatti]";
 		mes "I keep finding new stuffs when I lay my eyes on this blueprint.";
@@ -2009,8 +2009,8 @@ dew_fild01,127,240,4	script	Gatti#weapon	813,{
 	} else if (dew_weapon >= 7) {
 		mes "[Gatti]";
 		mes "You're "+strcharinfo(0)+",";
-		mes "So, how's the Caress that I made you?";
-		switch(select("It's great!:I need another Caress.:Can I make it stronger?")) {
+		mes "So, how's the Keris that I made you?";
+		switch(select("It's great!:I need another Keris.:Can I make it stronger?")) {
 		case 1:
 			mes "[Gatti]";
 			mes "Yes, yes of course it's great.";
@@ -2021,10 +2021,10 @@ dew_fild01,127,240,4	script	Gatti#weapon	813,{
 			if (countitem(6404)) {
 				if (countitem(6403) < 70 || countitem(984) < 10 || countitem(999) < 20 || countitem(6404) < 1) {
 					mes "[Gatti]";
-					mes "You only have a Hilt. You'll need to bring me 10 Oridecon, 20 Steel, and 70 Comodo Leather.";
+					mes "You only have a Keris Hilt. You'll need to bring me 10 Oridecon, 20 Steel, and 70 Comodo Leather.";
 					next;
 					mes "[Gatti]";
-					mes "If you bring them, I'll make a brand new Caress.";
+					mes "If you bring them, I'll make a brand new Keris.";
 					close;
 				}
 				mes "[Gatti]";
@@ -2035,7 +2035,7 @@ dew_fild01,127,240,4	script	Gatti#weapon	813,{
 				emotion ET_PROFUSELY_SWEAT;
 				next;
 				mes "[Gatti]";
-				mes "Here is the Caress! Ask me any time.";
+				mes "Here is the Keris! Ask me any time.";
 				delitem 6403,70; //Comodo_L
 				delitem 999,20; //Steel
 				delitem 984,10; //Oridecon
@@ -2045,17 +2045,17 @@ dew_fild01,127,240,4	script	Gatti#weapon	813,{
 			} else {
 				if (countitem(6403) < 50 || countitem(7201) < 1) {
 					mes "[Gatti]";
-					mes "You want me to make one more Caress for you? In that case I need a Hilt. 50 Comodo Leather, and 1 Log. These are what I need to make a Hilt.";
+					mes "You want me to make one more Keris for you? In that case I need a Keris Hilt. 50 Comodo Leather, and 1 Log. These are what I need to make a Hilt.";
 					close;
 				}
 				mes "[Gatti]";
-				mes "You brought the material for the Hilt. I'll make it right away.";
+				mes "You brought the material for the Keris Hilt. I'll make it right away.";
 				next;
 				mes "[Gatti]";
 				mes "Put this here, and process it like this...";
 				next;
 				mes "[Gatti]";
-				mes "Here you go. I can make a Caress if you bring me 10 Oridecon, 20 Steel, and 70 Comodo Leather.";
+				mes "Here you go. I can make a Keris if you bring me 10 Oridecon, 20 Steel, and 70 Comodo Leather.";
 				delitem 6403,50; //Comodo_L
 				delitem 7201,1; //Log
 				getitem 6404,1; //Caress_H
@@ -2066,27 +2066,27 @@ dew_fild01,127,240,4	script	Gatti#weapon	813,{
 			mes "So, you want to reinforce your weapon? The weapon gets broken from time to time during the process, but it doesn't happen that often.";
 			if(select("Please reinforce the weapon.:May be next time.") == 2) {
 				mes "[Gatti]";
-				mes "Whenever you want to reinforce the Caress, just bring me the Caress and 100,000 zeny.";
+				mes "Whenever you want to reinforce the Keris, just bring me the Keris and 100,000 zeny.";
 				close;
 			}
 			mes "[Gatti]";
-			mes "If you want to do it, I'll have to tell you some cautionary things before reinforcing the Caress.";
+			mes "If you want to do it, I'll have to tell you some cautionary things before reinforcing the Keris.";
 			next;
 			mes "[Gatti]";
-			mes "^FF0000First!^009977 I need 1 Caress and 100,000 zeny to reinforce the Caress. As you know, I don't have any money right now because my ship got wrecked.^000000";
+			mes "^FF0000First!^009977 I need 1 Keris and 100,000 zeny to reinforce the Keris. As you know, I don't have any money right now because my ship got wrecked.^000000";
 			next;
 			mes "[Gatti]";
-			mes "^FF0000Second!^009977 If you have a Caress that is refined or inserted with cards in your inventory which you don't want to reinforce, it could get destroyed or it's upgrades can get changed during the reinforcing process.";
+			mes "^FF0000Second!^009977 If you have a Keris that is refined or inserted with cards in your inventory which you don't want to reinforce, it could get destroyed or its upgrades can get changed during the reinforcing process.";
 			next;
 			mes "[Gatti]";
-			mes "If you don't want that to happen, put the refined Caress elsewhere before the reinforcing.^000000";
+			mes "If you don't want that to happen, put the refined Keris elsewhere before the reinforcing.^000000";
 			next;
 			mes "[Gatti]";
 			mes "^FF0000Third!^009977 Sometimes reinforcing fails. The weapon doesn't get destroyed every time you fail. However you should know that the weapon gets destroyed from time to time if you fail.^000000";
 			next;
 			if(select("Please reinforce the weapon.:Maybe next time.") == 2) {
 				mes "[Gatti]";
-				mes "Whenever you want to reinforce the Caress, just bring me the Caress and 100,000 zeny.";
+				mes "Whenever you want to reinforce the Keris, just bring me the Keris and 100,000 zeny.";
 				close;
 			}
 			break;
@@ -2094,7 +2094,7 @@ dew_fild01,127,240,4	script	Gatti#weapon	813,{
 
 		if (countitem(13067) < 1 || Zeny < 100000) {
 			mes "[Gatti]";
-			mes "You don't have all the materials. It's impossible to reinforce if you don't have them all. If you want to reinforce, bring 100,000 zeny and 1 Caress.";
+			mes "You don't have all the materials. It's impossible to reinforce if you don't have them all. If you want to reinforce, bring 100,000 zeny and 1 Keris.";
 			close;
 		}
 		specialeffect2 EF_REPAIRWEAPON;
@@ -2212,7 +2212,7 @@ dew_fild01,127,240,4	script	Gatti#weapon	813,{
 		}
 		getitem2 13067,1,1,0,0,0,0,.@s3,.@s4;
 		mes "[Gatti]";
-		mes "Reinforcing the Caress has been successful. See you later.";
+		mes "Reinforcing the Keris has been successful. See you later.";
 		close;
 	}
 }
