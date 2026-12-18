@@ -85,7 +85,7 @@ prt_in,38,104,4	script	Valerie	811,{
 		close;
 	case 2:
 		mes "[Valerie]";
-		mes "Are you sure you want to intialize it and start over?";
+		mes "Are you sure you want to initialize it and start over?";
 		next;
 		if(select("Nope:Yes, I want to start completely over") == 1) {
 			mes "[Valerie]";
@@ -103,15 +103,15 @@ prt_in,38,104,4	script	Valerie	811,{
 		mes "[Valerie]";
 		mes "It seems that there are a sea of people who seemed to be cursed of not being able to get a significant other after going through with this. Are you still okay with this? ";
 		next;
-		if(select("Nope:I still want to intialize.") == 1) {
+		if(select("Nope:I still want to initialize.") == 1) {
 			mes "[Valerie]";
 			mes "I understand. I will see you next time.";
 			close;
 		}
 		mes "[Valerie]";
-		mes "In extreme cases, some become crippled and can get ulcers. Do you still want to intilize former processes?";
+		mes "In extreme cases, some become crippled and can get ulcers. Do you still want to initialize former processes?";
 		next;
-		if(select("Nope:Please intilize the former processes") == 1) {
+		if(select("Nope:Please initialize the former processes") == 1) {
 			mes "[Valerie]";
 			mes "I understand. I will see you next time";
 			close;
@@ -128,7 +128,7 @@ prt_in,38,104,4	script	Valerie	811,{
 		if (countitem(2796) || countitem(2797)) {
 			if (isequipped(2796) || isequipped(2797)) {
 				mes "[Valerie]";
-				mes "Please talk to me after your replace all Magical Stones.";
+				mes "Please talk to me after you replace all Magical Stones.";
 				close;
 			}
 			setarray .@items[0], 2796, 2797, 6152, 6151; //Magical_Stone,Magical_Stone_,Glittering_Crystal,Peice_Of_Great_Bradium

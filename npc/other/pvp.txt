@@ -289,7 +289,7 @@ function	script	F_PVP_FSRS	{
 		setarray .@lvl[0], getarg(0), getarg(1);
 		if (BaseLevel < .@lvl[0] || BaseLevel > .@lvl[1]) {
 			mes "[PVP Fight Square Reception Staff]";
-			mes "Sorry, but you base level has to be between LV "+ .@lvl[0] +" and LV "+ .@lvl[1] +".";
+			mes "Sorry, but your base level has to be between LV "+ .@lvl[0] +" and LV "+ .@lvl[1] +".";
 			close;
 		}
 	}
@@ -366,12 +366,12 @@ OnInit:
 //============================================================ 
 -	script	Spectator's Entrance#dum::PVPSpectator	-1,{
 	if (countitem(7029) == 0) {
-		mes "[PVP Compete Square Register Staff]";
+		mes "[PVP Combat Square Register Staff]";
 		mes "This is the entrance for viewers.";
 		mes "For details about players entrance please proceed to the Register Staff on your left.";
 		close;
 	}
-	if (select("Compete Square one:Cancel") == 1) {
+	if (select("Combat Square one:Cancel") == 1) {
 		mes "[PVP Combat Square Register Staff]";
 		mes "You got it, thanks for participating. Have fun!";
 		close2;
@@ -386,7 +386,7 @@ OnInit:
 	close;
 
 OnInit:
-	waitingroom "Compete Square viewer's entrance",0;
+	waitingroom "Combat Square viewer's entrance",0;
 	end;
 }
 pvp_room,62,85,4	duplicate(PVPSpectator)	Spectator's Entrance#1	105

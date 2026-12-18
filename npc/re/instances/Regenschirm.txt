@@ -458,7 +458,7 @@ OnInstanceInit:
 		sleep2 3000;
 		npctalk "Goni : ... Me too.",.@gonie$;
 		sleep2 3000;
-		npctalk "Est : There were couple of researchers left in the labs, I'll go bring them along. I'll be waiting.",.@erst$;
+		npctalk "Est : There were a couple of researchers left in the labs, I'll go bring them along. I'll be waiting.",.@erst$;
 		sleep2 3000;
 		npctalk "Est : Alright, Goni. You go to the main lobby first and secure the road. I'll take the others at the conference room.",.@erst$;
 		sleep2 3000;
@@ -478,7 +478,7 @@ OnInstanceInit:
 	if (select("Enter.:Wait.") == 2) {
 		mes "[Aas]";
 		mes "Please speak to me when you're ready.";
-		mes "I don't know why, but it's tightly closed;. It takes some time to maintain access.";
+		mes "I don't know why, but it's tightly closed. It takes some time to maintain access.";
 		next;
 		mes "[Aas]";
 		mes "As confirmed by the security system, nothing is being detected on the inside...";
@@ -785,7 +785,7 @@ OnTouch:
 
 1@rgsr,37,126,0	script	Researcher#rgsr_dum00	4_F_SCIENCE,{
 	mes "[Detained Researcher]";
-	mes "Why do I have to feed this traitors?";
+	mes "Why do I have to feed these traitors?";
 	close;
 }
 

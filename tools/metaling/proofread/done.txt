@@ -397,3 +397,15 @@ npc/quests/quests_rachel.txt
 npc/airports/rachel.txt
 npc/cities/rachel.txt
 npc/re/guides/guides_rachel.txt
+npc/merchants/quivers.txt
+npc/merchants/refine.txt
+npc/merchants/renters.txt
+npc/other/pvp.txt
+npc/re/instances/Regenschirm.txt
+npc/re/jobs/2e/rebellion.txt
+npc/re/jobs/3-1/ranger.txt
+npc/re/jobs/repair.txt
+npc/re/merchants/quivers.txt
+npc/re/merchants/refine.txt
+npc/re/merchants/renters.txt
+npc/re/other/pvp.txt

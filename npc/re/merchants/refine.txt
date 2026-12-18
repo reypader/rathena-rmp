@@ -181,7 +181,7 @@ function	script	refinenew	{
 			next;
 			emotion ET_BEST;
 			mes "["+ .@npc_name$ +"]";
-			mes "Good! Succes!!!";
+			mes "Good! Success!!!";
 			mes "I am the best Armsmith.";
 			close;
 		} else {
@@ -335,7 +335,7 @@ function	script	refinenew	{
 	}
 	emotion ET_BEST;
 	mes "["+ .@npc_name$ +"]";
-	mes "Good! Succes!!!";
+	mes "Good! Success!!!";
 	mes "I am the best Blacksmith.";
 	close;
 }
@@ -358,7 +358,7 @@ function	script	refinenew	{
 	mes "Bradium or Carnium.";
 	mes "Just give me 50,000z.";
 	next;
-	switch(select("Oridecon to Bradium.:Elunium to Carnium.:Purified Bradium to Carnium.:No thanks.")) {
+	switch(select("Oridecon to Bradium.:Elunium to Carnium.:Refined Bradium to Carnium.:No thanks.")) {
 	case 1:
 		setarray .@i[0],984,3,6224;  //Oridecon -> Bradium
 		break;
@@ -657,7 +657,7 @@ prt_in,63,69,3	script	Dietrich#ns_prt	4_M_02,{
 		end;
 	case 2:
 		mes "[" + strnpcinfo(1) + "]";
-		mes "We are purifying Elunium Stone or Oridecon Stone, or exchanging them with Bradium or Carnium.";
+		mes "We are purifying Rough Elunium or Rough Oridecon, or exchanging them with Bradium or Carnium.";
 		close2;
 		callshop "barter_refine_1";
 		end;

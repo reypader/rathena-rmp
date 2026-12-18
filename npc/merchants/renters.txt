@@ -106,7 +106,7 @@ prontera,232,318,3	script	Peco Peco Breeder#cru	105,{
 		mes "for you. To rent one";
 		mes "will cost "+.@price+" zeny.";
 		next;
-		switch(select("Rent a PecoPeco:Quit")) {
+		switch(select("Rent a Peco Peco:Quit")) {
 		case 1:
 			if (Zeny < .@price) {
 				mes "[Peco Peco Breeder]";
@@ -120,7 +120,7 @@ prontera,232,318,3	script	Peco Peco Breeder#cru	105,{
 			else if(getskilllv("KN_RIDING") == 0) {
 				mes "[Peco Peco Breeder]";
 				mes "You must first learn";
-				mes "to ride a PecoPeco before";
+				mes "to ride a Peco Peco before";
 				mes "I can rent one to you.";
 				close;
 			}

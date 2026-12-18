@@ -157,7 +157,7 @@ prontera,125,208,5	script	Peco Peco Remover	105,{
 		mes "Would you like to rent a Pushcart or";
 		mes "ride a Mado Gear?";
 		next;
-		switch(select("Rent a Pushcart:Ride a Mado Gear:Buy Emergency Mado Gear:Upgrade Cooling Device:Cancel")) {
+		switch(select("Rent a Pushcart:Ride a Mado Gear:Buy Emergency Magic Gear:Upgrade Cooling Device:Cancel")) {
 		case 1:
 			if (checkcart()) {
 				mes "[Mado Gear Armorer]";
@@ -192,7 +192,7 @@ prontera,125,208,5	script	Peco Peco Remover	105,{
 			close;
 		case 3:
 			mes "[Mado Gear Armorer]";
-			mes "Emergency Mado Gear is really useful for emergency situations and it is sold at 1,000,000 Zeny.";
+			mes "Emergency Magic Gear is really useful for emergency situations and it is sold at 1,000,000 Zeny.";
 			next;
 			if (select("Purchase:Cancel") == 2) {
 				mes "[Mado Gear Armorer]";
@@ -202,12 +202,12 @@ prontera,125,208,5	script	Peco Peco Remover	105,{
 			}
 			if (countitem(23277) > 0) {
 				mes "[Mado Gear Armorer]";
-				mes "I'm sorry, but you already have an Emergency Mado Gear.";
+				mes "I'm sorry, but you already have an Emergency Magic Gear.";
 				close;
 			}
 			if (Zeny < 1000000) {
 				mes "[Mado Gear Armorer]";
-				mes "I'm sorry, but you don't have enough Zeny to purchase the Emergency Mado Gear.";
+				mes "I'm sorry, but you don't have enough Zeny to purchase the Emergency Magic Gear.";
 				close;
 			}
 			Zeny -= 1000000;

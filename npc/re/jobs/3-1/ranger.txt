@@ -406,7 +406,7 @@ tur_dun01,91,169,3	script	Test Instructor#jr02	732,{
 					mes "Good, for now you're qualified for the practical test.";
 					next;
 					mes "[Test Instructor, Teardrop]";
-					mes "Well, before I explain, could you please give me that Dragonfly wing?";
+					mes "Well, before I explain, could you please give me that Wing of Dragonfly?";
 					mes "You've heard the saying, 'in any situation, eating comes first'?";
 					delitem 7064,1; //Dragon_Fly_Wing
 					set job_ranger01,5;
@@ -424,7 +424,7 @@ tur_dun01,91,169,3	script	Test Instructor#jr02	732,{
 			mes "I know that the very basic way to survive might be raising the strength of one's own body. But, I find that sending adventurers is easier for me.";
 			next;
 			mes "[Test Instructor, Teardrop]";
-			mes "So, kill ^0000ff1 Dragon Tail^000000 and bring me ^0000ff1 Dragon Fly Wing^000000.";
+			mes "So, kill ^0000ff1 Dragon Tail^000000 and bring me ^0000ff1 Wing of Dragonfly^000000.";
 			next;
 			mes "[Test Instructor, Teardrop]";
 			mes "If you run out of the provided items, we cannot support more so take care.";
@@ -567,7 +567,7 @@ tur_dun01,91,169,3	script	Test Instructor#jr02	732,{
 					mes "Huh? Where's the bow that I gave you for the practical tests?";
 					next;
 					mes "[Test Instructor, Teardrop]";
-					mes "If you don't return it, I can't cancel you job change request.";
+					mes "If you don't return it, I can't cancel your job change request.";
 					close;
 				}
 			}
@@ -628,7 +628,7 @@ L_Start:
 		}
 		if (countitem(12258)) {
 			mes "[Test Instructor, Teardrop]";
-			mes "What, what is this, a Bombring Capsule.";
+			mes "What, what is this, a Bomb Poring Box.";
 			mes "You shouldn't keep such a dangerous thing!";
 			delitem 12258,countitem(12258); //Bombring_Box
 			next;
@@ -731,7 +731,7 @@ job3_rang01,30,44,3	script	Test Waiting Room#jr_03	88,{
 			mes "Huh? Where's the bow that I gave you for the practical tests?";
 			next;
 			mes "[Test Instructor, Teardrop]";
-			mes "If you don't return it, I can't cancel you job change request.";
+			mes "If you don't return it, I can't cancel your job change request.";
 			close;
 		}
 	}
@@ -760,13 +760,13 @@ job3_rang01,30,44,3	script	Test Waiting Room#jr_03	88,{
 			mes "The 2nd test is to test the mission performance ability and the efficient use of a trap.";
 			next;
 			mes "[Staff DTS]";
-			mes "The attendant receives 10 'Bombring Capsules'. When you consume the Bombring Capsule, a Bombring is summoned near and after the summoning when you reach a certain time, the Bombring explodes.";
+			mes "The attendant receives 10 'Bomb Poring Boxes'. When you consume the Bomb Poring Box, a Bomb Poring is summoned near and after the summoning when you reach a certain time, the Bomb Poring explodes.";
 			next;
 			mes "[Staff DTS]";
-			mes "^0000ffThe Bombring explosion affects you, so be careful not to get involved in the explosion. You need to get rid of the monster by using the Bombring Capsule, accomplish the mission and come out alive.^000000";
+			mes "^0000ffThe Bomb Poring explosion affects you, so be careful not to get involved in the explosion. You need to get rid of the monster by using the Bomb Poring Box, accomplish the mission and come out alive.^000000";
 			next;
 			mes "[Staff DTS]";
-			mes "The 2nd test progressing time will be about 3 minutes. When you consume all the Bombring Capsules, collect hidden equipment, and survive, you will be sent to the 3rd test field.";
+			mes "The 2nd test progressing time will be about 3 minutes. When you consume all the Bomb Poring Boxes, collect hidden equipment, and survive, you will be sent to the 3rd test field.";
 			next;
 			break;
 		case 3:
@@ -1094,22 +1094,22 @@ OnTimer6000:
 	mapannounce "job3_rang02","Test Supervisor, Caution : The Second Test is about test performance ability and the effective usage of traps.",bc_map,"0x87ceeb"; //FW_NORMAL 12 0 0
 	end;
 OnTimer9000:
-	mapannounce "job3_rang02","Test Supervisor, Caution : When the test begins, you'll recive 'Bombring Caspule's' from a staff member near you, and kill the monsters in your way.",bc_map,"0x87ceeb"; //FW_NORMAL 12 0 0
+	mapannounce "job3_rang02","Test Supervisor, Caution : When the test begins, you'll receive 'Bomb Poring Boxes' from a staff member near you, and kill the monsters in your way.",bc_map,"0x87ceeb"; //FW_NORMAL 12 0 0
 	end;
 OnTimer11000:
-	mapannounce "job3_rang02","Test Supervisor, Caution : When you use a 'Bombring Capsule' a Bombring is summoned near you, and after 3 seconds it will explode.",bc_map,"0x87ceeb"; //FW_NORMAL 12 0 0
+	mapannounce "job3_rang02","Test Supervisor, Caution : When you use a 'Bomb Poring Box' a Bomb Poring is summoned near you, and after 3 seconds it will explode.",bc_map,"0x87ceeb"; //FW_NORMAL 12 0 0
 	end;
 OnTimer14000:
-	mapannounce "job3_rang02","Test Supervisor, Caution : The explosive range of the Bombring is a 5x5 cell around the Bombring, so be careful not to be caught in the explosion.",bc_map,"0xffb6c1"; //FW_NORMAL 12 0 0
+	mapannounce "job3_rang02","Test Supervisor, Caution : The explosive range of the Bomb Poring is a 5x5 cell around the Bomb Poring, so be careful not to be caught in the explosion.",bc_map,"0xffb6c1"; //FW_NORMAL 12 0 0
 	end;
 OnTimer17000:
-	mapannounce "job3_rang02","Test Supervisor, Caution : Whilst progressing, if you complete the mission given by an staff member come and see me, then you will pass the 2nd practical test!",bc_map,"0x87ceeb"; //FW_NORMAL 12 0 0
+	mapannounce "job3_rang02","Test Supervisor, Caution : Whilst progressing, if you complete the mission given by a staff member come and see me, then you will pass the 2nd practical test!",bc_map,"0x87ceeb"; //FW_NORMAL 12 0 0
 	end;
 OnTimer20000:
-	mapannounce "job3_rang02","Test Supervisor, Caution : Oh! When you come and see me, all 'Bombring Capsules' have to been used up.",bc_map,"0xffb6c1"; //FW_NORMAL 12 0 0
+	mapannounce "job3_rang02","Test Supervisor, Caution : Oh! When you come and see me, all 'Bomb Poring Boxes' have been used up.",bc_map,"0xffb6c1"; //FW_NORMAL 12 0 0
 	end;
 OnTimer23000:
-	mapannounce "job3_rang02","Test Supervisor, Caution : The test period will take 3 minutes in total! Copmplete the mission in 3 minutes and stay alive! Then come to see me!",bc_map,"0x87ceeb"; //FW_NORMAL 12 0 0
+	mapannounce "job3_rang02","Test Supervisor, Caution : The test period will take 3 minutes in total! Complete the mission in 3 minutes and stay alive! Then come to see me!",bc_map,"0x87ceeb"; //FW_NORMAL 12 0 0
 	end;
 OnTimer26000:
 	mapannounce "job3_rang02","Test Supervisor, Caution : Well the test begins now!! Start going!!!!!!",bc_map,"0x87ceeb"; //FW_NORMAL 12 0 0
@@ -1181,8 +1181,8 @@ job3_rang02,111,56,3	script	Staff Rust#jr_09	89,{
 			percentheal 100,0;
 			specialeffect2 EF_ABSORBSPIRITS;
 			mes "[Staff Rust]";
-			mes "I'll give you the 'Bombring Capsules.";
-			mes "The 'Bombring Capsules' can be given again only for the one who used it all, so please keep that in mind.";
+			mes "I'll give you the 'Bomb Poring Boxes'.";
+			mes "The 'Bomb Poring Boxes' can be given again only for the one who used it all, so please keep that in mind.";
 			if (countitem(6156)) {
 				getitem 12258,5; //Bombring_Box
 				close;
@@ -1198,7 +1198,7 @@ job3_rang02,111,56,3	script	Staff Rust#jr_09	89,{
 			close;
 		}
 		mes "[Staff Rust]";
-		mes "I'm sorry, but you already have the 'Bombring Capsules', so I cannot provide you with more.";
+		mes "I'm sorry, but you already have the 'Bomb Poring Boxes', so I cannot provide you with more.";
 		close;
 	}
 	mes "[Staff Rust]";
@@ -1288,7 +1288,7 @@ OnTouch_:
 		if (countitem(12258)) {
 			mes "[Test Supervisor, Caution]";
 			mes "No, no!";
-			mes "You need to use all the 'Bombring Capsules'?!";
+			mes "You need to use all the 'Bomb Poring Boxes'?!";
 			next;
 			mes "[Test Supervisor, Caution]";
 			mes "Use it all and come back!";
@@ -1389,7 +1389,7 @@ OnTimer6000:
 	mapannounce "job3_rang02","Test Supervisor, Freeze : From now on, every 3 seconds an 'Egg Bomb' will appear! Look at it carefully, and have your wolf attack the egg bomb to dismantle it!",bc_map,"0x87ceeb"; //FW_NORMAL 12 0 0
 	end;
 OnTimer9000:
-	mapannounce "job3_rang02","Test Supervisor, Freeze : You can control the wolf by pressing the alt key and left click the surface, the wolf then moves to that point! Then you target the bomb and click on more time, it will then attack it!",bc_map,"0x87ceeb"; //FW_NORMAL 12 0 0
+	mapannounce "job3_rang02","Test Supervisor, Freeze : You can control the wolf by pressing the alt key and left click the surface, the wolf then moves to that point! Then you target the bomb and click one more time, it will then attack it!",bc_map,"0x87ceeb"; //FW_NORMAL 12 0 0
 	end;
 OnTimer12000:
 	mapannounce "job3_rang02","Test Supervisor, Freeze : The 'Egg Bombs' will spawn 20 times! Each time you successfully dismantle one, you get 1 point! If you get 10 or more points, you pass the practical test, so go for it! Then I'll start!!!!!",bc_map,"0x87ceeb"; //FW_NORMAL 12 0 0
@@ -1463,7 +1463,7 @@ job3_rang02,251,49,3	script	Test Supervisor#jr_13	732,{
 			mes "Congrats for passing the 2nd practical test! I am the 3rd practical test supervisor Freeze!";
 			next;
 			mes "[Test Supervisor, Freeze]";
-			mes "For the 3rd test, I'll test how much you could use a wolf effectively. When you become a Ranger in the future, you'll learn an wolf!";
+			mes "For the 3rd test, I'll test how much you could use a wolf effectively. When you become a Ranger in the future, you'll learn a wolf!";
 			next;
 			mes "[Test Supervisor, Freeze]";
 			mes "^0000ffThe tester is provided with a disposable Wolf summoning Flute! When you remove egg bombs coming out from here and there by controlling the summoned wolf, you get points!^000000";
@@ -1472,14 +1472,14 @@ job3_rang02,251,49,3	script	Test Supervisor#jr_13	732,{
 			mes "Tester cannot move during the test, and the test completes when all bombs are removed quickly and accurately within the given time only by using a wolf!";
 			next;
 			mes "[Test Supervisor, Freeze]";
-			mes "^0000ffThe way to control an wolf is to press the alt key and left-click the surface, then the wolf moves to the point where you've clicked on!^000000";
+			mes "^0000ffThe way to control a wolf is to press the alt key and left-click the surface, then the wolf moves to the point where you've clicked on!^000000";
 			mes "^0000ffWhen you target the bomb and press one more, it starts to attack!^000000";
 			next;
 			mes "[Test Supervisor, Freeze]";
 			mes "The 3rd test time limit is about 3 minutes, when you get 10 over 20 points, you can pass the practical test!";
 			next;
 			mes "[Test Supervisor, Freeze]";
-			mes "Well, then first get this Wolf' flutes and after summoning the wolf, talk to me!";
+			mes "Well, then first get this Job Change Flute and after summoning the wolf, talk to me!";
 			getitem 12380,1; //Desert_Wolf_Babe_Scroll
 			setquest 8261;
 			close;
@@ -1500,7 +1500,7 @@ job3_rang02,251,49,3	script	Test Supervisor#jr_13	732,{
 			end;
 		}
 		if (countitem(12380) < 1) {
-			mes "Huh?! There's no wolf, no Test Flute, where did you get rid of them?!";
+			mes "Huh?! There's no wolf, no Job Change Flute, where did you get rid of them?!";
 			next;
 			mes "[Test Supervisor, Freeze]";
 			mes "I'll give you one more time specially, so hold yourself together!";
@@ -1513,7 +1513,7 @@ job3_rang02,251,49,3	script	Test Supervisor#jr_13	732,{
 		mes "Ha? What are you doing?";
 		next;
 		mes "[Test Supervisor, Freeze]";
-		mes "Play the Test Flute quickly to summon the wolf and talk to me!";
+		mes "Play the Job Change Flute quickly to summon the wolf and talk to me!";
 		close;
 	}
 	mes "Who are you?";
@@ -1689,7 +1689,7 @@ job3_rang01,90,43,3	script	Ranger Master#jr_29	832,{
 		mes "Good. No falcon and you've used up all your skill points.";
 		next;
 		mes "[Ranger Master, Neveragain]";
-		mes "Okay, before you really change the job into a ranger, I'll ask you on more time.";
+		mes "Okay, before you really change the job into a ranger, I'll ask you one more time.";
 		mes "Do you really want to become a ranger?";
 		next;
 		if(select("No:Yes!") == 1) {

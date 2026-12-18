@@ -81,7 +81,7 @@ geffen_in,110,172,0	script	Christopher#1	63,{
 		mes "[Christopher Guillenrow]";
 		mes "A respectable blacksmith uses fine tools. Ye can become one o'those with me Stuff. Choose anything ye want.";
 		next;
-		switch(select("Mini-Furnace - 150 zeny:Iron Hammer - 1000 zeny:Golden Hammer - 3000 zeny:Oridecon Hammer - 5000 zeny:Cancel.")) {
+		switch(select("Mini Furnace - 150 zeny:Iron Hammer - 1000 zeny:Golden Hammer - 3000 zeny:Oridecon Hammer - 5000 zeny:Cancel.")) {
 		case 1:
 			mes "[Christopher Guillenrow]";
 			mes "It's a much needed tool fer refining metal! So, How many do ye wish to buy? If ye want to quit, just type the number '0.'";
@@ -163,7 +163,7 @@ geffen_in,110,172,0	script	Christopher#1	63,{
 		switch(select("Phracon - 200z.:Emveretarcon - 1000z.:Cancel.")) {
 		case 1:
 			mes "[Christopher Guillenrow]";
-			mes "So, How many do ye wish to buy? If ye dont want anything, just type the number as '0.'";
+			mes "So, How many do ye wish to buy? If ye don't want anything, just type the number as '0.'";
 			next;
 			while(1) {
 				input .@input;
@@ -201,7 +201,7 @@ geffen_in,110,172,0	script	Christopher#1	63,{
 			close;
 		case 2:
 			mes "[Christopher Guillenrow]";
-			mes "So, how many do ye wish to buy? If ye dont want anything at all, just type the number as '0.'";
+			mes "So, how many do ye wish to buy? If ye don't want anything at all, just type the number as '0.'";
 			next;
 			while(1) {
 				input .@input;
@@ -1036,7 +1036,7 @@ function	script	phramain	{
 		else if (.@input < 0 || .@input > 500) {
 			mes "["+ .@npc_name$ +"]";
 			mes "Alright, you can";
-			mes "puchase up to 500.";
+			mes "purchase up to 500.";
 			mes "No more than that,";
 			mes "got it? Good.";
 			next;
@@ -1162,7 +1162,7 @@ function	script	orimain	{
 		mes "Each Enchanted Stone possesses one of the following elemental properties: Earth, Wind, Water and Fire.";
 		next;
 		mes "["+ .@npc_name$ +"]";
-		mes "If someone combines a Enchanted Stone with a weapon while smithing, that weapon will possess the same property as the Stone.";
+		mes "If someone combines an Enchanted Stone with a weapon while smithing, that weapon will possess the same property as the Stone.";
 		next;
 		mes "["+ .@npc_name$ +"]";
 		mes "Needless to say, you need to have some smithing skill to produce this kind of elemental weapon.";

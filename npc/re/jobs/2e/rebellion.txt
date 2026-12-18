@@ -107,7 +107,7 @@ job_gun,78,33,3	script	Suspicious Gunslinger	4_M_JOB_BLACKSMITH,{
 	mes "[Suspicious Gunslinger]";
 	mes "...";
 	next;
-	mes "[Quiet Gunslinger]";
+	mes "[Suspicious Gunslinger]";
 	mes "Don't say I look like a blacksmith you know.";
 	close;
 }
@@ -171,7 +171,7 @@ job_gun,86,29,3	script	Kulbertinov	4_M_REBELLION,{
 		mes "[Kulbertinov]";
 		mes "Hey, how about you join our ranks? At the very last, you won't get shot.";
 		next;
-		select("You want me become a bounty hunter?");
+		select("You want me to become a bounty hunter?");
 		mes "[Kulbertinov]";
 		mes "No, bounty hunting is just a pastime. We're the experts of all the firearms in the world.";
 		next;
@@ -193,7 +193,7 @@ job_gun,86,29,3	script	Kulbertinov	4_M_REBELLION,{
 		}
 		next;
 		mes "[Kulbertinov]";
-		mes "Talk to Enwin Conick. She guides drifting spirits like you to the way of the Rebellion. I'll send word to her. Ah, and don't point your gun at her.";
+		mes "Talk to Elwin Conick. She guides drifting spirits like you to the way of the Rebellion. I'll send word to her. Ah, and don't point your gun at her.";
 		completequest 12340;
 		setquest 12341;// Rebellion Job Change Quest
 		close2;
@@ -226,7 +226,7 @@ job_gun,19,24,3	script	Elwin Conick#1	4_F_REBELLION,{
 	}
 	if (isbegin_quest(12341) == 1) {
 		mes "[Elwin Conick]";
-		mes "Do you to join us Rebellions?";
+		mes "Do you want to join us Rebellions?";
 		next;
 		mes "^0000ffThe short woman with keen eyes stares into your eyes.^000000";
 		next;
@@ -237,7 +237,7 @@ job_gun,19,24,3	script	Elwin Conick#1	4_F_REBELLION,{
 		next;
 		select("WHAT?!");
 		mes "[Elwin Conick]";
-		mes "Do you want join us or not?";
+		mes "Do you want to join us or not?";
 		next;
 		if (select("I give up.:...I'll sign.") == 1) {
 			mes "[Elwin Conick]";
@@ -376,7 +376,7 @@ job_gun,117,46,3	script	Elwin Conick#2	4_F_REBELLION,{
 			mes "You'll be asked to control the furnace controller near the entrance and select 5 standard Steel Artifacts.";
 			next;
 			mes "[Elwin Conick]";
-			mes "You'll then take them to the next Assembly Room and assemble them info a firearm. You'll be given 3 minutes to do all that. You'd better be fast and focused, or you will fail the test.";
+			mes "You'll then take them to the next Assembly Room and assemble them into a firearm. You'll be given 3 minutes to do all that. You'd better be fast and focused, or you will fail the test.";
 			next;
 			mes "[Elwin Conick]";
 			mes "I'll be in the next room, waiting for you to bring me a complete firearm. To check the elapsed time, you'll be transformed into a different job. ^0000ffIf you pass 3 minutes and turn back to normal, go back to me and start the test again.^000000.";
@@ -646,7 +646,7 @@ job_gun,120,138,3	script	Ivan Sidorenko#1	4_M_REBELLION,{
 		}
 		else if (.@j_r_c == 5) {
 			mes "[Ivan Sidorenko]";
-			mes "You accurate enough, but you took too much time. Slow Rebellions don't survive long enough.";
+			mes "You're accurate enough, but you took too much time. Slow Rebellions don't survive long enough.";
 		}
 		else if (.@j_r_c < 5) {
 			mes "[Ivan Sidorenko]";
