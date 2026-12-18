@@ -241,7 +241,7 @@ yuno_in01,35,179,4	script	Pub Master#kh	46,5,5,{
 			mes "Alright, let me get";
 			mes "you a glass of beer on";
 			mes "tap. There you are, this";
-			mes "is out special Schwaltz Beer.";
+			mes "is our special Schwaltz Beer.";
 			next;
 			mes "^3355FF*Gulp gulp gulp*^000000";
 			percentheal 5,-5;
@@ -287,7 +287,7 @@ yuno_in01,35,179,4	script	Pub Master#kh	46,5,5,{
 			mes "Alright, let me get";
 			mes "you a glass of beer on";
 			mes "tap. There you are, this";
-			mes "is out special Schwaltz Beer.";
+			mes "is our special Schwaltz Beer.";
 			next;
 			mes "^3355FF*Gulp gulp gulp*^000000";
 			percentheal 5,-5;
@@ -318,7 +318,7 @@ yuno_in01,35,179,4	script	Pub Master#kh	46,5,5,{
 			mes "I'm sorry, it's just that one";
 			mes "of my employees had an";
 			mes "accident and was pretty hurt,";
-			mes "so I have nodoby that can";
+			mes "so I have nobody that can";
 			mes "deliver this merchandise.";
 			next;
 			mes "[Vandt]";
@@ -383,7 +383,7 @@ yuno_in01,35,179,4	script	Pub Master#kh	46,5,5,{
 		mes "[Vandt]";
 		mes "Please deliver that bottle";
 		mes "of Wine I gave you to Mrs.";
-		mes "Mrs. ^ff0000Lecollane^000000, who should be";
+		mes "^ff0000Lecollane^000000, who should be";
 		mes "inside the Kiel Hyre Academy.";
 		mes "Hurry and get it to her before she";
 		mes "can complain about the delivery.";
@@ -445,7 +445,7 @@ OnTouch:
 		mes "Arrrggghhh...";
 		mes "This can't be good...";
 		mes "This isn't good at all!";
-		mes "What am I suposed to do?";
+		mes "What am I supposed to do?";
 		set KielHyreQuest,1;
 		close;
 	} 
@@ -553,7 +553,7 @@ lighthalzen,366,299,4	script	Windmill Owner#kh	46,{
 		mes "Put your junk in Kafra Storage";
 		mes "if you expect me to give you";
 		mes "anything. That's why you came";
-		mes "here to the miss, didn't you?";
+		mes "here to the mill, didn't you?";
 		close;
 	}
 	if (KHToastGirlEnd < 1) {
@@ -599,7 +599,7 @@ lighthalzen,366,299,4	script	Windmill Owner#kh	46,{
 			mes "......";
 			mes "Um, okay, well, if";
 			mes "you need something,";
-			mes "just hollar, I guess.";
+			mes "just holler, I guess.";
 			mes "Cuts, Cutz where are you?";
 			mes "You'd better not be goofing off!";
 			close;
@@ -774,7 +774,7 @@ yuno_fild08,158,194,6	script	Security Guard#1::KHAGuard	852,{
 		case 2:
 			mes "[Security Guard]";
 			mes "If you don't have";
-			mes "an appoointment, then";
+			mes "an appointment, then";
 			mes "don't loiter around in";
 			mes "front of the academy!";
 			close;
@@ -915,7 +915,7 @@ kh_school,176,60,4	script	Lady#kh	101,{
 		}
 	}
 	else if (KielHyreQuest == 4) {
-		mes "[Mrs Lecollane]";
+		mes "[Mrs. Lecollane]";
 		mes "Well, our business is";
 		mes "completed, so would you";
 		mes "please leave the campus";
@@ -1046,7 +1046,7 @@ kh_school,179,39,0	script	Cute Student#kh	895,{
 			mes "all of these ingredients?";
 			next;
 			mes "[Elly]";
-			mes "^3355FF1 Wine^000000,";
+			mes "^3355FF1 Culinary Wine^000000,";
 			mes "^3355FF7 Milks^000000,";
 			mes "^3355FF5 Cacaos^000000,";
 			mes "^3355FF2 Cheeses^000000,";
@@ -1086,7 +1086,7 @@ kh_school,179,39,0	script	Cute Student#kh	895,{
 			mes "quickly bake some cookies~";
 			next;
 			mes "[Elly]";
-			mes "^3355FF1 Wine^000000,";
+			mes "^3355FF1 Culinary Wine^000000,";
 			mes "^3355FF7 Milks^000000,";
 			mes "^3355FF5 Cacaos^000000,";
 			mes "^3355FF2 Cheeses^000000,";
@@ -1318,7 +1318,7 @@ kh_school,179,39,0	script	Cute Student#kh	895,{
 			mes "blood, but he's taken";
 			mes "care of me ever since";
 			mes "I lost my parents. Oh,";
-			mes "Grandapa, where are you?";
+			mes "Grandpa, where are you?";
 			mes "I'm getting so worried!";
 			break;
 		case 2:
@@ -1602,8 +1602,8 @@ kh_school,178,180,4	script	Elly	895,{
 				mes ".............";
 				next;
 				mes "^3355FFAs soon as you said those";
-				mes "words, a ^000000Small Golden Key^3355FF";
-				mes "and a ^000000Button^3355FF drop from Elly's";
+				mes "words, a ^000000Golden Key^3355FF";
+				mes "and a ^000000Luxurious Button^3355FF drop from Elly's";
 				mes "hands. It looks like she woke";
 				mes "up, but only for an instant.^000000";
 				getitem 7493,1; //Golden_Key
@@ -1640,14 +1640,14 @@ kh_school,178,180,4	script	Elly	895,{
 			mes "^3355FFIt looks like Elly's";
 			mes "Golden Key might fit";
 			mes "into the keyhole on the";
-			mes "Grey Box you found inside";
+			mes "Steel Box you found inside";
 			mes "Kiel Hyre's Cottage.^000000";
 			next;
 			mes "^3355FFYou successfully open the";
-			mes "Grey Box with the Golden Key,";
+			mes "Steel Box with the Golden Key,";
 			mes "and find a Blue Keycard, along";
 			mes "with a folded note, inside the";
-			mes "Grey Box. You quickly read";
+			mes "Steel Box. You quickly read";
 			mes "the note's contents...^000000";
 			next;
 			mes "Dearest Elly,";
@@ -1684,7 +1684,7 @@ kh_school,178,180,4	script	Elly	895,{
 	else if (KielHyreQuest >= 36) {
 		mes "^3355FFThis is where you";
 		mes "discovered the note";
-		mes "locked inside the Grey Box.";
+		mes "locked inside the Steel Box.";
 		mes "The following message was";
 		mes "written in the note by Elly's";
 		mes "grandfather, Kiel Hyre.^000000";
@@ -1928,7 +1928,7 @@ yuno_fild08,71,170,0	script	Grave#kh	111,{
 			close;
 		}
 		else {
-			mes "As you aproach the";
+			mes "As you approach the";
 			mes "grave, it begins to";
 			mes "emit flashes of light.^000000";
 			next;
@@ -2141,7 +2141,7 @@ kh_vila,184,20,0	script	Book#kh1::BookKHQ1	111,{
 			mes "reach for a book from";
 			mes "the bookshelf. As you";
 			mes "pull it towards you, the";
-			mes "wall slides opens open";
+			mes "wall slides open";
 			mes "to reveal a secret path.^000000";
 			set KielHyreQuest,28;
 			specialeffect EF_READYPORTAL2,AREA,"Wall#kh";
@@ -2196,8 +2196,8 @@ OnTouch:
 // Cottage interior, kitchen; Box (Pet Food vending machine)
 //----------------------------------------------------------------------------
 kh_vila,16,175,0	script	Box#khp1	111,{
-	mes "^FFFFFF##^000000*Tasty-Nutricious-Delicious*";
-	mes "*Cute Pet Doof Vending Machine*";
+	mes "^FFFFFF##^000000*Tasty-Nutritious-Delicious*";
+	mes "*Cute Pet Food Vending Machine*";
 	mes "The best food for your Cute Pets";
 	mes "that is superior to the Pet Food";
 	mes "you can buy in the market!";
@@ -2340,7 +2340,7 @@ kh_vila,44,126,0	script	Map#khp1	111,{
 		close;
 	}
 	else  if ((KHCottagePoem1 > 2) || (KielHyreQuest >= 30)) {
-		mes "^3355FFThis is were you found";
+		mes "^3355FFThis is where you found";
 		mes "the paper on which the";
 		mes "poem was written. Perhaps";
 		mes "it would be a good idea to";
@@ -2439,7 +2439,7 @@ kh_vila,14,55,0	script	Calabash#khp1	111,{
 		mes "looking calabash--";
 		mes "or in less fancy";
 		mes "words, a ''gourd.''";
-		mes "Would do you do?^000000";
+		mes "What do you do?^000000";
 		next;
 		switch(select("Break Open Calabash:Look Inside Calabash:Ignore")) {
 		case 1:
@@ -2487,7 +2487,7 @@ kh_vila,39,41,0	script	Pool#khp1	111,{
 	else if ((KHCottagePoem1 == 3) && (KielHyreQuest < 30)) {
 		mes "^3355FFYou find a fancy pool";
 		mes "filled with fresh water,";
-		mes "along with a conscpicuous";
+		mes "along with a conspicuous";
 		mes "lion statue with two handles.^000000";
 		next;
 		switch(select("Pull Handles:Cancel")) {
@@ -2629,18 +2629,18 @@ kh_vila,115,186,0	script	Drawer#khp1	111,{
 		mes "^3355FFThere's something inside";
 		mes "this drawer, but you can't";
 		mes "take it since you're carrying";
-		mes "to many items with you. Maybe";
+		mes "too many items with you. Maybe";
 		mes "you should pay a visit to your";
 		mes "trusty Kafra Storage first.^000000";
 		close;
 	}
 	if ((countitem(7492) < 1) && (KielHyreQuest <= 36)) {
 		mes "^3355FFYou find an old drawer";
-		mes "^that has been closed.";
-		mes "^If you open it, then you";
-		mes "^might find something";
-		mes "^inside. Or could it be";
-		mes "^empty. Who knows?^000000";
+		mes "that has been closed.";
+		mes "If you open it, then you";
+		mes "might find something";
+		mes "inside. Or could it be";
+		mes "empty. Who knows?^000000";
 		next;
 		switch(select("Open Drawer:Ignore")) {
 		case 1:
@@ -2781,8 +2781,8 @@ kh_vila,181,138,0	script	Bookshelf#khp1	111,{
 						if (.@KHFirstKeyhole == 2) && (.@KHSecondKeyhole == 1) {
 							mes "^3355FFThe safe opens with";
 							mes "a click, and you see";
-							mes "a Grey Box inside.";
-							mes "You take the Grey Box";
+							mes "a Steel Box inside.";
+							mes "You take the Steel Box";
 							mes "with you, hoping that it";
 							mes "will come in handy later.^000000";
 							delitem 7489,1; //Villa_Spare_Key
@@ -2945,7 +2945,7 @@ kh_vila,123,170,0	script	Medicine Chest#khp1	111,{
 				mes "^3355FFNever mind.";
 				mes "This idea sounds";
 				mes "too crazy to work...";
-				mes "like puttting a man";
+				mes "like putting a man";
 				mes "on the moon. Can you";
 				mes "believe that hogwash?^000000";
 				close;
@@ -2965,7 +2965,7 @@ kh_vila,123,170,0	script	Medicine Chest#khp1	111,{
 		mes "a poem written in invisible";
 		mes "ink on the blank piece of paper";
 		mes "with the Kiel Hyre Foundation";
-		mes "seal. Would you like read it?^000000";
+		mes "seal. Would you like to read it?^000000";
 		next;
 		switch(select("No time!:Read")) {
 		case 1:
@@ -2988,7 +2988,7 @@ kh_vila,123,170,0	script	Medicine Chest#khp1	111,{
 			mes "defeated it in the end.";
 			mes "However, the fourth and";
 			mes "final snake is formless, and";
-			mes "no one knows it's appearance.";
+			mes "no one knows its appearance.";
 			next;
 			mes "[Poem]";
 			mes "I cast my despair to the air,";
@@ -3038,7 +3038,7 @@ kh_vila,136,68,0	script	Sword Hilt#kh	111,{
 			next;
 			switch(select("Ignore:Insert Ornamental Swords")) {
 			case 1:
-				mes "^3355FFImposible...^000000";
+				mes "^3355FFImpossible...^000000";
 				mes "^3355FFIt must be some^000000";
 				mes "^3355FFkind of coincidence...^000000";
 				close;
@@ -3252,7 +3252,7 @@ kh_vila,185,68,0	script	Test Tube::TestTubeKHQ2	111,{
 kh_dun01,235,48,0	script	Heavy Door#kh1::HeavyDoorKHQ1	111,{
 	if (KielHyreQuest < 38) {
 		mes "^3355FFThere is a large, heavy";
-		mes "door infront of you.^000000";
+		mes "door in front of you.^000000";
 		next;
 		switch(select("Open Door:Cancel")) {
 		case 1:
@@ -3314,7 +3314,7 @@ kh_dun01,235,48,0	script	Heavy Door#kh1::HeavyDoorKHQ1	111,{
 kh_dun01,76,233,0	script	Heavy Door::HeavyDoorKHQ2	111,{
 	if ((KielHyreQuest >= 38) && (KielHyreQuest < 46)) {
 		mes "^3355FFThere is a large, heavy";
-		mes "door infront of you.^000000";
+		mes "door in front of you.^000000";
 		next;
 		switch(select("Open Door:Cancel")) {
 		case 1:
@@ -3334,7 +3334,7 @@ kh_dun01,76,233,0	script	Heavy Door::HeavyDoorKHQ2	111,{
 	}
 	else {
 		mes "^3355FFThere is a large, heavy";
-		mes "door infront of you^000000";
+		mes "door in front of you^000000";
 		close;
 	}
 }
@@ -3376,7 +3376,7 @@ kh_school,119,149,4	script	Beautiful Lady#kh1::BeatifulLadyKHQ1	894,{
 		mes "Is there anything that you";
 		mes "can present to me as proof?";
 		next;
-		switch(select("Yellow Keycard:Blue Keycard:Golden Key:Carved Button:...?")) {
+		switch(select("Yellow Keycard:Blue Keycard:Golden Key:Luxurious Button:...?")) {
 		default:
 			break;
 		case 3:
@@ -3529,7 +3529,7 @@ kh_school,122,186,4	script	Beautiful Lady#kh6	894,{
 		mes "[Allysia]";
 		mes "I can still detect";
 		mes "Kiel Hyre's heartbeat,";
-		mes "but his sone Kiehl might";
+		mes "but his son Kiehl might";
 		mes "do something desperate to";
 		mes "him soon. Please locate Kiel";
 		mes "Hyre before that can happen!";
@@ -3547,7 +3547,7 @@ kh_school,122,186,4	script	Beautiful Lady#kh6	894,{
 		mes "^3355FFKiel Hyre has been locked^000000";
 		mes "^3355FFup, and give her the metal^000000";
 		mes "^3355FFfragment that Kiel Hyre handed^000000";
-		mes "^3355FFto you. She took fragment^000000";
+		mes "^3355FFto you. She took the fragment^000000";
 		mes "^3355FFand wore it around her wrist.^000000";
 		next;
 		mes "[Allysia]";
@@ -3605,7 +3605,7 @@ kh_school,122,186,4	script	Beautiful Lady#kh6	894,{
 		mes "is sudden, and I'm not";
 		mes "giving you a thorough";
 		mes "explanation, but something";
-		mes "horrible will happen if i don't";
+		mes "horrible will happen if I don't";
 		mes "hurry as quickly as possible.";
 		close2;
 		warp "yuno_fild08",73,172;
@@ -3887,7 +3887,7 @@ kh_mansion,78,55,5	script	Steward#kh	109,{
 			end;
 		case 2:
 			mes "[Steward]";
-			mes "Oh...? You must.";
+			mes "Oh...? You must";
 			mes "be here to deliver";
 			mes "good news. Excuse me...";
 			next;
@@ -4099,7 +4099,7 @@ kh_mansion,22,28,4	script	Kiel Hyre#kh	903,{
 		mes "a coincidence. The woman";
 		mes "in that thirty year old portrait";
 		mes "was also named Allysia, and she";
-		mes "worked at Orsimier street";
+		mes "worked at Rosimier street";
 		mes "in Juno. Does that ring a bell?";
 		next;
 		cutin "kh_kyel02",2;
@@ -4114,7 +4114,7 @@ kh_mansion,22,28,4	script	Kiel Hyre#kh	903,{
 		mes "Allysia must have been the";
 		mes "woman that you loved, and";
 		mes "that you based your robot's";
-		mes "apperance on her.";
+		mes "appearance on her.";
 		next;
 		cutin "kh_kyel02",2;
 		mes "[Kiel Hyre]";
@@ -4300,7 +4300,7 @@ kh_mansion,22,28,4	script	Kiel Hyre#kh	903,{
 		mes "met her on that day. Now,";
 		mes "take a good look at this!";
 		next;
-		select("Show K.H.'s note");
+		select("Show K.H's Letter");
 		mes "["+strcharinfo(0)+"]";
 		mes "This note was  written by";
 		mes "a man with your initials,";
@@ -4455,7 +4455,7 @@ kh_mansion,22,28,4	script	Kiel Hyre#kh	903,{
 		mes "of the Second Generation models.";
 		next;
 		mes "[Kiel Hyre]";
-		mes "His mind was developed using.";
+		mes "His mind was developed using";
 		mes "an experimental, and unstable,";
 		mes "form of the Condensed Magic";
 		mes "Spell Scrolls. He was the only";
@@ -4575,7 +4575,7 @@ kh_mansion,22,28,4	script	Kiel Hyre#kh	903,{
 		mes "[Kiel Hyre]";
 		mes "Let me know once";
 		mes "you're ready. Then, I'll";
-		mes "guide you Kiehl's room.";
+		mes "guide you to Kiehl's room.";
 		set KielHyreQuest,74;
 	}
 	else if ((KielHyreQuest >= 74) && (KielHyreQuest <= 104)) {
@@ -4705,7 +4705,7 @@ kh_mansion,18,30,4	script	Allysia	894,{
 			mes "The robots you've been";
 			mes "encountering are automated";
 			mes "mechanical puppets that can";
-			mes "independantly think and operate.";
+			mes "independently think and operate.";
 			mes "Many sages have tried to develop";
 			mes "their own robots, but have failed.";
 			next;
@@ -4756,7 +4756,7 @@ kh_mansion,18,30,4	script	Allysia	894,{
 				mes "[Allysia]";
 				mes "Second Generation robots";
 				mes "are more life-like since they";
-				mes "have artifically created skin";
+				mes "have artificially created skin";
 				mes "and flesh, although they still";
 				mes "are constructed from a heavy";
 				mes "mechanical framework.";
@@ -4820,7 +4820,7 @@ kh_mansion,18,30,4	script	Allysia	894,{
 				mes "prototype testing ground.";
 				next;
 				mes "[Allysia]";
-				mes "The fact that out prototype";
+				mes "The fact that our prototype";
 				mes "robots can interact just like";
 				mes "real humans is proof of our";
 				mes "success in robotics.";
@@ -4885,7 +4885,7 @@ OnTouch:
 		mes "your safety, okay? Alright.";
 		next;
 		mes "[??????]";
-		mes "All you need to know it";
+		mes "All you need to know is";
 		mes "that I'm a secret agent for";
 		mes "the Schwarzwald Republic";
 		mes "government. We're investigating";
@@ -4908,7 +4908,7 @@ OnTouch:
 			mes "a select few can even speak";
 			mes "with Kiel Hyre in person. You";
 			mes "must have some connection";
-			mes "to him. I'm right, aren't it?";
+			mes "to him. I'm right, aren't I?";
 			next;
 			mes "["+strcharinfo(0)+"]";
 			mes "......";
@@ -4932,7 +4932,7 @@ OnTouch:
 			mes "technology slowly grew famous.";
 			next;
 			mes "[??????]";
-			mes "Rekenber Corperation offered";
+			mes "Rekenber Corporation offered";
 			mes "a merger with the Kiel Hyre";
 			mes "Foundation. We're still not";
 			mes "sure why they wanted Kiel";
@@ -4945,7 +4945,7 @@ OnTouch:
 			mes "focus more on Guardian";
 			mes "development. Then, all";
 			mes "of a sudden, Kiel Hyre's son";
-			mes "appears from out of nowehre.";
+			mes "appears from out of nowhere.";
 			next;
 			mes "[??????]";
 			mes "It's very suspicious.";
@@ -5005,7 +5005,7 @@ OnTouch:
 			mes "[??????]";
 			mes "I'm not sure how well you";
 			mes "know this country, but the";
-			mes "fact that Rekenber is invoved";
+			mes "fact that Rekenber is involved";
 			mes "must tell you that these aren't";
 			mes "good people. Tell me what";
 			mes "you know about them!";
@@ -5060,7 +5060,7 @@ OnTouch:
 		mes "[Mitchell]";
 		mes "The clincher is that this";
 		mes "Allysia from 30 years ago";
-		mes "commited suicide, and is";
+		mes "committed suicide, and is";
 		mes "identical to Kiel Hyre's";
 		mes "secretary, who is also";
 		mes "named Allysia.";
@@ -5190,7 +5190,7 @@ yuno,257,140,4	script	Odd Grandma	846,{
 	}
 	else if (KielHyreQuest == 54) {
 		mes "[Grandma]";
-		mes "Lullabye...";
+		mes "Lullaby...";
 		mes "Say goodnight...";
 		mes "Hush little baby...";
 		mes "Go to sleeeeep~";
@@ -5308,7 +5308,7 @@ yuno,250,132,0	script	Old Lady#kh	711,{
 			mes "Oh... Yes. She was";
 			mes "the mother of my best";
 			mes "friend, ^3355FFAllysia^000000. Ever since";
-			mes "she commited suicide, things";
+			mes "she committed suicide, things";
 			mes "haven't been the same. Her";
 			mes "mother lost her sanity...";
 			next;
@@ -5520,7 +5520,7 @@ kh_rossi,92,40,0	script	Shelf#khr	111,{
 			mes "^3355FFThere are locked";
 			mes "boxes on these bookshelves.";
 			mes "Perhaps if you used this";
-			mes "mansions's Master Key, you";
+			mes "mansion's Master Key, you";
 			mes "might be able to open them.^000000";
 			next;
 			switch(select("Use Key:Pass")) {
@@ -5532,7 +5532,7 @@ kh_rossi,92,40,0	script	Shelf#khr	111,{
 				case 1:
 					mes "^3355FFYou use the Master Key to";
 					mes "unlock the box, and obtain";
-					mes "a portait of a woman that";
+					mes "a portrait of a woman that";
 					mes "looks just like Kiel Hyre's";
 					mes "assistant, Allysia.^000000";
 					next;
@@ -5789,7 +5789,7 @@ yuno_fild12,232,222,0	script	Old Fisherman	709,{
 			mes "something. He sold everything";
 			mes "to buy that ring, so I guess";
 			mes "he wanted it desperately.";
-			mes "Then he just dissapeared.";
+			mes "Then he just disappeared.";
 			next;
 			select("Do you remember his name?");
 			mes "[Fisherman]";
@@ -6013,7 +6013,7 @@ kh_kiehl01,19,25,0	script	Box#kh1	111,{
 		}
 		else {
 			mes "^3355FFThis is where you";
-			mes "found the Toy key^000000";
+			mes "found the Toy Key^000000";
 			close;
 		}
 	}
@@ -6387,7 +6387,7 @@ kh_kiehl01,166,187,0	script	Big Door#BigDoorKHQ5	111,{
 						mes "you pry a Solid Iron";
 						mes "Piece into the door jamb,";
 						mes "and fling the door wide open";
-						mes "Unable the withstand the";
+						mes "Unable to withstand the";
 						mes "awesome force, this Solid";
 						mes "Iron Piece shatters into dust.^000000";
 						delitem 7507,1; //Hard_Piece_of_Steel
@@ -6415,7 +6415,7 @@ kh_kiehl01,166,187,0	script	Big Door#BigDoorKHQ5	111,{
 			}
 
 			mes "^3355FFThis "+.@KHPryingItem$+" is far";
-			mes "to weak for what you're using it for";
+			mes "too weak for what you're using it for";
 			mes "and breaks.^000000";
 			close;
 		}
@@ -6595,7 +6595,7 @@ kh_kiehl02,50,52,4	script	Kiehl#Original	902,{
 		mes "you to stop turning all of";
 		mes "the Third Generation robots";
 		mes "into killing machines! How";
-		mes "can do something like that";
+		mes "can you do something like that";
 		mes "to other robots like you?";
 		next;
 		cutin "kh_kiel01",2;
@@ -6620,13 +6620,13 @@ kh_kiehl02,50,52,4	script	Kiehl#Original	902,{
 		mes "feel pain or emotions...";
 		mes "Not unless they're specially";
 		mes "programmed. Sorry, but I don't";
-		mes "plans to stop what I'm doing.";
+		mes "plan to stop what I'm doing.";
 		next;
 		cutin "kh_kiel04",2;
 		mes "[Kiehl]";
 		mes "I am sorry, but I don't have a plan to stop what I am doing.";
 		mes "Aside from that, my father showed me a great example of";
-		mes "how far a human could go for his own selfinishness by destroying a family.";
+		mes "how far a human could go for his own selfishness by destroying a family.";
 		mes "And therefore I don't think that he could create better robots than mine.";
 		next;
 		mes "["+strcharinfo(0)+"]";

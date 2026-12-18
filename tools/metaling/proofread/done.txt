@@ -272,3 +272,4 @@ npc/re/other/kachua_key.txt  # wave 7
 npc/re/kafras/Kafra_Teleportation_Services.txt  # wave 7
 npc/kafras/kafras.txt  # wave 7
 npc/re/kafras/kafras.txt  # wave 7
+npc/quests/kiel_hyre_quest.txt  # wave 7
