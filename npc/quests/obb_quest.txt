@@ -996,7 +996,7 @@ moc_ruins,105,62,4	script	Jacob#thai	50,{
 				set thai_head,11;
 				close;
 			}
-			else if (.@rem > 1 && .@remrem < 7) {
+			else if (.@rem > 1 && .@rem < 7) {
 				mes "[Jacob]";
 				mes "Respect your parents when they're";
 				mes "still alive. It's too late to be sorry after you've lost them.";

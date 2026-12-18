@@ -3847,7 +3847,7 @@ mosk_dun03,153,90,3	script	Bubbling Swamp#mos1	CLEAR_NPC,{
 		mos_swan = 11;
 		changequest 18063,18064;
 		close;
-	} else if (mos_swan == 11 && mos_swan == 12) {
+	} else if (mos_swan == 11 || mos_swan == 12) {
 		mes "- You can see a small muddy swamp -";
 		next;
 		mes "- Gas bubbles are rising. The atmosphere here is pretty scary -";
@@ -5212,7 +5212,7 @@ mosk_in,221,43,0	script	#bowl	HIDDEN_NPC,{
 					specialeffect EF_SMOKE;
 					if (.@m == 0) .@bat++;
 					if (.@m == 1) .@mush++;
-					if (.@m == 2) .locker++;
+					if (.@m == 2) .@locker++;
 					.@maho++;
 				}
 				if (.@m >= 3)
@@ -6216,6 +6216,7 @@ OnTouch:
 				mes "Where the hell is it?!";
 				mes "It has to be in here somewhere!";
 				next;
+				continue;
 			}
 			mes "["+strcharinfo(0)+"]";
 			mes "I will try later.";
@@ -8233,7 +8234,7 @@ mosk_fild02,157,233,0	script	Shepherdess#rus10	1_F_04,{
 			mes "You should check around the marsh yourself to see if you find something.";
 			next;
 			mes "[Shepherdess]";
-			mes "Ah, right! While you're searching, can you gather some Sharp Branches for me? Could you please get me ^0000ff50 Sharp Branches^000000?";
+			mes "Ah, right! While you're searching, can you gather some Sharp Branches for me? Could you please get me ^0000ff25 Sharp Branches^000000?";
 			next;
 			mes "[Shepherdess]";
 			mes "I am an excellent flute player! If you get me enough Sharp Branches, I will make a flute from them and play beautiful music for you. Please~!";

@@ -54,7 +54,7 @@ alberta_in,16,28,4	script	Pharmacist	61,{
 			next;
 			switch(select("Red Potion.:Orange Potion.:Yellow Potion.:White Potion.:Blue Potion.:Green Potion.:Actually, I don't want anything.")) {
 			case 1:
-				callsub L_Making,507,3,501;
+				callsub L_Making,507,2,501;
 			case 2:
 				mes "[Old Pharmacist]";
 				if (countitem(507) < countitem(713)) {
@@ -71,7 +71,7 @@ alberta_in,16,28,4	script	Pharmacist	61,{
 					mes "Get lost!";
 					close;
 				}
-				if (Zeny < 3) {
+				if (Zeny < 5) {
 					mes "You rascal! What did you expect?! Coming here with nothing. Tsk!";
 					mes "Get lost!";
 					close;
@@ -80,7 +80,7 @@ alberta_in,16,28,4	script	Pharmacist	61,{
 				next;
 				switch(select("Make as many as I can.:I want to choose an amount.:Actually, I don't want anything.")) {
 				case 1:
-					if ((countitem(507) < .@max) || (countitem(508) < .@max) || (countitem(713) < .@max) || (Zeny < .@max*3)) {
+					if ((countitem(507) < .@max) || (countitem(508) < .@max) || (countitem(713) < .@max) || (Zeny < .@max*5)) {
 						mes "[Old Pharmacist]";
 						mes "You rascal! You don't even have all the materials and you want me to make you potions?!";
 						close;
@@ -106,7 +106,7 @@ alberta_in,16,28,4	script	Pharmacist	61,{
 						mes "Are you deaf? I said less than 100!";
 						close;
 					}
-					if ((countitem(507) < .@amount) || (countitem(508) < .@amount) || (countitem(713) < .@amount) || (Zeny < .@amount*3)) {
+					if ((countitem(507) < .@amount) || (countitem(508) < .@amount) || (countitem(713) < .@amount) || (Zeny < .@amount*5)) {
 						mes "[Old Pharmacist]";
 						mes "You rascal! You don't even have all the materials and you want me to make you potions?!";
 						close;
@@ -195,7 +195,7 @@ L_Making:
 		mes "Get lost!";
 		close;
 	}
-	if (Zeny < 3) {
+	if (Zeny < .@req_amount) {
 		mes "You rascal! What did you expect?! Coming here with nothing. Tsk!";
 		mes "Get lost!";
 		close;
@@ -234,7 +234,7 @@ L_Making:
 			mes "You rascal! You don't even have all the materials and you want me to make you potions?!";
 			close;
 		}
-		Zeny = Zeny - (.@max*.@req_amount);
+		Zeny = Zeny - (.@amount*.@req_amount);
 		delitem .@item_req,.@amount*2;
 		delitem 713,.@amount; //Empty_Bottle
 		getitem getarg(2),.@amount; 

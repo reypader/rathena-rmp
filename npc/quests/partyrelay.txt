@@ -1957,7 +1957,6 @@ payon,204,221,3	script	Bafhail#payon::RelayBafhail	731,{
 		set party_relay,29;
 		mes "[Bafhail]";
 		mes "Understood?";
-		mes "Understood?";
 		mes "Alright then, if you'll";
 		mes "just hand me your ticket,";
 		mes "you can start gathering";
@@ -2221,7 +2220,7 @@ payon,204,221,3	script	Bafhail#payon::RelayBafhail	731,{
 		mes "for a while, I suppose.";
 		close;
 	}
-	if ((party_relay == 8) && ((.@relaytime >= 8) && (.@relaytime < 11)) && (countitem(7196) > 9) && (countitem(7184) > 9) && (countitem(920) > 9)) {
+	if ((party_relay == 8) && ((.@relaytime >= 8) && (.@relaytime < 11)) && (countitem(7196) > 9) && (countitem(7189) > 9) && (countitem(920) > 9)) {
 		mes "[Bafhail]";
 		mes "Well, it looks like you came";
 		mes "at the right time and brought";
@@ -2245,7 +2244,7 @@ payon,204,221,3	script	Bafhail#payon::RelayBafhail	731,{
 		mes "Good luck on your travels~";
 		close;
 	}
-	else if ((party_relay == 8) && ((.@relaytime >= 21) && (countitem(7196) > 9) && (countitem(7184) > 9) && (countitem(920) > 9))) {
+	else if ((party_relay == 8) && ((.@relaytime >= 21) && (countitem(7196) > 9) && (countitem(7189) > 9) && (countitem(920) > 9))) {
 		mes "[Bafhail]";
 		mes "Well, it looks like you came";
 		mes "at the right time and brought";

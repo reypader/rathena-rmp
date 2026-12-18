@@ -1456,7 +1456,7 @@ sec_in02,35,175,0	script	Theore Set Guid	436,{
 		set ep14_1_bs,0;
 		end;
 	case 2:
-		set ep4_1_bs,3;
+		set ep14_1_bs,3;
 		setquest 11183;
 		end;
 	case 3:

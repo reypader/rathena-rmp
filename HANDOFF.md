@@ -17,7 +17,6 @@ is settled, remove it here and record the outcome with the details below.
   "Tomei-Tomas" / "Tomatomas" / "Thomas", "Eden Sabre I/II" / "Eden Saber III" (item DB).
 - **Quest text against quest data:** quest 7538 names other monsters than `quest_db` wants (`mission_main.txt` 374);
   `quests_louyang.txt` 3166 needs 2 Poison Bottles but takes 1.
-- **Script bugs from wave 9:** fix them? See "Content bugs from wave 9" in step 2.
 - **Item 13078 "Mikacheuki":** the AegisName and the NPC dialog say "Mikatsuki". Fix the DB name (client rebuild), or
   change the dialog (`npc/re/quests/ninja_quests.txt` 215, 235, 249, 305)?
 - **Garbled and untranslated Korean lines:** guess, translate or leave? Listed by wave under "Open" in step 2.
@@ -310,8 +309,10 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
   - Combat breakage (Acid Terror, Meltdown...) was already repairable and was not touched.
   - Not changed, because they are not loaded: `RWC_2012.txt`, `eden_iro.txt`, `card_remover.txt`.
   - The client's own refine window texts were not checked; they may still mention destruction.
-- **Content bugs from wave 9: NOT fixed yet, waiting for the user's approval.** All were checked against the code. Line
-  numbers are from commit 925582d.
+- **Content bugs from wave 9: fixed 2026-12-19** (approved by the user). Checked by a clean map server load only. Line
+  numbers are from commit 925582d. Where the text and the code disagreed on an amount (Sharp Branches, Red Gemstones, the
+  Rogue agent's list), the text was changed to what the code takes. The Old Pharmacist's "do you have any zeny" checks
+  now use the real fee too.
   - `quests_moscovia.txt`: 3850 `mos_swan == 11 && mos_swan == 12` should be `||`. 5215 `.locker` should be
     `.@locker`. 6193-6223 the Magic Gourd Bottle search says "It has to be in here somewhere!" and then quits (a
     `continue` is missing). 8236 the reminder asks for 50 Sharp Branches; the first request and the check use 25.

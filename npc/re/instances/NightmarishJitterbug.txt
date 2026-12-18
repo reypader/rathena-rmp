@@ -718,7 +718,7 @@ OnTouch_:
 	cutin "shaloshi01",0;
 	mes "[???]";
 	mes "Voice of a woman...";
-	npctalk "???: Voice of a man...", .@shaloshi$;
+	npctalk "???: Voice of a woman...", .@shaloshi$;
 	emotion ET_QUESTION, getnpcid(0,.@shaloshi$);
 	next;
 	cutin "igu01",0;
@@ -3101,7 +3101,7 @@ OnTouch_:
 	emotion ET_FRET, getnpcid(0,instance_npcname("Ferre#22"));
 	mes "[Ferre]";
 	mes "Ferre, ferre, ferre!";
-	npctalk "Ferre: Ferre, ferre, ferre!", instance_npcname("Ferre#21");
+	npctalk "Ferre: Ferre, ferre, ferre!", instance_npcname("Ferre#22");
 	specialeffect EF_READYPORTAL2,AREA, .@shaloshi$;
 	specialeffect EF_PORTAL2,AREA, .@shaloshi$;
 	next;

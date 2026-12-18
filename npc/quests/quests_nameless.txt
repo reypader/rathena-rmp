@@ -3909,7 +3909,7 @@ cmd_fild01,55,160,0	script	Heap of Earth	844,{
 						mes "^FF000010 Iron Ores^000000,";
 						mes "^FF00005 Steel^000000,";
 						mes "^FF00002 Rubies^000000, and";
-						mes "^FF000010 Red Gemstones^000000.";
+						mes "^FF00005 Red Gemstones^000000.";
 						next;
 						mes "[Dorian]";
 						mes "Once you bring all the";
@@ -4142,7 +4142,7 @@ cmd_fild01,55,160,0	script	Heap of Earth	844,{
 			mes "^FF000010 Iron Ores^000000,";
 			mes "^FF00005 Steel^000000,";
 			mes "^FF00002 Rubies^000000, and";
-			mes "^FF000010 Red Gemstones^000000.";
+			mes "^FF00005 Red Gemstones^000000.";
 			close;
 		}
 	}
@@ -6308,7 +6308,7 @@ cmd_in02,69,188,1	script	Small Safe	844,{
 		set diamond_edq,25;
 		close;
 	}
-	if ((diamond_edq < 22) && (diamond_edq > 24)) {
+	if ((diamond_edq < 22) || (diamond_edq > 24)) {
 		mes "[" + strcharinfo(0) + "]";
 		mes "There was something here";
 		mes "fixed to the ground, but now";
@@ -7381,7 +7381,7 @@ payon,244,62,3	script	Moonho Ahn	897,{
 		next;
 		switch(select("Yes, let's play!:How does this game work again?")) {
 		case 1:
-			if (Zeny > 500) {
+			if (Zeny >= 500) {
 				set Zeny, Zeny-500;
 				mes "[Moonho Ahn]";
 				mes "Good, let's get started!";
@@ -7413,7 +7413,7 @@ payon,244,62,3	script	Moonho Ahn	897,{
 						mes "Well, it's ^0000FFEven^000000.";
 						mes "I won.";
 						next;
-						if ((number_right < 2) && (number_false <2)) {
+						if ((.@number_right < 2) && (.@number_false < 2)) {
 							mes "^3355FF*Shake Shake*";
 							mes "Guess! Is it";
 							mes "Odd or Even?^000000";
@@ -11930,10 +11930,10 @@ geffen,91,36,5	script	Rogue Guild Agent#nd1	828,{
 		case 2:
 			mes "[Agent]";
 			mes "^FF00001 Fabric^000000,";
-			mes "^FF00001 Golden Hair^000000,";
-			mes "^FF00001 Little Evil Horn^000000,";
-			mes "^FF00001 Horseshoe^000000, and";
-			mes "^FF00001 Jack o' Pumpkin^000000.";
+			mes "^FF00003 Golden Hair^000000,";
+			mes "^FF00002 Little Evil Horns^000000,";
+			mes "^FF00003 Horseshoes^000000, and";
+			mes "^FF00002 Jack o' Pumpkins^000000.";
 			mes "Don't forget this time!";
 			close;
 		}
@@ -11976,10 +11976,10 @@ geffen,91,36,5	script	Rogue Guild Agent#nd1	828,{
 			next;
 			mes "[Rogue Guild Agent]";
 			mes "^FF00001 Fabric^000000,";
-			mes "^FF00001 Golden Hair^000000,";
-			mes "^FF00001 Little Evil Horn^000000,";
-			mes "^FF00001 Horseshoe^000000, and";
-			mes "^FF00001 Jack o' Pumpkin^000000.";
+			mes "^FF00003 Golden Hair^000000,";
+			mes "^FF00002 Little Evil Horns^000000,";
+			mes "^FF00003 Horseshoes^000000, and";
+			mes "^FF00002 Jack o' Pumpkins^000000.";
 			mes "That oughta do it.";
 			next;
 			mes "[Rogue Guild Agent]";
@@ -12089,10 +12089,10 @@ geffen,91,36,5	script	Rogue Guild Agent#nd1	828,{
 			case 2:
 				mes "[Rogue Guild Agent]";
 				mes "^FF00001 Fabric^000000,";
-				mes "^FF00001 Golden Hair^000000,";
-				mes "^FF00001 Little Evil Horn^000000,";
-				mes "^FF00001 Horseshoe^000000, and";
-				mes "^FF00001 Jack o' Pumpkin^000000.";
+				mes "^FF00003 Golden Hair^000000,";
+				mes "^FF00002 Little Evil Horns^000000,";
+				mes "^FF00003 Horseshoes^000000, and";
+				mes "^FF00002 Jack o' Pumpkins^000000.";
 				mes "Don't forget this time!";
 				close;
 			}
@@ -12150,10 +12150,10 @@ geffen,91,36,5	script	Rogue Guild Agent#nd1	828,{
 			case 2:
 				mes "[Agent]";
 				mes "^FF00001 Fabric^000000,";
-				mes "^FF00001 Golden Hair^000000,";
-				mes "^FF00001 Little Evil Horn^000000,";
-				mes "^FF00001 Horseshoe^000000, and";
-				mes "^FF00001 Jack o' Pumpkin^000000.";
+				mes "^FF00003 Golden Hair^000000,";
+				mes "^FF00002 Little Evil Horns^000000,";
+				mes "^FF00003 Horseshoes^000000, and";
+				mes "^FF00002 Jack o' Pumpkins^000000.";
 				mes "Don't forget this time!";
 			}
 		}
