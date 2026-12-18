@@ -54,7 +54,7 @@ ein_fild04,275,342,5	script	Striker Unit Commander#	4_M_REBELLION3,{
 		mes "[Striker Unit Commander]";
 		mes "The field of operation is " + .@md_name$ + " Check whether the operation was applied properly.";
 		next;
-		mes "^ff0000Goint to the outer boundary of Heart Hunter War Base without clearing the Heart Hunter War Base is prohibited. Also, you cannot enter the Heart Hunter War Base that has already been cleared. Please check your operation point^000000";
+		mes "^ff0000Going to the outer boundary of Heart Hunter War Base without clearing the Heart Hunter War Base is prohibited. Also, you cannot enter the Heart Hunter War Base that has already been cleared. Please check your operation point^000000";
 		next;
 		mes "^ff0000This is when your progress is different from your party leader of the party member. In this case, find another party member who can go to the same place with you.^000000";
 		next;
@@ -774,7 +774,7 @@ OnStart:
 	npctalk "Julian: Great. We have finished making the explosive.";
 	end;
 OnTimer4000:
-	npctalk "Julian: over your ears to protect your eardrum! I am exploding it now!";
+	npctalk "Julian: Cover your ears to protect your eardrum! I am exploding it now!";
 	end;
 OnTimer7000:
 	disablenpc instance_npcname("#tr124");
@@ -939,7 +939,7 @@ OnStart:
 	initnpctimer;
 	end;
 OnTimer6000:
-	npctalk "Julian: over your ears to protect your eardrum! I am exploding it now!";
+	npctalk "Julian: Cover your ears to protect your eardrum! I am exploding it now!";
 	end;
 OnTimer9000:
 	disablenpc instance_npcname("#tr129");
@@ -1058,7 +1058,7 @@ OnTimer71000:
 	mapannounce 'map_swat$, "Julian: It's almost done! Stick to it!", bc_map,0xFF99;
 	end;
 OnTimer80000:
-	mapannounce 'map_swat$, "Julian: Great! Stay away from her! Let me give a big shop to her!", bc_map,0xFF99;
+	mapannounce 'map_swat$, "Julian: Great! Stay away from her! Let me give a big shot to her!", bc_map,0xFF99;
 	end;
 OnTimer82000:
 	donpcevent instance_npcname("#hunter_instance_ebel") + "::OnStop";
@@ -1694,7 +1694,7 @@ OnTimer12000:
 	end;
 OnStart:
 	enablenpc instance_npcname("#hunter_instance_2_ebel");
-	monster 'map_swat$,129,258, "Heart_Hunter Ebel",3628,1, instance_npcname("#hunter_instance_2_ebel") + "::OnMobDead";	// EP16_2_H_HUNTER_EV
+	monster 'map_swat$,129,258, "Heart Hunter Ebel",3628,1, instance_npcname("#hunter_instance_2_ebel") + "::OnMobDead";	// EP16_2_H_HUNTER_EV
 	end;
 OnMobDead:
 	if (mobcount( 'map_swat$, instance_npcname("#hunter_instance_2_ebel") + "::OnMobDead" ) < 1)
@@ -1752,7 +1752,7 @@ OnTimer5000:
 	npctalk "Julian: But I don't think Ebel is using 100% of her power.";
 	end;
 OnTimer10000:
-	npctalk "Julian We have to check her a little longer...";
+	npctalk "Julian: We have to check her a little longer...";
 	end;
 OnTimer13000:
 	npctalk "Ebel: Am I... being disposed?", instance_npcname("Ebel#3_1");

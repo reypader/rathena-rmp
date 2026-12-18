@@ -57,7 +57,7 @@ alberta,33,141,7	script	Roving Hair Dresser	87,{
 		mes "[Rui Vishop]";
 		mes "So one day I went there,";
 		mes "pretending to be a customer.";
-		mes "I was apalled to see the boring,";
+		mes "I was appalled to see the boring,";
 		mes "lifeless hairstyles that she was";
 		mes "giving all of her clients...";
 		next;

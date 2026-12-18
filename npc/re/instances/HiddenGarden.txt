@@ -95,7 +95,7 @@ ba_maison,120,321,5	script(CLOAKED)	#he_admin2	MD_ASSISTANT,{
 		break;
 	}
 	mes "[Flower Garden Manager]";
-	mes "Your identity been identified. You may enter the security area. How may I help you?";
+	mes "Your identity has been identified. You may enter the security area. How may I help you?";
 	next;
 	if (BaseLevel >= 150)
 		.@menu$[0] = "1st Security Zone.";
@@ -302,7 +302,7 @@ OnInstanceInit:
 		while(true) {
 			switch( select( "Hold on.", "It's a beautiful place.", "I wish there were more trees.", "Why is it surrounded by water?" ) ) {
 			case 1:
-				npctalk "I'll stop the guide. Automatic dolls and objects that has not been inspected and evaluated by the Automatic Doll [" + 'guide_name$ + "] are not allowed to go outside.";
+				npctalk "I'll stop the guide. Automatic dolls and objects that have not been inspected and evaluated by the Automatic Doll [" + 'guide_name$ + "] are not allowed to go outside.";
 				end;
 			case 2:
 				npctalk "Then, it has been determined that this place management has met its conditions.";
@@ -549,7 +549,7 @@ OnEvent01:
 	sleep 3000;
 	npctalk "Management automatic doll irreasonable!! Very!! Forced recall during pursuit of 5 moles!!! The Turnips is ruined!!!";
 	sleep 5000;
-	npctalk "Haven't you updated your language pack yet? Regular updates are not mandatory, but its essential.", .@doll$;
+	npctalk "Haven't you updated your language pack yet? Regular updates are not mandatory, but it's essential.", .@doll$;
 	sleep 5000;
 	npctalk "CAROTA-88 data storage capacity. Language expansion pack burden. If not important, I will return to original work.";
 	sleep 5000;
@@ -630,7 +630,7 @@ OnEvent02:
 	end;
 
 OnEvent03:
-	npctalk "The one in charge of this place is pimp25. An automatic doll modeled after a create from this world.";
+	npctalk "The one in charge of this place is pimp25. An automatic doll modeled after a creature from this world.";
 	specialeffect EF_MARKING_USE_CHANGEMONSTER, AREA, instance_npcname("#pimp25");
 	'hidden_garden = 9;
 	end;
@@ -709,7 +709,7 @@ OnTouch:
 		select("Is it made of food?");
 		setpcblock PCBLOCK_NPC, true;
 		sleep2 1000;
-		npctalk "I judged it to be a valued highly for various organisms. It's been continously produced, processed, and stored.";
+		npctalk "I judged it to be a valued highly for various organisms. It's been continuously produced, processed, and stored.";
 		sleep2 5000;
 		npctalk "The current annual output is about three tons. For long-term preservation, it's being stored in warehouses in 2~6 form of dried food .";
 		sleep2 1000;
@@ -816,7 +816,7 @@ OnTouch:
 		mes "Automatic dolls are classified according to their usage.";
 		next;
 		mes "[" + 'guide_name$ + "]";
-		mes "The unit that attacked [" + 'admin$ + "] is the initial version of Class 4 combat-type automatic dolls. It's combat strength is equivalent to 20 adult humans.";
+		mes "The unit that attacked [" + 'admin$ + "] is the initial version of Class 4 combat-type automatic dolls. Its combat strength is equivalent to 20 adult humans.";
 		next;
 		mes "[" + 'guide_name$ + "]";
 		mes "I've delivered the information to the Manager ^0000CDSigma^000000, because the results were unexpected. The temporary administrator's combat capability is not of an average human.";
@@ -1392,7 +1392,7 @@ OnEvent04:
 	sleep 500;
 	npctalk "Let's touch this for a moment and talk. I need to be fussed a little...";
 	sleep 5000;
-	npctalk "You're face is new to me. Then I realized, maybe this person met with Varmundt in some place before.";
+	npctalk "Your face is new to me. Then I realized, maybe this person met with Varmundt in some place before.";
 	sleep 7000;
 	npctalk "It's not just once or twice, but if you've met Varmundt over and over for quite some time, it's understandable that the automatic dolls gets mistaken.";
 	sleep 6000;
@@ -2135,7 +2135,7 @@ OnShield:
 		monster 'map_herbs$,.@xy[.@i],.@xy[.@i+1],"Guardian Part",20679,1, .@event$;
 	unitskilluseid 'boss_gid,"NPC_RELIEVE_OFF",1;
 	unitskilluseid 'boss_gid,"NPC_RELIEVE_ON",10;
-	mapannounce 'map_herbs$, "SYSTEM : The manager has summoned Guardian Parts and will recover them as materials for it's energy shield.", bc_map, 0xFFFF00;
+	mapannounce 'map_herbs$, "SYSTEM : The manager has summoned Guardian Parts and will recover them as materials for its energy shield.", bc_map, 0xFFFF00;
 	initnpctimer;
 	end;
 OnTimer40000:

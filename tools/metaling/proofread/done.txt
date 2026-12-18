@@ -229,3 +229,17 @@ npc/re/instances/FacewormsNest.txt  # wave 6
 npc/re/instances/FridayDungeon.txt  # wave 6
 npc/re/merchants/flute.txt  # wave 6
 npc/re/quests/garden_of_time.txt  # wave 6
+npc/jobs/2-1a/HighPriest.txt  # wave 6
+npc/jobs/2-1a/HighWizard.txt  # wave 6
+npc/jobs/2-2a/Gypsy.txt  # wave 6
+npc/merchants/hair_dyer.txt  # wave 6
+npc/merchants/hair_style.txt  # wave 6
+npc/other/gympass.txt  # wave 6
+npc/re/instances/HazyForest.txt  # wave 6
+npc/re/instances/HeartHunterWarBase.txt  # wave 6
+npc/re/instances/HiddenGarden.txt  # wave 6
+npc/re/instances/HorrorToyFactory.txt  # wave 6
+npc/re/merchants/hd_refiner.txt  # wave 6
+npc/re/merchants/HorrorToyFactory_merchants.txt  # wave 6
+npc/re/quests/HelpMeShorty.txt  # wave 6
+npc/re/quests/homun_s.txt  # wave 6

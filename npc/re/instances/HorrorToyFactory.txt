@@ -461,7 +461,7 @@ OnStart:
 	else if (.@r == 5)
 		mapannounce 'xm_d_map$, "Factory announcement: Dispatch the guards. Suppress the invaders.", bc_map, "0x00ffff";
 	else if (.@r == 6)
-		mapannounce 'xm_d_map$, "CAUTION: The plant manger is coming to inspect. Wipe out the outsiders.", bc_map, "0xff4444";
+		mapannounce 'xm_d_map$, "CAUTION: The plant manager is coming to inspect. Wipe out the outsiders.", bc_map, "0xff4444";
 	else if (.@r == 7)
 		mapannounce 'xm_d_map$, "Factory announcement: Not good news. Outside creatures are detected. Guards, please mobilize.", bc_map, "0x00ff88";
 	else if (.@r == 8)
@@ -661,7 +661,7 @@ OnStart:
 	killmonster 'xm_d_map$, .@event$;
 	areamonster 'xm_d_map$,140,18,240,120, "Malicious Baby Ghost",2993,19, .@event$;	// XM_HYLOZOIST
 	areamonster 'xm_d_map$,140,18,240,120, "Evil Dwelling Box",2991,16, .@event$;		// XM_MYSTCASE
-	areamonster 'xm_d_map$,140,18,240,120, "Abandoned Teddy bear",2995,22, .@event$;	// XM_TEDDY_BEAR
+	areamonster 'xm_d_map$,140,18,240,120, "Abandoned Teddy Bear",2995,22, .@event$;	// XM_TEDDY_BEAR
 	areamonster 'xm_d_map$,140,18,240,120, "Creepy Demon",2992,16, .@event$;			// XM_LUDE
 	end;
 OnMyMobDead:
@@ -826,7 +826,7 @@ OnTouch_:
 
 1@xm_d,131,208,8	script	Captured Santa#3	4_M_SANTA,{
 	mes "[Captured Santa]";
-	mes "Even if no one owns it, its not right to steal it from everyone.";
+	mes "Even if no one owns it, it's not right to steal it from everyone.";
 	close;
 }
 
@@ -843,7 +843,7 @@ OnStart:
 	sleep 3000;
 	npctalk "Antonio: No one owns it~ And there are a number of things I can use.", .@antonio$;
 	sleep 3000;
-	npctalk "Captured Santa: You silly! Just to be sure, I followed you. Now you steal from everyones factory!", .@santa$;
+	npctalk "Captured Santa: You silly! Just to be sure, I followed you. Now you steal from everyone's factory!", .@santa$;
 	sleep 4000;
 	npctalk "Antonio: Hey, is this a big deal if I have surplus presents? I don't know about that~", .@antonio$;
 	sleep 4000;
@@ -871,7 +871,7 @@ OnStart:
 	sleep 4000;
 	npctalk "Captured Santa: Hey, would you go kick that Antonio out? He might run away if you hit several times.", .@santa$;
 	sleep 5000;
-	npctalk "Captured Santa: Its not right to steal from the community!", .@santa$;
+	npctalk "Captured Santa: It's not right to steal from the community!", .@santa$;
 
 	disablenpc instance_npcname("#bgm04");
 	enablenpc instance_npcname("#fac4wp");
@@ -908,7 +908,7 @@ OnStart:
 	killmonster 'xm_d_map$, .@event$;
 	areamonster 'xm_d_map$,13,144,121,248, "Dancing Marionette",2994,37, .@event$;	// XM_MARIONETTE
 	areamonster 'xm_d_map$,13,144,121,248, "Decorated Evil Tree",2987,31, .@event$;	// XM_TREE
-	areamonster 'xm_d_map$,13,144,121,248, "Abandoned Teddy bear",2995,43, .@event$;// XM_TEDDY_BEAR
+	areamonster 'xm_d_map$,13,144,121,248, "Abandoned Teddy Bear",2995,43, .@event$;// XM_TEDDY_BEAR
 	areamonster 'xm_d_map$,13,144,121,248, "Creepy Demon",2992,31, .@event$;		// XM_LUDE
 	end;
 OnMyMobDead:
@@ -925,7 +925,7 @@ OnStart:
 	killmonster 'xm_d_map$, .@event$;
 	areamonster 'xm_d_map$,159,215,241,247, "Malicious Baby Ghost",2993,13, .@event$;	// XM_HYLOZOIST
 	areamonster 'xm_d_map$,159,215,241,247, "Decorated Evil Tree",2987,11, .@event$;	// XM_TREE
-	areamonster 'xm_d_map$,159,215,241,247, "Abandoned Teddy bear",2995,15, .@event$;	// XM_TEDDY_BEAR
+	areamonster 'xm_d_map$,159,215,241,247, "Abandoned Teddy Bear",2995,15, .@event$;	// XM_TEDDY_BEAR
 	areamonster 'xm_d_map$,159,215,241,247, "Creepy Demon",2992,11, .@event$;			// XM_LUDE
 	end;
 OnMyMobDead:
@@ -1037,7 +1037,7 @@ OnStart:
 	sleep 3000;
 	npctalk "Celine Kimi: D.. Di.. Did I... kill... him?", .@kimi$;
 	sleep 2000;
-	mapannounce 'xm_d_map$, "Phantom's yell: See how you look, Kimi~ See the mirror~ How do yo feel? ", bc_map, "0xff8800";
+	mapannounce 'xm_d_map$, "Phantom's yell: See how you look, Kimi~ See the mirror~ How do you feel? ", bc_map, "0xff8800";
 	sleep 3000;
 	npctalk "Celine Kimi: I... I...", .@kimi$;
 	sleep 1000;

@@ -756,7 +756,7 @@ OnEnable:
 // --------------- Part of md_mistwoods_enter ----------------
 mora,46,152,5	script	Flower Smelling Lady	510,{
 	if (ep14_1_mistwoods < 3) {
-		mes "[Flower Smell Lady]";
+		mes "[Flower Smelling Lady]";
 		mes "I need rest.";
 		mes "I'm too tired to talk to you.";
 		mes "I'm sorry.";
@@ -1009,7 +1009,7 @@ OnInstanceInit:
 bif_fild01,38,374,0	script	Mysterious Flower#ep14_1	844,{
 	mes "It's a giant flower with mysterious energy.";
 	if (countitem(12561)) {
-		mes "It's reacting to the Mysterious Flower Seeds you have with you.";
+		mes "It's reacting to the Mysterious Seeds you have with you.";
 		next;
 		switch(select("Observe the reaction.:Stop the reaction.")) {
 		case 1:
@@ -1020,7 +1020,7 @@ bif_fild01,38,374,0	script	Mysterious Flower#ep14_1	844,{
 			warp "bif_fild02",160,230;
 			end;
 		case 2:
-			mes "As you hold onto the Mysterious Flower Seeds tightly,";
+			mes "As you hold onto the Mysterious Seeds tightly,";
 			mes "the flower shook violently and then became calm again.";
 			close;
 		}

@@ -67,7 +67,7 @@ valkyrie,44,47,5	script	High Wizard#Valkyrie	735,{
 		mes "[High Wizard]";
 		mes "Congratulations.";
 		mes "As a High Wizard,";
-		mes "I hope use you use";
+		mes "I hope you use";
 		mes "your powers to bring";
 		mes "peace to the oppressed.";
 		close;

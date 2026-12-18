@@ -118,7 +118,7 @@ payon,173,141,4	script	Ripped Cabus#GymPass	899,{
 			mes "You let your item carrying";
 			mes "muscles just atrophy? Lucky";
 			mes "for you, there's such a thing";
-			mes "as muscle memory. It's won't take";
+			mes "as muscle memory. It won't take";
 			mes "as long to build 'em back up...";
 			next;
 			specialeffect2 EF_EARTHSPIKE;

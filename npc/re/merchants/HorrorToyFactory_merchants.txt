@@ -34,7 +34,7 @@ xmas,240,291,3	script	Billy The Golden Hands#1	4_F_05,{
 		523,   1,		// Holy_Water
 		12020, 1;		// Water_Of_Darkness
 
-	.@s = ( select( "Cancel", "Closed Mind Box (100 Coins)", "Lush Rose (500 Coins)", "C Lush Rose (1000 Coins)", "C Santa Hairband (500 Coins)", "C Red Bonnet (500 Coins)", "Old Parasol (1000 Coins)", "Hot Tea (7 Coins)", "Sweet Canape (5 Coins)", "Holy Water (1 Coin)", "Water Of Darkness (1 Coin)" ) -2 ) * 2;
+	.@s = ( select( "Cancel", "Closed Mind Box (100 Coins)", "Lush Rose (500 Coins)", "Costume Lush Rose (1000 Coins)", "Costume Santa Hairband (500 Coins)", "Costume Red Bonnet (500 Coins)", "Old Parasol (1000 Coins)", "Hot Tea (7 Coins)", "Sweet Canape (5 Coins)", "Holy Water (1 Coin)", "Cursed Water (1 Coin)" ) -2 ) * 2;
 	if (.@s == -2) {
 		mes "[Billy The Golden Hands]";
 		mes "Khaha, do you feel any scruples or something? Alright, then. Come again at anytime when you change your mind.";
@@ -76,7 +76,7 @@ xmas,240,297,3	script	Vagrant Cain#1	4_M_06,{
 	mes "[Vagrant Cain]";
 	mes "Oh, I'm sure that you came here because you don't like ordinaries. Just talk to me. I will make anything if you have prepared the reasonable charge and the proper materials.";
 	next;
-	.@s = select( "Nothing that I want.", "I want Celine's Ribbon.", "I'm seeking Noble Cross.", "I'd like to get Evilspirit Gloves." );
+	.@s = select( "Nothing that I want.", "I want Celine's Ribbon.", "I'm seeking Noble Cross.", "I'd like to get Evil Spirit Gloves." );
 	switch(.@s) {
 	case 1:
 		mes "[Vagrant Cain]";
@@ -96,8 +96,8 @@ xmas,240,297,3	script	Vagrant Cain#1	4_M_06,{
 		break;
 	case 4:
 		.@string$[0] = "Ho~ You are looking for a very rare accessory, my friend. You have great discernment.";
-		.@string$[1] = "I need ^0000ff1000 ^000000Bloody Coins, one ^0000ffHurt Mind, Kind Heart, and Red Lantern ^000000each for ^0000ffEvilspirit Gloves^000000. Do you have enough materials?";
-		.@string$[2] = "You should prepare ^0000ff1000 ^000000Bloody Coins, one ^0000ffHurt Mind, Kind Heart, and Red Lantern ^000000each for ^0000ffEvilspirit Gloves^000000. Don't forget!";
+		.@string$[1] = "I need ^0000ff1000 ^000000Bloody Coins, one ^0000ffHurt Mind, Kind Heart, and Red Lantern ^000000each for ^0000ffEvil Spirit Gloves^000000. Do you have enough materials?";
+		.@string$[2] = "You should prepare ^0000ff1000 ^000000Bloody Coins, one ^0000ffHurt Mind, Kind Heart, and Red Lantern ^000000each for ^0000ffEvil Spirit Gloves^000000. Don't forget!";
 		.@string$[3] = "Are you really going to trade them? ^ff0000The effects, and card of the item will disappear and you cannot get a refund^000000. Besides, if you have the same sort of things, I don't know which one will be chosen. Think about that.";
 		break;
 	}
@@ -166,7 +166,7 @@ xmas,240,297,3	script	Vagrant Cain#1	4_M_06,{
 			mes "You don't have enough materials.";
 			next;
 			mes "[Vagrant Cain]";
-			mes "You should prepare ^0000ff1000 ^000000Bloody Coins, one ^0000ffHurt Mind, Kind Heart, and Red Lantern ^000000each for ^0000ffEvilspirit Gloves^000000.";
+			mes "You should prepare ^0000ff1000 ^000000Bloody Coins, one ^0000ffHurt Mind, Kind Heart, and Red Lantern ^000000each for ^0000ffEvil Spirit Gloves^000000.";
 		}
 		close;
 	}
@@ -272,7 +272,7 @@ xmas,240,294,3	script	Black Beard Joe#pa0829	4_M_05,{
 		}
 		else if (.@card[1] == 0) {
 			.@slot_num = 1;
-			mes "This is the last enchantment. Will you keep going? At this time, ^ff0000the success rate is below 50%^000000. Of course, it would be great if it is successfull... Hmm, I will follow your descision, but keep that in mind.";// custom
+			mes "This is the last enchantment. Will you keep going? At this time, ^ff0000the success rate is below 50%^000000. Of course, it would be great if it is successful... Hmm, I will follow your decision, but keep that in mind.";// custom
 			.@string$ = "Wise! The third enchantment is too greedy.";// custom translation
 		}
 		else {
@@ -320,7 +320,7 @@ xmas,240,294,3	script	Black Beard Joe#pa0829	4_M_05,{
 		close;
 	}
 	next;
-	if (select( "I will com back later", "Please do it" ) == 1) {
+	if (select( "I will come back later", "Please do it" ) == 1) {
 		mes "[Black Beard Joe]";
 		mes .@string$;
 		close;

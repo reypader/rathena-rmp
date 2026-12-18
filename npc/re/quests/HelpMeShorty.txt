@@ -315,7 +315,7 @@ izlude,1,1,0	script	Shorty#fgtg01	4_GALAPAGO,{
 		if (BaseLevel < 31)
 			break;
 		mes "[Shorty]";
-		mes "You has grown wonderfully. So now I want to meet Salty. She'll be worried about me.";
+		mes "You have grown wonderfully. So now I want to meet Salty. She'll be worried about me.";
 		next;
 		select( "Now did you get that idea?" );
 		mes "[Shorty]";
@@ -377,7 +377,7 @@ izlude,1,1,0	script	Shorty#fgtg01	4_GALAPAGO,{
 			break;
 		case 1:
 			mes "[Shorty]";
-			mes "I heard that there are quite a few dungeons that even a young adventurer like yourself can go too.";
+			mes "I heard that there are quite a few dungeons that even a young adventurer like yourself can go to.";
 			next;
 			select( "Why am I so stupid!" );
 			mes "[Shorty]";
@@ -530,7 +530,7 @@ izlude,1,1,0	script	Shorty#fgtg01	4_GALAPAGO,{
 			}
 			next;
 			mes "[Shorty]";
-			mes "Go and register with Lime Ivenor first, then check the bulletin board next to it.";
+			mes "Go and register with Lime Evenor first, then check the bulletin board next to it.";
 			next;
 			mes "[Shorty]";
 			mes "It would be nice to go around towns and fields to find and help people in need. Those who need help will find it easier to find with a <!> sign above their heads.";
@@ -545,7 +545,7 @@ izlude,1,1,0	script	Shorty#fgtg01	4_GALAPAGO,{
 		mes "Do you want to go to ^0000cdParadise^000000? They say that if you go to Paradise, they will give you weapons.";
 		next;
 		mes "[Shorty]";
-		mes "Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^^000000. Where is the nearest?";
+		mes "Where do you want to go? Write /place in the chat window and compare your current location with the map that appears by pressing the ^0000cdCtrl+` keys^000000. Where is the nearest?";
 		next;
 		switch( select( "Prontera", "Geffen", "Payon", "Morroc", "Alberta", "Done" ) ) {
 		case 1:
@@ -581,7 +581,7 @@ izlude,1,1,0	script	Shorty#fgtg01	4_GALAPAGO,{
 		}
 		next;
 		mes "[Shorty]";
-		mes "^0000cdGo and register with Lime Ivenor first^000000, and then talk to the Boyana Ur and Paradise Logistics staff on either side.";
+		mes "^0000cdGo and register with Lime Evenor first^000000, and then talk to the Boyana Ur and Paradise Logistics staff on either side.";
 		next;
 		mes "[Shorty]";
 		mes "After some quests and training, they gave me equipment.";
@@ -602,7 +602,7 @@ izlude,1,1,0	script	Shorty#fgtg01	4_GALAPAGO,{
 			mes "You can learn this skill by consuming ^0000cd<Skill Points>^000000 that can be obtained whenever your job level increases. You can check the skill points you have in the lower left corner of this window.";
 			next;
 			mes "[Shorty]";
-			mes "Master currently has " + SkillPoint + " skill point " + (SkillPoint > 1 ? "s" : "") + ".";
+			mes "Master currently has " + SkillPoint + " skill point" + (SkillPoint > 1 ? "s" : "") + ".";
 			next;
 			mes "[Shorty]";
 			mes "Does master know about the skill tree? If master hovers the mouse over the skill they want to learn, the skills and skill levels to learn first will appear.";
@@ -794,7 +794,7 @@ izlude,1,1,0	script	Shorty#fgtg01	4_GALAPAGO,{
 		next;
 		mes "[Shorty]";
 		mes "If you want to succeed, find a person named";
-		mes "<NAVI>[Metheus Sylph]<INFO>yuno_in02,88,164,0,101,0</INFO></NAVI> ^0000cdat Sage Academy in Yuno^000000, and he will guide you.";
+		mes "<NAVI>[Metheus Sylphe]<INFO>yuno_in02,88,164,0,101,0</INFO></NAVI> ^0000cdat Sage Academy in Yuno^000000, and he will guide you.";
 		next;
 		mes "[Shorty]";
 		mes "If you're not interested in transcending, you can just change jobs. But he said that it's better to pass it on when you think about the future.";
@@ -835,7 +835,7 @@ izlude,1,1,0	script	Shorty#fgtg01	4_GALAPAGO,{
 				switch( select( "Midgard Continent", "Far-Star Continent", "Malangdo", "Local Area", "Otherworld", "I'm not interested" ) ) {
 				case 1:
 					mes "[Shorty]";
-					mes "^0000cdMidgard Continent^000000 is said to have the greatest influence of the three kingdoms of Arunafelts, Schwaldzwald, and Rune-Midgarts. Each continent has an airship you can readily use.";
+					mes "^0000cdMidgard Continent^000000 is said to have the greatest influence of the three kingdoms of Arunafeltz, Schwarzwald, and Rune-Midgarts. Each continent has an airship you can readily use.";
 					next;
 					mes "[Shorty]";
 					mes "^0000cdRune-Midgarts^000000. A kingdom ruled by seven royal families and the power of magic prevails.";
@@ -844,19 +844,19 @@ izlude,1,1,0	script	Shorty#fgtg01	4_GALAPAGO,{
 					mes "The capital is Prontera, the satellite city of Izlude, Geffen where wizards gather, Payon to the east, Alberta where you can go travel to different regions, Aldebaran with the clock tower, and Morroc.";
 					next;
 					mes "[Shorty]";
-					mes "We met at Izlude in Rune-Midgarts Kingdom. Remember? Also Payon with Salty, and Paros from where I left. They're all in Rune-Midgats.";
+					mes "We met at Izlude in Rune-Midgarts Kingdom. Remember? Also Payon with Salty, and Paros from where I left. They're all in Rune-Midgarts.";
 					next;
 					mes "[Shorty]";
-					mes "^0000cdArunafelz^000000. This is a church that worships a goddess. So, there is a Pope. Of course, you can't meet anyone, but is it possible? Maybe we can meet at least once.";
+					mes "^0000cdArunafeltz^000000. This is a church that worships a goddess. So, there is a Pope. Of course, you can't meet anyone, but is it possible? Maybe we can meet at least once.";
 					next;
 					mes "[Shorty]";
-					mes "Arunafelz has a temple capital, Rachel, and a canyon town, Veins.";
+					mes "Arunafeltz has a temple capital, Rachel, and a canyon town, Veins.";
 					next;
 					mes "[Shorty]";
-					mes "^0000cdSchwaldzwald^000000 Republic. As the name suggests, there is a president. The capital city, Yuno, is floating in the air, so it's worth a visit. It must be spectacular.";
+					mes "^0000cdSchwarzwald^000000 Republic. As the name suggests, there is a president. The capital city, Yuno, is floating in the air, so it's worth a visit. It must be spectacular.";
 					next;
 					mes "[Shorty]";
-					mes "And there is Lighthalzen, where the headquarters of Rekenberg is located, there is the mining town of Einbroch, the mines of Einbech, and there is also the rural village of Hugel.";
+					mes "And there is Lighthalzen, where the headquarters of Rekenber is located, there is the mining town of Einbroch, the mines of Einbech, and there is also the rural village of Hugel.";
 					next;
 					mes "[Shorty]";
 					mes "There are other Utan villages such as Umbala, or Niflheim, the land of the dead. It's a place I've always wanted to visit!";
@@ -944,7 +944,7 @@ izlude,1,1,0	script	Shorty#fgtg01	4_GALAPAGO,{
 					mes "Now...";
 					next;
 					mes "[Shorty]";
-					mes "I heard that there will be a winter hunting contest hosted by the royal family at the royal palace! want to do a hunting contest! I want to do it! Fight monsters!!! Let's go to Prontera!!!!";
+					mes "I heard that there will be a winter hunting contest hosted by the royal family at the royal palace! I want to do a hunting contest! I want to do it! Fight monsters!!! Let's go to Prontera!!!!";
 					next;
 					mes "[Shorty]";
 					mes "I'll definitely take you with me, okay?";
@@ -1063,7 +1063,7 @@ izlude,1,1,0	script	Shorty#fgtg01	4_GALAPAGO,{
 					mes "The biggest characteristic of a guild is a battle over a hideout. It is also called a siege.";
 					next;
 					mes "[Shorty]";
-					mes "You can enter a guild that has already been formed by invitation, or you can buy Empelium sold at the office to create a guild.";
+					mes "You can enter a guild that has already been formed by invitation, or you can buy Emperium sold at the office to create a guild.";
 					next;
 					mes "[Shorty]";
 					mes "In addition to the sense of belonging, the guild can enjoy various benefits such as the guild's own skills and dedicated warehouse.";
@@ -1138,7 +1138,7 @@ izlude,1,1,0	script	Shorty#fgtg01	4_GALAPAGO,{
 					mes "If you want to chat with a small number of people who are neither party nor guild members, you can open a chat window.";
 					next;
 					mes "[Shorty]";
-					mes "You can simply open the chat window with the ^0000cdAlt+C keys^000000. You can also set the maximum number of participants and and a password.";
+					mes "You can simply open the chat window with the ^0000cdAlt+C keys^000000. You can also set the maximum number of participants and a password.";
 					break;
 				}
 				next;

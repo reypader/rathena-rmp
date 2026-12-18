@@ -431,7 +431,7 @@ que_house_s,24,47,3	script	Viorel#homun_s	542,{
 		next;
 		mes "[Viorel]";
 		mes "If you choose the unstable";
-		mes "mutation, I can't guarentee what kind of Homunculus you're going to get.";
+		mes "mutation, I can't guarantee what kind of Homunculus you're going to get.";
 		mes "Anyways, it's up to you.";
 		next;
 		switch(select("Mutation stabilization (50,000 zeny):Unstable mutation")) {
@@ -585,7 +585,7 @@ que_house_s,24,47,3	script	Viorel#homun_s	542,{
 		mes "you'll achieve great things.";
 		next;
 		mes "[Viorel]";
-		mes "Good luck on you adventures.";
+		mes "Good luck on your adventures.";
 		mes "I hope that your new ^FF4800Homunculus^000000 will excel under your care.";
 		next;
 		mes "[Viorel]";
@@ -1073,7 +1073,7 @@ que_house_s,13,52,3	script	Open Book#01homun_s	111,{
 		mes "When many of the union";
 		mes "considered my research insignificant";
 		mes "... Though I did not lose my belief";
-		mes "it did heart deep inside.";
+		mes "it did hurt deep inside.";
 		next;
 		mes "[Bookcase Notes]";
 		mes "The few friends who believed me";
@@ -1117,7 +1117,7 @@ que_house_s,13,52,3	script	Open Book#01homun_s	111,{
 		next;
 		mes "[Bookcase Notes]";
 		mes "But I prefer the ^FF4800Amistr^000000.";
-		mes "It's cute when it wags its tale with those shiny eyes.";
+		mes "It's cute when it wags its tail with those shiny eyes.";
 		next;
 		mes "[Bookcase Notes]";
 		mes "My Amistr Jonathan is clever and mellow, making it ever so lovable.";
@@ -1254,7 +1254,7 @@ que_house_s,16,52,3	script	Open Book#02homun_s	111,{
 		mes "[Bookcase Notes]";
 		mes "And so thus";
 		mes "unfolds an epic battle";
-		mes "in the ^8B4513Moroc Desert^000000";
+		mes "in the ^8B4513Morocc Desert^000000";
 		mes "where the fate of our world";
 		mes "lies in his hands...";
 		next;
