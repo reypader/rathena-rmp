@@ -27,7 +27,8 @@ repo root. Generated files go in `work/` (gitignored).
    > any repository file. Repo root: `<repo>`. Your assignment: `<file>` lines `<from>`–`<to>` [one
    > line per row of the batch]. Read every line of it with the Read tool. You may read outside
    > your range for context, but report only these lines. Write your proposals to
-   > `<repo>/tools/metaling/proofread/work/proposals/<batch>.tsv`.
+   > `<repo>/tools/metaling/proofread/work/proposals/<batch>.tsv`. Save the file after every script file or
+   > about 1,200 lines. Also read "Precedents" in `README.md` there: those decisions are settled.
 
 3. When an agent reports, check its coverage claim. If it says it only spellchecked or searched,
    rerun that batch: in the pilot the full read found 7 real-word errors on 2,700 lines that a
@@ -107,6 +108,15 @@ repo root. Generated files go in `work/` (gitignored).
   - "Jaty Tribe" (not Dayak), "Kapellthaine", "Muriniel", "Ktullanux", "Lime Evenor" (not Laime),
     "Byalan", "Gold Trickle" (2843, not Golden Bell), "Keris" (13067, not Caress).
   - Check a short `old` against the whole word: "aswel" → "as well" inside "aswell" gives "as welll".
+- **Settled in wave 6 (2026-12-18):**
+  - A **wrong or misspelled DB name** is fixed in place for mobs too (3750 "Matte Drainliar"), and for an
+    item whose AegisName shows what was meant (6010 "Pickaxe", was "Hoe"). (User decision.)
+  - **Ghost Palace** keeps its own spawn names ("Cursed Gatekeeper", "Broken Promise"...). (User decision.)
+  - An adverb "everyday" becomes "every day".
+  - "Gigantes" (not Giantes), "Celena" (Gunslinger guild leader, not Selena), "Calberine", "Briashen",
+    "Karu", "Mao", "Wootan tribe", "Kanainne"/"Manainne", "Flavius" (not Flavian).
+  - A missing space at a concatenation can go through `apply.py`: `old` "Hello,", `new` "Hello, ".
+  - `killmonster` and `mobcount` compare event names case-sensitively; labels elsewhere are not.
 - **Plural of an "X of Y" item name** pluralizes the head noun: "10 Communication Chips of
   Automatic Doll", "10 Stones That Contained Sea".
 - A **literal " ? "** where a dash was lost in conversion becomes " - ". Mojibake of CP949

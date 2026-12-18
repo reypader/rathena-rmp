@@ -4,16 +4,17 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
 
 # Step 2: proofreading NPC dialog (typos and names)
 
-## State as of 2026-12-18 (wave 5 done, wave 6 ready to start)
-- **Next: wave 6, batches 001-012.** Set up on 2026-12-18: wave 5's proposals are in
-  `work/proposals/wave5/`, and `mkref.py` and `plan.py` were rerun after the last script change, so
+## State as of 2026-12-18 (wave 6 done, wave 7 ready to start)
+- **Next: wave 7, batches 001-012.** Set up on 2026-12-18: wave 6's proposals are in
+  `work/proposals/wave6/`, and `mkref.py` and `plan.py` were rerun after the last script change, so
   `work/batches.tsv` is current. Start at step 2 of "One wave" in the proofread README. If
   `work/batches.tsv` is missing or `npc/` has changed since, do step 1 first.
-  - Contents: 001 Eye of Hellion, Faceworm's Nest, Flavius; 002 fortune, Friday Dungeon, Garden of
-    Time, guild dungeon events; 003 Geffen, Genetic, Ghost Palace, god item seals; 004 Gonryun; 005
-    guild relay; 006 Guillotine Cross, Gunslinger; 007 gym pass to Horror Toy Factory; 008-010 the three
-    parts of `quests_hugel.txt` (keep them together); 011-012 the two halves of
-    `quests_illusion_dungeons.txt` (keep them together).
+  - Contents: 001 Hugel city, Hunter, Infinite Space, Izlude; 002 Jawaii, Juno monster society; 003
+    Juperos, Kafra; 004-005 the two halves of `kiel_hyre_quest.txt` (keep them together); 006 Kagerou and
+    Oboro, Knight, KVM; 007-008 the two halves of `lasagna_npcs.txt` (keep them together); 009-011 the
+    three parts of `quests_lighthalzen.txt` (keep them together); 012 Lighthalzen city, Last Room.
+  - Agents must save their TSV after every file: in wave 6 the usage limit stopped all 12 at once and only
+    one had saved anything. They resumed with `SendMessage` and lost nothing.
   - After the wave, run `namecheck.py` as a cross-check (its arguments are in its docstring).
   - The map, char, login and db containers were left running. If they are down, `docker compose up -d
     db login char map` in `tools/docker/`.
@@ -69,7 +70,16 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   "Light Of El Dicastes" and 13112/13113 "Eden Revolver I/II" were fixed under the same rule. Client
   item names were rebuilt and installed (backup `translation_kit/out/itemInfo_true.before_2026-12-18.lub`).
   The map server load was clean; nothing was played through in game.
-- **Left:** 313 files, about 170k `mes` lines, 74 batches (wave 6 is the first 12). Agents took 1-3
+- **Done: wave 6, Eye of Hellion to Horror Toy Factory** (commits 3379e7b-5e2a4bf). 12 Sonnet agents
+  covered 57 files: Hugel, the Illusion dungeons, Gonryun, the guild relay, Geffen, Genetic, Ghost Palace,
+  the god items, Guillotine Cross, Gunslinger, Eye of Hellion, the fortune teller, the guild dungeon events
+  and Hazy Forest to Horror Toy Factory. They proposed 596 rows; with the orchestrator's additions, 606 were applied, on 542 lines (313 typo,
+  180 item, 49 monster, 35 proper-noun, 25 NPC and 4 place rows). `spell.sh` over every file found 1 miss
+  ("Moroc Desert"). The user decided: mob 3750 is now "Matte Drainliar" and item 6010 "Pickaxe" (was "Hoe");
+  6651 "Rusty Bracelet" was fixed under the same rule. Client item names were rebuilt and installed (backup
+  `translation_kit/out/itemInfo_true.before_wave6.lub`). The map server load was clean; nothing was played
+  through in game.
+- **Left:** 256 files, about 141k `mes` lines, 62 batches (wave 7 is the first 12). Agents took 1-3
   min and 85-285k tokens each. Run in waves of 8-12 agents, one region per review and commit. After
   each wave, move its proposals to `work/proposals/waveN/`, since batch numbers restart at 001.
 - **Pilot lessons:**
@@ -154,6 +164,31 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   two dungeons printed on one line. `quests_ein.txt`: Megass's "You again?!" scene could never play; he
   now throws players out with -90% HP at steps 4 and 5 of the love quest. Checked by a clean map server
   load only.
+- **Content bugs from wave 6: fixed 2026-12-18** (commit 5e2a4bf, approved by the user). Checked by a clean
+  map server load only.
+  - `guildrelay.txt`: the "gain 1-3 levels" tests compared Base Level with itself. The starting level is now
+    kept in `guildtime`. Also the Sage step 81 -> 71, and Champions count as Monks.
+  - `gld_mission_exchange.txt`: Kvasir ring trades stopped on a script error. `quests_gonryun.txt`: the
+    medicine check now matches what it takes.
+  - `gdevent_aru/sch.txt`: the GM reset called a missing label, and `killmonster` used the wrong case
+    (`OnMyMObDead`; event names are case-sensitive there).
+  - `FacewormsNest.txt` missing `break`; `god_se_festival.txt` Juno NPC never disabled;
+    `guillotine_cross.txt` warp after `close`; `fortune.txt` money card 27 and future card 55 had no text
+    (they now share the next card's); `quests_hugel.txt` Ashe's touch trigger skipped `changequest`.
+  - `quests_illusion_dungeons.txt`: daily markers (`iillusion_moonlight`) and four `npctalk` targets.
+    `garden_of_time.txt`: the Dimension Prison names.
+- **Parked in wave 6:**
+  - Garbled or cut off: `quests_illusion_dungeons.txt` 5132 "Berome", 8204, 8216, 10452; `eye_of_hellion.txt`
+    905 and 2171; `quests_hugel.txt` 9390 "I'm so not get involved"; `genetic.txt` 272; `god_se_festival.txt`
+    448; `garden_of_time.txt` "[Access information information]".
+  - "Professor Serena" (`gunslinger_quests.txt` 482, 488) may be Lady Celena. Left as written.
+  - "Neon Mushroom" (`quests_illusion_dungeons.txt`) is mob 3755, plain "Black Mushroom" in the DB. Left.
+  - `quest_db` titles 15111-15119 still say "Furious ..." and "Hard Icicles"; the dialog now has the DB names
+    ("Angry ...", "Solid Icicles").
+  - "Commemorative Coins" (`gld_mission_exchange.txt`) is item 6615 "Siege Guild Coin". Kept as a story term.
+  - Misspelled NPC header "Bizzare Sculpture" (`FridayDungeon.txt` 245), not changed.
+  - `fortune.txt` future card 67 shows the Hode picture, but its text is about the bull (Minorous).
+  - The Dimension Prison NPCs in `garden_of_time.txt` are unfinished upstream: they do nothing when clicked.
 - **Parked in wave 5:**
   - Garbled or cut off: `quests_ein.txt` 4271 "How dare you treat"; `eden_111_120.txt` 120 "it is good
     you have ed,"; `quests_exp_175.txt` 20 (raw Korean bytes after "destined opponent-").
