@@ -7143,7 +7143,7 @@ dic_in01,42,264,3	script	Adventurer Clerk#ep133	453,{
 					mes "Do you want to reset?";
 					mes "This involves ^990000destroying the Feral Tail^000000 you are upgrading and cancelling all records of it. Are you sure?";
 				}
-				else if (.@re$ == "Jalepeno") {
+				else if (.@re$ == "Jalapeno") {
 					mes "Reset? Are you sure?";
 					mes "This involves ^990000destroying the Feral Boots^000000 you are upgrading and cancelling all records of it. Are you sure?";
 				}
@@ -7313,7 +7313,7 @@ dic_in01,42,264,3	script	Adventurer Clerk#ep133	453,{
 				delitem .@Items_,1;
 				setd "ep13_3_"+.@v$, 0;
 				mes .@n$;
-				if (.@re$ == "Jalepano") mes "Ha ha ha. See, I told you. Oops, sorry. Forget that I just said that!!";
+				if (.@re$ == "Jalapeno") mes "Ha ha ha. See, I told you. Oops, sorry. Forget that I just said that!!";
 				else if (.@re$ == "Mancho") mes "Greed is the reason for failing investments. Tsk, tsk.";
 				else if (.@re$ == "Brare") mes "Oh no....!!!! What happened to the Gold Trickle!";
 				close;

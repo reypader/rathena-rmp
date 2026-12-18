@@ -6518,7 +6518,7 @@ ein_in01,21,147,3	script	Megass#EIN	853,3,3,{
 	end;
 
 OnTouch_:
-	if ((EIN_LOVERQ == 4) && (EIN_LOVERQ == 5)) {
+	if ((EIN_LOVERQ == 4) || (EIN_LOVERQ == 5)) {
 		mes "[Megass]";
 		mes "You again?!";
 		mes "What do you";

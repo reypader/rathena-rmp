@@ -150,7 +150,7 @@ moc_para01,27,35,5	script	Secretary Lime Evenor	4_F_EDEN_OFFICER,{
 				input .@input$;
 				next;
 				mes "[Lime Evenor]";
-				mes "^3131FFMission Map: "+.@inputstr$+"^000000";
+				mes "^3131FFMission Map: "+.@input$+"^000000";
 				mes "hum, I will note that.";
 				next;
 				mes "[Lime Evenor]";
