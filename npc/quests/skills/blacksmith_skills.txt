@@ -38,7 +38,7 @@ geffen,178,72,3	script	Akkie#qsk_bs	726,{
 			mes "Actually, let me jog your";
 			mes "memory with this counterfeit";
 			mes "zeny that we made the last time. Do you remember how to perform";
-			mes "Dubious Salesmanship? You";
+			mes "Unfair Trick? You";
 			mes "should be able to use it now...";
 			BLACK_SK = 8;
 			if (getskilllv("BS_UNFAIRLYTRICK") == 0)
@@ -55,7 +55,7 @@ geffen,178,72,3	script	Akkie#qsk_bs	726,{
 			next;
 			mes "[Akkie]";
 			mes "It can get a little boring";
-			mes "teaching Dubious Salesmanship";
+			mes "teaching Unfair Trick";
 			mes "to Blacksmiths and Master Smiths, but somebody from our guild has";
 			mes "to do this job. Anyway, farewell and be safe in your travels, okay?";
 			if (getskilllv("BS_UNFAIRLYTRICK") == 0)	// debug
@@ -110,7 +110,7 @@ geffen,178,72,3	script	Akkie#qsk_bs	726,{
 		mes "I'm Akkie, a representative of";
 		mes "the Blacksmith Guild that has";
 		mes "been dispatched to teach the";
-		mes "Dubious Salesmanship skill to";
+		mes "Unfair Trick skill to";
 		mes "Blacksmiths and Master Smiths.";
 		next;
 		mes "[Akkie]";
@@ -125,7 +125,7 @@ geffen,178,72,3	script	Akkie#qsk_bs	726,{
 		mes "Although I'm new at";
 		mes "this, would you like";
 		mes "for me to teach you";
-		mes "Dubious Salesmanship?";
+		mes "Unfair Trick?";
 		next;
 		if (select("Sure.:No, thanks.") == 1) {
 			mes "["+ strcharinfo(0) +"]";
@@ -142,7 +142,7 @@ geffen,178,72,3	script	Akkie#qsk_bs	726,{
 			mes "Let me read these guidelines.";
 			next;
 			mes "[Akkie]";
-			mes "Using Dubious Salesmanship,";
+			mes "Using Unfair Trick,";
 			mes "we can reduce Mammonite's";
 			mes "zeny cost by 10% by forging";
 			mes "fake zeny to use in the skill.";
@@ -221,7 +221,7 @@ geffen,178,72,3	script	Akkie#qsk_bs	726,{
 			mes "brought everything we";
 			mes "need to make counterfeit";
 			mes "zeny so that I can teach";
-			mes "you Dubious Salesmanship.";
+			mes "you Unfair Trick.";
 			next;
 			mes "[Akkie]";
 			mes "Hmm, you're still";
@@ -256,7 +256,7 @@ geffen,178,72,3	script	Akkie#qsk_bs	726,{
 		mes "brought everything we";
 		mes "need to make counterfeit";
 		mes "zeny so that I can teach";
-		mes "you Dubious Salesmanship.";
+		mes "you Unfair Trick.";
 		next;
 		mes "[Akkie]";
 		mes "Good job, it looks like";
@@ -320,7 +320,7 @@ geffen,178,72,3	script	Akkie#qsk_bs	726,{
 			mes "is bring me 1 Steel and";
 			mes "3 Coals. Then I should";
 			mes "be able to teach you the";
-			mes "Dubious Salesmanship skill~";
+			mes "Unfair Trick skill~";
 			close;
 		}
 		mes "[Akkie]";
@@ -370,7 +370,7 @@ geffen,178,72,3	script	Akkie#qsk_bs	726,{
 			mes "I broke the Iron Hammer!";
 			mes "Would you please bring me";
 			mes "another one so that I can";
-			mes "finish this counterfeit zeny and teach you Dubious Salesmanship?";
+			mes "finish this counterfeit zeny and teach you Unfair Trick?";
 			close;
 		}
 		mes "[Akkie]";
@@ -406,7 +406,7 @@ geffen,178,72,3	script	Akkie#qsk_bs	726,{
 		next;
 		mes "[Akkie]";
 		mes "Okay, now the first part to";
-		mes "learning Dubious Salesmanship";
+		mes "learning Unfair Trick";
 		mes "is making this fake zeny. Watch";
 		mes "this... Isn't it easy? Of course, you can only use this in battle to";
 		mes "reduce Mammonite's zeny cost...";
@@ -421,7 +421,7 @@ geffen,178,72,3	script	Akkie#qsk_bs	726,{
 		mes "Mammonite has to be real";
 		mes "zeny or the skill will begin";
 		mes "to lose effectiveness. Well,";
-		mes "that's all for the lesson. Now you can use Dubious Salesmanship!";
+		mes "that's all for the lesson. Now you can use Unfair Trick!";
 		next;
 		mes "[Akkie]";
 		mes "Thanks once again for";
@@ -460,7 +460,7 @@ geffen,178,72,3	script	Akkie#qsk_bs	726,{
 	next;
 	mes "[Akkie]";
 	mes "It can get a little boring";
-	mes "teaching Dubious Salesmanship";
+	mes "teaching Unfair Trick";
 	mes "to Blacksmiths, Master Smiths and Mechanics, but somebody from our guild has";
 	mes "to do this job. Anyway, farewell and be safe in your travels, okay?";
 	if (getskilllv("BS_UNFAIRLYTRICK") == 0)	// debug
@@ -522,7 +522,7 @@ geffen,172,52,1	script	Goodman#qsk_bs	826,{
 		if (Upper == 1)
 			mes "a Master Smith, aren't you?";
 		else
-			mes "a Blackmith, aren't you?";
+			mes "a Blacksmith, aren't you?";
 		mes "Pffft, rhetorical question.";
 		next;
 		mes "[Goodman]";

@@ -238,7 +238,7 @@ ein_in01,18,28,4	script	Guildsman#BLS	731,{
 				mes "[Altiregen]";
 				mes "If we don't keep our standards,";
 				mes "we won't be able to maintain the respectability of the Blacksmith Guild!";
-				mes "We can't embarass our guild in this manner! *Ahem* Anyway, you talk to the guildsman inside the building now.";
+				mes "We can't embarrass our guild in this manner! *Ahem* Anyway, you talk to the guildsman inside the building now.";
 				close;
 			}
 			mes "[Altiregen]";
@@ -324,7 +324,7 @@ ein_in01,201,27,3	script	Guildsman#alberta	63,{
 		else if ((BSMITH_Q == 1) || (BSMITH_Q == 2)) {
 			if (BSMITH_Q == 1) {
 				mes "[Geschupenschte]";
-				mes "Am I correct in assuming you are the help sent by the Blacksmith Guild? There aren't many trustyworthy people I can hire to help me, so I'm always";
+				mes "Am I correct in assuming you are the help sent by the Blacksmith Guild? There aren't many trustworthy people I can hire to help me, so I'm always";
 				mes "short on help.";
 				next;
 				mes "[Geschupenschte]";
@@ -484,7 +484,7 @@ ein_in01,201,27,3	script	Guildsman#alberta	63,{
 					mes "9. What monster does";
 					mes "NOT drop Iron Ore?";
 					next;
-					if (select("Chon Chon:Steel Chon Chon:Zerom:Anolian") == 4)
+					if (select("Chonchon:Steel Chonchon:Zerom:Anolian") == 4)
 						set .@black_q,.@black_q+10;
 					mes "[Geschupenschte]";
 					mes "10. What is most";
@@ -765,7 +765,7 @@ ein_in01,201,27,3	script	Guildsman#alberta	63,{
 					next;
 					mes "[Geschupenschte]";
 					mes "Anyway, take this";
-					mes "to ^8E6B23Talpiz^000000 in Payon of Rune-Midgarts Kindgom,";
+					mes "to ^8E6B23Talpiz^000000 in Payon of Rune-Midgarts Kingdom,";
 					break;
 				case 13:
 					mes "Okay, now take this to ^8E6B23Bismarc^000000 in Hugel. Simply deliver this and bring back the receipt.";
@@ -924,7 +924,7 @@ ein_in01,201,27,3	script	Guildsman#alberta	63,{
 			mes "[Geschupenschte]";
 			mes "Thank you";
 			mes "very much";
-			mes "your help.";
+			mes "for your help.";
 			mes "Return to Einbroch";
 			mes "and see ^8E6B23Altiregen^000000!";
 			close;
@@ -1233,7 +1233,7 @@ payon,214,79,4	script	Talpiz#BLS	59,{
 		mes "Very nice!!";
 		next;
 		mes "[Talpiz]";
-		mes "This is truly a quality made custom item. I love how there is a case for an eye patch! I really reallly love this~";
+		mes "This is truly a quality made custom item. I love how there is a case for an eye patch! I really really love this~";
 		next;
 		mes "[Talpiz]";
 		mes "Thank you!";
@@ -1247,7 +1247,7 @@ payon,214,79,4	script	Talpiz#BLS	59,{
 		mes "your receipt.";
 		mes "I really appreciate";
 		mes "your hard work.";
-		mapannounce "payon","Thanks, " +strcharinfo(0)+ ", you really delivered. Everytime I look at this, I love it even more~",bc_map;
+		mapannounce "payon","Thanks, " +strcharinfo(0)+ ", you really delivered. Every time I look at this, I love it even more~",bc_map;
 		close;
 	}
 	else if (BSMITH_Q == 14) {
@@ -1323,7 +1323,7 @@ hugel,168,183,1	script	Bismarc#BLS	118,{
 		mes "Please...";
 		mes "Help me up.";
 		mes "The poison is";
-		mes "still coarsing";
+		mes "still coursing";
 		mes "through my body...";
 		next;
 		mes "[Bismarc]";
@@ -1379,7 +1379,7 @@ ein_in01,24,41,5	script	Blacksmith Guildsman#moc	726,{
 		mes "[Mitehmaeeuh]";
 		mes "Oh...so you're the one who wants to be a blacksmith?";
 		mes "Nice, heh heh.";
-		mes "As you've realized from your past tests, you won't be promoted from Merchant to Blacksmtih immediately.";
+		mes "As you've realized from your past tests, you won't be promoted from Merchant to Blacksmith immediately.";
 		next;
 		mes "[Mitehmaeeuh]";
 		mes "How much do you truly understand about smithing? Are you ready for me to ask you some questions?";
@@ -1409,7 +1409,7 @@ ein_in01,24,41,5	script	Blacksmith Guildsman#moc	726,{
 					set .@blackss_te,.@blackss_te+20;
 				mes "[Mitehmaeeuh]";
 				mes "2. When you attack";
-				mes "with ^8E6B23Hammerfall^000000,";
+				mes "with ^8E6B23Hammer Fall^000000,";
 				mes "what status effect can";
 				mes "you inflict on enemies?";
 				next;
@@ -1447,7 +1447,7 @@ ein_in01,24,41,5	script	Blacksmith Guildsman#moc	726,{
 				mes "following monsters";
 				mes "drops Steel?";
 				next;
-				if (select("Zerom:Chon Chon:Skel Worker:Requiem") == 3)
+				if (select("Zerom:Chonchon:Skeleton Worker:Requiem") == 3)
 					set .@blackss_te,.@blackss_te+20;
 				mes "[Mitehmaeeuh]";
 				mes "2. Which of the following";
@@ -1546,7 +1546,7 @@ ein_in01,24,41,5	script	Blacksmith Guildsman#moc	726,{
 				next;
 				mes "[Mitehmaeeuh]";
 				mes "Take this Hammer";
-				mes "of Blacksmith and go back to the Altiregen. Okay then? I wish you the best of luck!";
+				mes "of Blacksmith and go back to Altiregen. Okay then? I wish you the best of luck!";
 				close;
 			}
 			mes "You failed! You better study up before coming back here.";

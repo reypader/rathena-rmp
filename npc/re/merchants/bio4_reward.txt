@@ -121,14 +121,14 @@ lighthalzen,342,291,4	script	Weird old man#Bio4Reward	4_M_EINOLD,{
 	mes "Hm......You are not like common young people, you seem pretty patient too. I like that!!!";
 	next;
 	mes "[Weird old man]";
-	mes "Now I am just an weak old man but when I was young I was a famous merchant in the town.";
+	mes "Now I am just a weak old man but when I was young I was a famous merchant in the town.";
 	next;
 	mes "[Weird old man]";
 	mes "It's been a while since I stopped the business,";
 	mes "but a former client of mine contacted me and asked me";
 	next;
 	mes "[Weird old man]";
-	mes "If I could get him some unknown objects named 'Will of Warrior', 'Thirst for Blood', and 'Chill of the Dead'.";
+	mes "If I could get him some unknown objects named 'Warrior's Will', 'Blood Thirst', and 'Chills Of Death'.";
 	next;
 	mes "[Weird old man]";
 	mes "I like your politeness which most young people don't have, so if you get me those, I will give you some stuff that I consider as my treasure.";
@@ -160,12 +160,12 @@ lighthalzen,342,291,4	script	Weird old man#Bio4Reward	4_M_EINOLD,{
 				switch(select(
 					"Show me other items.",
 					""+.@armor$[1]+"Giant Shield^000000",
-					""+.@armor$[2]+"Ancient Book of Geffenia-Water^000000",
+					""+.@armor$[2]+"Geffenia Tomb of Water^000000",
 					""+.@armor$[3]+"Bible of Promise(2nd Vol.)^000000",
 					""+.@armor$[4]+"Salvage Cape^000000",
-					""+.@armor$[5]+"Assassin's Handcuffs^000000",
-					""+.@armor$[6]+"Green Operating Gown^000000",
-					""+.@armor$[7]+"Ancient Gold Decoration^000000"
+					""+.@armor$[5]+"Assassin Handcuffs^000000",
+					""+.@armor$[6]+"Green Surgical Gown^000000",
+					""+.@armor$[7]+"Ancient Gold Ornament^000000"
 				)) {
 				case 1:
 					mes "[Weird old man]";
@@ -180,9 +180,9 @@ lighthalzen,342,291,4	script	Weird old man#Bio4Reward	4_M_EINOLD,{
 					callsub L_Reward, 2160, 100, 50, 35; //Giant_Shield
 					break;
 				case 3:
-					mes "<<Ancient Book of Geffenia-Water[1]>>";
+					mes "<<Geffenia Tomb of Water[1]>>";
 					mes "INT + 1, MDEF + 2. If Original INT point is 120, MATK + 10, MHP + 800.";
-					mes "When equipping with Lacryma Stick, the casting % from Storm Gust, Frost Misty and Jack frost will discount equivalent to 4 times Refine Lv.";
+					mes "When equipping with La'cryma Stick, the casting % from Storm Gust, Frosty Misty and Jack Frost will discount equivalent to 4 times Refine Lv.";
 					mes "Shield / Def 30 / Weight 100 / Required Lv 100 / Socket 1 / for Warlock";
 					callsub L_Reward, 2161, 100, 50, 22; //Geffenia_Book_Water
 					break;
@@ -199,19 +199,19 @@ lighthalzen,342,291,4	script	Weird old man#Bio4Reward	4_M_EINOLD,{
 					callsub L_Reward, 2582, 300, 300, 400; //Salvage_Cape
 					break;
 				case 6:
-					mes "<<Assassin's Handcuffs[1]>>";
-					mes "MSP + 20, CRI + 3. When equipping with Krishna, ATK + 50, ATK power from 'Sonic Blow' 50% increased, FLEE - 30. When equipping with Cakram CRI + 4, Critical ATK power 40% increased, MHP - 10%.";
+					mes "<<Assassin Handcuffs[1]>>";
+					mes "MSP + 20, CRI + 3. When equipping with Krishna, ATK + 50, ATK power from 'Sonic Blow' 50% increased, FLEE - 30. When equipping with Chakram CRI + 4, Critical ATK power 40% increased, MHP - 10%.";
 					mes "Accessory / Def 3 / Weight 40 / Required Lv 100 / Socket 1 / for Guillotine Cross";
 					callsub L_Reward, 2892, 100, 50, 35; //Assassin_Handcuffs
 					break;
 				case 7:
-					mes "<<Green Operating Gown[1]>>";
+					mes "<<Green Surgical Gown[1]>>";
 					mes "DEX + 1, MSP + 30. Equipping with Scalpel will let to drop 'Immortal Heart', 'Alcohol' with a certain chance when hunting Human, Animal type monsters. Refine Lv affects the drop rate.";
 					mes "Armor / Def 66 / Weight 66 / Required Lv 100 / Socket 1 / for Generic";
 					callsub L_Reward, 15044, 100, 50, 30; //Green_Operation_Coat
 					break;
 				case 8:
-					mes "<<Ancient Gold Decoration[1]>>";
+					mes "<<Ancient Gold Ornament[1]>>";
 					mes "If the base lv is 150, All State + 2. for Swordman, Merchant, Thief Classes ATK + 8%, for Magician, Acolyte classes MATK + 8%, Heal Power + 7%, for Archer classes DEX + 3, Long Distance ATK power + 10%.";
 					mes "Helm / Def 7 / Location - Upper / Weight 40 / Required Lv 100 / Socket 1 / for 3rd Job Classes";
 					callsub L_Reward, 18570, 300, 300, 400; //Ancient_Gold_Deco
@@ -246,17 +246,17 @@ lighthalzen,342,291,4	script	Weird old man#Bio4Reward	4_M_EINOLD,{
 					"Show me other items.",
 					""+.@weapon$[1]+"Agent Katar^000000",
 					""+.@weapon$[2]+"Guillotine Katar^000000",
-					""+.@weapon$[3]+"Ygnus Stale^000000",
-					""+.@weapon$[4]+"End Sektura^000000",
+					""+.@weapon$[3]+"Ignus Steel^000000",
+					""+.@weapon$[4]+"End Sectora^000000",
 					""+.@weapon$[5]+"Cannon Spear^000000",
-					""+.@weapon$[6]+"Giant Lance^000000",
-					""+.@weapon$[7]+"Chilly Spell Book^000000",
-					""+.@weapon$[8]+"Recovery Light^000000",
-					""+.@weapon$[9]+"Aztoe Nail^000000",
-					""+.@weapon$[10]+"Scarletto Nail^000000",
+					""+.@weapon$[6]+"Gigantic Lance^000000",
+					""+.@weapon$[7]+"Cold Magic Book^000000",
+					""+.@weapon$[8]+"Light of Recovery^000000",
+					""+.@weapon$[9]+"As-nail^000000",
+					""+.@weapon$[10]+"Scarlet-nail^000000",
 					""+.@weapon$[11]+"Bloody Cross^000000",
-					""+.@weapon$[12]+"Catapult^000000",
-					""+.@weapon$[13]+"Big CrossBow^000000",
+					""+.@weapon$[12]+"Thief Crossbow^000000",
+					""+.@weapon$[13]+"Giant Crossbow^000000",
 					""+.@weapon$[14]+"Creeper Bow^000000"
 				)) {
 				case 1:
@@ -278,13 +278,13 @@ lighthalzen,342,291,4	script	Weird old man#Bio4Reward	4_M_EINOLD,{
 					callsub L_Reward, 1291, 50, 100, 85; //Guillotine_Katar
 					break;
 				case 4:
-					mes "<<Ygnus Stale[1]>>";
+					mes "<<Ignus Steel[1]>>";
 					mes "When doing short distance attack, cast Burn status to the player and to the enemy with a certain chance.";
 					mes "Two-Handed Axe / ATK 250 / Weight 190 / Fire Property / Weapon Lv 4 / Required Lv 95 / Socket 1 / for High Swordman/Merchant Classes";
 					callsub L_Reward, 1392, 50, 100, 35; //Ygnus_Stale
 					break;
 				case 5:
-					mes "<<End Sektura[1]>>";
+					mes "<<End Sectora[1]>>";
 					mes "When doing short distance attack, cast Freezing to the player and to the enemy with a certain chance.";
 					mes "Two-Handed Axe / ATK 250 / Weight 190 / Water Property / Weapon Lv 4 / Required Lv 95 / Socket 1 / for High Swordman/Merchant Classes";
 					callsub L_Reward, 1393, 50, 100, 35; //End_Sektura
@@ -296,31 +296,31 @@ lighthalzen,342,291,4	script	Weird old man#Bio4Reward	4_M_EINOLD,{
 					callsub L_Reward, 1435, 50, 100, 40; //Cannon_Spear
 					break;
 				case 7:
-					mes "<<Giant Lance[0]>>";
-					mes "ASPD - 10, When it's taken off, the character gets SP - 600. 20 more seconds of Delay time exists before using back the Clashing Spiral. If the original STR points are 120, + ATK 300.";
+					mes "<<Gigantic Lance[0]>>";
+					mes "ASPD - 10, When it's taken off, the character gets SP - 600. 20 more seconds of Delay time exists before using back the Spiral Pierce. If the original STR points are 120, + ATK 300.";
 					mes "Two-Handed Lance / ATK 20 / Weight 2000 / Weapon Lv 4 / Required Lv 140 / Socket 0 / for Rune Knight";
 					callsub L_Reward, 1490, 300, 300, 400; //Giant_Lance
 					break;
 				case 8:
-					mes "<<Chilly Spell Book[2]>>";
+					mes "<<Cold Magic Book[2]>>";
 					mes "MATK + 160, DEX + 1. Increases ATK % of Cold Bolt, Diamond Dust equivalent to 3 times Refine Lv, also SP consumption from those skills increased equivalent to 5 times Refine Lv. Undestroyable.";
 					mes "Book / ATK 100 / Weight 100 / Water Property / Weapon Lv 4 / Required Lv 100 / Socket 2 / for Sorcerer";
 					callsub L_Reward, 1584, 50, 100, 40; //Chilly_Spell_Book
 					break;
 				case 9:
-					mes "<<Recovery Light[1]>>";
+					mes "<<Light of Recovery[1]>>";
 					mes "MATK + 160. Depending on its Refine Lv, Heal Ability and SP consumption for the skill increased. Indestructible.";
 					mes "One-Handed Staff / ATK 30 / Weight 40 / Saint Property / Weapon Lv 4 / Required Lv 110 / Socket 1 / for Archbishop.";
 					callsub L_Reward, 1659, 50, 100, 35; //Recovery_Light
 					break;
 				case 10:
-					mes "<<Aztoe Nail[0]>>";
+					mes "<<As-nail[0]>>";
 					mes "MATK + 80. For Physical Melee Attack, cast Freezing to the target with a certain chance. The chance is affected by Refine Lv.";
 					mes "Dagger / ATK 160 / Weight 50 / Wind Property / Weapon Lv 4 / Required Lv 110 / Socket 0 / for High Swordman/Merchant/Thief Classes";
 					callsub L_Reward, 13069, 50, 100, 35; //Aztoe_Nail
 					break;
 				case 11:
-					mes "<<Scarletto Nail[0]>>";
+					mes "<<Scarlet-nail[0]>>";
 					mes "MATK + 80. For Physical Melee Attack, cast Stone curse to the target with a certain chance. The chance is affected by Refine Lv.";
 					mes "Dagger / ATK 160 / Weight 50 / Fire Property / Weapon Lv 4 / Required Lv 110 / Socket 0 / for High Swordman/Merchant/Thief Classes";
 					callsub L_Reward, 13070, 50, 100, 35; //Scarletto_Nail
@@ -332,13 +332,13 @@ lighthalzen,342,291,4	script	Weird old man#Bio4Reward	4_M_EINOLD,{
 					callsub L_Reward, 16017, 50, 100, 40; //Bloody_Cross
 					break;
 				case 13:
-					mes "<<Catapult[2]>>";
+					mes "<<Thief Crossbow[2]>>";
 					mes "Increases ATK % of 'Triangle Shot' equivalent to 2 times Refine Lv, Also SP consumption from the skill increased.";
 					mes "Bow / ATK 150 / Weight 110 / Weapon Lv 4 / Required Lv 100 / Socket 2 / for Shadow Chaser";
 					callsub L_Reward, 18109, 50, 100, 35; //Catapult
 					break;
 				case 14:
-					mes "<<Big CrossBow[2]>>";
+					mes "<<Giant Crossbow[2]>>";
 					mes "Increases ATK % of 'Arrow Storm' equivalent to 5 times Refine Lv. Also SP consumption from the skill increased, If the Original AGI points are 120, ASPD + 1.";
 					mes "Bow / ATK 160 / Weight 90 / Weapon Lv 4 / Required Lv 110 / Socket 2 / for Ranger";
 					callsub L_Reward, 18110, 50, 100, 35; //Big_CrossBow
@@ -362,7 +362,7 @@ lighthalzen,342,291,4	script	Weird old man#Bio4Reward	4_M_EINOLD,{
 L_Reward:
 	setarray .@amount[0], getarg(1), getarg(2), getarg(3);
 	next;
-	mes ""+ .@amount[0] +" Will of Warrior, "+ .@amount[1] +" Thirst for Blood, "+ .@amount[2] +" Chill of the Dead are needed for the exchange.";
+	mes ""+ .@amount[0] +" Warrior's Will, "+ .@amount[1] +" Blood Thirst, "+ .@amount[2] +" Chills Of Death are needed for the exchange.";
 	next;
 	if (countitem(6469) >= .@amount[0] && countitem(6470) >= .@amount[1] && countitem(6471) >= .@amount[2]) {
 		if (select("Don't exchange", "Exchange") == 1) {
@@ -421,7 +421,7 @@ lhz_cube,233,24,4	script	Sorcerer#Bio4Reward	4_M_UMDANCEKID,{
 		mes "And I entered to the laboratory here in order to investigate and oh gosh! I found those monsters which were like doppelgangers from 'Geffen Dungeon'. It was full of them.";
 		next;
 		mes "[Pudding]";
-		mes "From those monsters, I could find rare items like '^F2766EWill of Warrior^000000', '^952420Thirst for Blood^000000', and '^88C6F7Chill of the Dead^000000' which you cannot find in any other place.";
+		mes "From those monsters, I could find rare items like '^F2766EWarrior's Will^000000', '^952420Blood Thirst^000000', and '^88C6F7Chills Of Death^000000' which you cannot find in any other place.";
 		next;
 		emotion ET_QUESTION;
 		mes "[Pudding]";
@@ -443,18 +443,18 @@ lhz_cube,233,24,4	script	Sorcerer#Bio4Reward	4_M_UMDANCEKID,{
 			break;
 		}
 		mes "[Pudding]";
-		mes "Those '^F2766EWill of Warrior^000000' and '^952420Thirst for Blood^000000'..... are aggressive but warm materials.";
+		mes "Those '^F2766EWarrior's Will^000000' and '^952420Blood Thirst^000000'..... are aggressive but warm materials.";
 		next;
 		mes "[Pudding]";
-		mes "So '^F2766EWill of Warrior^000000' can dwell a special power to the 4th slot of an equipment,";
+		mes "So '^F2766EWarrior's Will^000000' can dwell a special power to the 4th slot of an equipment,";
 		next;
 		mes "[Pudding]";
-		mes "and '^952420Thirst for Blood^000000' can dwell a special power to the 3rd slot.";
+		mes "and '^952420Blood Thirst^000000' can dwell a special power to the 3rd slot.";
 		next;
 		mes "[Pudding]";
 		mes "Whereas!!!";
-		mes "'^88C6F7Chill of the Dead^000000' is a cold type material";
-		mes "which allows the return of power from '^F2766EWill of Warrior^000000' or '^952420Thirst for Blood^000000' so makes the equipment no longer enchanted.";
+		mes "'^88C6F7Chills Of Death^000000' is a cold type material";
+		mes "which allows the return of power from '^F2766EWarrior's Will^000000' or '^952420Blood Thirst^000000' so makes the equipment no longer enchanted.";
 		next;
 		mes "[Pudding]";
 		mes "What do you say? Doesn't it sound interesting? But, there's a problem...";
@@ -469,16 +469,16 @@ lhz_cube,233,24,4	script	Sorcerer#Bio4Reward	4_M_UMDANCEKID,{
 		mes "Gee.. I told you not to cut while I talk, didn't I? Well, I will answer that because that's important.";
 		next;
 		mes "[Pudding]";
-		mes "If you bring me 10 '^F2766EWill of Warrior^000000' or 10 '^952420Thirst for Blood^000000', I will dwell some power to certain equipments that you can find in the Lab..";
+		mes "If you bring me 10 '^F2766EWarrior's Will^000000' or 10 '^952420Blood Thirst^000000', I will dwell some power to certain equipments that you can find in the Lab..";
 		next;
 		mes "[Pudding]";
-		mes "And if you are not satisfied with the power you got, bring me 10 '^88C6F7Chill of the Dead^000000', and I will take off that power.";
+		mes "And if you are not satisfied with the power you got, bring me 10 '^88C6F7Chills Of Death^000000', and I will take off that power.";
 		next;
 		mes "[Pudding]";
 		mes "What do you say? Having both options.....quite nice, huh?";
 		next;
 		mes "[Pudding]";
-		mes "If you obtain '^F2766EWill of Warrior^000000' or '^952420Thirst for Blood^000000', and obtain also equipment which is capable to accept their power, bring them to me. I will be waiting.";
+		mes "If you obtain '^F2766EWarrior's Will^000000' or '^952420Blood Thirst^000000', and obtain also equipment which is capable to accept their power, bring them to me. I will be waiting.";
 		close;
 	case 3:
 		mes "[Pudding]";
@@ -495,17 +495,17 @@ lhz_cube,233,24,4	script	Sorcerer#Bio4Reward	4_M_UMDANCEKID,{
 			switch(select("Ok, I don't have to know more.", "7 Armors", "14 Weapons")) {
 			case 1:
 				mes "[Pudding]";
-				mes "If you obtain '^F2766EWill of Warrior^000000' or '^952420Thirst for Blood^000000', and obtain also equipment which is capable to accept their power, bring them to me. I will be waiting.";
+				mes "If you obtain '^F2766EWarrior's Will^000000' or '^952420Blood Thirst^000000', and obtain also equipment which is capable to accept their power, bring them to me. I will be waiting.";
 				close;
 			case 2:
 				mes "< Armor List >";
 				mes "Giant Shield[1]";
-				mes "Ancient Book of Geffenia-Water[1]";
+				mes "Geffenia Tomb of Water[1]";
 				mes "Bible of Promise(2nd Vol.)[1]";
 				mes "Salvage Cape[0]";
-				mes "Assassin's Handcuffs[1]";
-				mes "Green Operating Gown[1]";
-				mes "Ancient Gold Decoration[1]";
+				mes "Assassin Handcuffs[1]";
+				mes "Green Surgical Gown[1]";
+				mes "Ancient Gold Ornament[1]";
 				next;
 				mes "[Pudding]";
 				mes "So far these are the Armors discovered. Do you wanna see other things?";
@@ -515,17 +515,17 @@ lhz_cube,233,24,4	script	Sorcerer#Bio4Reward	4_M_UMDANCEKID,{
 				mes "< Weapon List >";
 				mes "Agent Katar[1]";
 				mes "Guillotine Katar[1]";
-				mes "Ygnus Stale[1]";
-				mes "End Sektura[1]";
+				mes "Ignus Steel[1]";
+				mes "End Sectora[1]";
 				mes "Cannon Spear[1]";
-				mes "Giant Lance[0]";
-				mes "Chilly Spell Book[2]";
-				mes "Recovery Light[1]";
-				mes "Aztoe Nail[0]";
-				mes "Scarletto Nail[0]";
+				mes "Gigantic Lance[0]";
+				mes "Cold Magic Book[2]";
+				mes "Light of Recovery[1]";
+				mes "As-nail[0]";
+				mes "Scarlet-nail[0]";
 				mes "Bloody Cross[0]";
-				mes "Catapult[2]";
-				mes "Big CrossBow[2]";
+				mes "Thief Crossbow[2]";
+				mes "Giant Crossbow[2]";
 				mes "Creeper Bow[2]";
 				next;
 				mes "[Pudding]";
@@ -667,27 +667,27 @@ lhz_cube,233,24,4	script	Sorcerer#Bio4Reward	4_M_UMDANCEKID,{
 		specialeffect2 EF_SUI_EXPLOSION;
 		emotion ET_CRY;
 		mes "[Pudding]";
-		mes "Hm.... This equipment cannot accept the power of '^F2766EWill of Warrior^000000' or '^952420Thirst for Blood^000000'.";
+		mes "Hm.... This equipment cannot accept the power of '^F2766EWarrior's Will^000000' or '^952420Blood Thirst^000000'.";
 		close;
 	}
 	emotion ET_DELIGHT;
 	mes "[Pudding]";
-	mes "OHHH.. This equipment could accept the power of '^F2766EWill of Warrior^000000' or '^952420Thirst for Blood^000000'.";
+	mes "OHHH.. This equipment could accept the power of '^F2766EWarrior's Will^000000' or '^952420Blood Thirst^000000'.";
 	next;
 	if (countitem(6469) >= 10)
-		.@menu_in$[1] = "Dwell the power of '^F2766EWill of Warrior^000000'";
+		.@menu_in$[1] = "Dwell the power of '^F2766EWarrior's Will^000000'";
 	else
-		.@menu_in$[1] = "Not enough ^999999'Will of Warrior'^000000";
+		.@menu_in$[1] = "Not enough ^999999'Warrior's Will'^000000";
 
 	if (countitem(6470) >= 10)
-		.@menu_in$[2] = "Dwell the power of '^952420Thirst for Blood^000000'";
+		.@menu_in$[2] = "Dwell the power of '^952420Blood Thirst^000000'";
 	else
-		.@menu_in$[2] = "Not enough ^999999'Thirst for Blood'^000000";
+		.@menu_in$[2] = "Not enough ^999999'Blood Thirst'^000000";
 
 	if (countitem(6471) >= 10)
-		.@menu_in$[3] = "Consume the '^88C6F7Chill of the Dead^000000'";
+		.@menu_in$[3] = "Consume the '^88C6F7Chills Of Death^000000'";
 	else
-		.@menu_in$[3] = "Not enough ^999999'Chill of the Dead'^000000";
+		.@menu_in$[3] = "Not enough ^999999'Chills Of Death'^000000";
 	mes "[Pudding]";
 	mes "OK! Which power do you want to dwell into your equipment?";
 	next;
@@ -699,12 +699,12 @@ lhz_cube,233,24,4	script	Sorcerer#Bio4Reward	4_M_UMDANCEKID,{
 	case 2:
 		if (countitem(6469) < 10) {
 			mes "[Pudding]";
-			mes "Not enough '^F2766EWill of Warrior^000000'. You need to bring 10 '^F2766EWill of Warrior^000000'";
+			mes "Not enough '^F2766EWarrior's Will^000000'. You need to bring 10 '^F2766EWarrior's Will^000000'";
 			close;
 		}
 		else if (.@equip_card[3] > 0) {
 			mes "[Pudding]";
-			mes "This equipment already has the power of '^F2766EWill of Warrior^000000'.";
+			mes "This equipment already has the power of '^F2766EWarrior's Will^000000'.";
 			close;
 		} else {
 			.@socket_type = 4;
@@ -713,12 +713,12 @@ lhz_cube,233,24,4	script	Sorcerer#Bio4Reward	4_M_UMDANCEKID,{
 	case 3:
 		if (countitem(6470) < 10) {
 			mes "[Pudding]";
-			mes "Not enough '^952420Thirst for Blood^000000'. You need to bring 10 '^952420Thirst for Blood^000000'";
+			mes "Not enough '^952420Blood Thirst^000000'. You need to bring 10 '^952420Blood Thirst^000000'";
 			close;
 		}
 		else if (.@equip_card[2] > 0) {
 			mes "[Pudding]";
-			mes "This equipment already has the power of '^952420Thirst for Blood^000000'.";
+			mes "This equipment already has the power of '^952420Blood Thirst^000000'.";
 			close;
 		} else {
 			.@socket_type = 3;
@@ -727,19 +727,19 @@ lhz_cube,233,24,4	script	Sorcerer#Bio4Reward	4_M_UMDANCEKID,{
 	case 4:
 		// Enchant Removal
 		if (countitem(6471) < 10) {
-			.@menu_clear$[1] = "^999999Not enough 'Chill of the Dead'^000000";
-			.@menu_clear$[2] = "^999999Not enough 'Chill of the Dead'^000000";
+			.@menu_clear$[1] = "^999999Not enough 'Chills Of Death'^000000";
+			.@menu_clear$[2] = "^999999Not enough 'Chills Of Death'^000000";
 			.@4thzptsodyd = 1;
 			.@3thzptsodyd = 1;
 		} else {
 			if (.@equip_card[3] > 0) {
-				.@menu_clear$[1] = "Remove the power of '^F2766EWill of Warrior^000000'";
+				.@menu_clear$[1] = "Remove the power of '^F2766EWarrior's Will^000000'";
 			} else {
 				.@menu_clear$[1] = "^999999There's no power to remove^000000";
 				.@4thzptsodyd = 1;
 			}
 			if (.@equip_card[2] > 0) {
-				.@menu_clear$[2] = "Remove the power of '^952420Thirst for Blood^000000'";
+				.@menu_clear$[2] = "Remove the power of '^952420Blood Thirst^000000'";
 			} else {
 				.@menu_clear$[2] = "^999999There's no power to remove^000000";
 				.@3thzptsodyd = 1;
@@ -758,7 +758,7 @@ lhz_cube,233,24,4	script	Sorcerer#Bio4Reward	4_M_UMDANCEKID,{
 		case 3:
 			if (countitem(6471) < 10) {
 				mes "[Pudding]";
-				mes "Not enough '^88C6F7Chill of the Dead^000000'. You need to bring 10 '^88C6F7Chill of the Dead^000000'";
+				mes "Not enough '^88C6F7Chills Of Death^000000'. You need to bring 10 '^88C6F7Chills Of Death^000000'";
 				close;
 			}
 			if ( (.@menu==3 && .@3thzptsodyd == 1) || (.@menu==2 && .@4thzptsodyd == 1) ) {
@@ -783,9 +783,9 @@ lhz_cube,233,24,4	script	Sorcerer#Bio4Reward	4_M_UMDANCEKID,{
 			getitem2 .@equip_item, 1, 1, .@refine_count, 0, .@equip_card[0], .@equip_card[1], .@equip_card[2], .@equip_card[3];
 			mes "[Pudding]";
 			if (.@menu == 3)
-				mes "The power of '^952420Thirst for Blood^000000' has been perfectly removed.";
+				mes "The power of '^952420Blood Thirst^000000' has been perfectly removed.";
 			else
-				mes "The power of '^F2766EWill of Warrior^000000' has been perfectly removed.";
+				mes "The power of '^F2766EWarrior's Will^000000' has been perfectly removed.";
 			close;
 		}
 	}
@@ -793,7 +793,7 @@ lhz_cube,233,24,4	script	Sorcerer#Bio4Reward	4_M_UMDANCEKID,{
 	mes "Before I dwell the power, let me caution you.";
 	next;
 	mes "[Pudding]";
-	mes "While I dwell the power of '^F2766EWill of Warrior^000000' or '^952420Thirst for Blood^000000', the equipment could be not capable of accepting it and will be destroyed as a result..";
+	mes "While I dwell the power of '^F2766EWarrior's Will^000000' or '^952420Blood Thirst^000000', the equipment could be not capable of accepting it and will be destroyed as a result..";
 	next;
 	mes "[Pudding]";
 	mes "^9D2628If the equipment is destroyed, you will also lose the cards you inserted in it, and the refine Lv will be removed too.^000000";
@@ -978,14 +978,14 @@ lhz_cube,233,24,4	script	Sorcerer#Bio4Reward	4_M_UMDANCEKID,{
 			specialeffect2 EF_SUI_EXPLOSION;
 			emotion ET_OTL;
 			mes "[Pudding]";
-			mes "...Well....the equipment could not accept the power of "+((.@socket_type==3)?"'^952420Thirst for Blood^000000'":"'^F2766EWill of Warrior^000000'")+" and it got destroyed.";
+			mes "...Well....the equipment could not accept the power of "+((.@socket_type==3)?"'^952420Blood Thirst^000000'":"'^F2766EWarrior's Will^000000'")+" and it got destroyed.";
 			close;
 		} else {
 			specialeffect2 EF_FIREHIT;
 			getitem2 .@equip_item, 1, 1, .@refine_count, 0, .@equip_card[0], .@equip_card[1], .@equip_card[2], .@equip_card[3];
 			emotion ET_DELIGHT;
 			mes "[Pudding]";
-			mes "Fortunately, the power of "+((.@socket_type==3)?"'^952420Thirst for Blood^000000'":"'^F2766EWill of Warrior^000000'")+" has been dwelt well into your equipment...";
+			mes "Fortunately, the power of "+((.@socket_type==3)?"'^952420Blood Thirst^000000'":"'^F2766EWarrior's Will^000000'")+" has been dwelt well into your equipment...";
 			close;
 		}
 	}

@@ -91,3 +91,6 @@ npc/battleground/bg_common.txt  # wave 4
 npc/quests/bard_quest.txt  # wave 4
 npc/quests/skills/bard_skills.txt  # wave 4
 npc/re/warps/fields/bif_fild.txt  # wave 4: no errors found
+npc/jobs/2-1/blacksmith.txt  # wave 4
+npc/quests/skills/blacksmith_skills.txt  # wave 4
+npc/re/merchants/bio4_reward.txt  # wave 4
