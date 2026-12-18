@@ -39,7 +39,7 @@ nyd_dun02,100,201,3	script	Yggdrasil Gatekeeper	111,8,8,{
 			mes "It would be better to go back to camp and inform the others and ask for help.";
 			if (ep13_1_edq != 15) {
 				next;
-				mes "You'll have to obtain the others trust in the expendition camp by working hard.";
+				mes "You'll have to obtain the others' trust in the expedition camp by working hard.";
 			}
 			set ins_nyd,1;
 			close;
@@ -57,7 +57,7 @@ nyd_dun02,100,201,3	script	Yggdrasil Gatekeeper	111,8,8,{
 			close;
 		}
 		next;
-		mes "You'll have to obtain the others trust in the expendition camp by working hard.";
+		mes "You'll have to obtain the others' trust in the expedition camp by working hard.";
 		close;
 	} else if (ins_nyd == 111 || ins_nyd == 112) {
 		specialeffect2 EF_CHANGECOLD;
@@ -222,23 +222,23 @@ OnTouch_:
 }
 
 mid_camp,271,299,3	script	Historian Magnifier#edq	755,3,3,{
-	mes "[Historian Magniffer]";
+	mes "[Historian Magnifier]";
 	if (ins_nyd == 1) {
 		mes "Sure, the mainland also has lots of interesting adventures... Hello, I am Magnifier, a historian dispatched from the Prontera royal court.";
 		next;
-		mes "[Historian Magniffer]";
+		mes "[Historian Magnifier]";
 		mes "Finding another line of work might make for a really worthy job, but only a historian gets to know the world over..";
 		next;
-		mes "[Historian Magniffer]";
+		mes "[Historian Magnifier]";
 		mes "How this world is organized... and the way of the future! With our studies of the past and present we can predict what is to come.";
 		next;
-		mes "[Historian Magniffer]";
+		mes "[Historian Magnifier]";
 		mes "We are expecting a lot from you, expert adventurer. So, if you find anything... just tell me.";
 		close;
 	} else if (ins_nyd == 2) {
 		mes "Does Commander Agip want to talk to me? Let's listen to his story.";
 		next;
-		mes "[Historian Magniffer]";
+		mes "[Historian Magnifier]";
 		mes "Did you find the cave that the fairy tribes treat as a holy place? You are a really tough cookie. What did you find?";
 		next;
 		mes "[Historian Magnifier]";
@@ -308,7 +308,7 @@ mid_camp,271,299,3	script	Historian Magnifier#edq	755,3,3,{
 			mes "You might complain about why I didn't bring any myself... That's because I trust your abilities, don't ever take anything for granted.";
 			next;
 			mes "[Historian Magnifier]";
-			mes "But a while ago, while you were tranferring reports from Commander Agip to the mainland, you lost those reports... remember?";
+			mes "But a while ago, while you were transferring reports from Commander Agip to the mainland, you lost those reports... remember?";
 			next;
 			mes "[Historian Magnifier]";
 			mes "So far, nothing's come up... Was it that somebody attacked you?";
@@ -558,7 +558,7 @@ prt_in,171,94,3	script	Assistant Naomi#edq	893,3,3,{
 			next;
 			mes "The new world could support 3 completely different eco-systems dependant upon the race of people that lived there.";
 			next;
-			mes "The heterogenous phenomenon needed to be studied thoroughly and carefully in order to under the relationship between thair world and ours.";
+			mes "The heterogenous phenomenon needed to be studied thoroughly and carefully in order to understand the relationship between their world and ours.";
 			next;
 			mes "Just when it was expected to be impossible to travel into a different world, the first page of a new chapter was opened.";
 			close;
@@ -567,7 +567,7 @@ prt_in,171,94,3	script	Assistant Naomi#edq	893,3,3,{
 			next;
 			mes "But, his sons grew as well and he was killed by Odin, Vili, and Ve; 3 brothers, Gods, that attacked from different sides.";
 			next;
-			mes "At that time of Ymir's fall his blood flooded the world... killing all in it's path.";
+			mes "At that time of Ymir's fall his blood flooded the world... killing all in its path.";
 			next;
 			mes "Only Hvergelmir of the Sapha tribe escaped from this flooding of blood. And he swore vengeance in Jotunheim, which is covered with foggy snow.";
 			next;
@@ -575,11 +575,11 @@ prt_in,171,94,3	script	Assistant Naomi#edq	893,3,3,{
 			next;
 			mes "Other than the Sapha tribe, there was another tribe beyond the time-space gap, known as the Laphine.";
 			next;
-			mes "The Laphine tribes gathered as well for an expedition to explore the time-space gap and figure out the World Tree's strange symptoms and perharps a cure method.";
+			mes "The Laphine tribes gathered as well for an expedition to explore the time-space gap and figure out the World Tree's strange symptoms and perhaps a cure method.";
 			next;
 			mes "The Laphine tribe was charged with the management of Yggdrasil, to establish their lands close to Asgard, and to protect the balance of Yggdrasil's magic power.";
 			next;
-			mes "The Laphine tribe has never contacted anyone outside of Asgard. But since they found that Yggdrasil's power if weakening...";
+			mes "The Laphine tribe has never contacted anyone outside of Asgard. But since they found that Yggdrasil's power is weakening...";
 			next;
 			mes "They have declared they will attend to the high courts for the first time in 1000 human years, since the end of the battles of Gods vs. Magicians.";
 			close;
@@ -862,7 +862,7 @@ spl_in01,109,60,3	script	Commander Lebiordirr#edq	435,3,3,{
 			mes "What? The Guardian is not in his nest...?";
 			next;
 			mes "[Commander Lebiordirr]";
-			mes "And because of his disppearance, the Guardian's Shadow is currently destorying the roots of the World Tree...?";
+			mes "And because of his disappearance, the Guardian's Shadow is currently destroying the roots of the World Tree...?";
 			next;
 			mes "[Commander Lebiordirr]";
 			mes "That's unbelievable. You must be insulting the Guardian's and our pride. I did not provide you with our help for that.";
@@ -1105,7 +1105,7 @@ man_in01,311,57,3	script	Neat Etorr#edq	453,3,3,{
 			mes "Recently, because you do not understand the current situations, you have done some things that I, as a leader, can't ignore any longer.";
 			next;
 			mes "[Neat Etorr]";
-			mes "I hope that your people will becareful of your actions on this land, and terminate any unnecessary interventions.";
+			mes "I hope that your people will be careful of your actions on this land, and terminate any unnecessary interventions.";
 			next;
 			if(select("Leave quietly.:Don't know what he's talking about, and ask for details.")==1) close;
 			mes "[Manuk Field Elite Soldier]";
@@ -1130,7 +1130,7 @@ man_in01,311,57,3	script	Neat Etorr#edq	453,3,3,{
 			mes "That captive is the only reference for our tribe, so we have taken good care of her. She is related to your current investigation.";
 			next;
 			mes "[Neat Etorr]";
-			mes "For your people, who have no direct connections, it is not a place satisfy your curiosity. I hope that you stop your investigations, and mind your own business.";
+			mes "For your people, who have no direct connections, it is not a place to satisfy your curiosity. I hope that you stop your investigations, and mind your own business.";
 			next;
 			mes "[Neat Etorr]";
 			mes "If you don't accept our request, then do not expect any cooperations between our races in the future.";
@@ -1155,7 +1155,7 @@ man_in01,311,57,3	script	Neat Etorr#edq	453,3,3,{
 			mes "Recently, because you do not understand the current situations, you have done some things that I, as a leader, can't ignore any longer.";
 			next;
 			mes "[Neat Etorr]";
-			mes "I hope that your people will becareful of your actions on this land, and terminate any unnecessary interventions.";
+			mes "I hope that your people will be careful of your actions on this land, and terminate any unnecessary interventions.";
 			close;
 		} else if (ins_nyd == 82) {
 			mes "Do you need me for something, strange one?";
@@ -1272,7 +1272,7 @@ man_in01,311,57,3	script	Neat Etorr#edq	453,3,3,{
 			mes "Thank you for helping us with such a huge problem. You may forget about it now.";
 			next;
 			mes "[Neat Etorr]";
-			mes "It's not a lot, but please this as a token of our appreciation.";
+			mes "It's not a lot, but please take this as a token of our appreciation.";
 			if (checkre(3))
 				getexp 1500000,350000;
 			else
@@ -1325,7 +1325,7 @@ man_in01,291,62,3	script	Laphine Prisoner#edq	437,3,3,{
 			switch(select("What happened to you?:What's in the cave to the north?:Tell me about your tribe.:I will leave you alone.")) {
 			case 1:
 				mes "[Laphine Prisoner]";
-				mes "During out last battle with the Sapha tribe... they caught me and took me prisoner.";
+				mes "During our last battle with the Sapha tribe... they caught me and took me prisoner.";
 				next;
 				mes "[Laphine Prisoner]";
 				mes "The Sapha tribe attacked first. They are destroying the World Tree.";
@@ -1358,25 +1358,25 @@ man_in01,291,62,3	script	Laphine Prisoner#edq	437,3,3,{
 				mes "We live in a... different time, different land... we came for an expedition.";
 				next;
 				mes "[Laphine Prisoner]";
-				mes "After we received reports from our spy about the World Tree's strange symptoms, we recgnized the Manuk's existence.";
+				mes "After we received reports from our spy about the World Tree's strange symptoms, we recognized the Manuk's existence.";
 				next;
 				mes "[Laphine Prisoner]";
 				mes "They are mining metal, and in so doing, destroying the World Tree's roots...";
 				next;
 				mes "[Laphine Prisoner]";
-				mes "So we dispatched an expedition here. Soonafter, the war with the Sapha began...";
+				mes "So we dispatched an expedition here. Soon after, the war with the Sapha began...";
 				close;
 			case 4:
 				close;
 			}
 		} else if (ins_nyd == 92) {
-			mes "The sapha tribe went as far as cooperating with an unknown race?";
+			mes "The Sapha tribe went as far as cooperating with an unknown race?";
 			next;
 			mes "[Laphine Prisoner]";
 			mes "What is your purpose? Why do you want to know what that place is?";
 			next;
 			mes "[Laphine Prisoner]";
-			mes "lright...it's as you have assumed, a place connecting to the World Tree. It's also the Guardian's Nest.";
+			mes "Alright...it's as you have assumed, a place connecting to the World Tree. It's also the Guardian's Nest.";
 			next;
 			select("Guardian's Nest?");
 			mes "[Laphine Prisoner]";
@@ -1460,7 +1460,7 @@ man_in01,291,62,3	script	Laphine Prisoner#edq	437,3,3,{
 			mes "Go find the fairy guarding the gate, and say this spell.";
 			next;
 			mes "[Laphine Prisoner]";
-			mes "he proof and the spell will confirm that you are one of the Guardian's servants.";
+			mes "The proof and the spell will confirm that you are one of the Guardian's servants.";
 			next;
 			mes "[Laphine Prisoner]";
 			mes "Please meet the Guardian, and come back with an answer to everything. And tell the answer to...";
@@ -1523,24 +1523,24 @@ OnTouch_:
 	if ('ins_nyd2 == 0) {
 		mes "When a faint light enters your heart, a voice sounds in your head.";
 		next;
-		mes "[World Tree World Tree Yggdrasil]";
+		mes "[World Tree Yggdrasil]";
 		mes "It's all over... servants of the Guardian... Hurry up and leave this place.";
 		next;
 		while(1) {
 			switch(select("Who are you?:What do you mean?")) {
 			case 1:
-				mes "[World Tree World Tree Yggdrasil]";
+				mes "[World Tree Yggdrasil]";
 				mes "I... I am the World Tree Yggdrasil, servant of the Guardian of Nidhoggur, as well as the High Priest leading the Laphine Tribe.";
 				next;
-				mes "[World Tree World Tree Yggdrasil]";
+				mes "[World Tree Yggdrasil]";
 				mes "So you're not priestess of the Laphine Tribe... How did you get in? No, there's no time to answer that.";
 				next;
-				mes "[World Tree World Tree Yggdrasil]";
+				mes "[World Tree Yggdrasil]";
 				mes "Hurry... and leave... leave this place before it's too late.";
 				next;
 				break;
 			case 2:
-				mes "[World Tree World Tree Yggdrasil]";
+				mes "[World Tree Yggdrasil]";
 				mes "The guardian... something's wrong with the guardian. I don't know what made him like this.";
 				next;
 				mes "[World Tree World Tree Yggdrasil]";

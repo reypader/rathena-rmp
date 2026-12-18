@@ -178,7 +178,7 @@ que_qsch05,345,23,0	warp	Gate02#gq_sch05	1,1,schg_cas05,369,306
 			mes "[Wish Maiden]";
 			mes "I am... Wish maiden.";
 			mes "Mourning in this virtual realm, Okolnir.";
-			mes "On behalf of the humanbeings who defeated God here.";
+			mes "On behalf of the human beings who defeated God here.";
 			next;
 			if (compare(.@sub$,"aru")) {
 				setarray .@n, 7835,1,7836,1,7837,1,7838,1,2513,1,7291,10,7293,10,7063,100,985,20;
@@ -289,18 +289,18 @@ que_qsch05,345,23,0	warp	Gate02#gq_sch05	1,1,schg_cas05,369,306
 					next;
 					mes "[Wish Maiden]";
 					mes "Please bring those four things, 10 Agate, 10 Rose Quartz, and 20 Elunium,";
-					mes "a Heavenly Maiden's Robe, as well as 100 Soft feathers.";
+					mes "a Heavenly Maiden Robe, as well as 100 Soft Feathers.";
 				} else {
 					mes "Goddess Tear";
 					mes "Valkyrie's Token";
 					mes "Brynhild Armor Piece";
-					mes "Hero Remains";
-					mes "Valkyrie Armor";
+					mes "Hero's Remains";
+					mes "Valkyrian Armor";
 					mes "Andvari's Ring.";
 					next;
 					mes "[Wish Maiden]";
 					mes "You must bring those six things, 10 Gold, and 20 Elunium.";
-					mes "Many Valhala's Flowers are also required as an offering.";				
+					mes "Many Valhalla's Flowers are also required as an offering.";				
 				}
 				next;
 				mes "[Wish Maiden]";
@@ -325,7 +325,7 @@ que_qsch05,345,23,0	warp	Gate02#gq_sch05	1,1,schg_cas05,369,306
 			mes "[Wish Maiden]";
 			mes "I am... Wish maiden.";
 			mes "Mourning in this virtual realm, Okolnir.";
-			mes "On behalf of the humanbeings who defeated God here.";
+			mes "On behalf of the human beings who defeated God here.";
 			next;
 			mes "[Wish Maiden]";
 			mes "Bring me the one who brought you to this place.";
@@ -501,7 +501,7 @@ OnTimer1000:
 
 OnTimer6000:
 	set .@sub$,callfunc("F_Okolnir");
-	mapannounce "que_q"+.@sub$,"Wish Maiden: The things you seeing are not real, don't be caught in the Mystic garden.",bc_map,"0x00ff00";
+	mapannounce "que_q"+.@sub$,"Wish Maiden: The things you are seeing are not real, don't be caught in the Mystic garden.",bc_map,"0x00ff00";
 	setarray .@mobname$, "Seyren Windsor","Kathryne Keyron","Cecil Damon","Margaretha Sorin","Eremes Guile","Howard Alt-Eisen";
 	setarray .@num, 72,271,1640,63,282,1645,59,294,1644,46,300,1643,51,285,1641,51,262,1642;
 	set .@c, 0;
@@ -1282,11 +1282,11 @@ OnTouch_:
 	switch (getd("$@gqse_"+.@sub$+"_gd")) {
 		case 0: setarray .@n$, "103","153","1","Piamette : One white bird has dropped with its wing pierced by an arrow."; break;
 		case 1: setarray .@n$, "102","135","2","Piamette : One bird is caught in a snare, and dropped into a lake."; break;
-		case 2: setarray .@n$, "113","111","3","Piamette : One bird has died trapped in it's cage."; break;
+		case 2: setarray .@n$, "113","111","3","Piamette : One bird has died trapped in its cage."; break;
 		case 3: setarray .@n$, "161","105","4","Piamette : One bird was poisoned to death."; break;
 		case 4: setarray .@n$, "168","135","5","Piamette : One bird vomited blood while singing seven days and seven nights."; break;
 		case 5: 
-			setarray .@n$, "150","159","6","Piamette : The last one broke her neck wriggling to get out of from it's eggshell!"; 
+			setarray .@n$, "150","159","6","Piamette : The last one broke her neck wriggling to get out of from its eggshell!"; 
 			donpcevent "#gdtimer02_"+.@sub$+"::OnEnable";
 			donpcevent "#gdtimer01_"+.@sub$+"::OnStop";
 			break;

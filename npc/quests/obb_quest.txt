@@ -27,7 +27,7 @@ alberta,43,244,0	script	Tourist#thai	99,{
 		mes "- Wait a moment! -";
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
-		mes "- Please enlighten your weight -";
+		mes "- Please lighten your weight -";
 		mes "- and try again. -";
 		close;
 	}
@@ -450,7 +450,7 @@ alberta,43,244,0	script	Tourist#thai	99,{
 			next;
 			mes "[Tourist]";
 			mes "Here, take this as an extra";
-			mes "token of my gratitute.";
+			mes "token of my gratitude.";
 			mes "This doohickey has been";
 			mes "pretty handy in sticky";
 			mes "situations...";
@@ -466,7 +466,7 @@ alberta,43,244,0	script	Tourist#thai	99,{
 			getitem 1205,1; //Cutter_
 			next;
 			mes "[Tourist]";
-			mes "Heh...once gain, thanks for";
+			mes "Heh...once again, thanks for";
 			mes "the help. Take care, guy.";
 			close;
 		}
@@ -914,11 +914,11 @@ moc_ruins,105,62,4	script	Jacob#thai	50,{
 			mes "early in the morning.";
 			next;
 			mes "[Jacob]";
-			mes "Have you every heard about";
+			mes "Have you ever heard about";
 			mes "distraint-papers? As soon";
 			mes "as those creditors put that";
 			mes "distraint-paper on any of my";
-			mes "things,it would no longer be";
+			mes "things, it would no longer be";
 			mes "mine.";
 			next;
 			mes "[Jacob]";
@@ -1002,7 +1002,7 @@ moc_ruins,105,62,4	script	Jacob#thai	50,{
 				mes "still alive. It's too late to be sorry after you've lost them.";
 				next;
 				mes "["+strcharinfo(0)+"]";
-				mes "(Hmmm...I just know that there's more that this guy can tell me...)";
+				mes "(Hmmm...I just know that there's more than this guy can tell me...)";
 				close;
 			}
 			else {
@@ -1066,7 +1066,7 @@ comodo,68,195,0	script	Old Man#thai	120,{
 		mes "- Wait a moment! -";
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
-		mes "- Please enlighten your weight -";
+		mes "- Please lighten your weight -";
 		mes "- and try again. -";
 		close;
 	}
@@ -1155,7 +1155,7 @@ comodo,68,195,0	script	Old Man#thai	120,{
 				mes "way that you will understand.";
 				next;
 				mes "[Elder Creek]";
-				mes "Now, tell me what is bothering right now.";
+				mes "Now, tell me what is bothering you right now.";
 				next;
 				switch(select("Boy/girlfriend issue.:Financial problem.:Bored to death.:Career issue.:I want money.:Give me items, old man.")) {
 				case 1:
@@ -1270,7 +1270,7 @@ comodo,68,195,0	script	Old Man#thai	120,{
 					mes "In the summer, your body is";
 					mes "sticky with sweat...";
 					mes "In the winter, you'll be";
-					mes "be out in the freezing cold...";
+					mes "out in the freezing cold...";
 					next;
 					mes "[Elder Creek]";
 					mes "However, even so, it will be different to someone with a different perspective.";
@@ -1313,7 +1313,7 @@ comodo,68,195,0	script	Old Man#thai	120,{
 				case 4:
 					mes "[Elder Creek]";
 					mes "That's an agonizing thought for every young person.";
-					mes "But you have a lot time to think about what you want to do in the future.";
+					mes "But you have a lot of time to think about what you want to do in the future.";
 					next;
 					mes "[Elder Creek]";
 					mes "Experience more in many different";
@@ -1586,7 +1586,7 @@ comodo,68,195,0	script	Old Man#thai	120,{
 				mes "In the summer, your body is";
 				mes "sticky with sweat...";
 				mes "In the winter, you'll be";
-				mes "be out in the freezing cold...";
+				mes "out in the freezing cold...";
 				next;
 				mes "[Elder Creek]";
 				mes "However, even so, it will be different to someone with a different perspective.";
@@ -1628,7 +1628,7 @@ comodo,68,195,0	script	Old Man#thai	120,{
 			case 4:
 				mes "[Elder Creek]";
 				mes "That's an agonizing thought for every young person.";
-				mes "But you have a lot time to think about what you want to do in the future.";
+				mes "But you have a lot of time to think about what you want to do in the future.";
 				next;
 				mes "[Elder Creek]";
 				mes "Experience more in many different";
@@ -1775,7 +1775,7 @@ comodo,68,195,0	script	Old Man#thai	120,{
 			mes "In the summer, your body is";
 			mes "sticky with sweat...";
 			mes "In the winter, you'll be";
-			mes "be out in the freezing cold...";
+			mes "out in the freezing cold...";
 			next;
 			mes "[Elder Creek]";
 			mes "However, even so, it will be different to someone with a different perspective.";
@@ -1817,7 +1817,7 @@ comodo,68,195,0	script	Old Man#thai	120,{
 		case 4:
 			mes "[Elder Creek]";
 			mes "That's an agonizing thought for every young person.";
-			mes "But you have a lot time to think about what you want to do in the future.";
+			mes "But you have a lot of time to think about what you want to do in the future.";
 			next;
 			mes "[Elder Creek]";
 			mes "Experience more in many different";

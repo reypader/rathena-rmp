@@ -354,3 +354,10 @@ npc/re/instances/NightmarishJitterbug.txt
 npc/jobs/1-1e/ninja.txt
 npc/quests/ninja_quests.txt
 npc/re/quests/ninja_quests.txt
+npc/merchants/novice_exchange.txt
+npc/re/merchants/novice_vending_machine.txt
+npc/instances/NydhoggsNest.txt
+npc/quests/obb_quest.txt
+npc/re/instances/OctopusCave.txt
+npc/quests/okolnir.txt
+npc/merchants/old_pharmacist.txt

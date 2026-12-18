@@ -86,13 +86,13 @@ morocc,180,259,3	script	Merchant#Morocc	85,{
 	mes "[Merchant]";
 	mes "Good day!";
 	mes "Have you collected any";
-	mes "Shells or Feathers of Bird?";
+	mes "Shells or Feathers of Birds?";
 	mes "What about Jellopies? Oh yeah,";
 	mes "I need those for something.";
 	next;
 	mes "[Merchant]";
 	mes "Of course, I won't ask you";
-	mes "to give me that stuff for free. What about if I trade a Red Potion for 5 Shells, 7 Feathers of Bird";
+	mes "to give me that stuff for free. What about if I trade a Red Potion for 5 Shells, 7 Feathers of Birds";
 	mes "or 10 Jellopies?";
 	next;
 	switch(select("Sure!:I think it's a rip-off!:No, thanks.")) {
@@ -197,13 +197,13 @@ aldebaran,152,63,5	script	Merchant#alde	85,{
 	mes "[Merchant]";
 	mes "Good day!";
 	mes "Have you collected any";
-	mes "Worm Peelings or Feather of Birds?";
+	mes "Worm Peelings or Feathers of Birds?";
 	mes "How about Jellopies? Oh yeah,";
 	mes "I need those for something.";
 	next;
 	mes "[Merchant]";
 	mes "Of course, I won't ask you";
-	mes "to give me that stuff for free. What about if I trade a Red Potion for 1 Worm Peeling, 7 Feather of Birds, or 10 Jellopies?";
+	mes "to give me that stuff for free. What about if I trade a Red Potion for 1 Worm Peeling, 7 Feathers of Birds, or 10 Jellopies?";
 	next;
 	switch(select("Sure!:I think it's a rip-off!:No, thanks.")) {
 	case 1:

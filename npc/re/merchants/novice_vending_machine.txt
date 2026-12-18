@@ -24,7 +24,7 @@
 		mes "Armor, Hood, Sandals, Main Gauche and Guard for Novice from Criatura Academy can be exchanged into 4 " + .@storage_ticket_name$ + ".";
 		next;
 		mes "[Trade Novice Gears]";
-		mes "Novice Eggshell can be exchanged into Criatura Hair Coupon for changing your hairstyle.";
+		mes "Novice Eggshell can be exchanged into Cryptura Hair Coupon for changing your hairstyle.";
 		close;
 	case 2:
 		setarray .@exchange[0],

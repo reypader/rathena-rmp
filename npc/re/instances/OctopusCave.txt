@@ -99,7 +99,7 @@ mal_dun01,151,235,5	script	Starfish	551,{
 				close;
 			}
 			mes "[Starfish]";
-			mes "Prepare a pick first,";
+			mes "Prepare an Octopus Hunting Skewer first,";
 			mes "so you can thread that octopus";
 			mes "with that pick.";
 			mes "Then, I will let you in for a while, hehe.";
@@ -146,7 +146,7 @@ mal_dun01,153,237,5	script	Weird Entrance	844,{
 		}
 		mes "[Starfish]";
 		mes "You should definitely prepare";
-		mes "hunting stick if you want to";
+		mes "an Octopus Hunting Skewer if you want to";
 		mes "punish the Octopus.";
 		mes "Or I will not let you in! Hehe.";
 		close;
@@ -496,7 +496,7 @@ OnTouch_:
 	monster .@map$,292,153,"Octopus's Henchman ",2192,1;
 	monster .@map$,293,151,"Octopus's Henchman ",2192,1;
 	monster .@map$,293,152,"Octopus's Henchman ?",2175,1;
-	mapannounce .@map$,"Kakaka! Suprised??!!",bc_map,"0x00ff99";
+	mapannounce .@map$,"Kakaka! Surprised??!!",bc_map,"0x00ff99";
 	initnpctimer;
 	hideonnpc instance_npcname("oct_backattack3");
 	end;
@@ -611,7 +611,7 @@ OnAnnounce:
 OnMyMobDead:
 	set .@map$, instance_mapname("1@cash");
 	if (mobcount(.@map$,instance_npcname("oct_boss_con")+"::OnMyMobDead") < 1) {
-		mapannounce .@map$,"Disgusting Octopus : That's it for the today! Next time, I will play with you badly!",bc_map,"0xFFFF00";
+		mapannounce .@map$,"Disgusting Octopus : That's it for today! Next time, I will play with you badly!",bc_map,"0xFFFF00";
 		enablenpc instance_npcname("oct_exit_1");
 		enablenpc instance_npcname("oct_exit_2");
 		donpcevent instance_npcname("oct_boss_foot")+"::OnDisable";
