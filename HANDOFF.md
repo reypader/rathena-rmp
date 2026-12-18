@@ -4,17 +4,16 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
 
 # Step 2: proofreading NPC dialog (typos and names)
 
-## State as of 2026-12-18 (wave 3 done, wave 4 ready to start)
-- **Next: wave 4, batches 001-011.** Set up on 2026-12-18: wave 3's proposals are in
-  `work/proposals/wave3/`, and `mkref.py` and `plan.py` were rerun after the last script change, so
+## State as of 2026-12-18 (wave 4 done, wave 5 ready to start)
+- **Next: wave 5, batches 001-011.** Set up on 2026-12-18: wave 4's proposals are in
+  `work/proposals/wave4/`, and `mkref.py` and `plan.py` were rerun after the last script change, so
   `work/batches.tsv` is current. Start at step 2 of "One wave" in the proofread README. If
   `work/batches.tsv` is missing or `npc/` has changed since, do step 1 first.
-  - Contents, 70 files and about 26k `mes` lines: 001 arena, Assassin, auction; 002 Ayothaya,
-    Bakonawa Lake, Bangungot Hospital, Bard; 003 Bard quest and skills, battlegrounds; 004 Bio 4
-    rewards, Blacksmith; 005 `books.txt`; 006 Brasilis; 007 Brisingamen seal; 008 bulletin boards to
-    Comodo city; 009 Comodo quests; 010 cooking quest to Crusader; 011 Crusader skills to Dewata.
-  - Batches 012 and 013 are the two halves of `quests_dicastes.txt`; keep them together in wave 5.
-  - After the wave, run `namecheck.py` as a cross-check (wave 3 did).
+  - Contents: 001-002 the two halves of `quests_dicastes.txt` (keep them together); 003 Dewata
+    quest, El Dicastes, doomed swords; 004 doomed swords quest to dye maker; 005 Edda Half Moon, Eden
+    100-140; 006 Eden market; 007 Eden quests; 008-009 the two halves of `quests_ein.txt` (keep them
+    together); 010 Eden tutorial, Einbech, Einbroch; 011 enchant NPCs, Endless Tower.
+  - After the wave, run `namecheck.py` as a cross-check (its arguments are in its docstring).
   - The map, char, login and db containers were left running. If they are down, `docker compose up -d
     db login char map` in `tools/docker/`.
 - **Scope, by the user:** typos and names only (items, monsters, skills, NPCs, places, proper
@@ -52,8 +51,16 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   floor lists now use the DB monster names, since players type what they see over the monster. The
   Rare Poison Herb Collector (`3rd_trader.txt` 75) now takes Ment (708), as its menu says, instead of
   Anodyne (605).
-- **Left:** 432 files, about 220k `mes` lines, 96 batches (wave 4 is the first 11). Agents took 1-3
-  min and 75-245k tokens each. Run in waves of 8-12 agents, one region per review and commit. After
+- **Done: wave 4, arena to Dewata** (commits 8c7da85-fa679d3). 11 Sonnet agents covered 70 files:
+  arenas, Assassin, Ayothaya, Bard, Bio 4 rewards, Blacksmith, `books.txt`, Brasilis, the
+  Brisingamen seal, bulletin boards, shops, Comodo, the cooking quest, Crusader, Dancer, Devil Tower
+  and Dewata. 749 rows plus 7 hand fixes changed 713 lines (302 typo, 244 item, 119 monster, 28 skill,
+  23 proper-noun, 21 NPC and 12 place rows). `spell.sh` over every file found 5 misses. A map server
+  load was clean; nothing was played through in game. The user had skill 531 renamed in the DB from
+  "Cicada Skin Sheeding" to "Cicada Skin Shedding" (e38c0d0); the client skill names were rebuilt and
+  installed in `new.grf` (backup `new.grf.bak-2026-12-18`).
+- **Left:** 362 files, about 194k `mes` lines, 85 batches (wave 5 is the first 11). Agents took 1-3
+  min and 90-275k tokens each. Run in waves of 8-12 agents, one region per review and commit. After
   each wave, move its proposals to `work/proposals/waveN/`, since batch numbers restart at 001.
 - **Pilot lessons:**
   - Agents must read every line. One pilot agent only spellchecked its range; the full-read rerun
@@ -126,13 +133,25 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   `archbishop.txt`: the `delitem` amount, and Dayan "in Umbala". `2004_headgears.txt`: speaker tag.
   `adven_boards.txt`: Anolian key (placeholder tip text) and Ghostring's description. Checked by a
   clean map server load only, not played through in game.
-- **Content bugs found 2026-12-18, not fixed yet** (a scan for menus with fewer options than `case`s;
-  it only reads single-line `switch(select("..."))` menus with literal text):
-  - `npc/quests/seals/brisingamen_seal.txt` 3351 (batch 007): 3 options, 4 cases. "Poke the snow" runs
-    the puzzle-cube remark (case 2), and "Cancel" runs case 3, which hurts the player for 20% HP. The
-    missing second option's text is unknown. Ask the user whether to drop case 2 or write an option.
-  - `npc/other/books.txt` 1686, 2257, 2757 (batch 005): the last case is `close`, but the menu has no
-    "Cancel" option. The other encyclopedias have one.
+- **Content bugs from wave 4: fixed 2026-12-18** (commit 58a5b64, approved by the user).
+  `brisingamen_seal.txt`: the snow mound menu (the orphaned puzzle cube remark was dropped, so "Cancel"
+  no longer hurts) and `hideonnpc "Berling#1"`. `books.txt`: "Cancel" in three dungeon encyclopedias.
+  `counteragent_mixture.txt`: a garbled duplicate line, 3 places. `cooking_quest.txt`: Chulsoo moved
+  back to Payon. Checked by a clean map server load only.
+- **Parked in wave 4:**
+  - "Swordman" (332 uses in dialog) vs "Swordsman" (53, and the server's own job name in
+    `map_msg.conf`): left as written everywhere. Ask the user before settling it.
+  - "Utan" (53) vs "Wootan" (50; mobs 1498/1499 and the client map name say Wootan): left as written.
+  - "Gefenia" is still used in files not proofread yet ("Geffenia" is the majority, 52 vs 12).
+  - `books.txt` "Baby Thief Bug" / "Thief Bug Baby" (mob 1051 is just "Thief Bug"): kept, because the
+    text tells it apart from the adult.
+  - `DevilTower.txt` spawns mobs 2939-2941 "Evil Shadow" as "Demonic Shade" and 2942 "Evil Fanatics" as
+    "Evil Believer"; no dialog names them. Left alone.
+  - `coin_exchange.txt`: the fish boxes now use the box names, but the DB calls the weapon in the
+    "Spotty Eel Box" (16751/16752) "Zebra Eel" (18108).
+  - Awkward machine translation in `CharlestonCrisis.txt` 42-60 and 2006-2027, `DeepForest.txt` 226
+    and `DevilTower.txt` 523 and 595.
+- **Content bug not fixed, needs a guess:**
   - `academy.txt` 6880/6885: "Happening" gives Thief two points and neither answer gives Archer any.
     Probably one was meant for Archer, but that is a guess.
 - **Checked and left as written:** `quests_eclage` 6096 vs 6102 (15 vs 13 bottles) is the story: the

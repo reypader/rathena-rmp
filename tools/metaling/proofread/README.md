@@ -82,6 +82,17 @@ repo root. Generated files go in `work/` (gitignored).
     are left alone.
   - "Rekenber" (not Renkenber), "Arunafeltz", "Orleans", "Aragham" (header), "Lime Evenor"
     (header), "Criatura Academy" for the school but "Cryptura Hair Coupon" for item 6593 (DB wins).
+- **Settled in wave 4 (2026-12-18):**
+  - A **misspelled skill name** in `db/re/skill_db.yml` is fixed in place like an item name, and the
+    client's `new.grf` is rebuilt (`gen_rathena_skills.py build`, then `grf_replace.py`). First case:
+    531 Cicada Skin Shedding. (User decision.)
+  - "**Slotted** Circlet" keeps "Slotted": the DB has two items of that name, and it tells the player
+    which one to bring.
+  - Monster headings in the encyclopedias (`books.txt`) use the DB names ("Thief Bug Female", "Boa").
+  - Joke and decoy spawn names (party arena exit room, Assassin test) are deliberate.
+  - "Niflheim" (not Niffheim: 136 vs 5), "Geffenia" (not Gefenia), "Pharos Lighthouse", "Luanda",
+    "Murnak Mijoul", "Mariposum", "Buy Market Permit", "Spiral Pierce" (not Clashing Spiral).
+  - Check an agent's "most scripts spell it X" claim with a count: one had it backwards.
 - **Plural of an "X of Y" item name** pluralizes the head noun: "10 Communication Chips of
   Automatic Doll", "10 Stones That Contained Sea".
 - A **literal " ? "** where a dash was lost in conversion becomes " - ". Mojibake of CP949
