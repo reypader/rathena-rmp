@@ -717,7 +717,8 @@ OnTimer3610000:
 	setd "$@gqse_"+.@sub$+"_pcc",0;
 	setd "$@gqse_"+.@sub$+"_gd",0;
 	setd "$@gqse_"+.@sub$+"_nm",0;
-	mapwarp "que_q"+.@sub$,strnpcinfo(4),157,369;
+	set .@t$, ((compare(strnpcinfo(4),"aru"))?"arug_cas0":"schg_cas0")+(charat(strnpcinfo(4),getstrlen(strnpcinfo(4))-1));
+	mapwarp "que_q"+.@sub$,.@t$,157,369;
 	end;
 
 OnTimer3611000:

@@ -1230,7 +1230,7 @@ OnEvent:
 	initnpctimer;
 	end;
 OnTimer2000:
-	if (mobcount('sthd_map$, instance_npcname("Immortal Cursed Knight#") + "::OnKnightB") < 1) {
+	if (mobcount('sthc_map$, instance_npcname("Immortal Cursed Knight#") + "::OnKnightB") < 1) {
 		stopnpctimer;
 		'cursed_knight = 0;
 		mapannounce 'sthc_map$, "Stefan Jack Earnest Wolf: Fell down... Immortal Cursed Knight... Sad... Will kill... The intruder...", bc_map,0xEBFF;
@@ -1302,7 +1302,7 @@ OnEvent:
 	initnpctimer;
 	end;
 OnTimer2000:
-	if (mobcount('sthd_map$, instance_npcname("Immortal Wind Ghost#01") + "::OnWindDead") < 1) {
+	if (mobcount('sthc_map$, instance_npcname("Immortal Wind Ghost#01") + "::OnWindDead") < 1) {
 		stopnpctimer;
 		'wind_ghost = 0;
 		mapannounce 'sthc_map$, "Stefan Jack Earnest Wolf: Experiment... Became stronger... Immortal Wind Ghost...is dead...Death to all...", bc_map,0xEBFF;

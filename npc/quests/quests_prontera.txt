@@ -943,7 +943,7 @@ morocc_in,45,126,3	script	Historian#prt02	702,{
 		close;
 	}
 	if (prt_curse == 6) {
-		if (countitem(7342) < 0) {
+		if (countitem(7342) < 1) {
 			mes "^3355FFYou seem to have lost";
 			mes "Karlomoff's Report. You";
 			mes "needed to deliver here to";

@@ -100,7 +100,7 @@ S_BuyQuiver:
 			mes "you are currently carrying?";
 			next;
 			if (select("Yes:Cancel") == 1) {
-				if (.@arrow_zeny01 < Zeny) {
+				if (.@arrow_zeny01 <= Zeny) {
 					mes "[Inventor Jaax]";
 					mes "There you go!";
 					mes "Just remember, ^FF0000you won't be able to use the Quiver when your carried weight is 90% of your maximum weight limit^000000.";
@@ -130,7 +130,7 @@ S_BuyQuiver:
 			mes "a quiver is so close?";
 			close;
 		case 2:
-			if (Zeny > .@zeny_req) {
+			if (Zeny >= .@zeny_req) {
 				mes "[Inventor Jaax]";
 				mes "There you go!";
 				mes "Just remember, ^FF0000you won't be able to use the Quiver when your carried weight is 90% of your maximum weight limit^000000.";

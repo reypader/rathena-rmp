@@ -624,7 +624,7 @@ in_rogue,376,23,1	script	Mr. Smith#rg	57,{
 			mes "What the F$@k? Did you just say I'm annoying you? Shut up, you ungrateful prick!";
 			next;
 			mes "[Mr. Smith]";
-			mes "I just added ^FF000010 Raccoon Leaf^000000 to the list. You better get it!";
+			mes "I just added ^FF00005 Raccoon Leaf^000000 to the list. You better get it!";
 			next;
 			mes "[Mr. Smith]";
 			mes "F%$#*&#@$%#@$@#$%@$%&*k! Haven't you ever thought about how hard it would be to be an NPC!?!";
@@ -743,7 +743,7 @@ in_rogue,376,23,1	script	Mr. Smith#rg	57,{
 			mes "^FF00005 Feather of Birds^000000!";
 			mes "^FF00005 Talon^000000!!";
 			mes "^FF00005 Spawn^000000!!";
-			mes "^FF000010 Raccoon Leaf^000000!!";
+			mes "^FF00005 Raccoon Leaf^000000!!";
 			next;
 			mes "[Mr. Smith]";
 			mes "Don't even think";
@@ -1717,7 +1717,7 @@ OnTouch_:
 	end;
 
 OnDisable:
-	killmonster "in_rogue","mob_rogue#3::OnMyMObDead";
+	killmonster "in_rogue","mob_rogue#3::OnMyMobDead";
 	end;
 
 OnMyMobDead:

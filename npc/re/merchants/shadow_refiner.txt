@@ -52,7 +52,7 @@
 		mes "Etc: HP + 10 increase for each +1 refine success.";
 		next;
 		mes "[Shadow Blacksmith]";
-		mes "All types of Oridecon and Elunium can be used to refine shadow items. Each attempt will also cost 20,000 zeny.";
+		mes "All types of Oridecon and Elunium can be used to refine shadow items. Each attempt will also cost 200,000 zeny.";
 		next;
 		mes "[Shadow Blacksmith]";
 		mes "HD ores can be used for gear that is at least refine level +7. They only use up the ore and the zeny if a refine fails.";

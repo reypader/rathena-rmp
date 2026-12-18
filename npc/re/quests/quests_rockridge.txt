@@ -3771,7 +3771,7 @@ harboro1,357,152,3	script	Steel Vigilante#2	4_M_ACROSS,{
 	}
 	switch(.@quest_id) {
 	case 12399:// Hunt Heinous Criminals
-		getexp 95630,4_M_CACTUSMAN20;
+		getexp 95630,90600; // metaling: upstream has 4_M_CACTUSMAN20 (a sprite) as Job EXP; 90600 is a guess
 		.@mob_id = 3747;
 		break;
 	case 12400:// Hunt Heinous Criminals

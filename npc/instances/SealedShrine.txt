@@ -883,7 +883,7 @@ OnInstanceInit:
 //============================================================
 -	script	Bobbing Torch#SS	-1,{
 	if (is_party_leader() == true) {
-		if (('ins_baphomet == 3) && (countitem(6001) < 11)) {
+		if (('ins_baphomet == 3) && (countitem(6001) < 10)) {
 			mes "A huge torch appearing as if it can burn everything is bobbing up and down in front of me.";
 			next;
 			mes "The grand appearance and heat of the fire makes me step back... But I pluck up my courage and reach out to pick up the torch.";
@@ -894,7 +894,7 @@ OnInstanceInit:
 			disablenpc();
 			close;
 		}
-		else if (('ins_baphomet == 3) && (countitem(6001) > 10)) {
+		else if (('ins_baphomet == 3) && (countitem(6001) > 9)) {
 			mes "You have 10 Essence of Fire already, so you don't need to collect any more.";
 			close;
 		}

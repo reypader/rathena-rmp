@@ -5846,7 +5846,7 @@ ra_temin,277,159,3	script	High Priest Zhed#rachel	932,{
 				}
 				else if (aru_em == 8){
 					cutin "ra_gman",2;
-					mes "["+strcharinfo(0)+"]";
+					mes "[High Priest Zhed]";
 					mes "Welcome, adventurer.";
 					mes "I'm glad to see that you're";
 					mes "here. I think... I think an";

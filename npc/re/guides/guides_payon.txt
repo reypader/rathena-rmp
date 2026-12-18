@@ -248,7 +248,7 @@ pay_arche,86,33,4	script	Guide#05payon	708,{
 		case 6:
 			mes "[Payon Guide]";
 			mes "Let me mark the location of the";
-			mes F_Navi("Alchemist Guildsman","pay_arche,126,113,","^800080");
+			mes F_Navi("Alchemist Guildsman","pay_arche,126,113","^800080");
 			mes "on your mini-map.";
 			mes .@str$;
 			viewpoint 1,127,113,5,0xDA70D6;

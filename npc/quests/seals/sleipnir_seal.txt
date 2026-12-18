@@ -1349,7 +1349,7 @@ que_god01,20,48,0	script	Slab#G	111,{
 					next;
 				}
 				else {
-					mes "You touched a word ^ff0000"+.@input+"^000000, nothing happened.";
+					mes "You touched a word ^ff0000"+.@input$+"^000000, nothing happened.";
 					mes "You decided to think up something different.";
 					close;
 				}
