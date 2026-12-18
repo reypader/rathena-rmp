@@ -94,3 +94,4 @@ npc/re/warps/fields/bif_fild.txt  # wave 4: no errors found
 npc/jobs/2-1/blacksmith.txt  # wave 4
 npc/quests/skills/blacksmith_skills.txt  # wave 4
 npc/re/merchants/bio4_reward.txt  # wave 4
+npc/other/books.txt  # wave 4

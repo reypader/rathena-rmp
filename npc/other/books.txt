@@ -21,7 +21,7 @@ prt_in,168,56,4	script	Monster Encyclopedia#prt	HIDDEN_NPC,{
 	mes "containing information on Water,";
 	mes "Wind and Ghost property monsters.";
 	next;
-	switch(select("Water Property Monsters:Wind Property Monsters:Spritual Property Monsters:Cancel")) {
+	switch(select("Water Property Monsters:Wind Property Monsters:Spiritual Property Monsters:Cancel")) {
 	case 1:
 		while(1) {
 			switch(select("Small Sized Monsters:Medium Sized Monsters:Great Sized Monsters:Cancel")) {
@@ -47,7 +47,7 @@ prt_in,168,56,4	script	Monster Encyclopedia#prt	HIDDEN_NPC,{
 				next;
 				mes "^FF0000[Vol. 1: Small Water Monsters]^000000";
 				mes "3. Hydra";
-				mes "Vegetable Monstesr that live near";
+				mes "Vegetable Monsters that live near";
 				mes "water or in the deep sea that";
 				mes "attack using tentacles. As a group,";
 				mes "they're a pain in the ass.";
@@ -122,7 +122,7 @@ prt_in,168,56,4	script	Monster Encyclopedia#prt	HIDDEN_NPC,{
 				mes "Mushroom-like monsters that utilise";
 				mes "mycelial reproduction. Usually live";
 				mes "in forests or dungeons.";
-				mes "^0099FFItem Drops^000000: Spore, Red Herb, Blue";
+				mes "^0099FFItem Drops^000000: Mushroom Spore, Red Herb, Blue";
 				mes "Herb";
 				next;
 				mes "^FF0000[Vol. 2: Medium Water Monsters]^000000";
@@ -202,7 +202,7 @@ prt_in,168,56,4	script	Monster Encyclopedia#prt	HIDDEN_NPC,{
 				mes "Garlet, Shell, Solid Shell";
 				next;
 				mes "^FF0000[Vol. 3: Great Water Monsters]^000000";
-				mes "2. Sword Fish";
+				mes "2. Swordfish";
 				mes "Fish Monster with a sharp, long nose";
 				mes "that's just like a sword. Although it";
 				mes "has googly eyes, it's a dangerous";
@@ -224,7 +224,7 @@ prt_in,168,56,4	script	Monster Encyclopedia#prt	HIDDEN_NPC,{
 				mes "1. Chonchon";
 				mes "Fly monsters that move with great";
 				mes "speed. Amazingly, they can heal in";
-				mes "the presense of fecal matter.";
+				mes "the presence of fecal matter.";
 				mes "^0099FFItem Drops^000000: Shell, Jellopy, Fly";
 				mes "Wing";
 				next;
@@ -246,7 +246,7 @@ prt_in,168,56,4	script	Monster Encyclopedia#prt	HIDDEN_NPC,{
 				next;
 				mes "^FF0000[Vol. 4: Small Wind Monsters]^000000";
 				mes "4. Stainer";
-				mes "Tiny little insect with a splended,";
+				mes "Tiny little insect with a splendid,";
 				mes "ladybug-like shell. It can sense";
 				mes "magic and will attack once a spell";
 				mes "begins casting.";
@@ -268,7 +268,7 @@ prt_in,168,56,4	script	Monster Encyclopedia#prt	HIDDEN_NPC,{
 				mes "dodge rate, so if you have low";
 				mes "attack accuracy, you may want to";
 				mes "leave it alone.";
-				mes "^0099FFItem Drops^000000: Moth Dust, Moth Wing";
+				mes "^0099FFItem Drops^000000: Moth Dust, Moth Wings";
 				mes "Insect Feeler, Red Herb";
 				next;
 				mes "^FF0000[Vol. 4: Small Wind Monsters]^000000";
@@ -292,7 +292,7 @@ prt_in,168,56,4	script	Monster Encyclopedia#prt	HIDDEN_NPC,{
 				mes "Feather of Birds";
 				next;
 				mes "^FF0000[Vol. 5: Medium Wind Monsters]^000000";
-				mes "2. Cobold the 1st";
+				mes "2. Kobold the 1st";
 				mes "A monster looks like a baby wolf,";
 				mes "but it is smart enough to make and";
 				mes "use tools. Although Kobolds are";
@@ -369,7 +369,7 @@ prt_in,168,56,4	script	Monster Encyclopedia#prt	HIDDEN_NPC,{
 				mes "snakes. It is rumoured to turn";
 				mes "people into stone if they look into";
 				mes "her eyes.";
-				mes "^0099FFItem Drops^000000: Medusa Head, Horrendous";
+				mes "^0099FFItem Drops^000000: Dead Medusa, Horrendous";
 				mes "Hair, White Herb";
 				next;
 				break;
@@ -421,7 +421,7 @@ prt_in,159,56,4	script	Monster Encyclopedia#2pr	HIDDEN_NPC,{
 				mes "Claw";
 				next;
 				mes "^FF0000[Vol. 10: Small Earth Monsters]^000000";
-				mes "4. Savage Bebe";
+				mes "4. Savage Babe";
 				mes "Tiny, pink baby Savage. It's";
 				mes "disheartening to know that it grows";
 				mes "up to become ugly-looking.";
@@ -501,7 +501,7 @@ prt_in,159,56,4	script	Monster Encyclopedia#2pr	HIDDEN_NPC,{
 				mes "An elderly pixie that wanders caves";
 				mes "to gather ores. They're incredible";
 				mes "chain smokers.";
-				mes "^0099FFItem Drops^000000: Old Pixie's Moustache";
+				mes "^0099FFItem Drops^000000: Elder Pixie's Moustache";
 				next;
 				break;
 			case 2:
@@ -540,7 +540,7 @@ prt_in,159,56,4	script	Monster Encyclopedia#2pr	HIDDEN_NPC,{
 				mes "Monster's Feed, Animal Skin";
 				next;
 				mes "^FF0000[Vol. 11: Medium Earth Monsters]^000000";
-				mes "5. Snake";
+				mes "5. Boa";
 				mes "Green snake that lives in the";
 				mes "forests and deserts. They're not";
 				mes "poisonous, but their bites still";
@@ -592,7 +592,7 @@ prt_in,159,56,4	script	Monster Encyclopedia#2pr	HIDDEN_NPC,{
 				mes "^FF0000[Vol. 11: Medium Earth Monsters]^000000";
 				mes "11. Petite";
 				mes "Cute, walking Dragon. There is";
-				mes "another kind of Petite that flys,";
+				mes "another kind of Petite that flies,";
 				mes "but it is of the Wind property.";
 				mes "^0099FFItem Drops^000000: Dragon Canine, Dragon";
 				mes "Tail, Zargon";
@@ -600,9 +600,9 @@ prt_in,159,56,4	script	Monster Encyclopedia#2pr	HIDDEN_NPC,{
 				break;
 			case 3:
 				mes "^FF0000[Vol. 12: Great Earth Monsters]^000000";
-				mes "1. Worm Tail";
+				mes "1. Wormtail";
 				mes "A strange monster that uses";
-				mes "whiping attacks with a tail that";
+				mes "whipping attacks with a tail that";
 				mes "looks like a blade of grass.";
 				mes "^0099FFItem Drops^000000: Pointed Scale, Yellow";
 				mes "Herb";
@@ -620,9 +620,9 @@ prt_in,159,56,4	script	Monster Encyclopedia#2pr	HIDDEN_NPC,{
 				mes "3. Bigfoot";
 				mes "Although its name may be";
 				mes "misleading, Bigfoot is actually a";
-				mes "large bera. It walks like it owns";
+				mes "large bear. It walks like it owns";
 				mes "the forest, and it does.";
-				mes "^0099FFItem Drops^000000: Bear's Foot Skin,";
+				mes "^0099FFItem Drops^000000: Bear's Footskin,";
 				mes "Animal Skin, Sweet Potato";
 				next;
 				mes "^FF0000[Vol. 12: Great Earth Monsters]^000000";
@@ -652,13 +652,13 @@ prt_in,159,56,4	script	Monster Encyclopedia#2pr	HIDDEN_NPC,{
 				next;
 				mes "^FF0000[Vol. 13: Small Fire Monsters]^000000";
 				mes "2. Baby Desert Wolf";
-				mes "A Baby Desert Wolf that tires to";
+				mes "A Baby Desert Wolf that tries to";
 				mes "threaten adventurers with its cute,";
 				mes "little yelps.";
 				mes "^0099FFItem Drops^000000: Animal Skin, Meat";
 				next;
 				mes "^FF0000[Vol. 13: Small Fire Monsters]^000000";
-				mes "3. Horong,";
+				mes "3. Horong";
 				mes "An eerie-looking, violent fireball.";
 				mes "It's useless to use hiding skills";
 				mes "near this vengeful spirit.";
@@ -714,21 +714,21 @@ prt_in,159,56,4	script	Monster Encyclopedia#2pr	HIDDEN_NPC,{
 				mes "6. Desert Wolf";
 				mes "Wolves in the desert are much";
 				mes "stronger than those living in the";
-				mes "forset. If you strike one, you'll";
+				mes "forest. If you strike one, you'll";
 				mes "have to deal with the whole pack.";
-				mes "Item Drops; Animal Skin, Mink";
+				mes "^0099FFItem Drops^000000: Animal Skin, Mink";
 				mes "Coat, Meat, Wolf Claw";
 				next;
 				mes "^FF0000[Vol. 14: Medium Fire Monsters]^000000";
 				mes "7. Frilldora";
 				mes "Lizard with a frilly, fan-like";
-				mes "neck. Although it looks rediculous,";
+				mes "neck. Although it looks ridiculous,";
 				mes "it's actually pretty strong.";
 				mes "^0099FFItem Drops^000000: Frill, Reptile Tongue,";
 				mes "Red Herb, Zargon";
 				next;
 				mes "^FF0000[Vol. 14: Medium Fire Monsters]^000000";
-				mes "8. Cobold the 3rd";
+				mes "8. Kobold the 3rd";
 				mes "A blue, wolf-like monster that is";
 				mes "amazingly cuddly. However, all";
 				mes "Kobolds have sworn to hate humans.";
@@ -745,7 +745,7 @@ prt_in,159,56,4	script	Monster Encyclopedia#2pr	HIDDEN_NPC,{
 				mes "suit. It's been known to invade";
 				mes "Prontera on St. Hallow's Eve in the";
 				mes "past.";
-				mes "^0099FFItem Drops^000000: Jack'o'Pumpkin, Zargon";
+				mes "^0099FFItem Drops^000000: Jack o' Pumpkin, Zargon";
 				next;
 				break;
 			case 3:
@@ -782,7 +782,7 @@ prt_in,159,56,4	script	Monster Encyclopedia#2pr	HIDDEN_NPC,{
 				mes "think it's cute, the author";
 				mes "believes it to be absolutely";
 				mes "hideous. Perhaps that is because of";
-				mes "his alleriges.";
+				mes "his allergies.";
 				mes "^0099FFItem Drops^000000: Clover, Feather,";
 				mes "Carrot, Red Herb";
 				next;
@@ -824,7 +824,7 @@ prt_in,159,56,4	script	Monster Encyclopedia#2pr	HIDDEN_NPC,{
 				mes "^0099FFout of this book, and replaced with^000000";
 				mes "^0099FFpinups of the Isis monster. It^000000";
 				mes "^0099FFlooks like you'll need to learn^000000";
-				mes "^0099FFabout Neutral, medium sizd^000000";
+				mes "^0099FFabout Neutral, medium sized^000000";
 				mes "^0099FFmonsters on your own.^000000";
 				next;
 				break;
@@ -892,16 +892,16 @@ prt_in,161,50,4	script	Monster Encyclopedia#3pr	HIDDEN_NPC,{
 				mes "^0099FFItem Drops^000000: Tooth of Bat, Red Herb";
 				next;
 				mes "^FF0000[Vol. 19: Small Dark Monsters]^000000";
-				mes "5. Dokkaebi";
+				mes "5. Dokebi";
 				mes "A traditional Korean demon with the";
 				mes "power to generate wealth. Using";
 				mes "Mammonite is no big deal to them.";
-				mes "^0099FFItem Drops^000000: Dokkaebi Horn";
+				mes "^0099FFItem Drops^000000: Dokebi Horn";
 				next;
 				mes "^FF0000[Vol. 19: Small Dark Monsters]^000000";
 				mes "6. Deviruchi";
 				mes "A miniature demon that repeatedly";
-				mes "stabs umans with its pitchfork.";
+				mes "stabs humans with its pitchfork.";
 				mes "It's cute, but nonetheless a true";
 				mes "fiend of darkness.";
 				mes "^0099FFItem Drops^000000: Little Evil Horn,";
@@ -910,7 +910,7 @@ prt_in,161,50,4	script	Monster Encyclopedia#3pr	HIDDEN_NPC,{
 				break;
 			case 2:
 				mes "^FF0000[Vol. 20: Medium Dark Monsters]^000000";
-				mes "1. Female Thief Bug";
+				mes "1. Thief Bug Female";
 				mes "Large, brown insects that are";
 				mes "gruesome to the eye and disgusting";
 				mes "to the touch. Notorious for quickly";
@@ -920,7 +920,7 @@ prt_in,161,50,4	script	Monster Encyclopedia#3pr	HIDDEN_NPC,{
 				mes "Jellopy, Garlet, Insect Feeler";
 				next;
 				mes "^FF0000[Vol. 20: Medium Dark Monsters]^000000";
-				mes "2. Male Thief Bug";
+				mes "2. Thief Bug Male";
 				mes "A large, green insect, the Male";
 				mes "Thief Bug is considerably powerful.";
 				mes "They're also very aggressive";
@@ -952,7 +952,7 @@ prt_in,161,50,4	script	Monster Encyclopedia#3pr	HIDDEN_NPC,{
 				mes "An ancient slave that carries a";
 				mes "heavy coffin on its back. Weary";
 				mes "from its labour, Requiem simply";
-				mes "collapses, hoping the coffing will";
+				mes "collapses, hoping the coffin will";
 				mes "hit its mark, when attacking";
 				mes "^0099FFItem Drops^000000: Old Blue Box";
 				next;
@@ -960,9 +960,9 @@ prt_in,161,50,4	script	Monster Encyclopedia#3pr	HIDDEN_NPC,{
 				mes "6. Bathory";
 				mes "A wart-nosed Witch wearing bunny";
 				mes "boxers that will attack anything";
-				mes "prettier that her. In other words,";
+				mes "prettier than her. In other words,";
 				mes "she attacks everyone.";
-				mes "^0099FFItem Drops^000000: Witch Starsand";
+				mes "^0099FFItem Drops^000000: Witched Starsand";
 				next;
 				break;
 			case 3:
@@ -971,7 +971,7 @@ prt_in,161,50,4	script	Monster Encyclopedia#3pr	HIDDEN_NPC,{
 				mes "A monster that is half serpent and";
 				mes "half woman, as well as one of";
 				mes "Osiris' trusted champions.";
-				mes "^0099FFItem Drops^000000: Scale Skin, Shining";
+				mes "^0099FFItem Drops^000000: Scale Shell, Shining";
 				mes "Scale";
 				next;
 				mes "^FF0000[Vol. 21: Great Dark Monsters]^000000";
@@ -994,7 +994,7 @@ prt_in,161,50,4	script	Monster Encyclopedia#3pr	HIDDEN_NPC,{
 				mes "^FF0000[Vol. 22: Small Poison Monsters]^000000";
 				mes "^0099FF...^000000";
 				next;
-				mes "^FF0000[Vol. 22: Small Posion Monsters]^000000";
+				mes "^FF0000[Vol. 22: Small Poison Monsters]^000000";
 				mes "^0099FF...^000000";
 				mes "^0099FF......^000000";
 				next;
@@ -1008,7 +1008,7 @@ prt_in,161,50,4	script	Monster Encyclopedia#3pr	HIDDEN_NPC,{
 				next;
 				break;
 			case 2:
-				mes "^FF0000[Vol. 23: Medium Posion Monsters]^000000";
+				mes "^FF0000[Vol. 23: Medium Poison Monsters]^000000";
 				mes "1. Poporing";
 				mes "A light green Poring with the";
 				mes "Poison property. It's much stronger";
@@ -1017,16 +1017,16 @@ prt_in,161,50,4	script	Monster Encyclopedia#3pr	HIDDEN_NPC,{
 				mes "^0099FFItem Drops^000000: Sticky Mucus, Garlet,";
 				mes "Green Herb";
 				next;
-				mes "^FF0000[Vol. 23: Medium Posion Monsters]^000000";
+				mes "^FF0000[Vol. 23: Medium Poison Monsters]^000000";
 				mes "2. Poison Spore";
 				mes "A black capped mushroom. It attacks";
 				mes "adventurers in fear of being eaten,";
 				mes "despite being poisonous and not";
 				mes "delicious.";
-				mes "^0099FFItem Drops^000000: Spore, Green Herb";
+				mes "^0099FFItem Drops^000000: Poison Spore, Green Herb";
 				next;
-				mes "^FF0000[Vol. 23: Medium Posion Monsters]^000000";
-				mes "3. Cobold the 2nd";
+				mes "^FF0000[Vol. 23: Medium Poison Monsters]^000000";
+				mes "3. Kobold the 2nd";
 				mes "A small, wolf-like monster that's";
 				mes "intelligent enough to use weapons.";
 				mes "Look out, though, he's pretty mean";
@@ -1034,13 +1034,13 @@ prt_in,161,50,4	script	Monster Encyclopedia#3pr	HIDDEN_NPC,{
 				mes "^0099FFItem Drops^000000: Blue Hair, Zargon,";
 				mes "Yellow Herb";
 				next;
-				mes "^FF0000[Vol. 23: Medium Posion Monsters]^000000";
+				mes "^FF0000[Vol. 23: Medium Poison Monsters]^000000";
 				mes "4. Side Winder";
 				mes "A dark coloured snake that hates";
 				mes "people. Be careful, and kill them";
 				mes "before they can poison you.";
 				mes "^0099FFItem Drops^000000: Shining Scale, Zargon,";
-				mes "Poisonous Canine, Snake Scale";
+				mes "Venom Canine, Snake Scale";
 				next;
 				break;
 			case 3:
@@ -1054,7 +1054,7 @@ prt_in,161,50,4	script	Monster Encyclopedia#3pr	HIDDEN_NPC,{
 				mes "Green Herb, Yellow Herb";
 				next;
 				mes "^FF0000[Vol. 24: Great Poison Monsters]^000000";
-				mes "2. Argriope";
+				mes "2. Argiope";
 				mes "A segmented, millipede type monster";
 				mes "that will attack passerby with";
 				mes "poison.";
@@ -1118,7 +1118,7 @@ prt_in,161,50,4	script	Monster Encyclopedia#3pr	HIDDEN_NPC,{
 				mes "^0099FFItem Drops^000000: Orc Claw, Sticky Mucus";
 				next;
 				mes "^FF0000[Vol. 26: Medium Undead Monsters]^000000";
-				mes "4. Pirate Skel";
+				mes "4. Pirate Skeleton";
 				mes "A topless pirate skeleton that";
 				mes "skips around in purple socks.";
 				mes "Scourge of the seven seas.";
@@ -1143,10 +1143,10 @@ prt_in,161,50,4	script	Monster Encyclopedia#3pr	HIDDEN_NPC,{
 				mes "7. Munak";
 				mes "A beautiful zombie that seems to be";
 				mes "linked to Bongun somehow.";
-				mes "^0099FFItem Drops^000000: Daenggie, Munak Turban";
+				mes "^0099FFItem Drops^000000: Daenggie, Munak Hat";
 				next;
 				mes "^FF0000[Vol. 26: Medium Undead Monsters]^000000";
-				mes "8. Skel Worker";
+				mes "8. Skeleton Worker";
 				mes "A reanimated skeleton of a miner";
 				mes "that has died without receiving its";
 				mes "severance pay.";
@@ -1258,7 +1258,7 @@ prt_in,172,96,4	script	Monster Encyclopedia#4pr	HIDDEN_NPC,{
 				mes "to gather ores. When he dies, he";
 				mes "plans to leave the world his";
 				mes "beautiful moustache.";
-				mes "^0099FFItem Drops^000000: Old Pixie's Moustache";
+				mes "^0099FFItem Drops^000000: Elder Pixie's Moustache";
 				next;
 				break;
 			case 2:
@@ -1303,7 +1303,7 @@ prt_in,172,96,4	script	Monster Encyclopedia#4pr	HIDDEN_NPC,{
 				mes "An elderly pixie that wanders caves";
 				mes "to gather ores. Almost a dwarf, but";
 				mes "not quite.";
-				mes "^0099FFItem Drops^000000: Old Pixie's Moustache";
+				mes "^0099FFItem Drops^000000: Elder Pixie's Moustache";
 				next;
 				mes "^FF0000[Ant Hell 2F Monsters]^000000";
 				mes "7. Phreeoni";
@@ -1345,7 +1345,7 @@ prt_in,172,96,4	script	Monster Encyclopedia#4pr	HIDDEN_NPC,{
 				mes "dodge rate, so if you have low";
 				mes "attack accuracy, you may want to";
 				mes "leave it alone.";
-				mes "^0099FFItem Drops^000000: Moth Dust, Moth Wing,";
+				mes "^0099FFItem Drops^000000: Moth Dust, Moth Wings,";
 				mes "Insect Feeler, Red Herb";
 				next;
 				mes "^FF0000[Geffen Dungeon 1F Monsters]^000000";
@@ -1354,7 +1354,7 @@ prt_in,172,96,4	script	Monster Encyclopedia#4pr	HIDDEN_NPC,{
 				mes "adventurers in fear of being eaten,";
 				mes "despite being poisonous and not";
 				mes "delicious.";
-				mes "^0099FFItem Drops^000000: Spore, Green Herb";
+				mes "^0099FFItem Drops^000000: Poison Spore, Green Herb";
 				next;
 				break;
 			case 2:
@@ -1373,7 +1373,7 @@ prt_in,172,96,4	script	Monster Encyclopedia#4pr	HIDDEN_NPC,{
 				mes "dodge rate, so if you have low";
 				mes "attack accuracy, you may want to";
 				mes "leave it alone.";
-				mes "^0099FFItem Drops^000000: Moth Dust, Moth Wing,";
+				mes "^0099FFItem Drops^000000: Moth Dust, Moth Wings,";
 				mes "Insect Feeler, Red Herb";
 				next;
 				mes "^FF0000[Geffen Dungeon 2F Monsters]^000000";
@@ -1382,7 +1382,7 @@ prt_in,172,96,4	script	Monster Encyclopedia#4pr	HIDDEN_NPC,{
 				mes "adventurers in fear of being eaten,";
 				mes "despite being poisonous and not";
 				mes "delicious.";
-				mes "^0099FFItem Drops^000000: Spore, Green Herb";
+				mes "^0099FFItem Drops^000000: Poison Spore, Green Herb";
 				next;
 				mes "^FF0000[Geffen Dungeon 2F Monsters]^000000";
 				mes "4. Argos";
@@ -1405,9 +1405,9 @@ prt_in,172,96,4	script	Monster Encyclopedia#4pr	HIDDEN_NPC,{
 				mes "A spooky, Pumpkin-headed monster";
 				mes "that dresses in a slick formal";
 				mes "suit. It's been known to invade";
-				mes "Prontera on St. Hallow's Even in the";
+				mes "Prontera on St. Hallow's Eve in the";
 				mes "past.";
-				mes "^0099FFItem Drops^000000: Jack'o'Pumpkin, Zargon";
+				mes "^0099FFItem Drops^000000: Jack o' Pumpkin, Zargon";
 				next;
 				break;
 			case 3:
@@ -1432,9 +1432,9 @@ prt_in,172,96,4	script	Monster Encyclopedia#4pr	HIDDEN_NPC,{
 				mes "A spooky, Pumpkin-headed monster";
 				mes "that dresses in a slick formal";
 				mes "suit. It's been known to invade";
-				mes "Prontera on St. Hallow's Even in the";
+				mes "Prontera on St. Hallow's Eve in the";
 				mes "past.";
-				mes "^0099FFItem Drops^000000: Jack'o'Pumpkin, Zargon";
+				mes "^0099FFItem Drops^000000: Jack o' Pumpkin, Zargon";
 				next;
 				mes "^FF0000[Geffen Dungeon 3F Monsters]^000000";
 				mes "4. Myst";
@@ -1456,7 +1456,7 @@ prt_in,172,96,4	script	Monster Encyclopedia#4pr	HIDDEN_NPC,{
 				mes "boxers that will attack anything";
 				mes "prettier than her. In other words,";
 				mes "she attacks everyone.";
-				mes "^0099FFItem Drops^000000: With Starsand";
+				mes "^0099FFItem Drops^000000: Witched Starsand";
 				next;
 				mes "^FF0000[Geffen Dungeon 3F Monsters]^000000";
 				mes "7. Nightmare";
@@ -1475,7 +1475,7 @@ prt_in,172,96,4	script	Monster Encyclopedia#4pr	HIDDEN_NPC,{
 				next;
 				mes "^FF0000[Geffen Dungeon 4F Monsters]^000000";
 				mes "2. Deviruchi";
-				mes "A minature demon that repeatedly";
+				mes "A miniature demon that repeatedly";
 				mes "stabs humans with its pitchfork.";
 				mes "It's cute, but nonetheless a true";
 				mes "fiend of darkness.";
@@ -1526,7 +1526,7 @@ prt_in,172,96,4	script	Monster Encyclopedia#4pr	HIDDEN_NPC,{
 				mes "Wing, Grape, Red Herb";
 				next;
 				mes "^FF0000[Sphinx 1F Monsters]^000000";
-				mes "2. Snake";
+				mes "2. Boa";
 				mes "Green snake that lives in the";
 				mes "forests and deserts. They're not";
 				mes "poisonous, but their bites still";
@@ -1551,7 +1551,7 @@ prt_in,172,96,4	script	Monster Encyclopedia#4pr	HIDDEN_NPC,{
 				mes "Animal Skin";
 				next;
 				mes "^FF0000[Sphinx 1F Monsters]^000000";
-				mes "5. Requieum";
+				mes "5. Requiem";
 				mes "An ancient slave that carries a";
 				mes "heavy coffin on its back. Weary";
 				mes "from its labour, Requiem simply";
@@ -1641,7 +1641,7 @@ prt_in,172,96,4	script	Monster Encyclopedia#4pr	HIDDEN_NPC,{
 				mes "people into stone if they look into";
 				mes "her eyes.";
 				mes "^0099FFItem Drops^000000: Dead Medusa, Horrendous";
-				mes "Snake, White Herb";
+				mes "Hair, White Herb";
 				next;
 				break;
 			case 5:
@@ -1665,7 +1665,7 @@ prt_in,172,96,4	script	Monster Encyclopedia#4pr	HIDDEN_NPC,{
 				mes "people into stone if they look into";
 				mes "her eyes.";
 				mes "^0099FFItem Drops^000000: Dead Medusa, Horrendous";
-				mes "Snake, White Herb";
+				mes "Hair, White Herb";
 				next;
 				break;
 			case 6:
@@ -1692,7 +1692,7 @@ prt_in,164,96,4	script	Monster Encyclopedia#5pr	HIDDEN_NPC,{
 				mes "1. Chonchon";
 				mes "Fly monsters that move with great";
 				mes "speed. Amazingly, they can heal in";
-				mes "the presense of fecal matter.";
+				mes "the presence of fecal matter.";
 				mes "^0099FFItem Drops^000000: Shell, Jellopy, Fly";
 				mes "Wing";
 				next;
@@ -1726,7 +1726,7 @@ prt_in,164,96,4	script	Monster Encyclopedia#5pr	HIDDEN_NPC,{
 				mes "1. Chonchon";
 				mes "Fly monsters that move with great";
 				mes "speed. Amazingly, they can heal in";
-				mes "the presense of fecal matter.";
+				mes "the presence of fecal matter.";
 				mes "^0099FFItem Drops^000000: Shell, Jellopy, Fly";
 				mes "Wing";
 				next;
@@ -1735,7 +1735,7 @@ prt_in,164,96,4	script	Monster Encyclopedia#5pr	HIDDEN_NPC,{
 				mes "A gray bat that's not very strong,";
 				mes "but really annoying because it";
 				mes "attacks very fast and relentlessly";
-				mes "pursues passerbys.";
+				mes "pursues passersby.";
 				mes "^0099FFItem Drops^000000: Tooth of Bat, Fly Wing,";
 				mes "Grape, Red Herb";
 				next;
@@ -1958,7 +1958,7 @@ prt_in,164,96,4	script	Monster Encyclopedia#5pr	HIDDEN_NPC,{
 				mes "Meat, Fin";
 				next;
 				mes "^FF0000[Byalan Cave 4F Monsters]^000000";
-				mes "6. Sword Fish";
+				mes "6. Swordfish";
 				mes "Fish Monster with a sharp, long nose";
 				mes "that's just like a sword. Although it";
 				mes "has googly eyes, it's a dangerous";
@@ -1977,7 +1977,7 @@ prt_in,164,96,4	script	Monster Encyclopedia#5pr	HIDDEN_NPC,{
 				mes "^0099FFItem Drops^000000: Tendon, Detonator";
 				next;
 				mes "^FF0000[Byalan Cave 5F Monsters]^000000";
-				mes "2. Sword Fish";
+				mes "2. Swordfish";
 				mes "Fish Monster with a sharp, long nose";
 				mes "that's just like a sword. Although it";
 				mes "has googly eyes, it's a dangerous";
@@ -2028,7 +2028,7 @@ prt_in,164,96,4	script	Monster Encyclopedia#5pr	HIDDEN_NPC,{
 			case 1:
 				mes "^FF0000[Prontera Culvert 1F Monsters]^000000";
 				mes "1. Thief Bug Egg";
-				mes "A filthy egg form a filthy Thief";
+				mes "A filthy egg from a filthy Thief";
 				mes "Bug. They make horrible omelets.";
 				mes "^0099FFItem Drops^000000: Chrysalis, Sticky";
 				mes "Mucus";
@@ -2057,7 +2057,7 @@ prt_in,164,96,4	script	Monster Encyclopedia#5pr	HIDDEN_NPC,{
 				mes "strange, chocolate chip like nubs";
 				mes "on its cap are actually something";
 				mes "else.";
-				mes "^0099FFItem Drops^000000: Spore, Red Herb, Blue";
+				mes "^0099FFItem Drops^000000: Mushroom Spore, Red Herb, Blue";
 				mes "Herb";
 				next;
 				mes "^FF0000[Prontera Culvert 1F Monsters]^000000";
@@ -2072,7 +2072,7 @@ prt_in,164,96,4	script	Monster Encyclopedia#5pr	HIDDEN_NPC,{
 			case 2:
 				mes "^FF0000[Prontera Culvert 2F Monsters]^000000";
 				mes "1. Thief Bug Egg";
-				mes "A filthy egg form a filthy Thief";
+				mes "A filthy egg from a filthy Thief";
 				mes "Bug. They make horrible omelets.";
 				mes "^0099FFItem Drops^000000: Chrysalis, Sticky";
 				mes "Mucus";
@@ -2101,7 +2101,7 @@ prt_in,164,96,4	script	Monster Encyclopedia#5pr	HIDDEN_NPC,{
 				mes "strange, chocolate chip like nubs";
 				mes "on its cap are actually something";
 				mes "else.";
-				mes "^0099FFItem Drops^000000: Spore, Red Herb, Blue";
+				mes "^0099FFItem Drops^000000: Mushroom Spore, Red Herb, Blue";
 				mes "Herb";
 				next;
 				mes "^FF0000[Prontera Culvert 2F Monsters]^000000";
@@ -2131,7 +2131,7 @@ prt_in,164,96,4	script	Monster Encyclopedia#5pr	HIDDEN_NPC,{
 				mes "Meat";
 				next;
 				mes "^FF0000[Prontera Culvert 2F Monsters]^000000";
-				mes "8. Female Thief Bug";
+				mes "8. Thief Bug Female";
 				mes "Large, brown insects that are";
 				mes "gruesome to the eye and disgusting";
 				mes "to the touch. Notorious for quickly";
@@ -2144,7 +2144,7 @@ prt_in,164,96,4	script	Monster Encyclopedia#5pr	HIDDEN_NPC,{
 			case 3:
 				mes "^FF0000[Prontera Culvert 3F Monsters]^000000";
 				mes "1. Thief Bug Egg";
-				mes "A filthy egg form a filthy Thief";
+				mes "A filthy egg from a filthy Thief";
 				mes "Bug. They make horrible omelets.";
 				mes "^0099FFItem Drops^000000: Chrysalis, Sticky";
 				mes "Mucus";
@@ -2158,7 +2158,7 @@ prt_in,164,96,4	script	Monster Encyclopedia#5pr	HIDDEN_NPC,{
 				mes "Herb, Jellopy";
 				next;
 				mes "^FF0000[Prontera Culvert 3F Monsters]^000000";
-				mes "3. Female Thief Bug";
+				mes "3. Thief Bug Female";
 				mes "Large, brown insects that are";
 				mes "gruesome to the eye and disgusting";
 				mes "to the touch. Notorious for quickly";
@@ -2196,8 +2196,8 @@ prt_in,164,96,4	script	Monster Encyclopedia#5pr	HIDDEN_NPC,{
 				break;
 			case 4:
 				mes "^FF0000[Prontera Culvert 4F Monsters]^000000";
-				mes "1. Theif Bug Egg";
-				mes "A filthy egg form a filthy Thief";
+				mes "1. Thief Bug Egg";
+				mes "A filthy egg from a filthy Thief";
 				mes "Bug. They make horrible omelets.";
 				mes "^0099FFItem Drops^000000: Chrysalis, Sticky";
 				mes "Mucus";
@@ -2211,7 +2211,7 @@ prt_in,164,96,4	script	Monster Encyclopedia#5pr	HIDDEN_NPC,{
 				mes "Herb, Jellopy";
 				next;
 				mes "^FF0000[Prontera Culvert 4F Monsters]^000000";
-				mes "3. Female Thief Bug";
+				mes "3. Thief Bug Female";
 				mes "Large, brown insects that are";
 				mes "gruesome to the eye and disgusting";
 				mes "to the touch. Notorious for quickly";
@@ -2221,7 +2221,7 @@ prt_in,164,96,4	script	Monster Encyclopedia#5pr	HIDDEN_NPC,{
 				mes "Jellopy, Garlet, Insect Feeler";
 				next;
 				mes "^FF0000[Prontera Culvert 4F Monsters]^000000";
-				mes "4. Male Thief Bug";
+				mes "4. Thief Bug Male";
 				mes "A large, blue insect, the Male";
 				mes "Thief Bug is considerably powerful.";
 				mes "They're also very aggressive";
@@ -2313,7 +2313,7 @@ prt_in,172,102,4	script	Monster Encyclopedia#6pr	HIDDEN_NPC,{
 				mes "^0099FFItem Drops^000000: Tooth of Bat, Red Herb";
 				next;
 				mes "^FF0000[Dead Pit 2F Monsters]^000000";
-				mes "3. Skel Wroker";
+				mes "3. Skeleton Worker";
 				mes "A reanimated skeleton of a miner";
 				mes "that has died, but come back to";
 				mes "abuse its health insurance policy.";
@@ -2329,7 +2329,7 @@ prt_in,172,102,4	script	Monster Encyclopedia#6pr	HIDDEN_NPC,{
 				break;
 			case 3:
 				mes "^FF0000[Dead Pit 3F Monsters]^000000";
-				mes "1. Skel Worker";
+				mes "1. Skeleton Worker";
 				mes "A reanimated skeleton of a miner";
 				mes "that has died, but returned to join";
 				mes "his brothers in the Miner's Union";
@@ -2367,7 +2367,7 @@ prt_in,172,102,4	script	Monster Encyclopedia#6pr	HIDDEN_NPC,{
 				mes "but really annoying because it";
 				mes "attacks very fast and relentlessly";
 				mes "pursues passerby.";
-				mes "^0099FFItem Drops^000000: Tooth of Batt, Fly Wing,";
+				mes "^0099FFItem Drops^000000: Tooth of Bat, Fly Wing,";
 				mes "Grape, Red Herb";
 				next;
 				mes "^FF0000[Payon Cave 1F Monsters]^000000";
@@ -2375,7 +2375,7 @@ prt_in,172,102,4	script	Monster Encyclopedia#6pr	HIDDEN_NPC,{
 				mes "Mushroom-like monsters that attack";
 				mes "with mushy headbutts. Usually live";
 				mes "in forests or dungeons.";
-				mes "^0099FFItem Drops^000000: Spore, Red Herb, Blue";
+				mes "^0099FFItem Drops^000000: Mushroom Spore, Red Herb, Blue";
 				mes "Herb";
 				next;
 				mes "^FF0000[Payon Cave 1F Monsters]^000000";
@@ -2445,7 +2445,7 @@ prt_in,172,102,4	script	Monster Encyclopedia#6pr	HIDDEN_NPC,{
 				mes "3. Munak";
 				mes "A beautiful zombie that seems to be";
 				mes "linked to Bongun somehow.";
-				mes "^0099FFItem Drops^000000: Daenggie, Munak Turban";
+				mes "^0099FFItem Drops^000000: Daenggie, Munak Hat";
 				next;
 				mes "^FF0000[Payon Cave 3F Monsters]^000000";
 				mes "4. Archer Skeleton";
@@ -2458,7 +2458,7 @@ prt_in,172,102,4	script	Monster Encyclopedia#6pr	HIDDEN_NPC,{
 				mes "^FF0000[Payon Cave 4F Monsters]^000000";
 				mes "1. Soldier Skeleton";
 				mes "A skeleton wielding two swords at";
-				mes "the same time> Wear shorts and";
+				mes "the same time. Wear shorts and";
 				mes "booties, but not socks and";
 				mes "underwear. A very risque monster.";
 				mes "^0099FFItem Drops^000000: Skel-Bone, Red Herb";
@@ -2498,7 +2498,7 @@ prt_in,172,102,4	script	Monster Encyclopedia#6pr	HIDDEN_NPC,{
 				next;
 				mes "^FF0000[Payon Cave 5F Monsters]^000000";
 				mes "2. Archer Skeleton";
-				mes "Despite not having actualy eyes,";
+				mes "Despite not having actually eyes,";
 				mes "Archer Skeletons have great aim.";
 				mes "^0099FFItem Drops^000000: Skel-Bone, Fire Arrow,";
 				mes "Red Herb";
@@ -2524,7 +2524,7 @@ prt_in,172,102,4	script	Monster Encyclopedia#6pr	HIDDEN_NPC,{
 				mes "A wild Girl that command the 9 Tail";
 				mes "Foxes. She carries around a staff";
 				mes "topped with a Bell.";
-				mes "^0099FFItem Drops^000000: 9 Tails, White Herb";
+				mes "^0099FFItem Drops^000000: Nine Tails, White Herb";
 				mes "Topaz, Elunium";
 				next;
 				break;
@@ -2552,7 +2552,7 @@ prt_in,172,102,4	script	Monster Encyclopedia#6pr	HIDDEN_NPC,{
 				mes "that might taste good on giant";
 				mes "sized pizza. Usually live in";
 				mes "forests or dungeons.";
-				mes "^0099FFItem Drops^000000: Spore, Red Herb, Blue";
+				mes "^0099FFItem Drops^000000: Mushroom Spore, Red Herb, Blue";
 				mes "Herb";
 				next;
 				mes "^FF0000[Pyramid 1F Monsters]^000000";
@@ -2634,7 +2634,7 @@ prt_in,172,102,4	script	Monster Encyclopedia#6pr	HIDDEN_NPC,{
 				mes "anything dropped to the ground.";
 				mes "Although it's a zombie, it seems";
 				mes "happy to be alive again.";
-				mes "^0099FFItem Drops^000000: Immortal Herat, Zargon";
+				mes "^0099FFItem Drops^000000: Immortal Heart, Zargon";
 				mes "Rotten Bandage";
 				next;
 				break;
@@ -2668,7 +2668,7 @@ prt_in,172,102,4	script	Monster Encyclopedia#6pr	HIDDEN_NPC,{
 				mes "A monster that is half serpent and";
 				mes "half woman, as well as one of";
 				mes "Osiris' trusted champions.";
-				mes "^0099FFItem Drops^000000: Scale Skin, Shining";
+				mes "^0099FFItem Drops^000000: Scale Shell, Shining";
 				mes "Scale";
 				next;
 				break;
@@ -2693,7 +2693,7 @@ prt_in,172,102,4	script	Monster Encyclopedia#6pr	HIDDEN_NPC,{
 				mes "A monster that is half serpent and";
 				mes "half woman, as well as one of";
 				mes "Osiris' trusted champions.";
-				mes "^0099FFItem Drops^000000: Scale Skin, Shining";
+				mes "^0099FFItem Drops^000000: Scale Shell, Shining";
 				mes "Scale";
 				next;
 				break;
@@ -2727,7 +2727,7 @@ prt_in,172,102,4	script	Monster Encyclopedia#6pr	HIDDEN_NPC,{
 				mes "A monster that is half serpent and";
 				mes "half woman, as well as one of";
 				mes "Osiris' trusted champions.";
-				mes "^0099FFItem Drops^000000: Scale Skin, Shining";
+				mes "^0099FFItem Drops^000000: Scale Shell, Shining";
 				mes "Scale";
 				next;
 				mes "^FF0000[Pyramid 6F Monsters]^000000";
@@ -2802,10 +2802,10 @@ prt_in,164,102,4	script	Monster Encyclopedia#7pr	HIDDEN_NPC,{
 				mes "adventurers in fear of being eaten,";
 				mes "despite being poisonous and not";
 				mes "delicious.";
-				mes "^0099FFItem Drops^000000: Spore, Green Herb";
+				mes "^0099FFItem Drops^000000: Poison Spore, Green Herb";
 				next;
 				mes "^FF0000[Sunken Ship 1F Monsters]^000000";
-				mes "6. Pirate Skel";
+				mes "6. Pirate Skeleton";
 				mes "A topless pirate skeleton that";
 				mes "skips around in purple socks.";
 				mes "Scourge of the seven seas.";
@@ -2864,7 +2864,7 @@ prt_in,164,102,4	script	Monster Encyclopedia#7pr	HIDDEN_NPC,{
 				mes "^0099FFItem Drops^000000: Stinky Scale, Skel-Bone";
 				next;
 				mes "^FF0000[Sunken Ship 2F Monsters]^000000";
-				mes "7. Pirate Skel";
+				mes "7. Pirate Skeleton";
 				mes "A topless pirate skeleton that";
 				mes "skips around in purple socks.";
 				mes "Scourge of the seven seas.";
@@ -2941,7 +2941,7 @@ prt_in,164,102,4	script	Monster Encyclopedia#7pr	HIDDEN_NPC,{
 				mes "^FF0000[Prontera Maze 1F Monsters]^000000";
 				mes "6. Poporing";
 				mes "A light green Poring with the";
-				mes "Posion property. It's much stronger";
+				mes "Poison property. It's much stronger";
 				mes "than Poring, but still moves by";
 				mes "means of bouncing.";
 				mes "^0099FFItem Drops^000000: Sticky Mucus,";
@@ -2957,11 +2957,11 @@ prt_in,164,102,4	script	Monster Encyclopedia#7pr	HIDDEN_NPC,{
 				next;
 				mes "^FF0000[Prontera Maze 1F Monsters]^000000";
 				mes "8. Bigfoot";
-				mes "Althought its name may be";
+				mes "Although its name may be";
 				mes "misleading, Bigfoot is actually a";
 				mes "large bear. It walks like it owns";
 				mes "the forest, and it does.";
-				mes "^0099FFItem Drops^000000: Bear's Foot Skin,";
+				mes "^0099FFItem Drops^000000: Bear's Footskin,";
 				mes "Animal Skin, Sweet Potato";
 				next;
 				mes "^FF0000[Prontera Maze 1F Monsters]^000000";
@@ -2974,7 +2974,7 @@ prt_in,164,102,4	script	Monster Encyclopedia#7pr	HIDDEN_NPC,{
 				mes "Skin, Sweet Potato";
 				next;
 				mes "^FF0000[Prontera Maze 1F Monsters]^000000";
-				mes "10. Snake";
+				mes "10. Boa";
 				mes "Green Coloured Snake living in the";
 				mes "Forest or Desert. Not poisonous but";
 				mes "be careful.";
@@ -2990,7 +2990,7 @@ prt_in,164,102,4	script	Monster Encyclopedia#7pr	HIDDEN_NPC,{
 				mes "Monster's Feed, Animal Skin";
 				next;
 				mes "^FF0000[Prontera Maze 1F Monsters]^000000";
-				mes "12. Agriope";
+				mes "12. Argiope";
 				mes "A segmented, millipede type monster";
 				mes "that will attack passerby with";
 				mes "poison.";
@@ -2998,7 +2998,7 @@ prt_in,164,102,4	script	Monster Encyclopedia#7pr	HIDDEN_NPC,{
 				mes "Herb";
 				next;
 				mes "^FF0000[Prontera Maze 1F Monsters]^000000";
-				mes "13. Agros";
+				mes "13. Argos";
 				mes "A monstrous spider that will attack";
 				mes "adventurers on sight. It's too big";
 				mes "for adventurers to squish with";
@@ -3010,7 +3010,7 @@ prt_in,164,102,4	script	Monster Encyclopedia#7pr	HIDDEN_NPC,{
 				mes "14. Chonchon";
 				mes "Fly monsters that move with great";
 				mes "speed. Amazingly, they can heal in";
-				mes "the presense of fecal matter.";
+				mes "the presence of fecal matter.";
 				mes "^0099FFItem Drops^000000: Shell, Jellopy, Fly";
 				mes "Wing";
 				next;
@@ -3056,7 +3056,7 @@ prt_in,164,102,4	script	Monster Encyclopedia#7pr	HIDDEN_NPC,{
 				mes "people. Be careful, and kill them";
 				mes "before they can poison you.";
 				mes "^0099FFItem Drops^000000: Shining Scale, Zargon,";
-				mes "Poisonous Canine, Snake Scale";
+				mes "Venom Canine, Snake Scale";
 				next;
 				mes "^FF0000[Prontera Maze 1F Monsters]^000000";
 				mes "20. Yoyo";
@@ -3102,7 +3102,7 @@ prt_in,164,102,4	script	Monster Encyclopedia#7pr	HIDDEN_NPC,{
 				mes "dodge rate, so if you have low";
 				mes "attack accuracy, you may want to";
 				mes "leave it alone.";
-				mes "^0099FFItem Drops^000000: Moth Dust, Moth Wing";
+				mes "^0099FFItem Drops^000000: Moth Dust, Moth Wings";
 				mes "Insect Feeler, Red Herb";
 				next;
 				mes "^FF0000[Prontera Maze 1F Monsters]^000000";
@@ -3117,7 +3117,7 @@ prt_in,164,102,4	script	Monster Encyclopedia#7pr	HIDDEN_NPC,{
 				mes "^FF0000[Prontera Maze 1F Monsters]^000000";
 				mes "26. Savage";
 				mes "A wild boar that walks around,";
-				mes "grunting restlessly. It's rough";
+				mes "grunting restlessly. Its rough";
 				mes "looking tusks make it hard to";
 				mes "believe it was cute as a baby.";
 				mes "^0099FFItem Drops^000000: Mane, Animal Skin";
@@ -3170,7 +3170,7 @@ prt_in,164,102,4	script	Monster Encyclopedia#7pr	HIDDEN_NPC,{
 				mes "^FF0000[Prontera Maze 3F Monsters]^000000";
 				mes "6. Poporing";
 				mes "A light green Poring with the";
-				mes "Posion property. It's much stronger";
+				mes "Poison property. It's much stronger";
 				mes "than Poring, but still moves by";
 				mes "means of bouncing.";
 				mes "^0099FFItem Drops^000000: Sticky Mucus,";
@@ -3186,11 +3186,11 @@ prt_in,164,102,4	script	Monster Encyclopedia#7pr	HIDDEN_NPC,{
 				next;
 				mes "^FF0000[Prontera Maze 3F Monsters]^000000";
 				mes "8. Bigfoot";
-				mes "Althought its name may be";
+				mes "Although its name may be";
 				mes "misleading, Bigfoot is actually a";
 				mes "large bear. It walks like it owns";
 				mes "the forest, and it does.";
-				mes "^0099FFItem Drops^000000: Bear's Foot Skin,";
+				mes "^0099FFItem Drops^000000: Bear's Footskin,";
 				mes "Animal Skin, Sweet Potato";
 				next;
 				mes "^FF0000[Prontera Maze 3F Monsters]^000000";
@@ -3203,14 +3203,14 @@ prt_in,164,102,4	script	Monster Encyclopedia#7pr	HIDDEN_NPC,{
 				mes "Skin, Sweet Potato";
 				next;
 				mes "^FF0000[Prontera Maze 3F Monsters]^000000";
-				mes "10. Snake";
+				mes "10. Boa";
 				mes "Green Coloured Snake living in the";
 				mes "Forest or Desert. Not poisonous but";
 				mes "be careful.";
 				mes "^0099FFItem Drops^000000: Snake Scale, Red Herb";
 				next;
 				mes "^FF0000[Prontera Maze 3F Monsters]^000000";
-				mes "11. Wolf.";
+				mes "11. Wolf";
 				mes "Wild, roving wolves with blue";
 				mes "manes. They tend to attack as a";
 				mes "pack when even one of them is";
@@ -3219,7 +3219,7 @@ prt_in,164,102,4	script	Monster Encyclopedia#7pr	HIDDEN_NPC,{
 				mes "Monster's Feed, Animal Skin";
 				next;
 				mes "^FF0000[Prontera Maze 3F Monsters]^000000";
-				mes "12. Agriope";
+				mes "12. Argiope";
 				mes "A segmented, millipede type monster";
 				mes "that will attack passerby with";
 				mes "poison.";
@@ -3227,7 +3227,7 @@ prt_in,164,102,4	script	Monster Encyclopedia#7pr	HIDDEN_NPC,{
 				mes "Herb";
 				next;
 				mes "^FF0000[Prontera Maze 3F Monsters]^000000";
-				mes "13. Agros";
+				mes "13. Argos";
 				mes "A monstrous spider that will attack";
 				mes "adventurers on sight. It's too big";
 				mes "for adventurers to squish with";
@@ -3277,7 +3277,7 @@ prt_in,164,102,4	script	Monster Encyclopedia#7pr	HIDDEN_NPC,{
 				mes "people. Be careful, and kill them";
 				mes "before they can poison you.";
 				mes "^0099FFItem Drops^000000: Shining Scale, Zargon,";
-				mes "Poisonous Canine, Snake Scale";
+				mes "Venom Canine, Snake Scale";
 				next;
 				mes "^FF0000[Prontera Maze 3F Monsters]^000000";
 				mes "19. Yoyo";
@@ -3323,7 +3323,7 @@ prt_in,164,102,4	script	Monster Encyclopedia#7pr	HIDDEN_NPC,{
 				mes "dodge rate, so if you have low";
 				mes "attack accuracy, you may want to";
 				mes "leave it alone.";
-				mes "^0099FFItem Drops^000000: Moth Dust, Moth Wing";
+				mes "^0099FFItem Drops^000000: Moth Dust, Moth Wings";
 				mes "Insect Feeler, Red Herb";
 				next;
 				mes "^FF0000[Prontera Maze 3F Monsters]^000000";
@@ -3338,13 +3338,13 @@ prt_in,164,102,4	script	Monster Encyclopedia#7pr	HIDDEN_NPC,{
 				mes "^FF0000[Prontera Maze 3F Monsters]^000000";
 				mes "25. Savage";
 				mes "A wild boar that walks around,";
-				mes "grunting restlessly. It's rough";
+				mes "grunting restlessly. Its rough";
 				mes "looking tusks make it hard to";
 				mes "believe it was cute as a baby.";
 				mes "^0099FFItem Drops^000000: Mane, Animal Skin";
 				next;
 				mes "^FF0000[Prontera Maze 3F Monsters]^000000";
-				mes "26. Savage Bebe";
+				mes "26. Savage Babe";
 				mes "Tiny, pink baby Savage. It's";
 				mes "disheartening to know that it grows";
 				mes "up to become ugly-looking.";
@@ -3375,7 +3375,7 @@ prt_in,164,102,4	script	Monster Encyclopedia#7pr	HIDDEN_NPC,{
 				mes "incredible might. Sired countless";
 				mes "Baphomet Jrs.";
 				mes "^0099FFItem Drops^000000: Evil Horn,";
-				mes "Yggdrasilberry, Animal Skin,";
+				mes "Yggdrasil Berry, Animal Skin,";
 				mes "Oridecon";
 				next;
 				break;
@@ -3406,7 +3406,7 @@ prt_in,162,68,4	script	Vending Guide#pront	HIDDEN_NPC,{
 		mes "^FF0000[Vending Guide for Dummies]^000000";
 		mes "When you have learned the Pushcart";
 		mes "skill, you can go ahead and rent a";
-		mes "Cart form a Kafra Employee. Once";
+		mes "Cart from a Kafra Employee. Once";
 		mes "this cart is equipped, it won't";
 		mes "disappear as long as you don't take";
 		mes "it off.";
@@ -3423,7 +3423,7 @@ prt_in,162,68,4	script	Vending Guide#pront	HIDDEN_NPC,{
 		mes "important. If you want to be able";
 		mes "to sell what is inside your cart,";
 		mes "you must learn ^009933Level 3 Pushcart^000000 so";
-		mes "that youc an learn ^009933Vending^000000,";
+		mes "that you can learn ^009933Vending^000000,";
 		mes "allowing you to sell items inside";
 		mes "your cart.";
 		next;
@@ -3438,7 +3438,7 @@ prt_in,162,68,4	script	Vending Guide#pront	HIDDEN_NPC,{
 		mes "You can drag and drop items from";
 		mes "your Inventory Window into this";
 		mes "Cart Window. You can also click the";
-		mes "'^009933items^000000' button int he Equipment";
+		mes "'^009933items^000000' button in the Equipment";
 		mes "Window (^009933Alt^000000 + ^009933Q^000000) to open the Cart";
 		mes "Window.";
 		next;
@@ -3575,7 +3575,7 @@ prt_in,168,68,4	script	Blacksmith Guide#pront	HIDDEN_NPC,{
 		mes "you to enhance the smithed weapon.";
 		next;
 		mes "^FF0000[Weapon Craft for Dummies]^000000";
-		mes "Afterwards, cick the 'OK' button";
+		mes "Afterwards, click the 'OK' button";
 		mes "to confirm that you want to create";
 		mes "the selected item. The materials";
 		mes "required to create the weapon will";
