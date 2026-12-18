@@ -23,7 +23,7 @@ yuno,179,174,4	script	Gomer	851,{
 	}
 	if (countitem(1549)) {
 		mes "[Gomer]";
-		mes "So how's that Pilebuncker working out for you?";
+		mes "So how's that Pile Bunker working out for you?";
 		close;
 	}
 	if (Class != Job_Mechanic && Class != Job_Mechanic_T && Class != Job_Baby_Mechanic) {
@@ -77,7 +77,7 @@ yuno,179,174,4	script	Gomer	851,{
 		close;
 	case 3:
 		mes "[Gomer]";
-		mes "You should be able get steel from many monsters like Kobolds.";
+		mes "You should be able to get steel from many monsters like Kobolds.";
 		next;
 		mes "[Gomer]";
 		mes "Flexible Tubes are more rare, dropped by Metalings around Einbroch and Lighthalzen.";

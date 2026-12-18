@@ -84,7 +84,7 @@ prt_church,16,41,4	script	High Bishop#prst	60,{
 				if (select("Yes, I do.:Give me a second.") == 1) {
 					if (countitem(2608) > 0) {
 						mes "[Bishop Paul]";
-						mes "I will now send you to the training place for Acolytes. Please send my regards to Brother Peter...";
+						mes "I will now send you to the training place for Acolytes. Please send my regards to Father Peter...";
 						next;
 						mes "[Bishop Paul]";
 						mes "I hope you will assist this Acolyte in becoming a Priest.";
@@ -250,7 +250,7 @@ prt_church,16,41,4	script	High Bishop#prst	60,{
 					mes "Now I will explain the Three Trials of Priesthood. These tribulations will bring you much suffering, but I hope you can complete them, Sister " + strcharinfo(0) + ".";
 				next;
 				mes "[Bishop Paul]";
-				mes "For the First Trial, you will make a pilgrimage, and visit three acscetic Priests in a specific order.";
+				mes "For the First Trial, you will make a pilgrimage, and visit three ascetic Priests in a specific order.";
 				next;
 				mes "[Bishop Paul]";
 				mes "The Second Trial will consist of spiritual training. You must resist the temptations of Demons and the Undead.";
@@ -266,7 +266,7 @@ prt_church,16,41,4	script	High Bishop#prst	60,{
 					mes "I can see the great effort you have exerted to reach job level 50. You have been a loyal servant to God.";
 					next;
 					mes "[Bishop Paul]";
-					mes "Now, you may go directly go to the Second Trial: Spiritual Training. For this training, you may bring a Priest with you.";
+					mes "Now, you may go directly to the Second Trial: Spiritual Training. For this training, you may bring a Priest with you.";
 					next;
 					mes "[Bishop Paul]";
 					mes "I have no doubt that you will do a good job by yourself. However, it will be easier with the aid of a Brother or Sister that has already become a Priest.";
@@ -278,7 +278,7 @@ prt_church,16,41,4	script	High Bishop#prst	60,{
 					next;
 					if (select("I am ready.:Give me a minute.") == 1) {
 						mes "[Bishop Paul]";
-						mes "Good. I will send you to the training ground. When you get there, please speak to Brother Peter who is in charge of the training.";
+						mes "Good. I will send you to the training ground. When you get there, please speak to Father Peter who is in charge of the training.";
 						next;
 						warp "job_prist",24,180;
 						end;
@@ -356,7 +356,7 @@ prt_church,16,41,4	script	High Bishop#prst	60,{
 			mes "Then, remember to meet Sister Mathilda. She's somewhere near the town of Morocc, Southwest of Prontera.";
 			next;
 			mes "[Bishop Paul]";
-			mes "And lastly, please seek out Father Yosuke. He is in the a field Northwest of Prontera.";
+			mes "And lastly, please seek out Father Yosuke. He is in a field Northwest of Prontera.";
 			next;
 			mes "[Bishop Paul]";
 			mes "Well then, I shall pray for your safe journey. If you want more information, please ask Sister Cecilia.";
@@ -411,7 +411,7 @@ prt_church,16,41,4	script	High Bishop#prst	60,{
 		next;
 		if (select("I'm ready.:Give me a minute.") == 1) {
 			mes "[Bishop Paul]";
-			mes "Good. I will send you to the training ground. When you get there, please speak to Brother Peter who is in charge of the training.";
+			mes "Good. I will send you to the training ground. When you get there, please speak to Father Peter who is in charge of the training.";
 			next;
 			warp "job_prist",24,180;
 			end;
@@ -430,7 +430,7 @@ prt_church,16,41,4	script	High Bishop#prst	60,{
 		next;
 		if (select("I'm ready.:Give me a minute.") == 1) {
 			mes "[Bishop Paul]";
-			mes "Good. I will send you to the training ground. When you get there, please speak to Brother Peter who is in charge of the training.";
+			mes "Good. I will send you to the training ground. When you get there, please speak to Father Peter who is in charge of the training.";
 			next;
 			warp "job_prist",24,180;
 			end;
@@ -452,7 +452,7 @@ prt_church,16,41,4	script	High Bishop#prst	60,{
 		next;
 		if (select("I'll try again.:Give me a minute.") == 1) {
 			mes "[Bishop Paul]";
-			mes "Good. I will send you to the training ground. Please ask for help from Brother Peter.";
+			mes "Good. I will send you to the training ground. Please ask for help from Father Peter.";
 			next;
 			warp "job_prist",24,180;
 			end;
@@ -483,7 +483,7 @@ prt_church,16,41,4	script	High Bishop#prst	60,{
 	}
 	else if (PRIEST_Q == 8) {
 		mes "[Bishop Paul]";
-		mes "Hmm? You haven't made your oath yet...? Without the conviction of an oath to God, you may be tempted by evil at anytime.";
+		mes "Hmm? You haven't made your oath yet...? Without the conviction of an oath to God, you may be tempted by evil at any time.";
 		next;
 		mes "[Bishop Paul]";
 		mes "You should go to sister Cecilia and promise your devotion to God. Return here with honor, and listen to the voice of God that speaks quietly in your heart.";
@@ -492,7 +492,7 @@ prt_church,16,41,4	script	High Bishop#prst	60,{
 	else if (PRIEST_Q == 9) {
 		if (SkillPoint) {
 			mes "[Bishop Paul]";
-			mes "You have remaining skills points. Please use these skill points to upgrade your skills, and then return to me.";
+			mes "You have remaining skill points. Please use these skill points to upgrade your skills, and then return to me.";
 			close;
 		}
 		mes "[Bishop Paul]";
@@ -536,7 +536,7 @@ prt_church,27,24,1	script	Sister Cecilia	79,{
 	mes "[Sister Cecilia]";
 	if (BaseJob != Job_Acolyte) {
 		if (BaseJob == Job_Priest) {
-			mes "May god bless you, "+ (Sex == SEX_MALE ? "brother":"sister") +". It brings my heart joy to see that you working hard to carry out the will of God.";
+			mes "May god bless you, "+ (Sex == SEX_MALE ? "brother":"sister") +". It brings my heart joy to see that you are working hard to carry out the will of God.";
 		} else if (Class == Job_Novice) {
 			mes "May god bless you, "+ (Sex == SEX_MALE ? "brother":"sister") +".";
 			mes "Prontera parish welcomes you.";
@@ -764,7 +764,7 @@ prt_church,27,24,1	script	Sister Cecilia	79,{
 			close;
 		}
 		mes "[Sister Cecilia]";
-		mes "Will you repeatly say the same phrase in public in order to send God's message to his children?";
+		mes "Will you repeatedly say the same phrase in public in order to send God's message to his children?";
 		next;
 		if (select("Yes.:No.") == 1) {
 			mes "[Sister Cecilia]";
@@ -894,7 +894,7 @@ job_prist,24,187,4	script	Peter S. Alberto	110,{
 	if (PRIEST_Q == 5) {
 		mes "Welcome~!";
 		mes "I congratulate you";
-		mes "for passing the first trail.";
+		mes "for passing the first trial.";
 		next;
 		mes "[Father Peter]";
 		mes "My name is";
@@ -1170,7 +1170,7 @@ OnTouch_:
 		mes "When the Priest applicant enters, 5 minutes will be given to complete this trial. Proceed slowly and help your Acolyte.";
 		next;
 		mes "[Father Peter]";
-		mes "Enter through the warp at the end of the hall, where you will be lead to the next test hall.";
+		mes "Enter through the warp at the end of the hall, where you will be led to the next test hall.";
 		next;
 		mes "[Father Peter]";
 		mes "Remember...";
@@ -1381,7 +1381,7 @@ OnTouch_:
 			mes "[Deviruchi]";
 			mes "Good choice!";
 			mes "This card can";
-			mes "can be yours...";
+			mes "be yours...";
 			next;
 			cutin "미스트레스카드.bmp",255; // Mistress Card
 			mes "[Deviruchi]";
@@ -1530,7 +1530,7 @@ OnTouch_:
 		mes "are quite annoying.^000000";
 		next;
 		mes "[Dark Lord]";
-		mes "^330033When next we meet, I will shall escort you to a realm of suffering where you shall spend years immersed in excruciating pain.";
+		mes "^330033When next we meet, I shall escort you to a realm of suffering where you shall spend years immersed in excruciating pain.";
 		mes "Mark my words...^000000";
 		close;
 	}
@@ -1570,7 +1570,7 @@ OnTouch_:
 		mes "Mountains of zeny that you cannot possibly hope to spend in a lifetime. Though, who's to say that your lifespan should be limited? Fame, power, immortality: It can all be yours.";
 		next;
 		mes "[Baphomet]";
-		mes "I will be yours to summon at anytime. All other humans will dread making you their enemy. You will become the most powerful person in all of history!";
+		mes "I will be yours to summon at any time. All other humans will dread making you their enemy. You will become the most powerful person in all of history!";
 		next;
 		mes "[Baphomet]";
 		mes "Cease this foolishness of pursuing the Priesthood. Make a contract with me. The entire world is yours for the taking.";

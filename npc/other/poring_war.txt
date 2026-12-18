@@ -34,7 +34,7 @@ prt_fild08,159,371,3	script	Poring War Recruiter#wop	909,{
 	next;
 	mes "[Poring]";
 	mes "I.. I've got some interesting work for ya.. Would you be interested?";
-	mes "We.. we porings need lots and lots of brave human worriers, ring~.";
+	mes "We.. we porings need lots and lots of brave human warriors, ring~.";
 	next;
 	switch(select("Alright, I'm with you!:What's that?:Ignore")) {
 	case 1:
@@ -74,14 +74,14 @@ poring_w01,100,97,3	script	Poring Vending Machine#w	909,{
 		mes "- You are carrying too much items in order to use the Vending Machine. -";
 		close;
 	}
-	mes "It's a vending machine. You can use Poring Coints to purchase.";
+	mes "It's a vending machine. You can use Poring Coins to purchase.";
 	next;
 	if(select("Purchase.:Read the descriptions of goods.") == 1) {
 		mes "You need Poring Coins to purchase items.";
 		mes "You cannot use any zeny.";
 		mes "Item name - Price Poring Coin(P.Co)";
 		next;
-		switch(select("Marvelous Medal - 4 P.Co:Union of Tribe - 20 P.Co:Poring Box - 30 P.Co:Next")) {
+		switch(select("Prize Medal - 4 P.Co:Union of Tribe - 20 P.Co:Poring Box - 30 P.Co:Next")) {
 		case 1:
 			callsub S_PoringVending,7515,4;
 		case 2:
@@ -122,7 +122,7 @@ poring_w01,100,97,3	script	Poring Vending Machine#w	909,{
 					callsub S_PoringVending,2769,100;
 				case 8:
 					mes "You have chosen Random Draw.";
-					mes "1 of 7 diffeent kinds of figures will be selected.";
+					mes "1 of 7 different kinds of figures will be selected.";
 					next;
 					if(select("Draw:Cancel") == 1) {
 						if (countitem(7539) >= 50) {
@@ -161,7 +161,7 @@ poring_w01,100,97,3	script	Poring Vending Machine#w	909,{
 	}
 	mes "Selling Item List";
 	mes "====================";
-	mes "[Marvelous Medal]";
+	mes "[Prize Medal]";
 	mes " : A medal made of special metal only produced in Hugel.";
 	mes " ";
 	mes "[Union of Tribe]";
@@ -174,14 +174,14 @@ poring_w01,100,97,3	script	Poring Vending Machine#w	909,{
 	mes " : Your friend Wild Rose will come and help you.";
 	mes " ";
 	mes "[Mr. Doppel]";
-	mes " : A young nobe, Doppelganger will come and help you.";
+	mes " : A young noble, Doppelganger will come and help you.";
 	mes " ";
 	mes "[Egnigem Cenia]";
 	mes " : A beautiful girl, Egnigem Cenia from Somatology Laboratory, is going to come and help you.";
 	mes " ";
 	mes "[Novice Figure]";
-	mes " : A fine figure of a Novice. Can be equiped as an '^4d4dffaccessory^000000'.";
-	mes " HP + 70, extra effect of HP + 30 when equipped by a Novices.";
+	mes " : A fine figure of a Novice. Can be equipped as an '^4d4dffaccessory^000000'.";
+	mes " HP + 70, extra effect of HP + 30 when equipped by Novices.";
 	mes " ";
 	mes "[Swordsman Figure]";
 	mes " : A nice figure of a Swordsman. Can be equipped as an '^4d4dffaccessory^000000'.";
@@ -193,7 +193,7 @@ poring_w01,100,97,3	script	Poring Vending Machine#w	909,{
 	mes " ";
 	mes "[Thief Figure]";
 	mes " : A fine Figure of a Thief. Can be equipped as an '^4d4dffaccessory^000000'.";
-	mes " AGI + 1, extra effectASPD + 3% when equipped by Thief classes.";
+	mes " AGI + 1, extra effect ASPD + 3% when equipped by Thief classes.";
 	mes " ";
 	mes "[Mage Figure]";
 	mes " : A fine figure of a Mage. Can be equipped as an '^4d4dffaccessory^000000'.";
@@ -201,11 +201,11 @@ poring_w01,100,97,3	script	Poring Vending Machine#w	909,{
 	mes " ";
 	mes "[Acolyte Figure]";
 	mes " : A fine figure of an Acolyte. Can be equipped as an '^4d4dffaccessory^000000'.";
-	mes " INT + 1, extra effct of SP + 50 when equipped by Acolyte classes.";
+	mes " INT + 1, extra effect of SP + 50 when equipped by Acolyte classes.";
 	mes " ";
 	mes "[Archer Figure]";
 	mes " : A fine figure of an Archer. Can be equipped as an '^4d4dffaccessory^000000'.";
-	mes " DEX + 1, extra effct of ATK + 10 when equipped by Archer classes.";
+	mes " DEX + 1, extra effect of ATK + 10 when equipped by Archer classes.";
 	close;
 	end;
 
@@ -448,7 +448,7 @@ OnTimer40000:
 	end;
 
 OnTimer50000:
-	mapannounce "poring_w01","What a pitty! I can't believe that brave warriors are missing!",0,0xf08080;
+	mapannounce "poring_w01","What a pity! I can't believe that brave warriors are missing!",0,0xf08080;
 	end;
 
 OnTimer55000:
@@ -465,7 +465,7 @@ OnTimer55100:
 	end;
 
 OnTimer58000:
-	mapannounce "poring_w01","...There is nothing we can do, ring... Lets cheer for the next one, ring.",0,0xf08080;
+	mapannounce "poring_w01","...There is nothing we can do, ring... Let's cheer for the next one, ring.",0,0xf08080;
 	donpcevent "#wop_master::OnReset";
 	stopnpctimer;
 	end;
@@ -515,7 +515,7 @@ OnTimer1000:
 	end;
 
 OnTimer4000:
-	mapannounce "poring_w01","Nice members of the Deviling Team! Lets gather, ring!!",0,0x33FF66;
+	mapannounce "poring_w01","Nice members of the Deviling Team! Let's gather, ring!!",0,0x33FF66;
 	end;
 
 OnTimer8000:
@@ -532,7 +532,7 @@ OnTimer20000:
 	end;
 
 OnTimer30000:
-	mapannounce "poring_w01","There ain't much time left, ring! If you wish to became a member of Deviling Team, Come and Join!",0,0x33FF66;
+	mapannounce "poring_w01","There ain't much time left, ring! If you wish to become a member of Deviling Team, Come and Join!",0,0x33FF66;
 	end;
 
 OnTimer40000:
@@ -540,7 +540,7 @@ OnTimer40000:
 	end;
 
 OnTimer50000:
-	mapannounce "poring_w01","What a pitty! I can't believe there aren't enough players!",0,0x33FF66;
+	mapannounce "poring_w01","What a pity! I can't believe there aren't enough players!",0,0x33FF66;
 	end;
 
 OnTimer55000:
@@ -685,10 +685,10 @@ poring_w02,26,181,3	script	Mr. Doppel#wop_team_a	739,{
 				mes "[Mr. Doppel]";
 				mes "So, you are the party leader of Angeling Team.";
 				mes "Are you sure all the members are in your party?";
-				mes "First, lets register your party name, after, we'll check the members.";
+				mes "First, let's register your party name, after, we'll check the members.";
 				next;
 				mes "[Mr. Doppel]";
-				mes "Lets see... The name of the party is...";
+				mes "Let's see... The name of the party is...";
 				mes " ";
 				mes "^4d4dff " + .@pname$ + " ^000000";
 				mes " ";
@@ -732,7 +732,7 @@ poring_w02,26,181,3	script	Mr. Doppel#wop_team_a	739,{
 			mes "If you aren't a registered member of the party, you can't join the battle.";
 			next;
 			mes "[Mr. Doppel]";
-			mes "I'll check again and, after the registeration of the party name, you'll be sent to the battlefield.";
+			mes "I'll check again and, after the registration of the party name, you'll be sent to the battlefield.";
 			mes "We must stay together as a party, since this is a team game. Otherwise, we'll have problems.";
 			close;
 		}
@@ -814,10 +814,10 @@ poring_w02,170,181,3	script	Mr. Doppel#wop_team_d	739,{
 				mes "[Mr. Doppel]";
 				mes "So, you are the party leader of Deviling Team.";
 				mes "Are you sure all the members are in your party?";
-				mes "First, lets register your party name, after, we'll check the members.";
+				mes "First, let's register your party name, after, we'll check the members.";
 				next;
 				mes "[Mr. Doppel]";
-				mes "Lets see... The name of the party is...";
+				mes "Let's see... The name of the party is...";
 				mes " ";
 				mes "^4d4dff " + .@pname$ + " ^000000";
 				mes " ";
@@ -859,7 +859,7 @@ poring_w02,170,181,3	script	Mr. Doppel#wop_team_d	739,{
 			mes "If you aren't a registered member of the party, you can't join the battle.";
 			next;
 			mes "[Mr. Doppel]";
-			mes "I'll check again and, after the registeration of the party name, you'll be sent to the battlefield.";
+			mes "I'll check again and, after the registration of the party name, you'll be sent to the battlefield.";
 			mes "We must stay together as a party, since this is a team game. Otherwise, we'll have problems.";
 			close;
 		}
@@ -962,11 +962,11 @@ OnTimer8000:
 	end;
 
 OnTimer12000:
-	mapannounce "poring_w02","Mr. Doppel: You have 50 seconds. Join the group, register it's name and go to the battlefield.",0,0xf08080;
+	mapannounce "poring_w02","Mr. Doppel: You have 50 seconds. Join the group, register its name and go to the battlefield.",0,0xf08080;
 	end;
 
 OnTimer32000:
-	mapannounce "poring_w02","Mr. Doppel: You still have 30 seconds. Join the group, register it's name and go to the battlefield.",0,0xf08080;
+	mapannounce "poring_w02","Mr. Doppel: You still have 30 seconds. Join the group, register its name and go to the battlefield.",0,0xf08080;
 	end;
 
 OnTimer62000:
@@ -990,15 +990,15 @@ OnTimer85000:
 	end;
 
 OnTimer90000:
-	mapannounce "poring_w02","Mr. Doppel: Also know that those Porings are furious and will attack everybody, it doesnt matter to what team they belong.",0,0xf08080;
+	mapannounce "poring_w02","Mr. Doppel: Also know that those Porings are furious and will attack everybody, it doesn't matter to what team they belong.",0,0xf08080;
 	end;
 
 OnTimer95000:
-	mapannounce "poring_w02","Mr. Doppel: Basically, the Porings are natural enemies of the humans, so the attack is innevitable, even if both are on the same team.",0,0xf08080;
+	mapannounce "poring_w02","Mr. Doppel: Basically, the Porings are natural enemies of the humans, so the attack is inevitable, even if both are on the same team.",0,0xf08080;
 	end;
 
 OnTimer100000:
-	mapannounce "poring_w02","Mr. Doppel: In certain areas, you will need War Badges that are obtained by eliminating members of the other team. Alright, lets begin!",0,0xf08080;
+	mapannounce "poring_w02","Mr. Doppel: In certain areas, you will need War Badges that are obtained by eliminating members of the other team. Alright, let's begin!",0,0xf08080;
 	setmapflag "poring_w02",mf_partylock;
 	setmapflag "poring_w02",mf_pvp;
 	setmapflag "poring_w02",mf_pvp_noguild;
@@ -1256,7 +1256,7 @@ poring_w02,99,201,3	script	Deviruchi#wop_endmaster	738,{
 		else if (.@a_point == .@d_point) {
 			mes "[Devi]";
 			mes "You did the best you could.";
-			mes "I' ts a shame the battle was tied...";
+			mes "It's a shame the battle was tied...";
 			mes "Even so, thanks for coming to fight for us. Please, accept this Poring Coin.";
 			next;
 			if (wop_team == 1) {
@@ -1284,7 +1284,7 @@ poring_w02,99,201,3	script	Deviruchi#wop_endmaster	738,{
 			if (wop_team == 1) {
 				mes "[Devi]";
 				mes "Well, I guess we had bad luck...";
-				mes "I cant give you anything, since we lost and everything...";
+				mes "I can't give you anything, since we lost and everything...";
 				next;
 				mes "[Devi]";
 				mes "Goodbye, my human friend.";
@@ -1365,7 +1365,7 @@ poring_w02,99,201,3	script	Deviruchi#wop_endmaster	738,{
 			if (wop_team == 2) {
 				mes "[Devi]";
 				mes "Well, I guess we had bad luck...";
-				mes "I cant give you anything, since we lost and everything...";
+				mes "I can't give you anything, since we lost and everything...";
 				next;
 				mes "[Devi]";
 				mes "I will allow you to return to your human world.";
@@ -1391,7 +1391,7 @@ poring_w02,99,201,3	script	Deviruchi#wop_endmaster	738,{
 	else {
 		mes "[Devi]";
 		mes "This is weird...Your party name ain't registered.";
-		mes "Im sorry, but rules are rules. I can't help you if your party ain't registered.";
+		mes "I'm sorry, but rules are rules. I can't help you if your party ain't registered.";
 		close;
 	}
 OnInit:
@@ -1480,7 +1480,7 @@ poring_w02,99,52,0	script	Angeling Guardian#wop_da	111,{
 					}
 				}
 				else {
-					mes "^4d4dff - War Badge missing. You can obtain a War badge by killing members of the other team. - ^000000";
+					mes "^4d4dff - War Badge missing. You can obtain a War Badge by killing members of the other team. - ^000000";
 					close2;
 				}
 				break;
@@ -1491,7 +1491,7 @@ poring_w02,99,52,0	script	Angeling Guardian#wop_da	111,{
 		}
 		else {
 			mes "There is a device to equip a War Badge.";
-			mes "Be carefull to not allow the enemy to take and equip your War Badge here.";
+			mes "Be careful to not allow the enemy to take and equip your War Badge here.";
 			close2;
 		}
 	}
@@ -1577,7 +1577,7 @@ poring_w02,98,113,0	script	Deviling Guardian#wop_dd	111,{
 					}
 				}
 				else {
-					mes "^4d4dff - War Badge missing. You can obtain a War badge by killing members of the other team. - ^000000";
+					mes "^4d4dff - War Badge missing. You can obtain a War Badge by killing members of the other team. - ^000000";
 					close2;
 				}
 				break;
@@ -1588,7 +1588,7 @@ poring_w02,98,113,0	script	Deviling Guardian#wop_dd	111,{
 		}
 		else {
 			mes "There is a device to equip a War Badge.";
-			mes "Be carefull to not allow the enemy to take and equip your War Badge here.";
+			mes "Be careful to not allow the enemy to take and equip your War Badge here.";
 			close2;
 		}
 	}

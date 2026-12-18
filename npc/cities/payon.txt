@@ -285,7 +285,7 @@ payon,210,110,1	script	Drunkard#payon	120,{
 		mes "[Drunkard]";
 		mes "Bah!";
 		mes "Kids nowadays!";
-		mes "Now respect for";
+		mes "No respect for";
 		mes "their elders! Fine!";
 		mes "I'm not gonna beg you!";
 		break;
@@ -314,7 +314,7 @@ payon,132,235,3	script	Monster Scholar#02	98,{
 		break;
 	case 2:
 		mes "[Monster Scholar Vuicokk]";
-		mes "What is most remarkable of the Undead monsters in Payon is their origin Most of them used to be citizens of Payon!";
+		mes "What is most remarkable of the Undead monsters in Payon is their origin. Most of them used to be citizens of Payon!";
 		next;
 		mes "[Monster Scholar Vuicokk]";
 		mes "However, these souls are";
@@ -347,7 +347,7 @@ payon,132,235,3	script	Monster Scholar#02	98,{
 	case 3:
 		mes "[Monster Scholar Vuicokk]";
 		mes "As you may well know,";
-		mes "monsters have been endlessly spawning in this world, and the threat of their attacks is grows greater every day.";
+		mes "monsters have been endlessly spawning in this world, and the threat of their attacks grows greater every day.";
 		next;
 		mes "[Monster Scholar Vuicokk]";
 		mes "In response to this,";
@@ -359,7 +359,7 @@ payon,132,235,3	script	Monster Scholar#02	98,{
 		next;
 		mes "[Monster Scholar Vuicokk]";
 		mes "Of course, it's not";
-		mes "as easy as you would may believe. Many have sacrificed their lives in the pursuit of this knowledge.";
+		mes "as easy as you would believe. Many have sacrificed their lives in the pursuit of this knowledge.";
 		next;
 		mes "[Monster Scholar Vuicokk]";
 		mes "In our missions, the number of victims of monster attacks have been countless. Still, nothing can stop us. If our suffering can save humanity, so be it!";
@@ -420,7 +420,7 @@ payon_in01,180,7,2	script	Waitress#payon	90,{
 		mes "find them around here.";
 		next;
 		mes "[Pub Lady]";
-		mes "I hear that they fear holiness, so Archers prefer to use arrow made out of silver, a holy metal, against them.";
+		mes "I hear that they fear holiness, so Archers prefer to use arrows made out of silver, a holy metal, against them.";
 		next;
 		mes "[Pub Lady]";
 		mes "Legend says that the chief of this town used silver arrows against Zombies that used to be his brethren in order to release their souls so that they may rest in peace.";
@@ -578,7 +578,7 @@ payon_in01,47,59,2	script	Archer Wolt#payon	88,{
 		mes "engage in actual fighting.";
 		next;
 		mes "[Archer Wolt]";
-		mes "So we just carry out Bows wherever we go, and spend all day looking for monsters to kill. Oh, and after we find some monsters, we";
+		mes "So we just carry our Bows wherever we go, and spend all day looking for monsters to kill. Oh, and after we find some monsters, we";
 		mes "kill them of course. That almost goes without saying.";
 		next;
 		if (select("I guess you'd need a good Bow. :You call that 'practice?!'") == 1) {
@@ -596,7 +596,7 @@ payon_in01,47,59,2	script	Archer Wolt#payon	88,{
 			mes "The quality of the wood often determines the quality of the Bow. My lil' sweety was made out of a walnut tree, and is strong enough to bear thousands of pounds";
 			mes "of force.";
 			next;
-			mes "[Arche Wolt]";
+			mes "[Archer Wolt]";
 			mes "Oh, oh! And my Bow's stylish as well. It comes in a sophisticated ebony color, and I just look so cool and heroic while I'm killing monsters~!";
 			next;
 			mes "[Archer Wolt]";
@@ -634,7 +634,7 @@ payon_in01,47,59,2	script	Archer Wolt#payon	88,{
 				mes "Payon Cave.";
 				next;
 				mes "[Archer Wolt]";
-				mes "Once inside, you'll encounter all sorts lots of ugly monsters. Like those nasty looking Bats, and";
+				mes "Once inside, you'll encounter all sorts of ugly monsters. Like those nasty looking Bats, and";
 				mes "those Zombies...";
 				next;
 				mes "[Archer Wolt]";
@@ -650,7 +650,7 @@ payon_in01,47,59,2	script	Archer Wolt#payon	88,{
 				break;
 			case 2:
 				mes "[Archer Wolt]";
-				mes "Our chief? Ah, he's such a swell guy. Then again, he's always scolds me for talking too much.";
+				mes "Our chief? Ah, he's such a swell guy. Then again, he always scolds me for talking too much.";
 				next;
 				mes "[Archer Wolt]";
 				mes "He always working to make sure";
@@ -749,7 +749,7 @@ payon_in01,47,59,2	script	Archer Wolt#payon	88,{
 			switch(select("Chief?:Town Drunkard? :Man, you talk too much!")) {
 			case 1:
 				mes "[Archer Wolt]";
-				mes "Our chief? Ah, he's such a swell guy. Then again, he's always scolds me for talking too much.";
+				mes "Our chief? Ah, he's such a swell guy. Then again, he always scolds me for talking too much.";
 				next;
 				mes "[Archer Wolt]";
 				mes "He always working to make sure";
@@ -882,7 +882,7 @@ OnTouch_:
 			break;
 		case 2:
 			mes "[Chief]";
-			mes "Even since I was young,";
+			mes "Ever since I was young,";
 			mes "Prontera has sent civil";
 			mes "servants and envoys to Payon.";
 			next;
@@ -895,10 +895,10 @@ OnTouch_:
 			mes "we've been able to resolve such petty differences. I cannot deny that they've helped us speedily develop our trade with foreign nations.";
 			next;
 			mes "[Chief]";
-			mes "Now, people who used to be outsiders are now bonifide Payon citizens. When I was young, I would never imagined such a thing possible. Hahahaha~!";
+			mes "Now, people who used to be outsiders are now bona fide Payon citizens. When I was young, I would never have imagined such a thing possible. Hahahaha~!";
 			next;
 			mes "[Chief]";
-			mes "It pleases me to see and meet with them. Even though have come from other places, they have a love for Payon that is as sincere as my own.";
+			mes "It pleases me to see and meet with them. Even though they have come from other places, they have a love for Payon that is as sincere as my own.";
 			break;
 		case 3:
 			mes "[Chief]";
@@ -940,7 +940,7 @@ OnTouch_:
 			next;
 			mes "[Chief]";
 			mes "Trapping skills, which make";
-			mes "hunting monsters much easier, were developed enable here in Payon. Experts in the new skills were dubbed 'Hunters' by our previous Chief.";
+			mes "hunting monsters much easier, were developed here in Payon. Experts in the new skills were dubbed 'Hunters' by our previous Chief.";
 			next;
 			mes "[Chief]";
 			mes "Although highly effective, trapping is a really dangerous skill if not used properly. That's why we do not approve of the inexperienced becoming Hunters.";

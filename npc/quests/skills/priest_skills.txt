@@ -185,7 +185,7 @@ prt_church,111,112,1	script	Sister Linus	79,{
 			next;
 			mes "[Sister Linus]";
 			mes "I come here to pray for";
-			mes "her everyday, and hope that";
+			mes "her every day, and hope that";
 			mes "she'll come back safely and";
 			mes "share stories of her adventures";
 			mes "with me. Ooh, we'll talk all night long! It'll be so much fun!";

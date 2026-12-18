@@ -372,3 +372,15 @@ npc/guild/payg_cas02.txt
 npc/guild/payg_cas03.txt
 npc/guild/payg_cas04.txt
 npc/guild/payg_cas05.txt
+npc/cities/payon.txt
+npc/jobs/2-1/priest.txt
+npc/jobs/2-2a/Professor.txt
+npc/other/poring_war.txt
+npc/other/powernpc.txt
+npc/quests/quests_payon.txt
+npc/quests/skills/priest_skills.txt
+npc/re/guides/guides_payon.txt
+npc/re/instances/PoringVillage.txt
+npc/re/merchants/pet_groomer.txt
+npc/re/merchants/pet_trader.txt
+npc/re/quests/pile_bunker.txt

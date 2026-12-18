@@ -18,7 +18,7 @@ prt_fild05,174,238,7	script	Veggie Enchanter#0	4_F_02,2,2,{
 	switch( select( "How much do I need to enchant?", "Enchant to Poring Village Veggie", "Reset Poring Village Veggie" ) ) {
 	case 1:
 		mes "[Veggie Enchanter]";
-		mes "As I heard, you can get Poring Village Green Onion or Carrot if you go west a bit more from here.";
+		mes "As I heard, you can get Poring Village Leek or Carrot if you go west a bit more from here.";
 		next;
 		mes "[Veggie Enchanter]";
 		mes "I do enchant to the fresh vegetable.";
@@ -27,7 +27,7 @@ prt_fild05,174,238,7	script	Veggie Enchanter#0	4_F_02,2,2,{
 		mes "Enchant or Reset requires 20,000z and 50 Jellopy! It's not bad, is it?";
 		next;
 		mes "[Veggie Enchanter]";
-		mes "Well... As you know, it's a vegetable any way. So sometimes it can fail, but the vegetable will be fine.";
+		mes "Well... As you know, it's a vegetable anyway. So sometimes it can fail, but the vegetable will be fine.";
 		close;
 	case 2:
 		.@equip_id = getequipid(EQI_HEAD_LOW);
@@ -156,7 +156,7 @@ prt_fild05,145,235,5	script	Emily#0	4_GEFFEN_03,4,4,{
 		next;
 		select("Who said I will adventure with you?");
 		mes "[Emily]";
-		mes "Well, come one. Don't be stern. Listen, you can decide after listening to my story. Of course, I can give you a proper reward.";
+		mes "Well, come on. Don't be stern. Listen, you can decide after listening to my story. Of course, I can give you a proper reward.";
 		next;
 		if (select( "Proper Reward?", "I'm not interested." ) == 2) {
 			mes "[Emily]";
@@ -678,7 +678,7 @@ OnTouch:
 		completequest 12418;
 	}
 	mes "[Emily]";
-	mes "I don't need this novice box. You can take it. Now, let's go out side!";
+	mes "I don't need this novice box. You can take it. Now, let's go outside!";
 	close2;
 	getitem 23302,1;	// PoringsPreciousBox
 	warp "prt_fild05",149,238;

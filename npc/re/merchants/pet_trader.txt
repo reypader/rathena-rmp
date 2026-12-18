@@ -159,7 +159,7 @@ prontera,210,209,5	script	Pet Trader#1	4_M_JPNOJI,{
 		close;
 	case 2:
 		mes "[Pet Trader]";
-		mes "So you want hear about the land across the sea, but I ain't feeling so well today.";
+		mes "So you want to hear about the land across the sea, but I ain't feeling so well today.";
 		close;
 	}
 	end;

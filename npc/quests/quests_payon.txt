@@ -60,7 +60,7 @@ payon_in01,99,72,4	script	Granny	103,{
 	}
 	else {
 		mes "[Granny]";
-		mes "I gather Mushrooms on the Mountain of Payon everyday. Time passes and before I know it, it's already fesitval season. I wish I could make clothing for my family this time of the year.";
+		mes "I gather Mushrooms on the Mountain of Payon every day. Time passes and before I know it, it's already festival season. I wish I could make clothing for my family this time of the year.";
 		next;
 		mes "[Granny]";
 		mes "...";
@@ -231,7 +231,7 @@ payon_in02,25,71,4	script	Boy	86,{
 			mes "[Young man]";
 			mes "1 Helm (with slot).";
 			mes "1 Angel Wing.";
-			mes "5 Fang of Garm.";
+			mes "5 Fang of Hatii.";
 			mes "That's all I require.";
 			next;
 			mes "[Young man]";
