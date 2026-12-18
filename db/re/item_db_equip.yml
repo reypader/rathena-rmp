@@ -39259,7 +39259,7 @@ Body:
       bonus bMdef,3;
   - Id: 2907
     AegisName: Buwaya_Tattoo
-    Name: Bawaya Agimat Tattoo
+    Name: Buwaya Agimat Tattoo    # metaling: upstream has "Bawaya Agimat Tattoo"
     Type: Armor
     Buy: 20
     Weight: 100
@@ -39292,7 +39292,7 @@ Body:
     ArmorLevel: 1
   - Id: 2910
     AegisName: Bakonawa_Tattoo
-    Name: Bakunawa Agimat Tattoo
+    Name: Bakonawa Agimat Tattoo    # metaling: upstream has "Bakunawa Agimat Tattoo"
     Type: Armor
     Buy: 20
     Weight: 100
@@ -69666,7 +69666,7 @@ Body:
       bonus bAllStats,4;
   - Id: 15051
     AegisName: Bakonawa_Armor
-    Name: Bakunawa Scale Armor
+    Name: Bakonawa Scale Armor    # metaling: upstream has "Bakunawa Scale Armor"
     Type: Armor
     Buy: 20
     Weight: 500
@@ -69681,7 +69681,7 @@ Body:
       bonus bAllStats,1;
   - Id: 15052
     AegisName: Bayani_Bakonawa_Armor
-    Name: Bayani Bakunawa Scale Armor
+    Name: Bayani Bakonawa Scale Armor    # metaling: upstream has "Bayani Bakunawa Scale Armor"
     Type: Armor
     Buy: 20
     Weight: 500

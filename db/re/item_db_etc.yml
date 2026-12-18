@@ -20103,7 +20103,7 @@ Body:
       NoAuction: true
   - Id: 6502
     AegisName: Silver_Cross
-    Name: The Cross
+    Name: Silver Cross    # metaling: upstream has "The Cross"
     Type: Etc
     Trade:
       NoDrop: true
@@ -20126,7 +20126,7 @@ Body:
       NoAuction: true
   - Id: 6504
     AegisName: Cast_Iron_Caldron
-    Name: Cast-Iron Caldron
+    Name: Cast Iron Cauldron    # metaling: upstream has "Cast-Iron Caldron"
     Type: Etc
     Trade:
       NoDrop: true
