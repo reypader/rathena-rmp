@@ -52,7 +52,7 @@ OnTimer4000:
 	end;
 
 OnTimer7000:
-	mapannounce "force_3-1","In order to complete this battle course, you must start from the far left of this room to the clock wise direction. Please move to the far left side. You have 7 minutes from now.",0;
+	mapannounce "force_3-1","In order to complete this battle course, you must start from the far left of this room to the clockwise direction. Please move to the far left side. You have 7 minutes from now.",0;
 	end;
 
 OnTimer60000:
@@ -482,7 +482,7 @@ OnEnable:
 	donpcevent "force_03ex#70::OnSummonMob_03";
 	monster "force_3-1",23,174,"Parasite",1555,1,"force_03mob#70::OnMyMobDead";
 	monster "force_3-1",33,173,"Parasite",1555,1,"force_03mob#70::OnMyMobDead";
-	monster "force_3-1",26,166,"Blood Butterfly",1526,1,"force_03mob#70::OnMyMobDead";
+	monster "force_3-1",26,166,"Bloody Butterfly",1526,1,"force_03mob#70::OnMyMobDead";
 	end;
 
 OnReset:
@@ -555,7 +555,7 @@ OnReset:
 OnSummonMob_05:
 	switch(rand(1,2)) {
 	case 1:
-		monster "force_3-1",174,174,"Ride Word",1478,1,"force_05ex#70::OnMyMobDead";
+		monster "force_3-1",174,174,"Rideword",1478,1,"force_05ex#70::OnMyMobDead";
 		break;
 	case 2:
 		monster "force_3-1",173,173,"Mantis",1457,1,"force_05ex#70::OnMyMobDead";
@@ -655,15 +655,15 @@ OnSummonMob_07:
 	monster "force_3-1",186,23,"Nightmare",1427,1,"force_07ex#70::OnMyMobDead";
 	monster "force_3-1",160,23,"Nightmare",1427,1,"force_07ex#70::OnMyMobDead";
 	monster "force_3-1",188,33,"Nightmare",1427,1,"force_07ex#70::OnMyMobDead";
-	monster "force_3-1",174,13,"Raydric",1453,1,"force_07ex#70::OnMyMobDead";
-	monster "force_3-1",163,15,"Farmiliar",1419,1,"force_07ex#70::OnMyMobDead";
-	monster "force_3-1",164,15,"Farmiliar",1419,1,"force_07ex#70::OnMyMobDead";
-	monster "force_3-1",163,16,"Farmiliar",1419,1,"force_07ex#70::OnMyMobDead";
-	monster "force_3-1",164,16,"Farmiliar",1419,1,"force_07ex#70::OnMyMobDead";
-	monster "force_3-1",187,13,"Farmiliar",1419,1,"force_07ex#70::OnMyMobDead";
-	monster "force_3-1",187,14,"Farmiliar",1419,1,"force_07ex#70::OnMyMobDead";
-	monster "force_3-1",186,14,"Farmiliar",1419,1,"force_07ex#70::OnMyMobDead";
-	monster "force_3-1",186,14,"Farmiliar",1419,1,"force_07ex#70::OnMyMobDead";
+	monster "force_3-1",174,13,"Raydric Archer",1453,1,"force_07ex#70::OnMyMobDead";
+	monster "force_3-1",163,15,"Familiar",1419,1,"force_07ex#70::OnMyMobDead";
+	monster "force_3-1",164,15,"Familiar",1419,1,"force_07ex#70::OnMyMobDead";
+	monster "force_3-1",163,16,"Familiar",1419,1,"force_07ex#70::OnMyMobDead";
+	monster "force_3-1",164,16,"Familiar",1419,1,"force_07ex#70::OnMyMobDead";
+	monster "force_3-1",187,13,"Familiar",1419,1,"force_07ex#70::OnMyMobDead";
+	monster "force_3-1",187,14,"Familiar",1419,1,"force_07ex#70::OnMyMobDead";
+	monster "force_3-1",186,14,"Familiar",1419,1,"force_07ex#70::OnMyMobDead";
+	monster "force_3-1",186,14,"Familiar",1419,1,"force_07ex#70::OnMyMobDead";
 	end;
 
 
@@ -803,14 +803,14 @@ prt_are_in,25,84,3	script	Staff#70-2	67,{
 	mes "^3131FF"+ strcharinfo(0) +"^000000, total time you spent to pass the battle..";
 	next;
 	mes "[Staff]";
-	mes "is "+@record_min70+"minutes "+@record_sec70+"seconds.";
+	mes "is "+@record_min70+" minutes "+@record_sec70+" seconds.";
 	mes "Congratulations!";
 	next;
 	mes "[Staff]";
 	mes "The fastest player among people who cleared Lv70 arena time force battle is ^3131FF"+$arena_70topn$+"^000000.";
 	next;
 	mes "[Staff]";
-	mes "^3131FF"+$arena_70topn$+"^000000's running time was ^3131FF"+$top_70min+"^000000minutes ^3131FF"+$top_70sec+"^000000seconds.";
+	mes "^3131FF"+$arena_70topn$+"^000000's running time was ^3131FF"+$top_70min+"^000000 minutes ^3131FF"+$top_70sec+"^000000 seconds.";
 	next;
 	if (@gap70 < 0) {
 		mes "[Staff]";

@@ -265,7 +265,7 @@ On08_Start:
 	end;
 
 On09_Start:
-	mapannounce "force_5-1","Objective: Kill Zombie Prisoners, Skel Prisoners and Zombie Troops!",bc_map|bc_npc;
+	mapannounce "force_5-1","Objective: Kill Zombie Prisoners, Skeleton Prisoners and Zombie Troops!",bc_map|bc_npc;
 	end;
 
 On09_End:
@@ -473,7 +473,7 @@ OnTouch_:
 -	script	force_09mob#aco	-1,{
 OnEnable:
 	monster "force_5-1",rand(88,111),rand(89,110),"Zombie Prisoner",1480,1,"force_09mob#aco::OnMyMobDead";
-	monster "force_5-1",rand(88,111),rand(89,110),"Skel Prisoner",1479,1,"force_09mob#aco::OnMyMobDead";
+	monster "force_5-1",rand(88,111),rand(89,110),"Skeleton Prisoner",1479,1,"force_09mob#aco::OnMyMobDead";
 	areamonster "force_5-1",88,89,111,110,"Zombie",1394,4,"force_09mob#aco::OnMyMobDead";
 	end;
 
@@ -810,17 +810,17 @@ OnTouch_:
 OnOn1:
 	donpcevent "Trocco#aco2::On04_Start";
 	monster "force_5-1",rand(71,130),rand(170,178),"Evil Druid",1435,1,"force_04mob#pri::OnMyMobDead";
-	monster "force_5-1",rand(71,130),rand(170,178),"Wrath",1475,1,"force_04mob#pri::OnMyMobDead";
+	monster "force_5-1",rand(71,130),rand(170,178),"Wraith",1475,1,"force_04mob#pri::OnMyMobDead";
 	monster "force_5-1",rand(71,130),rand(170,178),"Zombie Prisoner",1480,1,"force_04mob#pri::OnMyMobDead";
-	monster "force_5-1",rand(71,130),rand(170,178),"Skel Prisoner",1479,1,"force_04mob#pri::OnMyMobDead";
+	monster "force_5-1",rand(71,130),rand(170,178),"Skeleton Prisoner",1479,1,"force_04mob#pri::OnMyMobDead";
 	end;
 
 OnOn2:
 	donpcevent "Trocco#aco2::On04_Start";
 	areamonster "force_5-1",71,170,130,178,"Evil Druid",1435,2,"force_04mob#pri::OnMyMobDead";
-	areamonster "force_5-1",71,170,130,178,"Wrath",1475,2,"force_04mob#pri::OnMyMobDead";
+	areamonster "force_5-1",71,170,130,178,"Wraith",1475,2,"force_04mob#pri::OnMyMobDead";
 	areamonster "force_5-1",71,170,130,178,"Zombie Prisoner",1480,2,"force_04mob#pri::OnMyMobDead";
-	monster "force_5-1",rand(71,130),rand(170,178),"Skel Prisoner",1479,1,"force_04mob#pri::OnMyMobDead";
+	monster "force_5-1",rand(71,130),rand(170,178),"Skeleton Prisoner",1479,1,"force_04mob#pri::OnMyMobDead";
 	end;
 
 OnReset:
@@ -1000,7 +1000,7 @@ OnOn1:
 	end;
 
 OnOn2:
-	monster "force_5-1",rand(88,111),rand(89,110),"Wrath Dead",1566,1,"force_09mob#pri::OnMyMobDead";
+	monster "force_5-1",rand(88,111),rand(89,110),"Wraith Dead",1566,1,"force_09mob#pri::OnMyMobDead";
 	end;
 
 OnOn3:
@@ -1009,7 +1009,7 @@ OnOn3:
 
 OnOn4:
 	monster "force_5-1",rand(88,111),rand(89,110),"Zombie Prisoner",1480,1,"force_09mob#pri::OnMyMobDead";
-	monster "force_5-1",rand(88,111),rand(89,110),"Skel Prisoner",1479,1,"force_09mob#pri::OnMyMobDead";
+	monster "force_5-1",rand(88,111),rand(89,110),"Skeleton Prisoner",1479,1,"force_09mob#pri::OnMyMobDead";
 	areamonster "force_5-1",88,89,111,110,"Zombie",1394,4,"force_09mob#pri::OnMyMobDead";
 	end;
 
@@ -1347,7 +1347,7 @@ prt_are_in,25,31,3	script	Staff#aco-2	67,{
 			emotion ET_HUK;
 			mes "[Staff]";
 			mes "Wow! A new record!";
-			mes "This is awsome!";
+			mes "This is awesome!";
 			next;
 			mes "[Staff]";
 			mes "Oooh... A brand new";

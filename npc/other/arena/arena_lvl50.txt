@@ -52,7 +52,7 @@ OnTimer4000:
 	end;
 
 OnTimer5000:
-	mapannounce "force_1-1","In order to complete this battle course, you must start from the far left of this room to the clock wise direction. Please move to the far left side. You have 5 minutes from now.",0;
+	mapannounce "force_1-1","In order to complete this battle course, you must start from the far left of this room to the clockwise direction. Please move to the far left side. You have 5 minutes from now.",0;
 	end;
 
 OnTimer60000:
@@ -623,8 +623,8 @@ OnSummonMob_06:
 	monster "force_1-1",173,108,"Smokie",1561,1,"force_06ex#50::OnMyMobDead";
 	monster "force_1-1",173,99,"Smokie",1561,1,"force_06ex#50::OnMyMobDead";
 	monster "force_1-1",171,108,"Golem",1540,1,"force_06ex#50::OnMyMobDead";
-	monster "force_1-1",171,99,"Skel Worker",1469,1,"force_06ex#50::OnMyMobDead";
-	monster "force_1-1",171,85,"Skel Worker",1469,1,"force_06ex#50::OnMyMobDead";
+	monster "force_1-1",171,99,"Skeleton Worker",1469,1,"force_06ex#50::OnMyMobDead";
+	monster "force_1-1",171,85,"Skeleton Worker",1469,1,"force_06ex#50::OnMyMobDead";
 	monster "force_1-1",171,90,"Golem",1540,1,"force_06ex#50::OnMyMobDead";
 	monster "force_1-1",171,79,"Scorpion",1559,1,"force_06ex#50::OnMyMobDead";
 	monster "force_1-1",175,118,"Scorpion",1559,1,"force_06ex#50::OnMyMobDead";
@@ -828,14 +828,14 @@ prt_are_in,25,188,3	script	Staff#50-2	67,{
 	mes "^3131FF"+ strcharinfo(0) +"^000000, total time you spent to pass the battle..";
 	next;
 	mes "[Staff]";
-	mes "is "+@record_min50+"minutes "+@record_sec50+"seconds.";
+	mes "is "+@record_min50+" minutes "+@record_sec50+" seconds.";
 	mes "Congratulations!";
 	next;
 	mes "[Staff]";
 	mes "The fastest player among people who cleared lvl 50s arena time force battle is ^3131FF"+$arena_50topn$+"^000000.";
 	next;
 	mes "[Staff]";
-	mes "^3131FF"+$arena_50topn$+"^000000's running time was ^3131FF"+$top_50min+"^000000minutes ^3131FF"+$top_50sec+"^000000seconds.";
+	mes "^3131FF"+$arena_50topn$+"^000000's running time was ^3131FF"+$top_50min+"^000000 minutes ^3131FF"+$top_50sec+"^000000 seconds.";
 	next;
 	if (@gap50 < 0) {
 		mes "[Staff]";

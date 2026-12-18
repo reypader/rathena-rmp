@@ -67,3 +67,11 @@ npc/re/jobs/3-1/archbishop.txt          # wave 3
 npc/re/jobs/1-1/archer.txt              # wave 3
 npc/quests/skills/archer_skills.txt     # wave 3
 npc/warps/other/arena.txt               # wave 3
+npc/other/arena/arena_aco.txt  # wave 4
+npc/other/arena/arena_lvl50.txt  # wave 4
+npc/other/arena/arena_lvl60.txt  # wave 4
+npc/other/arena/arena_lvl70.txt  # wave 4
+npc/other/arena/arena_lvl80.txt  # wave 4
+npc/other/arena/arena_party.txt  # wave 4
+npc/other/arena/arena_point.txt  # wave 4: no errors found
+npc/other/arena/arena_room.txt  # wave 4

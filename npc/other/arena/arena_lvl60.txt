@@ -53,7 +53,7 @@ OnTimer4000:
 	end;
 
 OnTimer5000:
-	mapannounce "force_2-1","In order to complete this battle course, you must start from the far left of this room to the clock wise direction. Please move to the far left side. You have 6 minutes from now.",0;
+	mapannounce "force_2-1","In order to complete this battle course, you must start from the far left of this room to the clockwise direction. Please move to the far left side. You have 6 minutes from now.",0;
 	end;
 
 OnTimer60000:
@@ -654,7 +654,7 @@ OnEnable:
 OnSubOn:
 	switch(rand(1,3)) {
 	case 1:
-		monster "force_2-1",rand(170,177),rand(70,120),"Sidewinder",1424,1,"force_06ex#60::OnMyMobDead";
+		monster "force_2-1",rand(170,177),rand(70,120),"Side Winder",1424,1,"force_06ex#60::OnMyMobDead";
 		break;
 	case 2:
 		monster "force_2-1",rand(170,177),rand(70,120),"Hermit Plant",1565,1,"force_06ex#60::OnMyMobDead";
@@ -838,14 +838,14 @@ prt_are_in,25,135,3	script	Staff#60-2	67,{
 	mes "^3131FF"+ strcharinfo(0) +"^000000, total time you spent to pass the battle..";
 	next;
 	mes "[Staff]";
-	mes "is "+@record_min60+"minutes "+@record_sec60+"seconds.";
+	mes "is "+@record_min60+" minutes "+@record_sec60+" seconds.";
 	mes "Congratulations!";
 	next;
 	mes "[Staff]";
 	mes "The fastest player among people who cleared Lv60 arena time force battle is ^3131FF"+$arena_60topn$+"^000000.";
 	next;
 	mes "[Staff]";
-	mes "^3131FF"+$arena_60topn$+"^000000's running time was ^3131FF"+$top_60min+"^000000minutes ^3131FF"+$top_60sec+"^000000seconds.";
+	mes "^3131FF"+$arena_60topn$+"^000000's running time was ^3131FF"+$top_60min+"^000000 minutes ^3131FF"+$top_60sec+"^000000 seconds.";
 	next;
 	if (@gap60 < 0) {
 		mes "[Staff]";

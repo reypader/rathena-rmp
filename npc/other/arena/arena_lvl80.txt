@@ -52,7 +52,7 @@ OnTimer4000:
 	end;
 
 OnTimer8000:
-	mapannounce "force_4-1","In order to complete this battle course, you must start from the far left of this room to the clock wise direction. Please move to the far left side. You have 7 minutes from now.",0;
+	mapannounce "force_4-1","In order to complete this battle course, you must start from the far left of this room to the clockwise direction. Please move to the far left side. You have 7 minutes from now.",0;
 	end;
 
 OnTimer60000:
@@ -188,7 +188,7 @@ On06_End:
 	end;
 
 On07_Start:
-	mapannounce "force_4-1","In order to clear this battle, kill all Fur-Seals while dodging Mermen!",0;
+	mapannounce "force_4-1","In order to clear this battle, kill all Seals while dodging Mermen!",0;
 	end;
 
 On07_End:
@@ -449,10 +449,10 @@ OnEnable:
 	monster "force_4-1",24,90,"Zombie",1394,1,"force_02mob#80::OnMyMobDead";
 	monster "force_4-1",28,85,"Zombie",1394,1,"force_02mob#80::OnMyMobDead";
 	monster "force_4-1",24,82,"Deviruchi",1433,1,"force_02mob#80::OnMyMobDead";
-	monster "force_4-1",28,86,"Skel Prisoner",1479,1,"force_02mob#80::OnMyMobDead";
-	monster "force_4-1",27,73,"Skel Prisoner",1479,1,"force_02mob#80::OnMyMobDead";
-	monster "force_4-1",26,118,"Skel Prisoner",1479,1,"force_02mob#80::OnMyMobDead";
-	monster "force_4-1",25,127,"Skel Prisoner",1479,1,"force_02mob#80::OnMyMobDead";
+	monster "force_4-1",28,86,"Skeleton Prisoner",1479,1,"force_02mob#80::OnMyMobDead";
+	monster "force_4-1",27,73,"Skeleton Prisoner",1479,1,"force_02mob#80::OnMyMobDead";
+	monster "force_4-1",26,118,"Skeleton Prisoner",1479,1,"force_02mob#80::OnMyMobDead";
+	monster "force_4-1",25,127,"Skeleton Prisoner",1479,1,"force_02mob#80::OnMyMobDead";
 	monster "force_4-1",28,128,"Zombie",1394,1,"force_02mob#80::OnMyMobDead";
 	monster "force_4-1",27,100,"Zombie",1394,1,"force_02mob#80::OnMyMobDead";
 	monster "force_4-1",29,90,"Zombie",1394,1,"force_02mob#80::OnMyMobDead";
@@ -479,14 +479,14 @@ OnReset:
 	end;
 
 OnSummonMob_03:
-	monster "force_4-1",26,173,"Clock Tower Keeper",1527,1,"force_03ex#80::OnMyMobDead";
+	monster "force_4-1",26,173,"Clock Tower Manager",1527,1,"force_03ex#80::OnMyMobDead";
 	monster "force_4-1",21,173,"Marionette",1459,1,"force_03ex#80::OnMyMobDead";
-	monster "force_4-1",31,173,"Clock Tower Keeper",1527,1,"force_03ex#80::OnMyMobDead";
+	monster "force_4-1",31,173,"Clock Tower Manager",1527,1,"force_03ex#80::OnMyMobDead";
 	monster "force_4-1",26,178,"Marionette",1459,1,"force_03ex#80::OnMyMobDead";
 	monster "force_4-1",21,178,"Marionette",1459,1,"force_03ex#80::OnMyMobDead";
 	monster "force_4-1",31,178,"Marionette",1459,1,"force_03ex#80::OnMyMobDead";
-	monster "force_4-1",26,186,"Sidewinder",1424,1,"force_03ex#80::OnMyMobDead";
-	monster "force_4-1",26,161,"Sidewinder",1424,1,"force_03ex#80::OnMyMobDead";
+	monster "force_4-1",26,186,"Side Winder",1424,1,"force_03ex#80::OnMyMobDead";
+	monster "force_4-1",26,161,"Side Winder",1424,1,"force_03ex#80::OnMyMobDead";
 	end;
 
 OnMyMobDead:
@@ -544,10 +544,10 @@ OnMyMobDead:
 -	script	force_04mob#80	-1,{
 OnEnable:
 	donpcevent "force_04ex#80::OnSummonMob_04";
-	monster "force_4-1",80,172,"Nine Tails",1471,1,"force_04mob#80::OnMyMobDead";
-	monster "force_4-1",105,172,"Nine Tails",1471,1,"force_04mob#80::OnMyMobDead";
-	monster "force_4-1",90,172,"Nine Tails",1471,1,"force_04mob#80::OnMyMobDead";
-	monster "force_4-1",117,172,"Nine Tails",1471,1,"force_04mob#80::OnMyMobDead";
+	monster "force_4-1",80,172,"Nine Tail",1471,1,"force_04mob#80::OnMyMobDead";
+	monster "force_4-1",105,172,"Nine Tail",1471,1,"force_04mob#80::OnMyMobDead";
+	monster "force_4-1",90,172,"Nine Tail",1471,1,"force_04mob#80::OnMyMobDead";
+	monster "force_4-1",117,172,"Nine Tail",1471,1,"force_04mob#80::OnMyMobDead";
 	end;
 OnReset:
 	killmonster "force_4-1","force_04mob#80::OnMyMobDead";
@@ -665,9 +665,9 @@ OnMyMobDead:
 -	script	force_07mob#80	-1,{
 OnEnable:
 	donpcevent "force_07ex#80::OnSummonMob_07";
-	monster "force_4-1",165,27,"Fur-Seal",1533,1,"force_07mob#80::OnMyMobDead";
-	monster "force_4-1",184,23,"Fur-Seal",1533,1,"force_07mob#80::OnMyMobDead";
-	monster "force_4-1",174,19,"Fur-Seal",1533,1,"force_07mob#80::OnMyMobDead";
+	monster "force_4-1",165,27,"Seal",1533,1,"force_07mob#80::OnMyMobDead";
+	monster "force_4-1",184,23,"Seal",1533,1,"force_07mob#80::OnMyMobDead";
+	monster "force_4-1",174,19,"Seal",1533,1,"force_07mob#80::OnMyMobDead";
 	end;
 
 OnReset:
@@ -784,14 +784,14 @@ prt_are_in,77,187,3	script	Staff#80-2	67,{
 	mes "^3131FF"+ strcharinfo(0) +"^000000, total time you spent to pass the battle..";
 	next;
 	mes "[Staff]";
-	mes "is "+@record_min80+"minutes "+@record_sec80+"seconds.";
+	mes "is "+@record_min80+" minutes "+@record_sec80+" seconds.";
 	mes "Congratulations!";
 	next;
 	mes "[Staff]";
 	mes "The fastest player among people who cleared Lv80 arena time force battle is ^3131FF"+$arena_80topn$+"^000000.";
 	next;
 	mes "[Staff]";
-	mes "^3131FF"+$arena_80topn$+"^000000's running time was ^3131FF"+$top_80min+"^000000minutes ^3131FF"+$top_80sec+"^000000seconds.";
+	mes "^3131FF"+$arena_80topn$+"^000000's running time was ^3131FF"+$top_80min+"^000000 minutes ^3131FF"+$top_80sec+"^000000 seconds.";
 	next;
 	if (@gap80 < 0) {
 		mes "[Staff]";

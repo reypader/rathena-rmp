@@ -105,7 +105,7 @@ OnLineRec_pt:
 
 arena_room,105,82,5	script	Arena Record Staff	57,{
 	mes "[Owen Kheuv]";
-	mes "Hello, my name is Own Kheuv";
+	mes "Hello, my name is Owen Kheuv";
 	mes "in charge of every arena stage record of players.";
 	next;
 	mes "[Owen Kheuv]";
@@ -119,19 +119,19 @@ arena_room,105,82,5	script	Arena Record Staff	57,{
 		close;
 	case 2:
 		mes "[Owen Kheuv]";
-		mes "Currenly the top player of the arena Lv 60 stage is ^3131FF"+$arena_60topn$+"^000000, the top record is ^3131FF"+$top_60min+"^000000 minutes ^3131FF"+$top_60sec+"^000000 seconds.";
+		mes "Currently the top player of the arena Lv 60 stage is ^3131FF"+$arena_60topn$+"^000000, the top record is ^3131FF"+$top_60min+"^000000 minutes ^3131FF"+$top_60sec+"^000000 seconds.";
 		close;
 	case 3:
 		mes "[Owen Kheuv]";
-		mes "Currenly the top player of the arena Lv 70 stage is ^3131FF"+$arena_70topn$+"^000000, the top record is ^3131FF"+$top_70min+"^000000 minutes ^3131FF"+$top_70sec+"^000000 seconds.";
+		mes "Currently the top player of the arena Lv 70 stage is ^3131FF"+$arena_70topn$+"^000000, the top record is ^3131FF"+$top_70min+"^000000 minutes ^3131FF"+$top_70sec+"^000000 seconds.";
 		close;
 	case 4:
 		mes "[Owen Kheuv]";
-		mes "Currenly the top player of the arena Lv 80 stage is ^3131FF"+$arena_80topn$+"^000000, the top record is ^3131FF"+$top_80min+"^000000 minutes ^3131FF"+$top_80sec+"^000000 seconds.";
+		mes "Currently the top player of the arena Lv 80 stage is ^3131FF"+$arena_80topn$+"^000000, the top record is ^3131FF"+$top_80min+"^000000 minutes ^3131FF"+$top_80sec+"^000000 seconds.";
 		close;
 	case 5:
 		mes "[Owen Kheuv]";
-		mes "Currenly the top party is ^3131FF"+$arena_pttopn$+"^000000, the top record is ^3131FF"+$top_ptmin+"^000000 minutes ^3131FF"+$top_ptsec+"^000000 seconds.";
+		mes "Currently the top party is ^3131FF"+$arena_pttopn$+"^000000, the top record is ^3131FF"+$top_ptmin+"^000000 minutes ^3131FF"+$top_ptsec+"^000000 seconds.";
 		close;
 	}
 }
@@ -143,7 +143,7 @@ arena_room,68,135,3	script	Helper Pat	726,{
 	next;
 	mes "[Pat]";
 	mes "This ^3131FFLv 50 arena stage^000000";
-	mes "is accessable to characters from ^FF0000level 50^000000 to ^FF0000level 69^000000.";
+	mes "is accessible to characters from ^FF0000level 50^000000 to ^FF0000level 69^000000.";
 	next;
 	mes "[Pat]";
 	mes "This level limitation is to prevent high level characters abusing low level arena stages. I hope you will understand.";
@@ -182,7 +182,7 @@ arena_room,41,93,5	script	Helper Ben	750,{
 	next;
 	mes "[Ben]";
 	mes "This ^3131FFLv 60 arena stage^000000";
-	mes "is accessable to characters from ^FF0000level 60^000000 to ^FF0000level 79^000000.";
+	mes "is accessible to characters from ^FF0000level 60^000000 to ^FF0000level 79^000000.";
 	next;
 	mes "[Ben]";
 	mes "This level limitation is to prevent high level characters abusing low level arena stages. I hope you will understand.";
@@ -222,7 +222,7 @@ arena_room,53,49,5	script	Helper Vicious	730,{
 	next;
 	mes "[Vicious]";
 	mes "This ^3131FFLv 70 arena stage^000000";
-	mes "is accessable to characters from ^FF0000level 70^000000 to ^FF0000level 89^000000.";
+	mes "is accessible to characters from ^FF0000level 70^000000 to ^FF0000level 89^000000.";
 	next;
 	mes "[Vicious]";
 	mes "This level limitation is to prevent high level characters abusing low level arena stages. I hope you will understand.";
@@ -237,7 +237,7 @@ arena_room,53,49,5	script	Helper Vicious	730,{
 	next;
 	mes "[Vicious]";
 	mes "As immediately as you enter, a timer to check your play time will be activated.";
-	mes "Please follow what ^3131FFCadilac^000000 guides you. ";
+	mes "Please follow what ^3131FFCadillac^000000 guides you. ";
 	next;
 	mes "[Vicious]";
 	mes "You have a ^3131FF7 minutes^000000 battle time.";
@@ -266,7 +266,7 @@ arena_room,147,49,3	script	Helper Epin	727,{
 	next;
 	mes "[Epin]";
 	mes "This ^3131FFLv 80 arena stage^000000";
-	mes "is accessable to characters from ^FF0000level 80^000000 to ^FF0000level "+(checkre(0)?"160":"99")+"^000000.";
+	mes "is accessible to characters from ^FF0000level 80^000000 to ^FF0000level "+(checkre(0)?"160":"99")+"^000000.";
 	next;
 	mes "[Epin]";
 	mes "This level limitation is to prevent high level characters abusing low level arena stages. I hope you will understand.";
@@ -281,7 +281,7 @@ arena_room,147,49,3	script	Helper Epin	727,{
 	next;
 	mes "[Epin]";
 	mes "As immediately as you enter, a timer to check your play time will be activated.";
-	mes "Please follow what ^3131FFActus^000000 guides you. ";
+	mes "Please follow what ^3131FFOctus^000000 guides you. ";
 	next;
 	mes "[Epin]";
 	mes "You have a ^3131FF8 minutes^000000 battle time.";
@@ -309,7 +309,7 @@ arena_room,158,93,5	script	Helper Lunic	828,{
 	mes "is accessible to players from ^FF0000level 10^000000 to ^FF0000level "+(checkre(0)?"160":"99")+"^000000.";
 	next;
 	mes "[Lunic]";
-	mes "Also, arena will be not be started until all of 5 party members enter the room. We accept an entrance fee 1,000 zeny.";
+	mes "Also, arena will not be started until all of 5 party members enter the room. We accept an entrance fee 1,000 zeny.";
 	next;
 	mes "[Lunic]";
 	mes "Let me introduce you about the play rules of arena.";
@@ -330,7 +330,7 @@ arena_room,158,93,5	script	Helper Lunic	828,{
 	next;
 	mes "[Lunic]";
 	mes "In case you enter with your party members, please proceed speaking with the help NPC in the small map.";
-	mes "The help NPC is only accessible to talk ^FF0000 1 player ^000000at a time.";
+	mes "The help NPC is only accessible to talk ^FF0000 1 player ^000000 at a time.";
 	next;
 	mes "[Lunic]";
 	mes "The NPC will guide you and your party members to the actual arena room.";
@@ -431,7 +431,7 @@ sec_in02,72,180,3	script	Arena Manager#arena	802,{
 				case 1:
 					donpcevent "Ponox::OnStart";
 					mes "[Arena Manager]";
-					mes "The arena stage has been successfuly reactivated.";
+					mes "The arena stage has been successfully reactivated.";
 					close;
 
 				case 2:
@@ -449,7 +449,7 @@ sec_in02,72,180,3	script	Arena Manager#arena	802,{
 			case 1:
 				donpcevent "Lv"+.@arena+" Waiting Room::OnStart";
 				mes "[Arena Manager]";
-				mes "The arena stage has been successfuly reactivated.";
+				mes "The arena stage has been successfully reactivated.";
 				close;
 			case 2:
 				mes "[Arena Manager]";
@@ -589,7 +589,7 @@ prt_are_in,98,14,3	script	Givu#arena	728,{
 		mes "[Givu]";
 		mes "What consumable item do you wish to exchange?";
 		next;
-		switch(select("Honey:Royal Jelly:Mastela Fruit:Condensed White Potion:Anodyne:Yggdrasil Seed:Yggdrasilberry:Old Blue Box:Old Purple Box:Old Card Album")) {
+		switch(select("Honey:Royal Jelly:Mastela Fruit:Condensed White Potion:Anodyne:Yggdrasil Seed:Yggdrasil Berry:Old Blue Box:Old Purple Box:Old Card Album")) {
 			case 1: callfunc "Func_Are_Rew",518,5,20;
 			case 2: callfunc "Func_Are_Rew",526,5,30;
 			case 3: callfunc "Func_Are_Rew",522,5,30;

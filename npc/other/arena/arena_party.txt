@@ -164,7 +164,7 @@ OnTimer3000:
 	end;
 
 OnTimer4000:
-	mapannounce "force_1-2","There is no order to enter one among 3 rooms at 3 direction. But remember you will eliminate all monsters in a room in order to procceed to the next step.",bc_all;
+	mapannounce "force_1-2","There is no order to enter one among 3 rooms at 3 direction. But remember you will eliminate all monsters in a room in order to proceed to the next step.",bc_all;
 	end;
 
 OnTimer5000:
@@ -226,7 +226,7 @@ OnTimer540000:
 	end;
 
 OnTimer600000:
-	mapannounce "force_1-2","Time is over! Please make sure you do not leave anything behind you before you leave .",bc_all;
+	mapannounce "force_1-2","Time is over! Please make sure you do not leave anything behind you before you leave.",bc_all;
 	end;
 
 OnTimer605000:
@@ -448,8 +448,8 @@ OnEnable:
 	monster "force_1-2",17,22,"Alarm",1476,1,"force_01mob#party::OnMyMobDead";
 	monster "force_1-2",19,32,"Alarm",1476,1,"force_01mob#party::OnMyMobDead";
 	monster "force_1-2",21,22,"Alarm",1476,1,"force_01mob#party::OnMyMobDead";
-	monster "force_1-2",26,33,"Clock Tower Keeper",1527,1,"force_01mob#party::OnMyMobDead";
-	monster "force_1-2",26,33,"Clock Tower Keeper",1527,1,"force_01mob#party::OnMyMobDead";
+	monster "force_1-2",26,33,"Clock Tower Manager",1527,1,"force_01mob#party::OnMyMobDead";
+	monster "force_1-2",26,33,"Clock Tower Manager",1527,1,"force_01mob#party::OnMyMobDead";
 	monster "force_1-2",26,14,"Ancient Worm",1567,1,"force_01mob#party::OnMyMobDead";
 	monster "force_1-2",30,27,"Ancient Worm",1567,1,"force_01mob#party::OnMyMobDead";
 	monster "force_1-2",29,25,"Ancient Worm",1567,1,"force_01mob#party::OnMyMobDead";
@@ -507,16 +507,16 @@ OnEnable:
 	monster "force_1-2",173,23,"Bathory",1525,1,"force_02mob#party::OnMyMobDead";
 	monster "force_1-2",171,23,"Bathory",1525,1,"force_02mob#party::OnMyMobDead";
 	monster "force_1-2",169,23,"Bathory",1525,1,"force_02mob#party::OnMyMobDead";
-	monster "force_1-2",187,30,"Arclouse",1477,1,"force_02mob#party::OnMyMobDead";
-	monster "force_1-2",187,30,"Arclouse",1477,1,"force_02mob#party::OnMyMobDead";
-	monster "force_1-2",187,30,"Arclouse",1477,1,"force_02mob#party::OnMyMobDead";
-	monster "force_1-2",187,22,"Arclouse",1477,1,"force_02mob#party::OnMyMobDead";
-	monster "force_1-2",187,22,"Arclouse",1477,1,"force_02mob#party::OnMyMobDead";
-	monster "force_1-2",187,22,"Arclouse",1477,1,"force_02mob#party::OnMyMobDead";
-	monster "force_1-2",173,40,"Arclouse",1477,1,"force_02mob#party::OnMyMobDead";
-	monster "force_1-2",173,40,"Arclouse",1477,1,"force_02mob#party::OnMyMobDead";
-	monster "force_1-2",181,25,"Arclouse",1477,1,"force_02mob#party::OnMyMobDead";
-	monster "force_1-2",181,25,"Arclouse",1477,1,"force_02mob#party::OnMyMobDead";
+	monster "force_1-2",187,30,"Arclouze",1477,1,"force_02mob#party::OnMyMobDead";
+	monster "force_1-2",187,30,"Arclouze",1477,1,"force_02mob#party::OnMyMobDead";
+	monster "force_1-2",187,30,"Arclouze",1477,1,"force_02mob#party::OnMyMobDead";
+	monster "force_1-2",187,22,"Arclouze",1477,1,"force_02mob#party::OnMyMobDead";
+	monster "force_1-2",187,22,"Arclouze",1477,1,"force_02mob#party::OnMyMobDead";
+	monster "force_1-2",187,22,"Arclouze",1477,1,"force_02mob#party::OnMyMobDead";
+	monster "force_1-2",173,40,"Arclouze",1477,1,"force_02mob#party::OnMyMobDead";
+	monster "force_1-2",173,40,"Arclouze",1477,1,"force_02mob#party::OnMyMobDead";
+	monster "force_1-2",181,25,"Arclouze",1477,1,"force_02mob#party::OnMyMobDead";
+	monster "force_1-2",181,25,"Arclouze",1477,1,"force_02mob#party::OnMyMobDead";
 	end;
 
 OnReset:
@@ -605,14 +605,14 @@ OnEnable:
 	monster "force_1-2",184,78,"Penomena",1441,1,"force_04mob#party::OnMyMobDead";
 	monster "force_1-2",184,68,"Penomena",1441,1,"force_04mob#party::OnMyMobDead";
 	monster "force_1-2",174,68,"Penomena",1441,1,"force_04mob#party::OnMyMobDead";
-	monster "force_1-2",169,87,"Ride Word",1478,1,"force_04mob#party::OnMyMobDead";
-	monster "force_1-2",170,87,"Ride Word",1478,1,"force_04mob#party::OnMyMobDead";
-	monster "force_1-2",171,87,"Ride Word",1478,1,"force_04mob#party::OnMyMobDead";
-	monster "force_1-2",172,87,"Ride Word",1478,1,"force_04mob#party::OnMyMobDead";
-	monster "force_1-2",169,77,"Ride Word",1478,1,"force_04mob#party::OnMyMobDead";
-	monster "force_1-2",170,77,"Ride Word",1478,1,"force_04mob#party::OnMyMobDead";
-	monster "force_1-2",171,77,"Ride Word",1478,1,"force_04mob#party::OnMyMobDead";
-	monster "force_1-2",172,77,"Ride Word",1478,1,"force_04mob#party::OnMyMobDead";
+	monster "force_1-2",169,87,"Rideword",1478,1,"force_04mob#party::OnMyMobDead";
+	monster "force_1-2",170,87,"Rideword",1478,1,"force_04mob#party::OnMyMobDead";
+	monster "force_1-2",171,87,"Rideword",1478,1,"force_04mob#party::OnMyMobDead";
+	monster "force_1-2",172,87,"Rideword",1478,1,"force_04mob#party::OnMyMobDead";
+	monster "force_1-2",169,77,"Rideword",1478,1,"force_04mob#party::OnMyMobDead";
+	monster "force_1-2",170,77,"Rideword",1478,1,"force_04mob#party::OnMyMobDead";
+	monster "force_1-2",171,77,"Rideword",1478,1,"force_04mob#party::OnMyMobDead";
+	monster "force_1-2",172,77,"Rideword",1478,1,"force_04mob#party::OnMyMobDead";
 	monster "force_1-2",183,83,"Wraith Dead",1566,1,"force_04mob#party::OnMyMobDead";
 	monster "force_1-2",183,80,"Wraith Dead",1566,1,"force_04mob#party::OnMyMobDead";
 	monster "force_1-2",183,73,"Wraith Dead",1566,1,"force_04mob#party::OnMyMobDead";
@@ -695,10 +695,10 @@ OnTouch_:
 
 -	script	force_06mob#party	-1,{
 OnEnable:
-	monster "force_1-2",19,135,"Cloud Hermit",1531,1,"force_06mob#party::OnMyMobDead";
-	monster "force_1-2",24,135,"Cloud Hermit",1531,1,"force_06mob#party::OnMyMobDead";
-	monster "force_1-2",28,135,"Cloud Hermit",1531,1,"force_06mob#party::OnMyMobDead";
-	monster "force_1-2",32,135,"Cloud Hermit",1531,1,"force_06mob#party::OnMyMobDead";
+	monster "force_1-2",19,135,"Taoist Hermit",1531,1,"force_06mob#party::OnMyMobDead";
+	monster "force_1-2",24,135,"Taoist Hermit",1531,1,"force_06mob#party::OnMyMobDead";
+	monster "force_1-2",28,135,"Taoist Hermit",1531,1,"force_06mob#party::OnMyMobDead";
+	monster "force_1-2",32,135,"Taoist Hermit",1531,1,"force_06mob#party::OnMyMobDead";
 	monster "force_1-2",24,127,"Shinobi",1560,1,"force_06mob#party::OnMyMobDead";
 	monster "force_1-2",27,127,"Shinobi",1560,1,"force_06mob#party::OnMyMobDead";
 	monster "force_1-2",24,128,"Shinobi",1560,1,"force_06mob#party::OnMyMobDead";
@@ -711,12 +711,12 @@ OnEnable:
 	monster "force_1-2",16,128,"Tengu",1563,1,"force_06mob#party::OnMyMobDead";
 	monster "force_1-2",16,124,"Tengu",1563,1,"force_06mob#party::OnMyMobDead";
 	monster "force_1-2",16,120,"Tengu",1563,1,"force_06mob#party::OnMyMobDead";
-	monster "force_1-2",16,140,"Wicked Nymph",1564,1,"force_06mob#party::OnMyMobDead";
-	monster "force_1-2",16,136,"Wicked Nymph",1564,1,"force_06mob#party::OnMyMobDead";
-	monster "force_1-2",16,132,"Wicked Nymph",1564,1,"force_06mob#party::OnMyMobDead";
-	monster "force_1-2",16,128,"Wicked Nymph",1564,1,"force_06mob#party::OnMyMobDead";
-	monster "force_1-2",16,124,"Wicked Nymph",1564,1,"force_06mob#party::OnMyMobDead";
-	monster "force_1-2",16,120,"Wicked Nymph",1564,1,"force_06mob#party::OnMyMobDead";
+	monster "force_1-2",16,140,"Evil Nymph",1564,1,"force_06mob#party::OnMyMobDead";
+	monster "force_1-2",16,136,"Evil Nymph",1564,1,"force_06mob#party::OnMyMobDead";
+	monster "force_1-2",16,132,"Evil Nymph",1564,1,"force_06mob#party::OnMyMobDead";
+	monster "force_1-2",16,128,"Evil Nymph",1564,1,"force_06mob#party::OnMyMobDead";
+	monster "force_1-2",16,124,"Evil Nymph",1564,1,"force_06mob#party::OnMyMobDead";
+	monster "force_1-2",16,120,"Evil Nymph",1564,1,"force_06mob#party::OnMyMobDead";
 	end;
 
 OnReset:
@@ -791,7 +791,7 @@ OnEnable:
 		monster "force_1-2",rand(162,184),rand(122,185),"Ancient Mummy",1522,1,"force_08mob#party::OnMyMobDead";
 	}
 	for(set .@i,0; .@i<10; set .@i,.@i+1) {
-		monster "force_1-2",rand(162,184),rand(122,185),"Skel Prisoner",1479,1,"force_08mob#party::OnMyMobDead";
+		monster "force_1-2",rand(162,184),rand(122,185),"Skeleton Prisoner",1479,1,"force_08mob#party::OnMyMobDead";
 	}
 	for(set .@i,0; .@i<5; set .@i,.@i+1) {
 		monster "force_1-2",rand(162,184),rand(122,185),"Hunter Fly",1422,1,"force_08mob#party::OnMyMobDead";
@@ -882,7 +882,7 @@ OnMyMobDead:
 
 -	script	force_10mob-2#party	-1,{
 OnEnable:
-	monster "force_1-2",16,179,"Samurai Spector",1542,1,"force_10mob-2#party::OnMyMobDead";
+	monster "force_1-2",16,179,"Incantation Samurai",1542,1,"force_10mob-2#party::OnMyMobDead";
 	monster "force_1-2",16,179,"Shinobi",1560,1,"force_10mob-2#party::OnMyMobDead";
 	monster "force_1-2",16,179,"Shinobi",1560,1,"force_10mob-2#party::OnMyMobDead";
 	monster "force_1-2",16,179,"Shinobi",1560,1,"force_10mob-2#party::OnMyMobDead";
@@ -997,14 +997,14 @@ prt_are_in,77,135,3	script	Staff#party-2	67,{
 	mes "^3131FF"+ strcharinfo(0) +"^000000, total time you spent to pass the battle..";
 	next;
 	mes "[Staff]";
-	mes "is "+@record_minpt+"minutes "+@record_secpt+"seconds.";
+	mes "is "+@record_minpt+" minutes "+@record_secpt+" seconds.";
 	mes "Congratulations!";
 	next;
 	mes "[Staff]";
 	mes "The fastest party among people who cleared party arena time force battle is ^3131FF"+$arena_pttopn$+"^000000.";
 	next;
 	mes "[Staff]";
-	mes "^3131FF"+$arena_pttopn$+"^000000's running time was ^3131FF"+$top_ptmin+"^000000minutes ^3131FF"+$top_ptsec+"^000000seconds.";
+	mes "^3131FF"+$arena_pttopn$+"^000000's running time was ^3131FF"+$top_ptmin+"^000000 minutes ^3131FF"+$top_ptsec+"^000000 seconds.";
 	next;
 	if (@gappt < 0) {
 		mes "[Staff]";
