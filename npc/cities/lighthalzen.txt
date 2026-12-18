@@ -190,7 +190,7 @@ lighthalzen,89,73,3	script	Sameer#zen15	854,{
 	next;
 	mes "[Sameer]";
 	mes "I can't believe the";
-	mes "indecency I see everyday";
+	mes "indecency I see every day";
 	mes "near my own home. Don't";
 	mes "they know better than to be";
 	mes "so affectionate in places";
@@ -1246,7 +1246,7 @@ lighthalzen,311,194,3	script	Reuben#lhz_02	870,{
 		mes "I really hate this place!";
 		emotion ET_ANGER;
 		next;
-		mes "[Reuben]]";
+		mes "[Reuben]";
 		mes "Wh-whoa...!";
 		mes "Did you just hear";
 		mes "me talk to myself?";
@@ -1345,7 +1345,7 @@ lhz_in01,134,38,3	script	Bankri Kun#kagun	798,{
 	mes "adventuring advice? Okay.";
 	mes "Um. Hm. Always. Brush.";
 	mes "Your teeth. Brush them";
-	mes "everyday. Oh, and don't";
+	mes "every day. Oh, and don't";
 	mes "forget to floss, either.";
 	next;
 	mes "[Bankri Kun]";
@@ -1608,7 +1608,7 @@ lhz_in03,186,29,7	script	Bad Drunk#12	869,{
 	mes "so clean, but it's also";
 	mes "got a bit of a kick. I don't";
 	mes "know how to describe it.";
-	mes "Its the taste of happiness?";
+	mes "It's the taste of happiness?";
 	mes "I'm too drunk to even tell!";
 	close;
 }
@@ -1747,7 +1747,7 @@ lhz_in01,173,28,4	script	Guard#01::LhzRekGuard	868,{
 	mes "Please keep clear";
 	mes "if you do not have";
 	mes "special authorization.";
-	mes "Thank you for your cooperating.";
+	mes "Thank you for your cooperation.";
 	close;
 }
 
@@ -1984,7 +1984,7 @@ lhz_in02,34,41,1	script	Arthur#zen16	849,{
 	mes "they're uncomfortable too!";
 	mes "But it's sooo cool inside this";
 	mes "bank and I just wanted to get";
-	mes "get away from all this heat...";
+	mes "away from all this heat...";
 	close;
 }
 
@@ -2363,7 +2363,7 @@ lhz_in01,135,57,3	script	Blackboard#li	111,{
 	mes "is complete by XX 00.''";
 	mes "- Jorje";
 	next;
-	mes "Late Fee: 59, 990 zeny";
+	mes "Late Fee: 59,990 zeny";
 	next;
 	mes "''I want to have''";
 	mes "- Ellette";
@@ -2398,7 +2398,7 @@ lhz_in03,130,41,5	script	Jay#li_house	706,{
 	mes "My mommy and daddy";
 	mes "always come home late.";
 	mes "So I eat dinner alone.";
-	mes "All by myself. Everyday.";
+	mes "All by myself. Every day.";
 	next;
 	mes "[Jay]";
 	mes "Food doesn't taste as";
@@ -2884,7 +2884,7 @@ lighthalzen,40,107,4	script	Vergil#zen4	869,{
 		mes "[Vergil]";
 		mes "I heard that some hat";
 		mes "maker, the one who makes";
-		mes "the Smokie Hat, accidentally";
+		mes "the Raccoon Hat, accidentally";
 		mes "made a Person Headgear";
 		mes "instead of, like, a hat made";
 		mes "of monsters. Don't ask me how.";

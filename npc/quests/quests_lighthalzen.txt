@@ -330,7 +330,7 @@ lighthalzen,341,224,3	script	Fishbone	4_M_LGTGUARD,{
 			mes "[Fishbone]";
 			mes "No! Now shaddup";
 			mes "and stop begging, okay?";
-			mes "You're only embarassing";
+			mes "You're only embarrassing";
 			mes "yourself! Good grief...";
 			lhz_sincube = 4;
 			close;
@@ -485,7 +485,7 @@ lighthalzen,341,224,3	script	Fishbone	4_M_LGTGUARD,{
 		if (lhz_sincube == 6) {
 			mes "[Fishbone]";
 			if (lhz_boss == 6) {
-				mes "way to get into Regenschrim";
+				mes "way to get into Regenschirm";
 				mes "Lab. However, I do know of";
 				mes "this secret maze that should";
 				mes "get you there. Still, if you're";
@@ -548,7 +548,7 @@ lighthalzen,341,224,3	script	Fishbone	4_M_LGTGUARD,{
 			mes "Got a lot of";
 			mes "spirit in you,";
 			mes "don't you? Heh!";
-			mes "I like you style~";
+			mes "I like your style~";
 			mes "Get ready, 'cuz";
 			mes "here we go...!";
 			close2;
@@ -594,7 +594,7 @@ lighthalzen,341,224,3	script	Fishbone	4_M_LGTGUARD,{
 			mes "[Fishbone]";
 			mes "Oh yeah, the place you";
 			mes "just went to? There's a";
-			mes "secret path the Laboratory";
+			mes "secret path to the Laboratory";
 			mes "there. If you want, I can";
 			mes "send you back there. So";
 			mes "what do you say?";
@@ -1342,7 +1342,7 @@ lhz_cube,229,184,0	script	Goblet#cube	HIDDEN_NPC,{
 		mes "you found that ^000000Rusty Key^3355FF.^000000";
 		close;
 	}
-	mes "^3355FFThis is goblet cup where";
+	mes "^3355FFThis is the goblet cup where";
 	mes "you found that ^000000Rusty Key^3355FF.^000000";
 	close;
 }
@@ -1420,7 +1420,7 @@ lhz_cube,249,191,0	script	Cabinet#cube	HIDDEN_NPC,{
 		input .@input$;
 		if (.@input$ == "Green Key") {
 			mes "^3355FFYou take the Green Key";
-			mes "and finds that it fits into";
+			mes "and find that it fits into";
 			mes "one of the drawer keyholes.";
 			mes "You open the drawer and";
 			mes "obtain a strange ^000000Polygon^3355FF.^000000";
@@ -1478,7 +1478,7 @@ lhz_cube,224,197,0	script	Experiment Tube#cube	HIDDEN_NPC,{
 			mes "into the keyhole, causing";
 			mes "the experiment tube to open";
 			mes "and reveal an ^000000Oval^3355FF which you";
-			mes "you choose to take with you.^000000";
+			mes "choose to take with you.^000000";
 			lhz_secret01 = 9;
 		}
 		else {
@@ -1539,7 +1539,7 @@ lhz_cube,224,197,0	script	Experiment Tube#cube	HIDDEN_NPC,{
 		mes "obtained the ^000000Oval^3355FF.";
 		mes "As you look around";
 		mes "the tube's location,";
-		mes "you notice an articial";
+		mes "you notice an artificial";
 		mes "ground fissure which";
 		mes "can probably open up...^000000";
 		close;
@@ -1579,7 +1579,7 @@ lhz_cube,248,193,0	script	Box#cube1	HIDDEN_NPC,{
 			if (lhz_secret01 == 10) {
 				mes "^3355FFThe Oval shaped hole";
 				mes "already has an Oval in it.";
-				mes "Besides, it's not you have";
+				mes "Besides, it's not like you have";
 				mes "any Ovals to spare, anyway.^000000";
 				close;
 			}
@@ -2474,7 +2474,7 @@ lhz_in02,201,210,5	script	Digotz	4_M_LGTMAN,{
 		mes "[Digotz]";
 		mes "Gosh...!";
 		mes "Just hearing about";
-		mes "Maku makes me so feel";
+		mes "Maku makes me feel";
 		mes "so upset for some reason!";
 		close3;
 	}
@@ -2628,7 +2628,7 @@ lighthalzen,337,232,3	script	Maku	4_M_LGTPOOR,{
 		next;
 		cutin "",255;
 		mes "[Benkaistein's Journal]";
-		mes "^856363Digot's been sick for three";
+		mes "^856363Digotz's been sick for three";
 		mes "days now. It's just a normal";
 		mes "cold and Maku keeps saying";
 		mes "it's Digotz's fault he got sick.^FFFFFF ^856363 But he's always asking me to";
@@ -2638,7 +2638,7 @@ lighthalzen,337,232,3	script	Maku	4_M_LGTPOOR,{
 		mes "[Maku]";
 		mes "Wh-what?! No, I wasn't";
 		mes "worried at all! That must";
-		mes "have been the time Digot";
+		mes "have been the time Digotz";
 		mes "caught Clymonia. You know,";
 		mes "that, uh, horrible disease. No";
 		mes "one should have that one!";
@@ -3153,7 +3153,7 @@ yuno_in04,96,106,5	script	Passionate Student	4_M_SAGE_A,{
 		mes "^3355FFPerhaps it would";
 		mes "be best if you help";
 		mes "Benkaistein look for";
-		mes "he is searching for.^000000";
+		mes "what he is searching for.^000000";
 		close;
 	}
 	if (friendship == 9) {
@@ -3264,7 +3264,7 @@ yuno_in04,96,106,5	script	Passionate Student	4_M_SAGE_A,{
 	mes "the information I need...";
 	next;
 	mes "^3355FFThis student seems to";
-	mes "be dilligently conducting";
+	mes "be diligently conducting";
 	mes "intensive research on some";
 	mes "academic subject. For now,";
 	mes "it would be best to leave him";
@@ -3441,7 +3441,7 @@ OnTouch_:
 			mes "*Sniff* I know, I know,";
 			mes "but somehow, that tragic";
 			mes "truth eats away at me just";
-			mes "a little bit more everyday...";
+			mes "a little bit more every day...";
 			next;
 			mes "[?????]";
 			mes "D-damn it...!";
@@ -3862,7 +3862,7 @@ lhz_que01,21,31,5	script	#li_Varmunt	4_M_SAGE_C,{
 			mes "and Guardian development~!";
 			next;
 			mes "[Varmunt]";
-			mes "I still don't believe that";
+			mes "I still don't believe that you";
 			mes "were able to do it. This is";
 			mes "a huge leap for science, even";
 			mes "if this imitation isn't as powerful as the real Ymir's Heart.";
@@ -3997,7 +3997,7 @@ lhz_que01,29,24,3	script	#li_researcher	4_M_SAGE_A,{
 			mes "and Guardian development~!";
 			next;
 			mes "[Varmunt]";
-			mes "I still don't believe that";
+			mes "I still don't believe that you";
 			mes "were able to do it. This is";
 			mes "a huge leap for science, even";
 			mes "if this imitation isn't as powerful as the real Ymir's Heart.";
@@ -4221,7 +4221,7 @@ lhz_que01,99,74,5	script	#li_Man	1_M_02,{
 		mes "[??]";
 		mes "Hm? Who the hell";
 		mes "brought in this cheap";
-		mes "jewery? Someone must";
+		mes "jewelry? Someone must";
 		mes "have forgotten to throw";
 		mes "away their trash...";
 		next;
@@ -5612,7 +5612,7 @@ lhz_in01,273,121,1	script	Mad Scientist#li	4_LGTSCIENCE,{
 			mes "This favor you've done";
 			mes "is worth a small chat and";
 			mes "I can spare a minute or two";
-			mes "for you inane questions. So";
+			mes "for your inane questions. So";
 			mes "what is it you want to know?!";
 			next;
 			while (1) {
@@ -5762,7 +5762,7 @@ lhz_in01,286,226,3	script	Secretary Slierre#li	4_F_ZONDAGIRL,{
 		case 1:
 			mes "[Sueii Slierre]";
 			mes "Rekenber is perhaps the";
-			mes "biggest contributer of the";
+			mes "biggest contributor of the";
 			mes "Regenschirm Laboratory.";
 			mes "Their work will benefit the";
 			mes "entire Midgard continent, hence our highly involved support.";
@@ -5833,7 +5833,7 @@ lhz_in01,286,226,3	script	Secretary Slierre#li	4_F_ZONDAGIRL,{
 			}
 			mes "[Sueii Slierre]";
 			mes "Now if you'll excuse me,";
-			mes "I have many task to perform,";
+			mes "I have many tasks to perform,";
 			mes "so please visit our Help Desk";
 			mes "if you have further inquiries.";
 			next;
@@ -5957,7 +5957,7 @@ lhz_in01,286,226,3	script	Secretary Slierre#li	4_F_ZONDAGIRL,{
 								mes "[Sueii Slierre]";
 								mes "Let me assure you that";
 								mes "Regenschirm has a strict set";
-								mes "of protocals and procedures";
+								mes "of protocols and procedures";
 								mes "to ensure safety and the";
 								mes "prevention of unnecessary";
 								mes "cruelty in experimentation.";
@@ -6065,7 +6065,7 @@ lhz_in01,286,226,3	script	Secretary Slierre#li	4_F_ZONDAGIRL,{
 					mes "[Sueii Slierre]";
 					mes "Let me assure you that";
 					mes "Regenschirm has a strict set";
-					mes "of protocals and procedures";
+					mes "of protocols and procedures";
 					mes "to ensure safety and the";
 					mes "prevention of unnecessary";
 					mes "cruelty in experimentation.";
@@ -6599,7 +6599,7 @@ lighthalzen,179,170,4	script	Ordinary Man	4W_M_02,{
 				mes "Throughout our mission,";
 				mes "you'll need to take a red";
 				mes "tonic every so often to avoid";
-				mes "suffering fron unpleasant";
+				mes "suffering from unpleasant";
 				mes "consequences. When we";
 				mes "finish, you get the antidote.";
 				next;
@@ -6832,7 +6832,7 @@ lighthalzen,179,170,4	script	Ordinary Man	4W_M_02,{
 			mes "or anything strange like that.";
 			next;
 			mes "[Ghalstein]";
-			mes "Now, find ^FF0000Gusharr^000000, one of";
+			mes "Now, find ^FF0000Gushaar^000000, one of";
 			mes "our members, ^FF0000near Juno^000000.";
 			mes "He will tell you about your";
 			mes "next mission. Show this to";
@@ -6883,7 +6883,7 @@ lighthalzen,179,170,4	script	Ordinary Man	4W_M_02,{
 		mes "[Ghalstein]";
 		mes "You've made the decision";
 		mes "to help us in order to learn";
-		mes "more about our organzation.";
+		mes "more about our organization.";
 		mes "We appreciate all the help we";
 		mes "can get, but I hope you don't";
 		mes "regret getting in this deep.";
@@ -6936,7 +6936,7 @@ lighthalzen,179,170,4	script	Ordinary Man	4W_M_02,{
 		next;
 		mes "[Ghalstein]";
 		mes "I'd like you to take";
-		mes "this small gift, as way";
+		mes "this small gift, as a way";
 		mes "of apology. We asked you";
 		mes "to do so much, but ultimately,";
 		mes "we weren't able to accomplish";
@@ -7111,7 +7111,7 @@ yuno_fild04,165,245,4	script	Dismal Guy	4_M_ORIENT02,{
 							mes "Aren't you supposed";
 							mes "to be carrying some";
 							mes "sort of secret something?";
-							mes "I'd tell you want it was if we";
+							mes "I'd tell you what it was if we";
 							mes "weren't so, well, secretive.";
 							close;
 						}
@@ -7163,7 +7163,7 @@ yuno_fild04,165,245,4	script	Dismal Guy	4_M_ORIENT02,{
 		mes "manipulate everything in the";
 		mes "economy, media and even the";
 		mes "politics of this nation. There are other corporations, sure, but";
-		mes "they're nothing in comparsion.";
+		mes "they're nothing in comparison.";
 		next;
 		mes "[Gushaar]";
 		mes "Rekenber Corporation...";
@@ -7217,7 +7217,7 @@ yuno_fild04,165,245,4	script	Dismal Guy	4_M_ORIENT02,{
 		mes "Because of his schedule,";
 		mes "you'll only be allowed to see";
 		mes "him from ^FF00008:00 PM to 11:00 PM^000000,";
-		mes "and from ^FF000011:00 AM to 2:00PM PST^000000.Good luck on this mission, friend.";
+		mes "and from ^FF000011:00 AM to 2:00PM PST^000000. Good luck on this mission, friend.";
 		set lhz_boss,11;
 		changequest 12017,12018;
 		close;
@@ -7633,7 +7633,7 @@ yuno_pre,69,79,4	script	Mr. President	4_M_PRESIDENT,{
 		mes "- Wait a moment! -";
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
-		mes "- Please enlighten your weight -";
+		mes "- Please lighten your weight -";
 		mes "- and try again. -";
 		close;
 	}
@@ -8060,7 +8060,7 @@ L_Mission:
 				next;
 				mes "[Guard]";
 				mes "Mr. President,";
-				mes "Ms. Hes O' Neil has an";
+				mes "Ms. Hes O'Neil has an";
 				mes "urgent message for you.";
 				next;
 				mes "[Karl]";
@@ -8082,7 +8082,7 @@ L_Mission:
 				mes "have it. Let me";
 				mes "see those new files.";
 				mes "Oh, these are--! Thank";
-				mes "you, Ms. O' Neil, you";
+				mes "you, Ms. O'Neil, you";
 				mes "may leave now.";
 				next;
 				mes "[Hes O'Neil]";
@@ -8120,7 +8120,7 @@ L_Mission:
 			mes "[Karl]";
 			mes "We've recently learned that";
 			mes "Shinokas managed to access";
-			mes "the Regenschirm  Secret Archive,a lab affiliated with Rekenber.";
+			mes "the Regenschirm Secret Archive, a lab affiliated with Rekenber.";
 			mes "That's how Shinokas was able";
 			mes "to learn so much about them.";
 			next;
@@ -8460,7 +8460,7 @@ L_Mission:
 		mes "The Secret Wing has been disbanded and I am just another puppet they have, just like the previous presidents.";
 		next;
 		mes "["+strcharinfo(0)+"]";
-		mes "Not long ago, the scientists of Regenschrim have stolen the research record and destroyed the machines that they used for research purposes.";
+		mes "Not long ago, the scientists of Regenschirm have stolen the research record and destroyed the machines that they used for research purposes.";
 		next;
 		emotion ET_SURPRISE;
 		mes "[Karl]";
@@ -8483,7 +8483,7 @@ L_Mission:
 		next;
 		mes "[Karl]";
 		mes "You remind me of the day I made up my mind to rebuild this country.";
-		mes "How could I forgot such important responsibilities of mine.";
+		mes "How could I forget such important responsibilities of mine.";
 		next;
 		mes "["+strcharinfo(0)+"]";
 		mes "That's great.";
@@ -8526,7 +8526,7 @@ L_Mission:
 		mes "Thanks to you, I have enough information as a good beginning to nail them now down.";
 		next;
 		mes "[Karl]";
-		mes "I have had my men to gather some information and learned that Regenschrim had stopped operating now.";
+		mes "I have had my men to gather some information and learned that Regenschirm had stopped operating now.";
 		mes "You have done well for the Schwarzwald Republic.";
 		close2;
 		cutin "",255;
@@ -9244,7 +9244,7 @@ lhz_fild01,66,219,4	script	Mysterious Woman	4_F_AGENTKAFRA,{
 		mes "did this to us. And there's no";
 		mes "way we can save the president.";
 		mes "Even if we wanted to, we need";
-		mes "to stick with our contigency";
+		mes "to stick with our contingency";
 		mes "plan. We all knew the risks...";
 		next;
 		mes "[Esuna]";
@@ -9326,7 +9326,7 @@ lhz_in01,93,45,4	script	Researcher#1	4_LGTSCIENCE,{
 					mes "the way you think~";
 					if(!countitem(7348)) close;
 					next;
-					mes "^3355FFYou surrepticiously";
+					mes "^3355FFYou surreptitiously";
 					mes "check the researcher's";
 					mes "ID badge and see that the name ''Lestin'' is written on it.^000000";
 					next;
@@ -9465,7 +9465,7 @@ lhz_in01,285,169,3	script	Researcher#2	4_LGTSCIENCE,{
 		mes "Secret Archive, look for";
 		mes "the File Search Engine that";
 		mes "should be right next to the";
-		mes "door. You gotta use to find";
+		mes "door. You gotta use it to find";
 		mes "specific information, okay?";
 		next;
 		mes "[Lestin]";
@@ -9506,7 +9506,7 @@ lhz_in01,285,169,3	script	Researcher#2	4_LGTSCIENCE,{
 		mes "You found what you were";
 		mes "looking for? That must have";
 		mes "been like looking for a needle";
-		mes "in a haystick, but you managed";
+		mes "in a haystack, but you managed";
 		mes "to do it. Great work, guy~";
 		next;
 		mes "[Lestin]";
@@ -9741,7 +9741,7 @@ lhz_in01,182,35,0	script	File Search Engine	HIDDEN_NPC,{
 		mes "documents within the";
 		mes "Secret Archive. However,";
 		mes "you must enter the correct";
-		mes "keywords to in order to find";
+		mes "keywords in order to find";
 		mes "specific file locations.";
 		next;
 L_Search:
@@ -9752,7 +9752,7 @@ L_Search:
 				mes "- Please enter a keyword -";
 				mes " ";
 				mes "*Search Engine";
-				mes "is case sensitve.";
+				mes "is case sensitive.";
 				mes "Please do not use";
 				mes "capital letters.^000000";
 				next;
@@ -9964,7 +9964,7 @@ lhz_in01,184,52,0	script	Area 1-7	HIDDEN_NPC,{
 	{
 		mes "^3355FFThis looks like a file";
 		mes "containing information";
-		mes "on President Weierstrauss.";
+		mes "on President Weierstrass.";
 		mes "Perhaps there's something";
 		mes "in here that might be helpful.^000000";
 		next;
@@ -9979,8 +9979,8 @@ lhz_in01,184,52,0	script	Area 1-7	HIDDEN_NPC,{
 		mes "^8C1717Although he has enjoyed";
 		mes "high popularity ratings and";
 		mes "success in his endorsing his";
-		mes "policies, Wierstrass is rumored";
-		mes "to be have some sort of feud";
+		mes "policies, Weierstrass is rumored";
+		mes "to have some sort of feud";
 		mes "against Rekenber.^000000";
 		next;
 		mes "[Classified Info]";
@@ -10053,7 +10053,7 @@ lhz_in01,184,46,0	script	Area 3-2	HIDDEN_NPC,{
 		next;
 		mes "[Classified Info]";
 		mes "^8C1717It is believed that Kafra's";
-		mes "3rd Security Team has alrady";
+		mes "3rd Security Team has already";
 		mes "placed secret agents in key";
 		mes "strategic locations within";
 		mes "the Schwarzwald Republic.^000000";
@@ -10107,7 +10107,7 @@ lhz_in01,184,48,0	script	Area 3-3	HIDDEN_NPC,{
 		mes "^3355FFThis file covers";
 		mes "Lighthalzen's history.";
 		mes "However, the founding of";
-		mes "the city is common knowlege,";
+		mes "the city is common knowledge,";
 		mes "so this document probably won't";
 		mes "have any significant evidence.^000000";
 		close;
@@ -10701,7 +10701,7 @@ lhz_in01,174,258,3	script	Young Man#reken	4_M_LGTGUARD,{
 			mes "[Kazien]";
 			mes "Arrgh, this is not good.";
 			mes "We are this busy but we don't have enough people,";
-			mes "yet it is not that extrememly bad";
+			mes "yet it is not that extremely bad";
 			mes "to a point that we need to hire more people.";
 			next;
 			cutin "lhz_kaz01",2;
@@ -10965,7 +10965,7 @@ lhz_in01,174,258,3	script	Young Man#reken	4_M_LGTGUARD,{
 			mes "Awww, I'm sorry, pal.";
 			mes "I know you mean well, but";
 			mes "to put it bluntly, you're not";
-			mes "not strong enough for this";
+			mes "strong enough for this";
 			mes "kinda work. Hey, but if you put on";
 			mes "some muscle, ask me again, okay?";
 			close2;
@@ -11236,7 +11236,7 @@ airplane_01,96,48,3	script	Man#Lyozien	4_M_LGTMAN,{
 		mes "[Lyozien]";
 		mes "Okay, just like before, we";
 		mes "gotta get these packages to";
-		mes "Mr. Ahmam. When we arrive";
+		mes "Mr. Ahman. When we arrive";
 		mes "in Izlude, find Mr. Ahman in";
 		mes "the Airport and tell him that";
 		mes "his packages have arrived.";
@@ -11260,7 +11260,7 @@ airplane_01,96,48,3	script	Man#Lyozien	4_M_LGTMAN,{
 		cutin "lhz_ryo14",2;
 		mes "[Lyozien]";
 		mes "I heard that you upset";
-		mes "Kyozien a little bit with";
+		mes "Kazien a little bit with";
 		mes "your questions. I mean,";
 		mes "I totally understand, but";
 		mes "you gotta remember that";
@@ -11276,7 +11276,7 @@ airplane_01,96,48,3	script	Man#Lyozien	4_M_LGTMAN,{
 		cutin "lhz_ryo13",2;
 		mes "[Lyozien]";
 		mes "Yeah, ever since we were";
-		mes "kids, Kyozien has always";
+		mes "kids, Kazien has always";
 		mes "been right. Even though";
 		mes "I'd like to know what's in the";
 		mes "boxes, I don't ever wanna";
@@ -11394,7 +11394,7 @@ airplane_01,96,48,3	script	Man#Lyozien	4_M_LGTMAN,{
 		mes "It's so far away from";
 		mes "home, but a job's a job.";
 		mes "We're obliged to do what";
-		mes "we're been assigned to do";
+		mes "we've been assigned to do";
 		mes "until we qui--whoa. You";
 		mes "hear that? Wh-what was...?";
 		next;
@@ -11459,7 +11459,7 @@ airplane_01,96,48,3	script	Man#Lyozien	4_M_LGTMAN,{
 		mes "are entitled to their privacy";
 		mes "anyway. You've been in that";
 		mes "sort of situation, right? You";
-		mes "know, embarassing orders...";
+		mes "know, embarrassing orders...";
 		next;
 		set lhz_rekenber,11;
 		// changequest 12013,12014;

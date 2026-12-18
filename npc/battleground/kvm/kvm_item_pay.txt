@@ -26,7 +26,7 @@ bat_room,151,144,3	script	KVM Logistic Officer#a	734,{
 		next;
 	}
 	if (checkweight(1201,1) == 0) {
-		mes "- Wait a minute !! -";
+		mes "- Wait a minute!! -";
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
@@ -38,7 +38,7 @@ bat_room,151,144,3	script	KVM Logistic Officer#a	734,{
 	mes "I am in charge of distributing";
 	mes "reward items for KVM points. Any";
 	mes "wrong selection of items will not";
-	mes "be reversed. Please be carefull.";
+	mes "be reversed. Please be careful.";
 	mes "Select the next step please.";
 	next;
 	set .@name$,strcharinfo(0);
@@ -48,14 +48,14 @@ bat_room,151,144,3	script	KVM Logistic Officer#a	734,{
 		mes "Here is the catalogue of KVM items.";
 		mes "Each weapon requires 2,000 points";
 		mes "and each armor from 10 to 1,200";
-		mes "points. So, be carefull when";
+		mes "points. So, be careful when";
 		mes "selecting a reward.";
 		close2;
 		readbook 11017,1;
 		end;
 	case 2:
 		mes "[Logistics]";
-		mes "Wich items do you want to see? As";
+		mes "Which items do you want to see? As";
 		mes "for the detailed specification of";
 		mes "the items, please refer to the";
 		mes "^3131FFCatalogue^000000.";
@@ -99,11 +99,11 @@ bat_room,151,144,3	script	KVM Logistic Officer#a	734,{
 				case 1:
 					mes "[Logistics]";
 					mes "You have selected the 'Staff' category.";
-					mes "There are 3 Staffs: a Two-handed Weapon Glorious Destruction Staff, a One-handed Glorious Arc Wand and a Glorious Healing Staff.";
+					mes "There are 3 Staffs: a Two-handed Weapon Glorious Destruction Staff, a One-handed Glorious Arc Wand and a Glorious Cure Wand.";
 					mes "If you want their details, please refer to the KVM Catalogue.";
 					mes "Please select one of them.";
 					next;
-					switch(select("Glorious Destruction Staff:Glorious Arc Wand:Glorious Healing Staff")) {
+					switch(select("Glorious Destruction Staff:Glorious Arc Wand:Glorious Cure Wand")) {
 					case 1: callsub PurchaseItem,2002,0,0; //Krieger_Twohand_Staff1
 					case 2: callsub PurchaseItem,1640,0,0; //Krieger_Onehand_Staff1
 					case 3: callsub PurchaseItem,1641,0,0; //Krieger_Onehand_Staff2
@@ -214,11 +214,11 @@ bat_room,151,144,3	script	KVM Logistic Officer#a	734,{
 		close;
 	case 4:
 		mes "[Logistics]";
-		mes "There are 3 categories in KVM Rewards: Weapon/Armor.Accessory.";
+		mes "There are 3 categories in KVM Rewards: Weapon/Armor/Accessory.";
 		next;
 		mes "[Logistics]";
 		mes "Weapon rewards require 2,000 KVM points for each.";
-		mes "There are 3 types of Armor rewards and they require 840/630/580 KVM points fo each.";
+		mes "There are 3 types of Armor rewards and they require 840/630/580 KVM points for each.";
 		mes "Accessory rewards require 1,200 KVM points for each.";
 		next;
 		mes "[Logistics]";
@@ -226,7 +226,7 @@ bat_room,151,144,3	script	KVM Logistic Officer#a	734,{
 		next;
 		mes "[Logistics]";
 		mes "When you can wear all 3 armors, you can have a special set of options.";
-		mes "Also, when Kreiger Accessory rewards are worn with medalsm it will bring you special set rewards.";
+		mes "Also, when Kreiger Accessory rewards are worn with medals, it will bring you special set rewards.";
 		next;
 		mes "[Logistics]";
 		mes "Finally, there are Mass-Production Armor and Accessory rewards.";

@@ -282,3 +282,11 @@ npc/battleground/kvm/kvm02.txt  # wave 7
 npc/battleground/kvm/kvm03.txt  # wave 7
 npc/battleground/kvm/kvm_enter.txt  # wave 7
 npc/re/custom/lasagna/lasagna_npcs.txt  # wave 7
+npc/quests/quests_lighthalzen.txt  # wave 7
+npc/battleground/kvm/kvm_item_pay.txt  # wave 7
+npc/re/instances/LastRoom.txt  # wave 7
+npc/warps/dungeons/lhz_dun.txt  # wave 7
+npc/airports/lighthalzen.txt  # wave 7
+npc/cities/lighthalzen.txt  # wave 7
+npc/re/guides/guides_lighthalzen.txt  # wave 7
+npc/jobs/2-1a/LordKnight.txt  # wave 7

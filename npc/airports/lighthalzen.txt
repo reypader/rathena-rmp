@@ -24,7 +24,7 @@ lhz_airport,143,43,5	script	Airport Staff#lhz_air1a::lhz_airport1	90,{
 		mes "The boarding fee is";
 		mes "1,200 zeny, but you can";
 		mes "waive the fee if you redeem";
-		mes "a Free Ticket for Airship.";
+		mes "a Free Ticket for Flyship.";
 		next;
 		if (select("Yes:No") == 1) {
 			if (countitem(7311) > 0) {
