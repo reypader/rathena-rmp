@@ -38178,7 +38178,7 @@ Body:
       bonus bMaxSP,50;
   - Id: 2844
     AegisName: El_Dicastes_Light
-    Name: Light Of El Discastes
+    Name: Light Of El Dicastes    # metaling: upstream has "Light Of El Discastes"
     Type: Armor
     Buy: 20
     Weight: 100
@@ -62744,7 +62744,7 @@ Body:
       bonus2 bSkillAtk,"GS_DESPERADO",25;
   - Id: 13112
     AegisName: P_Revolver1
-    Name: Eden Revlover I
+    Name: Eden Revolver I    # metaling: upstream has "Eden Revlover I"
     Type: Weapon
     SubType: Revolver
     Attack: 44
@@ -62768,7 +62768,7 @@ Body:
       bonus bHit,-5;
   - Id: 13113
     AegisName: P_Revolver2
-    Name: Eden Revlover II
+    Name: Eden Revolver II    # metaling: upstream has "Eden Revlover II"
     Type: Weapon
     SubType: Revolver
     Attack: 60
@@ -64982,7 +64982,7 @@ Body:
       bonus2 bAddSize,Size_All,80;
   - Id: 13310
     AegisName: P_Huuma_Shuriken1
-    Name: P.Huuma Suriken I
+    Name: Eden Huuma Shuriken I    # metaling: upstream has "P.Huuma Suriken I"
     Type: Weapon
     SubType: Huuma
     Attack: 150

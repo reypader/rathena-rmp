@@ -15679,7 +15679,7 @@ Body:
       BuyingStore: true
   - Id: 6024
     AegisName: 17Carat_Dia
-    Name: 17Carat Diamond
+    Name: 17 Carat Diamond    # metaling: upstream has "17Carat Diamond"
     Type: Etc
     Buy: 6000000
     Weight: 10
