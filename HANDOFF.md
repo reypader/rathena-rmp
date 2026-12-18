@@ -2,6 +2,27 @@
 
 Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the client folder.
 
+# Parked decisions (need the user)
+
+Rule, by the user (2026-12-19): every parked decision is kept in this file. Add it here when it is parked; when it
+is settled, remove it here and record the outcome with the details below.
+
+- **Academy quiz:** `academy.txt` 6880/6885 "Happening" gives Thief two points and Archer none. Give one to Archer?
+- **"Memory Record":** change the two DB names (6757, 6824) or about 107 lines of dialog? See "Memory Record, parked".
+- **Misspelled NPC headers:** rename them, with the script references? Hillsrion, "Suspious Dealer", "Bizzare
+  Sculpture", "Spledide Soldier", "Serious Venknicka", "Britoria Training Instructor", "Nydhog".
+- **`quest_db` titles with old names:** update them? Swordman, Utans, Lost Imir Heart, Cast-Iron Caldron, Furious ...,
+  Hard Icicles, Sapha Certifications.
+- **Names with no clear winner:** "Kafragaten" / "Kafragarten", "Yus" / "Yuseh" / "Yuse", "Gyver" / "Guyver",
+  "Tomei-Tomas" / "Tomatomas" / "Thomas", "Eden Sabre I/II" / "Eden Saber III" (item DB).
+- **Quest text against quest data:** quest 7538 names other monsters than `quest_db` wants (`mission_main.txt` 374);
+  `quests_louyang.txt` 3166 needs 2 Poison Bottles but takes 1.
+- **Garbled and untranslated Korean lines:** guess, translate or leave? Listed by wave under "Open" in step 2.
+- **Item names (step 1):** 44 cut off at 49 characters (the user said to leave them for now, 2026-12-14), and 1,182
+  marked `# !todo check english name`.
+
+The "Parked in wave N" lists in step 2 have the line numbers and the smaller items.
+
 # Step 2: proofreading NPC dialog (typos and names)
 
 ## State as of 2026-12-18 (wave 8 done, wave 9 ready to start)
@@ -23,7 +44,9 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
     `T=$(date +%Y-%m-%dT%H:%M:%S%:z)` before the restart, then `docker logs --since $T rathena-map`.
 - **Not pushed:** `metaling` is ahead of `origin`. Push only when the user asks.
 - **Waiting for an in-game check by the user:** a failed refine with normal and HD ore, card separation, a failed
-  enchant (Mora), the Sous Chef's Bun errand in Lasagna, and the "Swordsman" job name in the client.
+  enchant (Mora), the Sous Chef's Bun errand in Lasagna, and the "Swordsman" job name in the client. From wave 8:
+  quitting the Monk mushroom test, Imelda's extra errand (Malaya), the Poison King quest (Louyang; characters
+  already past Lord Bai Long may have a broken quest log), and Lumin's second answer at the Arena board.
 - **Later, by the user (2026-12-18): a full scan of the client** for text that is still Korean or does not match the
   server. Not part of wave 8. Known so far: navigation names (`data.grf` `navi_*_krpri.lub`) are Korean,
   monster names were never audited, and the refine window may still warn that gear can be destroyed.
