@@ -128,6 +128,10 @@ repo root. Generated files go in `work/` (gitignored).
   - "Prize Medal" (7515, not Marvelous Medal), "Cats Invest Certificate" (6489), "Thanks Invest Ticket"
     (6488), "Free Ticket for Flyship" (7311), "Malangdo Canned Specialties" (12636).
   - Story talk about imitation "Ymir Heart Pieces" and the spawn names "Thug" (1592) and "Bomb" (1745) stay.
+- **"Swordsman"** (not Swordman; also "Swordsmen", "Swordsmanship") and **"Wootan"** (not Utan), everywhere,
+  item names and NPC headers included. (User decision, 2026-12-18.)
+- When searching for a word, remember that a color code can sit right before it: `\b` does not match in
+  `^880088Swordsman`.
 - **Plural of an "X of Y" item name** pluralizes the head noun: "10 Communication Chips of
   Automatic Doll", "10 Stones That Contained Sea".
 - A **literal " ? "** where a dash was lost in conversion becomes " - ". Mojibake of CP949

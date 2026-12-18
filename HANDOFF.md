@@ -206,6 +206,12 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   - `juno_monster_society.txt`: 1100 and 1499 test another examiner's quests for the quest marker.
   - `InfiniteSpace.txt` 121: the party name is stored in an integer variable, so the announcement lacks it.
   - `guides_juno.txt` 81: Juphero Plaza navigates to 115,57; the map mark is at 115,157.
+- **"Swordsman" and "Wootan" everywhere (user's decision, 2026-12-18).** 369 lines in `npc/` (not `pre-re`),
+  including NPC headers ("Wootan Chief", "Swordsman Trainer", "Magic Swordsman#tnm01") and the script references
+  to them, and 11 item names in `db/re/item_db_*.yml`. Client item names were rebuilt and installed (backup
+  `translation_kit/out/itemInfo_true.before_swordsman.lub`); 7 of the 11 exist in the client. The map server load
+  was clean. Left alone: `quest_db` titles ("Job Change to Swordman", "Cursed Swordman", "Evidence of Fighting the
+  Utans"), and the client's `SystemEN/Navi_Data.lub`, which still says "Swordman Trainer/Assistant/Guild".
 - **No equipment breakage (user's decision, 2026-12-18).** A failed refine, enchant, slot or reset uses up the
   materials and zeny, and the equipment stays as it was. Checked by a clean build and map server load only;
   nothing was tried in game.
@@ -269,9 +275,6 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   - `quest_db` title at line 3785 still says "Sapha Certifications?"; the client's quest text was not checked.
   - Item DB inconsistency: "Eden Sabre I/II" (13423, 13424) but "Eden Saber III" (13434).
 - **Parked in wave 4:**
-  - "Swordman" (332 uses in dialog) vs "Swordsman" (53, and the server's own job name in
-    `map_msg.conf`): left as written everywhere. Ask the user before settling it.
-  - "Utan" (53) vs "Wootan" (50; mobs 1498/1499 and the client map name say Wootan): left as written.
   - "Gefenia" is still used in files not proofread yet ("Geffenia" is the majority, 52 vs 12).
   - `books.txt` "Baby Thief Bug" / "Thief Bug Baby" (mob 1051 is just "Thief Bug"): kept, because the
     text tells it apart from the adult.
