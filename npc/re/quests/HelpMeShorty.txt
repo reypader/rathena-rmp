@@ -1099,7 +1099,7 @@ izlude,1,1,0	script	Shorty#fgtg01	4_GALAPAGO,{
 					mes "If you want to make your equipment stronger or give it a special ability, why not try to ^0000cdenchant^000000 it?";
 					next;
 					mes "[Shorty]";
-					mes "^0000cd<Malangdo>, <Item Mall>^000000, or ^0000cd<Seyablem> and <Leyablem>^000000 which can be found in major towns, are mainly doing this.";
+					mes "^0000cd<Malangdo>, <Item Mall>^000000, or ^0000cd<Seiyablem> and <Leyablem>^000000 which can be found in major towns, are mainly doing this.";
 					next;
 					mes "[Shorty]";
 					mes "Equipment obtained from a specific dungeon or a specific area can only be ^0000cdenchanted^000000 from in that area.";

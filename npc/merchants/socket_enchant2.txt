@@ -33,10 +33,10 @@
 	mes "what I do, and take pride in it.";
 	next;
 	mes "[Leablem]";
-	mes "I've learned most of the things from my brother, Seyablem,";
+	mes "I've learned most of the things from my brother, Seiyablem,";
 	mes "but I think I still have a lot to learn.";
 	mes "So please understand my slotting services are limited,";
-	mes "unlike my brother Seyablem.";
+	mes "unlike my brother Seiyablem.";
 	next;
 	mes "[Leablem]";
 	mes "My brother wasn't so happy to teach me";
@@ -93,7 +93,7 @@
 					mes "You have chosen average B class.";
 					mes "So, what kind of weapon do you have?";
 					next;
-					switch(select("Orcish Axe:Scimiter:Spike"))
+					switch(select("Orcish Axe:Scimitar:Spike"))
 					{
 						case 1: callfunc "Func_Socket2",1304,1309,40,66,200,984,1;
 						case 2: callfunc "Func_Socket2",1113,1114,40,66,200,984,1;
@@ -123,7 +123,7 @@
 					mes "Huh, S Class?! Oh my god, are you serious?*Tremble*";
 					mes "So...which S class weapon would you like to make a slot?!";
 					next;
-					switch(select("Zephyrus:Mailbreaker:Dragon Slayer:Swordbreaker:Assasin Dagger:Grand Cross:Executioner"))
+					switch(select("Zephyrus:Mailbreaker:Dragon Slayer:Swordbreaker:Assassin Dagger:Grand Cross:Executioner"))
 					{
 						case 1: callfunc "Func_Socket2",1468, 1481,40,51,1000,984,5,999,10;
 						case 2: callfunc "Func_Socket2",1225,13032,40,51,1000,984,5,999,10;
@@ -149,7 +149,7 @@
 					mes "C class, I see.";
 					mes "So, what kind of armor do you have?";
 					next;
-					switch(select("Sunflower:Ph.D Hat:Big Ribbon:Boys Cap"))
+					switch(select("Sunflower:Ph.D Hat:Big Ribbon:Boy's Cap"))
 					{
 						case 1: callfunc "Func_Socket2",2253,5351,40,66,100,999,3;
 						case 2: callfunc "Func_Socket2",5012,5347,40,66,100,999,3;

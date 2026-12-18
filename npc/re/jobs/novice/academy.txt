@@ -13640,13 +13640,13 @@ izlude,96,125,7	script	Enchanter Mounds#iz	4_CAT_SAILOR2,{
 				mes "People started to question, 'Can we make a device to insert cards to these?'";
 				next;
 				mes "[Mounds]";
-				mes "At last, one day a man called ^142CEBSeyablem^000000 showed up with the technology of socket enchant.";
+				mes "At last, one day a man called ^142CEBSeiyablem^000000 showed up with the technology of socket enchant.";
 				next;
 				mes "[Mounds]";
 				mes "Nobody knew how he got the technology....";
 				next;
 				mes "[Mounds]";
-				mes "Someday later, a younger brother of Seyablem called ^142CEBLeyablem^000000 introduced a different device from his brother to socket enchant other equipments.";
+				mes "Someday later, a younger brother of Seiyablem called ^142CEBLeyablem^000000 introduced a different device from his brother to socket enchant other equipments.";
 				next;
 				mes "[Mounds]";
 				mes "Many people using the brothers' socket enchanting services, they stole the technology";
@@ -13783,7 +13783,7 @@ izlude,96,125,7	script	Enchanter Mounds#iz	4_CAT_SAILOR2,{
 		mes "Please keep in mind that there are always risks of failure and if failed, the materials will be lost.";
 		next;
 		mes "[Mounds]";
-		mes "If you want to know more about the socket enchant, go and consult with Leyablem or Seyablem who are working at Prontera or Payon.";
+		mes "If you want to know more about the socket enchant, go and consult with Leyablem or Seiyablem who are working at Prontera or Payon.";
 		next;
 		select("I see.");
 		mes "[Mounds]";
@@ -13895,7 +13895,7 @@ izlude,96,125,7	script	Enchanter Mounds#iz	4_CAT_SAILOR2,{
 				mes "Socket enchant is the skill to make card slots appear in Weapon or Armor.";
 				next;
 				mes "[Mounds]";
-				mes "When you meet the Seyablem and Leyablem brothers around the towns of Rune-Midgarts they can help you with this service.";
+				mes "When you meet the Seiyablem and Leyablem brothers around the towns of Rune-Midgarts they can help you with this service.";
 				next;
 				mes "[Mounds]";
 				mes "If they fail to put a new slot in your item say farewell to it...";

@@ -61,7 +61,7 @@ splendide,125,227,3	script	Fairy#ep13_3	444,{
 splendide,159,164,3	script	Fairy#13_2_1	461,{
 	if ((isequipped(2782) == 1) && (ep13_2_rhea == 100)) {
 		mes "[Fairy]";
-		mes "It is shame that I have to";
+		mes "It is a shame that I have to";
 		mes "cope with those fat beasts.";
 		mes "I am just too delicate to fight with them.";
 		close;
@@ -470,12 +470,12 @@ spl_in01,172,225,3	script	Wandering Poet#ep13	51,{
 	mes "I am just a poet enjoying the ambience...";
 	next;
 	mes "[Poet Nell]";
-	mes "I cam here the other day, requesting to take notes of this new world and they allow me to follow the adventurers here.";
+	mes "I came here the other day, requesting to take notes of this new world and they allow me to follow the adventurers here.";
 	next;
 	mes "[Poet Nell]";
-	mes "I became familiar with the Lapine.";
-	mes "It was quite awkward at first... Since I didn't knew their language.";
-	mes "But, one I started to play my instruments... they loved it.";
+	mes "I became familiar with the Laphine.";
+	mes "It was quite awkward at first... Since I didn't know their language.";
+	mes "But, once I started to play my instruments... they loved it.";
 	next;
 	mes "[Poet Nell]";
 	mes "They're fairies that know how to enjoy their lives..";
@@ -521,13 +521,13 @@ spl_in01,172,225,3	script	Wandering Poet#ep13	51,{
 			next;
 			soundeffect "ring_of_nibelungen.wav",0;
 			mes "^4d4dff There was a river named Rhein that";
-			mes "that would shine as if made of gold.";
-			mes "It's secret hidden from all since";
+			mes "would shine as if made of gold.";
+			mes "Its secret hidden from all since";
 			mes "before this story was told...^000000";
 			next;
 			mes "^4d4dff Valhalla was born from the goddess Freya.";
 			mes "The envious Rocky destroyed the goddess of beauty.^000000";
-			mes "^4d4dff Out of it's depths was born a ring made of fire.";
+			mes "^4d4dff Out of its depths was born a ring made of fire.";
 			mes "A ring so strong it held the god's desires~^000000";
 			next;
 			mes "^4d4dff Alberich's treasure now holds that power.";
@@ -538,7 +538,7 @@ spl_in01,172,225,3	script	Wandering Poet#ep13	51,{
 			next;
 			mes "^4d4dff Rocky afraid of losing control. transforms poor Alberich to the shape of a toad.";
 			next;
-			mes "^4d4dff Alberich swears with the last of his breath, that his treasured ring will curse it's wearer till death.";
+			mes "^4d4dff Alberich swears with the last of his breath, that his treasured ring will curse its wearer till death.";
 			next;
 			mes "^4d4dff Forever will the bearer be, cursed with Rocky's jealousy.";
 			break;
@@ -627,7 +627,7 @@ spl_in01,161,213,7	script	Dining Laphine#ep13	447,{
 		mes "NothFarLu Ra...? ";
 		mes "RuffYur..!";
 		next;
-		mes "- He is giving me a odd stare as he eats his dinner -";
+		mes "- He is giving me an odd stare as he eats his dinner -";
 		close;
 	}
 }
@@ -644,7 +644,7 @@ spl_in01,162,202,5	script	Laphine taking notes#1	436,{
 		mes "I plan to write much about the study of instruments and music";
 		next;
 		mes "[Laphine taking notes]";
-		mes "Someday you should listen to mu people's music.";
+		mes "Someday you should listen to my people's music.";
 		close;
 	}
 	else {
@@ -718,13 +718,13 @@ spl_in01,189,207,3	script	Laphine Staff#ep13_1	439,{
 spl_in01,154,207,5	script	Laphine Staff#ep13_2	440,{
 	if ((isequipped(2782) > 0) && (ep13_2_rhea > 99)) {
 		mes "[Laphine Staff]";
-		mes "his camp serves a military purpose. But we also have a need for bars.";
+		mes "This camp serves a military purpose. But we also have a need for bars.";
 		next;
 		mes "[Laphine Staff]";
 		mes "How else can a soldier release stress if not through drinking...";
 		next;
 		mes "[Laphine Staff]";
-		mes "We are here to support the laphine soldier by giving good drinks and entertainment.";
+		mes "We are here to support the Laphine soldier by giving good drinks and entertainment.";
 		close;
 	}
 	else {
@@ -748,7 +748,7 @@ spl_in01,122,314,5	script	High-Ranked Soldier#ep13	461,{
 		mes "[High-Ranked Soldier]";
 		mes "Hmm, we rarely used swords. But it looks great as a decoration.";
 		next;
-		mes "- Seems their busy talking about weapons -";
+		mes "- Seems they're busy talking about weapons -";
 		close;
 	}
 	else {
@@ -798,7 +798,7 @@ splendide,121,259,3	script	Fairy#ep13bs1	436,{
 	if (isequipped(2782) == 1) {
 		mes "[Fairy]";
 		mes "Have you ever gone to the East side?";
-		mes "Theres lots of ice~";
+		mes "There's lots of ice~";
 		mes "How cold...";
 		close;
 	}

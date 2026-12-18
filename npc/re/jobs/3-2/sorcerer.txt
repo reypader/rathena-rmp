@@ -23,7 +23,7 @@ gef_tower,102,34,5	script	Merito	742,{
 		close;
 	}
 	if (Class == Job_Sorcerer || Class == Job_Sorcerer_T || Class == Job_Baby_Sorcerer) {
-		mes "Please get on with the sprits well~ You should~!";
+		mes "Please get on with the spirits well~ You should~!";
 		close;
 	}
 	if (BaseLevel < 99 || JobLevel < 50 || SkillPoint != 0) {
@@ -352,11 +352,11 @@ gef_tower,113,161,5	script	Karacas	754,{
 		mes "[Karacas]";
 		mes "But with the ability you've shown until now, you will be capable to do anything from now on. Dear [" + strcharinfo(0) + "]";
 		next;
-		mes "[Kalakas]";
+		mes "[Karacas]";
 		if (BaseLevel < 99 || JobLevel < 50 || SkillPoint) {
 			mes "Before I appointed you the need job, please check on your own body status. ";
 			next;
-			mes "[Kalakas]";
+			mes "[Karacas]";
 			mes "You must have the etiquette of your job now before you accept the new job! ";
 			close;
 		}

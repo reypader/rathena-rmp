@@ -159,7 +159,7 @@ alberta,83,96,5	script	Necko	98,7,7,{
 		mes "[Necko]";
 		mes "7 Pearls, 1 bottle of Banana Juice,";
 		mes "and 50 mushroom spores!";
-		mes "Then I'll scorch your vocal chord!";
+		mes "Then I'll scorch your vocal cord!";
 		next;
 		mes "[Necko]";
 		mes "See you when you are ready!";
@@ -184,7 +184,7 @@ alberta,119,221,6	script	Charlron	107,{
 		if (getskilllv("MC_CHANGECART") == 1) {
 			mes "[Charlron]";
 			mes "Mmm? I was wondering who was making all";
-			mes "the raucus carrying around a cart.";
+			mes "the raucous carrying around a cart.";
 			mes "It was you.";
 			mes "Yes, I remember you.";
 			mes "what do you think? The new cart..good, yeah?";
@@ -352,7 +352,7 @@ alberta,119,221,6	script	Charlron	107,{
 			mes "[Gershaun]";
 			mes "Ooh. You have a firm body";
 			mes "for a merchant. You must be";
-			mes "very good a carrying things!?";
+			mes "very good at carrying things!?";
 			mes "Mmm you should be able to learn";
 			mes "Cart Revolution!";
 			next;
@@ -707,7 +707,7 @@ alberta,119,221,6	script	Charlron	107,{
 				else {
 					mes "Stupid boy!";
 				}
-				mes "It's way to early for you to";
+				mes "It's way too early for you to";
 				mes "even put your hands on sushi!";
 				close;
 			}

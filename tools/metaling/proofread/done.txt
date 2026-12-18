@@ -426,3 +426,17 @@ npc/quests/skills/sage_skills.txt
 npc/re/instances/SarahAndFenrir.txt
 npc/re/instances/SaraMemory.txt
 npc/re/instances/SealedOs.txt
+npc/cities/splendide.txt
+npc/jobs/2-1a/Sniper.txt
+npc/jobs/2-2e/SoulLinker.txt
+npc/merchants/socket_enchant2.txt
+npc/merchants/socket_enchant.txt
+npc/quests/seals/sleipnir_seal.txt
+npc/quests/skills/merchant_skills.txt
+npc/re/instances/SkyFortress.txt
+npc/re/jobs/3-2/shadow_chaser.txt
+npc/re/jobs/3-2/sorcerer.txt
+npc/re/jobs/doram/spirit_handler.txt
+npc/re/merchants/shadow_refiner.txt
+npc/re/merchants/Slot_Move_Card_Sales.txt
+npc/re/quests/skills/merchant_skills.txt

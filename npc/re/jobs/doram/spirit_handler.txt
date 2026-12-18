@@ -354,7 +354,7 @@ pay_fild08,157,129,3	script	Carpenter Firewood#JQ_SH	1_M_SMITH,{
 		mes "I told you that construction would be difficult because it was an area full of monsters, but who knew that even wild animals would be such a problem?";
 		next;
 		mes "[Carpenter Firewood]";
-		mes "In the meantime, he came to me a today and teased me like that...";
+		mes "In the meantime, he came to me today and teased me like that...";
 		mes "If you can't solve this problem again, I think I should quit...";
 		next;
 		mes "[Carpenter Firewood]";
@@ -368,7 +368,7 @@ pay_fild08,157,129,3	script	Carpenter Firewood#JQ_SH	1_M_SMITH,{
 	}
 	if (isbegin_quest(11779) == 1) {
 		mes "[Carpenter Firewood]";
-		mes "In the meantime, he came to me a today and teased me like that...";
+		mes "In the meantime, he came to me today and teased me like that...";
 		mes "If you can't solve this problem again, I think I should quit...";
 		next;
 		mes "[Carpenter Firewood]";
@@ -610,7 +610,7 @@ pay_fild08,165,70,6	duplicate(dummy_cloaked_npc)	???#JQ_SH_1	4_POINT_BLUE
 pay_fild08,165,68,3	script	Clutter Traces#JQ_SH3	4_SOIL,{
 	if (isbegin_quest(11775) == 1) {
 		mes "- I found another trace.";
-		mes "Looking at the closely footprints, it doesn't look like one or two. -";
+		mes "Looking closely at the footprints, it doesn't look like one or two. -";
 		next;
 		mes "[???]";
 		mes "What are you doing, enjoying watching?";

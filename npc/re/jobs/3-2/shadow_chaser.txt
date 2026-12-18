@@ -48,13 +48,13 @@ morocc,156,70,3	script	Girl#sc00	93,3,3,{
 			mes "Do you know where the guild is?";
 			next;
 			mes "[Girl]";
-			mes "It is in a fortress under Pharos lighthouse.";
+			mes "It is in a fortress under Pharos Lighthouse.";
 			mes "Sigh....";
 			mes "You must visit there!";
 			close;
 		} else {
 			mes "Wow, you look busy.";
-			mes "Have you heard that there are visiters?";
+			mes "Have you heard that there are visitors?";
 			mes "They're on a treasure hunt!";
 			next;
 			mes "[Girl]";
@@ -181,7 +181,7 @@ in_rogue,379,101,3	script	Scary Man#sc03	810,{
 		if (BaseJob == Job_Rogue && BaseLevel > 98 && JobLevel > 49) {
 			mes "[Scary man]";
 			mes "Oh you are so talented?";
-			mes "Now I have one interesting quetion! Do you want it solved?";
+			mes "Now I have one interesting question! Do you want it solved?";
 			next;
 			mes "[Urupa]";
 			mes "My name is Urupa.";
@@ -433,7 +433,7 @@ s_atelier,65,123,5	script	Manager#sc04_prt	903,{
 		mes "[Graham]";
 		mes "Nothing special...?";
 		mes "You've been to places...?";
-		mes "There's definetely something.";
+		mes "There's definitely something.";
 		next;
 		mes "Graham seems to know something.";
 		mes "I'd better go there again.";
@@ -527,7 +527,7 @@ s_atelier,65,123,5	script	Manager#sc04_prt	903,{
 		mes "Ah!";
 		next;
 		mes "[Graham]";
-		mes "It's not intentionally decieving...";
+		mes "It's not intentionally deceiving...";
 		mes "Hahaha!!";
 		next;
 		mes "[Graham]";
@@ -759,7 +759,7 @@ s_atelier,168,65,5	script	Manager#sc08_ra	923,{
 		mes "[Paul]";
 		mes "You must find the right place.";
 		mes "The word is RENNND";
-		mes "It's refering the cave East - North - North - North from this Rachel.";
+		mes "It's referring the cave East - North - North - North from this Rachel.";
 		next;
 		mes "[Paul]";
 		mes "L-N-N-W-W-N-D is also same.";
@@ -921,7 +921,7 @@ s_atelier,167,129,3	script	Manager#sc06_yuno	806,{
 		mes "So...";
 		mes "I totally understand.";
 		mes "It's this key's location that";
-		mes "shared the informaton!";
+		mes "shared the information!";
 		next;
 		mes "[Haled]";
 		mes "Anyway. Two are keys and the treasure that I have to open with this key, what can I do?";
@@ -1012,7 +1012,7 @@ s_atelier,167,129,3	script	Manager#sc06_yuno	806,{
 		mes "[Haled]";
 		mes "Did you find something?";
 		next;
-		select("Show the key of pleasure.");
+		select("Show the Key Of Gaiety.");
 		if (countitem(6268)) {
 			mes "[Haled]";
 			mes "Ha..........akkk.";
@@ -1030,7 +1030,7 @@ s_atelier,167,129,3	script	Manager#sc06_yuno	806,{
 			mes "Meet Vicente who is master of the store in Lighthalzen and tell him everything.";
 			next;
 			mes "[Haled]";
-			mes "I told you that the old man is persistant and he ruins everything.";
+			mes "I told you that the old man is persistent and he ruins everything.";
 			next;
 			mes "[Haled]";
 			mes "You have to have all your facts straight to send information to the guild.";
@@ -1132,7 +1132,7 @@ s_atelier,25,75,3	script	Manager#sc10_lgt	899,{
 		mes "[Manager]";
 		mes "You are?";
 		mes "Sorry, but we don't trade old art goods.";
-		mes "If you neeed something, then ask an assistant.";
+		mes "If you need something, then ask an assistant.";
 		close;
 	} else if (job_sha == 26) {
 		mes "[Vicente]";
@@ -1146,7 +1146,7 @@ s_atelier,25,75,3	script	Manager#sc10_lgt	899,{
 		mes "Huhu...";
 		next;
 		mes "[Vicente]";
-		mes "How were Graham,Paul and Haled?";
+		mes "How were Graham, Paul and Haled?";
 		mes "They are not easy people to deal with huh?";
 		next;
 		select("You know everything?");
@@ -1190,7 +1190,7 @@ s_atelier,25,75,3	script	Manager#sc10_lgt	899,{
 		next;
 		mes "[Vicente]";
 		mes "Then let's make a point!";
-		mes "Do you know thanatos tower?";
+		mes "Do you know Thanatos Tower?";
 		next;
 		switch(select("Sure.:The tower of death?")) {
 		case 1:
@@ -1201,7 +1201,7 @@ s_atelier,25,75,3	script	Manager#sc10_lgt	899,{
 			break;
 		case 2:
 			mes "[Vicente]";
-			mes "Yes, that tower in northen Juno.";
+			mes "Yes, that tower in northern Juno.";
 			mes "There are huge monsters there.";
 			next;
 			break;
@@ -1215,7 +1215,7 @@ s_atelier,25,75,3	script	Manager#sc10_lgt	899,{
 		mes "So I'm going to tell what you have to do.";
 		next;
 		mes "[Vicente]";
-		mes "At the 1st floor of thanatos tower, there are members from the Rekenber Corporation.";
+		mes "At the 1st floor of Thanatos Tower, there are members from the Rekenber Corporation.";
 		mes "Go north from their desk...";
 		next;
 		mes "[Vicente]";
@@ -1239,7 +1239,7 @@ s_atelier,25,75,3	script	Manager#sc10_lgt	899,{
 		mes "[Vicente]";
 		mes "Listen carefully.";
 		mes "The location you need to find is";
-		mes "north from middle of thanatos 1st floor.";
+		mes "north from middle of Thanatos 1st floor.";
 		mes "You can find stairs and a location where light comes out.";
 		next;
 		mes "[Vicente]";
@@ -1270,7 +1270,7 @@ s_atelier,25,75,3	script	Manager#sc10_lgt	899,{
 			mes "What's wrong with you?";
 			mes "You can tell me more details?";
 			next;
-			mes "Vincente looks surpised after taking a look at it.";
+			mes "Vicente looks surprised after taking a look at it.";
 			next;
 			mes "[Vicente]";
 			mes "Is this the treasure hidden in the Thanatos Tower?";
@@ -1278,7 +1278,7 @@ s_atelier,25,75,3	script	Manager#sc10_lgt	899,{
 			break;
 		case 3:
 			mes "[Vicente]";
-			mes "What the matter?";
+			mes "What's the matter?";
 			mes "Are you ok?";
 			next;
 			mes "Vicente looks at me with a surprised face.";
@@ -1287,7 +1287,7 @@ s_atelier,25,75,3	script	Manager#sc10_lgt	899,{
 			mes "[Vicente]";
 			mes "Is this the treasure hidden in the Thanatos Tower?";
 			next;
-			mes "Vincente looks surpised after taking a look at it.";
+			mes "Vicente looks surprised after taking a look at it.";
 			next;
 			break;
 		}
@@ -1381,7 +1381,7 @@ s_atelier,70,66,4	script	Dumk#sc13_lgh	481,{
 			next;
 			mes "[Vicente]";
 			mes "A solicitor?";
-			mes "I don't think so. He's our colleage.";
+			mes "I don't think so. He's our colleague.";
 			next;
 			mes "[Dumk]";
 			mes "...Ah?";
@@ -1493,7 +1493,7 @@ s_atelier,70,66,4	script	Dumk#sc13_lgh	481,{
 				mes "[Vicente]";
 				mes "In our guild, there is a special group that have unique skills.";
 				mes "They are Shadow Chasers.";
-				mes "They usually hide ther figure and they think they are different from others.";
+				mes "They usually hide their figure and they think they are different from others.";
 				next;
 				mes "[Dumk]";
 				mes "Don't be so sarcastic, Vicente!";
@@ -1547,7 +1547,7 @@ s_atelier,70,66,4	script	Dumk#sc13_lgh	481,{
 				mes "The effects on our enemies are similar to that of magic spells.";
 				next;
 				mes "[Dumk]";
-				mes "For instance, this power could be used to create blackholes to make your enemies vanish.";
+				mes "For instance, this power could be used to create black holes to make your enemies vanish.";
 				next;
 				mes "[Dumk]";
 				mes "So if you want to have that power then you must have artistry.";
@@ -1622,7 +1622,7 @@ s_atelier,70,66,4	script	Dumk#sc13_lgh	481,{
 				next;
 				select("About this brush...");
 				mes "[Vicente]";
-				mes "Ah, I'll expain.";
+				mes "Ah, I'll explain.";
 				mes "We need tools for painting.";
 				next;
 				mes "[Vicente]";
@@ -1658,7 +1658,7 @@ s_atelier,70,66,4	script	Dumk#sc13_lgh	481,{
 				mes "Don't you want to learn how to harness a power stronger than what you know?";
 				mes "....";
 				next;
-				mes "Dumk seemed to be dissapointed because I didn't answer him.";
+				mes "Dumk seemed to be disappointed because I didn't answer him.";
 				close;
 			}
 		}
@@ -1724,7 +1724,7 @@ tur_dun03,38,209,1	script	Blue Flame#sc_f01	802,{
 		mes "I laugh behind their backs.";
 		mes "HahaHaha...";
 		next;
-		mes "The Blue Flame is growning and rolling.";
+		mes "The Blue Flame is growing and rolling.";
 		mes "They seem to be related.";
 		set job_sha,6;
 		setquest 7164;
@@ -1830,7 +1830,7 @@ niflheim,230,276,1	script	Red Flame#sc_f03	802,{
 	if (job_sha < 21) {
 		mes "That's a mysterious flame.";
 		mes "It looks like cursing.";
-		mes "Go away form that.";
+		mes "Go away from that.";
 		close;
 	}
 	else if (job_sha == 21) {
@@ -1863,7 +1863,7 @@ niflheim,230,276,1	script	Red Flame#sc_f03	802,{
 		mes "Can you play the waltz of death for me?";
 		next;
 		mes "[Someone's voice]";
-		mes "I don't to be subject to restraint";
+		mes "I don't want to be subject to restraint";
 		mes "and be with sign of dead people.";
 		next;
 		mes "[Shadow of Pleasure]";
@@ -1884,7 +1884,7 @@ niflheim,230,276,1	script	Red Flame#sc_f03	802,{
 		mes "[Shadow of Pleasure]";
 		mes "Can you stifle me with two hands?";
 		mes "The other side of my senses";
-		mes "gas for breath.";
+		mes "gasp for breath.";
 		next;
 		mes "[Shadow of Pleasure]";
 		mes "That's the evidence that I live.";
@@ -2069,7 +2069,7 @@ job3_sha01,25,28,0	script	????#keybox02	844,{
 			close;
 		}
 	}
-	mes "It's a myterious box.";
+	mes "It's a mysterious box.";
 	mes "When I push the box, it shows the door to go outside.";
 	close2;
 	warp "ice_dun02",209,219;
@@ -2174,7 +2174,7 @@ job3_sha01,73,80,0	script	????#keybox03	844,{
 						mes "You can hear some noise.";
 						mes "Something's coming out.";
 						next;
-						mes "- You got the Key of Pleasure. -";
+						mes "- You got the Key Of Gaiety. -";
 						next;
 						mes "["+strcharinfo(0)+"]";
 						mes "What? A key again!";
@@ -2396,7 +2396,7 @@ s_atelier,124,128,3	script	RimiGX#sc07_yuno	862,{
 	if (Class == Job_Shadow_Chaser || Class == Job_Shadow_Chaser_T || Class == Job_Baby_Shadow_Chaser) {
 		mes "What are you looking for?";
 		next;
-		set .@i, select("Make a new blush for make-up.:Make a new blush for painting.:Nothing.");
+		set .@i, select("Make a new brush for make-up.:Make a new brush for painting.:Nothing.");
 		mes "[RimiGX]";
 		if (.@i == 1) setarray .@i[1],6121,1,10,100000;
 		else if (.@i == 2) setarray .@i[1],6122,2,30,200000;
@@ -2418,7 +2418,7 @@ s_atelier,124,128,3	script	RimiGX#sc07_yuno	862,{
 			getitem .@i[1],1; //Makeover_Brush,Paint_Brush
 			close;
 		}
-		mes "For blush to "+((.@i[0] == 1)?"make up":"paint");
+		mes "For brush to "+((.@i[0] == 1)?"make up":"paint");
 		mes "you need "+.@i[2]+" Bamboo Cut,";
 		mes .@i[3]+" Feather, and "+.@i[0]+"00,000 zeny.";
 		close;
@@ -2433,7 +2433,7 @@ s_atelier,124,128,3	script	RimiGX#sc07_yuno	862,{
 		close;
 	case 2:
 		mes "[RimiGX]";
-		mes "Manager? He's in inside of the workplace.";
+		mes "Manager? He's inside of the workplace.";
 		mes "But when you visit him, you should have something to tell him....";
 		close;
 	}
@@ -2445,30 +2445,30 @@ s_atelier,26,68,3	script	Vito#sc11_lgt	904,{
 	if (Class == Job_Shadow_Chaser || Class == Job_Shadow_Chaser_T || Class == Job_Baby_Shadow_Chaser) {
 		mes "What are you looking for?";
 		next;
-		set .@i, select("Make a new blush for make-up.:Make a new blush for painting.:Nothing.");
+		set .@i, select("Make a new brush for make-up.:Make a new brush for painting.:Nothing.");
 		mes "[Vito]";
 		if (.@i == 1) setarray .@i[1],6121,1,10,100000;
 		else if (.@i == 2) setarray .@i[1],6122,2,30,200000;
 		else {
-			mes "Whenever you need a blush, visit me.";
+			mes "Whenever you need a brush, visit me.";
 			mes "See you!";
 			close;
 		}
 		if (countitem(.@i[1])) {
-			mes "We offer only one blush to each person.";
-			mes "We can't offer extra blushes.";
+			mes "We offer only one brush to each person.";
+			mes "We can't offer extra brushes.";
 			close;
 		}
 		if (countitem(7150) >= .@i[2] && countitem(949) >= .@i[3] && Zeny >= .@i[4]) {
 			mes "You brought all what you need.";
-			mes "I'm going to exchange the blush I made before.";
+			mes "I'm going to exchange the brush I made before.";
 			delitem 7150,.@i[2]; //Bamboo_Cut
 			delitem 949,.@i[3]; //Feather
 			set Zeny, Zeny - .@i[4];
 			getitem .@i[1],1; //Makeover_Brush,Paint_Brush
 			close;
 		}
-		mes "For blush to "+((.@i[0] == 1)?"make up":"paint");
+		mes "For brush to "+((.@i[0] == 1)?"make up":"paint");
 		mes "you need "+.@i[2]+" Bamboo Cut,";
 		mes .@i[3]+" Feather, and "+.@i[0]+"00,000 zeny.";
 		close;

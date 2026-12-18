@@ -105,7 +105,7 @@
 		case 3:// HD
 			if (.@equip_refine < 7) {
 				mes "[Shadow Blacksmith]";
-				mes "HD Ore can only used for +7 or higher refine level items.";
+				mes "HD Ore can only be used for +7 or higher refine level items.";
 				close;
 			}
 			.@hoihoi = 1;

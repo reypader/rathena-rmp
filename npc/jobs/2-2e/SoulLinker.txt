@@ -140,7 +140,7 @@ morocc_in,174,30,6	script	Kid#link1	716,{
 				mes "with the spirits' power. Also,";
 				mes "depending on your skills as";
 				mes "a Soul Linker, you can only";
-				mes "endow other characters of certain job classes with enchanced power.";
+				mes "endow other characters of certain job classes with enhanced power.";
 				next;
 				mes "[Kid]";
 				mes "You'll have to enter";
@@ -170,7 +170,7 @@ morocc_in,174,30,6	script	Kid#link1	716,{
 				next;
 				mes "[Kid]";
 				mes "Now bring me";
-				mes "^0000FF1 3 Carat Diamond^000000,";
+				mes "^0000FF1 3carat Diamond^000000,";
 				mes "^0000FF1 Immortal Heart^000000 and";
 				mes "^0000FF1 Witherless Rose^000000.";
 				mes "And try not to make me";
@@ -189,7 +189,7 @@ morocc_in,174,30,6	script	Kid#link1	716,{
 				mes "[Kid]";
 				mes "You're back, eh?";
 				mes "So did you bring";
-				mes "^0000FF1 3 Carat Diamond^000000,";
+				mes "^0000FF1 3carat Diamond^000000,";
 				mes "^0000FF1 Immortal Heart^000000 and";
 				mes "^0000FF1 Witherless Rose^000000.";
 				mes "like I asked you to?";
@@ -235,7 +235,7 @@ morocc_in,174,30,6	script	Kid#link1	716,{
 					mes "I know I just told you";
 					mes "what we need, but I'm";
 					mes "going to remind you again:";
-					mes "^0000FF1 3 Carat Diamond^000000,";
+					mes "^0000FF1 3carat Diamond^000000,";
 					mes "^0000FF1 Immortal Heart^000000 and";
 					mes "^0000FF1 Witherless Rose^000000.";
 					close;
@@ -341,7 +341,7 @@ OnTouch_:
 			mes "[Maia]";
 			mes "Hm? How did you come";
 			mes "here? You're not qualified";
-			mes "for this ceremony yet. Come,I will bring you back to Morocc...";
+			mes "for this ceremony yet. Come, I will bring you back to Morocc...";
 			close2;
 			warp "morocc",157,47;
 			end;
@@ -499,7 +499,7 @@ job_soul,30,35,6	script	Monk Spirit#link4	827,{
 		mes "Who am I...?";
 		mes "I think... I think";
 		mes "it would be best if";
-		mes "you spoke to Maya first...";
+		mes "you spoke to Maia first...";
 		mes "Who and what I am requires";
 		mes "a complicated explanation...";
 		close;
@@ -559,7 +559,7 @@ job_soul,30,25,7	script	Sage Spirit#link5	754,{
 		mes "[Sage Spirit]";
 		mes "I died, but I was never able";
 		mes "to pass on to the next world.";
-		mes "I still want to use my abilities.I want to use my knowledge";
+		mes "I still want to use my abilities. I want to use my knowledge";
 		mes "to build what pleases me,";
 		mes "and to destroy as I please.";
 		next;
@@ -600,7 +600,7 @@ job_soul,25,30,5	script	Alchemist Spirit#link7	744,{
 	}
 	else if (SOUL_Q > 2) {
 		mes "[Alchemist Spirit]";
-		mes "Without exagerrating, I was";
+		mes "Without exaggerating, I was";
 		mes "the fastest Alchemist in my";
 		mes "time. In fact, I may even be";
 		mes "the fastest Alchemist ever.";

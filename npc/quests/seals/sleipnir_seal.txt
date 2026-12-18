@@ -28,7 +28,7 @@ yuno,164,200,4	script	Noyee#G	101,{
 		mes "The same kind of Armor will have the same Defense. However, if an Armor has a slot, you can insert a Monster Card which will add an enhancement to that armor.";
 		next;
 		mes "[Noyee]";
-		mes "Both Monster Cards and Slotted Armors are rarely dropped by monsters, and are thus valuable commodies.";
+		mes "Both Monster Cards and Slotted Armors are rarely dropped by monsters, and are thus valuable commodities.";
 		close;
 	}
 	else {
@@ -144,7 +144,7 @@ que_god01,98,98,4	script	Manager#G	69,{
 		else if (god_sl_1 < 10) {
 			cutin "god_kukur03",2;
 			mes "[Cukure]";
-			mes "It's really difficult to managing a laboratory. Rival labs always try to entice our staff away or interrupt our progress.";
+			mes "It's really difficult to manage a laboratory. Rival labs always try to entice our staff away or interrupt our progress.";
 			next;
 			mes "[Cukure]";
 			mes "And because of this job, it's really hard for me to enjoy";
@@ -203,7 +203,7 @@ que_god01,98,98,4	script	Manager#G	69,{
 				announce "The 1st seal of [Sleipnir] has appeared.",bc_all;
 			else if ($God1 == $@god_check2) {
 				if ($God1 == $@god_check2 && $God2 == $@god_check2 && $God3 == $@god_check2 && $God4 == $@god_check2)
-					announce "our seals have been released at the same time with the seal of [Sleipnir].",bc_all;
+					announce "Four seals have been released at the same time with the seal of [Sleipnir].",bc_all;
 				else
 					announce "The 1st seal of [Sleipnir] has been released.",bc_all;
 			}
@@ -597,7 +597,7 @@ que_god01,66,125,6	script	Researcher#G1	89,{
 					mes "of which it is composed.";
 					next;
 					mes "[Hallandaute]";
-					mes "It looks and feels like steel,but extreme heat and cold don't affect it. It also cannot be dented by any kind of impact or force I can apply to it.";
+					mes "It looks and feels like steel, but extreme heat and cold don't affect it. It also cannot be dented by any kind of impact or force I can apply to it.";
 					next;
 					mes "[Hallandaute]";
 					mes "Sometimes, I find that the Wheel of the Unknown resonates with certain objects, but I haven't got it to occur all of the time.";
@@ -923,7 +923,7 @@ que_god01,55,47,3	script	Researcher#G3	803,{
 				mes "I'm not sure if I can actually produce it or not, but we can at least give this experiment a try.";
 				next;
 				mes "[Kurdt]";
-				mes "Basically, you and collect things like 'Fish Scales' or Fish Tails,' basically anything you can obtain from marine life.";
+				mes "Basically, you can collect things like 'Fish Scales' or 'Fish Tails,' basically anything you can obtain from marine life.";
 				next;
 				mes "[Kurdt]";
 				mes "I don't need a";
@@ -1175,7 +1175,7 @@ que_god01,14,47,3	script	Researcher#G4	713,{
 				mes "You must be the new assistan--^333333*Aaachoo!^000000 Ehhm, ^333333*Sniff sniff*^000000 I'm sorry. As you can see, I'm feeling a little bit under the weather.";
 				next;
 				mes "[Pavel]";
-				mes "It's good to know that you're help to help me. But ^333333*Achoooo! Sniff Sniff*^000000";
+				mes "It's good to know that you're here to help me. But ^333333*Achoooo! Sniff Sniff*^000000";
 				next;
 				mes "[Pavel]";
 				mes "Anyway, go look at --^333333*Aaachooo!*^000000 that ^333333*Achoooo!*^000000 thing... ^333333*Sniff sniff*^000000";
@@ -1207,7 +1207,7 @@ que_god01,14,47,3	script	Researcher#G4	713,{
 				mes "Not only that ^333333*Sniff sniff* letters are not just engraved. ^333333*AAAACHOO!*^000000 Something covers the ^333333*Cough*^000000 surface.";
 				next;
 				mes "[Pavel]";
-				mes "I must ^333333*Cough cough*^000000 remove the device for so that I can ^333333*Cough cough*^000000 investigate this further ^333333*Sniff*^000000 Butjust look at me. I'm a wreck. I can't even ^333333*AAAACHOO!*^000000 ...talk.";
+				mes "I must ^333333*Cough cough*^000000 remove the device for so that I can ^333333*Cough cough*^000000 investigate this further ^333333*Sniff*^000000 But just look at me. I'm a wreck. I can't even ^333333*AAAACHOO!*^000000 ...talk.";
 				next;
 				mes "[Pavel]";
 				mes "^333333*Sniff sniff*^000000";
@@ -1436,7 +1436,7 @@ payon,79,171,4	script	Friar#G5	95,{
 					case 1:
 						mes "[Lania]";
 						mes "I must have";
-						mes "misunderstood me.";
+						mes "misunderstood you.";
 						mes "However, feel free";
 						mes "to ask me for help";
 						mes "if you ever need it.";
@@ -1594,7 +1594,7 @@ payon,79,171,4	script	Friar#G5	95,{
 						mes "Although the stranger's skills were great, his horse greatly sped up the rampart reconstruction. This was the legendary magical horse, Svadilfari.";
 						next;
 						mes "[Lania]";
-						mes "The gods grew more anxious as the wall would soon be completed before the alloted six months were up. The Asgardians soon grew very angry with Loki.";
+						mes "The gods grew more anxious as the wall would soon be completed before the allotted six months were up. The Asgardians soon grew very angry with Loki.";
 						next;
 						mes "[Lania]";
 						mes "Despite this, Loki remained calm and assured the gods that he had a plan. The gods distrusted his craftiness, and grew desperate as the stranger's work speedily progressed.";
@@ -1625,7 +1625,7 @@ payon,79,171,4	script	Friar#G5	95,{
 							break;
 						}
 						mes "[Lania]";
-						mes "In their curiosity, the gods decided to investigate Savdilfari's disappearance. ";
+						mes "In their curiosity, the gods decided to investigate Svadilfari's disappearance. ";
 						next;
 						mes "[Lania]";
 						mes "Surprisingly,";
