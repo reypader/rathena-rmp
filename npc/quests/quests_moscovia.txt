@@ -345,7 +345,7 @@ moscovia,135,49,5	script	Mr. Ibanoff#npc	4_M_RUSBALD,{
 			mes "[Mr. Ibanoff]";
 			mes "What did you think?";
 			mes "Next... Let's talk about";
-			mes "the haunting of a Goblin mob...!";
+			mes "the hunting of a Goblin mob...!";
 			if (isbegin_quest(18102))
 				changequest 18102,18103;
 			else if (isbegin_quest(18101))
@@ -366,7 +366,7 @@ moscovia,135,49,5	script	Mr. Ibanoff#npc	4_M_RUSBALD,{
 			mes "[Mr. Ibanoff]";
 			mes "Ok, this time I'll talk";
 			mes "about the bloody fight at the";
-			mes "haunting of a Goblin mob...";
+			mes "hunting of a Goblin mob...";
 			next;
 			mes "You see...";
 			next;
@@ -481,7 +481,7 @@ moscovia,135,49,5	script	Mr. Ibanoff#npc	4_M_RUSBALD,{
 		next;
 		if (countitem(7167) > 9 && countitem(7317) > 9 && countitem(7325) > 4 && countitem(7312) > 9) {
 			mes "[Mr. Ibanoff]";
-			mes "Oh! You got the all materials.";
+			mes "Oh! You got all the materials.";
 			mes "It's enough.";
 			next;
 			delitem 7167,10;	// Mystery_Iron_Bit
@@ -833,7 +833,7 @@ moscovia,135,49,5	script	Mr. Ibanoff#npc	4_M_RUSBALD,{
 	mes "getting too rugged.";
 	next;
 	mes "[Mr. Ibanoff]";
-	mes "When the sea calmes down a bit,";
+	mes "When the sea calms down a bit,";
 	mes "you can come back. We can't depart";
 	mes "right now.";
 	close;
@@ -1194,7 +1194,7 @@ mosk_fild01,86,104,3	script	Aged Stranger#npc	4_M_GUSLIMAN,{
 	}
 	if (mos_whale_edq == 13) {
 		mes "[Aged Stranger]";
-		mes "Oh, your awake.";
+		mes "Oh, you're awake.";
 		mes "How do you feel? Are you ok??";
 		next;
 		mes "["+strcharinfo(0)+"]";
@@ -1688,10 +1688,10 @@ mosk_fild01,86,104,3	script	Aged Stranger#npc	4_M_GUSLIMAN,{
 	}
 	mes "[Aged Stranger]";
 	mes "Good. I will go to the place";
-	mes "right way.";
+	mes "right away.";
 	next;
 	soundeffect "mos_gusli1.wav",0;
-	mes "A old man started to play a instrument";
+	mes "An old man started to play an instrument";
 	mes "closing his eyes.";
 	mes "And then he didn't any answer so, looks like";
 	mes "falling down to only his world.";
@@ -2044,7 +2044,7 @@ mosk_in,131,92,3	script	Csar Alexsay III#npc	4_M_RUSKING,7,7,{
 	} else if (mos_whale_edq < 16) {
 		mes "[Csar Alexsay III]";
 		mes "Welcome to Moscovia!";
-		mes "I am the ruler, Csar Aleksay III, of Moscovia.";
+		mes "I am the ruler, Csar Alexsay III, of Moscovia.";
 		next;
 		mes "[Csar Alexsay III]";
 		mes "Go back to your hometown and talk about the beauty of Moscovia! Talk about my great government to all the people of the lands!";
@@ -2129,7 +2129,7 @@ mosk_in,131,92,3	script	Csar Alexsay III#npc	4_M_RUSKING,7,7,{
 		mes "[Prime Minister Dmitree]";
 		mes "Csar... This is a foreigner...";
 		mes "No disrespect was meant to you.";
-		mes "Perhaps a little more generosity is in order?.";
+		mes "Perhaps a little more generosity is in order?";
 		next;
 		mes "[Csar Alexsay III]";
 		mes "No way! If the story is not true, many other foreign travelers who pass by this land will disrespect me like this... What would you have me do?";
@@ -2366,7 +2366,7 @@ mosk_in,131,92,3	script	Csar Alexsay III#npc	4_M_RUSKING,7,7,{
 	} else if (mos_whale_edq == 40) {
 		mes "[Csar Alexsay III]";
 		mes "Um... You are a traveler as I saw.";
-		mes "If you have special things, don't interfere my rest.";
+		mes "If you have special things, don't interfere with my rest.";
 		close;
 	} else if (mos_whale_edq == 41) {
 		mes "[Csar Alexsay III]";
@@ -2522,7 +2522,7 @@ mosk_in,127,89,3	script	Prime Minister Dmitree#m	4_M_RUSMAN1,{
 	}
 	if (mos_whale_edq < 16) {
 		mes "[Prime Minister Dmitree]";
-		mes "You are a foreign traveler. This is the Moscovia Palace, home of Csar Aleksay the Third. Extending your every courtesy here... is not bad manners.";
+		mes "You are a foreign traveler. This is the Moscovia Palace, home of Csar Alexsay the Third. Extending you every courtesy here... is not bad manners.";
 		close;
 	} else if (mos_whale_edq == 16) {
 		mes "[Prime Minister Dmitree]";
@@ -2576,7 +2576,7 @@ mosk_in,127,89,3	script	Prime Minister Dmitree#m	4_M_RUSMAN1,{
 		close;
 	} else if (mos_whale_edq == 40) {
 		mes "[Prime Minister Dmitree]";
-		mes "What's up? Dear Chare is taking a rest.";
+		mes "What's up? Dear Csar is taking a rest.";
 		mes "If you have nothing special, go out.";
 		close;
 	} else if (mos_whale_edq == 41) {
@@ -2587,7 +2587,7 @@ mosk_in,127,89,3	script	Prime Minister Dmitree#m	4_M_RUSMAN1,{
 	}
 	mes "[Prime Minister Dmitree]";
 	mes "You are a foreign traveler. This is a palace";
-	mes "which lives Alexei the Third.";
+	mes "which lives Alexsay the Third.";
 	mes "Extend you every courtesy don't not bad manner.";
 	close;
 }
@@ -3107,7 +3107,7 @@ mosk_in,205,268,3	script	Fire pot#mos	HIDDEN_NPC,{
 	} else if (mos_swan == 1) {
 		mes "- It's a fire pot that is used when Gallina bakes hotcakes.";
 		mes "It seems that this has not been used for a long time.";
-		mes "I think I should ask his family where he might have fun off to -";
+		mes "I think I should ask his family where he might have run off to -";
 		mos_swan = 2;
 		close;
 	} else if (mos_swan < 11) {
@@ -3238,7 +3238,7 @@ mosk_in,205,268,3	script	Fire pot#mos	HIDDEN_NPC,{
 		close;
 	} else if (mos_swan == 24) {
 		mes "["+strcharinfo(0)+"]";
-		mes "Hey, Mikhail. I've got the paste!.";
+		mes "Hey, Mikhail. I've got the paste!";
 		next;
 		mes "[Mikhail]";
 		mes "......Really? are you serious?";
@@ -3272,7 +3272,7 @@ mosk_in,205,268,3	script	Fire pot#mos	HIDDEN_NPC,{
 		mes "OK, I will!";
 		next;
 		mes "["+strcharinfo(0)+"]";
-		mes "Hoohoo, you're good boy.";
+		mes "Hoohoo, you're a good boy.";
 		next;
 		mes "[Mikhail]";
 		mes "Now I'm gonna give this back to Mom.";
@@ -3467,18 +3467,18 @@ mosk_in,141,212,3	script	Pub Owner#mos	4_M_RUSBALD,{
 		mes "[Pub Owner]";
 		mes "We've got another wanderer here";
 		mes "Welcome to our pub.";
-		mes "I'm Alexandre of ^3131FF'Pub Stream'^000000. You can call me 'Sasha'.";
+		mes "I'm Alexandre of ^3131FF'Stream Pub'^000000. You can call me 'Sasha'.";
 		next;
 		if(select("Ask him about Mikhail.:Order a drink.") == 1) {
 			mes "["+strcharinfo(0)+"]";
 			mes "Sasha, has a little boy called 'Mikhail' came here?";
 			next;
 			mes "[Pub Owner]";
-			mes "Are you talking about the cute little boy? Yes he has came here.";
-			mes "He looked pale and needed a high-strength adhesive .";
+			mes "Are you talking about the cute little boy? Yes he has come here.";
+			mes "He looked pale and needed a high-strength adhesive.";
 			next;
 			mes "["+strcharinfo(0)+"]";
-			mes "So what did you say ?";
+			mes "So what did you say?";
 			next;
 			mes "[Pub Owner]";
 			mes "I don't know well about that thing.";
@@ -3505,7 +3505,7 @@ mosk_in,141,212,3	script	Pub Owner#mos	4_M_RUSBALD,{
 		mes "Although you may be an experienced adventurer, you look so young.";
 		mes "I recommend you these drinks. Which one will you take?";
 		next;
-		.@j = select("Milk - 1000z:Sticky_Herb juice - 1000z:They are all expensive!") - 1;
+		.@j = select("Milk - 1000z:Apple Juice - 1000z:They are all expensive!") - 1;
 		if (.@j == 2) {
 			mes "[Pub Owner]";
 			mes "Hahaha, too much for you eh cheapskate.";
@@ -3575,7 +3575,7 @@ mosk_in,141,212,3	script	Pub Owner#mos	4_M_RUSBALD,{
 		mes "Well, do you have some stories for me? or you've got something to ask me.";
 		mes "I recommend you those drinks.";
 		next;
-		.@s = select( "Milk - 1000z:Apple juice - 1000z:They are all expensive!" );
+		.@s = select( "Milk - 1000z:Apple Juice - 1000z:They are all expensive!" );
 		if (.@s == 3) {
 			mes "[Pub Owner]";
 			mes "Hahaha, Here is the sightseeing place.";
@@ -3639,7 +3639,7 @@ mosk_in,147,202,3	script	Victor#mos	4_M_RUSMAN2,{
 		next;
 		mes "[Victor]";
 		mes "Pardon? You're drinking too.";
-		mes "Ok, it's lonely to drink alone. I but I've gotten used to it.";
+		mes "Ok, it's lonely to drink alone. but I've gotten used to it.";
 		next;
 		mes "[Victor]";
 		mes "Well, tell me what you have on your mind. I'm listening.";
@@ -3716,7 +3716,7 @@ mosk_in,147,202,3	script	Victor#mos	4_M_RUSMAN2,{
 		mes "If you go deep into its forest, you can find a swamp where sticky weeds are growing.";
 		next;
 		mes "[Victor]";
-		mes "The way to go there is full of danger. Do think that a timid boy like Mikhail can go there?";
+		mes "The way to go there is full of danger. Do you think that a timid boy like Mikhail can go there?";
 		close;
 	} else if (mos_swan == 12) {
 		mes "[Victor]";
@@ -3882,7 +3882,7 @@ mosk_dun03,153,90,3	script	Bubbling Swamp#mos1	CLEAR_NPC,{
 //----------------------------------------------------------------------------
 mosk_in,211,259,5	script	Larissa#mos_01	4_F_RUSWOMAN2,{
 	if ((MaxWeight-Weight) < 2000) {
-		mes "- Please stop here !! -";
+		mes "- Please stop here!! -";
 		mes "- You're carrying too many items -";
 		mes "- Please try again -";
 		mes "- after using the kafra service -";
@@ -4024,7 +4024,7 @@ mosk_in,211,259,5	script	Larissa#mos_01	4_F_RUSWOMAN2,{
 			mes "It's still not enough. You need to get all of the things that we don't have now.";
 			next;
 			mes "[Larissa]";
-			mes "I need ^4d4dff1 old frying pan , 2 bottles of milk , 2 white potion, 1 cheese, 1 Trunk, 1 Honey ^000000.";
+			mes "I need ^4d4dff1 old frying pan, 2 bottles of milk, 2 white potion, 1 cheese, 1 Trunk, 1 Honey ^000000.";
 			mes "We can bake our pancake when we get all of those.";
 			close;
 		}
@@ -4126,7 +4126,7 @@ OnTouch:
 			case 1:
 				mes "- You take one of acorns out and hold it out to the squirrel. -";
 				next;
-				mes "- It cocked it's ears up and begins to nibble the acorn quickly. -";
+				mes "- It cocked its ears up and begins to nibble the acorn quickly. -";
 				next;
 				mes "- It makes a crunching sound -";
 				mes "- It makes a crunching sound -";
@@ -4244,7 +4244,7 @@ mosk_in,215,46,5	script	Baba Yaga, the Horrible	4_F_BABAYAGA,7,7,{
 		if(select("A present?:I don't need.") == 1) {
 			mes "[Baba Yaga, the Horrible]";
 			mes "Yes, if you let me live";
-			mes "I will give you the Yaga Pestles";
+			mes "I will give you the Yaga's Pestles";
 			mes "Aren't you gathering them?";
 			next;
 			select("I don't need them anymore.");
@@ -4469,7 +4469,7 @@ mosk_in,215,46,5	script	Baba Yaga, the Horrible	4_F_BABAYAGA,7,7,{
 			mes "[Baba Yaga, the Horrible]";
 			mes "^ff000020 Grasshopper's Legs,";
 			mes "5 Spawn,";
-			mes "20 Wing Of Red Bat,";
+			mes "20 Wings Of Red Bat,";
 			mes "10 Sticky Mucus,";
 			mes "10 Witched Starsand^000000...";
 			next;
@@ -4489,7 +4489,7 @@ mosk_in,215,46,5	script	Baba Yaga, the Horrible	4_F_BABAYAGA,7,7,{
 			mes "[Baba Yaga, the Horrible]";
 			mes "^ff000020 Grasshopper's Legs,";
 			mes "5 Spawn,";
-			mes "20 Wing Of Red Bat,";
+			mes "20 Wings Of Red Bat,";
 			mes "10 Witched Starsand^000000...";
 			next;
 			mes "[Baba Yaga, the Horrible]";
@@ -4596,7 +4596,7 @@ mosk_in,215,46,5	script	Baba Yaga, the Horrible	4_F_BABAYAGA,7,7,{
 		mes "20 Wings Of Red Bat";
 		if (mos_nowinter == 6)
 			mes "10 Sticky Mucus,";
-		mes "10 Witch Starsand^000000...";
+		mes "10 Witched Starsand^000000...";
 		next;
 		mes "[Baba Yaga, the Horrible]";
 		mes "^ff000010 Fine Grit,";
@@ -4887,7 +4887,7 @@ OnTouch:
 			mes "No. They are...";
 			next;
 			mes "[Baba Yaga, the Horrible]";
-			mes "You have our Yaga Pestles!";
+			mes "You have our Yaga's Pestles!";
 			mes "You have so many of them...";
 			next;
 			mes "[Baba Yaga, the Horrible]";
@@ -4900,7 +4900,7 @@ OnTouch:
 				mes "Hohoho~";
 				mes "You cannot beat my friends!";
 				mes "I don't know where you got";
-				mes "those Yaga Pestles, but";
+				mes "those Yaga's Pestles, but";
 				mes "give them back to me!";
 				delitem 7762, rand(1,20);
 			}
@@ -5031,9 +5031,9 @@ mosk_in,217,45,0	script	#book_russia	HIDDEN_NPC,{
 		mes "looking at the night sky.";
 		mes "Second the pretty mass of earth,";
 		mes "slipping through even when watered.";
-		mes "You should check if it's smell has changed.";
+		mes "You should check if its smell has changed.";
 		mes "Then stir it well 15 times.";
-		mes "It's color will change.";
+		mes "Its color will change.";
 		mes "The final ingredients will be those";
 		mes "that contain heat.";
 		mes "You must follow the order.";
@@ -5120,9 +5120,9 @@ mosk_in,217,45,0	script	#book_russia	HIDDEN_NPC,{
 			mes "looking at the night sky.";
 			mes "Second the pretty mass of earth,";
 			mes "slipping through even when watered.";
-			mes "You should check if it's smell has changed.";
+			mes "You should check if its smell has changed.";
 			mes "Then stir it well 15 times.";
-			mes "It's color will change.";
+			mes "Its color will change.";
 			mes "The final ingredients will be those";
 			mes "that contain heat.";
 			mes "You must follow the order.";
@@ -5160,9 +5160,9 @@ mosk_in,217,45,0	script	#book_russia	HIDDEN_NPC,{
 		mes "looking at the night sky.";
 		mes "Second the pretty mass of earth,";
 		mes "slipping through even when watered.";
-		mes "You should check if it's smell has changed.";
+		mes "You should check if its smell has changed.";
 		mes "Then stir it well 15 times.";
-		mes "It's color will change.";
+		mes "Its color will change.";
 		mes "The final ingredients will be those";
 		mes "that contain heat.";
 		mes "You must follow the order.";
@@ -5197,7 +5197,7 @@ mosk_in,221,43,0	script	#bowl	HIDDEN_NPC,{
 	mes "with it.";
 	mes "Well, let's get it started.-";
 	next;
-	setarray .@menu$[0], "Powder Of Wing Of Bat","Liquid Of Spawn","Grasshopper's Leg","Starsand Of Witch","Fine Grit";
+	setarray .@menu$[0], "Powder Of Wing Of Bat","Liquid Of Spawn","Grasshopper's Leg","Witched Starsand","Fine Grit";
 	.@implode$ = implode( .@menu$,":" );
 	while( .@nankai < 3 ) {
 		mes "-Something is still being boiled in the pot.";
@@ -5286,7 +5286,7 @@ mosk_in,221,43,0	script	#bowl	HIDDEN_NPC,{
 			.@nankai++;
 			mes "-I put the "+ .@menu$[.@m] +" in the pot.";
 			if (.@m <= 2)
-				mes "It's smell drastically changes.-";
+				mes "Its smell drastically changes.-";
 			else
 				mes "Its "+ ( .@w ? "smell" : "color" ) +" slightly changes.-";
 			break;
@@ -5429,7 +5429,7 @@ mosk_in,221,43,0	script	#bowl	HIDDEN_NPC,{
 					} else if (.@input == 0)
 						mes "-I won't stir it up.-";
 					else if (.@input > 100) {
-						mes "-It won't be to";
+						mes "-It won't be able to";
 						mes "stir so many times.";
 						mes "Let me think again.-";
 					} else {
@@ -5658,7 +5658,7 @@ moscovia,255,203,3	script	A Little Boy#mos4	4_M_RUSCHILD,{
 			mes "[Vasili]";
 			mes "Will you go to slay the dragon,";
 			mes "that breathes fire and can";
-			mes "exterminates 10 men by flapping";
+			mes "exterminate 10 men by flapping";
 			mes "its wings once?";
 			close;
 		}
@@ -5685,7 +5685,7 @@ moscovia,204,188,5	script	A Lady#mos5	4_F_RUSWOMAN1,{
 				specialeffect2 EF_SUMMONSLAVE;
 				mes "[Katya]";
 				mes "I wish that winter never comes back and";
-				mes "I could see sunflowers everyday.";
+				mes "I could see sunflowers every day.";
 				mos_middle = 1;
 				if (mos_kid == 1 && mos_elder == 1) {
 					mos_nowinter = 11;
@@ -5815,7 +5815,7 @@ moscovia,220,172,3	script	A Young Man#mos8	4_M_RUSMAN2,{
 				specialeffect2 EF_SUMMONSLAVE;
 				mes "[Ilyav]";
 				mes "But, I don't want to in the cold winter.";
-				mes "Hu, if the weather everday was as good as lately,";
+				mes "Hu, if the weather every day was as good as lately,";
 				mes "I would like to go out a lot more.";
 				mes "I hate winter...";
 				mos_middle = 1;
@@ -5954,7 +5954,7 @@ moscovia,192,80,3	script	A Lady#mos11	4_F_RUSWOMAN1,{
 
 moscovia,211,215,5	script	A Young Man#mos12	4_M_RUSMAN1,{
 	mes "[Izlof]";
-	mes "There is a old saying,";
+	mes "There is an old saying,";
 	mes "'an opportunity is a chance.'";
 	next;
 	mes "[Izlof]";
@@ -6237,7 +6237,7 @@ moscovia,211,93,3	script	Irina#edq	4_F_RUSCHILD,{
 	}
 	mes "[Irina]";
 	mes "Hello, foreign traveler!";
-	mes "Have you had good day";
+	mes "Have you had a good day";
 	mes "in Moscovia?";
 	next;
 	mes "[Irina]";
@@ -6291,7 +6291,7 @@ moscovia,211,93,3	script	Irina#edq	4_F_RUSCHILD,{
 	mes "[Irina]";
 	mes "If you bring the materials,";
 	mes "we can make one immediately!";
-	mes "The materials are: ^0000FFNine Tails 20, Yarn 10, Soft Silk 10, Sea-otter Fur 20, Spool 1^000000.";
+	mes "The materials are: ^0000FFNine Tails 20, Yarn 10, Soft Silk 10, Sea-Otter Fur 20, Spool 1^000000.";
 	if (isbegin_quest(18121) == 0)
 		setquest 18121;
 	next;
@@ -6332,7 +6332,7 @@ moscovia,211,93,3	script	Irina#edq	4_F_RUSCHILD,{
 	mes "will make a Shafka immediately.";
 	next;
 	mes "[Irina]";
-	mes "The materials are: ^0000FFNine Tails 20, Yarn 10, Soft Silk 10, Sea-otter Fur 20, Spool 1^000000.";
+	mes "The materials are: ^0000FFNine Tails 20, Yarn 10, Soft Silk 10, Sea-Otter Fur 20, Spool 1^000000.";
 	close;
 }
 
@@ -6397,7 +6397,7 @@ mosk_fild02,198,252,3	script	Sage#rus01	4_M_SAGE_C,{
 		mes "After the passing of winter, the summer weather has made the forest dense and the air so warm. My favorite season will always be summer.";
 		next;
 		mes "[Sage]";
-		mes "But, don't forget that you should still be careful. Lots of adventurers were lost in the forst in front of us.";
+		mes "But, don't forget that you should still be careful. Lots of adventurers were lost in the forest in front of us.";
 		next;
 		mes "["+ strcharinfo(0) +"]";
 		mes "Have any of the adventurers returned?";
@@ -6418,7 +6418,7 @@ mosk_fild02,198,252,3	script	Sage#rus01	4_M_SAGE_C,{
 	mes "After the passing of winter, the summer weather has made the forest dense and the air so warm. My favorite season will always be summer.";
 	next;
 	mes "[Sage]";
-	mes "But, don't forget that you should still be careful. Lots of adventurers were lost in the forst in front of us.";
+	mes "But, don't forget that you should still be careful. Lots of adventurers were lost in the forest in front of us.";
 	next;
 	mes "[Sage]";
 	mes "Only one has come back and told me of a mysterious stone, where the road splits into three, that curses those who touch it so I've been keeping away from it.";
@@ -6566,7 +6566,7 @@ mosk_dun01,167,160,3	script	Gray Wolf#rus03	4_RUS_DWOLF,{
 		percentheal -50,0;
 		next;
 		mes "- The Gray Wolf attacks you -";
-		mes "- with it's claws and jumps -";
+		mes "- with its claws and jumps -";
 		mes "- into the bushes behind you!! -";
 		donpcevent "Gray Wolf#rus03::OnDisable";
 		close2;
@@ -6681,7 +6681,7 @@ mosk_dun01,45,259,0	script	Wall#rus04	HIDDEN_NPC,{
 		mes "Ah, hold on. Who is Koshei and who is talking?";
 		next;
 		mes "[Girl's Voice]";
-		mes "Koshei.. He is an immortal and endless evil. I fought against him a long tim ago. After a fierce fight, I had to seal him in the darkness because he is immortal.";
+		mes "Koshei.. He is an immortal and endless evil. I fought against him a long time ago. After a fierce fight, I had to seal him in the darkness because he is immortal.";
 		next;
 		mes "[Girl's Voice]";
 		mes "And as a result I became imprisoned in this wall.";
@@ -6762,7 +6762,7 @@ mosk_dun01,45,259,0	script	Wall#rus04	HIDDEN_NPC,{
 		next;
 		if (rhea_rus_ring > 8 && rhea_rus_hair > 8 && rhea_rus_quiz > 29) {
 			mes "["+ strcharinfo(0) +"]";
-			mes "I collected every meterial for the key, But have not yet got the key...";
+			mes "I collected every material for the key, But have not yet got the key...";
 			next;
 			mes "[Girl's Voice]";
 			mes "Go to Moscovia and find the keymaker.";
@@ -6790,7 +6790,7 @@ mosk_dun01,45,259,0	script	Wall#rus04	HIDDEN_NPC,{
 			next;
 			mes "[Girl's Voice]";
 			mes "Listen very carefully!";
-			mes "Left the key up, and shout '^0000ffThe Free wind blows and gets you wherever you want^000000'.";
+			mes "Lift the key up, and shout '^0000ffThe Free wind blows and gets you wherever you want^000000'.";
 			next;
 			input .@input$;
 			if (.@input$ == "The Free wind blows and gets you wherever you want") {
@@ -6982,7 +6982,7 @@ mosk_dun01,45,259,0	script	Wall#rus04	HIDDEN_NPC,{
 		}
 		mes "- The wounds and -";
 		mes "- curses on her body -";
-		mes "- are removed !! -";
+		mes "- are removed!! -";
 		specialeffect EF_ABSORBSPIRITS,AREA,"Maria Morebna#rus46";
 		next;
 		mes "["+ strcharinfo(0) +"]";
@@ -7020,7 +7020,7 @@ mosk_dun01,45,259,0	script	Wall#rus04	HIDDEN_NPC,{
 		next;
 		mes "[Maria Morebna]";
 		mes "Ah, did I...?!";
-		mes "You saved me. I really appreicate it. Thank you for helping us fight against Koshei.";
+		mes "You saved me. I really appreciate it. Thank you for helping us fight against Koshei.";
 		next;
 		mes "[Maria Morebna]";
 		mes "And you, Gray Wolf.. Thank you for protecting me while I was helpless.";
@@ -7286,7 +7286,7 @@ moscovia,178,127,0	script	The Blacksmith#rus06	1_M_SMITH,{
 			mes "Ah?! This is?!!";
 			next;
 			mes "[The Blacksmith]";
-			mes "Strong Steel Boots!";
+			mes "Strong Iron Boots!";
 			next;
 			mes "["+ strcharinfo(0) +"]";
 			mes "The Golden!!.........................";
@@ -7296,7 +7296,7 @@ moscovia,178,127,0	script	The Blacksmith#rus06	1_M_SMITH,{
 			mes "Bahaha~ Didn't I tell you? A long journey awaits you. These boots will help you on your long journey.";
 			next;
 			mes "[The Blacksmith]";
-			mes "When they have worn out, you will know that your journey is near it's end.";
+			mes "When they have worn out, you will know that your journey is near its end.";
 			next;
 			mes "[The Blacksmith]";
 			mes "^ff0000You must always wear these boots while gathering the materials for the 'Golden Key'.^000000";
@@ -7340,7 +7340,7 @@ moscovia,178,127,0	script	The Blacksmith#rus06	1_M_SMITH,{
 				mes "You did your best until your boots were worn out, didn't you?";
 				next;
 				mes "["+ strcharinfo(0) +"]";
-				mes "Yes, you know, it's not very comfortable walking around in Steel boots all day!";
+				mes "Yes, you know, it's not very comfortable walking around in Iron Boots all day!";
 				next;
 				mes "[The Blacksmith]";
 				mes "Bahaha~ Ok, well done.";
@@ -7366,7 +7366,7 @@ moscovia,178,127,0	script	The Blacksmith#rus06	1_M_SMITH,{
 				mes "Bah ram y--- wait that's uh something else...";
 				next;
 				mes "[The Blacksmith]";
-				mes "'^ff0000Spellshield Protection^000000.";
+				mes "'^ff0000Spellshield Protection^000000'.";
 				specialeffect2 EF_ABSORBSPIRITS;
 				next;
 				mes "[The Blacksmith]";
@@ -7379,14 +7379,14 @@ moscovia,178,127,0	script	The Blacksmith#rus06	1_M_SMITH,{
 					delitem 2430,1;
 				else {
 					mes "The forest is dangerous. Be very careful in there!";
-					mes "Ah, and your steel boots..?";
+					mes "Ah, and your Iron Boots..?";
 					next;
 					mes "[The Blacksmith]";
 					mes "Where are they?";
 					close;
 				}
 				mes "The forest is dangerous. Be very careful in there!";
-				mes "Ah and you shouldn't be needing those Steel Boots anymore. Good luck!";
+				mes "Ah and you shouldn't be needing those Iron Boots anymore. Good luck!";
 				rhea_rus_main = 9;
 				// changequest 8142,8158;
 				close;
@@ -7467,7 +7467,7 @@ moscovia,178,127,0	script	The Blacksmith#rus06	1_M_SMITH,{
 moscovia,206,81,0	script	Vassili Grandpapa#rus07	4_M_05,{
 	if ((MaxWeight-Weight) < 3500) {
 		mes "[Vassili Grandpapa]";
-		mes "Why are you carring that much?";
+		mes "Why are you carrying that much?";
 		mes "Are you training for something?";
 		close;
 	}
@@ -7547,7 +7547,7 @@ moscovia,206,81,0	script	Vassili Grandpapa#rus07	4_M_05,{
 			mes "I can still remember how happy she was when I gave it to her.";
 			next;
 			mes "[Vassili Grandpapa]";
-			mes "She disappeared soon... after Now all I have is Ryubaba. She is also pretty and smart but nothing can relieve the sadnesss in my heart from losing Mashenka...";
+			mes "She disappeared soon... after Now all I have is Ryubaba. She is also pretty and smart but nothing can relieve the sadness in my heart from losing Mashenka...";
 			rhea_rus_ring = 1;
 			// setquest 8143;
 			close;
@@ -7556,7 +7556,7 @@ moscovia,206,81,0	script	Vassili Grandpapa#rus07	4_M_05,{
 			mes "I can still remember how happy she was when I gave it to her.";
 			next;
 			mes "[Vassili Grandpapa]";
-			mes "She disappeared soon... after Now all I have is Ryubaba. She is also pretty and smart but nothing can relieve the sadnesss in my heart from losing Mashenka...";
+			mes "She disappeared soon... after Now all I have is Ryubaba. She is also pretty and smart but nothing can relieve the sadness in my heart from losing Mashenka...";
 			close;
 		} else if (rhea_rus_ring == 8) {
 			if (getequipid(EQI_SHOES) != 2429 && getequipid(EQI_SHOES) != 2430) {
@@ -7794,7 +7794,7 @@ moscovia,213,216,3	script	Ryubaba#rus08	4_F_RUSWOMAN2,{
 			emotion ET_SMILE, playerattached();
 			next;
 			mes "[Ryubaba]";
-			mes "Huhu, oh you jest. You know what you're talking about. Ah, this is a Choco drink that I have made. Give it a taste, isn't it good?";
+			mes "Huhu, oh you jest. You know what you're talking about. Ah, this is a Chocolate Drink that I have made. Give it a taste, isn't it good?";
 			rhea_rus_ring = 4;
 			getitem 573,1;// Chocolate_Drink
 			close;
@@ -7808,7 +7808,7 @@ moscovia,213,216,3	script	Ryubaba#rus08	4_F_RUSWOMAN2,{
 		} else if (rhea_rus_ring == 3) {
 			if (countitem(748) > 0 || countitem(749) > 0) {// Witherless_Rose, Frozen_Rose
 				mes "[Ryubaba]";
-				mes "What? Why are you here? You get of my...";
+				mes "What? Why are you here? You get out of my...";
 				next;
 				mes "[Ryubaba]";
 				mes "...Is that for me?";
@@ -8064,7 +8064,7 @@ moscovia,213,216,3	script	Ryubaba#rus08	4_F_RUSWOMAN2,{
 moscovia,223,210,3	script	Little Boy#rus09	4_M_RUSCHILD,{
 	if (rhea_rus_main < 8) {
 		mes "[Little Boy]";
-		mes "I will be an adventer and will marry the most beautiful bride!";
+		mes "I will be an adventurer and will marry the most beautiful bride!";
 		mes "A bride more beautiful than sister Ryubaba!";
 		close;
 	} else if (rhea_rus_main == 8) {
@@ -8073,7 +8073,7 @@ moscovia,223,210,3	script	Little Boy#rus09	4_M_RUSCHILD,{
 			mes "Hehe, you have done by her?";
 			next;
 			mes "[Little Boy]";
-			mes "Everyone knows her. She is beautiful. My borther told me that he wanted to marry her.";
+			mes "Everyone knows her. She is beautiful. My brother told me that he wanted to marry her.";
 			mes "But her temper makes people hesitate.";
 			next;
 			mes "[Little Boy]";
@@ -8120,7 +8120,7 @@ moscovia,223,210,3	script	Little Boy#rus09	4_M_RUSCHILD,{
 		}
 	}
 	mes "[Little Boy]";
-	mes "I will be an adventer and will marry the most beautiful bride!";
+	mes "I will be an adventurer and will marry the most beautiful bride!";
 	mes "A bride more beautiful than sister Ryubaba!";
 	close;
 }
@@ -8166,10 +8166,10 @@ mosk_fild02,157,233,0	script	Shepherdess#rus10	1_F_04,{
 			mes "You should check around the marsh yourself to see if you find something.";
 			next;
 			mes "[Shepherdess]";
-			mes "Ah, right! While you're searching, can you gather some Pointed Branches for me? Could you please get me ^0000ff25 Pointed Branches^000000?";
+			mes "Ah, right! While you're searching, can you gather some Sharp Branches for me? Could you please get me ^0000ff25 Sharp Branches^000000?";
 			next;
 			mes "[Shepherdess]";
-			mes "I am an excellent flute player! If you get me enough Pointed Branches, I will make a flute from them and play beautiful music for you. Please~!";
+			mes "I am an excellent flute player! If you get me enough Sharp Branches, I will make a flute from them and play beautiful music for you. Please~!";
 			rhea_rus_ring = 6;
 			// changequest 8144,8145;
 			close;
@@ -8181,13 +8181,13 @@ mosk_fild02,157,233,0	script	Shepherdess#rus10	1_F_04,{
 					close;
 				}
 				mes "[Shepherdess]";
-				mes "Wow, did you get the Pointed Branches!?";
+				mes "Wow, did you get the Sharp Branches!?";
 				next;
 				mes "[Shepherdess]";
 				mes "Ok! I will make a flute and play you the most beautiful music you've ever heard!";
 				next;
 				mes "- She begins to cut and trim -";
-				mes "- the Pointed Branches and -";
+				mes "- the Sharp Branches and -";
 				mes "- finally makes a good flute! -";
 				next;
 				mes "[Shepherdess]";
@@ -8221,7 +8221,7 @@ mosk_fild02,157,233,0	script	Shepherdess#rus10	1_F_04,{
 				mes "I've never seen this before! This doesn't feel right! You! Take this away!";
 				next;
 				mes "- ^0000ffShepherdess gives me the^000000 -";
-				mes "- ^0000ff'Pointed Wooden Flute'!!^000000 -";
+				mes "- ^0000ff'Wooden Flute'!!^000000 -";
 				delitem 7882,25;
 				rhea_rus_ring = 7;
 				getitem 7883,1;// Pointed_Wooden_Flute
@@ -8233,14 +8233,14 @@ mosk_fild02,157,233,0	script	Shepherdess#rus10	1_F_04,{
 			mes "You should check around the marsh yourself to see if you find something.";
 			next;
 			mes "[Shepherdess]";
-			mes "Ah, right! While you're searching, can you gather some Pointed Branches for me? Could you please get me ^0000ff50 Pointed Branches^000000?";
+			mes "Ah, right! While you're searching, can you gather some Sharp Branches for me? Could you please get me ^0000ff50 Sharp Branches^000000?";
 			next;
 			mes "[Shepherdess]";
-			mes "I am an excellent flute player! If you get me enough Pointed Branches, I will make a flute from them and play beautiful music for you. Please~!";
+			mes "I am an excellent flute player! If you get me enough Sharp Branches, I will make a flute from them and play beautiful music for you. Please~!";
 			close;
 		} else if (rhea_rus_ring > 6) {
 			mes "[Shepherdess]";
-			mes "I will never play a flute made from the Pointed Branches around the marsh ever again!";
+			mes "I will never play a flute made from the Sharp Branches around the marsh ever again!";
 			close;
 		}
 	}
@@ -8302,7 +8302,7 @@ moscovia,166,145,1	script	Worried Mother#rus19	4_F_RUSWOMAN3,{
 		mes "Where is she...";
 		next;
 		mes "[Worried Mother]";
-		mes "Have you heard of the bridge who drowned to death just before her wedding and became Lusalka, an aqua nymph?";
+		mes "Have you heard of the bride who drowned to death just before her wedding and became Lusalka, an aqua nymph?";
 		next;
 		mes "[Worried Mother]";
 		mes "My daughter disappeared some days ago and now i'm really worried. I hope nothing happened to her...";
@@ -8318,7 +8318,7 @@ moscovia,166,145,1	script	Worried Mother#rus19	4_F_RUSWOMAN3,{
 			mes "Where is she...";
 			next;
 			mes "[Worried Mother]";
-			mes "Have you heard of the bridge who drowned to death just before her wedding and became Lusalka, an aqua nymph?";
+			mes "Have you heard of the bride who drowned to death just before her wedding and became Lusalka, an aqua nymph?";
 			next;
 			mes "[Worried Mother]";
 			mes "My daughter disappeared some days ago and now i'm really worried. I hope nothing happened to her...";
@@ -8357,7 +8357,7 @@ moscovia,166,145,1	script	Worried Mother#rus19	4_F_RUSWOMAN3,{
 			mes "Lusalka is a good aqua nymph but is not completely harmless. Her stare will seriously hurt anyone who makes eye contact with her.";
 			next;
 			mes "[Worried Mother]";
-			mes "You must have something to protect yourself from Lusalka. '^0000ffHoly Water^000000' will protect you from Lusalka'a gaze.";
+			mes "You must have something to protect yourself from Lusalka. '^0000ffHoly Water^000000' will protect you from Lusalka's gaze.";
 			next;
 			mes "[Worried Mother]";
 			mes "And Lusalka is nocturnal. You should be able to find her from ^ff00005 pm to 6 am PST^000000.";
@@ -8375,7 +8375,7 @@ moscovia,166,145,1	script	Worried Mother#rus19	4_F_RUSWOMAN3,{
 			mes "Lusalka is a good aqua nymph but is not completely harmless. Her stare will seriously hurt anyone who makes eye contact with her.";
 			next;
 			mes "[Worried Mother]";
-			mes "You must have something to protect yourself from Lusalka. '^0000ffHoly Water^000000' will protect you from Lusalka'a gaze.";
+			mes "You must have something to protect yourself from Lusalka. '^0000ffHoly Water^000000' will protect you from Lusalka's gaze.";
 			next;
 			mes "[Worried Mother]";
 			mes "And Lusalka is nocturnal. You should be able to find her from ^ff00005 pm to 6 am PST^000000.";
@@ -8472,7 +8472,7 @@ OnTouch_:
 		next;
 		mes "- As soon as you touch the -";
 		mes "- cool damp hair, you seem -";
-		mes "- the feel the sadness within -";
+		mes "- to feel the sadness within -";
 		rhea_rus_hair = 9;
 		getitem 7878,2;
 		// // completequest 8150;
@@ -8499,14 +8499,14 @@ mosk_fild02,124,202,3	script	Lusalka#rus23	4_F_RUSGREEN,{
 	if (countitem(523)) {// Holy_Water
 		if (rhea_rus_main < 8) {
 			mes "[Lusalka]";
-			mes "...Your alive...";
+			mes "...You're alive...";
 			mes "My stare didn't...";
 			mes "What are you doing here...?";
 			close;
 		} else if (rhea_rus_main == 8) {
 			if (rhea_rus_hair < 2) {
 				mes "[Lusalka]";
-				mes "...Your alive...";
+				mes "...You're alive...";
 				mes "My stare didn't...";
 				mes "What are you doing here...?";
 				close;
@@ -8516,7 +8516,7 @@ mosk_fild02,124,202,3	script	Lusalka#rus23	4_F_RUSGREEN,{
 					mes "...Hmm, did I forget to wear something...?";
 					close;
 				}
-				mes "...Your alive...";
+				mes "...You're alive...";
 				mes "My stare didn't...";
 				mes "What are you doing here...?";
 				next;
@@ -8549,7 +8549,7 @@ mosk_fild02,124,202,3	script	Lusalka#rus23	4_F_RUSGREEN,{
 				mes "I suffered seeing him grieve, but wasn't able to meet him. Ordinary people are killed immediately when they see Lusalka's stare...";
 				next;
 				mes "[Lusalka]";
-				mes "I saw him coming to the marsh everyday and heard him mourning. And his assurance to go to Rune-Midgarts.";
+				mes "I saw him coming to the marsh every day and heard him mourning. And his assurance to go to Rune-Midgarts.";
 				next;
 				mes "[Lusalka]";
 				mes "Adventurer, can you find him for me? I can't leave this marsh. Please, find him for me?";
@@ -8637,7 +8637,7 @@ mosk_fild02,124,202,3	script	Lusalka#rus23	4_F_RUSGREEN,{
 				next;
 				mes "["+ strcharinfo(0) +"]";
 				mes "Actually it's not all.";
-				mes "I need 2 lockes!";
+				mes "I need 2 locks!";
 				next;
 				mes "[Lusalka]";
 				mes "Ah, hahaha.";
@@ -8721,7 +8721,7 @@ prontera,228,279,3	script	Wanderer#rus24	4_M_RUSMAN2,{
 		mes "Hey, there are so many adventurers around here. I can see why this is the capital of the Rune-Midgarts Kingdom!";
 		next;
 		mes "[A Wanderer from a strange land]";
-		mes "In your free time, come to see me! The weather here is even more favorable than our the best summer back home.";
+		mes "In your free time, come to see me! The weather here is even more favorable than our best summer back home.";
 		close;
 	} else if (rhea_rus_main == 8) {
 		if (rhea_rus_hair < 3) {
@@ -8729,7 +8729,7 @@ prontera,228,279,3	script	Wanderer#rus24	4_M_RUSMAN2,{
 			mes "Hey, there are so many adventurers around here. I can see why this is the capital of the Rune-Midgarts Kingdom!";
 			next;
 			mes "[A Wanderer from a strange land]";
-			mes "In your free time, come to see me! The weather here is even more favorable than our the best summer back home.";
+			mes "In your free time, come to see me! The weather here is even more favorable than our best summer back home.";
 			close;
 		} else if (rhea_rus_hair == 3) {
 			if (getequipid(EQI_SHOES) != 2429 && getequipid(EQI_SHOES) != 2430) {
@@ -8741,7 +8741,7 @@ prontera,228,279,3	script	Wanderer#rus24	4_M_RUSMAN2,{
 			mes "Hey, there are so many adventurers around here. I can see why this is the capital of the Rune-Midgarts Kingdom!";
 			next;
 			mes "[A Wanderer from a strange land]";
-			mes "In your free time, come to see me! The weather here is even more favorable than our the best summer back home.";
+			mes "In your free time, come to see me! The weather here is even more favorable than our best summer back home.";
 			next;
 			mes "["+ strcharinfo(0) +"]";
 			mes "Back home?";
@@ -9081,7 +9081,7 @@ OnTouch_:
 			next;
 			mes "[Voice unidentified]";
 			mes "In this cave, there is a 'Stone Furnace' and an 'Apple Tree'.";
-			mes "You can escape from the cave with ^0000ff100 Well Baked Cookies^000000 from the Stone Furnace and ^0000ff100 Apples^000000 from the Apple Tree.";
+			mes "You can escape from the cave with ^0000ff100 Well-baked Cookies^000000 from the Stone Furnace and ^0000ff100 Apples^000000 from the Apple Tree.";
 			next;
 			mes "[Voice unidentified]";
 			mes "It won't be easy. Monsters are wandering around the Stone Furnace and the Apple Tree.";
@@ -9116,7 +9116,7 @@ mosk_que,45,131,0	script	Stone Furnace#rus28	HIDDEN_NPC,{
 				mes "- the well baked cookies! -";
 				next;
 				mes "- ^0000ffYou got 100^000000 -";
-				mes "- ^0000ffWell Baked Cookies!!^000000 -";
+				mes "- ^0000ffWell-baked Cookies!!^000000 -";
 				next;
 			} else {
 				mes "- You quickly stretch out -";
@@ -9148,7 +9148,7 @@ mosk_que,45,131,0	script	Stone Furnace#rus28	HIDDEN_NPC,{
 OnMyMobDead:
 	stopnpctimer;
 	$@rus_req01 = 0;
-	announce "Mazroka : You are truly brave. When you get the cookies and apples, come to see me.",bc_map,0x87CEEB;
+	announce "Marozka : You are truly brave. When you get the cookies and apples, come to see me.",bc_map,0x87CEEB;
 	end;
 
 OnTimer300000:
@@ -9186,7 +9186,7 @@ mosk_que,56,202,0	script	Occult Apple Tree#rus29	HIDDEN_NPC,{
 				close;
 			}
 			mes "- ^0000ff You get 100 Apples !!^000000 -";
-			announce "Mazroka : You are truly brave. When you get the cookies and apples, come to see me.",bc_map,0x87CEEB;
+			announce "Marozka : You are truly brave. When you get the cookies and apples, come to see me.",bc_map,0x87CEEB;
 			rhea_rus_quiz = 3;
 			close;
 		}
@@ -9254,7 +9254,7 @@ mosk_fild02,243,270,0	script	Marozka#rus31	4_M_LGTGRAND,{
 		} else if (rhea_rus_quiz == 28) {
 			mes "[Marozka]";
 			mes "As promised, here's the 'Golden Thread'.";
-			mes "So, you are really going to fight Koshei the Immportal, eh?";
+			mes "So, you are really going to fight Koshei the Immortal, eh?";
 			next;
 			mes "["+ strcharinfo(0) +"]";
 			mes "I don't know but I promised to get Maria out of there.";
@@ -9360,14 +9360,14 @@ mosk_dun02,48,214,5	script	Baba Yaga#rus32	4_F_BABAYAGA,{
 	if (rhea_rus_main < 9) {
 		mes "[Baba Yaga]";
 		mes "...........................";
-		mes "If you lotter around here any longer, I will make myself some tasty human soup! Hehehehehe.";
+		mes "If you loiter around here any longer, I will make myself some tasty human soup! Hehehehehe.";
 		emotion ET_KIK;
 		emotion ET_HUK, playerattached();
 		close;
 	} else if (rhea_rus_main == 9) {
 		.@player_name$ = strcharinfo(0);
 		mes "[Baba Yaga]";
-		mes "Why are you here, you yummy looking human? If you lotter around here any longer, I will make myself some tasty human soup! Hehehehehe";
+		mes "Why are you here, you yummy looking human? If you loiter around here any longer, I will make myself some tasty human soup! Hehehehehe";
 		next;
 		mes "["+ .@player_name$ +"]";
 		mes "I, ah, I.. Gold.. golden...";
@@ -9384,7 +9384,7 @@ mosk_dun02,48,214,5	script	Baba Yaga#rus32	4_F_BABAYAGA,{
 		next;
 		mes "[Baba Yaga]";
 		mes "Hmm? You are protected by a Protection Spell?";
-		mes "But, it was weake. My spell destroyed it.";
+		mes "But, it was weak. My spell destroyed it.";
 		next;
 		mes "[Baba Yaga]";
 		mes "Leave now, or I will curse you again! 'Presto...'";
@@ -9421,7 +9421,7 @@ mosk_dun02,48,214,5	script	Baba Yaga#rus32	4_F_BABAYAGA,{
 		mes "'Golden Key'? Why do you need it?";
 		next;
 		mes "["+ .@player_name$ +"]";
-		mes "I need it to release Maria Mobrena from her dark wall prison.";
+		mes "I need it to release Maria Morebna from her dark wall prison.";
 		next;
 		mes "[Baba Yaga]";
 		mes "...Maria Morebna...";
@@ -9439,7 +9439,7 @@ mosk_dun02,48,214,5	script	Baba Yaga#rus32	4_F_BABAYAGA,{
 		next;
 		if (countitem(724) > 1 && countitem(969) > 2 && countitem(7877) && countitem(7878) > 1 && countitem(7879) > 9) {
 			mes "[Baba Yaga]";
-			mes "You have already gatered all the materials?";
+			mes "You have already gathered all the materials?";
 			next;
 		} else {
 			mes "[Baba Yaga]";
@@ -9470,7 +9470,7 @@ mosk_dun02,48,214,5	script	Baba Yaga#rus32	4_F_BABAYAGA,{
 		next;
 		if (BaseClass == Job_Archer) {
 			mes "[Baba Yaga]";
-			mes "My cow has run away. Find her and cast a Return Spell on her. The spell is '^ff0000Good feed is orange-flavored^000000'. You sould remember it.";
+			mes "My cow has run away. Find her and cast a Return Spell on her. The spell is '^ff0000Good feed is orange-flavored^000000'. You should remember it.";
 			next;
 			mes "[Baba Yaga]";
 			mes "Ok! Move, move! You better be quick or I will find a way to punish you. Ehehehehehe.";
@@ -9479,7 +9479,7 @@ mosk_dun02,48,214,5	script	Baba Yaga#rus32	4_F_BABAYAGA,{
 			close;
 		} else if (BaseClass == Job_Acolyte) {
 			mes "[Baba Yaga]";
-			mes "Behind my house, there is noisy coffin. It has been so nosiy recently that I can't sleep. Silence it.";
+			mes "Behind my house, there is a noisy coffin. It has been so noisy recently that I can't sleep. Silence it.";
 			next;
 			mes "[Baba Yaga]";
 			mes "Ok! Move, move! You better be quick or I will find a way to punish you. Ehehehehehe.";
@@ -9497,7 +9497,7 @@ mosk_dun02,48,214,5	script	Baba Yaga#rus32	4_F_BABAYAGA,{
 			close;
 		} else if (BaseClass == Job_Mage) {
 			mes "[Baba Yaga]";
-			mes "Buy me a magic book. It is published by Momotaro in Amatsu. Go there and buy it for me.";
+			mes "Buy me a magic book. It is published by Momotoro in Amatsu. Go there and buy it for me.";
 			next;
 			mes "[Baba Yaga]";
 			mes "Ok! Move, move! You better be quick or I will find a way to punish you. Ehehehehehe.";
@@ -9524,7 +9524,7 @@ mosk_dun02,48,214,5	script	Baba Yaga#rus32	4_F_BABAYAGA,{
 		close;
 	} else if (rhea_rus_main > 10 && rhea_rus_main < 16) {
 		mes "[Baba Yaga]";
-		mes "My cow has run away. Find her and cast a Return Spell on her. The spell is '^ff0000Good feed is orange-flavored^000000'. You sould remember it.";
+		mes "My cow has run away. Find her and cast a Return Spell on her. The spell is '^ff0000Good feed is orange-flavored^000000'. You should remember it.";
 		next;
 		mes "[Baba Yaga]";
 		mes "Ok! Move, move! You better be quick or I will find a way to punish you. Ehehehehehe.";
@@ -9545,7 +9545,7 @@ mosk_dun02,48,214,5	script	Baba Yaga#rus32	4_F_BABAYAGA,{
 		close;
 	} else if (rhea_rus_main == 26) {
 		mes "[Baba Yaga]";
-		mes "Buy me a magic book. It is published by Momotaro in Amatsu. Go there and buy it for me.";
+		mes "Buy me a magic book. It is published by Momotoro in Amatsu. Go there and buy it for me.";
 		next;
 		mes "[Baba Yaga]";
 		mes "Ok! Move, move! You better be quick or I will find a way to punish you. Ehehehehehe.";
@@ -9572,7 +9572,7 @@ mosk_dun02,48,214,5	script	Baba Yaga#rus32	4_F_BABAYAGA,{
 			close;
 		}
 		mes "[Baba Yaga]";
-		mes "Buy me a magic book. It is published by Momotaro in Amatsu. Go there and buy it for me.";
+		mes "Buy me a magic book. It is published by Momotoro in Amatsu. Go there and buy it for me.";
 		next;
 		mes "[Baba Yaga]";
 		mes "Ok! Move, move! You better be quick or I will find a way to punish you. Ehehehehehe.";
@@ -9601,7 +9601,7 @@ mosk_dun02,48,214,5	script	Baba Yaga#rus32	4_F_BABAYAGA,{
 		mes "What are you doing!!";
 		next;
 		mes "[Baba Yaga]";
-		mes "Hmm, this one makes people deligent and doesn't look effective. Ok then, next is a House Ghost...";
+		mes "Hmm, this one makes people diligent and doesn't look effective. Ok then, next is a House Ghost...";
 		next;
 		mes "["+ strcharinfo(0) +"]";
 		mes "Hey, I am talking...";
@@ -9747,7 +9747,7 @@ mosk_dun02,48,214,5	script	Baba Yaga#rus32	4_F_BABAYAGA,{
 		close;
 	} else if (rhea_rus_main > 46 && rhea_rus_main < 49) {
 		mes "[Baba Yaga]";
-		mes "You got the key and went to Maria immedately, right?";
+		mes "You got the key and went to Maria immediately, right?";
 		next;
 		mes "[Baba Yaga]";
 		mes "Take care of yourself. When you release her, Koshei will come out and bring destruction.";
@@ -9861,7 +9861,7 @@ mosk_dun02,48,214,5	script	Baba Yaga#rus32	4_F_BABAYAGA,{
 		mes "You are more useful than I thought, kid.";
 		next;
 		mes "[Baba Yaga]";
-		mes "I thank you for helping Maria. To tell the truth, it was me that connected her with Koshei. In order to seal Koshei, I needed a sacrfice...";
+		mes "I thank you for helping Maria. To tell the truth, it was me that connected her with Koshei. In order to seal Koshei, I needed a sacrifice...";
 		next;
 		mes "[Baba Yaga]";
 		mes "I succeeded in sealing Koshei away by using a girl who was magically strong. Sadly the girl also had to remain in the same condition as Koshei in order to maintain the seal.";
@@ -10030,7 +10030,7 @@ OnTouch_:
 			if (.@input$ == "Good feed is orange-flavored") {
 				specialeffect EF_TELEPORTATION2;
 				next;
-				mes "- You cast the spell in a hurry and the cow is surronded by the light and disappears !! -";
+				mes "- You cast the spell in a hurry and the cow is surrounded by the light and disappears !! -";
 				disablenpc();
 				enablenpc "Cow#rus3"+ .@other_npc[0];
 				next;
@@ -10128,7 +10128,7 @@ mosk_dun02,65,232,0	script	Noisy Coffin#rus36	4_NFCOFFIN,{
 				mes "["+ strcharinfo(0) +"]";
 				mes "- The covetous, the perverse -";
 				mes "- All the evils hateful -";
-				mes "- Will be droven off this land -";
+				mes "- Will be driven off this land -";
 				specialeffect EF_GLORIA;
 				next;
 				mes "[Noisy Coffin]";
@@ -10181,7 +10181,7 @@ mosk_dun02,65,232,0	script	Noisy Coffin#rus36	4_NFCOFFIN,{
 				mes "...If you don't shut up...";
 				mes "......I will kick you!!";
 				next;
-				mes "- You close your eyes, take a deep breathe and kick the coffin with the might of God !! -";
+				mes "- You close your eyes, take a deep breath and kick the coffin with the might of God !! -";
 				next;
 				mes "[Noisy Coffin]";
 				if (rhea_rus_main == 19) {
@@ -10259,7 +10259,7 @@ treasure01,165,58,0	script	Old Treasure Box#rus37	HIDDEN_NPC,{
 		mes "- It is locked -";
 		close;
 	} else if (rhea_rus_main == 25) {
-		mes "- Around the locked box, a women having snakes on her head is engraved -";
+		mes "- Around the locked box, a woman having snakes on her head is engraved -";
 		next;
 		mes "["+ strcharinfo(0) +"]";
 		mes "Does this work...";
@@ -10286,7 +10286,7 @@ treasure01,165,58,0	script	Old Treasure Box#rus37	HIDDEN_NPC,{
 		next;
 		mes "- The light reflected goes to the woman shape and fumes comes from the box and it opens !! -";
 		next;
-		mes "- ^0000ff You find Baba Yaga's spoon !!^000000 -";
+		mes "- ^0000ff You find Baba Yaga's Silver Spoon !!^000000 -";
 		// changequest 8167,8168;
 		rhea_rus_main = 43;
 		getitem 7880,1;
@@ -10435,7 +10435,7 @@ treasure01,27,115,0	script	Opened Treasure Chest#41	HIDDEN_NPC,{
 		if (.@russ_key02 != 3) {
 			switch (.@russ_key02) {
 				case 1: mes "- You find the cuticle of Kukre !! -"; break;
-				case 2: mes "- You find the egg of a Theif Bug !! -"; break;
+				case 2: mes "- You find the egg of a Thief Bug !! -"; break;
 				case 4: mes "- You find something that seems to be a banana before !! -"; break;
 				case 5: mes "- You find the tentacles of a Jelly Fish !! -"; break;
 				case 6: mes "- You find pieces of cloth with must on it !! -"; break;
@@ -10452,12 +10452,12 @@ treasure01,27,115,0	script	Opened Treasure Chest#41	HIDDEN_NPC,{
 		mes "["+ strcharinfo(0) +"]";
 		mes "Eh, this may be...";
 		next;
-		mes "- You adjust the piece of the broken key with the its handle and they make a sound and become a key !!-";
+		mes "- You adjust the piece of the broken key with its handle and they make a sound and become a key !!-";
 		rhea_rus_main = 25;
 		// changequest 8166,8167;
 		close;
 	} else if (rhea_rus_main > 24 && rhea_rus_main < 26) {
-		mes "- The junk box containig the piece of the broken key -";
+		mes "- The junk box containing the piece of the broken key -";
 		close;
 	}
 	end;
@@ -10510,7 +10510,7 @@ amatsu,233,234,3	script	Momotoro Publisher#rus42	4_F_JPN,{
 			close;
 		}
 		mes "[Momotoro Publisher]";
-		mes "Are these the right ones? 'Magic to destroy time', 'The story of the house ghost around the world', 'Strange and weird world of Herbs";
+		mes "Are these the right ones? 'Magic to destroy time', 'The story of the house ghost around the world', 'Strange and weird world of Herbs'";
 		mes "Hmm, the price for all is 5,000 Zeny.";
 		next;
 		if (Zeny > 4999) {
@@ -10727,7 +10727,7 @@ mosk_dun02,57,220,0	script	House Ghost Jar#rus43	HIDDEN_NPC,{
 		next;
 		mes "[House Ghost]";
 		mes "Thank you so much!!";
-		mes "I promise I wil be quiet now. I will be the acting guardian for this house!";
+		mes "I promise I will be quiet now. I will be the acting guardian for this house!";
 		next;
 		mes "[House Ghost]";
 		mes "I will never forget your kindness of entertaining me.";
@@ -10737,7 +10737,7 @@ mosk_dun02,57,220,0	script	House Ghost Jar#rus43	HIDDEN_NPC,{
 	} else if (rhea_rus_main == 45) {
 		mes "[House Ghost]";
 		mes "Thank you so much!!";
-		mes "I promise I wil be quiet now. I will be the acting guardian for this house!";
+		mes "I promise I will be quiet now. I will be the acting guardian for this house!";
 		next;
 		mes "[House Ghost]";
 		mes "I will never forget your kindness of entertaining me.";
@@ -10793,7 +10793,7 @@ payon,65,119,0	script	Broom Grandma#rus44	1_F_ORIENT_04,{
 		close;
 	} else if (rhea_rus_main > 36 && rhea_rus_main < 41) {
 		mes "[Broom Grandma]";
-		mes "There are ghosts inside the dungeon of Payon. There is a tree there where the ghosts is hiding.";
+		mes "There are ghosts inside the dungeon of Payon. There is a tree there where the ghosts are hiding.";
 		next;
 		mes "[Broom Grandma]";
 		mes "My son went to their place to get back the brooms, but he failed since the ghosts tricked him.";
@@ -10885,7 +10885,7 @@ pay_dun04,163,186,0	script	Ghost Tree#rus45	HIDDEN_NPC,{
 		next;
 		.@rus_kafra01 += callsub( S_Question, "Roxie" );
 		mes "[Ghost Tree]";
-		mes "And then who was the forth?";
+		mes "And then who was the fourth?";
 		next;
 		.@rus_kafra01 += callsub( S_Question, "Pavianne" );
 		mes "[Ghost Tree]";
@@ -10924,22 +10924,22 @@ pay_dun04,163,186,0	script	Ghost Tree#rus45	HIDDEN_NPC,{
 		next;
 		mes "[Ghost Tree]";
 		mes "Shut up! Listen to me!";
-		mes "While Aragam, Antonio, Hermanthorn, and Holgren, 4 blacksmiths, upgraded the 'Hat of the Sun God' in turn, it was broken!";
+		mes "While Aragham, Antonio, Hermanthorn, and Holgren, 4 blacksmiths, upgraded the 'Hat of the Sun God' in turn, it was broken!";
 		next;
 		mes "[Ghost Tree]";
-		mes "The stauts of 'Hat of the Sun God' was +7. Here, you guess who broke it!";
+		mes "The status of 'Hat of the Sun God' was +7. Here, you guess who broke it!";
 		next;
-		mes "[Aragam]";
-		mes "I heard that Holgren upraded it up to +7. It was overpace.";
+		mes "[Aragham]";
+		mes "I heard that Holgren upgraded it up to +7. It was overpace.";
 		next;
 		mes "[Antonio]";
 		mes "...We upgraded it twice for each...";
 		next;
 		mes "[Hermanthorn]";
-		mes "Hogren worked after me.";
+		mes "Holgren worked after me.";
 		next;
 		mes "[Holgren]";
-		mes "I did it after Aragam!";
+		mes "I did it after Aragham!";
 		next;
 		mes "[Ghost Tree]";
 		mes "Have you heard all of them? Who broke the 'Hat of the Sun God'?!";
@@ -10971,7 +10971,7 @@ pay_dun04,163,186,0	script	Ghost Tree#rus45	HIDDEN_NPC,{
 	} else if (rhea_rus_main == 40) {
 		.@player_name$ = strcharinfo(0);
 		mes "[Ghost Tree]";
-		mes "Kuhuhu, you did good until now. If you win over me, I will give the brooms as promisied.";
+		mes "Kuhuhu, you did good until now. If you win over me, I will give the brooms as promised.";
 		next;
 		mes "[Ghost Tree]";
 		mes "The game is simple. Your number must be more than mine.";
