@@ -445,7 +445,7 @@ malaya,185,358,3	script	Leader Phong in Mumbaki	580,{
 				setquest 7397;
 				close;
 			} else if (malaya_diwata == 3) {
-				if ((countitem(6509) < 3) || (countitem(6510) < 3) && (countitem(6511) < 3)) {
+				if ((countitem(6509) < 3) || (countitem(6510) < 3) || (countitem(6511) < 3)) {
 					mes "[Phong in Mumbaki]";
 					mes "There are ^4d4dff3 Mysterious Flowers, 3 Elegant Flowers, 3 Beautiful Flowers^000000.";
 					mes "Do you understand?";
@@ -869,7 +869,7 @@ malaya,169,350,5	script	Imelda#malaya	475,{
 					mes "[Imelda]";
 					mes "Could you give out these Spiritual Protections to the villagers for me?";
 					next;
-					switch (select("Yes.:Not today.") == 2) {
+					if (select("Yes.:Not today.") == 2) {
 						mes "[Imelda]";
 						mes "Yes.";
 						mes "Why not take a stroll in Malaya today?";
@@ -2734,7 +2734,7 @@ ma_fild01,261,208,2	script	Kiko in Mumbaki	580,{
 	mes "I am the soul guidance, protector of people and souls here at Baryo.";
 	mes "So, I'm a good leader Kiko in Mumbaki.";
 	next;
-	switch (select("Give Cast-Iron Caldron.:Request Purification Ritual.:Exchange Jellopy for gold.")) {
+	switch (select("Give Cast Iron Cauldron.:Request Purification Ritual.:Exchange Jellopy for gold.")) {
 		case 1:
 			if (checkquest(7376) == -1) {
 				if (checkquest(7377) == -1) {
@@ -3140,7 +3140,7 @@ ma_fild01,251,93,3	script	Lost Child#malaya01	576,{
 		disablenpc();
 		if (strnpcinfo(0) == "Lost Child#malaya01") {
 			enablenpc "Lost Child#malaya02";
-		} else if (strnpcinfo(0) == "Lost Child#malaya01") {
+		} else if (strnpcinfo(0) == "Lost Child#malaya02") {
 			enablenpc "Lost Child#malaya03";
 		} else {
 			enablenpc "Lost Child#malaya01";

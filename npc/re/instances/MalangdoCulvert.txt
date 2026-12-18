@@ -705,7 +705,7 @@ OnClear:
 	else if (.@i$ == "h")
 		set .@n,10;
 	for(set .@i,1; .@i<=.@n; set .@i,.@i+1)
-		donpcevent instance_npcname("#Culvert_"+.@i$+.@n)+"::OnClear";
+		donpcevent instance_npcname("#Culvert_"+.@i$+.@i)+"::OnClear";
 	end;
 }
 

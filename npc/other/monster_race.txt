@@ -2183,6 +2183,7 @@ ein_in01,85,208,5	script	Ei'felle#repay01	854,{
 			case 6:
 				.@weapon$ = "Wing Staff:Wizardry Staff";
 				setarray .@weapon_id, 1616,1473;
+				break;
 			case 7:
 				.@weapon$ = "Legacy of Dragon:Book of the Apocalypse:Girl's Diary:Hardcover Book";
 				setarray .@weapon_id, 1559,1557,1558,1561;

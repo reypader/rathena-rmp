@@ -1012,7 +1012,7 @@ mjolnir_09,209,341,3	script	Dwarf Blacksmith#south	826,{
 			mes "Muhahahaha...!";
 			close;
 		}
-		else if (god_mjo_10 == 10) {
+		else if (god_mjo_0 == 10) {
 			mes "[Sudri]";
 			mes "I must admit that you're a really strong human. Let us fight again when we have a chance. The next time, you may not be so lucky!";
 			close;
@@ -1340,7 +1340,7 @@ mjolnir_09,209,341,3	script	Dwarf Blacksmith#south	826,{
 					}
 					next;
 				}
-				if (.@p_vit < n_vit) {
+				if (.@p_vit < .@n_vit) {
 					mes "[Sudri]";
 					mes "Muhahahaha!";
 					mes "You're not strong enough to beat me! I want someone who can offer";
@@ -1350,7 +1350,7 @@ mjolnir_09,209,341,3	script	Dwarf Blacksmith#south	826,{
 					mes "Go out, train some and get stronger before you even think about coming back!";
 					close;
 				}
-				else if (.@n_vit < p_vit) {
+				else if (.@n_vit < .@p_vit) {
 					set god_mjo_2,2;
 					mes "[Sudri]";
 					mes "You're stronger than me. I never thought I'd meet a human as strong as you.";
@@ -1428,7 +1428,6 @@ mjolnir_09,209,341,3	script	Dwarf Blacksmith#south	826,{
 		}
 		else if (god_mjo_0 == 2) {
 			if (god_mjo_1 == 3 || god_mjo_2 == 3 || god_mjo_3 == 3 || god_mjo_4 == 3) {
-				mes "[Sudri]";
 				mes "[Sudri]";
 				mes "Get out of here before I beat you to death! All you can gain over here is a few herbs, anyway!";
 				close;

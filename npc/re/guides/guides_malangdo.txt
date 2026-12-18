@@ -63,7 +63,7 @@ malangdo,218,101,3	script	Malangdo Guide#Malangdo	4_CAT_SAILOR3,{
 					break;
 				case 4:
 					callsub L_Mark, F_Navi("Inn Owner","malangdo,147,120","FF6A00");
-					viewpoint 1,147,120,7,FF6A00;
+					viewpoint 1,147,120,7,0xFF6A00;
 					next;
 					break;
 				case 5:

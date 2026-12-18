@@ -1496,7 +1496,7 @@ prt_monk,251,255,1	script	Touha#mk	79,{
 			case 9: mes "teeming with souls shall it ever be"; break;
 			case 10: mes "et Spiritus Sancti."; break;
 			}
-			switch(select("And shepherds we shall be,:for thee my lord for thee.:Power hath descended forth:so our feet may swiftly carry:from the hand:so our feet may swiftly carry:flow a river forth to thee and:In nomine Patris, et Filii:teeming with souls shall it ever be:et Spiritus Sancti.")) {
+			switch(select("And shepherds we shall be,:for thee my lord for thee.:Power hath descended forth:so our feet may swiftly carry:from the hand:out thy command. And we shall:flow a river forth to thee and:In nomine Patris, et Filii:teeming with souls shall it ever be:et Spiritus Sancti.")) {
 			case 1: mes "And shepherds we shall be,"; break;
 			case 2: mes "for thee my lord for thee."; break;
 			case 3: mes "Power hath descended forth"; break;
@@ -1505,7 +1505,7 @@ prt_monk,251,255,1	script	Touha#mk	79,{
 				mes "so our feet may swiftly carry";
 				break;
 			case 5: mes "from the hand"; break;
-			case 6: mes "so our feet may swiftly carry"; break;
+			case 6: mes "out thy command. And we shall"; break;
 			case 7: mes "flow a river forth to thee and"; break;
 			case 8: mes "In nomine Patris, et Filii"; break;
 			case 9: mes "teeming with souls shall it ever be"; break;
@@ -2033,7 +2033,7 @@ job_monk,225,180,1	script	Hyunmoo#mk	89,{
 		mes "[Hyunmoo]";
 		mes "Or is it you want to quit... do you want to quit?";
 		next;
-		switch(select("No.:Yes.") == 1) {
+		if (select("No.:Yes.") == 1) {
 			mes "[Hyunmoo]";
 			mes "Then move!";
 			close;

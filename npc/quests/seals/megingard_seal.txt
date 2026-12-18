@@ -2845,6 +2845,7 @@ cmd_in02,190,94,3	script	Man#megin	828,{
 					}
 				case 4:
 					if (god_megin_6 == 0) {
+						mes "[Royal Myst]";
 						mes "Hobbies?";
 						mes "What, you comin'";
 						mes "on to me?";

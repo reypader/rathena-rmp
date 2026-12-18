@@ -8713,7 +8713,7 @@ mal_in01,91,216,4	script	Ser#gamer	544,{
 		mes "Now it's time for some healthy food.";
 		next;
 		mes "[Ser]";
-		mes "Get 50 Marse and 25 Milk to our Cat Gamers Director. He has excellent knowledge on healthy foods.";
+		mes "Get 50 Marse and 30 Milk to our Cat Gamers Director. He has excellent knowledge on healthy foods.";
 		close;
 	case 3:
 		setquest 5076;
@@ -9045,7 +9045,7 @@ mal_in01,86,222,4	script	Paa#gamer	544,{
 		mes "Now it's time for some healthy food meow.";
 		next;
 		mes "[Paa]";
-		mes "Get 50 Marse and 25 Milk to our Cat Gamers Director meow. He has excellent knowledge on healthy foods meow.";
+		mes "Get 50 Marse and 30 Milk to our Cat Gamers Director meow. He has excellent knowledge on healthy foods meow.";
 		close;
 	case 3:
 		setquest 5076;
@@ -9147,6 +9147,7 @@ mal_in01,86,222,4	script	Paa#gamer	544,{
 		mes "Oh! And when you meet the cat, make sure to say 'Come back' meow. That is the password meow. And don't forget to tell our Director I was with you all the time meow!!";
 		close;
 	case 12:
+		setquest 5087;
 		mes "[Paa]";
 		mes "I can see that you also need some rest meow. Feel free to relax for a while meow. How about taking a walk around the village meow? I insist meow~!";
 		next;
@@ -9157,6 +9158,7 @@ mal_in01,86,222,4	script	Paa#gamer	544,{
 		mes "Oh! And when you meet the cat, make sure to say 'Come back' meow. That is the password meow. And don't forget to tell our Director I was with you all the time meow!!";
 		close;
 	case 13:
+		setquest 5089;
 		mes "[Paa]";
 		mes "I can see that you also need some rest meow. Feel free to relax for a while meow. How about taking a walk around the village meow? I insist meow~!";
 		next;
@@ -9377,7 +9379,7 @@ mal_in01,91,222,4	script	Kuka#gamer	422,{
 		mes "Now it's time for some healthy food yo~";
 		next;
 		mes "[Kuka]";
-		mes "Get 50 Marse and 25 Milk to our Cat Gamers Director yo~. He has excellent knowledge on healthy foods yo~.";
+		mes "Get 50 Marse and 30 Milk to our Cat Gamers Director yo~. He has excellent knowledge on healthy foods yo~.";
 		close;
 	case 3:
 		setquest 5076;
