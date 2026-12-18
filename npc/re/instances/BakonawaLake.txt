@@ -151,7 +151,7 @@ sec_in02,26,26,4	script	Bakonawa's Rage	541,{
 		}
 	} else {
 		mes "[Taho]";
-		mes "I am dropping the Alpopal to make Bakonawa mad. Bakonawa can be a good source of protein once we get him.";
+		mes "I am dropping the Albopal to make Bakonawa mad. Bakonawa can be a good source of protein once we get him.";
 		close;
 	}
 }
@@ -372,7 +372,7 @@ OnMyMobDead:
 	set .@map$, instance_mapname("1@ma_b");
 	set .@mob_dead_num, mobcount(.@map$,instance_npcname("#Bakonawan3")+"::OnMyMobDead");
 	if (.@mob_dead_num < 1) {
-		mapannounce .@map$,"Taho: We got him! I can see he has threw up something that looks like a box.",bc_map,"0x00ffff"; //FW_NORMAL 15 0 0
+		mapannounce .@map$,"Taho: We got him! I can see he has thrown up something that looks like a box.",bc_map,"0x00ffff"; //FW_NORMAL 15 0 0
 		donpcevent instance_npcname("Taho#Completed")+"::OnStart";
 		donpcevent instance_npcname("#Bakonawan3-1")+"::OnEnd";
 		killmonster .@map$,instance_npcname("#Bakonawan3")+"::OnMyMobDead";
@@ -490,7 +490,7 @@ OnMobSpawn:
 	mes "We better hurry and get out of this place. This place is still dangerous even without Bakonawa...";
 	next;
 	mes "[Taho]";
-	mes "Then let's use to the rope to go up!";
+	mes "Then let's use the rope to go up!";
 	close2;
 	warp "ma_scene01",175,176;
 	end;

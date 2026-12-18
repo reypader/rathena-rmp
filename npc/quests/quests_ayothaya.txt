@@ -388,7 +388,7 @@ ayothaya,233,105,3	script	Powerful-Looking Woman	838,2,2,{
 					mes "If you do, me and Annon are gonna name our first seven children after you.";
 					next;
 					mes "[Shuda]";
-					mes "So go and look under the water! There's no water current, so I'm sure it's still there! What are you waiting for, it's should be an easy swim for you! Oho ho ho ho ho!";
+					mes "So go and look under the water! There's no water current, so I'm sure it's still there! What are you waiting for, it should be an easy swim for you! Oho ho ho ho ho!";
 					if (checkquest(12029) == -1)
 						setquest 12029;
 					set thai_find,1;
@@ -498,7 +498,7 @@ if (!$@annonactive) {
 				case 2:
 					mes "[Haggard Man]";
 					mes "Hmmm...?";
-					mes "I sense kindess, sincerity and a general love for mankind in your voice. Verily, you are not Shuda.";
+					mes "I sense kindness, sincerity and a general love for mankind in your voice. Verily, you are not Shuda.";
 					next;
 					mes "[Haggard Man]";
 					mes "You are unfamiliar to me, outsider. I'm unsure of how you found my hiding place, but if you have something to say, make it short!";
@@ -605,7 +605,7 @@ ayo_dun02,91,264,3	script	Haggard Man	841,{
 				next;
 				mes "[Annon]";
 				mes "Ah, my apologies for not introducing myself earlier.";
-				mes "I am called Annon. You must wondering what I must be doing";
+				mes "I am called Annon. You must be wondering what I must be doing";
 				mes "here under the ground.";
 				next;
 				mes "[Annon]";
@@ -665,7 +665,7 @@ ayo_dun02,91,264,3	script	Haggard Man	841,{
 					mes "I can't help but break into a cold sweat. And when she's near, I have nightmares about her. ^666666*Brrr...*^000000";
 					next;
 					mes "[Annon]";
-					mes "She thinks it's funny to electrocute me. and ties me up in";
+					mes "She thinks it's funny to electrocute me, and ties me up in";
 					mes "a darkened room and feeds me only Jellopy whenever I don't listen to her. Now can you see why I crave freedom?";
 					next;
 					mes "[Annon]";
@@ -739,7 +739,7 @@ ayo_dun02,91,264,3	script	Haggard Man	841,{
 				next;
 				mes "[" +strcharinfo(0)+ "]";
 				mes "Whoa...?";
-				mes "That felt was so great~";
+				mes "That felt so great~";
 				mes "It even feels like my mind";
 				mes "has been cleansed too!";
 				mes "You've got a deal!";
@@ -822,7 +822,7 @@ ayo_dun02,91,264,3	script	Haggard Man	841,{
 	} else {
 		mes "[Haggard Man]";
 		mes "Huh? Who are you?";
-		mes "This isn't a safe place for a tourists! You should leave right away!";
+		mes "This isn't a safe place for a tourist! You should leave right away!";
 		close2;
 		set $@annonactive,0;
 		disablenpc "Haggard Man";
@@ -920,7 +920,7 @@ ayothaya,253,99,3	script	Fisherman	843,{
 				}
 			} else {
 				mes "[Dannai]";
-				mes "Remember, you need ^3355FF1 Monster's Feed^000000 to use as bait and ^3355FF50 zeny^000000 to rend a rod.";
+				mes "Remember, you need ^3355FF1 Monster's Feed^000000 to use as bait and ^3355FF50 zeny^000000 to rent a rod.";
 				close;
 			}
 		case 2:
@@ -1272,7 +1272,7 @@ ayothaya,83,132,0	script	Dusit#thai	843,{
 			next;
 			mes "[Dusit]";
 			mes "Do you believe";
-			mes "in the existance";
+			mes "in the existence";
 			mes "of man-eating tigers?";
 			next;
 			if (select("Well, not really.:Yes, I do and I think they're scary!") == 1) {
@@ -1396,7 +1396,7 @@ ayo_in01,181,193,4	script	Shaman#thai	840,{
 		mes "was finally captured. I was one of those involved in capturing the Sa-mhing Tiger.";
 		next;
 		mes "[Boonthom]";
-		mes "I insisted killing on it, but the other people were too afraid to do so. Instead, the Sa-mhing Tiger";
+		mes "I insisted on killing it, but the other people were too afraid to do so. Instead, the Sa-mhing Tiger";
 		mes "was locked in a cave inside of the ancient ruins.";
 		next;
 		mes "[Boonthom]";
@@ -1850,7 +1850,7 @@ ayo_fild01,129,197,0	script	Puraim#thai1	842,{
 			next;
 			mes "[Puraim]";
 			mes "As you Midgardians";
-			mes "say, 'curiousity killed the cat.'";
+			mes "say, 'curiosity killed the cat.'";
 			mes "Anyway, go for it!";
 			next;
 			mes "^3355FFHe shoved you off the hill";
@@ -2169,7 +2169,7 @@ ayothaya,196,265,3	script	Einon#ayo	842,{
 	mes "Although I've grown";
 	mes "up in this village,";
 	mes "I still think my village";
-	mes "is magnificient and beautiful.";
+	mes "is magnificent and beautiful.";
 	next;
 	mes "[Einon]";
 	mes "What do you think?";
@@ -2417,7 +2417,7 @@ ayo_in01,145,163,3	script	Cook#ayo	839,{
 		mes "[Mali the Spicy]";
 		mes "I know you've been working hard to do me this favor. I hope you'll put forth that last little bit of effort to finish this.";
 		next;
-		mes "[Malli the Spicy]";
+		mes "[Mali the Spicy]";
 		mes "Please go take a look in the Market. I don't doubt that it will be a good experience. After all, my fantastic Tom Yum Goong is waiting for you!";
 		close;
 	} else if (tomyumgoong == 7) {
@@ -2494,7 +2494,7 @@ ayo_in01,145,163,3	script	Cook#ayo	839,{
 				mes "free of charge~";
 				next;
 				mes "[Mali the Spicy]";
-				mes "Thank you for all the trouble that you have been though to get these ingredients. It would make me happy if you shared Tom Yum Goong with your friends.";
+				mes "Thank you for all the trouble that you have been through to get these ingredients. It would make me happy if you shared Tom Yum Goong with your friends.";
 				next;
 				mes "[Mali the Spicy]";
 				mes "Share the flavor of Ayothaya, and let them know how beautiful our land is. It was good to see you, take care now~";
@@ -2524,7 +2524,7 @@ ayothaya,153,86,5	script	Thongpool#ayo	843,{
 		mes "- Wait a minute! -";
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
-		mes "- Please enlighten your weight -";
+		mes "- Please lighten your weight -";
 		mes "- and try again. -";
 		close;
 	}
@@ -2637,7 +2637,7 @@ ayothaya,121,240,7	script	Mr. Jun#ayo	842,1,1,{
 		mes "- Wait a minute! -";
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
-		mes "- Please enlighten your weight -";
+		mes "- Please lighten your weight -";
 		mes "- and try again. -";
 		close;
 	}
@@ -2685,7 +2685,7 @@ OnTouch_:
 		mes "- Wait a minute! -";
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
-		mes "- Please enlighten your weight -";
+		mes "- Please lighten your weight -";
 		mes "- and try again. -";
 		close;
 	}
@@ -3001,11 +3001,11 @@ ayothaya,213,94,7	script	Merchant#ayo	841,{
 		next;
 		mes "[Merchant Thongdum]";
 		mes "Would you like to";
-		mes "buy some more Chilis?";
+		mes "buy some more Chiles?";
 		next;
 		if (select("No, thanks.:Yes, please.") == 1) {
 			mes "[Merchant Thongdum]";
-			mes "Fare well~";
+			mes "Farewell~";
 			close;
 		}
 		if (Zeny > 1999) {
@@ -3040,17 +3040,17 @@ ayothaya,213,94,7	script	Merchant#ayo	841,{
 	}
 	mes "[Merchant Thongdum]";
 	mes "Hello there!";
-	mes "Ever try a Chili before?";
+	mes "Ever try a Chile before?";
 	next;
-	mes "[Merchant Thongdom]";
+	mes "[Merchant Thongdum]";
 	mes "Despite its tiny appearance,";
 	mes "it has a very strong flavor. It's also hot and spicy, so you should be careful when you eat one.";
 	next;
 	mes "[Merchant Thongdum]";
-	mes "The people of Ayothaya enjoy sensational food with distinct, spicy flavors. In Ayothayan cuisine, we use things like Chilis, garlic, ginger and cilantro.";
+	mes "The people of Ayothaya enjoy sensational food with distinct, spicy flavors. In Ayothayan cuisine, we use things like Chiles, garlic, ginger and cilantro.";
 	next;
 	mes "[Merchant Thongdum]";
-	mes "I'm selling Chilis,";
+	mes "I'm selling Chiles,";
 	mes "so if you need any,";
 	mes "please come to me~";
 	close;

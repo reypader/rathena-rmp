@@ -259,7 +259,7 @@ S_Enter:
 			mes "again.";
 			next;
 			mes "[Nurse Maenne]";
-			mes ""+ strcharinfo(0) +" 's help";
+			mes ""+ strcharinfo(0) +"'s help";
 			mes "is needed again.";
 			mes "Please could you give me";
 			mes "one more chance?";
@@ -694,7 +694,7 @@ OnTimer9500:
 		disablenpc instance_npcname("#Patternwarp" + .@i);
 	end;
 OnTimer10000:
-	mapannounce 'map_name$, "Bangungot: You stupid persoon....",bc_map,"0xFF82FF";
+	mapannounce 'map_name$, "Bangungot: You stupid person....",bc_map,"0xFF82FF";
 	for ( .@i = 10; .@i <= 22; ++.@i )
 		enablenpc instance_npcname("#Patternwarp" + .@i);
 	end;

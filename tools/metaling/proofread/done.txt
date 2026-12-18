@@ -79,3 +79,10 @@ npc/jobs/2-1a/AssassinCross.txt  # wave 4: no errors found
 npc/jobs/2-1/assassin.txt  # wave 4
 npc/other/auction.txt  # wave 4: no errors found
 npc/quests/skills/assassin_skills.txt  # wave 4: no errors found
+npc/cities/ayothaya.txt  # wave 4: no errors found
+npc/quests/quests_ayothaya.txt  # wave 4
+npc/re/guides/guides_ayothaya.txt  # wave 4: no errors found
+npc/re/instances/BakonawaLake.txt  # wave 4
+npc/re/instances/BangungotHospital.txt  # wave 4
+npc/re/warps/other/ba_maison.txt  # wave 4: no errors found
+npc/re/warps/other/ba_pw.txt  # wave 4: no errors found
