@@ -75,3 +75,7 @@ npc/other/arena/arena_lvl80.txt  # wave 4
 npc/other/arena/arena_party.txt  # wave 4
 npc/other/arena/arena_point.txt  # wave 4: no errors found
 npc/other/arena/arena_room.txt  # wave 4
+npc/jobs/2-1a/AssassinCross.txt  # wave 4: no errors found
+npc/jobs/2-1/assassin.txt  # wave 4
+npc/other/auction.txt  # wave 4: no errors found
+npc/quests/skills/assassin_skills.txt  # wave 4: no errors found

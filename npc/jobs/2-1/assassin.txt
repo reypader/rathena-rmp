@@ -433,13 +433,13 @@ OnTouch_:
 					mes "First of all, Grimtooth is ...A skill specifically for the Katar. Therefore, it doesn't require any skills related to Dagger weapons.";
 					next;
 					mes "[Assassin 'Khai']";
-					mes "Double attack ...Haven't you tried it? It allows you to attack an enemy twice at a time.";
+					mes "Double Attack ...Haven't you tried it? It allows you to attack an enemy twice at a time.";
 					next;
 					mes "[Assassin 'Khai']";
 					mes "Red Blood is an elemental stone, Blue Gemstone doesn't have to do the Assassin job at all!";
 					next;
 					mes "[Assassin 'Khai']";
-					mes "Have you ever seen Mages hunt Elder willow using the Cold Bolt skill? Water overpowers Fire. Water puts Fire under control, and Wind puts water under control.";
+					mes "Have you ever seen Mages hunt Elder Willow using the Cold Bolt skill? Water overpowers Fire. Water puts Fire under control, and Wind puts water under control.";
 					next;
 					mes "[Assassin 'Khai']";
 					mes "As long as you stick close to the shadows, by walls and things like that, Cloaking will hide you from sight perfectly! Unless some bastard uses a certain detecting skill, you know.";
@@ -477,7 +477,7 @@ OnTouch_:
 					mes "For us, Dodge and Attack is more important than defense. Don't ever think about wearing a helm. It's heavy, uncomfortable and will even block your sight.";
 					next;
 					mes "[Assassin 'Khai']";
-					mes "'Increase Dodge' allows you to have +3% flee rate per skill lvl.";
+					mes "'Improve Dodge' allows you to have +3% flee rate per skill lvl.";
 					next;
 					mes "[Assassin 'Khai']";
 					mes "As I have told you repeatedly: Katar class weapons (Jamadhar/Jur/Katar etc) are two-handed!";
@@ -721,13 +721,13 @@ OnTouch_:
 					mes "First, ^3355FFKatar Mastery^000000. This skill increases the damage of Katar class weapons. The higher the skill level, the more damage is increased.";
 					next;
 					mes "[The Anonymous One]";
-					mes "^3355FFLeft Hand Mastery^000000 and ^3355FFRight Hand Mastery^000000. Assassins can equip different weapons in each hand when using Dagger class weapons.";
+					mes "^3355FFLefthand Mastery^000000 and ^3355FFRighthand Mastery^000000. Assassins can equip different weapons in each hand when using Dagger class weapons.";
 					next;
 					mes "[The Anonymous One]";
-					mes "But it is obviously more difficult to handle 2 weapons at a time than using just one. The Left and Right Hand Mastery skills increase the damage when using two Daggers.";
+					mes "But it is obviously more difficult to handle 2 weapons at a time than using just one. The Lefthand and Righthand Mastery skills increase the damage when using two Daggers.";
 					next;
 					mes "[The Anonymous One]";
-					mes "However, if you don't want to use two Daggers, you won't need this skill. You will see how 'Left Hand Mastery' works as soon as you reach 'Right Hand Mastery' Level 2.";
+					mes "However, if you don't want to use two Daggers, you won't need this skill. You will see how 'Lefthand Mastery' works as soon as you reach 'Righthand Mastery' Level 2.";
 					next;
 					mes "[The Anonymous One]";
 					mes "^3355FFSonic Blow^000000 allows you to strike an enemy 8 times at once. This skill only works with Katar weapons because of the speed it requires.";
@@ -844,7 +844,7 @@ OnTouch_:
 			mes "[The Anonymous One]";
 			mes "1. Choose skill that is not required to learn Grimtooth.";
 			next;
-			if (select("Cloaking level 2:Sonic Blow level 5:Katar Mastery level 4:Right hand Mastery level 2") == 4)
+			if (select("Cloaking level 2:Sonic Blow level 5:Katar Mastery level 4:Righthand Mastery level 2") == 4)
 				.@assassin_t += 10;
 			mes "[The Anonymous One]";
 			mes "2. What property does Enchant Poison possess?";
@@ -852,7 +852,7 @@ OnTouch_:
 			if (select("Poison:Earth:Fire:Wind") == 1)
 				.@assassin_t += 10;
 			mes "[The Anonymous One]";
-			mes "3. How does Level 4 Right Hand Mastery work?";
+			mes "3. How does Level 4 Righthand Mastery work?";
 			next;
 			if (select("Recover 80% of damage decrease:Recover 90% of damage decrease:Increase 90% of damage:Increase 108% of damage") == 2)
 				.@assassin_t += 10;
@@ -874,7 +874,7 @@ OnTouch_:
 			mes "[The Anonymous One]";
 			mes "7. Choose the condition that is unrelated to Venom Splasher.";
 			next;
-			if (select("Poisoned target.:Red Gemstone.:Remaing HP of Target.") == 2)
+			if (select("Poisoned target.:Red Gemstone.:Remaining HP of Target.") == 2)
 				.@assassin_t += 10;
 			mes "[The Anonymous One]";
 			mes "8. Which monster is weak to a weapon with Vadon card (adds 20% damage on Fire property monster)?";
@@ -898,7 +898,7 @@ OnTouch_:
 			mes "1. Which monster";
 			mes "drops a slotted Katar?";
 			next;
-			if (select("Thief Bug:Peco Peco:Desert Wolf:Hammer Cobolt") == 3)
+			if (select("Thief Bug:Peco Peco:Desert Wolf:Hammer Kobold") == 3)
 				.@assassin_t += 10;
 			mes "[The Anonymous One]";
 			mes "2. Which monster";
@@ -917,7 +917,7 @@ OnTouch_:
 			if (select("Jamadhar:Jur:Katar:Gladius") == 4)
 				.@assassin_t += 10;
 			mes "[The Anonymous One]";
-			mes "5. What property do Izlude dungeon monsters posses?";
+			mes "5. What property do Izlude dungeon monsters possess?";
 			next;
 			if (select("Water:Fire:Wind:Earth") == 1)
 				.@assassin_t += 10;
@@ -935,7 +935,7 @@ OnTouch_:
 			mes "[The Anonymous One]";
 			mes "8. Choose the non-elemental Katar from the following:";
 			next;
-			if (select("Katar of Raging Blaze:Katar of Dusty Thornbush:Sharpened Legbone of Ghoul:Infiltrator") == 4)
+			if (select("Katar of Raging Blaze:Katar of Quaking:Sharpened Legbone of Ghoul:Infiltrator") == 4)
 				.@assassin_t += 10;
 			mes "[The Anonymous One]";
 			mes "9. Which is the uncommon monster?";
@@ -951,7 +951,7 @@ OnTouch_:
 			break;
 		case 3:
 			mes "[The Anonymous One]";
-			mes "1. Choose the correct amount of the maximum dodge rate increase from the 'Increase Dodge' skill when at level 10.";
+			mes "1. Choose the correct amount of the maximum dodge rate increase from the 'Improve Dodge' skill when at level 10.";
 			next;
 			if (select("30:40:160:20") == 1)
 				.@assassin_t += 10;
@@ -963,7 +963,7 @@ OnTouch_:
 			mes "[The Anonymous One]";
 			mes "3. Choose a group of weapons that cannot be used by an Assassin at once.";
 			next;
-			if (select("Main Gaughe + Gladius:Stiletto + Main Gauche:Katar + Maingauche:Hammer + Stiletto") == 3)
+			if (select("Main Gauche + Gladius:Stiletto + Main Gauche:Katar + Main Gauche:Hammer + Stiletto") == 3)
 				.@assassin_t += 10;
 			mes "[The Anonymous One]";
 			mes "4. Choose the town where Thieves can change their jobs.";
@@ -973,7 +973,7 @@ OnTouch_:
 			mes "[The Anonymous One]";
 			mes "5. Choose a card that does not affect the AGI stat.";
 			next;
-			if (select("Baphomet Jr. card:Whisper Card:Female Thiefbug card:Male Thiefbug card") == 2)
+			if (select("Baphomet Jr. card:Whisper Card:Female Thief Bug Card:Male Thief Bug Card") == 2)
 				.@assassin_t += 10;
 			mes "[The Anonymous One]";
 			mes "6. Choose the correct specialty of the Assassin class.";
@@ -1004,7 +1004,7 @@ OnTouch_:
 			mes "[The Anonymous One]";
 			mes "10. Choose a card that would typically benefit an Assassin the least.";
 			next;
-			if (select("Whisper card:Elder Willow card:Soldier Skeleton card:Cobold card") == 2)
+			if (select("Whisper card:Elder Willow card:Soldier Skeleton card:Kobold Card") == 2)
 				.@assassin_t += 10;
 			break;
 		}
@@ -1794,7 +1794,7 @@ OnTouch_:
 				mes "I once knew a person who had goals. Long ago, I met someone on assignment who wanted to keep from getting killed before becoming a level 54 knight.";
 				next;
 				mes "[Guildmaster]";
-				mes "It's to bad I had to kill him before he was level 52... ^666666*Sigh*^000000 Oh well.";
+				mes "It's too bad I had to kill him before he was level 52... ^666666*Sigh*^000000 Oh well.";
 				next;
 				mes "I'm a bit worried about you. I hope you realize that once you become an Assassin, there's no turning back...";
 				next;
@@ -2172,7 +2172,7 @@ OnTouch_:
 	}
 	else {
 		mes "[Guildmaster]";
-		mes "Umm? How come your in here?";
+		mes "Umm? How come you're in here?";
 		next;
 		mes "[Guildmaster]";
 		mes "You already finished your test, go give your ^006699Necklace of Oblivion^000000 to the Ferocious-looking guy so you can change your job!";
@@ -2183,7 +2183,7 @@ OnTouch_:
 }
 
 in_moc_16,186,81,1	script	Master Assist	55,1,1,{
-	mes "[Assistent Gayle Maroubitz]";
+	mes "[Assistant Gayle Maroubitz]";
 	mes "Sorry, but I'm not in charge of job changes. Go to the Guildmaster, as he has told you.";
 	close;
 }
