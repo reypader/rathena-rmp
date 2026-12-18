@@ -4,13 +4,11 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
 
 # Step 2: proofreading NPC dialog (typos and names)
 
-## State as of 2026-12-18 (wave 7 text done, wave 8 ready to start)
-- **Waiting for the user:** the script bugs found in wave 7 are listed under "Open" and are **not fixed
-  yet**. Fix them once approved, as in earlier waves.
+## State as of 2026-12-18 (wave 7 done, wave 8 ready to start)
 - **Next: wave 8, batches 001-012.** Wave 7's proposals are in `work/proposals/wave7/`, and `mkref.py` and
-  `plan.py` were rerun after its commits, so `work/batches.tsv` is current. Start at step 2 of "One wave" in
-  the proofread README. If `work/batches.tsv` is missing or `npc/` or `db/` has changed since (the bug fixes
-  will do that), do step 1 first.
+  `plan.py` were rerun after the bug fixes and the no-breakage change, so `work/batches.tsv` is current. Start at step 2 of "One wave" in
+  the proofread README. If `work/batches.tsv` is missing or `npc/` or `db/` has changed since, do step 1
+  first.
   - Contents: 001 Lost Farm, Louyang; 002 Louyang quests; 003 Lutie, level 4 weapon quest, Mage; 004-005
     the two halves of `quests_malangdo.txt` (keep them together); 006-007 the two halves of
     `quests_malaya.txt` (keep them together); 008 Malangdo, Malaya, Manuk, marriage, Maze of Oz, Mechanic;
@@ -185,8 +183,8 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
     (they now share the next card's); `quests_hugel.txt` Ashe's touch trigger skipped `changequest`.
   - `quests_illusion_dungeons.txt`: daily markers (`iillusion_moonlight`) and four `npctalk` targets.
     `garden_of_time.txt`: the Dimension Prison names.
-- **Content bugs from wave 7: NOT fixed yet, waiting for the user's approval.** Line numbers are from
-  commit ec0c64e.
+- **Content bugs from wave 7: fixed 2026-12-18** (commit c7bcb37, approved by the user). Checked by a clean
+  map server load only. Line numbers are from commit ec0c64e.
   - `lasagna_npcs.txt`: the Sous Chef's Bun errand. Quest 14564 is missing from `db/re/quest_db.yml`, so
     `setquest` fails after the timer quest is erased, and the hand-in loop (7520) starts at 14565; the NPC then
     says nothing. 7764 `||` should be `&&` (Machie's later lines never show). 3182 `switch(.@quest_id)` lacks
@@ -208,8 +206,22 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   - `juno_monster_society.txt`: 1100 and 1499 test another examiner's quests for the quest marker.
   - `InfiniteSpace.txt` 121: the party name is stored in an integer variable, so the announcement lacks it.
   - `guides_juno.txt` 81: Juphero Plaza navigates to 115,57; the map mark is at 115,157.
-  - `InfiniteSpace_merchants.txt` 309: `.@chance` should be `.@break_chance`. Initializing enchants never
-    breaks the gear, though the NPC warns that it can. The fix would make it break 30% of the time.
+- **No equipment breakage (user's decision, 2026-12-18).** A failed refine, enchant, slot or reset uses up the
+  materials and zeny, and the equipment stays as it was. Checked by a clean build and map server load only;
+  nothing was tried in game.
+  - Source: `METALING_NO_REFINE_BREAK` in `src/custom/defines_post.hpp` covers the refine window, the grade
+    window, the Whitesmith's Upgrade Weapon and the script command `failedrefitem`.
+  - Scripts: the enchant, slot and reset NPCs take the item only on success (`// metaling:` comments), and
+    their warnings were reworded. New or updated upstream enchant NPCs need the same treatment: look for
+    `delequip` or `delitem` before a random roll.
+  - Card separation: a card that fails stays in the equipment. Dicastes: "reset" returns a clean item. Infinite
+    Space: the reset now really fails 30% of the time (a misspelled variable meant it never did).
+  - Kept as they were: failures that lower the refine level (HD ores, +11 and up), and enchant upgrades that
+    can lower or wipe earlier enchants (Mora, Verus, Nightmare Biolab). HD ores and the Blacksmith Blessing are
+    now worth less, because a failed normal ore costs no refine level below +11. Ask the user about it.
+  - Combat breakage (Acid Terror, Meltdown...) was already repairable and was not touched.
+  - Not changed, because they are not loaded: `RWC_2012.txt`, `eden_iro.txt`, `card_remover.txt`.
+  - The client's own refine window texts were not checked; they may still mention destruction.
 - **Parked in wave 7:**
   - Garbled or cut off: `quests_lighthalzen.txt` 486-488 (the start of Fishbone's sentence is missing),
     927-929 "you find a key / Key inside the box. You / to keep this Yellow Key" and 4908 "your brother's
