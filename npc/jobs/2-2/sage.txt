@@ -232,7 +232,7 @@ yuno_in03,154,35,4	script	Staff of the Academy#a	742,{
 			mes "We always welcome new students.";
 			next;
 			mes "[Metheus Sylphe]";
-			mes "People who are at job jevel 40 as Mage class are qualified to apply for enrollment.";
+			mes "People who are at job level 40 as Mage class are qualified to apply for enrollment.";
 			mes "By passing selected courses, we will then approve them as Sages.";
 			next;
 			mes "[Metheus Sylphe]";
@@ -244,7 +244,7 @@ yuno_in03,154,35,4	script	Staff of the Academy#a	742,{
 			next;
 			mes "[Metheus Sylphe]";
 			mes "This place is specialized in Sage class training. What we do is study about monsters and magic spells.";
-			mes "People who are at job jevel 40 as Mage class are qualified to apply for enrollment.";
+			mes "People who are at job level 40 as Mage class are qualified to apply for enrollment.";
 			next;
 			mes "[Metheus Sylphe]";
 			mes "If you have any Mage friends, please let them know about this academy.";
@@ -267,7 +267,7 @@ yuno_in03,154,35,4	script	Staff of the Academy#a	742,{
 			mes "you will receive official approval to conduct studies as a Sage.";
 			next;
 			mes "[Metheus Sylphe]";
-			mes "For this reason, we do not speak of this proccess as a job change, but as graduation.";
+			mes "For this reason, we do not speak of this process as a job change, but as graduation.";
 			mes "Anyway, if you enter your application for this academy, I will inform you about the registration fee and will let you take the test.";
 			next;
 			mes "[Metheus Sylphe]";
@@ -665,7 +665,7 @@ yuno_in03,105,177,5	script	Written Test Professor#s	754,{
 			next;
 			mes "[Claytos Verdo]";
 			mes "But I hope you remember, no one can live alone.";
-			mes "Although you're strong enough for solo play, you must cooperate and help other people. That's what a Wizard shoud stand for.";
+			mes "Although you're strong enough for solo play, you must cooperate and help other people. That's what a Wizard should stand for.";
 		}
 		else {
 			mes "Hmm... I understand that you want to enter our prestigious academy, but since you chose to live as a different class,";
@@ -783,7 +783,7 @@ L_AskQuestions:
 				set .@sage_t,.@sage_t+5;
 			mes "18. Choose the item that cures all abnormal status and restores full HP and SP at the same time.";
 			next;
-			if (select("Royal Jelly:Yggdrasil Seed:Yggdrasilberry:Mastella Fruit") == 3)
+			if (select("Royal Jelly:Yggdrasil Seed:Yggdrasil Berry:Mastela Fruit") == 3)
 				set .@sage_t,.@sage_t+5;
 			mes "19. Who rules the Rune-Midgarts kingdom right now?";
 			next;
@@ -978,7 +978,7 @@ L_AskQuestions:
 			if (SAGE_Q == 4)
 				mes "Excellent! You seem fully qualified to become a Sage!";
 			else
-				mes "Excellent! You must have studed really hard for this test!";
+				mes "Excellent! You must have studied really hard for this test!";
 			set SAGE_Q,6;
 			changequest 2041,2046;
 			next;
@@ -1359,7 +1359,7 @@ yuno_in03,62,176,2	script	History Professor#sa	109,{
 			if (countitem(607) > 0) {
 				mes "[Saphien Layless]";
 				mes "Oh, did you bring them with you? Excellent!";
-				mes "You brought Yggdrasilberry!";
+				mes "You brought Yggdrasil Berry!";
 				next;
 				mes "[Saphien Layless]";
 				mes "Okay, now I am starting the class.";
@@ -1405,7 +1405,7 @@ yuno_in03,62,176,2	script	History Professor#sa	109,{
 			mes "It takes root all over the continent of Rune-Midgarts and its leaves reach the sky.";
 			next;
 			mes "[Saphien Layless]";
-			mes "Outside of this continent, there is a ocean where a giant snake named Yormungandr is coiled up.";
+			mes "Outside of this continent, there is an ocean where a giant snake named Yormungandr is coiled up.";
 			mes "The world as we know it consists of 3 places: Asgard, Midgard and Utgard.";
 			next;
 			mes "[Saphien Layless]";
@@ -1427,7 +1427,7 @@ yuno_in03,62,176,2	script	History Professor#sa	109,{
 			mes "where we, mere humans, haven't yet explored or experienced.";
 			next;
 			mes "[Saphien Layless]";
-			mes "The second root reaches Jotunnheim where all the giants live.";
+			mes "The second root reaches Jotunheim where all the giants live.";
 			mes "We've been told this name many times through myths and legends.";
 			next;
 			mes "[Saphien Layless]";
@@ -1435,11 +1435,11 @@ yuno_in03,62,176,2	script	History Professor#sa	109,{
 			mes "That place is rumored to be covered with a thick, black fog.";
 			next;
 			mes "[Saphien Layless]";
-			mes "Items, such as Seed of Yggdrasil, Yggdrasilbrry and Leaf of Yggdrasil are";
+			mes "Items, such as Yggdrasil Seed, Yggdrasil Berry and Yggdrasil Leaf are";
 			mes "considered a part of Yggdrasil tree.";
 			next;
 			mes "[Saphien Layless]";
-			mes "Yggdrasilberry has a fascinating scent that is rumored to";
+			mes "Yggdrasil Berry has a fascinating scent that is rumored to";
 			mes "restore full HP and SP at once.";
 			next;
 			mes "[Saphien Layless]";
@@ -1498,7 +1498,7 @@ yuno_in03,62,176,2	script	History Professor#sa	109,{
 			next;
 			mes ".................................";
 			next;
-			mes ".....There is a ocean around the continent,";
+			mes ".....There is an ocean around the continent,";
 			mes "The ocean is coiled up by";
 			switch(select("A giant ash tree.:A giant snake Yormungandr.:A giant turtle and elephants.:A giant dragon.")) {
 			case 1:
@@ -1601,24 +1601,24 @@ yuno_in03,62,176,2	script	History Professor#sa	109,{
 				break;
 			}
 			mes "The root of Yggdrasil is divided into 3 parts. Those parts reach to 3 places...";
-			switch(select("Schwarzwald, Jotunnheim, Niflheim.:Midgard, Jotunnheim, Naffleheim.:Asgard, Jotunnheim, Naffleheim.:Asgard, Jotunnheim, Niflheim.")) {
+			switch(select("Schwarzwald, Jotunheim, Niflheim.:Midgard, Jotunheim, Naffleheim.:Asgard, Jotunheim, Naffleheim.:Asgard, Jotunheim, Niflheim.")) {
 			case 1:
 				set .@w_point,.@w_point+1;
-				mes "Schwarzwald, Jotunnheim, Niflheim.";
+				mes "Schwarzwald, Jotunheim, Niflheim.";
 				break;
 			case 2:
 				set .@w_point,.@w_point+1;
-				mes "Midgard, Jotunnheim, Naffleheim.";
+				mes "Midgard, Jotunheim, Naffleheim.";
 				break;
 			case 3:
 				set .@w_point,.@w_point+1;
-				mes "Asgard, Jotunnheim, Naffleheim.";
+				mes "Asgard, Jotunheim, Naffleheim.";
 				break;
 			case 4:
-				mes "Asgard, Jotunnheim, Niflheim.";
+				mes "Asgard, Jotunheim, Niflheim.";
 				break;
 			}
-			mes "One who has a Seed of Yggdrasil,";
+			mes "One who has a Yggdrasil Seed,";
 			switch(select("can be cured from all the abnormal statuses.:can restore full HP and SP at once.:can restore half of total HP and SP.:can be cured from Silence, Curse and Chaos.")) {
 			case 1:
 				set .@w_point,.@w_point+1;
@@ -1832,7 +1832,7 @@ yuno_in03,32,102,1	script	Biology Professor#sa	755,{
 					mes "Or do Marina and Plankton team up to start a fight with you?";
 					next;
 					mes "[Lucius Celsus]";
-					mes "All the monsters from which you obtained these items are not agressive... get a grip.";
+					mes "All the monsters from which you obtained these items are not aggressive... get a grip.";
 					mes "They are all fishes and possess water property.";
 					break;
 				case 4:
@@ -1847,10 +1847,10 @@ yuno_in03,32,102,1	script	Biology Professor#sa	755,{
 				mes "Not all fish class monsters possess water property, but most of them do.";
 				mes "So which kind of magic would work best on most fish class monsters?";
 				next;
-				switch(select("Lightening Bolt.:Fire Bolt.:Thunder Storm.:Frost Diver.")) {
+				switch(select("Lightning Bolt.:Fire Bolt.:Thunderstorm.:Frost Diver.")) {
 				case 1:
 					mes "[Lucius Celsus]";
-					mes "That's right, Lightening Bolt, which possesses the wind property, works best on water property monsters.";
+					mes "That's right, Lightning Bolt, which possesses the wind property, works best on water property monsters.";
 					mes "Although you might want to be careful of monsters that recognize magic casting.";
 					break;
 				case 2:
@@ -1861,14 +1861,14 @@ yuno_in03,32,102,1	script	Biology Professor#sa	755,{
 					break;
 				case 3:
 					mes "[Lucius Celsus]";
-					mes "Yeah, Thunder Storm spell is fine... it's a wind property spell.";
+					mes "Yeah, Thunderstorm spell is fine... it's a wind property spell.";
 					mes "However, you will be in trouble if you use the spell in a poorly chosen spot.";
 					break;
 				case 4:
 					set sage_m4,4;
 					mes "[Lucius Celsus]";
 					mes "I can't fathom such stupidity! This question asks you to choose a property that counters water! Don't you get it?";
-					mes "Logically, any magic spell possessing the water property cannot overcome the water atrribute monsters!";
+					mes "Logically, any magic spell possessing the water property cannot overcome the water attribute monsters!";
 					break;
 				}
 				next;
@@ -1948,7 +1948,7 @@ yuno_in03,32,102,1	script	Biology Professor#sa	755,{
 				close;
 			}
 			mes "What, you already forgot what I told you just a minute before?";
-			mes "What a nusance... listen carefully this time.";
+			mes "What a nuisance... listen carefully this time.";
 			next;
 			mes "[Lucius Celsus]";
 			mes "5 ^3355FF"+getitemname(.@items[0])+"^000000,";
@@ -1985,7 +1985,7 @@ yuno_in03,32,102,1	script	Biology Professor#sa	755,{
 				mes "[Lucius Celsus]";
 				mes "For instance, Maya the queen ant...";
 				mes "Mistress, the queen of hornets,";
-				mes "or Golden Thiefbug, the king of thiefbugs...";
+				mes "or Golden Thief Bug, the king of thiefbugs...";
 				next;
 				mes "[Lucius Celsus]";
 				mes "You cannot beat those boss monsters alone, ";
@@ -2107,7 +2107,7 @@ yuno_in03,32,102,1	script	Biology Professor#sa	755,{
 	}
 	else if (SAGE_Q == 15) {
 		mes "What are you doing here, Go show your thesis to the dean!";
-		mes "Don't wasn't any more time here.";
+		mes "Don't waste any more time here.";
 		next;
 		mes "[Lucius Celsus]";
 		mes "It seems you have too much time on your hands. Okay, I will assign you some tasks.";
@@ -2170,12 +2170,12 @@ yuno_in03,244,31,3	script	Physics Professor#sa	120,{
 			mes "Did you come to see me? Oh, you're a student!";
 			next;
 			mes "[Aebecee George]";
-			mes "Tee hee, I am the Professor in charge of you, Abecee George.";
+			mes "Tee hee, I am the Professor in charge of you, Aebecee George.";
 			mes "So...aren't you happy to be with me, dearie? Aren't you gay? Tee hee~";
 			next;
 			mes "[Aebecee George]";
 			mes "However, before we get start class, I need you to do me...a favor.";
-			mes "Don't be scared, its just an eensy weensy favor. Tee hee~";
+			mes "Don't be scared, it's just an eensy weensy favor. Tee hee~";
 			next;
 			mes "[Aebecee George]";
 			mes "Please bring me ^3355FF30 Stone^000000, that's all.";
@@ -2224,7 +2224,7 @@ yuno_in03,244,31,3	script	Physics Professor#sa	120,{
 				mes "Please make arrows using these items and bring them to me, pretty please~";
 				mes "50 ^3355FFCrystal Arrow^000000,";
 				mes "50 ^3355FFStone Arrow^000000,";
-				mes "50 ^3355FFWind Arrow^000000.";
+				mes "50 ^3355FFArrow of Wind^000000.";
 				next;
 				mes "[Aebecee George]";
 				mes "Ask any of your Archer friends if you know any.";
@@ -2256,7 +2256,7 @@ yuno_in03,244,31,3	script	Physics Professor#sa	120,{
 				next;
 				mes "[Aebecee George]";
 				mes "Wind property magic totally dominates the water property! Oh, yes~";
-				mes "Think of a hot flash, and by that I mean ligntening, striking a lake. Oh, I'm bad!";
+				mes "Think of a hot flash, and by that I mean lightning, striking a lake. Oh, I'm bad!";
 				next;
 				mes "[Aebecee George]";
 				mes "In terms of strength, magic with earth property goes on top of wind property magic! Ho~~";
@@ -2287,7 +2287,7 @@ yuno_in03,244,31,3	script	Physics Professor#sa	120,{
 				mes "[Aebecee George]";
 				mes "50 ^3355FFCrystal Arrow^000000,";
 				mes "50 ^3355FFStone Arrow^000000,";
-				mes "50 ^3355FFWind Arrow^000000.";
+				mes "50 ^3355FFArrow of Wind^000000.";
 				mes "Ask your Archer friend if you have one~ tee hee.";
 				close;
 			}
@@ -2363,7 +2363,7 @@ yuno_in03,244,31,3	script	Physics Professor#sa	120,{
 			delitem 1019,1; //Wooden_Block
 			delitem 1024,1; //Chinese_Ink
 			delitem 713,1; //Empty_Bottle
-			mes "Okay~ so its now or never~ tee hee~";
+			mes "Okay~ so it's now or never~ tee hee~";
 			mes "I taught you everything I know. Don't be nervous, you'll be okay~";
 			next;
 			mes "..........";
@@ -2695,7 +2695,7 @@ OnEnable:
 	monster "job_sage",111,93,"Architecture",1063,1,"Arena#2::OnMyMobDead";
 	monster "job_sage",111,93,"Control",1063,1,"Arena#2::OnMyMobDead";
 	monster "job_sage",111,93,"Instrumentology",1063,1,"Arena#2::OnMyMobDead";
-	monster "job_sage",120,102,"Statistics;",1063,1,"Arena#2::OnMyMobDead";
+	monster "job_sage",120,102,"Statistics",1063,1,"Arena#2::OnMyMobDead";
 	monster "job_sage",120,102,"Graphic Method",1063,1,"Arena#2::OnMyMobDead";
 	monster "job_sage",120,102,"Language",1063,1,"Arena#2::OnMyMobDead";
 	monster "job_sage",111,93,"Sitology",1063,1,"Arena#2::OnMyMobDead";

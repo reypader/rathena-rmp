@@ -239,7 +239,7 @@ monk_test,306,151,3	script	Grave of Baphomet#edq	111,{
 		mes "Umm... It seems the curse of Baphomet weakened. I'll clear the bad curse.";
 		next;
 		mes "[Friar Patrick]";
-		mes "Haaaaaaap... Wingardium Leviosa Expecto Patronum !!!!!";
+		mes "Haaaaaaap... Wingardium Leviosa Expecto Patronum!!!!!";
 		specialeffect2 EF_HOLYHIT;
 		erasequest 3040;
 		if (checkquest(3041)>=0) erasequest 3041;
@@ -298,7 +298,7 @@ prt_monk,261,91,3	script	Rust Blackhand#edq	826,{
 			mes "I'll tell you the ingredients one more time, so please gather them correctly.";
 			next;
 			mes "[Rust Blackhand]";
-			mes "^0000FFCursed Baphomet Doll, Magestic Goat, 30 Crystal of Darkness, 50 Fragment of Darkness^000000, and the most important, production cost is ^0000FF990000^000000 Zeny.";
+			mes "^0000FFCursed Baphomet Doll, Majestic Goat, 30 Crystal of Darkness, 50 Fragment of Darkness^000000, and the most important, production cost is ^0000FF990000^000000 Zeny.";
 			close;
 		}
 	}
@@ -309,7 +309,7 @@ prt_monk,261,91,3	script	Rust Blackhand#edq	826,{
 			mes "What?... Hmmm... Did you get the doll? You're pretty good, unlike your appearance...";
 			next;
 			mes "[Rust Blackhand]";
-			mes "Let me see... Needless to say, Patric must have sent you here to deal with the doll, right?";
+			mes "Let me see... Needless to say, Patrick must have sent you here to deal with the doll, right?";
 			next;
 			mes "[Rust Blackhand]";
 			mes "Cool... I'll help you make the evil doll useful. What? What can I do?";
@@ -318,7 +318,7 @@ prt_monk,261,91,3	script	Rust Blackhand#edq	826,{
 			mes "I can make the strong and large horns of the wicked devil Baphomet for you. A helm that has his immense power.";
 			next;
 			mes "[Rust Blackhand]";
-			mes "It is called the ^4d4dffGigantic Magestic Goat^000000. You'll realize that the Magestic Goat you're familiar with is nothing in comparison.";
+			mes "It is called the ^4d4dffGigantic Majestic Goat^000000. You'll realize that the Majestic Goat you're familiar with is nothing in comparison.";
 			next;
 			mes "[Rust Blackhand]";
 			mes "The Cursed Baphomet Doll is the most important ingredient... I'll make you if you want. What would you like to do?";
@@ -329,10 +329,10 @@ prt_monk,261,91,3	script	Rust Blackhand#edq	826,{
 				mes "kkk... Yes, wise men take their chances when the opportunity comes. I'll tell you the ingredients. Don't forget, and bring them all.";
 				next;
 				mes "[Rust Blackhand]";
-				mes "^0000FFCursed Baphomet Doll, Magestic Goat, 30 Crystal of Darkness, 50 Fragment of Darkness^000000, and the most important, production cost is ^0000FF990000^000000 Zeny.";
+				mes "^0000FFCursed Baphomet Doll, Majestic Goat, 30 Crystal of Darkness, 50 Fragment of Darkness^000000, and the most important, production cost is ^0000FF990000^000000 Zeny.";
 				next;
 				mes "[Rust Blackhand]";
-				mes "You can get the Magestic Goat from the weak Baphomet in the Labyrinth Forest. Crystal of Darkness and Fragment of Darkness are from the Incarnation of Morocc.";
+				mes "You can get the Majestic Goat from the weak Baphomet in the Labyrinth Forest. Crystal of Darkness and Fragment of Darkness are from the Incarnation of Morocc.";
 				next;
 				mes "[Rust Blackhand]";
 				mes "I'm sure that you can get the ingredients because you sealed the real Baphomet. Can't you? kkk...";
@@ -376,7 +376,7 @@ prt_monk,261,91,3	script	Rust Blackhand#edq	826,{
 			mes "Alright... I'll help you again.";
 			next;
 			mes "[Rust Blackhand]";
-			mes "If you want to make the doll into a ^4d4dffGigantic Magestic Goat^000000 again, I can make you another.";
+			mes "If you want to make the doll into a ^4d4dffGigantic Majestic Goat^000000 again, I can make you another.";
 			next;
 			mes "[Rust Blackhand]";
 			mes "I'll tell you the ingredients again. So, do you want to make?";
@@ -387,10 +387,10 @@ prt_monk,261,91,3	script	Rust Blackhand#edq	826,{
 				mes "kkk... Yes, wise men take their chances when the opportunity comes. I'll tell you the ingredients. Don't forget, and bring them all.";
 				next;
 				mes "[Rust Blackhand]";
-				mes "^0000FFCursed Baphomet Doll, Magestic Goat, 30 Crystal of Darkness, 50 Fragment of Darkness^000000, and the most important, production cost is ^0000FF990000^000000 Zeny.";
+				mes "^0000FFCursed Baphomet Doll, Majestic Goat, 30 Crystal of Darkness, 50 Fragment of Darkness^000000, and the most important, production cost is ^0000FF990000^000000 Zeny.";
 				next;
 				mes "[Rust Blackhand]";
-				mes "You can get the Magestic Goat from the weak Baphomet in the Labyrinth Forest. Crystal of Darkness and Fragment of Darkness are from the Incarnation of Morocc.";
+				mes "You can get the Majestic Goat from the weak Baphomet in the Labyrinth Forest. Crystal of Darkness and Fragment of Darkness are from the Incarnation of Morocc.";
 				next;
 				mes "[Rust Blackhand]";
 				mes "I'm sure that you can get the ingredients because you sealed the real Baphomet. Can't you? kkk...";
@@ -421,7 +421,7 @@ prt_monk,261,91,3	script	Rust Blackhand#edq	826,{
 	}
 	else if ((.@new_maje == 2) && (countitem(6004) == 0)) {
 		mes "[Rust Blackhand]";
-		mes "Why are you hanging around here? If you don't want a ^4d4dffGigantic Magestic Goat^000000, go away.";
+		mes "Why are you hanging around here? If you don't want a ^4d4dffGigantic Majestic Goat^000000, go away.";
 		close;
 	}
 }
@@ -514,7 +514,7 @@ OnMyMobDead:
 				mes "Baphomet's power is about to break the seal that we made. If you don't reactivate them... Baphomet's revival will only be a matter of time.";
 				next;
 				mes "[Voice of the Gravestone]";
-				mes "To open the entrance, you must substantialize my soul. I'll open the entrance and reactivate the weakened seals after I am substantilized.";
+				mes "To open the entrance, you must substantialize my soul. I'll open the entrance and reactivate the weakened seals after I am substantialized.";
 				next;
 				mes "[Voice of the Gravestone]";
 				mes "To substantialize my soul, you should find my pendant. You can find my body near a grave here.";
@@ -531,7 +531,7 @@ OnMyMobDead:
 	}
 	else if ('ins_baphomet == 1) {
 		mes "[Voice of the Gravestone]";
-		mes "To open the entrance, you must substantialize my soul. I'll open the entrance and reactivate the weakened seals after I am substantilized.";
+		mes "To open the entrance, you must substantialize my soul. I'll open the entrance and reactivate the weakened seals after I am substantialized.";
 		next;
 		mes "[Voice of the Gravestone]";
 		mes "To substantialize my soul, you should find my pendant. You can find my body near a grave here.";
@@ -657,7 +657,7 @@ OnInstanceInit: // Temporary fix for @reloadscript.
 					mes "You look like the leader of this party. You need to go and get ^0000FF10 Essence of Fire^000000 from the torches.";
 					next;
 					mes "[Ancient Hero's Soul]";
-					mes "Now I'll carve you the symbol which shows you're a inheritor of faith. Be aware that no one in your party but you can collect the Essence of Fire.";
+					mes "Now I'll carve you the symbol which shows you're an inheritor of faith. Be aware that no one in your party but you can collect the Essence of Fire.";
 					next;
 					specialeffect2 EF_HOLYHIT;
 					mes "[Ancient Hero's Soul]";
@@ -907,7 +907,7 @@ OnInstanceInit:
 		mes "A huge torch appearing as if it can burn everything is bobbing up and down in front of me..";
 		next;
 		mes "[Unknown Voice]";
-		mes "You are not a inheritor of faith. Do not desecrate the Essence of Fire with your disrespectful hands.";
+		mes "You are not an inheritor of faith. Do not desecrate the Essence of Fire with your disrespectful hands.";
 		specialeffect2 EF_FIRESPLASHHIT;
 		percentheal -50,0;
 		close;
@@ -1149,7 +1149,7 @@ OnInstanceInit:
 	cutin "ins_cata_champ_s",2;
 	if (checkquest(3041)>=0) erasequest 3041;
 	mes "[Ancient Hero's Soul]";
-	mes "Good job, my descendants... You've finished the long-cherished task that me and my bretheren could not complete.";
+	mes "Good job, my descendants... You've finished the long-cherished task that me and my brethren could not complete.";
 	next;
 	mes "[Ancient Hero's Soul]";
 	mes "I really appreciate your help.";

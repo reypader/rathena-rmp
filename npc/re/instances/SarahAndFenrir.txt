@@ -69,12 +69,12 @@ dali02,97,142,3	script	Professor Bernhard#a1	4_LGTSCIENCE,{
 			if (sarah_fenrir == 0) {
 				mes "I will give you a useful looking earring from the relics I have happened to have obtained during my previous research.";
 				next;
-				mes "- The left earring of Sarah -";
+				mes "- Sarah's Left Earring -";
 				mes "Usable for Heal 1Lv";
-				mes "- The right earring of Sarah -";
+				mes "- Sarah's Right Earring -";
 				mes "Usable for Teleport 1Lv";
 				next;
-				.@s = select( "The left earring of Sarah", "The right earring of Sarah" ) - 1;
+				.@s = select( "Sarah's Left Earring", "Sarah's Right Earring" ) - 1;
 			}
 			mes "[Professor Bernhard]";
 			mes "If you hand the shards of Gigantes to my chief assistant, I will make sure the earrings will be correspondingly great through an enchantment.";
@@ -210,7 +210,7 @@ dali02,93,146,6	script	Assistant Professor#a1	4_M_REPAIR,{
 			mes "2 enchantments are possible on one earring.";
 			mes "Which earring do you wish to enchant?";
 			next;
-			switch( select( "The left earring of Sarah", "The right earring of Sarah", "Quit" ) ) {
+			switch( select( "Sarah's Left Earring", "Sarah's Right Earring", "Quit" ) ) {
 			case 1:
 				.@sarah_item_id = 28310;
 				.@sarah_earring$ = "left";
@@ -372,7 +372,7 @@ dali02,93,146,6	script	Assistant Professor#a1	4_M_REPAIR,{
 			mes "[Chief Assistant]";
 			mes "Which earring do you wish to initialize?";
 			next;
-			switch( select( "The left earring of Sarah", "The right earring of Sarah", "Quit" ) ) {
+			switch( select( "Sarah's Left Earring", "Sarah's Right Earring", "Quit" ) ) {
 			case 1:
 				.@sarah_item_id = 28310;
 				.@sarah_earring$ = "left";
@@ -466,14 +466,14 @@ dali02,93,146,6	script	Assistant Professor#a1	4_M_REPAIR,{
 		mes "I will specially trade it for 1 shard since you are the warrior who brought shards of Gigantes for the professor's work.";
 		next;
 		mes "[Chief Assistant]";
-		mes "- The left earring of Sarah -";
+		mes "- Sarah's Left Earring -";
 		mes "Usable for Heal 1Lv";
-		mes "- The right earring of Sarah -";
+		mes "- Sarah's Right Earring -";
 		mes "Usable for Teleport 1Lv";
 		mes "-----------------------";
 		mes "Which one do you wish?";
 		next;
-		.@s = select( "The left earring of Sarah", "The right earring of Sarah", "Exit conversation" ) - 1;
+		.@s = select( "Sarah's Left Earring", "Sarah's Right Earring", "Exit conversation" ) - 1;
 		if (.@s < 2) {
 			if (countitem(6803) < 1) {
 				mes "[Chief Assistant]";
@@ -540,7 +540,7 @@ OnEvent:
 	sleep 3000;
 	npctalk "Fenrith Fenrir: Fall before me now!", 'fenrir_1$;
 	sleep 3000;
-	npctalk "Fenrith Fenrir: Aaah!! Thunder Storm!!!!!", 'fenrir_1$;
+	npctalk "Fenrith Fenrir: Aaah!! Thunderstorm!!!!!", 'fenrir_1$;
 	for ( .@i = 1; .@i < 8; .@i++ )
 		specialeffect EF_THUNDERSTORM, AREA, instance_npcname( "#effect_glast_event01_" + .@i );
 	killmonster 'map_glast$, instance_npcname("#glast_event_1") + "::OnMobDead";
@@ -815,7 +815,7 @@ OnTouch:
 	npctalk "Sarah Irene: Belated salutations, my name is Sarah Irene, one of the 12 Valkyries of Valhalla.", 'sarah_10$;
 	cutin "sarah_hero3.bmp",0;
 	sleep2 3000;
-	npctalk "Sarah Irene: Anyway, also to achieve Freyja's will.. hehe..", 'sarah_10$;
+	npctalk "Sarah Irene: Anyway, also to achieve Freya's will.. hehe..", 'sarah_10$;
 	npctalk "Fenrith Fenrir: Two Gigantes! This will not be an easy fight. Help me and defeat the Gigantes!", 'fenrir_4$;
 	cutin "fenrir_b.bmp",2;
 	sleep2 3000;
@@ -844,7 +844,7 @@ OnStart:
 	callsub S_Spawn,1,3198;// MM_M_GALION
 
 	progressbar_npc "000000",5, 'fenrir_4$;	// note: display effect after dead of Gigantes
-	npctalk "Fenrith Fenrir: Light Bolt!!!", 'fenrir_4$;
+	npctalk "Fenrith Fenrir: Lightning Bolt!!!", 'fenrir_4$;
 	for ( .@i = 1; .@i < 9; .@i++ )
 		specialeffect EF_LIGHTBOLT, AREA, instance_npcname("#effect_glast_event02_" + .@i);
 	end;
@@ -855,7 +855,7 @@ OnTimer15000:
 	npctalk "Fenrith Fenrir: Devour this evil presence with the fire pit of the universe!", 'fenrir_4$;
 	callsub S_Spawn,2,3198;// MM_M_GALION
 	progressbar_npc "000000",5, 'fenrir_4$;
-	npctalk "Fenrith Fenrir: Hell fire that can swallow even space! Meteor storm~!!!!!", 'fenrir_4$;
+	npctalk "Fenrith Fenrir: Hell fire that can swallow even space! Meteor Storm~!!!!!", 'fenrir_4$;
 	for ( .@i = 1; .@i < 9; .@i++ )
 		specialeffect EF_METEORSTORM, AREA, instance_npcname("#effect_glast_event02_" + .@i);
 	end;
@@ -866,7 +866,7 @@ OnTimer30000:
 	npctalk "Fenrith Fenrir: Currents vibrating in the atmosphere! Show me your strength!", 'fenrir_4$;
 	callsub S_Spawn,1,3199;// MM_M_MUTANT_DRAGON
 	progressbar_npc "000000",5, 'fenrir_4$;
-	npctalk "Fenrith Fenrir: Light Bolt!!!", 'fenrir_4$;
+	npctalk "Fenrith Fenrir: Lightning Bolt!!!", 'fenrir_4$;
 	for ( .@i = 1; .@i < 9; .@i++ )
 		specialeffect EF_LIGHTBOLT, AREA, instance_npcname("#effect_glast_event02_" + .@i);
 	end;
@@ -877,7 +877,7 @@ OnTimer45000:
 	npctalk "Fenrith Fenrir: Freeze the evil presence with frost wind!!!", 'fenrir_4$;
 	callsub S_Spawn,2,3199;// MM_M_MUTANT_DRAGON
 	progressbar_npc "000000",5, 'fenrir_4$;
-	npctalk "Fenrith Fenrir: A storm that can freeze even the soul!! Storm gust~!!!!!", 'fenrir_4$;
+	npctalk "Fenrith Fenrir: A storm that can freeze even the soul!! Storm Gust~!!!!!", 'fenrir_4$;
 	for ( .@i = 1; .@i < 9; .@i++ )
 		specialeffect EF_STORMGUST, AREA, instance_npcname("#effect_glast_event02_" + .@i);
 	end;
@@ -947,7 +947,7 @@ OnTimer7000:
 	end;
 OnTimer10000:
 	stopnpctimer;
-	npctalk "Fenrith Fenrir: Road of Vermilion!!!!", 'fenrir_4$;
+	npctalk "Fenrith Fenrir: Lord of Vermilion!!!!", 'fenrir_4$;
 	for ( .@i = 1; .@i < 9; .@i++ )
 		specialeffect EF_LORD, AREA, instance_npcname("#effect_glast_event02_" + .@i);
 	killmonster 'map_glast$, instance_npcname("#fenrir_left_final_1") + "::OnMobDead";
@@ -1420,7 +1420,7 @@ OnTimer153000:
 	end;
 OnTimer160000:
 	callsub S_Hit,10;
-	npctalk "Fenrith Fenrir: Come now!! Thunder Storm!!!!!", 'fenrir_7$;
+	npctalk "Fenrith Fenrir: Come now!! Thunderstorm!!!!!", 'fenrir_7$;
 	specialeffect EF_THUNDERSTORM2, AREA, 'sarah_17$;
 	unittalk 'boss_id, "Sarah Irene: Ugh...you are.. stronger than I predicted Fenrir...";
 	progressbar_npc "000000",10, 'fenrir_7$;
@@ -1434,7 +1434,7 @@ OnTimer163000:
 	end;
 OnTimer170000:
 	callsub S_Hit,11;
-	npctalk "Fenrith Fenrir: Come now!! Thunder Storm!!!!!", 'fenrir_7$;
+	npctalk "Fenrith Fenrir: Come now!! Thunderstorm!!!!!", 'fenrir_7$;
 	specialeffect EF_THUNDERSTORM2, AREA, 'sarah_17$;
 	specialeffect EF_BOTTOM_BASILICA2, AREA, 'sarah_17$;
 	progressbar_npc "000000",30, 'fenrir_7$;
@@ -1895,12 +1895,12 @@ OnTouch:
 		mes "It was difficult and dangerous work";
 		mes "so I am grateful for your help.";
 		next;
-		mes "[Fenrir]";
+		mes "[Fenrith Fenrir]";
 		mes "I feel we will meet again";
 		mes "but perhaps it is just my imagination?";
 		mes "Mm.. that would be nice.";
 		next;
-		mes "[Fenrir]";
+		mes "[Fenrith Fenrir]";
 		mes "We worked well together";
 		mes "so I hope we will meet again.";
 		mes "And watch for Sarah,";
@@ -1912,7 +1912,7 @@ OnTouch:
 		cutin "",255;
 		end;
 	}
-	mes "[Fenrir]";
+	mes "[Fenrith Fenrir]";
 	mes "We worked well together";
 	mes "so I hope we will meet again.";
 	close;

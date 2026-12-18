@@ -39,13 +39,13 @@ dali,130,107,6	script	Adventurer Leon	945,{
 		erasequest 15003;
 		getexp 770000,1000000;
 		mes "[Adventurer Leon]";
-		mes "I think in about 20 hours after you last entered the rift, it will be stable enough for you to transverse it again.";
+		mes "I think in about 20 hours after you last entered the rift, it will be stable enough for you to traverse it again.";
 		close;
 	}
 	if (saramemory == 3) {
 		if ((checkquest(15002,PLAYTIME) == 0) || (checkquest(15002,PLAYTIME) == 1)) {
 			mes "[Adventurer Leon]";
-			mes "I think in about 20 hours after you last entered the rift, it will be stable enough for you to transverse it again.";
+			mes "I think in about 20 hours after you last entered the rift, it will be stable enough for you to traverse it again.";
 			close;
 		}
 		if (checkquest(15002,PLAYTIME) == 2) {
@@ -119,7 +119,7 @@ dali,130,107,6	script	Adventurer Leon	945,{
 		erasequest 15003;
 		getexp 550000,550000;
 		mes "[Adventurer Leon]";
-		mes "I think in about 20 hours after you last entered the rift, it will be stable enough for you to transverse it again.";
+		mes "I think in about 20 hours after you last entered the rift, it will be stable enough for you to traverse it again.";
 		close;
 	}
 	mes "[Adventurer Leon]";
@@ -217,7 +217,7 @@ dali,139,118,4	script	Dimensional Device#sara	10007,{
 		}
 	} else if (.@ins_sara_time == 0 || .@ins_sara_time == 1) {
 		mes "[Adventurer Leon]";
-		mes "I think in about 20 hours after you last entered the rift, it will be stable enough for you to transverse it again.";
+		mes "I think in about 20 hours after you last entered the rift, it will be stable enough for you to traverse it again.";
 		close;
 	}
 	else {
@@ -322,9 +322,9 @@ dali,139,118,4	script	Dimensional Device#sara	10007,{
 		mes "Alright my princess, where should we go now?";
 		next;
 		cutin "sara_9sara1",2;
-		npctalk "Oh daddy! Lets go to the top of that hill over there!";
+		npctalk "Oh daddy! Let's go to the top of that hill over there!";
 		mes "[Sara Irene]";
-		mes "Oh daddy! Lets go to the top of that hill over there!";
+		mes "Oh daddy! Let's go to the top of that hill over there!";
 		next;
 		cutin "sara_elder_irine1",2;
 		npctalk "Hah! Ok, hold onto me tight!", instance_npcname("Doyen Irene#01", instance_id());
@@ -646,9 +646,9 @@ OnEnable:
 		next;
 		cutin "sara_momdie",255;
 		cutin "sara_elder_irine4",2;
-		npctalk "If... you are the not the assassin sent to kill my wife and daughter, who are you?";
+		npctalk "If... you are not the assassin sent to kill my wife and daughter, who are you?";
 		mes "[Doyen Irene]";
-		mes "If... you are the not the assassin sent to kill my wife and daughter, who are you?";
+		mes "If... you are not the assassin sent to kill my wife and daughter, who are you?";
 		next;
 		unittalk getcharid(3),"I am just an adventurer who was passing through. I heard some strange men plotting their deaths and needed to intervene.";
 		mes "["+strcharinfo(0)+"]";
@@ -670,9 +670,9 @@ OnEnable:
 		mes "["+strcharinfo(0)+"]";
 		mes "Sara believes that you killed her mother. We need to tell her the truth!";
 		next;
-		npctalk "We must do our best to find her. Lets split up and search for her. Please help me find my daughter and explain everything to her.";
+		npctalk "We must do our best to find her. Let's split up and search for her. Please help me find my daughter and explain everything to her.";
 		mes "[Doyen Irene]";
-		mes "We must do our best to find her. Lets split up and search for her. Please help me find my daughter and explain everything to her.";
+		mes "We must do our best to find her. Let's split up and search for her. Please help me find my daughter and explain everything to her.";
 		close2;
 		cutin "sara_elder_irine4",255;
 		mapannounce instance_mapname("1@sara"), "We must find Sara. You seem to remember her running in the 8 O'clock direction.",bc_map,"0xffff00";
@@ -1411,19 +1411,19 @@ OnEnable:
 	monster .@map$,150,232,"Payon Soldier",2544,1, .@event$;
 	unittalk $@mobid[0],"I am getting too old for this sh-";
 	monster .@map$,150,227,"Payon Soldier",2544,1, .@event$;
-	unittalk $@mobid[0],"For Payon !!";
+	unittalk $@mobid[0],"For Payon!!";
 	monster .@map$,150,222,"Payon Soldier",2544,1, .@event$;
-	unittalk $@mobid[0],"For Payon !!";
+	unittalk $@mobid[0],"For Payon!!";
 	monster .@map$,150,217,"Payon Soldier",2544,1, .@event$;
-	unittalk $@mobid[0],"For Payon !!";
+	unittalk $@mobid[0],"For Payon!!";
 	monster .@map$,161,232,"Payon Soldier",2544,1, .@event$;
-	unittalk $@mobid[0],"For Payon !!";
+	unittalk $@mobid[0],"For Payon!!";
 	monster .@map$,161,227,"Payon Soldier",2544,1, .@event$;
-	unittalk $@mobid[0],"For Payon !!";
+	unittalk $@mobid[0],"For Payon!!";
 	monster .@map$,161,222,"Payon Soldier",2544,1, .@event$;
-	unittalk $@mobid[0],"For Payon !!";
+	unittalk $@mobid[0],"For Payon!!";
 	monster .@map$,161,217,"Payon Soldier",2544,1, .@event$;
-	unittalk $@mobid[0],"For Payon !!";
+	unittalk $@mobid[0],"For Payon!!";
 	areamobuseskill .@map$,155,225,10,2544,"NPC_EMOTION",1,0,0,ET_GO,0;
 	areamobuseskill .@map$,159,236,1,2543,"NPC_EMOTION",1,0,0,ET_SWEAT,0;
 	set 'Sara_Mobs,8;
@@ -1450,7 +1450,7 @@ OnEnable:
 	.@event$ = instance_npcname("#BossSara02")+"::OnMyMobDead";
 	killmonster .@map$, .@event$;
 	monster .@map$,155,226,"Doyen Irene",2542,1, .@event$;
-	unittalk $@mobid[0],"I will have revenge for Sara's mom !!";
+	unittalk $@mobid[0],"I will have revenge for Sara's mom!!";
 	end;
 
 OnMyMobDead:

@@ -121,8 +121,8 @@ OnEvent05:
 	mes "Hello " + strcharinfo(0) + ".";
 	sleep2 2000;
 	cutin "ep162_dn01",2;
-	mes "We've came here to do something... It was too troublesome to tell the youngsters.";
-	npctalk "Dien : We've came here to do something... It was too troublesome to tell the youngsters.",.@dien$;
+	mes "We've come here to do something... It was too troublesome to tell the youngsters.";
+	npctalk "Dien : We've come here to do something... It was too troublesome to tell the youngsters.",.@dien$;
 	next;
 	mes "[Dien]";
 	mes "If you keep it a secret that you saw us...";
@@ -225,17 +225,17 @@ OnMobKill:
 
 OnTouch:
 	mes "[Dien]";
-	mes "Oh my! I think it's precise device that's placed here in the abandoned mine.";
+	mes "Oh my! I think it's a precise device that's placed here in the abandoned mine.";
 	next;
 	mes "[Dien]";
-	mes "If you don't break the machine on the other side, we will not be able pass it!";
+	mes "If you don't break the machine on the other side, we will not be able to pass it!";
 	next;
 	mes "[Dien]";
 	mes "It's dangerous to go through right now, so let's turn around and go where the device is!";
 	close2;
 	warp 'map$,115,104;
 	sleep2 2000;
-	npctalk "Dien : If you don't break the machine on the other side, we will not be able pass it!",instance_npcname("Dien#171_os_2");
+	npctalk "Dien : If you don't break the machine on the other side, we will not be able to pass it!",instance_npcname("Dien#171_os_2");
 	end;
 }
 
@@ -496,7 +496,7 @@ OnInstanceInit:
 1@os_b,262,362,4	script	Est#171_os_1	4_F_ESTLOVELOY,{
 	cutin "ep162_est01",2;
 	mes "[Est]";
-	mes "I eager to explore the area beyond here.";
+	mes "I'm eager to explore the area beyond here.";
 	close3;
 }
 

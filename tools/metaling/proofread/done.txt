@@ -419,3 +419,10 @@ npc/quests/skills/rogue_skills.txt
 npc/re/instances/RoomOfConsciousness.txt
 npc/re/jobs/3-1/rune_knight.txt
 npc/re/jobs/3-2/royal_guard.txt
+npc/instances/SealedShrine.txt
+npc/jobs/2-2/sage.txt
+npc/quests/seals/seal_status.txt
+npc/quests/skills/sage_skills.txt
+npc/re/instances/SarahAndFenrir.txt
+npc/re/instances/SaraMemory.txt
+npc/re/instances/SealedOs.txt
