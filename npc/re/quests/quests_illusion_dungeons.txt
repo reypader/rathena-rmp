@@ -50,11 +50,11 @@ payon,164,229,5	script	Elder Sanyul#illusion_moonlight	1_F_ORIENT_04,{
 		next;
 		mes "[ Sanyul ]";
 		mes "There's a cave near the Archer Village in the back of Payon.";
-		mes "It's a haunted cave, so we've been preforming rituals and exorcism there regularly.";
+		mes "It's a haunted cave, so we've been performing rituals and exorcism there regularly.";
 		next;
 		mes "[ Sanyul ]";
 		mes "But the Nine-tailed foxes spirits are more enraged than we thought.";
-		mes "Every time someone tries to preform a ritual to the fox beads, they get nightmares.";
+		mes "Every time someone tries to perform a ritual to the fox beads, they get nightmares.";
 		npctalk "It's as if the spirits were antagonized by them.","Elder Jagyeom#illusion_moonlight",bc_self;
 		next;
 		mes "[ Sanyul ]";
@@ -242,7 +242,7 @@ pay_arche,48,137,4	script	Young Scholar#ill_moon_arch	4_F_03,{
 	}
 	if (illusion_moonlight < 6) {
 		mes "[ Young Scholar ]";
-		mes "Legend says a nine-tailed fox gained enlightment and became a sacred creature, and that Moonlight Flowers have descended from her.  I think it's a story worth looking into.";
+		mes "Legend says a nine-tailed fox gained enlightenment and became a sacred creature, and that Moonlight Flowers have descended from her.  I think it's a story worth looking into.";
 		close;
 	}
 	mes "[ Young Scholar ]";
@@ -289,7 +289,7 @@ payon_in03,33,95,3	script	Muyeon#ill_moon_pin	4_F_TAEKWON,{
 		unittalk getcharid(3),"What nightmares?",bc_self;
 		npctalk "What nightmares?",.@scholar$,bc_self;
 		sleep2 2000;
-		npctalk "Nightmares about about the foxes? Nine tails and Moonlight flowers?","",bc_self;
+		npctalk "Nightmares about the foxes? Nine tails and Moonlight flowers?","",bc_self;
 		sleep2 2000;
 		npctalk "Those nightmares are just too horrifying. I don't want to experience it anymore.","",bc_self;
 		sleep2 2000;
@@ -297,7 +297,7 @@ payon_in03,33,95,3	script	Muyeon#ill_moon_pin	4_F_TAEKWON,{
 		sleep2 2000;
 		npctalk "Everyone gave up after the first try. You did it three times.",.@elder$,bc_self;
 		sleep2 2000;
-		npctalk "Elder Jaegyom, nightmares weren't the only thing occurred to me this time.","",bc_self;
+		npctalk "Elder Jagyeom, nightmares weren't the only thing occurred to me this time.","",bc_self;
 		sleep2 2000;
 		npctalk "It was different from the other two times I performed the ritual.","",bc_self;
 		sleep2 2000;
@@ -326,7 +326,7 @@ payon_in03,33,95,3	script	Muyeon#ill_moon_pin	4_F_TAEKWON,{
 		mes "The Payon Cave is used to be a part of a village that was buried under a landslide.";
 		next;
 		mes "[ Muyeon ]";
-		mes "As you can guess many people were buried with it, and their spirits are hunting the cave.";
+		mes "As you can guess many people were buried with it, and their spirits are haunting the cave.";
 		next;
 		mes "[ Muyeon ]";
 		mes "Some of them were the nine-tailed foxes. The foxes anger is beyond normal.";
@@ -601,7 +601,7 @@ payon_in03,33,93,1	script	Young Scholar#ill_moon_pin	4_F_03,{
 	if (illusion_moonlight == 5) {
 		mes "[ Young Scholar ]";
 		mes "This is terrible.";
-		mes "I can't belive Muyeon had to deal with it on her own.";
+		mes "I can't believe Muyeon had to deal with it on her own.";
 		mes "Those foxes must be angrier than I thought.";
 		next;
 		mes "[ Young Scholar ]";
@@ -703,7 +703,7 @@ pay_d03_i,149,45,4	script	Scholar Chunghae#ill_moon_ind	4_F_03,{
 	if (illusion_moonlight == 6) {
 		mes "[ Chunghae ]";
 		mes "Look at this place!";
-		mes "It looks exactly like the ruined village we were in a moments ago, and yet... it's different!";
+		mes "It looks exactly like the ruined village we were in a moment ago, and yet... it's different!";
 		next;
 		mes "[ Chunghae ]";
 		mes "Also, there's something off about people and foxes here, and I saw a strange-looking mage among them.";
@@ -892,7 +892,7 @@ pay_d03_i,152,45,4	script	Soldier Junghee#ill_moon_ind	4_M_PAY_SOLDIER,{
 	if (checkquest(7786,HUNTING)  == 2) {
 		mes "[ Junghee ]";
 		mes "It doesn't matter if they're real or not.";
-		mes "I can symphatize with the soldier.";
+		mes "I can sympathize with the soldier.";
 		next;
 		mes "[ Junghee ]";
 		mes "All he wanted to do was protect others, and he died without fulfilling that wish.";
@@ -927,7 +927,7 @@ pay_d03_i,152,45,4	script	Soldier Junghee#ill_moon_ind	4_M_PAY_SOLDIER,{
 			mes "They may not be real, but if they pose any threat to the living, then they must be taken care of.";
 			next;
 			mes "[ Junghee ]";
-			mes "And that has nothing to do with the symphathy I feel for them.";
+			mes "And that has nothing to do with the sympathy I feel for them.";
 			mes "Now if you'll excuse me, Chunghae and I'll go investigate other places.";
 			close;
 		case 2:
@@ -1386,7 +1386,7 @@ gef_dun01,132,223,5	script	Grimm#ilgf	4_M_MINISTER,{
 	}
 	if (BaseLevel < 130) {
 		mes "[Grimm]";
-		mes "This place is too dangerous for you. Pleae come back when you're stronger.";
+		mes "This place is too dangerous for you. Please come back when you're stronger.";
 		close;
 	}
 	if (ill_vampire == 0) {
@@ -1677,7 +1677,7 @@ gef_dun01,132,223,5	script	Grimm#ilgf	4_M_MINISTER,{
 	}
 	if (ill_vampire == 3) {
 		mes "[" + strcharinfo(0) + "]";
-		mes "This is notebook is both ^0000cda diary and research journal^000000.";
+		mes "This notebook is both ^0000cda diary and research journal^000000.";
 		next;
 		mes "[Grimm]";
 		mes "Indeed. It shows how its owner studied those blasphemous creatures to ^0000cdcreate stamina and mana enhancers^000000.";
@@ -3590,7 +3590,7 @@ gef_d01_i,81,135,5	script	Wizard#ilgf01	4_F_BOMI,5,5,{
 		npctalk "No!", "Dracula#ilgf03", bc_self;
 		next;
 		mes "[Marina]";
-		mes "Sister Gem, this is just a waste of time. They're going to kill us the first chance they get. Let's get rid of of them before they do!";
+		mes "Sister Gem, this is just a waste of time. They're going to kill us the first chance they get. Let's get rid of them before they do!";
 		next;
 		mes "[Antoine]";
 		mes "Sisters, let me talk. Your tendency to jump to conclusions is not helping this situation.";
@@ -5072,10 +5072,10 @@ ice_d03_i,155,43,3	script(CLOAKED)	Zeith#frozen01	4_M_FROZEN_GC,{
 		mes "Just listen.";
 		switch(.@quest_id) {
 		case 15111:
-			mes "Vrid's Report: Furious Ice Titans!";
+			mes "Vrid's Report: Angry Ice Titans!";
 			next;
 			mes "[^ff0000Vrid^000000]";
-			mes "According to my investigation, Furious Ice Titans are as tiny as specks of dust in the air.";
+			mes "According to my investigation, Angry Ice Titans are as tiny as specks of dust in the air.";
 			mes "They just look big because of the icicles growing on their bodies.";
 			next;
 			mes "[^ff0000Vrid^000000]";
@@ -5084,7 +5084,7 @@ ice_d03_i,155,43,3	script(CLOAKED)	Zeith#frozen01	4_M_FROZEN_GC,{
 			mes "I want you to liberate them from the icicles growing on their bodies.";
 			break;
 		case 15117:
-			mes "Vrid's Report: Furious Gazetis!";
+			mes "Vrid's Report: Angry Gazetis!";
 			next;
 			mes "[^ff0000Vrid^000000]";
 			mes "According to my investigation, Gazetis were ice giants. They were so curious about this cave that they stuck their heads into it and had their necks shattered. Now they're roaming about the cave, looking for their bodies.";
@@ -5097,10 +5097,10 @@ ice_d03_i,155,43,3	script(CLOAKED)	Zeith#frozen01	4_M_FROZEN_GC,{
 			mes "Please help them, so they don't have to look for their bodies anymore.";
 			break;
 		case 15118:
-			mes "Vrid's Report: Furious Snowiers!";
+			mes "Vrid's Report: Angry Snowiers!";
 			next;
 			mes "[^ff0000Vrid^000000]";
-			mes "According to my investigation, Furious Snowiers were gentle creatures who loved to say hi to people.";
+			mes "According to my investigation, Angry Snowiers were gentle creatures who loved to say hi to people.";
 			mes "They became bitter after being ignored too many times. Now, they pretend to be friendly,";
 			mes "but once they get close enough, they attack people. My heart goes out to them...";
 			next;
@@ -5111,7 +5111,7 @@ ice_d03_i,155,43,3	script(CLOAKED)	Zeith#frozen01	4_M_FROZEN_GC,{
 			mes "Please teach them not to act so sneaky.";
 			break;
 		case 15119:
-			mes "Vrid's Report: Hard Icicles!";
+			mes "Vrid's Report: Solid Icicles!";
 			next;
 			mes "[^ff0000Vrid^000000]";
 			mes "According to my investigation, these icicles have gone through a lot.";
@@ -5148,16 +5148,16 @@ ice_d03_i,155,43,3	script(CLOAKED)	Zeith#frozen01	4_M_FROZEN_GC,{
 		mes "But... Sigh, I can't think of a better solution.";
 		switch(.@quest_id) {
 		case 15111:
-			mes "We'll try your suggestion. Adventurer, could you hunt 10 Furious Ice Titans and come back?";
+			mes "We'll try your suggestion. Adventurer, could you hunt 10 Angry Ice Titans and come back?";
 			break;
 		case 15117:
-			mes "We'll try your suggestion. Adventurer, could you hunt 10 Furious Gazetis and come back?";
+			mes "We'll try your suggestion. Adventurer, could you hunt 10 Angry Gazetis and come back?";
 			break;
 		case 15118:
-			mes "We'll try your suggestion. Adventurer, could you hunt 10 Furious Snowiers and come back?";
+			mes "We'll try your suggestion. Adventurer, could you hunt 10 Angry Snowiers and come back?";
 			break;
 		case 15119:
-			mes "We'll try your suggestion. Adventurer, could you hunt 10 Hard Icicles and come back?";
+			mes "We'll try your suggestion. Adventurer, could you hunt 10 Solid Icicles and come back?";
 			break;
 		}
 		next;
@@ -5184,19 +5184,19 @@ ice_d03_i,155,43,3	script(CLOAKED)	Zeith#frozen01	4_M_FROZEN_GC,{
 			switch (.@quest_id) {
 			case 15111:
 				mes "[^0000ffZeith^000000]";
-				mes "Please come back after hunting 10 Furious Ice Titans inside the cave.";
+				mes "Please come back after hunting 10 Angry Ice Titans inside the cave.";
 				close;
 			case 15117:
 				mes "[^0000ffZeith^000000]";
-				mes "Please come back after hunting 10 Furious Gazetis inside the cave.";
+				mes "Please come back after hunting 10 Angry Gazetis inside the cave.";
 				close;
 			case 15118:
 				mes "[^0000ffZeith^000000]";
-				mes "Please come back after hunting 10 Furious Snowiers inside the cave.";
+				mes "Please come back after hunting 10 Angry Snowiers inside the cave.";
 				close;
 			case 15119:
 				mes "[^0000ffZeith^000000]";
-				mes "Please come back after hunting 10 Hard Icicles inside the cave.";
+				mes "Please come back after hunting 10 Solid Icicles inside the cave.";
 				close;
 			}
 		}
@@ -5322,7 +5322,7 @@ ice_d03_i,155,43,3	script(CLOAKED)	Zeith#frozen02	4_M_GUILLOTINE,{
 		mes "[^ff0000Vrid^000000]";
 		mes "Whew, thanks!";
 		mes "You're pretty good.";
-		mes "Thank you," + strcharinfo(0) + "!";
+		mes "Thank you, " + strcharinfo(0) + "!";
 		next;
 		mes "[^0000ffZeith^000000]";
 		mes "Let's get out of here.";
@@ -5590,7 +5590,7 @@ alberta,211,28,5	script	Knight Aylvar#illtur	4_M_YOUNGKNIGHT,{
 		mes "" + .@player_name$ + ", please help us. Can you help me find my friend?";
 		mes "This piece might be a clue. Please take a look.";
 		next;
-		select("Please tell me your friend looks like.");
+		select("Please tell me what your friend looks like.");
 		mes "[Knight Aylvar]";
 		mes "^0000CDHe wears glasses^000000 and has blue short hair. ^0000CDHis face is just like a scholar^000000 so you should be able to recognize him.";
 		next;
@@ -5602,7 +5602,7 @@ alberta,211,28,5	script	Knight Aylvar#illtur	4_M_YOUNGKNIGHT,{
 			close;
 		}
 		if (checkweight(25315,1) == 0) {
-			mes " - ^424242EStopped handing the piece over.^000000 - ";
+			mes " - ^424242Stopped handing the piece over.^000000 - ";
 			next;
 			mes "[Knight Aylvar]";
 			mes "I am sorry, " + .@player_name$ + ". You already have too much stuff. I figure it's difficult to find my friend right now.";
@@ -5617,7 +5617,7 @@ alberta,211,28,5	script	Knight Aylvar#illtur	4_M_YOUNGKNIGHT,{
 		next;
 		emotion ET_KEK;
 		npctalk "Aylvar : Ugh, it's the same wind like before. " + .@player_name$ + ", are you ok?", "", bc_self;
-		mes " - ^424242EAylvar's voice is getting smaller and I felt dizzy. It's starting to smell like wet clay....^000000 - ";
+		mes " - ^424242Aylvar's voice is getting smaller and I felt dizzy. It's starting to smell like wet clay....^000000 - ";
 		ill_turtle = 1;
 		setquest 16096;	// To the unknown tortoise island
 		close2;
@@ -5734,7 +5734,7 @@ tur_d03_i,132,194,3	script	Portal#illtur02	4_ENERGY_RED,{
 		if (select( "Back to Alberta.", "Stay here." ) == 2) {
 			unittalk getcharid(3), "" + strcharinfo(0) + " : I have something to do here.", bc_self;
 			mes "[Girl]";
-			mes "......Not going to back?";
+			mes "......Not going back?";
 			close;
 		}
 		npctalk "Girl : Yes. Just... Go.", "Girl#illtur01", bc_self;
@@ -5783,7 +5783,7 @@ tur_d03_i,132,194,3	script	Portal#illtur02	4_ENERGY_RED,{
 		next;
 		unittalk getcharid(3), "" + strcharinfo(0) + " : Seems like you still need me. Did you call me? I didn't hear clearly, can you tell me again?", bc_self;
 		mes "[Narin]";
-		mes "Hay!";
+		mes "Hey!";
 		close;
 	}
 	mes " - ^424242I will come back again. I put my hands together on my chest.^000000 - ";
@@ -6006,7 +6006,7 @@ tur_d03_i,139,186,3	script	Girl#illtur01	4_F_NARIN,{
 		npctalk "Narin : I did it for me. No need to say thanks.", "", bc_self;
 		mes "[Narin]";
 		mes "I wanted to do it.  My obsession is...";
-		mes "^0000CDU I don't want anyone get die here. I want to save all life.^000000......";
+		mes "^0000CDI don't want anyone get die here. I want to save all life.^000000......";
 		mes "It was just that.";
 		next;
 		emotion ET_ANGER;
@@ -6232,7 +6232,7 @@ tur_d03_i,139,186,3	script	Girl#illtur01	4_F_NARIN,{
 		mes "......Why are you mumbling like that?";
 		mes "Go back. You do not belong here.";
 		next;
-		if (select( "What does was she want...", "Go back now." ) == 2) {
+		if (select( "What does she want...", "Go back now." ) == 2) {
 			mes " - ^424242Let's go back now. It looks like nothing has happened to the professor, yet. I will come back later.^000000 -";
 			next;
 			mes "[Narin]";
@@ -6579,7 +6579,7 @@ tur_d03_i,235,187,7	script	Susceptible Soldier#	4_M_KEEN_SOLDIER,{
 		setquest 16109;	// Vain Desire
 		close;
 	}
-	mes "[An susceptible soldier]";
+	mes "[Susceptible Soldier]";
 	mes "Murmur.... ^FF0000Munch^000000, munch. ^FF0000Murmur^000000...";
 	mes "The damn ^BDBDBDuh^000000.. mon..^BDBDBDmonster^000000...";
 	next;
@@ -6652,10 +6652,10 @@ tur_d04_i,96,112,1	script	Fragile Woman#illtur	4_F_SLOPPY_WOMAN,{
 		mes "I'm hungry. I'm starving.";
 		next;
 		select( "So what do you want...", "Please talk clearly!" );
-		npctalk "I can eat anthing now. Please give me something.", "", bc_self;
+		npctalk "I can eat anything now. Please give me something.", "", bc_self;
 		mes "[Fragile Woman]";
 		mes "I haven't had a meal today. I was starving all day yesterday. My child was starving too. My husband was also starving.";
-		mes "I'm going to die. We are all going die.";
+		mes "I'm going to die. We are all going to die.";
 		next;
 		unittalk .@account_id, "" + .@player_name$ + " : Haha... I can't communicate... I want to go home.", bc_self;
 		mes " - ^424242She told me the other place, ^0000CDthe other^000000 point. Is ^0000CDTurtle Palace^424242 nearby?^000000 -";
@@ -6921,7 +6921,7 @@ tur_d04_i,96,112,1	script	Fragile Woman#illtur	4_F_SLOPPY_WOMAN,{
 		next;
 		mes "[Fragile Woman]";
 		mes "Then please hunt turtles. ^0000CD" + getmonsterinfo("ILL_PERMETER", MOB_NAME) + ", " + getmonsterinfo("ILL_SOLIDER", MOB_NAME) + ", " + getmonsterinfo("ILL_FREEZER", MOB_NAME) + ", " + getmonsterinfo("ILL_HEATER", MOB_NAME) + ". 10 monsters each.^000000";
-		mes "Please take the meat. " + getitemname(7564) + ". 10pieces.";
+		mes "Please take the meat. " + getitemname(7564) + ". 10 pieces.";
 		next;
 		npctalk "I'm hungry. Please help me. I'm hungry.", "", bc_self;
 		sleep2 500;
@@ -6962,7 +6962,7 @@ OnTalk:
 	case 0:
 		npctalk "I'm hungry. Please help me. I'm hungry.";
 		sleep 3000;
-		npctalk "I can eat anthing now. Please give me something.";
+		npctalk "I can eat anything now. Please give me something.";
 		break;
 	case 1:
 		npctalk "I will starve to death. If I don't eat something, I will die.";
@@ -7172,7 +7172,7 @@ tur_d04_i,26,167,5	script	Archeologist Leiphen#illtur02	2_M_ALCHE,{
 	if (ill_turtle > 10) {
 		switch( isbegin_quest(16106) ) {
 		case 0:
-			npctalk "Archeologist Leiphen : If " + .@player_name$ + " can sooth the entangled spirits, I'd like to talk with them someday. About this place...", "", bc_self;
+			npctalk "Archeologist Leiphen : If " + .@player_name$ + " can soothe the entangled spirits, I'd like to talk with them someday. About this place...", "", bc_self;
 			end;
 		case 1:
 			npctalk "Archeologist Leiphen : Hello, " + .@player_name$ + ".", "", bc_self;
@@ -7422,7 +7422,7 @@ com_d02_i,241,255,4	script	Defense Manager Luanda#Lu	4_M_THAIONGBAK,{
 		next;
 		emotion ET_SURPRISE;
 		mes "[Luanda]";
-		mes "Uh.. huh?! You saw me and young men who look like like my brothers.";
+		mes "Uh.. huh?! You saw me and young men who look like my brothers.";
 		next;
 		mes "[Luanda]";
 		mes "It seems like it happened a long time ago. Unlike Mao, I don't have a very good memory.";
@@ -7462,7 +7462,7 @@ com_d02_i,241,255,4	script	Defense Manager Luanda#Lu	4_M_THAIONGBAK,{
 		mes "[Luanda]";
 		mes "What's up, adventurer?";
 		next;
-		mes "Told him about Karoo and Asudem.";
+		mes "Told him about Karu and Asudem.";
 		next;
 		emotion ET_SMILE;
 		mes "[Luanda]";
@@ -7503,10 +7503,10 @@ com_d02_i,241,255,4	script	Defense Manager Luanda#Lu	4_M_THAIONGBAK,{
 		mes "It's not much of a secret, but each of my brothers has a mysterious ability.";
 		next;
 		mes "[Luanda]";
-		mes "In the case of Karoo-hyung, he has the ability to see accurately even from a distance..";
+		mes "In the case of Karu-hyung, he has the ability to see accurately even from a distance..";
 		next;
 		mes "[Luanda]";
-		mes "Maknae Maru has an excellent memory that never forgets what she has seen and the ability to read her opponent's mind..";
+		mes "Maknae Mao has an excellent memory that never forgets what she has seen and the ability to read her opponent's mind..";
 		next;
 		mes "[Luanda]";
 		mes "I'm not always correct, but I can see into the future. Ah! I have more abilities than that.";
@@ -8140,7 +8140,7 @@ com_d02_i,228,95,4	script(CLOAKED)	Young#LuE04	4_M_THAIONGBAK,{
 		cloakonnpcself();
 		ill_luanda = 11;
 		setquest 5847;
-		mes "Karu has disappeared. I need to tell Luanda about what happened.";
+		mes "Mao has disappeared. I need to tell Luanda about what happened.";
 		close;
 	}
 	end;
@@ -8369,7 +8369,7 @@ com_d02_i,116,94,6	script(CLOAKED)	Karu#LuE08	4_M_THAIONGBAK,{
 		specialeffect EF_TELEPORTATION, AREA, "Medusa#LuE08";
 		cloakonnpcself( "Medusa#LuE08" );
 		npctalk "Asudem!!!!!!!!!!!!!!!", "", bc_self;
-		mes "[karoo]";
+		mes "[Karu]";
 		mes "Asudem!!!!!!!!!!!!!!!";
 		next;
 		cloakonnpcself();
@@ -8607,7 +8607,7 @@ com_d02_i,238,266,4	script	Request Board#Lu	4_BOARD3,{
 		}
 		switch( checkquest(5854,HUNTING) ) {
 		case -1:
-			mes "We have planned to subdue the Wutan tribe. Anyone who can catch 5 " + getmonsterinfo("ILL_STONE_SHOOTER",MOB_NAME) + ", " + getmonsterinfo("ILL_WOOTAN_SHOOTER",MOB_NAME) + ", and " + getmonsterinfo("ILL_WOOTAN_FIGHTER",MOB_NAME) + ", please apply.";
+			mes "We have planned to subdue the Wootan tribe. Anyone who can catch 5 " + getmonsterinfo("ILL_STONE_SHOOTER",MOB_NAME) + ", " + getmonsterinfo("ILL_WOOTAN_SHOOTER",MOB_NAME) + ", and " + getmonsterinfo("ILL_WOOTAN_FIGHTER",MOB_NAME) + ", please apply.";
 			mes "  ";
 			mes "Chief";
 			next;
@@ -8675,11 +8675,11 @@ S_MenuGather:
 		break;
 	case 0:
 	case 1:
-		.@menu$ = "^777777[Waiting]" + .@string$ + "^000000";
+		.@menu$ = "^777777[Waiting] " + .@string$ + "^000000";
 		break;
 	case 2:
 		erasequest getarg(1);
-		.@menu$ = "[Daily]" + .@string$;
+		.@menu$ = "[Daily] " + .@string$;
 		break;
 	}
 	return .@menu$;
@@ -10240,7 +10240,7 @@ anthell02,172,189,5	script	Yolanda#1F	HIDDEN_NPC,{
 		mes "If " + strcharinfo(0) + " was alone there, it could have been hallucinations too, right?";
 		next;
 		mes "[Yolanda]";
-		mes "I heard Briaschen did that. Ants didn't attack me when I was with Khahris.";
+		mes "I heard Briashen did that. Ants didn't attack me when I was with Khahris.";
 		next;
 		mes "[Mirko]";
 		mes "But at the end Maya...";
@@ -10605,7 +10605,7 @@ anthell02,177,190,3	script	Mirko#1F	4_M_SAGE_A,{
 		mes "If you saw " + strcharinfo(0) + " alone, it could have been an illusion, right?";
 		next;
 		mes "[Yolanda]";
-		mes "I heard Briaschen did that. Ants didn't attack me when I was with Khahris.";
+		mes "I heard Briashen did that. Ants didn't attack me when I was with Khahris.";
 		next;
 		mes "[Mirko]";
 		mes "But at the end Maya...";
@@ -10778,7 +10778,7 @@ anthell02,177,190,3	script	Mirko#1F	4_M_SAGE_A,{
 	mes "Would you like to go to the Garden of Perception?";
 	mes "Or do you have a request to take on?";
 	next;
-	switch( select( "Enter the Garden of Awareness", "Geology Survey", "Source of Power", "Same thing", "Shared Memory", "Cancel" ) ) {
+	switch( select( "Enter the Garden of Perception", "Geology Survey", "Source of Power", "Same thing", "Shared Memory", "Cancel" ) ) {
 	case 1:
 		mes "[Mirko]";
 		mes "Be careful.";
@@ -11284,7 +11284,7 @@ ant_d02_i,44,258,6	script(CLOAKED)	Briashen#part1	HIDDEN_NPC,{
 		mes "[Briashen]";
 		mes "Am I hurt?";
 		next;
-		mes "== This time, as Mirko said, Briaschen has a bad complexion. ==";
+		mes "== This time, as Mirko said, Briashen has a bad complexion. ==";
 		mes "== The bleeding should have stopped, but excessive movement will open the wound. ==";
 		next;
 		mes "== But it's not the posture of someone who's been hurt somewhere. ==";
@@ -11466,7 +11466,7 @@ ant_d02_i,258,42,2	script(CLOAKED)	Khahris#part3	HIDDEN_NPC,{
 		mes "[Khahris]";
 		mes "What? What's your name?";
 		mes "Shouldn't you say that yourself first?";
-		mes "Ah... yes." + strcharinfo(0) + ".";
+		mes "Ah... yes. " + strcharinfo(0) + ".";
 		mes "I am Khahris.";
 		next;
 		mes "[Khahris]";
@@ -11485,7 +11485,7 @@ ant_d02_i,258,42,2	script(CLOAKED)	Khahris#part3	HIDDEN_NPC,{
 		mes "[Khahris]";
 		mes "What's wrong? Is Briashen all right?";
 		next;
-		mes "== According to Bryashen, it was Khahris who was taken by Maya. ==";
+		mes "== According to Briashen, it was Khahris who was taken by Maya. ==";
 		mes "== Was it actually backwards? ==";
 		next;
 		mes "[" + strcharinfo(0) + "]";
@@ -11762,7 +11762,7 @@ ant_d02_i,130,73,2	script(CLOAKED)	Briashen#part8	HIDDEN_NPC,{
 		next;
 		mes "[Khahris]";
 		mes "...., ...";
-		npctalk "Adventurer. I'm just part of the perception error built in when Briaschen came in here.", "Vitata#part11", bc_self;
+		npctalk "Adventurer. I'm just part of the perception error built in when Briashen came in here.", "Vitata#part11", bc_self;
 		next;
 		mes "[Briashen]";
 		mes "What are you talking about?";

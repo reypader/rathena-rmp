@@ -187,3 +187,4 @@ npc/re/merchants/Extended_Stylist.txt  # wave 5
 npc/instances/EndlessTower.txt  # wave 5
 npc/re/quests/quests_exp_175.txt  # wave 5
 npc/quests/quests_hugel.txt  # wave 6
+npc/re/quests/quests_illusion_dungeons.txt  # wave 6
