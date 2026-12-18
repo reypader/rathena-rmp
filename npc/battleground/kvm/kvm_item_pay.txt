@@ -287,8 +287,6 @@ PurchaseItem:
 			getitem .@item_id,1;
 			mes "[Logistics]";
 			mes "You have purchased a "+ getitemname(.@item_id) +".";
-			if (!.@req_setting)
-				mes "Your KVM Points are reduced by ^0000ff"+ .@req_setting +"^000000 points, your KVM Points are now ^580080"+kvm_point+"^000000.";
 			if (.@req_setting == 4)
 				mes "Your KVM Points are reduced by ^0000ff1,200^000000 points, your KVM Points are now ^580080"+kvm_point+"^000000.";
 			else

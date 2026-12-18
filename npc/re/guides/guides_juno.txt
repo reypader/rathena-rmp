@@ -78,7 +78,7 @@ yuno,59,212,4	script	Juno Guide#yuno01::GuideJuno	700,{
 					next;
 					break;
 				case 11:
-					callsub L_Mark, F_Navi("Juphero Plaza","yuno,115,57","^FF1493");
+					callsub L_Mark, F_Navi("Juphero Plaza","yuno,115,157","^FF1493");
 					viewpoint 1,115,157,10,0xFF1493;
 					next;
 					break;

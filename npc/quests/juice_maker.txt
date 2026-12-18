@@ -66,6 +66,7 @@ prt_in,49,172,3	script	Marianne#juice	53,{
 	mes "Sigh~!! Like father, like son...";
 	next;
 	switch(select("Talk:Cancel")) {
+	case 1:
 		mes "[Housewife Marianne]";
 		mes "*Sigh*... This is Morrison...";
 		mes "My one and only son.";
@@ -100,7 +101,6 @@ prt_in,47,173,3	script	Morrison#juice	97,{
 			next;
 			mes "[Little Morrison]";
 			mes "It's a little something I've been saving to eat for later, but since you gave me Meat, I think I can pass on the sweets.";
-			close;
 			getitem 529,3; //Candy
 			getitem 530,1; //Candy_Striper
 		}

@@ -10633,6 +10633,8 @@ Body:
   - Id: 14563
     Title: Free time
     TimeLimit: 4h
+  - Id: 14564 # metaling: missing upstream, used by lasagna_npcs.txt
+    Title: I love buns, too
   - Id: 14565
     Title: Emergency food supplies
   - Id: 14566

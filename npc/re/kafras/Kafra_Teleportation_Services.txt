@@ -161,7 +161,7 @@ function	script	F_KafTeleDoram	{
 		switch( select( "Thor Volcano East Field", "South Veins Field", "Cancel.") ) {
 		case 1:
 			callsub( S_Zone, "Thor Volcano East Field", 400,20 );
-			warp "ra_fild04",198,174;
+			warp "ve_fild04",198,174;
 			end;
 		case 2:
 			callsub( S_Zone, "South Veins Field", 200,10 );

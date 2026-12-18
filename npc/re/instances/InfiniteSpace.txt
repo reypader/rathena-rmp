@@ -118,7 +118,7 @@ cmd_fild07,54,280,5	script	Temporary Entrance#pa0829_01	PORTAL,{
 			break;
 	}
 	.@party_id = getcharid(1);
-	.@party_name = getpartyname(.@party_id);
+	.@party_name$ = getpartyname(.@party_id);
 	.@md_name$ = "Infinite Space";
 	switch (instance_enter(.@md_name$)) {
 		case IE_OK:

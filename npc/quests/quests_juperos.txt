@@ -322,7 +322,7 @@ function Func_JupHist;
 					if (countitem(7352)) Func_JupHist(7352,1);
 					else if (countitem(7353)) Func_JupHist(7353,2);
 					else if (countitem(7354)) Func_JupHist(7354,4);
-					else if (countitem(7355)) Func_JupHist(7352,8);
+					else if (countitem(7355)) Func_JupHist(7355,8);
 				case 2:
 					mes "[Fayruz]";
 					mes "Mm? Are you serious?";

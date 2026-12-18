@@ -4653,7 +4653,7 @@ kh_mansion,22,28,4	script	Kiel Hyre#kh	903,{
 		next;
 		if (Sex == SEX_FEMALE) {
 			if (getpartnerid() == 0) set .@KHTitle$,"Miss";
-			else set .@KHSTitle$,"Mrs";
+			else set .@KHTitle$,"Mrs";
 		}
 		else set .@KHTitle$,"Mr";
 		mes "[Kiel Hyre]";
@@ -5367,10 +5367,10 @@ yuno,250,132,0	script	Old Lady#kh	711,{
 	}
 
 	else if ((KielHyreQuest == 58) &&
-		(countitem(7499) < 1) || 
-		(countitem(7500) < 1) || 
-		(countitem(7501) < 1) || 
-		(countitem(7502) < 1)) {
+		((countitem(7499) < 1) ||
+		(countitem(7500) < 1) ||
+		(countitem(7501) < 1) ||
+		(countitem(7502) < 1))) {
 		mes "[Old Lady]";
 		mes "Please hurry and find";
 		mes "whatever you're searching";

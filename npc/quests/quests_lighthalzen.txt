@@ -226,6 +226,7 @@ lighthalzen,341,224,3	script	Fishbone	4_M_LGTGUARD,{
 			close;
 		}
 		if (lhz_sincube == 2) {
+			.@player_name$ = strcharinfo(0);
 			mes "[Fishbone]";
 			mes "Seriously, you are";
 			mes "starting to really get";
@@ -3802,7 +3803,7 @@ OnTouch_:
 			close2;
 			warp "lhz_que01",26,27;
 		}
-		else if (((lhz_curse > 0) && (lhz_curse < 12)) && ((lhz_curse > 12) && (lhz_curse < 26))) {
+		else if ((lhz_curse > 0) && (lhz_curse < 26)) {
 			sc_start SC_Curse,1000,0;
 		}
 	}
@@ -4105,7 +4106,7 @@ OnTouch_:
 			warp "lhz_que01",98,59;
 			end;
 		}
-		else if (((lhz_curse > 0) && (lhz_curse < 16)) && ((lhz_curse > 16) && (lhz_curse < 26))) {
+		else if ((lhz_curse > 0) && (lhz_curse < 26)) {
 			sc_start SC_Curse,1000,0;
 		}
 	}
@@ -8426,7 +8427,7 @@ L_Mission:
 		cutin "",255;
 		end;
 	}
-	else if(lght_boss == 43)
+	else if(lhz_boss == 43)
 	{
 		mes "[Karl]";
 		mes ".........";
@@ -10261,14 +10262,14 @@ sec_in02,17,170,4	script	boss::lght_boss_admin	1_M_SIGNMONK,{
 		break;
 	case 2:
 		input .@input,0,1000;
-		set lght_boss,.@input;
+		set lhz_boss,.@input;
 		break;
 	case 3:
 		set Shinokas_Quest,11;
 		close;
 	}
 	mes " ";
-	mes ""+lght_boss;
+	mes ""+lhz_boss;
 	close;
 }
 
@@ -11974,11 +11975,11 @@ airplane_01,10,10,3	script	#LyozienSwitch	HIDDEN_NPC,{
 		switch(select("On:OFF")) {
 		case 1:
 			set .@str$,"activated";
-			donpcevent "Man#Lyozien::OnEnable";
+			donpcevent "Man#Lyozien::OnEnter";
 			break;
 		case 2:
 			set .@str$,"deactivated";
-			donpcevent "Man#Lyozien::OnDisable";
+			donpcevent "Man#Lyozien::OnStop";
 			break;
 		}
 		mes "[Lyozien Switch]";
