@@ -32,10 +32,10 @@ que_ng,21,72,6	script	Master Armor Craftsman	4_M_RASWORD,{
 		mes "Prudence is also an important virtue in battle.";
 		close;
 	}
-	switch(select("Wolf Armguard[1]:Crescent Armguard[1]:Ninja Scale Armor[1]:Tenebris Latitantes[1]:Quit.")) {
+	switch(select("Wolf Wrist Guard[1]:Crescent Wrist Guard[1]:Ninja Scale Armor[1]:Tenebris Latitantes[1]:Quit.")) {
 	case 1:
 		mes "[Gyo]";
-		mes "Wolf Armguard... One beastly piece of armor.";
+		mes "Wolf Wrist Guard... One beastly piece of armor.";
 		next;
 		callsub L_Select,2172;
 		if (countitem(2171) > 0 && countitem(6252) > 9) {  //custom translation
@@ -50,7 +50,7 @@ que_ng,21,72,6	script	Master Armor Craftsman	4_M_RASWORD,{
 		break;
 	case 2:
 		mes "[Gyo]";
-		mes "Crescent Armguard... A thing of beauty and strength... With none the lesser.";
+		mes "Crescent Wrist Guard... A thing of beauty and strength... With none the lesser.";
 		next;
 		callsub L_Select,2173;
 		if (countitem(2171) > 0 && countitem(7321) > 99) {  //custom translation
@@ -81,7 +81,7 @@ que_ng,21,72,6	script	Master Armor Craftsman	4_M_RASWORD,{
 		break;
 	case 4:
 		mes "[Gyo]";
-		mes "Shadow King's Armor... It was made to protect others.";
+		mes "Tenebris Latitantes... It was made to protect others.";
 		next;
 		callsub L_Select,15055;
 		if (countitem(15056) > 0 && countitem(6089) > 9) {  //custom translation
@@ -129,11 +129,11 @@ L_Ingredients:
 	mes "[Gyo]";
 	switch (getarg(0)) {
 	case 2172:	//Wolf_Armguard
-		mes "To make a ^ff0000Wolf Armguard, you need 1 Fox Armguard and 10 Blood of Wolf^000000.";
+		mes "To make a ^ff0000Wolf Wrist Guard, you need 1 Fox Wrist Guard and 10 Blood of Wolf^000000.";
 		mes "Can you feel it? The throbbing of the wolf blood...";
 		break;
 	case 2173:	//Crescent_Armguard
-		mes "To make a ^ff0000Crescent Armguard, you need 1 Fox Armguard and 100 Crystal Fragments^000000.";
+		mes "To make a ^ff0000Crescent Wrist Guard, you need 1 Fox Wrist Guard and 100 Crystal Fragments^000000.";
 		mes "A crescent as beautiful and clear as a crystal will be engraved on it.";
 		break;
 	case 15054:	//Ninja_Scale_Armor
@@ -141,7 +141,7 @@ L_Ingredients:
 		mes "You can feel its legendary powers.";
 		break;
 	case 15055:	//Tenebris_Latitantes
-		mes "To make a ^ff0000Shadow King's Armor, you'll need a Special Ninja Suit with a slot and 10 Dark Pieces^000000.";
+		mes "To make a ^ff0000Tenebris Latitantes, you'll need a Special Ninja Suit with a slot and 10 Dark Pieces^000000.";
 		mes "With the darkness it erases existence itself...";
 		break;
 	}
@@ -202,7 +202,7 @@ L_Combine:
 que_ng,23,70,3	script	Master Weapon Craftsman	4_DST_SOLDIER,{
 	mes "[Ki]";
 	mes "To attack is the best means of defense.";
-	mes "A powerful weapon ill make you truly complete.";
+	mes "A powerful weapon will make you truly complete.";
 	next;
 	mes "[Ki]";
 	mes "Of course, it would be better to have something special at hand.";
@@ -212,10 +212,10 @@ que_ng,23,70,3	script	Master Weapon Craftsman	4_DST_SOLDIER,{
 		mes "Being too careful could sometimes be lethal.";
 		close;
 	}
-	switch(select("Raksasa Dagger[1]:Mikatsuki[1]:Huuma Swirling Petal[2]:Quit.")) {
+	switch(select("Nachal Sword[1]:Mikatsuki[1]:Flower Huuma Shuriken[2]:Quit.")) {
 	case 1:
 		mes "[Ki]";
-		mes "Raksasa Dagger can only be used after plenty of training.";
+		mes "Nachal Sword can only be used after plenty of training.";
 		next;
 		callsub L_Select,13076;
 		if (countitem(13013) > 0 && countitem(718) > 0) {  //custom translation
@@ -228,7 +228,7 @@ que_ng,23,70,3	script	Master Weapon Craftsman	4_DST_SOLDIER,{
 			close;
 		}
 		mes "[Ki]";
-		mes "Hmm... You do not have enough to make a Raksasa Dagger.";
+		mes "Hmm... You do not have enough to make a Nachal Sword.";
 		break;
 	case 2:
 		mes "[Ki]";
@@ -250,7 +250,7 @@ que_ng,23,70,3	script	Master Weapon Craftsman	4_DST_SOLDIER,{
 		break;
 	case 3:
 		mes "[Ki]";
-		mes "Huuma Swirling Petal... Have you ever seen petals swirl?";
+		mes "Flower Huuma Shuriken... Have you ever seen petals swirl?";
 		next;
 		callsub L_Select,13313;
 		if (countitem(13304) > 0 && countitem(7156) > 99) {  //custom translation
@@ -262,7 +262,7 @@ que_ng,23,70,3	script	Master Weapon Craftsman	4_DST_SOLDIER,{
 			close;
 		}
 		mes "[Ki]";
-		mes "Hmm... You do not have enough to make a Huuma Swirling Petal.";
+		mes "Hmm... You do not have enough to make a Flower Huuma Shuriken.";
 		break;
 	case 4:
 		close;
@@ -298,15 +298,15 @@ L_Ingredients:
 	mes "[Ki]";
 	switch (getarg(0)) {
 	case 13076:	//Raksasa_Dagger
-		mes "For a ^ff0000Raksasa Dagger, you need 1 Murasame with 2 sockets and 1 Garnet^000000.";
-		mes "The garnet gives the Raksasa Dagger its unique color.";
+		mes "For a ^ff0000Nachal Sword, you need 1 Murasame with 2 sockets and 1 Garnet^000000.";
+		mes "The garnet gives the Nachal Sword its unique color.";
 		break;
 	case 13078:	//Mikatsuki
 		mes "For a ^ff0000Mikatsuki, you need a Hakujin with a Slot and an Opal^000000.";
 		mes "The opal is what gives off the translucent glow.";
 		break;
 	case 13313:	//Huuma_Swirling_Petal
-		mes "For a ^ff0000Huuma Swirling Petal, you need one Huuma Calm Mind Shuriken and 100 Broken Shurikens^000000.";
+		mes "For a ^ff0000Flower Huuma Shuriken, you need one Huuma Calm Mind Shuriken and 100 Broken Shurikens^000000.";
 		mes "It may seem like too many shurikens are needed... But it is essential for the beautiful fluttering effect.";
 		break;
 	}
@@ -322,12 +322,12 @@ L_Stats:
 		mes "Required Level 110, Ninja Type Only";
 		break;
 	case 13078:	//Mikatsuki
-		mes "MATK + 120, Flucuated Casting and SP use decreased by 5% upon skill use.";
+		mes "MATK + 120, Fluctuated Casting and SP use decreased by 5% upon skill use.";
 		mes "Dagger Type, ATK 50, Weapon Lvl. 4 Slot 1";
 		mes "Required Level 100, Ninja Type Only";
 		break;
 	case 13313:	//Huuma_Swirling_Petal
-		mes "MATK + 50, Huuma Swirling Petal skill damage increased by 20%.";
+		mes "MATK + 50, Swirling Petal skill damage increased by 20%.";
 		mes "Shuriken Type, ATK 150";
 		mes "Weapon Lvl. 3, Slot 2";
 		mes "Required Level 110, Ninja Type Only";

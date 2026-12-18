@@ -350,3 +350,7 @@ npc/cities/niflheim.txt
 npc/quests/quests_niflheim.txt
 npc/re/guides/guides_niflheim.txt
 npc/re/merchants/nightmare_biolab.txt
+npc/re/instances/NightmarishJitterbug.txt
+npc/jobs/1-1e/ninja.txt
+npc/quests/ninja_quests.txt
+npc/re/quests/ninja_quests.txt

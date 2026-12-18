@@ -32,7 +32,7 @@ moc_para01,26,95,5	script	Roel#sara	4_M_ROEL,{
 				next;
 				cutin "roel01",0;
 				mes "[Roel]";
-				mes "I tried to some trace of him, but to no avail.";
+				mes "I tried to find some trace of him, but to no avail.";
 				next;
 				mes "[Roel]";
 				mes "Newoz is an avid adventurer who never stays in one place long enough; a lot of people claimed they saw him, yet none of them remembered where he went.";
@@ -1356,7 +1356,7 @@ OnTouch_:
 	cutin "nines01",0;
 	emotion ET_BEST;
 	mes "[Newoz]";
-	mes "You're good. You'll make great a Gypsy and Minstrel.";
+	mes "You're good. You'll make a great Gypsy and Minstrel.";
 	npctalk "Newoz: You're good. You'll make great a Gypsy and Minstrel.";
 	next;
 	cutin "ragi01",0;
@@ -1402,7 +1402,7 @@ OnTouch_:
 	mes "" + strcharinfo(0) + ", do you have a favorite song?";
 	npctalk "Newoz: " + strcharinfo(0) + ", do you have a favorite song?";
 	next;
-	switch( select("Aigu's debut song- Lost Poring", "Aigu's single- Only I Didn't Know about the Card Album", "Newoz's Red Potion (feat. Muka)", "Laggi's Self-composed song- Accidental Moonlight" ) ) {
+	switch( select("Aigu's debut song- Lost Poring", "Aigu's single- Only I Didn't Know about the Card Album", "Newoz's Red Potion (feat. Muka)", "Lagi's Self-composed song- Accidental Moonlight" ) ) {
 	case 1:
 		jitterbug_options &= ~1;
 		unittalk getcharid(3), "" + strcharinfo(0) + " : I like Aigu's debut song, Lost Poring.";
@@ -1422,12 +1422,12 @@ OnTouch_:
 		areamonster 'map_jtb$,351,131,389,96, "--ja--", 3108,1;	// no label
 		unittalk getcharid(3), "" + strcharinfo(0) + " : I like your Red Potion (feat. Muka).";
 		mes "[Newoz]";
-		mes "Hah hah, this is embarassing, but thank you.";
-		npctalk "Newoz: Hah hah, this is embarassing, but thank you.";
+		mes "Hah hah, this is embarrassing, but thank you.";
+		npctalk "Newoz: Hah hah, this is embarrassing, but thank you.";
 		break;
 	case 4:
 		jitterbug_options &= ~1;
-		unittalk getcharid(3), "" + strcharinfo(0) + " : I like your Laggi's self-composed song, Accidental Moonlight.";
+		unittalk getcharid(3), "" + strcharinfo(0) + " : I like your Lagi's self-composed song, Accidental Moonlight.";
 		mes "[Lagi]";
 		mes "But how...?! It's not released yet.";
 		npctalk "Lagi: But how...?! It's not released yet.";
@@ -1750,7 +1750,7 @@ OnTouch_:
 1@jtb,106,198,5	script	Mingmin#12	4_F_GENETIC,{
 	if (is_party_leader() == false) {
 		mes "[Mingmin]";
-		mes "Some scholars have proved the drop of rate of Poring card is.. percent.";
+		mes "Some scholars have proved the drop rate of Poring card is.. percent.";
 		close;
 	}
 	if ('room != 12) {
@@ -2376,7 +2376,7 @@ OnTouch_:
 		cutin "min03",2;
 		emotion ET_MERONG, getnpcid(0,.@mingmin$);
 		mes "[Mingmin]";
-		mes "How about when you played with Dead Branch to death? Or when you and your Sorcerer buddies killed yourselves playing Hocus Pocus?";
+		mes "How about when you played with Dead Branch to death? Or when you and your Sorcerer buddies killed yourselves playing Hocus-pocus?";
 		npctalk "Mingmin: How about when you played with Dead Branch to death? Or when you and your Sorcerer buddies killed yourselves playing Hocus Pocus?", .@mingmin$;
 		next;
 		cutin "rote01",0;
@@ -2411,7 +2411,7 @@ OnTouch_:
 1@jtb,30,279,4	script	Mingmin#16	4_F_GENETIC,{
 	cutin "min02",0;
 	mes "[Mingmin]";
-	mes "Tsk, tsk. I practically raised everyone here, and now they're at each other's throughts over the guild master position.";
+	mes "Tsk, tsk. I practically raised everyone here, and now they're at each other's throats over the guild master position.";
 	close3;
 }
 
@@ -2893,7 +2893,7 @@ OnTouch_:
 		next;
 		cutin "roel04",0;
 		mes "[Roel]";
-		mes "She didn't reply to my second letter. I can't fAigure out why.";
+		mes "She didn't reply to my second letter. I can't figure out why.";
 		close3;
 	}
 	if (select( "Talk.", "Hurry." ) == 2 && isbegin_quest(13183) == 2) {
@@ -3915,7 +3915,7 @@ OnStop:
 	mes "[Mingmin]";
 	mes "I've stolen a few strands of hair from Shaloshi, thinking it'd come in handy someday. I want to analyze them, though I already know the results.";
 	next;
-	switch( select( "Strange Pendant", "Jitterbug Tooth", "Quit." ) ) {
+	switch( select( "Strange Pendant", "Jitterbug's Tooth", "Quit." ) ) {
 	case 1:
 		mes "[Mingmin]";
 		mes "Have you seen this pendant?";
@@ -3961,21 +3961,21 @@ OnStop:
 		break;
 	case 2:
 		mes "[Mingmin]";
-		mes "Do you have Jitterbug Teeth?";
+		mes "Do you have Jitterbug's Teeth?";
 		next;
 		mes "[Mingmin]";
 		mes "I can't tell you just yet, but they're useful to me. Bring them to me, and I'll give you some booty Newoz has hoarded in return.";
 		next;
 		mes "[Mingmin]";
-		mes "What exactly am I offering? Gigantic Bow, Storm Bow, and ^FF0000other valuable things found in this space.^000000 If you want them, bring me at least 50 Jitterbug Teeth.";
+		mes "What exactly am I offering? Giant Bow, Bow of Storms, and ^FF0000other valuable things found in this space.^000000 If you want them, bring me at least 50 Jitterbug's Teeth.";
 		next;
 		mes "[Mingmin]";
-		mes "I'll exchange 50 Jitterbug Teeth with ^FF0000a random item.^000000";
+		mes "I'll exchange 50 Jitterbug's Teeth with ^FF0000a random item.^000000";
 		next;
 		if (select( "Quit.", "Exchange 50." ) == 2) {
 			if (countitem(6719) < 50) {// Tooth_Of_Jitterbug
 				mes "[Mingmin]";
-				mes "I won't accept anything less than 50 Jitterbug Teeth.";
+				mes "I won't accept anything less than 50 Jitterbug's Teeth.";
 			}
 			else {
 				mes "[Mingmin]";
@@ -3998,7 +3998,7 @@ OnStop:
 				 );
 				getitem .@item_id,1;
 				mes "[Mingmin]";
-				mes "Enjoy your item. Bring more Jitterbug Teeth if you want more items.";
+				mes "Enjoy your item. Bring more Jitterbug's Teeth if you want more items.";
 			}
 			next;
 		}

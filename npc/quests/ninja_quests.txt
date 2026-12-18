@@ -108,7 +108,7 @@ que_ng,28,50,3	script	Boshuu	709,{
 		mes "Oh~ ! I see, it's even possible to slot armor!";
 		next;
 		mes "[Boshuu]";
-		mes "Ahh, Now I'm just itching to imitating this armor and making a slot on other armors.";
+		mes "Ahh, Now I'm just itching to imitate this armor and making a slot on other armors.";
 		next;
 		mes "[Boshuu]";
 		mes "If you have a regular non-slotted Arm Guard and a slotted Guard, I'll make the non-slotted one slotted at the cost of 10,000 Zeny.";
@@ -198,7 +198,7 @@ que_ng,28,50,3	script	Boshuu	709,{
 		next;
 		if(select("Nope, not really.:Yes, make me another one.") == 1){
 			mes "[Boshuu]";
-			mes "Hmmph~ You sure a weird one.";
+			mes "Hmmph~ You sure are a weird one.";
 			mes "Well, I'll see you later~";
 			close;
 		}else{
@@ -273,7 +273,7 @@ que_ng,28,50,3	script	Boshuu	709,{
 		mes "I know how to create all the armor and shields of the eastern world.";
 		next;
 		mes "[Boshuu]";
-		mes "But because the armor I would create was so refined and high in defense, when people wearing my armor would fight again each other, neither side could win.";
+		mes "But because the armor I would create was so refined and high in defense, when people wearing my armor would fight against each other, neither side could win.";
 		next;
 		mes "[Boshuu]";
 		mes "For that reason, I no longer make shields and armor.";
@@ -291,7 +291,7 @@ que_ng,28,50,3	script	Boshuu	709,{
 		mes "But at the sight of your shield, I feel like my sleeping spirit of creativity has awoken.";
 		next;
 		mes "[Boshuu]";
-		mes "I you want to, bring me an Arm Guard, a Slotted Guard, and 10,000 Zeny, and I'll make you a Slotted Arm Guard.";
+		mes "If you want to, bring me an Arm Guard, a Slotted Guard, and 10,000 Zeny, and I'll make you a Slotted Arm Guard.";
 		mes "How 'bout it? Would you like to obtain a Slotted Arm Guard?";
 		next;
 		if(select("No, I'd rather not.:Yes~!! Please make it for me!") == 1){
@@ -437,7 +437,7 @@ que_ng,28,45,3	script	Basshu	86,{
 		next;
 		mes "[Basshu]";
 		mes "1 Mirror Shield, and";
-		mes "20,000 Zeny, and I'll improve your Arm Guard into an Improved Arm Guard.";
+		mes "20,000 Zeny, and I'll improve your Arm Guard into an Advanced Arm Guard.";
 		next;
 		mes "[Basshu]";
 		mes "How about it? Would you like that?";
@@ -460,7 +460,7 @@ que_ng,28,45,3	script	Basshu	86,{
 			mes "Bring me 1 Arm Guard,";
 			mes "1 Mirror Shield, and";
 			mes "20,000 Zeny,";
-			mes "and I'll make you an Improved Arm Guard.";
+			mes "and I'll make you an Advanced Arm Guard.";
 			next;
 			mes "[Basshu]";
 			mes "Come and see me when you have everything ready.";
@@ -472,7 +472,7 @@ que_ng,28,45,3	script	Basshu	86,{
 		if(countitem(2107) < 1 || countitem(2117) < 1){
 			mes "[Basshu]";
 			mes "Hmm.. It looks like there aren't enough materials.";
-			mes "For an Improved Arm Guard, I require...";
+			mes "For an Advanced Arm Guard, I require...";
 			mes "1 Mirror Shield, 1 Arm Guard";
 			mes "and 20,000 Zeny.";
 			mes "Come again when you have these materials.";
@@ -481,7 +481,7 @@ que_ng,28,45,3	script	Basshu	86,{
 		if(Zeny < 20000){
 			mes "[Basshu]";
 			mes "Hmm.. You brought plenty of materials, but you're short on zeny.";
-			mes "In order to create an Improved Arm Guard, I require...";
+			mes "In order to create an Advanced Arm Guard, I require...";
 			mes "1 Mirror Shield, 1 Arm Guard";
 			mes "and 20,000 Zeny.";
 			mes "Come again when you have these materials.";
@@ -498,7 +498,7 @@ que_ng,28,45,3	script	Basshu	86,{
 		next;
 		mes "[Basshu]";
 		mes "Will you give me the materials you've gathered";
-		mes "and in trade, receive an Improved Arm Guard?";
+		mes "and in trade, receive an Advanced Arm Guard?";
 		next;
 		if(select("No:Yes") == 1){
 			mes "[Basshu]";
@@ -519,7 +519,7 @@ que_ng,28,45,3	script	Basshu	86,{
 			}
 			mes "[Basshu]";
 			mes "Here it is -- it's complete.";
-			mes "I've made you an Improved Arm Guard.";
+			mes "I've made you an Advanced Arm Guard.";
 			mes "If you ever want me to create more items, come and ask me anytime.";
 			delitem 2107,1;
 			delitem 2117,1;
@@ -534,7 +534,7 @@ que_ng,28,45,3	script	Basshu	86,{
 		set ninbot,0;
 		mes "[Basshu]";
 		mes "Oh~ I see you've come back.";
-		mes "Are you here because you need an Improved Arm Guard?";
+		mes "Are you here because you need an Advanced Arm Guard?";
 		next;
 		if(select("Nope, not really.:Yes, make me another one.") == 1){
 			mes "[Basshu]";
@@ -545,7 +545,7 @@ que_ng,28,45,3	script	Basshu	86,{
 			if(countitem(2107) < 1 || countitem(2117) < 1){
 				mes "[Basshu]";
 				mes "Hmm.. It looks like there aren't enough materials.";
-				mes "In order to make an Improved Arm Guard, I require...";
+				mes "In order to make an Advanced Arm Guard, I require...";
 				mes "1 Mirror Shield, 1 Arm Guard,";
 				mes "And 20,000 Zeny.";
 				mes "Come again when you have these materials.";
@@ -554,7 +554,7 @@ que_ng,28,45,3	script	Basshu	86,{
 			if(Zeny < 20000){
 				mes "[Basshu]";
 				mes "Hmm.. You brought plenty of materials, but you're short on zeny.";
-				mes "In order to make an Improved Arm Guard, I require...";
+				mes "In order to make an Advanced Arm Guard, I require...";
 				mes "1 Mirror Shield, 1 Arm Guard,";
 				mes "and 20,000 Zeny.";
 				mes "Come again when you have these materials.";
@@ -569,7 +569,7 @@ que_ng,28,45,3	script	Basshu	86,{
 			mes "In trade of the magical defence of the Arm Guard increasing, the shield's ability to block physical attacks may inevitably decrease.";
 			next;
 			mes "[Basshu]";
-			mes "Will you give me the materials you've gathered to receive an Improved Arm Guard?";
+			mes "Will you give me the materials you've gathered to receive an Advanced Arm Guard?";
 			next;
 			if(select("No:Yes") == 1){
 				mes "[Basshu]";
@@ -586,7 +586,7 @@ que_ng,28,45,3	script	Basshu	86,{
 				next;
 				mes "[Basshu]";
 				mes "Here it is -- it's complete.";
-				mes "I've made you an Improved Arm Guard";
+				mes "I've made you an Advanced Arm Guard";
 				next;
 				if(countitem(2107) < 1 || countitem(2117) < 1 || Zeny < 20000){
 					mes "HACK DETECTED";
@@ -613,7 +613,7 @@ que_ng,28,45,3	script	Basshu	86,{
 		next;
 		mes "[Basshu]";
 		mes "I knew it!! It is a Mirror Shield~!";
-		mes "There must be a way any shield can posess magical powers!!";
+		mes "There must be a way any shield can possess magical powers!!";
 		next;
 		mes "[Basshu]";
 		mes "Shields could be much more useful than now.";
@@ -640,7 +640,7 @@ que_ng,28,45,3	script	Basshu	86,{
 		mes "But luckily, you, a traveller, happened to have a mirror shield, and now I feel my creative spirit burning lively inside.";
 		next;
 		mes "[Basshu]";
-		mes "If you want, I will make you an Improved Arm Guard if you bring me 1 Arm Guard, 1 Mirror Shield, And 20,000 Zeny.";
+		mes "If you want, I will make you an Advanced Arm Guard if you bring me 1 Arm Guard, 1 Mirror Shield, And 20,000 Zeny.";
 		mes "Would you like to try using one?";
 		next;
 		if(select("No, I don't wanna!:Yeah~!! Hurry and make it for me!") == 1){
@@ -653,7 +653,7 @@ que_ng,28,45,3	script	Basshu	86,{
 			if(countitem(2107) < 1 || countitem(2117) < 1){
 				mes "[Basshu]";
 				mes "Hmm.. It looks like there aren't enough materials.";
-				mes "In order to create an Improved Arm Guard, I require...";
+				mes "In order to create an Advanced Arm Guard, I require...";
 				mes "1 Mirror Shield, 1 Arm Guard";
 				mes "And 20,000 Zeny";
 				mes "Come again when you have these materials.";
@@ -662,7 +662,7 @@ que_ng,28,45,3	script	Basshu	86,{
 			if(Zeny < 20000){
 				mes "[Basshu]";
 				mes "Hmm.. You brought plenty of materials, but you're short on zeny.";
-				mes "In order to make an Improved Arm Guard, I require...";
+				mes "In order to make an Advanced Arm Guard, I require...";
 				mes "1 Mirror Shield, 1 Arm Guard,";
 				mes "And 20,000 Zeny.";
 				mes "Come again when you have these materials.";
@@ -679,7 +679,7 @@ que_ng,28,45,3	script	Basshu	86,{
 			next;
 			mes "[Basshu]";
 			mes "Will you give me the materials you've gathered";
-			mes "to receive an Improved Arm Guard?";
+			mes "to receive an Advanced Arm Guard?";
 			next;
 			if(select("No:Yes") == 1){
 				mes "[Basshu]";
@@ -700,7 +700,7 @@ que_ng,28,45,3	script	Basshu	86,{
 				}
 				mes "[Basshu]";
 				mes "Here it is -- it's complete.";
-				mes "I've made you an Improved Arm Guard";
+				mes "I've made you an Advanced Arm Guard";
 				mes "If you ever want me to create more items, come and ask me anytime.";
 				delitem 2107,1;
 				delitem 2117,1;
@@ -738,26 +738,26 @@ que_ng,27,18,3	script	Toshu	709,{
 	mes "I learned how to slot things from overseas, so I'm thinking about earning some money with that ability part time.";
 	next;
 	mes "[Toshu]";
-	mes "If you want, I can create a Slotted Improved Arm Guard if you bring me";
-	mes "1 Improved Arm Guard, 1 Slotted Buckler";
+	mes "If you want, I can create a Slotted Advanced Arm Guard if you bring me";
+	mes "1 Advanced Arm Guard, 1 Slotted Buckler";
 	mes "and 40,000 Zeny.";
 	next;
 	mes "[Toshu]";
-	mes "By the way, I'm sorry to say this, but there's a chance I might fail slotting the Improved Arm Guard and waste the Buckler and the Zeny, so you might want to think about it.";
+	mes "By the way, I'm sorry to say this, but there's a chance I might fail slotting the Advanced Arm Guard and waste the Buckler and the Zeny, so you might want to think about it.";
 	mes "How 'bout it? Do we have a deal?";
 	next;
 	if(select("No. I don't want to do this.:Yes! Let's do this!") == 1){
 		mes "[Toshu]";
 		mes "Ok.";
 		mes "Of course, the shields are important to you.";
-		mes "If you decide to go foward with this afterwards, come and find me.";
+		mes "If you decide to go forward with this afterwards, come and find me.";
 		close;
 	}else{
 		if(countitem(2104) < 1 || countitem(2119) < 1){
 			mes "[Toshu]";
 			mes "It doesn't look like you brought me enough materials.";
 			mes "The required materials are 1 Slotted Buckler";
-			mes "1 Improved Arm Guard, and";
+			mes "1 Advanced Arm Guard, and";
 			mes "40,000 Zeny.";
 			mes "You must bring me the right number of materials and Zeny.";
 			mes "Don't forget that.";
@@ -768,7 +768,7 @@ que_ng,27,18,3	script	Toshu	709,{
 			mes "It looks like you brought the right amount of materials.";
 			mes "However.. you didn't bring enough Zeny.";
 			mes "The required materials are 1 Slotted Buckler";
-			mes "1 Improved Arm Guard, and 40,000 Zeny.";
+			mes "1 Advanced Arm Guard, and 40,000 Zeny.";
 			mes "You must bring me the right number of materials and Zeny.";
 			mes "Don't forget that.";
 			close;
@@ -835,7 +835,7 @@ que_ng,27,18,3	script	Toshu	709,{
 					mes "[Toshu]";
 					mes "Hmm~~ Looks like everything went all right.";
 					mes "Here is your completed Slotted";
-					mes "Improved Arm Guard.";
+					mes "Advanced Arm Guard.";
 					mes "I was nervous that it might fail, but hey, there's a reason why I'm called a Craftsman, right?";
 					mes "If you need me again, come and seek me.";
 					close;
@@ -862,11 +862,11 @@ que_ng,72,34,3	script	Craftsman Kaibara	847,{
 	mes "You look like a Ninja.";
 	mes "If you're interested, take a look at my goods while you decide what you want.";
 	next;
-	switch(select("Gokurin:Jitte:Ashura[3]:Murasame:Hakujin:Cancel")){
+	switch(select("Khukri:Jitte:Asura[3]:Murasame:Hakujin:Cancel")){
 		case 1:
 			mes "[Kaibara]";
-			mes "Hmm~ I see you've picked the Gokurin.";
-			mes "Gokurin is made with various materials, one of them being Dragon's Scale.";
+			mes "Hmm~ I see you've picked the Khukri.";
+			mes "Khukri is made with various materials, one of them being Dragon's Scale.";
 			next;
 			mes "[Kaibara]";
 			mes "The required material for this sword is 400 Dragon Scales,";
@@ -882,11 +882,11 @@ que_ng,72,34,3	script	Craftsman Kaibara	847,{
 			}else{
 				if(countitem(1036) < 400 || countitem(984) < 5 || countitem(7123) < 30){
 					mes "[Kaibara]";
-					mes "It looks like there are not enough ingredients for me to make you a Gokurin.";
+					mes "It looks like there are not enough ingredients for me to make you a Khukri.";
 					next;
 					mes "[Kaibara]";
-					mes "In order to make the Gokurin,";
-					mes "I require ^ff0000 400 Dragon's Scale,^000000";
+					mes "In order to make the Khukri,";
+					mes "I require ^ff0000 400 Dragon Scales,^000000";
 					mes "^ff00005 Oridecons^000000, ^ff000030 Dragon Skins^000000";
 					mes "and ^ff0000200000 Zeny^000000.";
 					mes "Make sure you have those items when you return to me.";
@@ -897,7 +897,7 @@ que_ng,72,34,3	script	Craftsman Kaibara	847,{
 					mes "Hmm, it looks like you have enough materials, but you're short on Zeny.";
 					next;
 					mes "[Kaibara]";
-					mes "In order to make the Gokurin,";
+					mes "In order to make the Khukri,";
 					mes "I require ^ff0000 400 Dragon Scales,^000000";
 					mes "^ff00005 Oridecons^000000, ^ff000030 Dragon Skins^000000";
 					mes "and ^ff0000200,000 Zeny^000000.";
@@ -912,7 +912,7 @@ que_ng,72,34,3	script	Craftsman Kaibara	847,{
 				mes "[Kaibara]";
 				mes "Hmm, looks good.";
 				mes "I've checked your ingredients and fees.";
-				mes "Here is your completed Gokurin.";
+				mes "Here is your completed Khukri.";
 				close;
 			}
 			break;
@@ -969,8 +969,8 @@ que_ng,72,34,3	script	Craftsman Kaibara	847,{
 			break;
 		case 3:
 			mes "[Kaibara]";
-			mes "Hmm~ You've chose the ^ff0000Ashura[3]^000000.";
-			mes "In order to create an Ashura[3], I require ";
+			mes "Hmm~ You've chosen the ^ff0000Asura[3]^000000.";
+			mes "In order to create an Asura[3], I require ";
 			mes "25 Steel, 5 Worn-out Magic Scrolls";
 			mes "And 32,000 Zeny.";
 			mes "Do you want me to create this item for you?";
@@ -983,12 +983,12 @@ que_ng,72,34,3	script	Craftsman Kaibara	847,{
 			}else{
 				if(countitem(999) < 25 || countitem(7099) < 5){
 					mes "[Kaibara]";
-					mes "It looks like you don't have all the materials I need to create an Ashura[3] for you.";
+					mes "It looks like you don't have all the materials I need to create an Asura[3] for you.";
 					next;
 					mes "[Kaibara]";
 					mes "I require ^ff000025 Steel,^000000";
 					mes "^ff0000Five Worn-out Magic Scrolls,^000000";
-					mes "and ^ff0000 32,000 Zeny^000000 in order to create an Ashura[3].";
+					mes "and ^ff0000 32,000 Zeny^000000 in order to create an Asura[3].";
 					mes "Remember these needed materials, and come back after you're positive you have them all.";
 					close;
 				}
@@ -997,7 +997,7 @@ que_ng,72,34,3	script	Craftsman Kaibara	847,{
 					mes "Hmm.. You brought plenty of materials, but you're short on zeny.";
 					next;
 					mes "[Kaibara]";
-					mes "In order to create an Ashura[3], I require the following materials - ";
+					mes "In order to create an Asura[3], I require the following materials - ";
 					mes "^ff000025 Steel,^000000";
 					mes "^ff00005 Worn-out Magic Scrolls^000000,";
 					mes "and ^ff0000 32,000 Zeny^000000";
@@ -1011,13 +1011,13 @@ que_ng,72,34,3	script	Craftsman Kaibara	847,{
 				mes "[Kaibara]";
 				mes "Hmm, very well.";
 				mes "I've checked your ingredients and fees.";
-				mes "Here is your completed Ashura[3].";
+				mes "Here is your completed Asura[3].";
 				close;
 			}
 			break;
 		case 4:
 			mes "[Kaibara]";
-			mes "Hmm~ You've chose the ^ff0000Murasame^000000.";
+			mes "Hmm~ You've chosen the ^ff0000Murasame^000000.";
 			mes "To create the Murasame, I require";
 			mes "30 Steel, 10 Aquamarines";
 			mes "And 48,000 Zeny.";
@@ -1031,7 +1031,7 @@ que_ng,72,34,3	script	Craftsman Kaibara	847,{
 			}else{
 				if(countitem(999) < 30 || countitem(720) < 10){
 					mes "[Kaibara]";
-					mes "It looks like your short on materials for me to create you a Murasame.";
+					mes "It looks like you're short on materials for me to create you a Murasame.";
 					next;
 					mes "[Kaibara]";
 					mes "I require ^ff000030 Steel^000000, ";
@@ -1066,7 +1066,7 @@ que_ng,72,34,3	script	Craftsman Kaibara	847,{
 			break;
 		case 5:
 			mes "[Kaibara]";
-			mes "Hmm~ You've chose the ^ff0000Hakujin^000000.";
+			mes "Hmm~ You've chosen the ^ff0000Hakujin^000000.";
 			mes "In order to create a Hakujin, I require...";
 			mes "500 Skel-Bones, 5 Pearls";
 			mes "10 Level 3 Heal Scrolls";
@@ -1128,7 +1128,7 @@ que_ng,22,62,3	script	Tetsu	709,{
 
 	mes "[Tetsu]";
 	if(BaseClass != Job_Ninja){
-		mes "I'm The Craftman of Fuuma Ninjas called Tetsu.";
+		mes "I'm The Craftsman of Fuuma Ninjas called Tetsu.";
 		next;
 		mes "[Tetsu]";
 		mes "My living is getting tough because of my gambling, so I've started to make weapons part time.";
@@ -1141,24 +1141,24 @@ que_ng,22,62,3	script	Tetsu	709,{
 		mes "Perhaps when I have some money to spare, we could play a game of Mah-jong together.";
 		close;
 	}
-	mes "I am the Craftman of the Fuuma Ninja. I am called Tetsu.";
+	mes "I am the Craftsman of the Fuuma Ninja. I am called Tetsu.";
 	next;
 	mes "[Tetsu]";
 	mes "Things have become tough for me due to my habit of gambling... So, here I am making weapons again, at long last.";
 	next;
 	mes "[Tetsu]";
-	mes "I may not look it, but if it's about any items related to Fuuma, there's none who come close to my craftsmenship.";
+	mes "I may not look it, but if it's about any items related to Fuuma, there's none who come close to my craftsmanship.";
 	mes "Well, look around, look around.";
 	next;
-	menu "Fuuma Shuriken Beneki",M_BENEKI,"Fuuma Shuriken Daisharin",M_DAIS,
-		"Fuuma Shuriken Daisharin[4]",M_DAIS4,"Fuuma Shuriken Rekka",M_REKKA,"Cancel",M_CANCEL;
+	menu "Huuma Wing Shuriken",M_BENEKI,"Huuma Giant Wheel Shuriken",M_DAIS,
+		"Huuma Giant Wheel Shuriken[4]",M_DAIS4,"Huuma Blaze Shuriken",M_REKKA,"Cancel",M_CANCEL;
 
 //=====================BENEKI========================
 M_BENEKI:
 	mes "[Tetsu]";
-	mes "Hmm~ You've chose the ^ff0000Fuuma Beneki^000000.";
-	mes "In order to make the Fuuma Beneki, I need";
-	mes "50 Steel, 20 Harpy Feather";
+	mes "Hmm~ You've chosen the ^ff0000Huuma Wing Shuriken^000000.";
+	mes "In order to make the Huuma Wing Shuriken, I need";
+	mes "50 Steel, 20 Harpy Feathers,";
 	mes "5 Oridecon, and 90,000 Zeny.";
 	mes "Do you want me to create this item for you?";
 	next;
@@ -1166,10 +1166,10 @@ M_BENEKI:
 	
 	if(countitem(999)<50 || countitem(7115)<20 || countitem(984)<5){
 		mes "[Tetsu]";
-		mes "It looks like you haven't brought me enough materials to make you a Fuuma Shuriken Beneki.";
+		mes "It looks like you haven't brought me enough materials to make you a Huuma Wing Shuriken.";
 		next;
 		mes "[Tetsu]";
-		mes "In order to create a Fuuma shuriken Beneki, I require...";
+		mes "In order to create a Huuma Wing Shuriken, I require...";
 		mes "^ff000050 Steel,^000000";
 		mes "^ff000020 Harpy Feathers^000000,";
 		mes "^ff00005 Oridecons^000000,";
@@ -1182,7 +1182,7 @@ M_BENEKI:
 		mes "Hmm.. You brought plenty of materials, but you're short on zeny.";
 		next;
 		mes "[Tetsu]";
-		mes "In order to create a Fuuma Shuriken Beneki, I require...";
+		mes "In order to create a Huuma Wing Shuriken, I require...";
 		mes "^ff000050 Steel,^000000";
 		mes "^ff000020 Harpy Feathers^000000,";
 		mes "^ff00005 Oridecons^000000,";
@@ -1198,14 +1198,14 @@ M_BENEKI:
 	mes "[Tetsu]";
 	mes "Hmm, very well.";
 	mes "Looks like you've brought me the correct amount of materials and Zeny";
-	mes "Here is your completed Fuuma Shuriken Beneki";
+	mes "Here is your completed Huuma Wing Shuriken";
 	close;
 
 //=====================DAISHARIN========================
 M_DAIS:
 	mes "[Tetsu]";
-	mes "Hmm~ I see you've chose the ^ff0000Fuuma Shuriken Daisharin^000000.";
-	mes "Fuuma Shuriken Daisharin In order to create Fuuma Shuriken Daisharin, I require...";
+	mes "Hmm~ I see you've chosen the ^ff0000Huuma Giant Wheel Shuriken^000000.";
+	mes "In order to create a Huuma Giant Wheel Shuriken, I require...";
 	mes "30 Steel, 100 Tassels";
 	mes "2 Oridecons, and 40,000 Zeny.";
 	mes "Do you want me to create this item for you?";
@@ -1214,10 +1214,10 @@ M_DAIS:
 
 	if(countitem(999)<30 || countitem(7301)<100 || countitem(984)<2){
 		mes "[Tetsu]";
-		mes "It looks like you haven't brought me enough materials to make you a Fuuma Shuriken Daisharin.";
+		mes "It looks like you haven't brought me enough materials to make you a Huuma Giant Wheel Shuriken.";
 		next;
 		mes "[Tetsu]";
-		mes "Fuuma Shuriken Daisharin, I require...";
+		mes "Huuma Giant Wheel Shuriken, I require...";
 		mes "^ff000030 Steel^000000, ";
 		mes "^ff0000100 Tassels^000000,";
 		mes "^ff00002 Oridecons^000000,";
@@ -1230,7 +1230,7 @@ M_DAIS:
 		mes "Hmm.. You brought plenty of materials, but you're short on zeny.";
 		next;
 		mes "[Tetsu]";
-		mes "Fuuma Shuriken Daisharin, I require...";
+		mes "Huuma Giant Wheel Shuriken, I require...";
 		mes "^ff000030 Steel^000000, ";
 		mes "^ff0000100 Tassels^000000,";
 		mes "^ff00002 Oridecons^000000,";
@@ -1246,15 +1246,15 @@ M_DAIS:
 	mes "[Tetsu]";
 	mes "Hmm, very well.";
 	mes "Looks like you've brought me the correct amount of materials and Zeny";
-	mes "Here is your completed Fuuma Shuriken Daisharin";
+	mes "Here is your completed Huuma Giant Wheel Shuriken";
 	close;
 
 //=====================DAISHARIN4========================
 M_DAIS4:
 	mes "[Tetsu]";
-	mes "Hmm~ I see you've chose the ^ff0000Fuuma Shuriken Daisharin[4]^000000.";
-	mes "In order to create Fuuma Shuriken Daisharin[4], I require...";
-	mes "20 Cracked Diamonds, 1 Fuuma Shuriken Daisharin";
+	mes "Hmm~ I see you've chosen the ^ff0000Huuma Giant Wheel Shuriken[4]^000000.";
+	mes "In order to create Huuma Giant Wheel Shuriken[4], I require...";
+	mes "20 Cracked Diamonds, 1 Huuma Giant Wheel Shuriken";
 	mes "3 Oridecons, and 40,000 Zeny.";
 	mes "Do you want me to create this item for you?";
 	next;
@@ -1267,13 +1267,13 @@ M_DAIS4:
 
 	if(countitem(733)<20 || countitem(13301)<1 || countitem(984)<3){
 		mes "[Tetsu]";
-		mes "It looks like you haven't brought me enough materials to make you a Fuuma Shuriken Daisharin[4].";
+		mes "It looks like you haven't brought me enough materials to make you a Huuma Giant Wheel Shuriken[4].";
 		next;
 		mes "[Tetsu]";
-		mes "In order to create a Fuuma Shuriken Daisharin[4], I require...";
+		mes "In order to create a Huuma Giant Wheel Shuriken[4], I require...";
 		mes "^ff000020 Cracked Diamonds^000000,";
 		mes "^ff00003 Oridecons^000000,";
-		mes "1 Fuuma Shuriken Daisharin, and";
+		mes "1 Huuma Giant Wheel Shuriken, and";
 		mes "^ff000040,000 Zeny^000000.";
 		mes "Remember these needed materials, and come back after you're positive you have them all.";
 		close;
@@ -1283,10 +1283,10 @@ M_DAIS4:
 		mes "Hmm.. You brought plenty of materials, but you're short on zeny.";
 		next;
 		mes "[Tetsu]";
-		mes "In order to create a Fuuma Shuriken Daisharin[4], I require...";
+		mes "In order to create a Huuma Giant Wheel Shuriken[4], I require...";
 		mes "^ff000020 Cracked Diamonds^000000,";
 		mes "^ff00003 Oridecons^000000,";
-		mes "1 Fuuma Shuriken Daisharin, and";
+		mes "1 Huuma Giant Wheel Shuriken, and";
 		mes "^ff000040,000 Zeny^000000.";
 		mes "Remember these needed materials, and come back after you're positive you have them all.";
 		close;
@@ -1299,16 +1299,16 @@ M_DAIS4:
 	mes "[Tetsu]";
 	mes "Hmm, very well.";
 	mes "Looks like you've brought me the correct amount of materials and Zeny";
-	mes "Here is your completed Fuuma Shuriken Daisharin[4].";
+	mes "Here is your completed Huuma Giant Wheel Shuriken[4].";
 	close;
 
 //=====================REKKA========================
 M_REKKA:
 	mes "[Tetsu]";
-	mes "Hmm~ I see you've chose the ^ff0000Fuuma Shuriken Rekka^000000.";
-	mes "In order to create a Fuuma Shuriken Rekka, I require";
+	mes "Hmm~ I see you've chosen the ^ff0000Huuma Blaze Shuriken^000000.";
+	mes "In order to create a Huuma Blaze Shuriken, I require";
 	mes "50 Steel, 100 Live Coal";
-	mes "100 Burning Hearts, 50 Burning Stones";
+	mes "100 Burning Hearts, 50 Flame Stones";
 	mes "and 78,000 Zeny.";
 	mes "Do you want me to create this item for you?";
 	next;
@@ -1316,11 +1316,11 @@ M_REKKA:
 
 	if(countitem(999)<50 || countitem(7098)<100 || countitem(7097)<100 || countitem(7521)<50){
 		mes "[Tetsu]";
-		mes "It looks like you haven't brought me enough materials to make you a Fuuma Shuriken Rekka.";
+		mes "It looks like you haven't brought me enough materials to make you a Huuma Blaze Shuriken.";
 		next;
 		mes "[Tetsu]";
-		mes "In order to create a Fuuma Shuriken Rekka, I require...";
-		mes "^ff000050 Steel^000000,^ff000050 Burning Stones^000000,";
+		mes "In order to create a Huuma Blaze Shuriken, I require...";
+		mes "^ff000050 Steel^000000,^ff000050 Flame Stones^000000,";
 		mes "^ff0000100 Burning Hearts^000000,^ff0000100 Live Coal^000000,";
 		mes "and ^ff000078,000 Zeny^000000";
 		mes "Remember these needed materials, and come back after you're positive you have them all.";
@@ -1331,8 +1331,8 @@ M_REKKA:
 		mes "Hmm.. You brought plenty of materials, but you're short on zeny.";
 		next;
 		mes "[Tetsu]";
-		mes "In order to create a Fuuma Shuriken Rekka, I require...";
-		mes "^ff000050 Steel^000000,^ff000050 Burning Stones^000000,";
+		mes "In order to create a Huuma Blaze Shuriken, I require...";
+		mes "^ff000050 Steel^000000,^ff000050 Flame Stones^000000,";
 		mes "^ff0000100 Burning Hearts^000000,^ff0000100 Live Coal^000000,";
 		mes "and ^ff000078,000 Zeny^000000";
 		mes "Remember these needed materials, and come back after you're positive you have them all.";
@@ -1347,7 +1347,7 @@ M_REKKA:
 	mes "[Tetsu]";
 	mes "Hmm, very well.";
 	mes "Looks like you've brought me the correct amount of materials and Zeny";
-	mes "Here is your completed Fuuma Shuriken Rekka.";
+	mes "Here is your completed Huuma Blaze Shuriken.";
 	close;
 
 //=====================I'M SORRY========================
