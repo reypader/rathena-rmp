@@ -14659,7 +14659,7 @@ Body:
         Hiding: true
   - Id: 531
     Name: NJ_UTSUSEMI
-    Description: Cicada Skin Sheeding
+    Description: Cicada Skin Shedding   # metaling: upstream has "Cicada Skin Sheeding"
     MaxLevel: 5
     TargetType: Self
     DamageFlags:
