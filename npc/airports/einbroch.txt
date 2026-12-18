@@ -24,7 +24,7 @@ airport,143,43,5	script	Airport Staff#airport1a::airport1	90,{
 		mes "[Airport Staff]";
 		mes "The Airship boarding fee";
 		mes "is 1,200 zeny, but if you've";
-		mes "got a Free Ticket for Airship,";
+		mes "got a Free Ticket for Flyship,";
 		mes "the fee will be waived. Will";
 		mes "you board the Airship?";
 		next;
@@ -42,7 +42,7 @@ airport,143,43,5	script	Airport Staff#airport1a::airport1	90,{
 			mes "[Airport Staff]";
 			mes "I'm sorry, but you don't";
 			mes "have a Free Ticket for";
-			mes "Airship and you don't have";
+			mes "Flyship and you don't have";
 			mes "enough zeny for boarding";
 			mes "the Airship. Remember, the";
 			mes "boarding fee is 1,200 zeny.";

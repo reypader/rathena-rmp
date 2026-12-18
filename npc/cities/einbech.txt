@@ -241,7 +241,7 @@ einbech,157,215,3	script	Train Station Manager#ei	852,{
 	mes "is strictly for trains";
 	mes "running from Einbech";
 	mes "to Einbroch. Please speak";
-	mes "to the staff in the 11 'o clock direction if you'd like to board.";
+	mes "to the staff in the 11 o'clock direction if you'd like to board.";
 	close;
 }
 
@@ -258,7 +258,7 @@ einbech,151,168,3	script	Tollaf#ein	855,{
 	mes "live so much better than we";
 	mes "do, especially those snobs in";
 	mes "Einbroch! Einbech must be the";
-	mes "worst town Schwarzwald Republic. No, it's the worst in the world!";
+	mes "worst town in Schwarzwald Republic. No, it's the worst in the world!";
 	close;
 }
 
@@ -560,10 +560,10 @@ einbech,46,107,6	script	Shena#ein::EinMonsters	846,{
 			next;
 		}
 		while(1) {
-			switch(select("Metalling:Mineral:Pit Man:Old Stove:Quit")) {
+			switch(select("Metaling:Mineral:Pitman:Old Stove:Quit")) {
 			case 1:
 				mes "[Shena]";
-				mes "Well, the Metallings";
+				mes "Well, the Metalings";
 				mes "were created during";
 				mes "the time when the gods";
 				mes "ruled over this world.";
@@ -577,21 +577,21 @@ einbech,46,107,6	script	Shena#ein::EinMonsters	846,{
 				mes "to know about Poporing...";
 				next;
 				mes "[Shena]";
-				mes "Metallings, on the";
+				mes "Metalings, on the";
 				mes "other hand, were made";
 				mes "from the blood of living";
 				mes "machines that I believe";
 				mes "were called ''Gigantes.''";
 				next;
 				mes "[Shena]";
-				mes "Metalling is still like";
+				mes "Metaling is still like";
 				mes "those other hopping";
 				mes "blobs of gelatin in that";
 				mes "they'll swallow whatever";
 				mes "might be lying on the ground.";
 				next;
 				mes "[Shena]";
-				mes "If you defeat a Metalling,";
+				mes "If you defeat a Metaling,";
 				mes "it could drop Large Jellopy,";
 				mes "Iron Ore or even Iron. That";
 				mes "might be good to know, right?";
@@ -626,7 +626,7 @@ einbech,46,107,6	script	Shena#ein::EinMonsters	846,{
 				next;
 				mes "[Shena]";
 				mes "Minerals can defend themselves,";
-				mes "but they might drop Crystal Piece, Topaz or Emvertacon if you defeat one. There's also a slim chance that they may drop a rare jewel, but I'm not quite sure.";
+				mes "but they might drop Crystal Fragment, Topaz or Emveretarcon if you defeat one. There's also a slim chance that they may drop a rare jewel, but I'm not quite sure.";
 				next;
 				mes "[Shena]";
 				mes "Are there any";
@@ -638,7 +638,7 @@ einbech,46,107,6	script	Shena#ein::EinMonsters	846,{
 				break;
 			case 3:
 				mes "[Shena]";
-				mes "Pit Men are the ghosts";
+				mes "Pitmen are the ghosts";
 				mes "of dead miners that haunt";
 				mes "old and rusted mine cars.";
 				mes "For some reason, they can't";
@@ -650,7 +650,7 @@ einbech,46,107,6	script	Shena#ein::EinMonsters	846,{
 				mes "them, they'll drop";
 				mes "Old Pick, Lantern, Iron,";
 				mes "Steel, Coal, Flashlight";
-				mes "and Old Iron Plate.";
+				mes "and Used Iron Plate.";
 				next;
 				mes "[Shena]";
 				mes "Did you want";
@@ -675,8 +675,8 @@ einbech,46,107,6	script	Shena#ein::EinMonsters	846,{
 					next;
 					mes "[Shena]";
 					mes "Old Stoves will usually";
-					mes "drop Battered Pot, Burnt Tree,";
-					mes "Iron, Iron Ore and Old Iron Plate. But once in a while they might drop interesting items like Rusty Iron or even Dead Branch.";
+					mes "drop Battered Kettle, Burnt Tree,";
+					mes "Iron, Iron Ore and Used Iron Plate. But once in a while they might drop interesting items like Rusty Iron or even Dead Branch.";
 					next;
 					break;
 				case 2:
@@ -703,8 +703,8 @@ einbech,46,107,6	script	Shena#ein::EinMonsters	846,{
 					next;
 					mes "[Shena]";
 					mes "Old Stoves will usually";
-					mes "drop Battered Pot, Burnt Tree,";
-					mes "Iron, Iron Ore and Old Iron Plate. But once in a while they might drop interesting items like Rusty Iron or even Dead Branch.";
+					mes "drop Battered Kettle, Burnt Tree,";
+					mes "Iron, Iron Ore and Used Iron Plate. But once in a while they might drop interesting items like Rusty Iron or even Dead Branch.";
 					next;
 					break;
 				}
@@ -765,10 +765,10 @@ einbech,148,242,5	script	Jung#ein	855,{
 	case 1:
 		mes "[Jung]";
 		mes "Let's see. Ah, the monsters that are unique to the Mine Dungeon";
-		mes "are Noxious, Venomous, Pollcellio and Obsidian. Which one do you";
+		mes "are Noxious, Venomous, Porcellio and Obsidian. Which one do you";
 		mes "want to know more about?";
 		next;
-		switch(select("Noxious and Venomous:Pollcellio:Obsidian")) {
+		switch(select("Noxious and Venomous:Porcellio:Obsidian")) {
 		case 1:
 			mes "[Jung]";
 			mes "You know, no one seems";
@@ -786,7 +786,7 @@ einbech,148,242,5	script	Jung#ein	855,{
 			next;
 			mes "[Jung]";
 			mes "Still, you'd better be careful!";
-			mes "careful! Noxious and Venomous";
+			mes "Noxious and Venomous";
 			mes "are stealthy monsters that can";
 			mes "glide quietly through the air";
 			mes "and attack you before";
@@ -803,7 +803,7 @@ einbech,148,242,5	script	Jung#ein	855,{
 			mes "Both of them drop Apple,";
 			mes "Dust Pollutant, Toxic Gas,";
 			mes "Poisonous Powder, Bacillus,";
-			mes "Mold Powder and Anodyne.";
+			mes "Mould Powder and Anodyne.";
 			next;
 			mes "[Jung]";
 			mes "That's all for now.";
@@ -814,7 +814,7 @@ einbech,148,242,5	script	Jung#ein	855,{
 			close;
 		case 2:
 			mes "[Jung]";
-			mes "Pollcellio is an insect that";
+			mes "Porcellio is an insect that";
 			mes "lives in caves and drinks water";
 			mes "dripped from stalactites. It's";
 			mes "different from Ungoliant since";
@@ -822,14 +822,14 @@ einbech,148,242,5	script	Jung#ein	855,{
 			mes "kinds of minerals and ores.";
 			next;
 			mes "[Jung]";
-			mes "Pollcellio drops Jubilee,";
-			mes "Insect Antenna, Single Cell,";
-			mes "Moss of Morning Dew, Neon";
+			mes "Porcellio drops Jubilee,";
+			mes "Insect Feeler, Single Cell,";
+			mes "Dew Laden Moss, Fluorescent";
 			mes "Liquid and a few other things";
 			mes "I can't quite remember.";
 			next;
 			mes "[Jung]";
-			mes "Lastly, Pollcellio is an";
+			mes "Lastly, Porcellio is an";
 			mes "Earth property monster.";
 			mes "That's all I know about it.";
 			mes "But if you want to know more";
@@ -851,8 +851,8 @@ einbech,148,242,5	script	Jung#ein	855,{
 			mes "[Jung]";
 			mes "Obsidian is a small,";
 			mes "shapeless monster that";
-			mes "drops Clear Jewel, Piece of";
-			mes "Black Crystal, Coal, Elunium,";
+			mes "drops 1carat Diamond, Dark Crystal";
+			mes "Fragment, Coal, Elunium,";
 			mes "Iron and Steel.";
 			next;
 			mes "[Jung]";
@@ -906,7 +906,7 @@ einbech,148,246,5	script	Franz#ein	851,{
 		switch(select("Creature of Mine Dungeon:Town Incident")) {
 		case 1:
 			mes "[Franz]";
-			mes "The creature I'm talking about is Ungoliant, which also called the Master of the Caves around here.";
+			mes "The creature I'm talking about is Ungoliant, which is also called the Master of the Caves around here.";
 			mes "It's said to live deep in the caves where it guards peculiar ores and minerals with strange powers.";
 			next;
 			mes "[Franz]";
@@ -943,10 +943,10 @@ einbech,148,246,5	script	Franz#ein	851,{
 			mes "[Franz]";
 			mes "Now, an adventurer that";
 			mes "managed to kill an Ungoliant";
-			mes "has told me that it drops Ant's";
-			mes "Jaw, Colorful Shell, Very Hard";
-			mes "Shell, Long Leg, Neon Liquid";
-			mes "and Zilcon.";
+			mes "has told me that it drops Ant";
+			mes "Jaw, Rainbow Shell, Very Hard";
+			mes "Shell, Insect Leg, Fluorescent Liquid";
+			mes "and Zircon.";
 			close;
 		case 2:
 			mes "[Franz]";
@@ -995,7 +995,7 @@ einbech,148,246,5	script	Franz#ein	851,{
 			mes "According to adventurers";
 			mes "who have caught these bears,";
 			mes "they're small, neutral monsters";
-			mes "which drop Honey, Screw, Well-baked Cookie and Oridecon Hammer.";
+			mes "which drop Honey, Rusty Screw, Well-baked Cookie and Oridecon Hammer.";
 			next;
 			mes "[Franz]";
 			mes "That's all I know";

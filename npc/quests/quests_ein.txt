@@ -231,7 +231,7 @@ einbech,97,167,5	script	Cavitar	847,{
 					next;
 					mes "[Cavitar]";
 					mes "And since I've got to";
-					mes "take of her myself,";
+					mes "take care of her myself,";
 					mes "I haven't been able to work.";
 					mes "I don't know what I should do.";
 					next;
@@ -274,7 +274,7 @@ einbech,97,167,5	script	Cavitar	847,{
 									mes "[Cavitar]";
 									mes "I would like to give";
 									mes "you a small present";
-									mes "as a token of my gratitute.";
+									mes "as a token of my gratitude.";
 									mes "If you would, please take this.";
 									set Zeny,Zeny-1000;
 									set ein_gear1,2;
@@ -509,7 +509,7 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 					mes "[Uwe]";
 					mes "Oh, I was going to give";
 					mes "you a little something,";
-					mes "but you've carrying too";
+					mes "but you're carrying too";
 					mes "many things. Why don't";
 					mes "you put some of it away";
 					mes "in your Kafra Storage?";
@@ -528,7 +528,7 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 				mes "[Uwe]";
 				mes "Alright then~";
 				mes "Hope you enjoy";
-				mes "your Mini Furances";
+				mes "your Mini Furnaces";
 				switch(rand(1,3)) {
 				case 1: mes "...Ho ho~"; close;
 				case 2: mes "...*Tee Hee~*"; close;
@@ -557,7 +557,7 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 							mes "[Uwe]";
 							mes "Oh, I was going to give";
 							mes "you a little something,";
-							mes "but you've carrying too";
+							mes "but you're carrying too";
 							mes "many things. Why don't";
 							mes "you put some of it away";
 							mes "in your Kafra Storage?";
@@ -599,7 +599,7 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 								mes "[Uwe]";
 								mes "Oh, I was going to give";
 								mes "you a little something,";
-								mes "but you've carrying too";
+								mes "but you're carrying too";
 								mes "many things. Why don't";
 								mes "you put some of it away";
 								mes "in your Kafra Storage?";
@@ -613,7 +613,7 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 								mes "[Uwe]";
 								mes "Oh, I was going to give";
 								mes "you a little something,";
-								mes "but you've carrying too";
+								mes "but you're carrying too";
 								mes "many things. Why don't";
 								mes "you put some of it away";
 								mes "in your Kafra Storage?";
@@ -637,7 +637,7 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 								mes "[Uwe]";
 								mes "Oh, I was going to give";
 								mes "you a little something,";
-								mes "but you've carrying too";
+								mes "but you're carrying too";
 								mes "many things. Why don't";
 								mes "you put some of it away";
 								mes "in your Kafra Storage?";
@@ -665,7 +665,7 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 							next;
 							mes "Oh, I was going to give";
 							mes "you a little something,";
-							mes "but you've carrying too";
+							mes "but you're carrying too";
 							mes "many things. Why don't";
 							mes "you put some of it away";
 							mes "in your Kafra Storage?";
@@ -693,7 +693,7 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 						mes "[Uwe]";
 						mes "Oh, I was going to give";
 						mes "you a little something,";
-						mes "but you've carrying too";
+						mes "but you're carrying too";
 						mes "many things. Why don't";
 						mes "you put some of it away";
 						mes "in your Kafra Storage?";
@@ -722,7 +722,7 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 					close;
 				case 3:
 					mes "[Uwe]";
-					mes "Oooh, you came back later than I thought, so I don't need really need them anymore. Then again, just holding onto them doesn't sound right either...";
+					mes "Oooh, you came back later than I thought, so I don't really need them anymore. Then again, just holding onto them doesn't sound right either...";
 					next;
 					switch(select("Here you go~:I want to quit.")) {
 					case 1:
@@ -730,7 +730,7 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 							mes "[Uwe]";
 							mes "Oh, I was going to give";
 							mes "you a little something,";
-							mes "but you've carrying too";
+							mes "but you're carrying too";
 							mes "many things. Why don't";
 							mes "you put some of it away";
 							mes "in your Kafra Storage?";
@@ -765,7 +765,7 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 									mes "[Uwe]";
 									mes "Oh, I was going to give";
 									mes "you a little something,";
-									mes "but you've carrying too";
+									mes "but you're carrying too";
 									mes "many things. Why don't";
 									mes "you put some of it away";
 									mes "in your Kafra Storage?";
@@ -793,7 +793,7 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 									mes "[Uwe]";
 									mes "Oh, I was going to give";
 									mes "you a little something,";
-									mes "but you've carrying too";
+									mes "but you're carrying too";
 									mes "many things. Why don't";
 									mes "you put some of it away";
 									mes "in your Kafra Storage?";
@@ -815,7 +815,7 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 								getitem 612,10; //Portable_Furnace
 								next;
 								mes "[Uwe]";
-								mes "This Portable Furnace is not expensive";
+								mes "This Mini Furnace is not expensive";
 								mes "but very important item for smiths, right?";
 								mes "Use it!";
 								mes "And visit me someday again. Huhuhu..";
@@ -837,7 +837,7 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 							mes "[Uwe]";
 							mes "Oh, I was going to give";
 							mes "you a little something,";
-							mes "but you've carrying too";
+							mes "but you're carrying too";
 							mes "many things. Why don't";
 							mes "you put some of it away";
 							mes "in your Kafra Storage?";
@@ -931,7 +931,7 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 					next;
 					mes "[Uwe]";
 					mes "Oooh, I just received";
-					mes "some Emvertarcons today,";
+					mes "some Emveretarcons today,";
 					mes "so please have one, 'kay?";
 					mes "Welcome to Einbroch, cutie~";
 					set ein_cook,1;
@@ -956,7 +956,7 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 					mes "[Uwe]";
 					mes "Speaking of ingredients,";
 					mes "someone just gave me some";
-					mes "Steel. Why don't you have 2 of";
+					mes "Iron. Why don't you have 2 of";
 					mes "them as my little way of saying, ''Welcome to Einbroch, cutie~!''";
 					set ein_cook,3;
 					getitem 998,2; //Iron
@@ -992,7 +992,7 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 					next;
 					mes "[Uwe]";
 					mes "Oooh, I just received";
-					mes "some Emvertarcons today,";
+					mes "some Emveretarcons today,";
 					mes "so please have one, 'kay?";
 					mes "Welcome to Einbroch, cutie~";
 					set ein_cook,5;
@@ -1008,7 +1008,7 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 					mes "Well, not just anyone can";
 					mes "bake delicious cakes, even";
 					mes "if they had the best oven in";
-					mes "in the Schwarzwald Republic.";
+					mes "the Schwarzwald Republic.";
 					mes "And a child with all the tools";
 					mes "couldn't put a sword together.";
 					next;
@@ -1502,10 +1502,10 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 						next;
 						mes "[Uwe]";
 						mes "But there's different way";
-						mes "to blaim on your skill.";
+						mes "to blame on your skill.";
 						mes "When you face the higher wall,";
 						mes "you can feel that you're not enough yet.";
-						mes "Then you can reproch yourself and your skills.";
+						mes "Then you can reproach yourself and your skills.";
 						mes "It's natural.";
 						next;
 						mes "[Uwe]";
@@ -2125,7 +2125,7 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 				mes "Decided to transcend, eh?";
 				next;
 				mes "[Uwe]";
-				mes "What brings to";
+				mes "What brings you to";
 				if (Sex == SEX_MALE) {
 					mes "me, you ^EEA9B8naughty boy^000000?";
 				}
@@ -2982,7 +2982,7 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 					mes "1 Coal and some useful";
 					mes "cooking advice for novices.";
 					mes "I give this advice for free to";
-					mes "my smithing colleages, though...";
+					mes "my smithing colleagues, though...";
 					next;
 					mes "[Uwe]";
 					mes "Why ^EEA9B8don't^000000 you";
@@ -3171,7 +3171,7 @@ einbroch,215,180,6	script	Uwe Kleine#ein	85,{
 					mes "1 Coal and some useful";
 					mes "cooking advice for novices.";
 					mes "I give this advice for free to";
-					mes "my smithing colleages, though...";
+					mes "my smithing colleagues, though...";
 					next;
 					mes "[Uwe]";
 					mes "Why ^EEA9B8don't^000000 you";
@@ -3216,7 +3216,7 @@ einbroch,1,1,0	script	Einbroch Smog Alert	-1,{
 
 OnEnable:
 	set $@AlrdEinPoll,1;
-	mapannounce "einbroch","This is a state of emercency! Harmful smog is reaching high levels of saturation. Residents of Einbroch must find shelter immediately.",bc_map;
+	mapannounce "einbroch","This is a state of emergency! Harmful smog is reaching high levels of saturation. Residents of Einbroch must find shelter immediately.",bc_map;
 	enablenpc "Einbroch Smog Alert";
 	hideonnpc "Centzu#ein";
 	hideonnpc "Khowropher#ein";
@@ -3397,7 +3397,7 @@ einbroch,132,84,3	script	Liotzburg#ein	853,2,2,{
 	}
 	mes "[Liotzburg]";
 	mes "I'm the plant";
-	mes "superintendant of this";
+	mes "superintendent of this";
 	mes "factory. Most of my employees";
 	mes "are diligent workers. I can't say that of everyone, but overall we're doing an excellent job. Ha ha ha~!";
 	next;
@@ -3577,7 +3577,7 @@ ein_in01,67,242,3	script	Zelmeto	851,{
 			mes "[Zelmeto]";
 			mes "^333333*Whew*^000000";
 			mes "I haven't given that much";
-			mes "inspriration in a while, but";
+			mes "inspiration in a while, but";
 			mes "your help was well worth it.";
 			mes "I'm going to start the repairs, but once again, I'd like to thank you.";
 			close;
@@ -3587,7 +3587,7 @@ ein_in01,67,242,3	script	Zelmeto	851,{
 			mes "I'm really worried";
 			mes "about this factory's";
 			mes "future. What is our";
-			mes "superintendant thinking...?";
+			mes "superintendent thinking...?";
 			close;
 		}
 	}
@@ -3616,8 +3616,8 @@ ein_in01,67,242,3	script	Zelmeto	851,{
 		mes "[Zelmeto]";
 		mes "^333333*Sigh*^000000";
 		mes "My proposal was rejected";
-		mes "by our superintendant. But";
-		mes "maintainance and repairs";
+		mes "by our superintendent. But";
+		mes "maintenance and repairs";
 		mes "are crucial for peak operating";
 		mes "efficiency and worker safety!";
 		next;
@@ -3730,7 +3730,7 @@ ein_in01,67,242,3	script	Zelmeto	851,{
 		mes "[Zelmeto]";
 		mes "Alright, the last";
 		mes "thing that you need to";
-		mes "inspect is a ^FF0000large converyor^000000.";
+		mes "inspect is a ^FF0000large conveyor^000000.";
 		mes "It's similar to the one you";
 		mes "inspected before, but it's";
 		mes "bigger and more powerful.";
@@ -3770,7 +3770,7 @@ ein_in01,67,242,3	script	Zelmeto	851,{
 	if (EinFactory == 8) {
 		mes "[Zelmeto]";
 		mes "Huh?";
-		mes "I'm suprised to hear";
+		mes "I'm surprised to hear";
 		mes "that. ^333333*Sigh*^000000 There's just";
 		mes "too many things that need";
 		mes "fixing. This is terrible...";
@@ -3792,7 +3792,7 @@ ein_in01,67,242,3	script	Zelmeto	851,{
 		mes "[Zelmeto]";
 		mes "Now, the pipe I want";
 		mes "you to inspect is located";
-		mes "near those large caultrons";
+		mes "near those large cauldrons";
 		mes "of molten metal. You should";
 		mes "be able to find it pretty easily.";
 		next;
@@ -3982,7 +3982,7 @@ ein_in01,67,242,3	script	Zelmeto	851,{
 	mes "from a poor work environment.";
 	next;
 	mes "[Zelmeto]";
-	mes "Our superintendant makes a lot";
+	mes "Our superintendent makes a lot";
 	mes "of money and seems content with";
 	mes "the current situation. However, the rest of the workforce doesn't enjoy all of the benefits he receives...";
 	next;
@@ -4634,7 +4634,7 @@ einbech,165,105,7	script	Buender Hikeman#ein	847,{
 			mes "[Buender Hikeman]";
 			mes "Nothing's left.";
 			mes "I've got nothing";
-			mes "to look foward to.";
+			mes "to look forward to.";
 			mes "I was living only to";
 			mes "avenge my friends...";
 			next;
@@ -4687,7 +4687,7 @@ einbech,165,105,7	script	Buender Hikeman#ein	847,{
 		case 2:
 			mes "["+strcharinfo(0)+"]";
 			mes "Yeah...";
-			mes "That' right.";
+			mes "That's right.";
 			mes "I wanted to clear up";
 			mes "this misunderstanding";
 			mes "so you could calm down,";
@@ -4822,7 +4822,7 @@ ein_in01,231,163,7	script	Sick Old Man#ein	849,{
 					mes "[Sick Old Man]";
 					mes "Y-yes!";
 					mes "Born and raised";
-					mes "raised here in";
+					mes "here in";
 					mes "Einbe--Einbroch!";
 					next;
 					mes "^3355FFIt doesn't seem";
@@ -4977,7 +4977,7 @@ ein_in01,231,163,7	script	Sick Old Man#ein	849,{
 		next;
 		mes "[Shinokas]";
 		mes "Would you search";
-		mes "Kappellthaine Manor";
+		mes "Kapellthaine Manor";
 		mes "for that ore? It's on the way";
 		mes "to the Airport and it shouldn't be hard to miss. They're the richest people in Einbroch, after all.";
 		next;
@@ -5969,7 +5969,7 @@ ein_in01,31,138,3	script	Calla#ein	90,{
 		mes "much, "+ strcharinfo(0) +".";
 		mes "I'll always pray for";
 		mes "your safety on your";
-		mes "your adventures~";
+		mes "adventures~";
 		completequest 8088;
 		close;
 	}
@@ -6380,7 +6380,7 @@ ein_in01,200,101,5	script	Klitzer#ein	854,{
 		mes "I see. Calla must have";
 		mes "known that I'm all broken up";
 		mes "right now. She's too good to";
-		mes "to me. How can she consider";
+		mes "me. How can she consider";
 		mes "my feelings before thinking";
 		mes "about herself?";
 		next;
@@ -6508,7 +6508,7 @@ ein_in01,200,101,5	script	Klitzer#ein	854,{
 	mes "[Klitzer]";
 	mes "I can't even see";
 	mes "the one person that";
-	mes "I love. We've just so";
+	mes "I love. We're just so";
 	mes "different that it's not";
 	mes "even possible anymore...";
 	close;
@@ -6589,7 +6589,7 @@ ein_in01,31,151,3	script	Satra#ein	850,{
 		mes "I understand that my";
 		mes "home is extravagantly";
 		mes "splendid and to approach";
-		mes "any Kappelthaine is an";
+		mes "any Kapellthaine is an";
 		mes "honor to most commoners.";
 		next;
 		mes "[Satra]";
@@ -6733,7 +6733,7 @@ ein_in01,31,151,3	script	Satra#ein	850,{
 		mes "[Satra]";
 		mes "As Einbroch grew wealthier";
 		mes "and Einbech became more";
-		mes "destitude, the affluent began";
+		mes "destitute, the affluent began";
 		mes "despising the impoverished.";
 		mes "I suppose it follows that the poor started to resent the rich.";
 		next;
@@ -6764,7 +6764,7 @@ ein_in01,31,151,3	script	Satra#ein	850,{
 		mes "[Satra]";
 		mes "Why should I deprive";
 		mes "the lowly of my gracious";
-		mes "presense if they prove";
+		mes "presence if they prove";
 		mes "themselves meritable?";
 		mes "Ho ho ho ho~";
 		next;
@@ -6817,7 +6817,7 @@ ein_in01,31,151,3	script	Satra#ein	850,{
 		mes "How divinely silly of me!";
 		mes "Once again, I graciously";
 		mes "accept your small gift on";
-		mes "behalf of the Kappellthaines.";
+		mes "behalf of the Kapellthaines.";
 		next;
 		mes "[Satra]";
 		mes "Let me share a little";
@@ -6885,7 +6885,7 @@ ein_in01,31,151,3	script	Satra#ein	850,{
 		next;
 		mes "[Satra]";
 		mes "On behalf of the";
-		mes "Kappellthaine family,";
+		mes "Kapellthaine family,";
 		mes "I shall ignore your lowly";
 		mes "status and graciously";
 		mes "accept your small gift.";
@@ -6977,7 +6977,7 @@ ein_in01,31,151,3	script	Satra#ein	850,{
 		mes "you once more, prove to";
 		mes "me that you're worthier";
 		mes "than the other peons of";
-		mes "my graceful presense.";
+		mes "my graceful presence.";
 		next;
 		mes "[Satra]";
 		mes "Oh, I have a marvelous";
@@ -7042,7 +7042,7 @@ ein_in01,31,151,3	script	Satra#ein	850,{
 		mes "you once more, prove to";
 		mes "me that you're worthier";
 		mes "than the other peons of";
-		mes "my graceful presense.";
+		mes "my graceful presence.";
 		next;
 		mes "[Satra]";
 		mes "Oh, I have a marvelous";

@@ -161,3 +161,11 @@ npc/re/quests/eden/eden_quests.txt
 npc/re/quests/eden/eden_service.txt
 npc/re/quests/eden/eden_tutorial.txt
 npc/re/merchants/eden_market.txt
+npc/quests/quests_ein.txt
+npc/cities/einbech.txt
+npc/re/warps/cities/einbech.txt
+npc/airports/einbroch.txt
+npc/cities/einbroch.txt
+npc/re/guides/guides_einbroch.txt
+npc/re/warps/cities/einbroch.txt
+npc/merchants/elemental_trader.txt

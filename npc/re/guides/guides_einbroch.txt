@@ -61,7 +61,7 @@ einbroch,72,202,4	script	Einbroch Guide#ein01::GuideEinbroch	852,{
 					mes "[Einbroch Guide]";
 					mes "The "+F_Navi("Hotel","einbroch,254,199")+" is east of";
 					mes "the Plaza and offers top";
-					mes "caliber accomodations.";
+					mes "caliber accommodations.";
 					mes "There, you can enjoy your";
 					mes "stay in Einbroch in comfort~";
 					viewpoint 1,254,199,3,0x008000;

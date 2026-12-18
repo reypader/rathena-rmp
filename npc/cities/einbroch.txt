@@ -865,7 +865,7 @@ einbroch,183,174,5	script	Bulletin Board#ein44	858,{
 
 einbroch,104,202,5	script	Bulletin Board#ein55	858,{
 	mes "Northeast - Train Station";
-	mes "East - Weapon Shop,Hotel";
+	mes "East - Weapon Shop, Hotel";
 	mes "South - Airship Repair Shop, Laboratory";
 	close;
 }

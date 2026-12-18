@@ -24,7 +24,7 @@ ama_in02,61,27,7	script	Alchemist#ama	749,{
 	mes "Using my skills in this distant";
 	mes "land was unexpected...";
 	mes "Keheheh... The lord of palace";
-	mes "was quite accomodating.";
+	mes "was quite accommodating.";
 	next;
 	mes "[Laspuchin Gregory]";
 	mes "Oops, I better be careful...";
