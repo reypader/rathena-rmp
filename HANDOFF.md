@@ -10,13 +10,16 @@ is settled, remove it here and record the outcome with the details below.
 - **Academy quiz:** `academy.txt` 6880/6885 "Happening" gives Thief two points and Archer none. Give one to Archer?
 - **"Memory Record":** change the two DB names (6757, 6824) or about 107 lines of dialog? See "Memory Record, parked".
 - **Misspelled NPC headers:** rename them, with the script references? Hillsrion, "Suspious Dealer", "Bizzare
-  Sculpture", "Spledide Soldier", "Serious Venknicka", "Britoria Training Instructor", "Nydhog".
+  Sculpture", "Spledide Soldier", "Serious Venknicka", "Britoria Training Instructor", "Nydhog", "Monsterous Man".
 - **`quest_db` titles with old names:** update them? Swordman, Utans, Lost Imir Heart, Cast-Iron Caldron, Furious ...,
   Hard Icicles, Sapha Certifications.
 - **Names with no clear winner:** "Kafragaten" / "Kafragarten", "Yus" / "Yuseh" / "Yuse", "Gyver" / "Guyver",
   "Tomei-Tomas" / "Tomatomas" / "Thomas", "Eden Sabre I/II" / "Eden Saber III" (item DB).
 - **Quest text against quest data:** quest 7538 names other monsters than `quest_db` wants (`mission_main.txt` 374);
   `quests_louyang.txt` 3166 needs 2 Poison Bottles but takes 1.
+- **Script bugs from wave 9:** fix them? See "Content bugs from wave 9" in step 2.
+- **Item 13078 "Mikacheuki":** the AegisName and the NPC dialog say "Mikatsuki". Fix the DB name (client rebuild), or
+  change the dialog (`npc/re/quests/ninja_quests.txt` 215, 235, 249, 305)?
 - **Garbled and untranslated Korean lines:** guess, translate or leave? Listed by wave under "Open" in step 2.
 - **Item names (step 1):** 44 cut off at 49 characters (the user said to leave them for now, 2026-12-14), and 1,182
   marked `# !todo check english name`.
@@ -25,14 +28,17 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
 
 # Step 2: proofreading NPC dialog (typos and names)
 
-## State as of 2026-12-18 (wave 8 done, wave 9 ready to start)
-- **Next: wave 9, batches 001-012.** `mkref.py` and `plan.py` were rerun after the last script and DB change, so
-  `work/batches.tsv` is current, and `work/proposals/` holds only finished waves. Start at step 2 of "One wave"
-  in the proofread README. If `work/batches.tsv` is missing or `npc/` or `db/` has changed since, do step 1 first.
-  - Contents: 001 Mora quests, Morocc exchange; 002 Morocc; 003-005 the three parts of `quests_moscovia.txt`
-    (keep them together); 006-008 the three parts of `quests_nameless.txt` (keep them together); 009 Morse Cave,
-    Moscovia, Niflheim, Nightmare Biolab; 010 Nightmarish Jitterbug, Ninja; 011 novice exchange, Nydhogg's Nest,
-    Okolnir; 012 Old Glast Heim, Orc's Memory, party relay, Payon castles.
+## State as of 2026-12-19 (wave 9 done, wave 10 ready to start)
+- **Next: wave 10, batches 001-012.** `mkref.py` and `plan.py` were rerun after the wave 9 commits, so
+  `work/batches.tsv` is the plan to use (26 batches left). Follow "One wave" in the proofread README. If
+  `work/batches.tsv` is missing or `npc/` or `db/` has changed since (the wave 9 script bugs, for example), do
+  step 1 first.
+  - Contents: 001 Payon, Poring War, Poring Village, Priest, Professor; 002-003 Prontera and its castles; 004-005 the
+    two parts of `quests_rachel.txt` (keep them together); 006 PvP, quivers, Rachel, Ranger, Rebellion, refiners,
+    renters; 007-008 Rock Ridge; 009 Rogue, Royal Guard, Rune Knight; 010 Sage, Sarah, seals; 011 Shadow Chaser,
+    Merchant skills, Sky Fortress; 012 Sleipnir seal, socket enchants, Sorcerer, Soul Linker, Spirit Handler, Splendide.
+  - Check the end of each agent's range: in wave 9, batch 005 reported a full read, but its rows stopped 600 lines
+    early, and batch 003 missed about half of the errors in its range. `spell.sh` shows the first kind at once.
   - Agents must save their TSV after every file, so a usage limit cannot lose work (wave 6).
   - Tell each agent to write only rows for its own files. In wave 8 the batch 008 file briefly held copies of batch
     002's rows; merge by file, not only by batch.
@@ -127,7 +133,14 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
   Cauldron"; client item names were rebuilt and installed (backup
   `translation_kit/out/itemInfo_true.before_wave8.lub`). The map server load was clean; nothing was played
   through in game.
-- **Left:** 169 files, about 87k `mes` lines, 38 batches (wave 9 is the first 12). Agents took 1-4
+- **Done: wave 9, Mora quests to Payon castles** (commits bc7c069-925582d). 12 Sonnet agents covered 42 files: Mora and
+  Morocc, Moscovia, Nameless Island, Morse Cave, Niflheim, Nightmare Biolab, Nightmarish Jitterbug, Ninja, the novice
+  exchange, Nydhogg's Nest, Octopus Cave, Okolnir, Old Glast Heim, Orc's Memory, the party relay and the Payon
+  castles. 598 rows (29 by the orchestrator), on 571 lines (303 typo, 211 item, 33 monster, 29 NPC, 13 proper-noun and 9
+  skill rows). `spell.sh` over every range found about 5 misses, all at the end of batch 005; reading batch 003's
+  range again found 11 more rows. Precedents settled all but one unsure row ("Mikatsuki", parked). The map server
+  load was clean; nothing was played through in game.
+- **Left:** 127 files, about 58k `mes` lines, 26 batches (wave 10 is the first 12). Agents took 1-4
   min and 75-290k tokens each. Run in waves of 8-12 agents, one region per review and commit. After
   each wave, move its proposals to `work/proposals/waveN/`, since batch numbers restart at 001.
 - **Pilot lessons:**
@@ -297,6 +310,36 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
   - Combat breakage (Acid Terror, Meltdown...) was already repairable and was not touched.
   - Not changed, because they are not loaded: `RWC_2012.txt`, `eden_iro.txt`, `card_remover.txt`.
   - The client's own refine window texts were not checked; they may still mention destruction.
+- **Content bugs from wave 9: NOT fixed yet, waiting for the user's approval.** All were checked against the code. Line
+  numbers are from commit 925582d.
+  - `quests_moscovia.txt`: 3850 `mos_swan == 11 && mos_swan == 12` should be `||`. 5215 `.locker` should be
+    `.@locker`. 6193-6223 the Magic Gourd Bottle search says "It has to be in here somewhere!" and then quits (a
+    `continue` is missing). 8236 the reminder asks for 50 Sharp Branches; the first request and the check use 25.
+  - `quests_nameless.txt`: 6311 `< 22 && > 24` should be `||`. 7384 Coin Shake costs 500 zeny but needs 501. 7416
+    `number_right`/`number_false` lack `.@`. 3912 and 4145 Dorian asks for 10 Red Gemstones but checks and takes 5.
+    11932-11936, 11978-11982, 12091-12095 and 12152-12156 the Rogue agent lists 1 of each item, but the check wants 1
+    Fabric, 3 Golden Hair, 2 Little Evil Horns, 3 Horseshoes and 2 Jack o' Pumpkins.
+  - `partyrelay.txt` 2224 and 2248: Bafhail checks for 10 Piano Keys (7184) but asks for and takes Wooden Hearts (7189).
+  - `okolnir.txt`: 1968-1971 no `break`, so all four Bloody Hunter groups spawn at the last position. 2241 `.@t$` is
+    never set in the timer, so the winners are not warped out.
+  - `old_pharmacist.txt`: 237 choosing an amount charges for the maximum. 57 the Red Potion costs 3 zeny, the text says
+    2. 83 and 109 check 3 zeny per Orange Potion but charge 5.
+  - `obb_quest.txt` 999 `.@remrem` should be `.@rem`. `MorseCave.txt` 488 `.@ankou_4` lacks `$`.
+  - Display or GM only: `NightmarishJitterbug.txt` 721 (bubble says "man", dialog "woman") and 3104 (wrong Ferre
+    speaks); `OldGlastHeim_merchants.txt` 514 speaker tag; `partyrelay.txt` 1959-1960 "Understood?" twice;
+    `quests_mora.txt` 1459 `ep4_1_bs` in a GM menu.
+- **Parked in wave 9:**
+  - Garbled or cut off: `quests_nameless.txt` 11157 and 11239 "adventurer, but that sounds" (the start is missing);
+    `quests_moscovia.txt` 819 and 825 "Let's ready to leave hurry up", 1696-1697, 2229 and 2260, 2591;
+    `quests_mora.txt` 3409-3410; `quests_morocc.txt` 4164 "but he was actually perfect" (probably "wasn't");
+    `OsOccupation.txt` 111 and 170; `nightmare_biolab.txt` 1030.
+  - Names: "Diamond of Destruction" stays in the story, but the hand-in menu says "Diamond of Ruin" (item 7723).
+    "Koshei, the Immortal" vs mob 1890 "The Immortal Koshei": left, the whole quest uses the first form.
+    "Fuuma" stays as the Ninja clan's name; the shurikens are "Huuma" like the items. `quest_db` titles say "Kunmune"
+    and "Tuale" where the NPCs are "Kunmun" and "Tuar".
+  - Misspelled NPC header, not changed: "Monsterous Man" (`quests_morocc.txt` 4056).
+  - Unclear script lines, not in the bug list: `niflheim.txt` 247-248 checks `morison_meat` but sets `morrison_meat`;
+    `quests_mora.txt` 4931-4934 gives a level 99 character no EXP; `quests_mora.txt` 2304 takes 5 clues without an effect.
 - **Parked in wave 8:**
   - Garbled: `quests_malangdo.txt` 1561-1562 "only the harvest of fussy"; `monster_race.txt` 2244-2245 (Ei'felle,
     "physical development."); `lvl4_weapon_quest.txt` 1964-1965. Raw CP949 bytes at `quests_malangdo.txt` 813 and

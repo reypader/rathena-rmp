@@ -30,7 +30,7 @@ repo root. Generated files go in `work/` (gitignored).
    > `<repo>/tools/metaling/proofread/work/proposals/<batch>.tsv`. Save the file after every script file or
    > about 1,200 lines. Also read "Precedents" in `README.md` there: those decisions are settled.
 
-3. When an agent reports, check its coverage claim. If it says it only spellchecked or searched,
+3. When an agent reports, check its coverage claim (also that its rows reach the end of the range). If it says it only spellchecked or searched,
    rerun that batch: in the pilot the full read found 7 real-word errors on 2,700 lines that a
    spellcheck missed. Spot-check recall now and then with `spell.sh` on the same range.
 4. `merge.py work/review/<wave>.tsv work/proposals/<batches>.tsv`, then
@@ -139,6 +139,14 @@ repo root. Generated files go in `work/` (gitignored).
     Covenant), "Book of the Devil" (642), "Daenggie" (901), "Spell Book(...)" (100065-100072).
   - Skill quests use the DB skill names: "Ki Translation", "Ki Explosion", "Freeze Spell", "Reading Spellbook".
   - "Tomas" (Malangdo, not Thomas), "Maggi" in Maze of Oz (header), "Jotunheim", "Britoniah", "Dhong".
+- **Settled in wave 9 (2026-12-19, precedents applied by the orchestrator):**
+  - "Warrior's Ring" (2981, not Hero Ring), "Token Of Hero" (6684, not Hero Token; the NPC header keeps it), "Rune
+    Spellstone" (2731) and "Death Loop" (2732), "Continental Guard Paper" (7826), "Mammi's Photo Album" (7795).
+  - Ninja gear: "Khukri" (not Gokurin), "Asura" (not Ashura), "Huuma ... Shuriken" (not Fuuma Shuriken Beneki,
+    Daisharin or Rekka), "Advanced Arm Guard", "... Wrist Guard", "Nachal Sword", "Tenebris Latitantes".
+  - Biolab: "Warrior's Will", "Chills Of Death", "Energy Fragment". Also "Sharp Branch" (7882), "Iron Boots"
+    (2429/2430), "Empty Test Tube" (1092), "Jitterbug's Tooth" (6719), "Octopus Hunting Skewer" (6442).
+  - "Kobold" (not Cobold), "Csar Alexsay", "Marozka", "Morebna", "Momotoro" (header), "Moonho Ahn", "Magnifier".
 - **"Swordsman"** (not Swordman; also "Swordsmen", "Swordsmanship") and **"Wootan"** (not Utan), everywhere,
   item names and NPC headers included. (User decision, 2026-12-18.)
 - When searching for a word, remember that a color code can sit right before it: `\b` does not match in
