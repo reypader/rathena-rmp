@@ -448,7 +448,7 @@ brasilis,187,162,5	script	Candy Maker	4_M_BRZ_MAN1,{
 			}
 		case 2:
 			mes "[Candy Maker]";
-			mes "Sometimes some people don't like it due to it's arousal effect.";
+			mes "Sometimes some people don't like it due to its arousal effect.";
 			close;
 		}
 		close;
@@ -495,11 +495,11 @@ bra_in01,95,179,3	script	Cherto	4_M_BRZ_MAN2,{
 			mes "What? Do you want to find a guarana?";
 			next;
 			mes "[Cherto]";
-			mes "Guarana is only raised in this area, it has a soft inside and is coverd with a light fur.";
+			mes "Guarana is only raised in this area, it has a soft inside and is covered with a light fur.";
 			mes "It seems a little bit weird but the flower is really big and smells beautiful.";
 			next;
 			mes "[Cherto]";
-			mes "A long time ago, guarana was used to relieve desease and thirst. But recently it's getting popular to revitalize body power and increase blood circulation.";
+			mes "A long time ago, guarana was used to relieve disease and thirst. But recently it's getting popular to revitalize body power and increase blood circulation.";
 			next;
 			mes "[Cherto]";
 			mes "Although it has such great effects, Cherto is sorry to inform you that we can't get it anymore.";
@@ -532,7 +532,7 @@ bra_in01,95,179,3	script	Cherto	4_M_BRZ_MAN2,{
 		next;
 		select("Guarana kid?");
 		mes "[Cherto]";
-		mes "There was woman who was an expert botanist.";
+		mes "There was a woman who was an expert botanist.";
 		mes "The woman was really popular to all living creatures.";
 		next;
 		mes "[Cherto]";
@@ -1004,7 +1004,7 @@ brasilis,203,286,3	script	Botanist Karmen#bra	4_F_HUWOMAN,{
 		mes "As a botanist, I have been hanging around here to find the lucky flower but as I expected, it hasn't shown itself yet.";
 		next;
 		mes "[Karmen]";
-		mes "I believe that with enough perseverence, this flower will show me it's beautiful brilliance.";
+		mes "I believe that with enough perseverance, this flower will show me its beautiful brilliance.";
 		next;
 		mes "[Karmen]";
 		mes "Ah, if you are interested more in the Water Lily story, find someone named Marta.";
@@ -1024,8 +1024,8 @@ brasilis,203,286,3	script	Botanist Karmen#bra	4_F_HUWOMAN,{
 		next;
 		mes "[Karmen]";
 		mes "Wow!! You had a really good experience.";
-		mes "So~~~ the water lily lives in the depths of brasilis, right?";
-		mes "I wil try to find it again by myself, I won't give up!!";
+		mes "So~~~ the water lily lives in the depths of Brasilis, right?";
+		mes "I will try to find it again by myself, I won't give up!!";
 		next;
 		mes "[Karmen]";
 		mes "I am so grateful that I met you.";
@@ -1132,7 +1132,7 @@ bra_in01,142,27,5	script	Marta#bra	4_F_BRZ_INDOLD,{
 		mes "^3131FF'My dear, Naia the moon is one of the bravest men. But he can no longer have a bride. So you can't become a star... Sorry~.^000000";
 		next;
 		mes "[Kaka]";
-		mes "Did Naia wants to be the bride of the man?";
+		mes "Did Naia want to be the bride of the man?";
 		next;
 		mes "[Marta]";
 		mes "Yes Kaka, imagine the moon how beautiful and mysterious, that's just ideal for girls.";
@@ -1169,7 +1169,7 @@ bra_in01,142,27,5	script	Marta#bra	4_F_BRZ_INDOLD,{
 		next;
 		mes "[Marta]";
 		mes "That is the story of the mysterious flower people called the Brasilis Water Flower.";
-		mes "This Naia flower appears as light white during daytime but in the night turns into red due to it's love connection to the moon.";
+		mes "This Naia flower appears as light white during daytime but in the night turns into red due to its love connection to the moon.";
 		next;
 		mes "[Kaka]";
 		mes "How sad but beautiful!";
@@ -1307,7 +1307,7 @@ brasilis,270,145,5	script	Brasilis Girl#bra	4_F_BRZ_INDIAN,5,5,{
 		emotion ET_HUK, playerattached();
 		mes "["+strcharinfo(0)+"]";
 		mes "Brasilis water lily??!!";
-		mes "Isn't it the uniqe flower?";
+		mes "Isn't it the unique flower?";
 		next;
 		mes "[Jasira]";
 		mes "Right. It's a really mysterious flower and difficult to find.";
@@ -1328,7 +1328,7 @@ brasilis,270,145,5	script	Brasilis Girl#bra	4_F_BRZ_INDIAN,5,5,{
 		next;
 		mes "[Jasira]";
 		mes "Since I came back home, my parents punished me.";
-		mes "I can understand why they are worrying but i missed Jasi a lot!";
+		mes "I can understand why they are worrying but I missed Jasi a lot!";
 		next;
 		mes "["+strcharinfo(0)+"]";
 		mes "Why don't you meet him after recovering your strength?";
@@ -1371,10 +1371,10 @@ brasilis,270,145,5	script	Brasilis Girl#bra	4_F_BRZ_INDIAN,5,5,{
 		next;
 		mes "[Jasira]";
 		mes "I'd like to give a delicious fruit.";
-		mes "The place where Jas seemed cozy but I didn't see any food around... So if he sees a yummy fruit he will be happy!";
+		mes "The place where Jasi seemed cozy but I didn't see any food around... So if he sees a yummy fruit he will be happy!";
 		next;
 		mes "[Jasira]";
-		mes "Give him 10 Banana and tell him that I really miss him.";
+		mes "Give him 10 Bananas and tell him that I really miss him.";
 		mes "Sorry for ignoring you before. Please, only you can help me!";
 		brazil_regia = 3;
 		changequest 2201,2202;
@@ -1515,7 +1515,7 @@ bra_dun02,67,205,5	script	Recluse#bra	4_M_BRZ_JACI,3,3,{
 		mes "My family has taken care of the water lily calmly to prevent harm from people's hand or monsters.";
 		next;
 		mes "["+strcharinfo(0)+"]";
-		mes "Do you remember a girl named Jasi.";
+		mes "Do you remember a girl named Jasira.";
 		next;
 		mes "[Jasi]";
 		mes "Ja...si..........";
@@ -1622,7 +1622,7 @@ bra_dun02,71,200,3	script	Water lily#bra	HIDDEN_NPC,{
 		mes "An unusual Water lily is blooming here. You can't stop staring at it, knowing that few people have seen this flower bloom.";
 		next;
 		if(select("Pick up the flower.:Keep gazing.") == 2) {
-			mes "- You can't avoid staring at it's beauty. -";
+			mes "- You can't avoid staring at its beauty. -";
 			close;
 		}
 		mes "[Jasi]";
@@ -1780,7 +1780,7 @@ brasilis,185,246,5	script	Pedro#bra	1_M_SIZ,{
 		mes "Oh yeah~ I heard that something really scary happened.";
 		next;
 		mes "[Fabio]";
-		mes "Uh, yeah that's why Mariana got scared of going ot the bathroom for 3 days and everything was stinky. Ewwww~";
+		mes "Uh, yeah that's why Mariana got scared of going to the bathroom for 3 days and everything was stinky. Ewwww~";
 		next;
 		mes "[Daniel]";
 		mes "Ha ha ha! Smelly Mari!";
@@ -1819,7 +1819,7 @@ brasilis,185,246,5	script	Pedro#bra	1_M_SIZ,{
 		select("Can you tell me more?");
 		mes "[Fabio]";
 		mes "A coupla days ago we went to the art museum for a picnic at school.";
-		mes "You know nothing special, just a ordinary field trip.";
+		mes "You know nothing special, just an ordinary field trip.";
 		next;
 		mes "[Fabio]";
 		mes "Museums are boring so me and some friends snuck away from the group~!";
@@ -2003,7 +2003,7 @@ brasilis,180,249,5	script	Daniel#bra	4_M_KID1,{
 
 bra_in01,149,184,3	script	Door#bra	CLEAR_NPC,{
 	if (brazil_ghost > 0) {
-		mes "- A key is inserted in the locked door.-";
+		mes "- A key is inserted in the locked door. -";
 		next;
 		switch(select("Turn the key.:Ignore it.")) {
 		case 1:
@@ -2061,7 +2061,7 @@ bra_in01,149,184,3	script	Door#bra	CLEAR_NPC,{
 						else {
 							mes "You turned over the key "+.@input+" times.";
 							next;
-							mes "But nothing doesn't happened.";
+							mes "But nothing happened.";
 							close;
 						}
 					case 4:
@@ -2085,7 +2085,7 @@ bra_in01,149,184,3	script	Door#bra	CLEAR_NPC,{
 		}
 	}
 	else {
-		mes "- A key is inserted in the locked door.-";
+		mes "- A key is inserted in the locked door. -";
 		close;
 	}
 }
@@ -2382,7 +2382,7 @@ bra_in01,151,180,3	script	Mirror#bra	CLEAR_NPC,{
 					next;
 					mes "You step carefully towards the ghost.";
 					next;
-					mes "His face was covered with dust making strange contortions with it's face.";
+					mes "His face was covered with dust making strange contortions with its face.";
 					next;
 					mes "[Ghost]";
 					mes "^FF0000Come on help mom.....^000000";
@@ -2729,7 +2729,7 @@ brasilis,315,334,5	script	Shaman#nk	4_F_BRZ_INDOLD,{
 					next;
 					mes "[Anori]";
 					mes "Materials are the same as before.";
-					mes "If you just get^ff0000 20 Hearts of Mermaids,";
+					mes "If you just get^ff0000 20 Hearts of Mermaid,";
 					mes "10 Leopard Claws and";
 					mes "3 Ancient Lips^000000,";
 					mes "I will make you a potion that purifies evil spirits";
@@ -2813,7 +2813,7 @@ brasilis,315,334,5	script	Shaman#nk	4_F_BRZ_INDOLD,{
 					mes "Note down well.";
 					next;
 					mes "[Anori]";
-					mes "^ff0000 20 Hearts of Mermaids";
+					mes "^ff0000 20 Hearts of Mermaid";
 					mes "10 Leopard Claws";
 					mes "3 Ancient Lips^000000";
 					mes "are the only ones that are needed as the materials.";
@@ -2825,7 +2825,7 @@ brasilis,315,334,5	script	Shaman#nk	4_F_BRZ_INDOLD,{
 					mes "[Anori]";
 					mes "The destiny of the tribe is up to you.";
 					mes "I hope you move quickly.";
-					mes "Even at this moment, the village men are being seduced and slipping way...";
+					mes "Even at this moment, the village men are being seduced and slipping away...";
 					close;
 				}
 			}
@@ -2836,7 +2836,7 @@ brasilis,315,334,5	script	Shaman#nk	4_F_BRZ_INDOLD,{
 bra_dun02,157,74,5	script	Iara#nk	4_F_BRZ_WOMAN,2,2,{
 	if (countitem(11517) > 0) {
 		mes "[" + strcharinfo(0) + "]";
-		mes "Should I use a Purification Potion?";
+		mes "Should I use a Puri Potion?";
 		next;
 		switch(select("Yes.:No.")) {
 		case 1:

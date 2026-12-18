@@ -52,7 +52,7 @@
 
 brasilis,316,57,3	script	Crewman#bra1	100,{
 	mes "[Crewman]";
-	mes "My ship is going to back to Alberta, do you want to join us?";
+	mes "My ship is going back to Alberta, do you want to join us?";
 	next;
 	switch(select("Go back to Alberta.:Not yet~.")) {
 	case 1:
