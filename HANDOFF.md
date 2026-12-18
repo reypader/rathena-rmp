@@ -231,7 +231,8 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   - `monk.txt`: "Yes" could not quit the mushroom test, and a recitation menu listed one line twice.
     `quests_malaya.txt`: Imelda's extra errand could not be accepted, the flower check let Beautiful Flowers be
     missing, and the third Lost Child spot was never used. The first two were `switch(select(...) == N)` without a
-    `case`: the body always runs. Look for that pattern elsewhere.
+    `case`: the body always runs. `academy.txt` had one more (Lumin at the Arena board, "Where's the treasure?"),
+    fixed in 504b67d; a search of `npc/` (not `pre-re`) finds no others on one line.
   - `quests_malangdo.txt`: Paa's rolls 12 and 13 set no quest, and three cats asked for 25 Milk (30 is needed).
     `MalangdoCulvert.txt`: `OnClear` cleared only the last hole.
   - `mjolnir_seal.txt`: `god_mjo_10` and two variables without `.@` (Sudri). `monster_race.txt`: Staff offered the
