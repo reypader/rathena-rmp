@@ -5787,7 +5787,8 @@ blacksmith who will later forge a weapon.
 *failedrefitem <equipment slot>{,<char_id>};
 
 This command will fail to refine an item in the specified equipment slot of the
-invoking character. The item will be destroyed. This will also display a 'refine
+invoking character. The item will be destroyed (metaling: it is kept unchanged, see
+METALING_NO_REFINE_BREAK in src/custom/defines_post.hpp). This will also display a 'refine
 failure' effect on the character and put appropriate messages into their chat
 window.
 

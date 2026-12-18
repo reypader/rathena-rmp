@@ -1086,7 +1086,7 @@ izlude,1,1,0	script	Shorty#fgtg01	4_GALAPAGO,{
 					mes "Smelting requires special items and zeny. It depends on the type and level of the equipment.";
 					next;
 					mes "[Shorty]";
-					mes "One thing to be aware of is that there is a safe refinement level in smelting, and if you proceed with refining above a certain level, the equipment has a chance to be destroyed. You must have good luck.";
+					mes "One thing to be aware of is that there is a safe refinement level in smelting, and if you proceed with refining above a certain level, it has a chance to fail and waste the materials. You must have good luck.";
 					next;
 					mes "[Shorty]";
 					mes "Oh, besides the smelter in each town, I heard that the^0000cd<Item Mall>^000000 offers a higher success chance of smelting.";

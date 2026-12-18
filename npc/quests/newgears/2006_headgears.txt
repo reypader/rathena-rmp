@@ -111,7 +111,7 @@ rachel,152,131,3	script	Sakjul	928,{
 		mes "If you do not do what I just said,";
 		mes "^FF0000this hat creation could result in failure!";
 		mes "And, if you fail to create the hat,";
-		mes "you will lose all the materials,";
+		mes "you will lose the feathers and the dye,";
 		mes "and I am not going to take the responsibility for your mistake!^000000";
 		next;
 		mes "- THUD THUD -";
@@ -125,8 +125,7 @@ rachel,152,131,3	script	Sakjul	928,{
 		mes "- BOOM -";
 		next;
 		set .@result,rand(1,10);
-		if (.@result == 4) {
-			delitem 5172,1; //Beret 
+		if (.@result == 4) { // metaling: the Beret is kept
 			delitem 7063,100; //Soft_Feather 
 			delitem 982,1; //White_Dyestuffs
 			mes "[Sakjul]";

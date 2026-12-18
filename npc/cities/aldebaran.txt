@@ -47,10 +47,10 @@ aldebaran,113,70,4	script	Forger Munster#alde	48,{
 		mes "One of the fundamentals is that the success probability of upgrading an item depends on the level of the weapon.";
 		next;
 		mes "[Munster]";
-		mes "For level 1 weapons, you may upgrade up to + 7 without the risk of breaking the weapon. Level 2 weapons can be upgraded to +6. Level 3 weapons can be upgraded to +5 safely.";
+		mes "For level 1 weapons, you may upgrade up to + 7 without the risk of failing. Level 2 weapons can be upgraded to +6. Level 3 weapons can be upgraded to +5 safely.";
 		next;
 		mes "[Munster]";
-		mes "For level 4 weapons, you can upgrade + 4 without too much risk. As for armors, you can upgrade them to +4. But if the upgrade for the equipment fails, it will be destroyed!";
+		mes "For level 4 weapons, you can upgrade + 4 without too much risk. As for armors, you can upgrade them to +4. But if the upgrade for the equipment fails, the materials will be lost!";
 		close;
 	}
 	mes "[Munster]";

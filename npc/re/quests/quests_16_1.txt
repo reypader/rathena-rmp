@@ -16315,7 +16315,7 @@ prt_pri00,61,136,3	script	Dylan#pa0829	4_CAT_SAILOR5,{
 		mes "I don't perform the reset anytime. I'll do it when the 2 slots are enhanced for that you cannot enhance the item anymore. And... Then...";
 		next;
 		mes "[Dylan]";
-		mes "Oh, there is one problem though. There is a chance that the badge can be destroyed while resetting it. The chance is about 20%. Since it is such a tiny thing, there is some side effect of removing the enhancement.";
+		mes "Oh, there is one problem though. There is a chance that resetting the badge can fail, and you lose the tokens. The chance is about 20%. Since it is such a tiny thing, there is some side effect of removing the enhancement.";
 		next;
 		mes "[Dylan]";
 		mes "I hope the deal goes well, buddy.";
@@ -16337,7 +16337,7 @@ prt_pri00,61,136,3	script	Dylan#pa0829	4_CAT_SAILOR5,{
 		mes "You need 10 Honor Tokens to reset the Prontera Badge you are wearing in the left slot of your body.";
 		next;
 		mes "[Dylan]";
-		mes "As I told you, it is difficult to reset the badge, ^ff0000The chance of success is 80%.^000000 If it fails, everything will be gone. Would you reset it?";
+		mes "As I told you, it is difficult to reset the badge, ^ff0000The chance of success is 80%.^000000 If it fails, the tokens will be gone. Would you reset it?";
 		break;
 	}
 	next;
@@ -16524,24 +16524,17 @@ prt_pri00,61,136,3	script	Dylan#pa0829	4_CAT_SAILOR5,{
 			mes "Hey, buddy. You cannot deal with me if you don't have any Honor Tokens.";
 			close;
 		}
-		delequip EQI_ACC_L;
 		delitem 6919,10;
 		mes "[Dylan]";
 		if (rand(1,100) < 80) {
 			mes "Hum, it has been processed well. Check out the item.";
+			delequip EQI_ACC_L;
 			getitem 28356,1;// Prontera Badge
 			specialeffect2 EF_REPAIRWEAPON;
 		}
 		else {
-			mes "I guess you are out of luck. The equipment is broken. Tut tut.";
-			.@r = rand(1,100);
-			if (.@r < 61) getitem 6920,9;	// RuneMagicPowder
-			else if (.@r < 81) getitem 6920,10;
-			else if (.@r < 87) getitem 6920,11;
-			else if (.@r < 93) getitem 6920,12;
-			else if (.@r < 98) getitem 6920,13;
-			else if (.@r < 100) getitem 6920,14;
-			else getitem 6920,15;
+			// metaling: the badge is kept, so there is no powder as compensation
+			mes "I guess you are out of luck. It didn't work. Tut tut.";
 			specialeffect2 EF_LORD;
 		}
 		close;

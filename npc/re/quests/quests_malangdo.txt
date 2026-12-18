@@ -10552,7 +10552,7 @@ mal_in01,15,16,3	script	Fallen Angel#mal	403,{
 			mes "I can enchant my capability into your Archangel Wing if you pay 1,000,000 zeny. But you can't enchant it again without resetting it.";
 			next;
 			mes "[Fallen Angel]";
-			mes "The enchantment is dangerous, so ^ff0000the wing might be damaged^000000! Nevertheless, my good blessing will retain the ^0000ffcard and refine level^0000ff!";
+			mes "The enchantment is difficult, so ^ff0000it might fail^000000! Nevertheless, my good blessing will retain the wing with its ^0000ffcard and refine level^000000!";
 			close;
 		}
 	case 2:
@@ -10565,7 +10565,7 @@ mal_in01,15,16,3	script	Fallen Angel#mal	403,{
 		mes "There are 2 important notices. First, the enchantment requires ^0000ff1,000,000 zeny^000000.";
 		next;
 		mes "[Fallen Angel]";
-		mes "Second, ^ff0000although the rate is not high, the Archangel Wing might be damaged^000000! This is very unlucky!";
+		mes "Second, ^ff0000although the rate is not high, the enchantment might fail and use up the zeny^000000! This is very unlucky!";
  		mes "If you can accept these conditions, I will enchant the wing for you.";
 		next;
 		if(select("Let me consider...:I accept, let's enchant!") == 1) {
@@ -10630,8 +10630,7 @@ mal_in01,15,16,3	script	Fallen Angel#mal	403,{
 		else set .@enchant,0;
 
 		set Zeny, Zeny - 1000000;
-		delequip EQI_GARMENT;
-		if (.@enchant == 0) {
+		if (.@enchant == 0) { // metaling: the wing is kept
 			mes "[Fallen Angel]";
 			mes "Be merciful to the survivor,";
 			mes "Send flowers to the dead.";
@@ -10641,9 +10640,10 @@ mal_in01,15,16,3	script	Fallen Angel#mal	403,{
 			mes "Elimination of evil.";
 			next;
 			mes "[Fallen Angel]";
-			mes "But the important point is... the Archangel Wing is damaged!";
+			mes "But the important point is... the enchantment has failed!";
 			close;
 		}
+		delequip EQI_GARMENT;
 		getitem2 2573,1,1,.@equip_refine,0,.@equip_card[0],.@equip_card[1],.@equip_card[2],.@enchant; //Archangel_Wing
 		if (.@i < 4)
 			announce strcharinfo(0)+" has enchanted Archangel Wing with amazing capability!",bc_all,0xFF0000,FW_NORMAL,10;

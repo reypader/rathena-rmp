@@ -265,7 +265,7 @@ glast_01,210,270,0	script	Hugin's Craftsman#pa0829	4_F_JOB_BLACKSMITH,{
 	mes "I think putting a slot into the item would be the best. Even with some risk of failing.";
 	next;
 	mes "[Hugin's Craftsman]";
-	mes "Bring me ^0000FF5 Temporal Crystals^000000, and I will try to put a slot into your advanced Temporal Boots. But, it's possible to ^FF0000fail and break the item^000000. Is that ok?";
+	mes "Bring me ^0000FF5 Temporal Crystals^000000, and I will try to put a slot into your advanced Temporal Boots. But, it's possible to ^FF0000fail and waste the crystals^000000. Is that ok?";
 	next;
 	if (select( "Cancel", "Take the risk and try to add a slot" ) == 1) {
 		mes "[Hugin's Craftsman]";
@@ -301,7 +301,7 @@ glast_01,210,270,0	script	Hugin's Craftsman#pa0829	4_F_JOB_BLACKSMITH,{
 S_Slot:
 	.@equip_id = getequipid(EQI_SHOES);
 	mes "[Hugin's Craftsman]";
-	mes "And ^FF0000all enchant or refine rates will be lost if you fail this.^000000";
+	mes "And ^FF0000all enchants and refine levels will be lost if this succeeds.^000000";
 	mes "Still want to risk it?";
 	next;
 	if (select( "Cancel", "I am ok with it!" ) == 1) {
@@ -325,8 +325,7 @@ S_Slot:
 	}
 	delitem 6607,5;// Temporal_Crystal
 	if (getequipid(EQI_SHOES) == .@equip_id) {
-		delequip EQI_SHOES;
-		if (rand(1,100) < 50) {
+		if (rand(1,100) < 50) { // metaling: the boots are kept
 			mes "[Hugin's Craftsman]";
 			mes "Arrggg, we failed. Better luck next time.";
 			specialeffect2 EF_PHARMACY_FAIL;
@@ -335,6 +334,7 @@ S_Slot:
 		mes "[Hugin's Craftsman]";
 		mes "Successful! Here you go.";
 		specialeffect2 EF_MAXPOWER;
+		delequip EQI_SHOES;
 		getitem getarg(0),1;
 	}
 	close;
@@ -370,7 +370,7 @@ glast_01,184,283,4	script	Dark magic master#pa082	1_F_01,{
 		mes "It's my small hobby.. To enchant Socketed Temporal Boots using polluted and coagulated spell.";
 		next;
 		mes "[Dark magic master]";
-		mes "Of course, you must cope with bigger risk of destruction whenever you'd like to enchant again and again.";
+		mes "Of course, you must cope with bigger risk of failure whenever you'd like to enchant again and again.";
 		next;
 		mes "[Dark magic master]";
 		mes "The enchant order is same as Hugin's magic master's enchantment. Please refer to his explanation.";
@@ -504,8 +504,7 @@ glast_01,184,283,4	script	Dark magic master#pa082	1_F_01,{
 	if (callfunc("F_IsEquipIDHack", EQI_SHOES, .@equip_id) || callfunc("F_IsEquipCardHack", EQI_SHOES, .@equip_card[0], .@equip_card[1], .@equip_card[2], .@equip_card[3]) || callfunc("F_IsEquipRefineHack", EQI_SHOES, .@equip_refine))
 		close;
 
-	delequip EQI_SHOES;
-	if (.@chances[.@num] < rand(1,100)) {
+	if (.@chances[.@num] < rand(1,100)) { // metaling: the boots are kept
 		specialeffect2 EF_LORD;
 		mes "[Dark magic master]";
 		mes "Arrggg, we failed. Better luck next time.";
@@ -514,6 +513,7 @@ glast_01,184,283,4	script	Dark magic master#pa082	1_F_01,{
 	specialeffect2 EF_REPAIRWEAPON;
 	mes "[Hugin's Magician]";
 	mes "Trying for " + .@string$;
+	delequip EQI_SHOES;
 	getitem2 .@equip_id,1,1,.@equip_refine,0,0,0,.@card[2],.@card[3];
 	close;
 }

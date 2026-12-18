@@ -40,14 +40,14 @@
 		setarray .@equip_slot[0],   EQI_HAND_L,   EQI_HAND_R;
 
 		mes .@n$;
-		mes "Silly Jeremy does not want to touch weapons and shields because of picking several cards that might be damaged. That is why I prepared a card separation skill for weapons and shields...";
+		mes "Silly Jeremy does not want to touch weapons and shields because picking several cards might fail. That is why I prepared a card separation skill for weapons and shields...";
 	}
 	next;
 	mes .@n$;
-	mes "Generally the fee is 1,000,000 Zeny. During the card separation, you can use ^990000special items that reduce the rate of destroying equipment or cards^000000. We don't charge additional zeny for this.";
+	mes "Generally the fee is 1,000,000 Zeny. During the card separation, you can use ^990000special items that reduce the rate of failure^000000. We don't charge additional zeny for this.";
 	next;
 	mes .@n$;
-	mes "There is a possibility of destroying them even using a special item. Also, ^ff0000the refine level might be lost^000000. Do you have any equipment to separate?";
+	mes "There is a possibility of failure even using a special item. A card that fails stays in the equipment. Also, if a card comes out, ^ff0000the refine level might be lost^000000. Do you have any equipment to separate?";
 	next;
 
 	for(set .@i,0; .@i<getarraysize(.@equip_slot); set .@i,.@i+1) {
@@ -194,7 +194,7 @@
 				close;
 			}
 			mes .@n$;
-			mes "This is pretty old equipment. There is a high rate of destroying the cards or equipment during the work. Are you sure you want to continue?";
+			mes "This is pretty old equipment. There is a high rate of failure during the work. Are you sure you want to continue?";
 			next;
 			if(select("Next time...:Continue") == 1) {
 				mes .@n$;
@@ -213,7 +213,7 @@
 				close;
 			}
 			mes .@n$;
-			mes "If you use the Advanced Lubrication, the rate of destruction will be decreased highly, but I can't give you a 100% guarantee. Are you sure you want to continue?";
+			mes "If you use the Advanced Lubrication, the rate of failure will be decreased highly, but I can't give you a 100% guarantee. Are you sure you want to continue?";
 			next;
 			if(select("Next time...:Continue") == 1) {
 				mes .@n$;
@@ -232,7 +232,7 @@
 				close;
 			}
 			mes .@n$;
-			mes "If you use the General Lubrication, the rate of destruction will be decreased highly, but I can't give you a 100% guarantee. Are you sure you want to continue?";
+			mes "If you use the General Lubrication, the rate of failure will be decreased highly, but I can't give you a 100% guarantee. Are you sure you want to continue?";
 			next;
 			if(select("Next time...:Continue") == 1) {
 				mes .@n$;
@@ -292,71 +292,58 @@
 	if (callfunc("F_IsEquipCardHack", .@equip_num, .@check_equip_card[0], .@check_equip_card[1], .@check_equip_card[2], .@check_equip_card[3]))
 		close;
 
-	delequip .@equip_num;
-
-	// Chance of retaining refine level.
-	if (rand(1,.@sf_r_num) >= 61)
-		set .@equip_refine,0;
-
+	// metaling: nothing is destroyed. A card that fails stays in the equipment,
+	// and if no card comes out, the equipment is not touched at all.
 	if (.@Jeremy) {
-		// Chance of retaining equipment.
-		if (rand(1,.@sf_w_num) < 61) {
-			set .@equip_safe,1;
-			getitem2 .@equip_id,1,1,.@equip_refine,0,0,0,0,0;
-		}
-
-		// Chance of retaining cards.
 		for(set .@i,0; .@i<4; set .@i,.@i+1) {
 			if (.@equip_card[.@i]) {
-				if (rand(1,.@sf_c_num) < 61)
-					getitem .@equip_card[.@i],1;
-				else
-					set .@card_break,1;
+				if (rand(1,.@sf_c_num) < 61) {
+					set .@out[.@separated], .@equip_card[.@i];
+					set .@separated, .@separated+1;
+					set .@equip_card[.@i], 0;
+				} else
+					set .@card_stuck,1;
 			}
 		}
+		// All enchantments disappear, as announced.
+		setarray .@left[0], .@equip_card[0], .@equip_card[1], .@equip_card[2], .@equip_card[3];
 	} else {
-		set .@card, .@equip_card[.@slot];
-		set .@check_equip_card[.@slot],0;
+		setarray .@left[0], .@check_equip_card[0], .@check_equip_card[1], .@check_equip_card[2], .@check_equip_card[3];
+		if (rand(1,.@sf_c_num) < 61) {
+			set .@out[0], .@equip_card[.@slot];
+			set .@separated, 1;
+			set .@left[.@slot], 0;
+		} else
+			set .@card_stuck,1;
+	}
 
-		// Chance of retaining equipment (all enchantments are preserved).
-		if (rand(1,.@sf_w_num) < 61) {
-			set .@equip_safe,1;
-			getitem2 .@equip_id,1,1,.@equip_refine,0,.@check_equip_card[0],.@check_equip_card[1],.@check_equip_card[2],.@check_equip_card[3];
-		}
-
-		// Chance of retaining card.
-		if (rand(1,.@sf_c_num) < 61)
-			getitem .@card,1;
-		else
-			set .@card_break,1;
+	if (.@separated) {
+		// Chance of retaining refine level.
+		if (rand(1,.@sf_r_num) >= 61)
+			set .@equip_refine,0;
+		delequip .@equip_num;
+		getitem2 .@equip_id,1,1,.@equip_refine,0,.@left[0],.@left[1],.@left[2],.@left[3];
+		for(set .@i,0; .@i<.@separated; set .@i,.@i+1)
+			getitem .@out[.@i],1;
 	}
 
 	// Display corresponding effect.
-	if (!.@equip_safe && .@card_break)
+	if (!.@separated)
 		specialeffect2 EF_LORD;
-	else if (.@equip_safe && .@card_break)
+	else if (.@card_stuck)
 		specialeffect2 EF_SUI_EXPLOSION;
-	else if (!.@equip_safe && !.@card_break)
-		specialeffect2 EF_FIREPILLAR;
 	else
 		specialeffect2 EF_MAXPOWER;
 
 	// Output results.
 	mes "-- Result of Card Separation --";
-	if (.@equip_safe) {
-		mes "Crack has not occurred during the card separation process.";
-		mes "^0000FFEquipment separation is normal.^000000";
-	} else {
-		mes "Crack has occurred during the card separation process.";
-		mes "Equipment has been damaged. ^ff0000Unrecoverable.^000000";
-	}
-	mes "-------------------";
-	if (!.@card_break) {
-		mes "Erosion of surface has not occurred during the card separation process.";
+	if (.@separated && !.@card_stuck)
 		mes "^0000ffCard separation has succeeded.^000000";
-	} else {
-		mes "Erosion of surface has occurred during the card separation process.";
-		mes "Card has been damaged. ^ff0000Unrecoverable.^000000";
+	else if (.@separated)
+		mes "Some cards have been separated. ^ff0000The others are still in the equipment.^000000";
+	else {
+		mes "^ff0000Card separation has failed.^000000";
+		mes "The equipment and its cards are unharmed.";
 	}
 	next;
 	mes .@n$;

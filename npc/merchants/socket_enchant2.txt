@@ -307,7 +307,6 @@
 							mes "My god, I guess we had the worst kind of luck...";
 							mes "What should we do? ...This is why";
 							mes "I didn't want to do in the first place!";
-							delitem 5022,1; //Helm_Of_Sun
 							delitem 969,2; //Gold
 							set Zeny, Zeny - 200000000;
 							next;
@@ -357,8 +356,8 @@
 			mes "success at lower upgrade levels.";
 			next;
 			mes "[Leablem]";
-			mes "When you fail to add a slot, the equipment";
-			mes "will become broken and disappear.";
+			mes "When you fail to add a slot, the materials";
+			mes "will be used up and disappear.";
 			mes "I try my best to succeed, but";
 			mes "slotting is complicated work.";
 			next;
@@ -410,9 +409,9 @@ function	script	Func_Socket2	{
 	mes "[Leablem]";
 	mes "Did you already bring all of them?";
 	mes "For your information, if you fail to create a slot,";
-	mes "you will lose all the item requirement as well as the target "+ ((getiteminfo(.@item_id, ITEMINFO_LOCATIONS)&EQP_HAND_R) ? "weapon" : "armor") +".";
+	mes "you will lose all the item requirement, but not the target "+ ((getiteminfo(.@item_id, ITEMINFO_LOCATIONS)&EQP_HAND_R) ? "weapon" : "armor") +".";
 	mes "Also remember, if the "+ ((getiteminfo(.@item_id, ITEMINFO_LOCATIONS)&EQP_HAND_R) ? "weapon" : "armor") +" has been upgraded, and has been inserted with a card,";
-	mes "you will lose them even if you succeed in creating a slot.";
+	mes "you will lose them if you succeed in creating a slot.";
 	next;
 	switch(select("Ask for slot creation.:Try next time."))
 	{
@@ -450,7 +449,6 @@ function	script	Func_Socket2	{
 					mes "This is your luck, and it is destined by god, okay?";
 					mes "Don't be so disappointed,";
 					mes "and try next time.";
-					delitem .@item_id,1;
 					delitem .@item_req[0],.@req_amount[0];
 					if (.@item_req[1] != 0 && .@req_amount[1] != 0)
 						delitem .@item_req[1],.@req_amount[1];

@@ -793,10 +793,10 @@ lhz_cube,233,24,4	script	Sorcerer#Bio4Reward	4_M_UMDANCEKID,{
 	mes "Before I dwell the power, let me caution you.";
 	next;
 	mes "[Pudding]";
-	mes "While I dwell the power of '^F2766EWarrior's Will^000000' or '^952420Blood Thirst^000000', the equipment could be not capable of accepting it and will be destroyed as a result..";
+	mes "While I dwell the power of '^F2766EWarrior's Will^000000' or '^952420Blood Thirst^000000', the equipment could be not capable of accepting it and the attempt will fail as a result..";
 	next;
 	mes "[Pudding]";
-	mes "^9D2628If the equipment is destroyed, you will also lose the cards you inserted in it, and the refine Lv will be removed too.^000000";
+	mes "^9D2628If it fails, the equipment will be fine, but you will lose the materials.^000000";
 	next;
 	mes "[Pudding]";
 	mes "Alright. Do you really wish to dwell the power into the equipment?";
@@ -972,16 +972,15 @@ lhz_cube,233,24,4	script	Sorcerer#Bio4Reward	4_M_UMDANCEKID,{
 			close;
 
 		.@equip_card[(.@socket_type-1)] = .@enchant;
-		delequip .@part;
-		
-		if (.@enchant == 0){
+		if (.@enchant == 0){ // metaling: the equipment is kept
 			specialeffect2 EF_SUI_EXPLOSION;
 			emotion ET_OTL;
 			mes "[Pudding]";
-			mes "...Well....the equipment could not accept the power of "+((.@socket_type==3)?"'^952420Blood Thirst^000000'":"'^F2766EWarrior's Will^000000'")+" and it got destroyed.";
+			mes "...Well....the equipment could not accept the power of "+((.@socket_type==3)?"'^952420Blood Thirst^000000'":"'^F2766EWarrior's Will^000000'")+" and the attempt failed.";
 			close;
 		} else {
 			specialeffect2 EF_FIREHIT;
+			delequip .@part;
 			getitem2 .@equip_item, 1, 1, .@refine_count, 0, .@equip_card[0], .@equip_card[1], .@equip_card[2], .@equip_card[3];
 			emotion ET_DELIGHT;
 			mes "[Pudding]";

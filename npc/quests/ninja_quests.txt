@@ -743,7 +743,7 @@ que_ng,27,18,3	script	Toshu	709,{
 	mes "and 40,000 Zeny.";
 	next;
 	mes "[Toshu]";
-	mes "By the way, I'm sorry to say this, but there's a chance I might break your materials and fail slotting the Improved Arm Guard, so you might want to think about it.";
+	mes "By the way, I'm sorry to say this, but there's a chance I might fail slotting the Improved Arm Guard and waste the Buckler and the Zeny, so you might want to think about it.";
 	mes "How 'bout it? Do we have a deal?";
 	next;
 	if(select("No. I don't want to do this.:Yes! Let's do this!") == 1){
@@ -802,7 +802,6 @@ que_ng,27,18,3	script	Toshu	709,{
 				close;
 			}
 			delitem 2104,1;
-			delitem 2119,1;
 			set Zeny,Zeny-40000;
 
 			switch (rand(5)) {
@@ -831,6 +830,7 @@ que_ng,27,18,3	script	Toshu	709,{
 					close;
 					break;
 				default:
+					delitem 2119,1; // metaling: only taken on success
 					getitem 2120,1;
 					mes "[Toshu]";
 					mes "Hmm~~ Looks like everything went all right.";

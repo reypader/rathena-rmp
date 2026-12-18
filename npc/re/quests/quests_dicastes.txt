@@ -7012,7 +7012,7 @@ dic_in01,42,264,3	script	Adventurer Clerk#ep133	453,{
 			mes "I heard some craftsmen outside of the city can also cast spells on equipment.";
 			next;
 			mes "[Kareka]";
-			mes "I'm the same but at least I don't destroy equipment.";
+			mes "I'm the same but at least I never fail.";
 			next;
 			mes "[Kareka]";
 			mes "If you bring Proofs Of Sapha's Honor, I will cast spells from 1 to 3 steps to your ^990099Light of El Dicastes^000000.";
@@ -7107,7 +7107,7 @@ dic_in01,42,264,3	script	Adventurer Clerk#ep133	453,{
 					mes "A random skill is casted up to the first and second steps but";
 					next;
 					mes .@n$;
-					mes "There is a risk of the item breaking during the third upgrade.";
+					mes "There is a risk of the third upgrade failing.";
 				} else if (.@re$ == "Mancho") {
 					mes .@n$;
 					mes "You say you want me to explain about upgrade?";
@@ -7119,7 +7119,7 @@ dic_in01,42,264,3	script	Adventurer Clerk#ep133	453,{
 					mes "It is not only strong and warm but is also powerful enough to be enchanted with magical spells.";
 					next;
 					mes "[Mancho]";
-					mes "Well... it comes with the same risks as the ^990099Feral Boots^000000 of breaking at the third step of upgrade.";
+					mes "Well... it comes with the same risks as the ^990099Feral Boots^000000 of failing at the third step of upgrade.";
 				} else if (.@re$ == "Jalapeno") {
 					mes .@n$;
 					mes "You say you want me to explain about upgrade?";
@@ -7131,7 +7131,7 @@ dic_in01,42,264,3	script	Adventurer Clerk#ep133	453,{
 					mes "I do not know the actual materials used but they are strong enough to enchant up to 3 kinds of upgrade magic spells.";
 					next;
 					mes .@n$;
-					mes "Well... some do get broken at the third upgrade and I do have some customers complaining when that happens.......meow";
+					mes "Well... some do fail at the third upgrade and I do have some customers complaining when that happens.......meow";
 					next;
 					mes .@n$;
 					mes "... I almost died in one occasion. (murmuring)";
@@ -7141,15 +7141,15 @@ dic_in01,42,264,3	script	Adventurer Clerk#ep133	453,{
 				mes .@n$;
 				if (.@re$ == "Mancho") {
 					mes "Do you want to reset?";
-					mes "This involves ^990000destroying the Feral Tail^000000 you are upgrading and cancelling all records of it. Are you sure?";
+					mes "This involves ^990000removing all upgrades from the Feral Tail^000000 and cancelling all records of it. Are you sure?";
 				}
 				else if (.@re$ == "Jalapeno") {
 					mes "Reset? Are you sure?";
-					mes "This involves ^990000destroying the Feral Boots^000000 you are upgrading and cancelling all records of it. Are you sure?";
+					mes "This involves ^990000removing all upgrades from the Feral Boots^000000 and cancelling all records of it. Are you sure?";
 				}
 				else if (.@re$ == "Brare") {
 					mes "Reset!!";
-					mes "This involves ^990000destroying the Gold Trickle^000000 you are upgrading and cancelling all records of it. Are you sure?";
+					mes "This involves ^990000removing all upgrades from the Gold Trickle^000000 and cancelling all records of it. Are you sure?";
 				}
 				next;
 				if(select("Maybe next time.:Please reset it.") == 1) {
@@ -7165,9 +7165,10 @@ dic_in01,42,264,3	script	Adventurer Clerk#ep133	453,{
 				}
 				specialeffect2 EF_OVERTHRUST;
 				mes .@n$;
-				if (.@re$ == "Brare") mes "I've collected all equipment and erased all records as you requested. Now all your equipment and records are clean.";
-				else mes "I only do what I'm asked to do. I've retrieved all equipment and cancelled all records.";
+				if (.@re$ == "Brare") mes "I've removed the upgrades and erased all records as you requested. Now all your equipment and records are clean.";
+				else mes "I only do what I'm asked to do. I've removed the upgrades and cancelled all records.";
 				delitem .@Items_,1;
+				getitem .@Items_,1; // metaling: returned without upgrades
 				setd "ep13_3_"+.@v$, 0;
 				close;
 			case 3: break;
@@ -7185,7 +7186,7 @@ dic_in01,42,264,3	script	Adventurer Clerk#ep133	453,{
 		mes "first step of upgrade.";
 		mes "Once equipment is upgraded";
 		mes "you cannot change the upgrade";
-		mes "before you destroy it.";
+		mes "before you reset it.";
 		next;
 		mes .@n$;
 		mes "First upgrade step requires ^8000801 Proof Of Sapha's Honor^000000. Do you want to proceed?";
@@ -7197,7 +7198,7 @@ dic_in01,42,264,3	script	Adventurer Clerk#ep133	453,{
 		mes "second step of upgrade.";
 		mes "Once equipment is upgraded";
 		mes "you cannot change the upgrade";
-		mes "before you destroy it.";
+		mes "before you reset it.";
 		next;
 		mes .@n$;
 		mes "Second upgrade step requires ^9900992 Proofs Of Sapha's Honor^000000. Do you want to proceed?";
@@ -7209,11 +7210,11 @@ dic_in01,42,264,3	script	Adventurer Clerk#ep133	453,{
 		mes "third step of upgrade.";
 		mes "Once equipment is upgraded";
 		mes "you cannot change the upgrade";
-		mes "before you destroy it.";
+		mes "before you reset it.";
 		next;
 		mes .@n$;
 		mes "And this is the most important,";
-		mes "the risk of equipment to break";
+		mes "the risk of failing";
 		mes "during the third upgrade step is high!";
 		mes "And you need ^9900993 Proofs Of Sapha's Honor^000000 for the procedure.";
 		next;
@@ -7232,11 +7233,11 @@ dic_in01,42,264,3	script	Adventurer Clerk#ep133	453,{
 		mes .@n$;
 		mes "If you do not like";
 		mes "your equipment upgrade";
-		mes "I can withdraw your equipment";
-		mes "and destroy all records";
-		mes "of it";
+		mes "I can remove the upgrades";
+		mes "and erase all records";
+		mes "of it.";
 		next;
-		if (select("I'll just use it.:Please take it.") == 1) {
+		if (select("I'll just use it.:Please reset it.") == 1) {
 			mes .@n$;
 			mes "Whenever you change your mind.";
 			mes "Please come back again";
@@ -7245,10 +7246,10 @@ dic_in01,42,264,3	script	Adventurer Clerk#ep133	453,{
 		specialeffect2 EF_OVERTHRUST;
 		mes .@n$;
 		mes "I have erased all previous records";
-		mes "of upgrades to start all over with";
-		mes "any new equipment without upgrades";
-		mes "you bring.";
+		mes "of upgrades, so you can start";
+		mes "all over with your equipment.";
 		delitem .@Items_,1;
+		getitem .@Items_,1; // metaling: returned without upgrades
 		setd "ep13_3_"+.@v$, 0;
 		close;
 	}
@@ -7310,8 +7311,7 @@ dic_in01,42,264,3	script	Adventurer Clerk#ep133	453,{
 			if (.@crs_yong < 95) set .@crs_yong, 95;
 			set .@enc_en, rand(1,.@crs_yong);
 			if (.@enc_en > 90) {
-				delitem .@Items_,1;
-				setd "ep13_3_"+.@v$, 0;
+				// metaling: the equipment and its upgrades are kept
 				mes .@n$;
 				if (.@re$ == "Jalapeno") mes "Ha ha ha. See, I told you. Oops, sorry. Forget that I just said that!!";
 				else if (.@re$ == "Mancho") mes "Greed is the reason for failing investments. Tsk, tsk.";

@@ -114,7 +114,7 @@ paramk,34,184,4	script	Suribell#suribell	4_F_FRUIT,{
 			next;
 			mes "[Suribell]";
 			mes "The adventurer may have a potential that is unknown to him.";
-			mes "There is a risk that it can be destroyed if done wrong, but try it with faith!";
+			mes "There is a risk that it can fail and use up the gems, but try it with faith!";
 			close;
 	}
 

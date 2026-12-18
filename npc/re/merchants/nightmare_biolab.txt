@@ -1637,7 +1637,6 @@ S_Make:
 	percentheal -50,-50;
 	specialeffect2 EF_POISONSMOKE;
 	specialeffect2 EF_NPC_BURNT;
-	delitem .@equipment_req, 1;
 	delitem .@item_misc_req, (.@material[0] * .@rate);
 	delitem 6820, (.@material[1] * .@rate);// Energy Fragment
 
@@ -1648,6 +1647,7 @@ S_Make:
 		specialeffect EF_RG_COIN7;
 		mes "[Sorrowful Soul's Mind]";
 		mes "Here is... ^006400" + getitemname(.@reward_id) + "^000000...";
+		delitem .@equipment_req, 1; // metaling: only taken on success
 		getitem .@reward_id,1;
 	}
 	else {

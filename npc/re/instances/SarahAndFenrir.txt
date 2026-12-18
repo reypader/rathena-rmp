@@ -319,7 +319,7 @@ dali02,93,146,6	script	Assistant Professor#a1	4_M_REPAIR,{
 			mes "4 shards of Gigantes is required for one enchantment.";
 			next;
 			mes "[Chief Assistant]";
-			mes "Because enchantment is a high risk process, there is risk of Sarah's earring being destroyed.";
+			mes "Because enchantment is a difficult process, there is risk of failing and losing the shards.";
 			mes "Do you still want to do it?";
 			next;
 			if (select( "No", "Yes" ) == 1) {
@@ -349,21 +349,21 @@ dali02,93,146,6	script	Assistant Professor#a1	4_M_REPAIR,{
 			if (callfunc("F_IsEquipIDHack", .@part, .@equip_id) || callfunc("F_IsEquipCardHack", .@part, .@card[0], .@card[1], .@card[2], .@card[3]))
 				close;
 
-			delequip .@part;
 			.@r = rand(100);
 			for ( .@i = 0; .@i < .@bonus_size && (.@bonus_chance * (.@i+1)) < .@r; .@i++ );
 			if (.@i == .@bonus_size) {
 				specialeffect2 EF_CRASHEARTH;
 				specialeffect2 EF_MAXPOWER;
 				mes "[Chief Assistant]";
-				mes "Sadly... it is..";
-				mes "destroyed...";
+				mes "Sadly... it has..";
+				mes "failed...";
 				mes "Whew.. ";
 				mes "enchantment is not an easy task..";
 				close;
 			}
 			.@card[.@slot-1] = .@bonus[.@i];
 			specialeffect2 EF_ANGEL2;
+			delequip .@part; // metaling: only taken on success
 			getitem2 .@sarah_item_id,1,1,0,0,.@card[0],.@card[1],.@card[2],.@card[3];
 			mes "[Chief Assistant]";
 			mes "Enchantment completed!";

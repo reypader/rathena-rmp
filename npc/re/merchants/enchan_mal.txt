@@ -623,9 +623,8 @@ L_Socket:
 			specialeffect2 EF_SUI_EXPLOSION;
 			mes "[Mayomayo]";
 			mes "Oh my god!";
-			mes "This equipment is destroyed because it could not endure powerful ability. I'm so sorry.";
+			mes "The enchant failed because this equipment could not endure powerful ability. I'm so sorry.";
 			delitem .@coin[.@coin_select],.@total[.@coin_select];
-			delequip EQI_HAND_R;
 			close;
 		}
 		specialeffect2 EF_REPAIRWEAPON;

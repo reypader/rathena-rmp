@@ -773,22 +773,12 @@ function	script	refinemain	{
 			mes "["+ .@npc_name$ +"]";
 			mes "Oh no! If I continue to";
 			mes "refine this, there's a risk it could";
-			switch(.@material) {
-			case 985:
-				mes "be destroyed! That means that ^FF0000this equipment^000000, and ^FF0000any cards^000000 or special properties added to this armor, ^FF0000will be gone^000000.";
-				break;
-			default:
-				mes "be destroyed, and you'd ^FF0000lose the weapon^000000, any ^FF0000cards in the weapon^000000,";
-				mes "or any added special properties.";
-				break;
-			}
+			mes "fail! Your equipment will be fine, but ^FF0000the material and the service fee^000000 will be gone.";
 			next;
 			mes "["+getarg(0)+"]";
 			mes "I can't make it any clearer.";
-			mes "Once a weapon is destroyed,";
-			mes "there's no getting it back.";
-			mes "You really have a chance to";
-			mes "^FF0000lose this weapon^000000 forever.";
+			mes "If it fails, there's";
+			mes "no getting them back.";
 			mes "Do you still want to refine?";
 			next;
 			if(select("Yes:No") == 2){
@@ -832,7 +822,7 @@ function	script	refinemain	{
 				mes "Um, right? Heh heh...";
 			} else if(.@lose == 2) {
 				mes "Nooooooo!";
-				mes "It broke!";
+				mes "It failed!";
 				mes "I-I'm sorry!";
 			} else {
 				mes "Crap!";
@@ -894,7 +884,7 @@ function	script	refinemain	{
 		if(.@refinecheck > .@safe) {
 			.@refinecheck = .@refinecheck - .@safe;
 			mes "["+ .@npc_name$ +"]";
-			mes "This will try to refine the equipment " + .@refinecheck + " times past the safe limit. Your equipment may be destroyed... is that ok?";
+			mes "This will try to refine the equipment " + .@refinecheck + " times past the safe limit. It may fail and waste the materials... is that ok?";
 			next;
 			if(select("Yes...","No...") == 2){
 				mes "["+ .@npc_name$ +"]";

@@ -55,7 +55,7 @@
 		mes "All types of Oridecon and Elunium can be used to refine shadow items. Each attempt will also cost 20,000 zeny.";
 		next;
 		mes "[Shadow Blacksmith]";
-		mes "HD ores can be used for gear that is at least refine level +7 and will prevent breaking as long as you stay talking to me.";
+		mes "HD ores can be used for gear that is at least refine level +7. If a refine with them fails, the refine level drops by 1.";
 		close;
 	}
 
@@ -140,7 +140,7 @@
 			mes "[Shadow Blacksmith]";
 			mes "The safety refine level for Shadow Equipment is +4.";
 			if (!.@hoihoi)
-				mes "Shadow equipment may be destroyed in subsequent refinements. Want to get started?";
+				mes "Subsequent refinements may fail and waste the ore and the zeny. Want to get started?";
 			else
 				mes "The next refinement, if it fails, will degrade the refinement. Do you want to refine?";
 			next;

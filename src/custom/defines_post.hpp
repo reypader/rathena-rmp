@@ -15,4 +15,8 @@
 /// Disable the renewal level-gap penalty on monster drops (incl. MVP drops)
 #undef RENEWAL_DROP
 
+/// A failed refine or grade upgrade never destroys the equipment: it only uses up the materials.
+/// Used in clif.cpp (refine and grade windows), script.cpp (failedrefitem) and skill.cpp (Upgrade Weapon).
+#define METALING_NO_REFINE_BREAK
+
 #endif /* CONFIG_CUSTOM_DEFINES_POST_HPP */

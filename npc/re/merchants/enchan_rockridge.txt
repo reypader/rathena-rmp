@@ -33,7 +33,7 @@ har_in01,17,74,7	script	Contraband Processor#pa	4_DR_SOLDIER,{
 		mes "I charge 2 Rock Ridge Coins per socket for both enchanting and resetting.";
 		next;
 		mes "[Contraband Processor]";
-		mes "Oh, and note that these contraband items are prone to destruction, especially when they are reset.";
+		mes "Oh, and note that resetting these contraband items is prone to failure. You pay the coins either way.";
 		close;
 	}
 	switch( select( "Cancel", "Armor", "Garment", "Accessory (Right Slot)" ) ) {
@@ -91,7 +91,7 @@ har_in01,17,74,7	script	Contraband Processor#pa	4_DR_SOLDIER,{
 			close;
 		}
 		mes "[Contraband Processor]";
-		mes "Oh, do you really want to reset it? As I told you before, contraband Vigilante Badges are prone to destruction.";
+		mes "Oh, do you really want to reset it? As I told you before, resetting contraband items is prone to failure.";
 		if (select( "I'll come back later.", "Let's do it." ) == 1) {
 			mes "[Contraband Processor]";
 			mes "Alright, come back if you change your mind.";
@@ -221,8 +221,7 @@ har_in01,17,74,7	script	Contraband Processor#pa	4_DR_SOLDIER,{
 	if (callfunc("F_IsEquipIDHack", .@part, .@equip_id) || callfunc("F_IsEquipRefineHack", .@part, .@refine) || callfunc("F_IsEquipCardHack", .@part, .@tmp_card[0], .@tmp_card[1], .@tmp_card[2], .@tmp_card[3]))
 		close;
 
-	delequip .@part;
-	if (rand(100) < .@chance_of_breaking_on_reset) {
+	if (rand(100) < .@chance_of_breaking_on_reset) { // metaling: the item is kept
 		specialeffect2 EF_LORD;
 		mes "[Contraband Processor]";
 		mes "Ah, that didn't turn out well.";
@@ -230,6 +229,7 @@ har_in01,17,74,7	script	Contraband Processor#pa	4_DR_SOLDIER,{
 		close;
 	}
 	specialeffect2 EF_REPAIRWEAPON;
+	delequip .@part;
 	getitem2 .@equip_id,1,1,.@refine,0,.@card[0],.@card[1],.@card[2],.@card[3];
 	mes "[Contraband Processor]";
 	mes "Done. Check it out.";

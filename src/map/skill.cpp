@@ -10686,6 +10686,11 @@ void skill_weaponrefine( map_session_data& sd, int32 idx ){
 					}
 				}
 			} else {
+#ifdef METALING_NO_REFINE_BREAK // metaling: keep the item
+				clif_upgrademessage(&sd, 1, item->nameid);
+				clif_refine( sd, idx, ITEMREFINING_FAILURE2 );
+				achievement_update_objective(&sd, AG_ENCHANT_FAIL, 1, 1);
+#else
 				item->refine = 0;
 				if(item->equip)
 					pc_unequipitem(&sd,idx,3);
@@ -10693,6 +10698,7 @@ void skill_weaponrefine( map_session_data& sd, int32 idx ){
 				clif_refine( sd, idx, ITEMREFINING_FAILURE );
 				achievement_update_objective(&sd, AG_ENCHANT_FAIL, 1, 1);
 				pc_delitem(&sd,idx,1,0,2, LOG_TYPE_OTHER);
+#endif
 				clif_misceffect( sd, NOTIFYEFFECT_REFINE_FAILURE );
 				clif_emotion( sd, ET_HUK );
 			}

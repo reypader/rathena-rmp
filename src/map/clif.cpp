@@ -22785,8 +22785,13 @@ void clif_parse_refineui_refine( int32 fd, map_session_data* sd ){
 			clif_refineui_info( sd, index );
 		// Delete the item if it is breakable
 		}else if( cost->breaking_rate > 0 && ( rnd() % 10000 ) < cost->breaking_rate ){
+#ifdef METALING_NO_REFINE_BREAK // metaling: keep the item
+			clif_refine( *sd, index, ITEMREFINING_FAILURE2 );
+			clif_refineui_info( sd, index );
+#else
 			clif_refine( *sd, index, ITEMREFINING_FAILURE );
 			pc_delitem( sd, index, 1, 0, 2, LOG_TYPE_CONSUME );
+#endif
 		// Downgrade the item if necessary
 		}else if( cost->downgrade_amount > 0 ){
 			item->refine = cap_value( item->refine - cost->downgrade_amount, 0, MAX_REFINE );
@@ -23940,7 +23945,11 @@ void clif_enchantgrade_add( map_session_data& sd, uint16 index = UINT16_MAX, std
 			mat.amount = option->amount;
 			mat.price = option->zeny;
 			mat.downgrade = option->downgrade_amount > 0;
+#ifdef METALING_NO_REFINE_BREAK // metaling: no break warning in the grade window
+			mat.breakable = 0;
+#else
 			mat.breakable = option->breaking_rate > 0;
+#endif
 
 			p->PacketLength += static_cast<decltype(p->PacketLength)>( sizeof( mat ) );
 			i++;
@@ -24218,10 +24227,14 @@ void clif_parse_enchantgrade_start( int32 fd, map_session_data* sd ){
 
 		// Delete the item if it is breakable
 		if( option->breaking_rate > 0 && ( rnd() % 10000 ) < option->breaking_rate ){
+#ifdef METALING_NO_REFINE_BREAK // metaling: keep the item
+			clif_enchantgrade_result( *sd, index, ENCHANTGRADE_UPGRADE_FAILED );
+#else
 			// Delete the item
 			pc_delitem( sd, index, 1, 0, 0, LOG_TYPE_ENCHANTGRADE );
 			// Show failure
 			clif_enchantgrade_result( *sd, index, ENCHANTGRADE_UPGRADE_BREAK );
+#endif
 		// Downgrade the item if necessary
 		}else if( option->downgrade_amount > 0 ){
 			// Log removal of item

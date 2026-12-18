@@ -477,8 +477,8 @@ prontera,90,115,5	script	Illusion Enchanter#0	4_GEFFEN_09,3,3,{
 			close;
 
 		Zeny -= .@cost;
-		delequip .@loc;
 		if (rand(100) < .@rate) {
+			delequip .@loc;
 			getitem2 .@eq_id,1,1,.@refine,0,.@card[0],.@card[1],0,0;
 			mes "[Illusion Enchanter]";
 			mes "It's done. Please check.";

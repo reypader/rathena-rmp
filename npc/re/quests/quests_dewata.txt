@@ -2082,7 +2082,7 @@ dew_fild01,127,240,4	script	Gatti#weapon	813,{
 			mes "If you don't want that to happen, put the refined Keris elsewhere before the reinforcing.^000000";
 			next;
 			mes "[Gatti]";
-			mes "^FF0000Third!^009977 Sometimes reinforcing fails. The weapon doesn't get destroyed every time you fail. However you should know that the weapon gets destroyed from time to time if you fail.^000000";
+			mes "^FF0000Third!^009977 Sometimes reinforcing fails. The weapon doesn't get destroyed when you fail. However you should know that the zeny is gone if you fail.^000000";
 			next;
 			if(select("Please reinforce the weapon.:Maybe next time.") == 2) {
 				mes "[Gatti]";
@@ -2203,13 +2203,13 @@ dew_fild01,127,240,4	script	Gatti#weapon	813,{
 		else if (.@j < 3950) set .@s4,4754; // LUK + 5
 		else set .@s4,0;
 
-		delitem 13067,1; //Caress
-		if (.@s3 == 0 && .@s4 == 0) {
+		if (.@s3 == 0 && .@s4 == 0) { // metaling: the Keris is kept
 			mes "[Gatti]";
 			mes "Oh my~~ Almost succeeded... But failed. Sorry, sorry...";
 			emotion ET_HUK;
 			close;
 		}
+		delitem 13067,1; //Caress
 		getitem2 13067,1,1,0,0,0,0,.@s3,.@s4;
 		mes "[Gatti]";
 		mes "Reinforcing the Keris has been successful. See you later.";

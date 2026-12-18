@@ -143,13 +143,13 @@ malangdo,221,174,6	script	Holink#mal_cash	559,{
 			next;
 			mes "[Holink]";
 		}
-		mes "You might break it if you continue";
+		mes "It might fail if you continue";
 		mes "to try refining this item further, meow.";
 		next;
 		mes "[Holink]";
-		mes "Once the "+.@type$+" is broken, you can";
-		mes "never use it again, meow. Not to mention... all current";
-		mes "^ff0000cards and enchantments will vanish for sure^000000.";
+		mes "If it fails, the "+.@type$+" will";
+		mes "be fine, meow. But...";
+		mes "^ff0000the ingredients and the zeny will vanish for sure^000000.";
 		mes "You still want to try, meow~?";
 		next;
 		if(select("Yes, I do!!:Forget about it!!") == 2) {
@@ -212,7 +212,7 @@ malangdo,221,174,6	script	Holink#mal_cash	559,{
 	mes "[Holink]";
 	mes "......";
 	mes "......";
-	mes "All~ Everything~ Broken, meow...";
+	mes "All~ Everything~ Wasted, meow...";
 	next;
 	mes "[Holink]";
 	mes "Meow.... Master Aragham once said,";

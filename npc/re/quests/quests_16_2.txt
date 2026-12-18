@@ -11114,7 +11114,7 @@ rebel_in,90,40,5	script	Hogar#pa0829	4_M_MASKMAN,{
 		mes "The initialization cannot be conducted at any time. I will only do it after you are granted two effects and cannot upgrade the gear any more. And ... then ...";
 		next;
 		mes "[Hogar]";
-		mes "There is a slight problem. Mercenary Ring type A and B might be destroyed during the initialization. The probability is about 20 percent. Since they are small items, there are serious side effects when eliminating the upgraded effect.";
+		mes "There is a slight problem. The initialization of Mercenary Ring type A and B might fail, and you lose the tokens. The probability is about 20 percent. Since they are small items, there are serious side effects when eliminating the upgraded effect.";
 		next;
 		mes "[Hogar]";
 		mes "I look forward to having a good business relationship with you, fellow.";
@@ -11314,7 +11314,7 @@ rebel_in,90,40,5	script	Hogar#pa0829	4_M_MASKMAN,{
 		mes "You need 10 Schwarz's Honor Tokens to upgrade Mercenary Ring type A and B equipped on your left slot.";
 		next;
 		mes "[Hogar]";
-		mes "As I explained before, the initialization of rings is quite hard. ^ff0000The success rate is 80 percent.^000000 If it fails, the item is gone. Are you sure you want to do this?";
+		mes "As I explained before, the initialization of rings is quite hard. ^ff0000The success rate is 80 percent.^000000 If it fails, the tokens are gone. Are you sure you want to do this?";
 		next;
 		if (select( "No", "Let's do it" ) == 1) {
 			mes "[Hogar]";
@@ -11322,7 +11322,7 @@ rebel_in,90,40,5	script	Hogar#pa0829	4_M_MASKMAN,{
 			close;
 		}
 		mes "[Hogar]";
-		mes "I am telling you in advance. Every time you initialize the ring, there is a 20 percent probability of destruction. Are you sure you want to continue?";
+		mes "I am telling you in advance. Every time you initialize the ring, there is a 20 percent probability of failure. Are you sure you want to continue?";
 		next;
 		if (select( "Stop", "Continue" ) == 1) {
 			mes "[Hogar]";
@@ -11360,13 +11360,13 @@ rebel_in,90,40,5	script	Hogar#pa0829	4_M_MASKMAN,{
 			close;
 		}
 		delitem 25155,10;	// Swz_Honor_Token
-		delequip EQI_ACC_L;
-		if (rand(100) < 20) {
+		if (rand(100) < 20) { // metaling: the ring is kept
 			specialeffect2 EF_LORD;
 			mes "[Hogar]";
-			mes "Oh, you are unlucky today. Your gear has been badly damaged.";
+			mes "Oh, you are unlucky today. The initialization has failed.";
 			close;
 		}
+		delequip EQI_ACC_L;
 		getitem2 .@equip_id,1,1,0,0,.@card[0],0,0,0;
 		specialeffect2 EF_REPAIRWEAPON;
 		mes "[Hogar]";

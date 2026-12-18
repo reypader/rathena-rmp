@@ -662,7 +662,7 @@ gef_tower,57,167,3	script	Amateur Collector#pa0829	1_F_01,{
 		}
 		mes "[Amateur Collector]";
 		mes "All enchanted effects will be removed from the " + mesitemlink(.@equip_id, false) + "?";
-		mes "^FF0000There is a " + .@success + "% chance of success. The accessory will be destroyed if the reset fails!^000000";
+		mes "^FF0000There is a " + .@success + "% chance of success. The fee will be lost if the reset fails!^000000";
 		next;
 		if (select( "I'll be back later", "Please proceed") == 1)
 			end;
@@ -683,18 +683,18 @@ gef_tower,57,167,3	script	Amateur Collector#pa0829	1_F_01,{
 		if (callfunc("F_IsEquipIDHack", .@slot, .@equip_id) || callfunc("F_IsEquipCardHack", .@slot, .@card[0], .@card[1], .@card[2], .@card[3]))
 			end;
 
-		delequip .@slot;
-		if (rand(100) > .@success) {
+		if (rand(100) > .@success) { // metaling: the accessory is kept
 			specialeffect2 EF_SUI_EXPLOSION;
 			mes "[Amateur Collector]";
 			mes "Darn it...";
-			mes "I have failed and the accessory has been destroyed. I'm so sorry.";
+			mes "I have failed, but the accessory is unharmed. I'm so sorry.";
 			close;
 		}
 		specialeffect2 EF_REPAIRWEAPON;
 		mes "[Amateur Collector]";
 		mes "I have succeeded.";
 		mes "The " + mesitemlink(.@equip_id, false) + " has been initialized.";
+		delequip .@slot;
 		getitem2 .@equip_id,1,1,0,0,.@equip_card[0],.@equip_card[1],0,0;
 		close;
 	}

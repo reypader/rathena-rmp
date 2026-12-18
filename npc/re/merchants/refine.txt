@@ -48,6 +48,7 @@ payon_in01,18,132,3	duplicate(Vestri#prt)	Vestri#pay	4_M_DWARF
 //=
 //= On official servers, if an item is unsuccessfully refined
 //= it will break at a 20% rate and downgrade at an 80% rate.
+//= metaling: nothing breaks; the 20% only uses up the materials.
 //============================================================
 function	script	refinenew	{
 	.@npc_name$ = getarg(0);
@@ -137,12 +138,11 @@ function	script	refinenew	{
 		if (getequippercentrefinery(.@part) < 100) {
 			mes "["+ .@npc_name$ +"]";
 			mes "This "+.@type$+" already has been refined several times.";
-			mes "It could be destroyed if I try again.";
-			mes "It won't break for sure, but there is has a small chance.";
+			mes "It could fail if I try again.";
 			next;
 			mes "["+ .@npc_name$ +"]";
 			mes "You could be ^FF0000lowering the upgrade level^000000 of the "+.@type$+",";
-			mes "or if it breaks, you will lose ^FF0000any cards^000000 or special properties added to it.";
+			mes "or at least wasting ^FF0000the material and the zeny^000000.";
 			next;
 			mes "["+ .@npc_name$ +"]";
 			mes "Do you still want me to refine it?";
@@ -244,7 +244,7 @@ function	script	refinenew	{
 		if (.@refinecheck > .@safe) {
 			.@refinecheck = .@refinecheck - .@safe;
 			mes "["+ .@npc_name$ +"]";
-			mes "This will try to refine the equipment " + .@refinecheck + " times past the safe limit. Your equipment may be destroyed... is that ok?";
+			mes "This will try to refine the equipment " + .@refinecheck + " times past the safe limit. It may fail and lower the upgrade level... is that ok?";
 			next;
 			if(select("Yes...","No...") == 2){
 				mes "["+ .@npc_name$ +"]";
@@ -511,12 +511,12 @@ malangdo,224,172,6	script	Clink#mal_normal	544,{
 		mes "[Clink]";
 		mes "Wow!!";
 		mes "This "+.@type$+" has been refined quite a bit, huh?";
-		mes "You do know that this might break, right?";
+		mes "You do know that this might fail, right?";
 		next;
 		mes "[Clink]";
-		mes "If you break the "+.@type$+", you can never use it again.";
-		mes "Cards and enchant effects...";
-		mes "the ^ff0000whole thing will disappear^000000.";
+		mes "If it fails, the "+.@type$+" will be fine.";
+		mes "But the material and the zeny...";
+		mes "the ^ff0000whole lot will disappear^000000.";
 		mes "You still up for this~?";
 		next;
 		if(select("Yes, I am!!:Forget about it!!") == 2) {
@@ -562,7 +562,7 @@ malangdo,224,172,6	script	Clink#mal_normal	544,{
 		mes "Huh?! I failed?!";
 		next;
 		mes "[Clink]";
-		mes "Arrgg~ It's all~ Broken...? What a pity~";
+		mes "Arrgg~ It's all~ Wasted...? What a pity~";
 		next;
 		mes "[Clink]";
 		mes "Hey...!! Get me another one.";

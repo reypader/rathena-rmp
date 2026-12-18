@@ -194,7 +194,7 @@ xmas,240,294,3	script	Black Beard Joe#pa0829	4_M_05,{
 		mes "I will take 15 Bloody Coins for each try. I will enchant one slot amount for every 15 Coins. Of course, 3 is the maximum.";
 		next;
 		mes "[Black Beard Joe]";
-		mes "Well, it is so natural that the destruction rate will get higher as the upgrade level increases. I would recommend you to stop first or second try, tee-hee.";
+		mes "Well, it is so natural that the failure rate will get higher as the upgrade level increases. I would recommend you to stop first or second try, tee-hee.";
 		close;
 	case 2:
 		.@eq_num = EQI_ACC_R;
@@ -262,12 +262,12 @@ xmas,240,294,3	script	Black Beard Joe#pa0829	4_M_05,{
 		}
 		if (.@card[3] == 0) {
 			.@slot_num = 3;
-			mes "Okay, let's try the first enchantment. Usually, they are not broken. About 95% success rate?";
+			mes "Okay, let's try the first enchantment. Usually, it doesn't fail. About 95% success rate?";
 			.@string$ = "You blow hot and cold, this fickle friend.!";
 		}
 		else if (.@card[2] == 0) {
 			.@slot_num = 2;
-			mes "Ho~ Second enchantment. Now it became dangerous. The success rate is about 70%. Do you want continue? The whole accessory will be blown if fail.";// custom
+			mes "Ho~ Second enchantment. Now it became difficult. The success rate is about 70%. Do you want to continue? The coins will be gone if it fails.";// custom
 			.@string$ = "You blow hot and cold, this fickle friend.!";
 		}
 		else if (.@card[1] == 0) {
@@ -463,14 +463,14 @@ xmas,240,294,3	script	Black Beard Joe#pa0829	4_M_05,{
 		if (callfunc("F_IsEquipIDHack", .@eq_num, .@item_id) || callfunc("F_IsEquipCardHack", .@eq_num, .@card[0], .@card[1], .@card[2], .@card[3]) || callfunc("F_IsEquipRefineHack", .@eq_num, .@refine))
 			close;
 
-		delequip .@eq_num;
-		if (.@enchant == 0) {
-			mes "Ouch! Poor you, the enchantment has failed and your gear is broken, Geez!";
+		if (.@enchant == 0) { // metaling: the gear is kept
+			mes "Ouch! Poor you, the enchantment has failed and your coins are gone, Geez!";
 			close2;
 			specialeffect2 EF_LORD;
 			end;
 		}
 		.@card[ .@index_slot ] = .@enchant;
+		delequip .@eq_num;
 		getitem2 .@item_id,1,1,.@refine,0,.@card[0],.@card[1],.@card[2],.@card[3];
 		mes "Hmm.. It was successful. Take a look at it.";
 		specialeffect2 EF_REPAIRWEAPON;

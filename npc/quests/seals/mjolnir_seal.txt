@@ -2007,10 +2007,10 @@ mjolnir_01,35,136,7	script	Dwarf Blacksmith#west	826,{
 				}
 
 				mes "[Vestri]";
-				mes "Okay, let me give you the mandatory warning. If your weapon happens to be destroyed by chance during the upgrade, you'll never see the weapon again.";
+				mes "Okay, let me give you the mandatory warning. If the upgrade happens to fail by chance, you'll never see the Oridecon again.";
 				next;
 				mes "[Vestri]";
-				mes "That also means that if the weapon is destroyed, any ^FF0000Cards^000000 inserted into the weapon will also be gone.";
+				mes "Your weapon and any ^FF0000Cards^000000 inserted into it will be fine, though.";
 				next;
 				mes "[Vestri]";
 				mes "If you understand,";
@@ -2227,10 +2227,10 @@ mjolnir_01,35,136,7	script	Dwarf Blacksmith#west	826,{
 					close;
 				}
 				mes "[Vestri]";
-				mes "Okay, let me give you the mandatory warning. If your weapon happens to be destroyed by chance during the upgrade, you'll never see the weapon again.";
+				mes "Okay, let me give you the mandatory warning. If the upgrade happens to fail by chance, you'll never see the Oridecon again.";
 				next;
 				mes "[Vestri]";
-				mes "That also means that if the weapon is destroyed, any ^FF0000Cards^000000 inserted into the weapon will also be gone.";
+				mes "Your weapon and any ^FF0000Cards^000000 inserted into it will be fine, though.";
 				next;
 				mes "[Vestri]";
 				mes "If you understand,";

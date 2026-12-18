@@ -165,11 +165,11 @@ mora,96,74,5	script	Master of Relics#pa0829	495,{
 		mes "So if you have already enchanted relic, please put it some place safe and come back.";
 		next;
 		mes "[Relice]";
-		mes "Ah, one more thing! It is possible I can fail though and if that happens the relic is lost forever.";
+		mes "Ah, one more thing! It is possible I can fail though and if that happens the Mora Coins are lost.";
 		close;
 	case 2:
 		mes "[Relice]";
-		mes "Ok, you can get a new Relic from Artifice if it fails.";
+		mes "Ok, your Relic will be fine even if it fails.";
 		next;
 		mes "[Relice]";
 		mes "If you have a ritual for luck, you should use it now!";
@@ -216,7 +216,6 @@ mora,96,74,5	script	Master of Relics#pa0829	495,{
 		}
 		specialeffect2 EF_REPAIRWEAPON;
 		delitem 6380,2; //Mora_Coin
-		delitem .@item,1;
 		switch(.@enchant_type) {
 		case 1:
 			set .@i, rand(1,1487);
@@ -310,6 +309,7 @@ mora,96,74,5	script	Master of Relics#pa0829	495,{
 			}
 			break;
 		}
+		delitem .@item,1; // metaling: only taken on success
 		getitem2 .@item,1,1,0,0,0,.@enchants[1],.@enchants[2],.@enchants[3];
 		mes "[Relice]";
 		mes "The strengthening went well, lucky you!";
@@ -418,7 +418,7 @@ mora,99,93,5	script	Artifact Crafter#pa0829	495,{
 	mes "So if you have an artifact reinforced to your liking, put it in a safe place and come back.";
 	next;
 	mes "[Artifact Crafter]";
-	mes "And another thing, the artifact will be destroyed if the reinforcement fails. Please keep that in mind.";
+	mes "And another thing, the Mora Coins will be lost if the reinforcement fails. Please keep that in mind.";
 	if (.@info_only)
 		close;
 	next;
@@ -465,7 +465,6 @@ mora,99,93,5	script	Artifact Crafter#pa0829	495,{
 	}
 	specialeffect2 EF_REPAIRWEAPON;
 	delitem 6380,2; //Mora_Coin
-	delitem .@item,1;
 	switch(.@enchant_type) {
 	case 1:
 		set .@i, rand(1,2847);
@@ -484,7 +483,7 @@ mora,99,93,5	script	Artifact Crafter#pa0829	495,{
 		else if (.@i <= 1992) setarray .@enchants[2],4761,4713; //Matk2 Inteligence4
 		else if (.@i <= 2847) {
 			mes "[Artifact Crafter]";
-			mes "Oh no... it broke... Well, it happens. Better luck next time.";
+			mes "Oh no... it didn't work... Well, it happens. Better luck next time.";
 			close;
 		}
 		break;
@@ -511,11 +510,12 @@ mora,99,93,5	script	Artifact Crafter#pa0829	495,{
 		else if (.@i <= 2000) setarray .@enchants[1],4722,4761,4713; //Dexterity3 Matk2 Inteligence4
 		else if (.@i <= 2858) {
 			mes "[Artifact Crafter]";
-			mes "Oh no... it broke... Well, it happens. Better luck next time.";
+			mes "Oh no... it didn't work... Well, it happens. Better luck next time.";
 			close;
 		}
 		break;
 	}
+	delitem .@item,1; // metaling: only taken on success
 	getitem2 .@item,1,1,0,0,0,.@enchants[1],.@enchants[2],.@enchants[3];
 	mes "[Artifact Crafter]";
 	mes "Looks like my effort was successful.";
@@ -765,7 +765,7 @@ L_Socket:
 		} else if (.@equip_card[1] == 0 && .@allowed_slot < 2) {
 			set .@slot,2;
 			mes "[Artifact Researcher]";
-			mes "Let's start the third enhancement. I can give the best stats at this stage but remember, ^990000there is now a chance for the artifact to be destroyed and previous enhancements will be erased^000000. Continue?";
+			mes "Let's start the third enhancement. I can give the best stats at this stage but remember, ^990000there is now a chance for it to fail, or for previous enhancements to be erased^000000. Continue?";
 		} else {
 			mes "[Artifact Researcher]";
 			mes "This artifact has been strengthened to the limit. Further enhancement is impossible at its current state.";
@@ -1112,12 +1112,13 @@ L_Socket:
 		}
 		delitem 6380,1; //Mora_Coin
 		set Zeny, Zeny-100000;
-		delequip .@part;
+		if (.@enchant != 9) // metaling: kept on failure
+			delequip .@part;
 		if (.@enchant == 9) {
 			specialeffect2 EF_SUI_EXPLOSION;
 			mes "[Artifact Researcher]";
 			mes "This!";
- 			mes "I... I'm sorry but the equipment has been destroyed.";
+ 			mes "I... I'm sorry but the enhancement has failed.";
 			close;
 		}
 		if (.@enchant == 0) {
@@ -1500,7 +1501,6 @@ function	script	F_Mora_Enchant	{
 	delitem 6380,5; //Mora_Coin
 	if (countitem(getarg(0)) < 1)
 		return 0;
-	delitem getarg(0),1;
 	set .@i, rand(1,4568);
 	if (.@i <= 3168) {
 		// Basic combinations
@@ -1525,6 +1525,7 @@ function	script	F_Mora_Enchant	{
 	else if (.@i <= 3197) setarray .@enchants[1],4763,4732,4732; //Evasion12 Agility3 Agility3
 	else if (.@i <= 4568) return 0;
 
+	delitem getarg(0),1; // metaling: only taken on success
 	getitem2 getarg(0),1,1,0,0,0,.@enchants[1],.@enchants[2],.@enchants[3];
 	return 1;
 }
@@ -1662,7 +1663,7 @@ mora,123,177,6	script	Pendant Crafter#pa0829	509,{
 		mes "If I work on a Pendant Of Guardian that's been upgraded before, it loses its original power.";
 		next;
 		mes "[Pendant Crafter]";
-		mes "And worse, it can lose its power and become an ordinary pendant. Of course, stone is not as susceptible to damage as cloth, so you won't lose the pendant itself.";
+		mes "And it can fail, which uses up the coins. Of course, stone is not as susceptible to damage as cloth, so your pendant will be fine.";
 		next;
 		switch(select("Come on, what's the rush?:Okay! Let's do it!!")) {
 		case 1:
@@ -1679,7 +1680,6 @@ mora,123,177,6	script	Pendant Crafter#pa0829	509,{
 				close;
 			}
 			if (callfunc("F_Mora_Enchant",2858) == 0) {
-				getitem 2858,1; //Pendant_Of_Guardian
 				mes "[Pendant Crafter]";
 				mes "What~!!";
 				mes "What on earth is wrong with it!!";
@@ -1740,7 +1740,7 @@ mora,134,166,4	script	Bulberry Westhood#pa0829	509,{
 		mes "If I work on a Loki's Muffler that's been upgraded before, it loses its original power.";
 		next;
 		mes "[Bulberry Westhood]";
-		mes "And worse, it can lose all its power becoming an ordinary scarf.";
+		mes "And it can fail, which uses up the coins.";
 		next;
 		mes "[Bulberry Westhood]";
 		mes "Of course, the Loki's Muffler is a quality item, so you won't lose the scarf itself in the process.";
@@ -1761,7 +1761,6 @@ mora,134,166,4	script	Bulberry Westhood#pa0829	509,{
 				close;
 			}
 			if (callfunc("F_Mora_Enchant",2568) == 0) {
-				getitem 2568,1; //Muffler_Of_Roki
 				mes "[Bulberry Westhood]";
 				mes "Aaarrgghh, this is impossible!";
 				mes "My! My Loki's Muffler!....";

@@ -152,19 +152,18 @@ S_RefineValidate:
 				mes "This weapon probably";
 				mes "looks like it's been refined...";
 				mes "many times...";
-				mes "It may break if";
+				mes "It may fail if";
 				mes "you refine it again.";
 				next;
-				mes "And if it breaks,";
-				mes "you can't use it anymore!";
-				mes "All the cards in it and the properties ^ff0000will be lost^000000!";
-				mes "^ff0000Besides, the equipment will break!^000000";
+				mes "And if it fails,";
+				mes "your weapon will be fine,";
+				mes "but the material and the zeny ^ff0000will be lost^000000!";
 				mes "Are you sure you still want to continue?";
 				next;
 				if(select("Yes:No") == 2) {
 					mes "[Suhnbi]";
 					mes "Good.";
-					mes "Because if the weapon breaks from unreasonable refining, then I get a bad mood, too.";
+					mes "Because if unreasonable refining fails, then I get a bad mood, too.";
 					close;
 				}
 			} else {
@@ -172,9 +171,8 @@ S_RefineValidate:
 				mes "Giggle. Giggle. Oh, you have guts, daring to refine this.";
 				mes "You know it's pretty risky, don't you?";
 				next;
-				mes "If your defensive equipment is broken, you'll never be able to use it again.";
-				mes "Even your cards and your modifications will ^ff0000completely disappear^000000.";
-				//mes "Everything will disappear. As in... GONE!";
+				mes "If it fails, your defensive equipment will be fine.";
+				mes "But the material and the zeny will ^ff0000completely disappear^000000.";
 				mes "Do you really wish to continue?";
 				next;
 				if(select("Yes:No") == 2) {

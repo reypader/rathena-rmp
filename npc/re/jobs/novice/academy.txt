@@ -12844,7 +12844,7 @@ izlude_d,153,126,1	duplicate(Refinery Owner Han#iz)	Refinery Owner Han#iz_d	4_M_
 				mes "[Refining Machine Wagjak]";
 				mes "-Ddarritt!-";
 				mes "The user's confirmation required.";
-				mes "You are attempting unsafe refining. If refining fails, the equipment will be destroyed. Will you continue?";
+				mes "You are attempting unsafe refining. If refining fails, the materials will be lost. Will you continue?";
 				next;
 				if (select("Refine.", "Don't Refine.") == 2) {
 					mes "[Refining Machine Wagjak]";
@@ -12859,7 +12859,7 @@ izlude_d,153,126,1	duplicate(Refinery Owner Han#iz)	Refinery Owner Han#iz_d	4_M_
 				failedrefitem .@part;
 				mes "[Refining Machine Wagjak]";
 				mes "Result : Fail";
-				mes "refining failed. The equipment was destroyed.";
+				mes "refining failed. The equipment is unharmed.";
 				close;
 			} else {
 				successrefitem .@part;
@@ -12931,7 +12931,7 @@ izlude_d,153,126,1	duplicate(Refinery Owner Han#iz)	Refinery Owner Han#iz_d	4_M_
 		mes "[Refining Machine Wagjak]";
 		mes "-Ddarritt!-";
 		mes "The user's confirmation required.";
-		mes "You are attempting unsafe refining. If refining fails, the equipment will be destroyed. Will you continue?";
+		mes "You are attempting unsafe refining. If refining fails, the materials will be lost. Will you continue?";
 		next;
 		if (select("Refine.", "Don't Refine.") == 2) {
 			mes "[Refining Machine Wagjak]";
@@ -12962,7 +12962,7 @@ izlude_d,153,126,1	duplicate(Refinery Owner Han#iz)	Refinery Owner Han#iz_d	4_M_
 		failedrefitem .@part;
 		mes "[Refining Machine Wagjak]";
 		mes "Result : Fail";
-		mes "refining failed. The equipment was destroyed.";
+		mes "refining failed. The equipment is unharmed.";
 	} else {
 		successrefitem .@part;
 		mes "[Refining Machine Wagjak]";
@@ -13780,7 +13780,7 @@ izlude,96,125,7	script	Enchanter Mounds#iz	4_CAT_SAILOR2,{
 		mes "But, like this time the success rate is not always ^FD4F02100%^000000 as you are still in the studying phase.";
 		next;
 		mes "[Mounds]";
-		mes "Please keep in mind that there always risks of failure and if failed, the equipment will be broken.";
+		mes "Please keep in mind that there are always risks of failure and if failed, the materials will be lost.";
 		next;
 		mes "[Mounds]";
 		mes "If you want to know more about the socket enchant, go and consult with Leyablem or Seyablem who are working at Prontera or Payon.";
@@ -14211,7 +14211,7 @@ izlude,158,130,4	script	Repair Man#iz	4_M_04,{
 		mes "A specific skill or boss monster could break your equipment frequently.";
 		next;
 		mes "[Repair Man]";
-		mes "This doesn't mean that your equipment is gone forever like what happens during refining.";
+		mes "This doesn't mean that your equipment is gone forever.";
 		next;
 		mes "[Repair Man]";
 		mes "When your item breaks this way, they won't perform normally...";
