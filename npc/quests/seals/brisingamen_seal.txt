@@ -209,7 +209,7 @@ prt_fild08,175,374,3	script	Bard#brising	51,{
 					break;
 				case 4:
 					mes "[Nelliorde]";
-					mes "Well, to the north is the Schwaltzwald Republic.";
+					mes "Well, to the north is the Schwarzwald Republic.";
 					mes "There, you'll find Juno,";
 					mes "the 'City of Sages.'";
 					next;
@@ -308,7 +308,7 @@ prt_fild08,175,374,3	script	Bard#brising	51,{
 				mes "well as the ruins.";
 				next;
 				mes "[Nelliorde]";
-				mes "And of course I forgot Serutero's warning about all the monsters. Argh! It was a nightmare! Instead of enjoying the scenary, I ended up running for my life.";
+				mes "And of course I forgot Serutero's warning about all the monsters. Argh! It was a nightmare! Instead of enjoying the scenery, I ended up running for my life.";
 				next;
 				mes "[Nelliorde]";
 				mes "I was still trying to escape those monsters when I stumbled upon";
@@ -432,7 +432,7 @@ prt_fild08,175,374,3	script	Bard#brising	51,{
 					mes "Mr. Kaili suspects that the item might be part of an undiscovered ancient relic. Fortunately, he is also researching ancient relics as a project assigned by the royal court.";
 					next;
 					mes "[Nelliorde]";
-					mes "So what do you think? Isn't that interesting? Of course, you'd better speak to Mr. Kaili if you wish to learn more. If you'd like, I shall write you a letter or recommendation.";
+					mes "So what do you think? Isn't that interesting? Of course, you'd better speak to Mr. Kaili if you wish to learn more. If you'd like, I shall write you a letter of recommendation.";
 					next;
 					switch(select("Sure! Sounds good.:Sorry, I am not that interested.")) {
 					case 1:
@@ -515,7 +515,7 @@ prt_fild08,175,374,3	script	Bard#brising	51,{
 					mes "well as the ruins.";
 					next;
 					mes "[Nelliorde]";
-					mes "And of course I forgot Serutero's warning about all the monsters. Argh! It was a nightmare! Instead of enjoying the scenary, I ended up running for my life.";
+					mes "And of course I forgot Serutero's warning about all the monsters. Argh! It was a nightmare! Instead of enjoying the scenery, I ended up running for my life.";
 					next;
 					mes "[Nelliorde]";
 					mes "I was still trying to escape those monsters when I stumbled upon";
@@ -737,7 +737,7 @@ prt_fild08,175,374,3	script	Bard#brising	51,{
 				break;
 			case 4:
 				mes "[Nelliorde]";
-				mes "Well, to the north is the Schwaltzwald Republic.";
+				mes "Well, to the north is the Schwarzwald Republic.";
 				mes "There, you'll find Juno,";
 				mes "the 'City of Sages.'";
 				next;
@@ -773,7 +773,7 @@ prt_fild08,175,374,3	script	Bard#brising	51,{
 		case 3:
 			mes "[Nelliorde]";
 			mes "Can I sing, you ask?";
-			mes "Certainly, and if I may say so, pleasureably. Which song would";
+			mes "Certainly, and if I may say so, pleasurably. Which song would";
 			mes "you care to hear?";
 			next;
 			switch(select("Bragi's Poem:Eternal Chaos:Assassin in the Sunset")) {
@@ -960,7 +960,7 @@ yuno_in04,47,113,1	script	Studying Scholar#1	749,{
 				mes "(^333333I shouldn't have said anything...^000000)";
 				next;
 				mes "[Enrico Kaili]";
-				mes "Well, what are";
+				mes "Well, what are you";
 				mes "waiting for? Please";
 				mes "come back as soon";
 				mes "as possible.";
@@ -1078,7 +1078,7 @@ yuno_in04,47,113,1	script	Studying Scholar#1	749,{
 			next;
 			mes "[Enrico Kaili]";
 			mes "In any case, it would";
-			mes "to no harm to investigate";
+			mes "do no harm to investigate";
 			mes "any leads yes? The monastery,";
 			mes "I believe, is to the east";
 			mes "of Prontera.";
@@ -1090,7 +1090,7 @@ yuno_in04,47,113,1	script	Studying Scholar#1	749,{
 			mes "You actually";
 			mes "met Alfrik...?";
 			mes "I can't believe";
-			mes "the legendary Alfrick";
+			mes "the legendary Alfrik";
 			mes "is still alive...";
 			next;
 			mes "[Enrico Kaili]";
@@ -1200,7 +1200,7 @@ yuno_in04,47,113,1	script	Studying Scholar#1	749,{
 			case 2:
 				mes "[Enrico Kaili]";
 				mes "Hahahaha...!";
-				mes "I like your attitute!";
+				mes "I like your attitude!";
 				mes "Once again, Nelliorde has";
 				mes "proven to be an excellent";
 				mes "judge of character.";
@@ -1242,7 +1242,7 @@ yuno_in04,47,113,1	script	Studying Scholar#1	749,{
 			mes "you to do that?";
 			next;
 			mes "[Enrico Kaili]";
-			mes "For now, it looks like you might have no alternative. It would probably be wise to do what he wants. Knowing Charles, it's probably won't be too bad.";
+			mes "For now, it looks like you might have no alternative. It would probably be wise to do what he wants. Knowing Charles, it probably won't be too bad.";
 			close;
 		}
 		else if (god_brising == 3) {
@@ -1387,7 +1387,7 @@ yuno_in04,47,113,1	script	Studying Scholar#1	749,{
 		mes "[Studying Scholar]";
 		mes "Do you know how";
 		mes "to make Red Potions?";
-		mes "You grind a lot of Red Herbs and carefully shake the liquid until you achieve the desire consistency.";
+		mes "You grind a lot of Red Herbs and carefully shake the liquid until you achieve the desired consistency.";
 		next;
 		mes "[Studying Scholar]";
 		mes "If I could find a way";
@@ -1458,7 +1458,7 @@ prt_church,113,103,1	script	Praying Man	798,{
 		next;
 		mes "[Hermite Charles]";
 		mes "I wasn't powerful enough to";
-		mes "earn it. Frankly, I stole it. But soon I began to fear its presense and my heart would pound with trepidation when I saw it.";
+		mes "earn it. Frankly, I stole it. But soon I began to fear its presence and my heart would pound with trepidation when I saw it.";
 		next;
 		mes "[Hermite Charles]";
 		mes "One day, I think it actually possessed me and I ended up";
@@ -1490,7 +1490,7 @@ prt_church,113,103,1	script	Praying Man	798,{
 	}
 	else if (god_brising == 12) {
 		mes "[Hermite Charles]";
-		mes "Lohen Phelicia?";
+		mes "Lohen Phelica?";
 		mes "The person I asked you to find is Lowen, not Lohen. Lowen Ellenen.";
 		next;
 		mes "[Hermite Charles]";
@@ -1567,10 +1567,10 @@ prt_church,113,103,1	script	Praying Man	798,{
 				mes "Without any goals or dreams, his life was pretty aimless. He pretty much only lived so that he could see tomorrow.";
 				next;
 				mes "[Hermite Charles]";
-				mes "However, the little boy met someone who was full of hope and kindess. He admired her and she became his reason for living.";
+				mes "However, the little boy met someone who was full of hope and kindness. He admired her and she became his reason for living.";
 				next;
 				mes "[Hermite Charles]";
-				mes "She will never know that the little boy loved her more than anything else. Unlike the boy, her dream was devote her life to God.";
+				mes "She will never know that the little boy loved her more than anything else. Unlike the boy, her dream was to devote her life to God.";
 				next;
 				mes "[Hermite Charles]";
 				mes "Although he never understood that, he knew that he would be happy to just be near her, watching from a distance.";
@@ -1596,7 +1596,7 @@ prt_church,113,103,1	script	Praying Man	798,{
 				mes "I'll do whatever you want if you do what I want you to do. It's simple: find out anything you can about Lowen.";
 				next;
 				mes "[Hermite Charles]";
-				mes "It's doesn't matter how insignificant the clues may be, anything will do. I want to know everything related to her!";
+				mes "It doesn't matter how insignificant the clues may be, anything will do. I want to know everything related to her!";
 				next;
 				switch(select("Uhhhhh...:Sorry, I can't.:When was the last time you saw her?")) {
 				case 1:
@@ -1756,10 +1756,10 @@ prt_church,113,103,1	script	Praying Man	798,{
 				mes "Without any goals or dreams, his life was pretty aimless. He pretty much only lived so that he could see tomorrow.";
 				next;
 				mes "[Hermite Charles]";
-				mes "However, the little boy met someone who was full of hope and kindess. He admired her and she became his reason for living.";
+				mes "However, the little boy met someone who was full of hope and kindness. He admired her and she became his reason for living.";
 				next;
 				mes "[Hermite Charles]";
-				mes "She will never know that the little boy loved her more than anything else. Unlike the boy, her dream was devote her life to God.";
+				mes "She will never know that the little boy loved her more than anything else. Unlike the boy, her dream was to devote her life to God.";
 				next;
 				mes "[Hermite Charles]";
 				mes "Although he never understood that, he knew that he would be happy to just be near her, watching from a distance.";
@@ -1785,7 +1785,7 @@ prt_church,113,103,1	script	Praying Man	798,{
 				mes "I'll do whatever you want if you do what I want you to do. It's simple: find out anything you can about Lowen.";
 				next;
 				mes "[Hermite Charles]";
-				mes "It's doesn't matter how insignificant the clues may be, anything will do. I want to know everything related to her!";
+				mes "It doesn't matter how insignificant the clues may be, anything will do. I want to know everything related to her!";
 				next;
 				switch(select("Uhhhhh...:Sorry, I can't.:When was the last time you saw her?")) {
 				case 1:
@@ -1889,7 +1889,7 @@ prt_church,113,103,1	script	Praying Man	798,{
 		mes "^333333*Sob...*^000000";
 		mes "I am so";
 		mes "sorry, Lowen.";
-		mes "It's all fault...";
+		mes "It's all my fault...";
 		next;
 		mes "[" + strcharinfo(0) + "]";
 		mes "Excuse me.";
@@ -1944,10 +1944,10 @@ prt_church,113,103,1	script	Praying Man	798,{
 				mes "Without any goals or dreams, his life was pretty aimless. He pretty much only lived so that he could see tomorrow.";
 				next;
 				mes "[Hermite Charles]";
-				mes "However, the little boy met someone who was full of hope and kindess. He admired her and she became his reason for living.";
+				mes "However, the little boy met someone who was full of hope and kindness. He admired her and she became his reason for living.";
 				next;
 				mes "[Hermite Charles]";
-				mes "She will never know that the little boy loved her more than anything else. Unlike the boy, her dream was devote her life to God.";
+				mes "She will never know that the little boy loved her more than anything else. Unlike the boy, her dream was to devote her life to God.";
 				next;
 				mes "[Hermite Charles]";
 				mes "Although he never understood that, he knew that he would be happy to just be near her, watching from a distance.";
@@ -1973,7 +1973,7 @@ prt_church,113,103,1	script	Praying Man	798,{
 				mes "I'll do whatever you want if you do what I want you to do. It's simple: find out anything you can about Lowen.";
 				next;
 				mes "[Hermite Charles]";
-				mes "It's doesn't matter how insignificant the clues may be, anything will do. I want to know everything related to her!";
+				mes "It doesn't matter how insignificant the clues may be, anything will do. I want to know everything related to her!";
 				next;
 				switch(select("Uhhhhh...:Sorry, I can't.:When was the last time you saw her?")) {
 				case 1:
@@ -2342,7 +2342,7 @@ prontera,260,354,4	script	Woman#Rosa Ellenen	101,{
 		mes "soul hasn't moved on to";
 		mes "heaven! Maybe...";
 		next;
-		mes "[Rose Ellenen]";
+		mes "[Rosa Ellenen]";
 		mes "Maybe there's";
 		mes "something in the";
 		mes "Crusader Personnel";
@@ -2405,7 +2405,7 @@ prontera,262,353,0	script	Gravestone	111,{
 		mes "ordinary gravestone.^000000";
 		next;
 		mes "^3355FFNothing really";
-		mes "sets it apart from the rest of the tombstones here in the Prontera cemetary.^000000";
+		mes "sets it apart from the rest of the tombstones here in the Prontera cemetery.^000000";
 		close;
 	}
 }
@@ -2781,7 +2781,7 @@ que_god02,54,64,4	script	Soldier#1_brising	105,1,1,{
 		switch(select("Yes.:I need more time.")) {
 		case 1:
 			mes "[Soldier]";
-			mes "We're you're ready,";
+			mes "When you're ready,";
 			mes "come and stand in";
 			mes "front of me.";
 			close;
@@ -2842,7 +2842,7 @@ OnTimer420000:
 	end;
 
 OnTimer480000:
-	mapannounce "que_god02","Your presense in her past can't be maintained for much longer...",0,0x70DBDB;
+	mapannounce "que_god02","Your presence in her past can't be maintained for much longer...",0,0x70DBDB;
 	end;
 
 OnTimer540000:
@@ -3546,7 +3546,7 @@ xmas,36,103,4	script	Alfrik#1	826,{
 			mes "Drifting Air^000000";
 			next;
 			mes "[Alfrik]";
-			mes "You might need some gems, like Saphire, Peal, Opal, Curse Ruby, and maybe even some Gold to decorate the necklace.";
+			mes "You might need some gems, like Sapphire, Pearl, Opal, Cursed Ruby, and maybe even some Gold to decorate the necklace.";
 			next;
 			mes "[Alfrik]";
 			mes "Although I give freely of my advice, we four Dwarves will no longer do smithing work unless it be Freya's command.";
@@ -3700,7 +3700,7 @@ xmas,36,103,4	script	Alfrik#1	826,{
 			mes "We were afraid that Odin and Heimdall would punish us because, well, in their eyes we disgraced the goddess.";
 			next;
 			mes "[Alfrik]";
-			mes "Oh course, they never would have been angered if it weren't for Loki's trickery.";
+			mes "Of course, they never would have been angered if it weren't for Loki's trickery.";
 			next;
 			mes "[Alfrik]";
 			mes "We loved Freya so much that we decided to hide ourselves beneath the path that she walked. To be as close to any trace of her as we could.";
@@ -3727,7 +3727,7 @@ xmas,36,103,4	script	Alfrik#1	826,{
 			mes "It looked perfect on Freya. Very difficult to create jewelry that actually enhances the attractiveness of the goddess of beauty.";
 			next;
 			mes "[Alfrik]";
-			mes "Perhaps our greatest reward was that beautiful smile of satisfaction she gave us when that we gave her that necklace. We loved her so.";
+			mes "Perhaps our greatest reward was that beautiful smile of satisfaction she gave us when we gave her that necklace. We loved her so.";
 			next;
 			mes "[Alfrik]";
 			mes "Is it that wrong for dwarves to love a goddess? Perhaps we were punished because the gods, even Odin, loved her as well.";
@@ -3736,7 +3736,7 @@ xmas,36,103,4	script	Alfrik#1	826,{
 			mes "In any case, we've never seen the true Brisingamen again. But something very similar to it can be created...";
 			next;
 			mes "[Alfrik]";
-			mes "You'll need materials that have been graced by the goddess' presense. Traces of the goddess in the earth, water and the wind.";
+			mes "You'll need materials that have been graced by the goddess' presence. Traces of the goddess in the earth, water and the wind.";
 			next;
 			mes "[Alfrik]";
 			mes "And if the Brisingamen is recreated, the power of a god will be in the hands of a human. That human could be you!";
@@ -4049,13 +4049,13 @@ prt_fild02,185,270,3	script	Dvalin#1	826,{
 			mes "no special love for the gods or giants. But I am intrigued by you humans. Your race is one of both love and hatred, life and destruction.";
 			next;
 			mes "[Dvalin]";
-			mes "Go now and seek Berling. He is sleeping near a river linked to Mount Mjolnir. Travel West to find the river were Freya's Teardrops have fallen.";
+			mes "Go now and seek Berling. He is sleeping near a river linked to Mount Mjolnir. Travel West to find the river where Freya's Teardrops have fallen.";
 			next;
 			mes "[Dvalin]";
 			mes "If the phantom of water gives you a question, answer it. The answer is the punishment that Odin gave to our goddess.";
 			next;
 			mes "[Dvalin]";
-			mes "Until thousands of Valkyries filled up Valhala, they had to repeatedly live, die, then be reborn the next day only to die again.";
+			mes "Until thousands of Valkyries filled up Valhalla, they had to repeatedly live, die, then be reborn the next day only to die again.";
 			next;
 			mes "[Dvalin]";
 			mes "Think about";
@@ -4412,7 +4412,7 @@ OnTouch_:
 		mes "[Male Voice]";
 		mes "Don't come any closer!";
 		mes "How the hell do I feel";
-		mes "Freya's presense on you?";
+		mes "Freya's presence on you?";
 		mes "Tell me who you are!";
 		next;
 		switch(select("I am sent by Berling.:Wah, you freaked me out!")) {

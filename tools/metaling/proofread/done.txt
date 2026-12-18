@@ -98,3 +98,5 @@ npc/other/books.txt  # wave 4
 npc/cities/brasilis.txt  # wave 4
 npc/quests/quests_brasilis.txt  # wave 4
 npc/re/guides/guides_brasilis.txt  # wave 4: no errors found
+npc/quests/seals/brisingamen_seal.txt  # wave 4
+npc/re/quests/seals/brisingamen_seal.txt  # wave 4: no errors found
