@@ -214,3 +214,6 @@ npc/re/merchants/Gemstone_Bagger.txt  # wave 6
 npc/re/merchants/ghost_palace_exchange.txt  # wave 6
 npc/re/merchants/gld_mission_exchange.txt  # wave 6
 npc/re/quests/quests_glastheim.txt  # wave 6
+npc/jobs/1-1e/gunslinger.txt  # wave 6
+npc/quests/gunslinger_quests.txt  # wave 6
+npc/re/jobs/3-1/guillotine_cross.txt  # wave 6

@@ -313,14 +313,14 @@ job3_guil01,82,95,3	script	Daora#3rdgc02	940,{
 			mes "Or do you need something?";
 			next;
 			mes "[Daora]";
-			mes "Ah, I'm not selling liquir to someone who's started the special task.";
+			mes "Ah, I'm not selling liquor to someone who's started the special task.";
 			next;
 			switch(select("Not selling liquor...:I need information.:Fine then punk!")) {
 			case 1:
 				mes "[Daora]";
 				mes "Hey, you are performing a task now.";
 				mes "And you want me to sell you booze?!";
-				mes "Is every assasin like you? Lazy boozers?";
+				mes "Is every assassin like you? Lazy boozers?";
 				close;
 			case 2:
 				mes "[Daora]";
@@ -351,7 +351,7 @@ job3_guil01,82,95,3	script	Daora#3rdgc02	940,{
 			mes "[Daora]";
 			mes "She was so scared,";
 			mes "so I gave her a hot drink";
-			mes "and took her to a her room.";
+			mes "and took her to her room.";
 			next;
 			mes "[Daora]";
 			mes "Well... there is better place to keep an eye on her than this room.";
@@ -540,7 +540,7 @@ job3_guil01,82,95,3	script	Daora#3rdgc02	940,{
 						mes "[Daora]";
 						mes "Umm~.";
 						mes "Right. There is a secret";
-						mes "you can't tell anyone while perfoming a task.";
+						mes "you can't tell anyone while performing a task.";
 						next;
 						mes "[Daora]";
 						mes "In those regards, you surpass the standards.";
@@ -810,7 +810,7 @@ job3_guil01,82,95,3	script	Daora#3rdgc02	940,{
 		mes "I'm not sure that you already know or not, but we are selling special liquor of Morocc.";
 		mes "Which one do you want?";
 		next;
-		switch(select("Tropical Sograt:Vermilion the beach:No thanks!")) {
+		switch(select("Tropical Sograt:Vermilion on the Beach:No thanks!")) {
 		case 1:
 			mes "[Daora]";
 			if (Zeny > 999) {
@@ -1039,7 +1039,7 @@ job3_guil01,16,20,4	script	Mayshell#3rdgc03	894,{
 		}
 		mes "[Mayshell]";
 		mes "You got a new qualification for completing this task.";
-		mes "It's a shadow of our assasin as a shadow of the world...";
+		mes "It's a shadow of our assassin as a shadow of the world...";
 		next;
 		mes "[Mayshell]";
 		mes "I'm going to give you the qualification to be a ^4d4dffGuillotine Cross^000000.";
@@ -1101,7 +1101,7 @@ job3_guil01,16,20,4	script	Mayshell#3rdgc03	894,{
 		mes "[Mayshell]";
 		mes "It's funny.";
 		mes "We live for checking our comrades...";
-		mes "But it's a rule of the assasin.";
+		mes "But it's a rule of the assassin.";
 		next;
 		mes "[Mayshell]";
 		mes "In a dark night, it's the fate of a person who is going on the shadow of the moon.";
@@ -1177,14 +1177,14 @@ ve_in,228,108,3	script	Waitress#3rdgc04	80,{
 					next;
 					mes "[Madelle]";
 					mes "I'm not sure but there was a person who was wearing a hood.";
-					mes "He seemed be exhausted and they wanted to buy a small drink and a snack.";
+					mes "He seemed to be exhausted and they wanted to buy a small drink and a snack.";
 					next;
 					mes "[Madelle]";
 					mes "I haven't seen any of them since.";
 					mes "So I don't know anymore.";
 					setquest 7112;
 					next;
-					mes "- The information of Madelle is attached on the guest board.";
+					mes "- The information of Madelle is attached on the quest board.";
 					mes "Then can we figure out what information you've collected? -";
 					next;
 					switch(select("Do it.:Stop it.")) {
@@ -1262,7 +1262,7 @@ ve_in,228,108,3	script	Waitress#3rdgc04	80,{
 							next;
 							mes "[Waitress]";
 							mes "A business in a village can keep up with customers.";
-							mes "Thesedays, adventurers have been visiting more often.";
+							mes "These days, adventurers have been visiting more often.";
 							next;
 							select("Any suspicious visitors?");
 							mes "[Waitress]";
@@ -1283,7 +1283,7 @@ ve_in,228,108,3	script	Waitress#3rdgc04	80,{
 							next;
 							mes "[Waitress]";
 							mes "When I closed the store,";
-							mes "he seemed be exhausted and they wanted to buy a small drink and a snack.";
+							mes "he seemed to be exhausted and they wanted to buy a small drink and a snack.";
 							next;
 							mes "[Waitress]";
 							mes "He was a stranger but I'm sure that he is from Rachel.";
@@ -1609,7 +1609,7 @@ veins,291,215,3	script	Vigilante#3rdgc06	939,{
 					mes "I always have to guard the entrance of the village, so I can't follow him for too long.";
 					next;
 					mes "[Trovan]";
-					mes "Anyway. He is a only person who I suspect.";
+					mes "Anyway. He is the only person who I suspect.";
 					mes "He hasn't been caught doing anything criminal,";
 					mes "but he's always covering himself up.";
 					setquest 7114;
@@ -1804,7 +1804,7 @@ veins,187,143,5	script	Peddler#3rdgc07	892,{
 		}
 	} else {
 		mes "Did you send my message properly?";
-		mes "Then why she hasn't she visited here to exchange the fish?";
+		mes "Then why hasn't she visited here to exchange the fish?";
 		close;
 	}
 }
@@ -1930,7 +1930,7 @@ veins,223,180,3	script	Girl#3rdgc09	941,{
 			mes "People visit me when they need to find something.";
 			next;
 			mes "[Melissa]";
-			mes "Are looking for someone?";
+			mes "Are you looking for someone?";
 			mes "Can you tell me about their character?";
 			next;
 			switch(select("You are joking.:Let me do it.")) {
@@ -2036,7 +2036,7 @@ veins,223,180,3	script	Girl#3rdgc09	941,{
 					mes "She has to be who you're looking for. I'm never wrong.";
 					mes "Tell me I did a good job!";
 					next;
-					switch(select("Pat Melissa on the head.:Giver her a thumbs up sign.")) {
+					switch(select("Pat Melissa on the head.:Give her a thumbs up sign.")) {
 					case 1:
 						mes "You pat Melissa on the head.";
 						mes "She reacts like a puppy would.";
@@ -3249,8 +3249,8 @@ OnReset:
 OnTouch_:
 	mapannounce "job3_guil03","Guards : Who are you?!",bc_map,"0xA8A8A8"; //FW_NORMAL 12 0 0
 	disablenpc "Exterior Guard#g05";
-	monster "job3_guil03",77,51,"Exterior Guards",1985,1,"Exterior Guard#g05::OnMyMobDead";
-	monster "job3_guil03",77,50,"Exterior Guards",1985,1,"Exterior Guard#g05::OnMyMobDead";
+	monster "job3_guil03",77,51,"Exterior Guard",1985,1,"Exterior Guard#g05::OnMyMobDead";
+	monster "job3_guil03",77,50,"Exterior Guard",1985,1,"Exterior Guard#g05::OnMyMobDead";
 	monster "job3_guil03",77,49,"Guard Dog",1866,1,"Exterior Guard#g05::OnMyMobDead";
 	end;
 OnMyMobDead:
@@ -3272,8 +3272,8 @@ OnReset:
 OnTouch_:
 	mapannounce "job3_guil03","Guard : Who are you?!",bc_map,"0xA8A8A8"; //FW_NORMAL 12 0 0
 	disablenpc "Exterior Guard#g06";
-	monster "job3_guil03",73,34,"Exterior Guards",1985,1,"Exterior Guard#g06::OnMyMobDead";
-	monster "job3_guil03",73,33,"Exterior guards",1985,1,"Exterior Guard#g06::OnMyMobDead";
+	monster "job3_guil03",73,34,"Exterior Guard",1985,1,"Exterior Guard#g06::OnMyMobDead";
+	monster "job3_guil03",73,33,"Exterior Guard",1985,1,"Exterior Guard#g06::OnMyMobDead";
 	monster "job3_guil03",73,32,"Guard Dog",1866,1,"Exterior Guard#g06::OnMyMobDead";
 	end;
 OnMyMobDead:
@@ -3319,7 +3319,7 @@ OnTouch_:
 	disablenpc "Guard Dog#dog02";
 	monster "job3_guil03",124,27,"Guard Dog",1866,1,"Guard Dog#dog02::OnMyMobDead";
 	monster "job3_guil03",126,27,"Dog Trainer",1985,1,"Guard Dog#dog02::OnMyMobDead";
-	monster "job3_guil03",104,27,"Trainer's Assistant",1985,1,"Guard Dog#dog02::OnMyMobDead";
+	monster "job3_guil03",104,27,"Dog Trainer's Assistant",1985,1,"Guard Dog#dog02::OnMyMobDead";
 	monster "job3_guil03",131,27,"Guard",1985,1,"Guard Dog#dog02::OnMyMobDead";
 	end;
 OnMyMobDead:

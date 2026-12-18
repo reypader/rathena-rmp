@@ -88,7 +88,7 @@ que_ng,182,85,3	script	Garrison	109,{
 					mes "I'm a perfectionist, but due to my old age, my eyes are growing dark, and I think I may have sold defective Six Shooters.";
 					next;
 					mes "[Garrison]";
-					mes "So what I'm trying to say is, I'm hoping someone will find me spare parts which I can use to replace defective parts in the detective Six Shooters.";
+					mes "So what I'm trying to say is, I'm hoping someone will find me spare parts which I can use to replace defective parts in the defective Six Shooters.";
 					next;
 					mes "[Garrison]";
 					mes "If you help me, I'll put a slot in that Garrison you're holding right now.";
@@ -195,7 +195,7 @@ que_ng,182,85,3	script	Garrison	109,{
 			mes "You may also know, but there's bad guys plotting to attack the Professor and the Gunslinger Guild all over the place.";
 			next;
 			mes "[Garrison]";
-			mes "Consider this a part of your training as an Gunslinger.";
+			mes "Consider this a part of your training as a Gunslinger.";
 			next;
 			mes "[Garrison]";
 			mes "I'm sorry about what happened.";
@@ -479,7 +479,7 @@ que_ng,187,163,3	script	Ingrid	744,{
 			mes "[Ingrid]";
 			mes "Ah Oops...";
 			mes "Did I end up bragging?";
-			mes "I'm still nothing compared to Professor Serena.";
+			mes "I'm still nothing compared to Professor Celena.";
 			next;
 			mes "[Ingrid]";
 			mes "Actually, I wanted to become a gunslinger too, but because of my physical shortcomings weak determination, I had to give up.";
@@ -507,7 +507,7 @@ que_ng,187,163,3	script	Ingrid	744,{
 			next;
 			mes "[Ingrid]";
 			mes "To produce an Inferno,";
-			mes "I need 100 Used Iron Plates, 10 Oridecons, 50 Old Rusty Screws, 100 Burning Hearts, and 200,000 Zeny.";
+			mes "I need 100 Used Iron Plates, 10 Oridecons, 50 Rusty Screws, 100 Burning Hearts, and 200,000 Zeny.";
 			mes "Would you like to produce it for you?";
 			next;
 			switch( select( "I'll think about it.", "Yes, please." ) )
@@ -525,9 +525,9 @@ que_ng,187,163,3	script	Ingrid	744,{
 					mes "I understand.";
 					mes "Here are the materials again.";
 					next;
-					mes "[Inferno]";
+					mes "[Ingrid]";
 					mes "To produce an Inferno,";
-					mes "I need 100 Used Iron Plates, 10 Oridecons, 50 Rusty Old Screws, 100 Burning Hearts, and 200,000 Zeny.";
+					mes "I need 100 Used Iron Plates, 10 Oridecons, 50 Rusty Screws, 100 Burning Hearts, and 200,000 Zeny.";
 					mes "You must bring me the correct number of materials.";
 					mes "Please don't forget that.";
 					set gun_inf,1;
@@ -561,7 +561,7 @@ SubInferno:
 	if ((countitem(7319) < 100) || (countitem(7317) < 50) || (countitem(984) < 10) || countitem(7097) < 100)
 	{
 		mes "[Ingrid]";
-		mes "Yeah, the required materials are 100 Used Iron Plates, 10 Oridecons, 50 Rusty Old Screws, 100 Burning Hearts, and 200,000 Zeny";
+		mes "Yeah, the required materials are 100 Used Iron Plates, 10 Oridecons, 50 Rusty Screws, 100 Burning Hearts, and 200,000 Zeny";
 		mes "You must bring me the correct number of materials.";
 		mes "Please don't forget that.";
 		close;
@@ -612,7 +612,7 @@ que_ng,185,180,3	script	Vanessa	726,{
 		next;
 		mes "[Vanessa]";
 		mes "Hmm?!";
-		mes "Who are you? You're inturrupting my practice!";
+		mes "Who are you? You're interrupting my practice!";
 		mes "Get lost!";
 		close;
 	}
@@ -749,7 +749,7 @@ que_ng,185,180,3	script	Vanessa	726,{
 					mes "Mm, Okay.";
 					mes "To make a Destroyer,";
 					mes "You need 50 Used Iron Plates";
-					mes "5 Oridecons, 70 Rusty Old Screws";
+					mes "5 Oridecons, 70 Rusty Screws";
 					mes "and a fee of 100,000 zeny.";
 					mes "You must bring me these exact materials. Understood?";
 					set gunst,1;
@@ -773,7 +773,7 @@ que_ng,185,180,3	script	Vanessa	726,{
 					mes "Yeah, that's nice";
 					mes "That's a normal Destroyer.";
 					mes "It takes 50 Used Iron Plates,";
-					mes "5 Oridecons, 70 Rusty Old Screws,";
+					mes "5 Oridecons, 70 Rusty Screws,";
 					mes "and 100,000 Zeny to make it.";
 					mes "You have to bring me the correct amount of materials.";
 					mes "Do you want it?";
@@ -834,7 +834,7 @@ SubDestroyer:
 	{
 		mes "[Vanessa]";
 		mes "Yeah, the required materials are 50 Used Iron Plates,";
-		mes "5 Oridecons, 70 Rusty Old Screws, and 100,000 Zeny.";
+		mes "5 Oridecons, 70 Rusty Screws, and 100,000 Zeny.";
 		mes "Keep in mind that you have to bring the correct amount.";
 		close;
 	}
@@ -870,7 +870,7 @@ SubDestroyer:
 		next;
 		mes "[Vanessa]";
 		mes "If you ever need one again later,";
-		mes "Come and fine me anytime~";
+		mes "Come and find me anytime~";
 		mes "Next time I'll cast a different kind of bare hand technique.";
 		close;
 	}
@@ -908,7 +908,7 @@ SubDestroyer_:
 		next;
 		mes "[Vanessa]";
 		mes "If you ever need one again later,";
-		mes "Come and fine me anytime~";
+		mes "Come and find me anytime~";
 		mes "Next time I'll cast a different kind of bare hand technique.";
 		close;
 	}
@@ -942,7 +942,7 @@ que_ng,149,178,4	script	Lab Director	744,{
 			close;
 		}else{
 			mes "[N. A]";
-			mes "Have you found ^ff00001000 Orc Claw^000000 and ^ff00001000 Skel Bone^000000 yet?";
+			mes "Have you found ^ff00001000 Orc Claw^000000 and ^ff00001000 Skel-Bone^000000 yet?";
 			mes "If you think it's too difficult,";
 			mes "you can choose to give up.";
 			next;
@@ -1145,22 +1145,22 @@ que_ng,149,178,4	script	Lab Director	744,{
 		mes "Elemental Spheres.";
 		next;
 		mes "[N. A]";
-		mes "30 Poison Sphere, 30 Flare Sphere,";
-		mes "30 Lightning Sphere, 30 Blind";
-		mes "Sphere, or 30 Freezing Sphere.";
+		mes "30 Surplus Poison Sphere, 30 Surplus Flare Sphere,";
+		mes "30 Surplus Lightning Sphere, 30 Surplus Blind";
+		mes "Sphere, or 30 Surplus Freezing Sphere.";
 		mes "Find me 30 of each Element.";
 		set gun_na,102;
 		close;
 	}
 	else if(gun_na == 102){
 		mes "[N. A]";
-		mes "30 Poison Sphere, 30 Flare Sphere,";
-		mes "30 Lightning Sphere, 30 Blind";
-		mes "Sphere, or 30 Freezing Sphere.";
+		mes "30 Surplus Poison Sphere, 30 Surplus Flare Sphere,";
+		mes "30 Surplus Lightning Sphere, 30 Surplus Blind";
+		mes "Sphere, or 30 Surplus Freezing Sphere.";
 		mes "Find me 30 of each Element.";
 		mes "Did you find them?";
 		next;
-		switch(select("Nope.:I found 30 Poison Spheres.:I found 30 Flare Spheres.:I found 30 Lightning Spheres.:I found 30 Blind Spheres.:I found 30 Freezing Spheres.")){
+		switch(select("Nope.:I found 30 Surplus Poison Spheres.:I found 30 Surplus Flare Spheres.:I found 30 Surplus Lightning Spheres.:I found 30 Surplus Blind Spheres.:I found 30 Surplus Freezing Spheres.")){
 		case 1:
 			mes "[N. A]";
 			mes "Just bring me whatever type";
@@ -1310,7 +1310,7 @@ que_ng,149,178,4	script	Lab Director	744,{
 			mes "Aha! I got it!";
 			next;
 			mes "[N. A]";
-			mes "Here, bring me ^ff00001000 Orc Claws^000000 and ^ff00001000 Skel Bone^000000.";
+			mes "Here, bring me ^ff00001000 Orc Claws^000000 and ^ff00001000 Skel-Bone^000000.";
 			mes "If you can bring me these items,";
 			mes "I'll let you use the Butcher.";
 			next;
@@ -1336,7 +1336,7 @@ que_ng,149,178,4	script	Lab Director	744,{
 		mes "[N. A]";
 		mes "Of course, you will need the Skill";
 		mes "to allow you to control Gatlings,";
-		mes "but he who contorls Gatlings well";
+		mes "but he who controls Gatlings well";
 		mes "will receive full aid from the";
 		mes "^ff0000Drifter^000000.";
 		next;
