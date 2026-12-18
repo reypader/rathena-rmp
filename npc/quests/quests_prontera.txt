@@ -188,7 +188,7 @@ prt_in,38,108,4	script	Teacher	53,{
 				delitem 708,1;  //Ment
 				getitem 5012,1;	//Ph.D_Hat
 				mes "[Teacher]";
-				mes "I really really appreciate you what you've done for me. I'm truly grateful. I will give my precious item to you as promised.";
+				mes "I really really appreciate what you've done for me. I'm truly grateful. I will give my precious item to you as promised.";
 				next;
 				mes "[Teacher]";
 				mes "This is the Hat I've worn on my Graduation from my University. It reminds me of my happy school days. Please take this...";
@@ -229,14 +229,14 @@ prt_in,38,108,4	script	Teacher	53,{
 			next;
 			mes "[Teacher]";
 			mes "So recently...";
-			mes "I am trying to pay her back. Now I am studying Flowers, and plan to over the whole world with them.";
+			mes "I am trying to pay her back. Now I am studying Flowers, and plan to cover the whole world with them.";
 			next;
 			mes "[Teacher]";
 			mes "To accomplish my work...";
 			mes "I need bunches of flowers. But for someone who rarely goes outside, it is really hard to find all the flowers I need.";
 			next;
 			mes "[Teacher]";
-			mes "I need 1 ^3355FFIllusion Flower^000000 ,1 ^3355FFHinalle^000000,1 ^3355FFAloe^000000 and 1 ^3355FFMent^000000. If you can bring them to me, I'd give you my treasure...";
+			mes "I need 1 ^3355FFIllusion Flower^000000, 1 ^3355FFHinalle^000000,1 ^3355FFAloe^000000 and 1 ^3355FFMent^000000. If you can bring them to me, I'd give you my treasure...";
 			close;
 		case 2:
 			mes "[Teacher]";
@@ -432,7 +432,7 @@ prontera,248,212,3	script	Busy Boy#prt	706,3,3,{
 		mes "me alone and let me work?";
 		mes "I've got something important";
 		mes "to do! When I finish arranging";
-		mes "these books,  need to... I need to make some preparations!";
+		mes "these books, I need to... I need to make some preparations!";
 		close;
 	}
 	mes "[Busy-Looking Boy]";
@@ -450,7 +450,7 @@ OnTouch:
 			Specialeffect EF_HITDARK;
 			mes "^3355FF*BAM!*^000000";
 			next;
-			mes "[Busy Looking Boy]";
+			mes "[Busy-Looking Boy]";
 			mes "Hey, look out!";
 			mes "Can't you be more";
 			mes "careful?! Geeeeez!";
@@ -460,7 +460,7 @@ OnTouch:
 			mes "Oops, I'm so sorry.";
 			mes "Are you alright?";
 			next;
-			mes "[Busy Looking Boy]";
+			mes "[Busy-Looking Boy]";
 			mes "Yeah, no thanks to you!";
 			mes "Oh... Don't worry, I'm fine.";
 			next;
@@ -805,7 +805,7 @@ yuno,311,195,3	script	Historian#prt01	754,{
 		mes "as the kingdom's first ruler. ";
 		next;
 		mes "[Historian]";
-		mes "Knowing that their descendents";
+		mes "Knowing that their descendants";
 		mes "may not always be deserving of";
 		mes "ruling the kingdom, the 7 warriors agreed to hold a contest amongst";
 		mes "their families each generation to prevent royal corruption.";
@@ -841,7 +841,7 @@ yuno,311,195,3	script	Historian#prt01	754,{
 		mes "I'm sorry that I let my";
 		mes "mouth run while talking at";
 		mes "great length about Rune-";
-		mes "Midgart's history. Still,";
+		mes "Midgarts' history. Still,";
 		mes "I hope you found that tale";
 		mes "at least a little enjoyable.";
 		next;
@@ -996,20 +996,20 @@ morocc_in,45,126,3	script	Historian#prt02	702,{
 			mes "records, I think Karlomoff";
 			mes "relies on them too much.";
 			mes "I prefer more active research";
-			mes "in the vein of archaelogy.";
+			mes "in the vein of archaeology.";
 			next;
 			mes "[Historian Rodafrian]";
 			mes "Right now, I'm spending";
 			mes "time in Morocc to visit the";
 			mes "Sphinx and Pyramids and see";
-			mes "if I can excavage some relics.";
+			mes "if I can excavate some relics.";
 			mes "Hopefully I can uncover some new historical evidence that way.";
 			next;
 			mes "[Historian Rodafrian]";
 			mes "If you're interested in";
 			mes "learning more about Morocc's";
 			mes "history, please go ahead and";
-			mes "talk to my assistance. He's very passionate about studying this";
+			mes "talk to my assistant. He's very passionate about studying this";
 			mes "town's culture and background.";
 			next;
 			mes "[Historian Rodafrian]";
@@ -1154,7 +1154,7 @@ morocc_in,45,126,3	script	Historian#prt02	702,{
 	else if (prt_curse == 7) {
 		mes "^3355FFArms folded, Rodafrian";
 		mes "seems to be deep in thought.";
-		mes "Then, as if making making";
+		mes "Then, as if making";
 		mes "an important decision, she";
 		mes "looks directly into your eyes";
 		mes "and begins to speak.^000000";
@@ -1312,7 +1312,7 @@ morocc_in,45,126,3	script	Historian#prt02	702,{
 	else if (prt_curse == 60) {
 		emotion ET_FRET;
 		mes "[Historian Rodafrian]";
-		mes "I just aid a visit to";
+		mes "I just paid a visit to";
 		mes "Karlomoff and gave him";
 		mes "a piece of my mind! I think...";
 		mes "I think I put him in his place.";
@@ -1731,14 +1731,14 @@ mjolnir_01,313,269,5	script	Dazed Boy#prt	706,{
 		mes "^3355FFThe little boy still";
 		mes "won't talk to you, but";
 		mes "he acknowledges your";
-		mes "presense by making eye";
+		mes "presence by making eye";
 		mes "contact and smiling.^000000";
 		close;
 	}
 	else if (prt_curse > 54) {
 		mes "^3355FFThe little boy still";
 		mes "won't talk to you, but he";
-		mes "make you feel welcome";
+		mes "makes you feel welcome";
 		mes "by giving you a warm smile.^000000";
 		close;
 	}
@@ -1901,7 +1901,7 @@ mjolnir_01,316,268,3	script	Exhausted-Looking Woman	879,{
 		next;
 		mes "[Exhausted-Looking Woman]";
 		mes "It sounds like such a happy";
-		mes "song, but it's meaning had";
+		mes "song, but its meaning had";
 		mes "changed for me ever since";
 		mes "the accident had happened...";
 		mes "It's been so long, but I don't";
@@ -2070,7 +2070,7 @@ mjolnir_01,316,268,3	script	Exhausted-Looking Woman	879,{
 		mes "Is that really true...?";
 		mes "Oh, I'm so happy! I really";
 		mes "thought I'd have to live the";
-		mes "rest of my in seclusion with";
+		mes "rest of my life in seclusion with";
 		mes "this horrible shame. Oh, thank";
 		mes "you so much for your help!";
 		next;
@@ -2239,7 +2239,7 @@ prt_church,185,106,3	script	Father Bamph	60,{
 		mes "the first place? You didn't";
 		mes "forget that, did you?";
 		next;
-		mes "[Father Bampf]";
+		mes "[Father Bamph]";
 		mes "......";
 		mes ".........";
 		mes "............";
@@ -2344,7 +2344,7 @@ prt_church,185,106,3	script	Father Bamph	60,{
 		next;
 		mes "["+strcharinfo(0)+"]";
 		mes "Wait, but you mentioned";
-		mes "samething about an accident.";
+		mes "something about an accident.";
 		mes "Does that mean that she failed";
 		mes "in performing the exorcism?";
 		next;
@@ -2835,7 +2835,7 @@ prt_church,185,106,3	script	Father Bamph	60,{
 			else if (aru_monas == 4) {
 				mes "[Father Bamph]";
 				mes "Ah, so you found Larjes?";
-				mes "How has your investigation of";
+				mes "How is your investigation of";
 				mes "that official's disappearance";
 				mes "progressing? I hope that he";
 				mes "is still safe and sound";
@@ -2931,7 +2931,7 @@ prt_church,185,106,3	script	Father Bamph	60,{
 			}
 			else if (aru_monas == 25 || aru_monas == 26) {
 				mes "[Father Bamph]";
-				mes "Thank you for bring us such";
+				mes "Thank you for bringing us such";
 				mes "important information. With";
 				mes "your help, we were able to";
 				mes "clear a few unsolved cases.";
@@ -2942,7 +2942,7 @@ prt_church,185,106,3	script	Father Bamph	60,{
 				mes "I fear that the Royal Court";
 				mes "has been bickering over their";
 				mes "own selfish needs. I pray that";
-				mes "it does not grow worse, devolve";
+				mes "it does not grow worse or devolve";
 				mes "into chaos. ^666666*Sigh*^000000 We'll see...";
 				close;
 			}
@@ -3000,7 +3000,7 @@ prt_church,184,110,3	script	Father Biscuss	60,{
 		mes "Personally, I feel that";
 		mes "what happened was tragic,";
 		mes "but it should be avenged.";
-		mes "Perhaps that why I've held";
+		mes "Perhaps that's why I've held";
 		mes "a grudge against Imbullea";
 		mes "for all this time. Anyway...";
 		next;
@@ -3324,7 +3324,7 @@ prt_church,24,111,5	script	#prince3	887,{
 			mes "Green Potion and insert a";
 			mes "Yellow Gemstone. The gem";
 			mes "quickly dissolves, conveniently";
-			mes "forming a solution to test for the presense of poison. You pour";
+			mes "forming a solution to test for the presence of poison. You pour";
 			mes "it on the prince's scale marks.^000000";
 			next;
 			specialeffect EF_POISONATTACK;
@@ -3520,7 +3520,7 @@ que_job01,10,16,5	script	Marjana#poison	885,{
 		next;
 		mes "[Marjana]";
 		mes "If poison was used, the";
-		mes "solution with react with";
+		mes "solution will react with";
 		mes "the body. But this method";
 		mes "won't work if too much time";
 		mes "has passed after the murder.";
@@ -3628,7 +3628,7 @@ prt_in,162,99,4	script	Librarian#curse	67,{
 				mes "Oh, you lost some books?";
 				mes "Please write down the book";
 				mes "titles and pay the 700 zeny";
-				mes "penalty charge. Aftewards,";
+				mes "penalty charge. Afterwards,";
 				mes "we will provide you with";
 				mes "replacement copies.";
 				next;

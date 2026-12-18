@@ -45,7 +45,7 @@ prontera,154,187,4	script	Guide#01prontera::GuideProntera	105,{
 					mes "[Prontera Guide]";
 					mes "The "+F_Navi("Prontera Sanctuary","prontera,236,316","^006400")+" is";
 					mes "where you can change your job to Acolyte,";
-					mes "its located in the far northeast of Prontera.";
+					mes "it's located in the far northeast of Prontera.";
 					mes "Let me mark the location on your mini-map.";
 					mes .@str$;
 					viewpoint 1,236,316,3,0xAAFF00;
@@ -79,7 +79,7 @@ prontera,154,187,4	script	Guide#01prontera::GuideProntera	105,{
 					mes "[Prontera Guide]";
 					mes "The ^0000FFLibrary^000000 is";
 					mes "where you can find useful information, like the Monster Encyclopedia.";
-					mes "There are currently two libaries available,";
+					mes "There are currently two libraries available,";
 					mes "One to the "+F_Navi("northeast","prontera,120,264")+" and the other to the "+F_Navi("northwest","prontera,192,264")+".";
 					mes .@str$;
 					viewpoint 1,120,264,8,0x0A82FF;

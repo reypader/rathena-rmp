@@ -55,7 +55,7 @@
 	mes " ";
 	mes "1. Follow the ordinance of The Divine Rune-Midgarts Kingdom, ";
 	mes "we approve that this place is in";
-	mes "the private prossession of ^ff0000"+GetGuildName(.@GID)+"^000000 Guild.";
+	mes "the private possession of ^ff0000"+GetGuildName(.@GID)+"^000000 Guild.";
 	mes " ";
 	mes "2. The guild Master of ^ff0000"+GetGuildName(.@GID)+"^000000 Guild is";
 	mes "^ff0000"+GetGuildMaster(.@GID)+"^000000";

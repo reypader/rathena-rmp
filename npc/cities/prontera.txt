@@ -103,7 +103,7 @@ prontera,149,202,2	script	YuNa#pront	700,{
 	mes "[YuNa]";
 	mes "I bet the first time you saw this statue, you thought, '^3355FFOh, what a nice muscle man on a horse^000000.'";
 	next;
-	mes "[YuNA]";
+	mes "[YuNa]";
 	mes "But this statue is obviously not muscular enough, not godly enough to fairly represent a god! Maybe if he had a halo?";
 	close;
 }
@@ -129,7 +129,7 @@ prontera,216,70,2	script	Strife#pront	48,{
 			mes "[Strife]";
 			mes "MAGNUM BREAK!";
 			next;
-			if (select("I wanna be strong too!:Um... Do you best.") == 1) {
+			if (select("I wanna be strong too!:Um... Do your best.") == 1) {
 				set event_prt_nov_dreamtalk,1;
 				mes "[Strife]";
 				mes "Wow...!";
@@ -408,7 +408,7 @@ prt_in,177,20,2	script	TenSue#pront	97,{
 		mes "Sick and tired of killing monsters on fields and in dungeons already? Come on...";
 		next;
 		mes "[TenSue]";
-		mes "Hahaha, it seems you're pretty confident of your strength, huh? Hmm... Why don't you go join a guild? I mean, all the tough guys are going it.";
+		mes "Hahaha, it seems you're pretty confident of your strength, huh? Hmm... Why don't you go join a guild? I mean, all the tough guys are doing it.";
 		next;
 		mes "[TenSue]";
 		mes "Personally though, I don't know any guilds, so you'll have to ask around. Make some contacts, connections, you know, networking.";
@@ -538,7 +538,7 @@ prt_church,103,76,0	script	Garnet#pront	67,{
 	mes "The Acolytes and Priests trained in this church can heal people, cure them of certain conditions, and even awaken the battle potential of other adventurers.";
 	next;
 	mes "[Garnet]";
-	mes "Go and ahead and ask if you have any questions about skills for Acolytes and Priests.";
+	mes "Go ahead and ask if you have any questions about skills for Acolytes and Priests.";
 	while(1) {
 		next;
 		switch(select("About Heal:About Cure:About Increase AGI:About Angelus:About Blessing:About Warp Portal:End Conversation")) {
@@ -556,7 +556,7 @@ prt_church,103,76,0	script	Garnet#pront	67,{
 			mes "Later, if you've learned ^6666CCHeal^000000 as an Acolyte, you can learn ^6666CCSanctuary^000000 if you become a Priest.";
 			next;
 			mes "[Garnet]";
-			mes "Priests use ^6666CCSantuary^000000 to create an area which will restore the HP of you and your friends if you rest within the Sanctuary's area.";
+			mes "Priests use ^6666CCSanctuary^000000 to create an area which will restore the HP of you and your friends if you rest within the Sanctuary's area.";
 			continue;
 		case 2:
 			mes "[Garnet]";
@@ -629,7 +629,7 @@ prt_church,103,71,0	script	Henson#pront	120,{
 	mes "Did you have any questions about Acolyte and Priest skills?";
 	while(1) {
 		next;
-		switch(select("About Divine Protection:About Demon Bane:About Decrease AGI:About Signum Crusis :About Pneuma:About Ruwach:About Teleport:End conversation.")) {
+		switch(select("About Divine Protection:About Demon Bane:About Decrease AGI:About Signum Crucis :About Pneuma:About Ruwach:About Teleport:End conversation.")) {
 		case 1:
 			mes "[Henson]";
 			mes "If you want to permanently improve your Defense against the Undead, learn ^6666CCDivine Protection^000000.";
@@ -651,7 +651,7 @@ prt_church,103,71,0	script	Henson#pront	120,{
 			mes "First, you'll need to learn ^6666CCLevel 3 Divine Protection^000000 to be able to learn Demon Bane, so keep that in mind.";
 			next;
 			mes "[Henson]";
-			mes "When you learn ^6666CCLevel 3 Demon Bane^000000, you will be able to learn ^6666CCSignum Crusis^000000, which lowers the Defense of Undead monsters, as well as monsters with the Dark property.";
+			mes "When you learn ^6666CCLevel 3 Demon Bane^000000, you will be able to learn ^6666CCSignum Crucis^000000, which lowers the Defense of Undead monsters, as well as monsters with the Dark property.";
 			continue;
 		case 3:
 			mes "[Henson]";
@@ -662,13 +662,13 @@ prt_church,103,71,0	script	Henson#pront	120,{
 			continue;
 		case 4:
 			mes "[Henson]";
-			mes "The ^6666CCSignum Crusis^000000 skill lowers the Defense of monsters with the Undead or Dark properties. It has a wide range and can be quite powerful.";
+			mes "The ^6666CCSignum Crucis^000000 skill lowers the Defense of monsters with the Undead or Dark properties. It has a wide range and can be quite powerful.";
 			next;
 			mes "[Henson]";
 			mes "However, it's a very difficult skill to use, and it has a relatively low success rate. But, do not despair if this skill is not successful all the time.";
 			next;
 			mes "[Henson]";
-			mes "When it does work, it will give you a great battle advantage. Remember, you will ^6666CCLevel 3 Demon Bane^000000 to acquire this skill.";
+			mes "When it does work, it will give you a great battle advantage. Remember, you will need ^6666CCLevel 3 Demon Bane^000000 to acquire this skill.";
 			continue;
 		case 5:
 			mes "[Henson]";
