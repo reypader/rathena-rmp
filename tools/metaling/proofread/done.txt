@@ -302,3 +302,4 @@ npc/re/jobs/1-1/mage.txt  # wave 8
 npc/quests/skills/mage_skills.txt  # wave 8
 npc/quests/mage_solution.txt  # wave 8
 npc/re/quests/quests_malangdo.txt  # wave 8
+npc/re/quests/quests_malaya.txt  # wave 8

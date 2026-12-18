@@ -223,7 +223,7 @@ malaya,185,358,3	script	Leader Phong in Mumbaki	580,{
 		next;
 		mes "[Phong in Mumbaki]";
 		mes "For some unknown reason,";
-		mes "Spirits have been running amok, and evil sprits have been haunting the villagers.";
+		mes "Spirits have been running amok, and evil spirits have been haunting the villagers.";
 		next;
 		mes "[Phong in Mumbaki]";
 		mes "This is the shadow that is cast on this beautiful town.";
@@ -237,7 +237,7 @@ malaya,185,358,3	script	Leader Phong in Mumbaki	580,{
 		select("Step toward the shadow.:Draw weapon.");
 		mes "[Phong in Mumbaki]";
 		mes "They have followed the trace of the outsider. ";
-		mes "Don't get to close too them.";
+		mes "Don't get too close to them.";
 		mes "Your soul can get absorbed.";
 		next;
 		mes "[Phong in Mumbaki]";
@@ -313,14 +313,14 @@ malaya,185,358,3	script	Leader Phong in Mumbaki	580,{
 				next;
 				select("Talk about Blue Gemstone.");
 				mes "[Phong in Mumbaki]";
-				mes "Aha... a stone that disappears after absorbing the curse or magical affect instead of the holder.";
+				mes "Aha... a stone that disappears after absorbing the curse or magical effect instead of the holder.";
 				mes "Used in holy magic?";
 				mes "Sounds good.";
 				next;
 				break;
 			case 2:
 				mes "[Phong in Mumbaki]";
-				mes "Aha... a stone that disappears after absorbing the curse or magical affect instead of the holder.";
+				mes "Aha... a stone that disappears after absorbing the curse or magical effect instead of the holder.";
 				mes "Used in holy magic?";
 				mes "But it does not sound so holy though.";
 				next;
@@ -337,7 +337,7 @@ malaya,185,358,3	script	Leader Phong in Mumbaki	580,{
 				mes "But I think something that looks more persuading would be better.";
 				next;
 				mes "[Phong in Mumbaki]";
-				mes "It would be better is there is a holy feel to it...";
+				mes "It would be better if there is a holy feel to it...";
 				mes "Do you have something that was blessed by your god?";
 				next;
 				select("Holy Water or Blue Gemstone?");
@@ -435,11 +435,11 @@ malaya,185,358,3	script	Leader Phong in Mumbaki	580,{
 				next;
 				mes "[Phong in Mumbaki]";
 				mes "Let's see...";
-				mes "^4d4dff3 Mystic Flowers, 3 Elegant Flowers, 3 Pretty Flowers^000000 would be enough to make a Bouquet.";
+				mes "^4d4dff3 Mysterious Flowers, 3 Elegant Flowers, 3 Beautiful Flowers^000000 would be enough to make a Bouquet.";
 				next;
 				mes "[Phong in Mumbaki]";
 				mes "Gather these flowers, and I'll make a Bouquet out of it and bless it.";
-				mes "Flowers can be found out side the village.";
+				mes "Flowers can be found outside the village.";
 				set malaya_diwata, 3;
 				erasequest 7396;
 				setquest 7397;
@@ -447,7 +447,7 @@ malaya,185,358,3	script	Leader Phong in Mumbaki	580,{
 			} else if (malaya_diwata == 3) {
 				if ((countitem(6509) < 3) || (countitem(6510) < 3) && (countitem(6511) < 3)) {
 					mes "[Phong in Mumbaki]";
-					mes "There are ^4d4dff3 Mystic Flowers, 3 Elegant Flowers, 3 Pretty Flowers^000000.";
+					mes "There are ^4d4dff3 Mysterious Flowers, 3 Elegant Flowers, 3 Beautiful Flowers^000000.";
 					mes "Do you understand?";
 					close;
 				}
@@ -460,7 +460,7 @@ malaya,185,358,3	script	Leader Phong in Mumbaki	580,{
 				next;
 				mes "[Phong in Mumbaki]";
 				mes "Isn't it a beauty?";
-				mes "Not bad for a old man huh?";
+				mes "Not bad for an old man huh?";
 				mes "I made so many Offering Bouquets in the past that I can make one with my eyes closed now.";
 				next;
 				mes "[Phong in Mumbaki]";
@@ -585,7 +585,7 @@ malaya,169,350,5	script	Imelda#malaya	475,{
 			mes "I'd have to give up, won't I?";
 			next;
 			mes "[Imelda]";
-			mes "Now, the needed materials are ^4d4dff6 Sharpened Bamboos, 6 Salt bags and 6 Silver Crosses^000000.";
+			mes "Now, the needed materials are ^4d4dff6 Sharpened Bamboos, 6 Salt Bags and 6 Silver Crosses^000000.";
 			next;
 			mes "[Imelda]";
 			mes "You'll have to manufacture the salt yourself at the north western beach.";
@@ -730,7 +730,7 @@ malaya,169,350,5	script	Imelda#malaya	475,{
 					mes "Salt Bags, Silver Crosses and Sharpened Bamboos, 6 of each.";
 					next;
 					mes "[Imelda]";
-					mes "Salt form the north western beach, Silver Crosses from Pandoi, and Sharpened Bamboos from near Baryo.";
+					mes "Salt from the north western beach, Silver Crosses from Pandoi, and Sharpened Bamboos from near Baryo.";
 					close;
 				}
 				mes "[Imelda]";
@@ -805,7 +805,7 @@ malaya,169,350,5	script	Imelda#malaya	475,{
 				next;
 				mes "[Imelda]";
 				mes "Strong spirits are full of light.";
-				mes "Those of the dark cannot approach due the blinding light";
+				mes "Those of the dark cannot approach due to the blinding light";
 				next;
 				mes "[Imelda]";
 				mes "I guess that's it for today.";
@@ -1030,7 +1030,7 @@ malaya,181,353,5	script	Old Man Nardo#malaya	574,{
 			mes "The old and new are in perfect harmony.";
 			next;
 			mes "[Old Man Nardo]";
-			mes "Of course there's the recent problem with ghosts wondering about...";
+			mes "Of course there's the recent problem with ghosts wandering about...";
 			mes "It relieves me that you and other young people are working hard on it.";
 			mes "Thank you.";
 			close;
@@ -1372,7 +1372,7 @@ malaya,223,267,5	script	Talah#malaya	941,{
 	} else if (malaya_hi == 12) {
 		if (checkquest(7363) != -1) {
 			mes "[Talah]";
-			mes "I dont know for sure";
+			mes "I don't know for sure";
 			mes "but I get a warm feel from them.";
 			mes "Daddy's braver now and that makes Talah stronger too.";
 			close;
@@ -1881,7 +1881,7 @@ malaya,119,217,3	script	Blacksmith Pandoi	538,{
 			mes "As far as I can see, recently, " + $malayaNames$[1] + " is the most diligent person around. He's like a god of hard work.";
 			break;
 		case 5:
-			mes $malayaNames$[5] + "made a huge discovery. A dragon, they say.";
+			mes $malayaNames$[5] + " made a huge discovery. A dragon, they say.";
 			break;
 		case 6:
 			mes "Hello there?!";
@@ -1894,7 +1894,7 @@ malaya,119,217,3	script	Blacksmith Pandoi	538,{
 				mes "[Pandoi]";
 				mes "I appreciate you taking care of the expiration dates of my Spiritual Protection.";
 				mes "I think mine's good for now. ";
-				mes "When it wear's out, I'll ask you for another one!";
+				mes "When it wears out, I'll ask you for another one!";
 				close;
 			}
 			if (!countitem(6503)) {
@@ -2152,7 +2152,7 @@ malaya,326,68,2	script	Pedro the Sailor	100,{
 		mes "It's a small ferry, but it also stopped service because of these darn ghosts!";
 		next;
 		mes "[Pedro the Sailor]";
-		mes "It looks okay from the outside, but it's full of ghost, I tell ya.";
+		mes "It looks okay from the outside, but it's full of ghosts, I tell ya.";
 		mes "But the way I heard it, they're afraid of you, right?";
 		next;
 		select ("Oh no, you too...:Not my buttons!");
@@ -2814,7 +2814,7 @@ ma_fild01,261,208,2	script	Kiko in Mumbaki	580,{
 			mes "There. The evil spirit has left and the bone is so pure that you can just chew on it.";
 			next;
 			mes "[Kiko in Mumbaki]";
-			mes "Now, take this back to Dong the Guard.";
+			mes "Now, take this back to Dhong the Guard.";
 			mes "Vantai will become stronger after eating this purified Evil Spirit Bone.";
 			next;
 			mes "[Kiko in Mumbaki]";
@@ -2844,7 +2844,7 @@ ma_fild01,239,253,3	script	Dhong the Guard	570,{
 	mes "Hi there!";
 	mes "Welcome to Baryo.";
 	next;
-	if (select("You're job seems so hard~:Guard Dog Vantai") == 1) {
+	if (select("Your job seems so hard~:Guard Dog Vantai") == 1) {
 		mes "[Dhong the Guard]";
 		mes "Not at all. I just watch who comes and goes from here.";
 		mes "Travelers are the ones who go through more hardship.";
@@ -2995,7 +2995,7 @@ ma_fild01,200,190,3	script	Maries#malaya	579,{
 		close;
 	}
 	if (malaya_hi < 20) {
-		mes "An anxious looking woman is stands.";
+		mes "An anxious looking woman stands.";
 		close;
 	}
 	.@playtime = checkquest(7390, PLAYTIME);
@@ -3080,7 +3080,7 @@ ma_fild01,200,190,3	script	Maries#malaya	579,{
 					mes "Even I sometimes get confused. *Chuckle*";
 					next;
 					mes "[Maries]";
-					mes "They seem to be under a curse because one of them always get's lost in the woods..";
+					mes "They seem to be under a curse because one of them always gets lost in the woods..";
 					mes "Sigh...";
 					close;
 				}
@@ -3132,7 +3132,7 @@ ma_fild01,251,93,3	script	Lost Child#malaya01	576,{
 		mes "Did mom send you?";
 		mes "She must be worried..!";
 		mes "I'll go home now!";
-		mes "Thanks' a lot!";
+		mes "Thanks a lot!";
 		delitem 12700, 1; // Insideout_Shirt
 		setquest 7389;
 		erasequest 7388;
@@ -3161,7 +3161,7 @@ ma_fild01,251,93,3	script	Lost Child#malaya01	576,{
 			next;
 			mes "[Little Kid]";
 			mes "Why~ Do I always go in circles here?";
-			mes "Do you why, " + ((Sex == SEX_MALE) ? "mister" : "ma'am") + "?";
+			mes "Do you know why, " + ((Sex == SEX_MALE) ? "mister" : "ma'am") + "?";
 			mes "What's with this road?";
 			mes "Is somebody trying to trick me?";
 			close;
@@ -3195,12 +3195,12 @@ ma_fild02,241,39,5	script	Good Capre Budidai	572,{
 		mes "They're all friends.";
 		next;
 		mes "[Budidai]";
-		mes "Except for that one eyed Bongisungisu.";
+		mes "Except for that one eyed Bungisngis.";
 		mes "He picks on my friends.";
 		mes "I am annoyed, but Budidai is weak.";
 		next;
 		mes "[Budidai]";
-		mes "I fear it's single gaze, but I fear more the club he flails.";
+		mes "I fear its single gaze, but I fear more the club he flails.";
 		mes "I have to sing my friends some songs, but they don't come because of him.";
 		next;
 		mes "[Budidai]";
@@ -3221,7 +3221,7 @@ ma_fild02,241,39,5	script	Good Capre Budidai	572,{
 			mes "I can't do anything about the scary gaze and the flailing club.";
 			next;
 			mes "[Budidai]";
-			mes "Bongisungisu! I get the chills just by being in the same forest with it...";
+			mes "Bungisngis! I get the chills just by being in the same forest with it...";
 			mes "But Budidai is weak.";
 			next;
 			mes "[Budidai]";
@@ -3233,7 +3233,7 @@ ma_fild02,241,39,5	script	Good Capre Budidai	572,{
 		if (.@playtime == 0 || .@playtime == 1) {
 			mes "[Budidai]";
 			mes "Traveler, my friend!";
-			mes "Bongisungisu ran far far away.";
+			mes "Bungisngis ran far far away.";
 			mes "Dogs, cows, horse, goat and rooster will come back to me, won't they?";
 			next;
 			mes "[Budidai]";
@@ -3243,14 +3243,14 @@ ma_fild02,241,39,5	script	Good Capre Budidai	572,{
 			next;
 			mes "[Budidai]";
 			mes "You, friend of Budidai";
-			mes "You won't turn you're back on a good Capre?";
+			mes "You won't turn your back on a good Capre?";
 			close;
 		} else {
 			if (checkquest(7409) != -1) {
 				if (checkquest(7409, HUNTING) == 2) {
 					mes "[Budidai]";
 					mes "Astonishing, wanderer!";
-					mes "I could hear the pitiful wails of Bongisungisu all the way from here!";
+					mes "I could hear the pitiful wails of Bungisngis all the way from here!";
 					mes "Budidai can sing again for his friends, yes?";
 					next;
 					mes "[Budidai]";
@@ -3274,7 +3274,7 @@ ma_fild02,241,39,5	script	Good Capre Budidai	572,{
 					close;
 				} else {
 					mes "[Budidai]";
-					mes "Please slay the destructive libertine Bongisungisu.";
+					mes "Please slay the destructive libertine Bungisngis.";
 					mes "For me, a Capre to sing again for one's friends.";
 					close;
 				}
@@ -3282,7 +3282,7 @@ ma_fild02,241,39,5	script	Good Capre Budidai	572,{
 				if (.@playtime == 2) {
 					mes "[Budidai]";
 					mes "Hey, kind wanderer.";
-					mes "Bongisungisu, the one eyed debauchee is back!";
+					mes "Bungisngis, the one eyed debauchee is back!";
 					mes "What do I do? What should I do?";
 					next;
 					mes "[Budidai]";
@@ -3302,7 +3302,7 @@ ma_fild02,241,39,5	script	Good Capre Budidai	572,{
 					mes "I can't do anything about the scary gaze and the flailing club.";
 					next;
 					mes "[Budidai]";
-					mes "Bongisungisu! I get the chills just by being in the same forest with it...";
+					mes "Bungisngis! I get the chills just by being in the same forest with it...";
 					mes "But Budidai is weak.";
 					next;
 					if (select("Shall I take care of it?:That does give the chills.") == 2) {
@@ -3313,7 +3313,7 @@ ma_fild02,241,39,5	script	Good Capre Budidai	572,{
 						close;
 					}
 					mes "[Budidai]";
-					mes "You'd teach Bongisungisu a lesson?!";
+					mes "You'd teach Bungisngis a lesson?!";
 					mes "Kind wanderer!!";
 					mes "Kick some libertine butt!!";
 					setquest 7409;
@@ -3507,7 +3507,7 @@ ma_fild01,238,198,4	script	Tikbalang Expert#malaya	582,{
 				mes "The association speculates that sayings like 'it rains on Bathory's wedding day' or 'it rains on Moonlight Flower's wedding day' might have derived from the Tikbalang's saying.";
 				next;
 				mes "[Tikbalang Expert]";
-				mes "Lastly, ancient fairy tales say that Tikbalangs can transform into human form or even make themselves transparen't but nobody has verified this yet.";
+				mes "Lastly, ancient fairy tales say that Tikbalangs can transform into human form or even make themselves transparent but nobody has verified this yet.";
 				break;
 			case 5:
 				mes "[Tikbalang Expert]";
@@ -3528,10 +3528,10 @@ ma_fild01,238,198,4	script	Tikbalang Expert#malaya	582,{
 		next;
 		if (countitem(6496) >= 3 && countitem(6497) >= 5) {
 			mes "[Tikbalang Expert]";
-			mes "Oh! Isn't this material to make 'Tikbalang Belt' used to tame Tikbalangs?";
+			mes "Oh! Isn't this material to make 'Tikbalang Harness' used to tame Tikbalangs?";
 			next;
 			mes "[Tikbalang Expert]";
-			mes "The '^F80835Tikbalang Belt^000000' is used to capture Tikbalangs without the hassle. But that doesn't mean it's 100% successful. Interested? Do you want me to make one for you?";
+			mes "The '^F80835Tikbalang Harness^000000' is used to capture Tikbalangs without the hassle. But that doesn't mean it's 100% successful. Interested? Do you want me to make one for you?";
 			next;
 			switch(select("Yes, I'm interested.:No, I can capture one myself.")) {
 			case 1:
@@ -3544,7 +3544,7 @@ ma_fild01,238,198,4	script	Tikbalang Expert#malaya	582,{
 				specialeffect EF_SONICBLOW2;
 				select("Huh?");
 				mes "[Tikbalang Expert]";
-				mes "The '^F80835Tikbalang Belt^000000' is already created.";
+				mes "The '^F80835Tikbalang Harness^000000' is already created.";
 				close;
 			case 2:
 				mes "[Tikbalang Expert]";
@@ -3561,7 +3561,7 @@ ma_fild01,238,198,4	script	Tikbalang Expert#malaya	582,{
 			mes "Ha ha. I've come up with the easy way myself.";
 			next;
 			mes "[Tikbalang Expert]";
-			mes "Bring me 3 Tikbalang's Thick Spines and 5 Lesser Agimats to make a '^F80835Tikbalang Belt^000000' to help you easily capture Tikbalangs.";
+			mes "Bring me 3 Tikbalang's Thick Spines and 5 Lesser Agimats to make a '^F80835Tikbalang Harness^000000' to help you easily capture Tikbalangs.";
 			next;
 			mes "[Tikbalang Expert]";
 			mes "Ha ha ha ha ha!";
@@ -3594,7 +3594,7 @@ ma_fild01,238,198,4	script	Tikbalang Expert#malaya	582,{
 			mes "All you have to do is hold on until the Tikbalang gets exhausted.";
 			next;
 			mes "[Tikbalang Expert]";
-			mes "Then again, itll take 4 days and 3 nights for Tikbalangs to get tired since they are strong creatures. But let's not focus on too much details.";
+			mes "Then again, it'll take 4 days and 3 nights for Tikbalangs to get tired since they are strong creatures. But let's not focus on too much details.";
 			next;
 			mes "[Tikbalang Expert]";
 			mes "Which means!! The Tikbalang is already tamed.";
@@ -3645,7 +3645,7 @@ ma_fild01,158,243,6	script	Tribe Blacksmith#malaya	582,{
 		mes "First thing to remember is that the object to upgrade must be strong itself. At least strong enough to endure ^FF0000+9 Refinement^000000.";
 		next;
 		mes "[Bayani]";
-		mes "Next is true strength that only comes out of power obtained naturally. I need ^FF000020 Ancient Grudges^000000 for protection from evil while Im refining.";
+		mes "Next is true strength that only comes out of power obtained naturally. I need ^FF000020 Ancient Grudges^000000 for protection from evil while I'm refining.";
 		next;
 		mes "[Bayani]";
 		mes "When a ^FF0000+9 Refined Strong armor^000000 is combined with ^FF000020 Ancient Grudges^000000 for protection!!";
@@ -3689,7 +3689,7 @@ ma_fild01,158,243,6	script	Tribe Blacksmith#malaya	582,{
 				mes "Kalasag is a good shield to reduce damage from boss monsters by 1% per 3 refinements.";
 				next;
 				mes "[Bayani]";
-				mes "But not enough. Can't believe that a shield doesnt have a place to equip a card.";
+				mes "But not enough. Can't believe that a shield doesn't have a place to equip a card.";
 				next;
 				mes "[Bayani]";
 				mes "That is why I can add an extra slot for a card to your socket if upgraded.";
@@ -3743,7 +3743,7 @@ ma_fild01,158,243,6	script	Tribe Blacksmith#malaya	582,{
 	if (select("Oh... sorry...:Preparations are complete!!") == 1) {
 		mes "[Bayani]";
 		mes "Oh no!!";
-		mes "I will need an light but sturdy armor with an refinement of +9 or greater and 20 Ancient Grudges!!";
+		mes "I will need a light but sturdy armor with a refinement of +9 or greater and 20 Ancient Grudges!!";
 		close;
 	}
 	if (countitem(6499) < 20) {
@@ -3789,7 +3789,7 @@ ma_fild01,158,243,6	script	Tribe Blacksmith#malaya	582,{
 	.@equip_refine = getequiprefinerycnt(.@part);
 	if (.@equip_refine < 9) {
 		mes "[Bayani]";
-		mes "No, the sturdiness of this item has not been tested yet. It'll have to be at least +9 refined for me to say, 'Oh this is pretty sturdy armor.";
+		mes "No, the sturdiness of this item has not been tested yet. It'll have to be at least +9 refined for me to say, 'Oh this is pretty sturdy armor.'";
 		close;
 	}
 
@@ -3913,7 +3913,7 @@ malaya,276,288,5	script	Port Malaya Villager::buwaya_A	582,{
 		next;
 		emotion ET_PROFUSELY_SWEAT, getnpcid(0, "buwaya_B");
 		mes "[Port Malaya Villager]";
-		mes "Could it been a monster? My grandma said there is a dragon with a huge head living deep inside the woods.";
+		mes "Could it have been a monster? My grandma said there is a dragon with a huge head living deep inside the woods.";
 		next;
 		emotion ET_STARE_ABOUT, getnpcid(0, "buwaya_C");
 		mes "[Port Malaya Villager]";
@@ -4100,7 +4100,7 @@ ma_in01,47,101,3	script	Totoy#buwaya	577,7,7,{
 			next;
 			emotion ET_SMILE;
 			mes "[Totoy]";
-			mes "Dropping ice or bugs down peoples clothes is just like a daily greeting, isn't it?";
+			mes "Dropping ice or bugs down people's clothes is just like a daily greeting, isn't it?";
 			next;
 			mes "[Totoy]";
 			mes "I love to see people run around the village like they are in a marathon. He he.";
@@ -4131,7 +4131,7 @@ ma_in01,47,101,3	script	Totoy#buwaya	577,7,7,{
 		next;
 		emotion ET_CRY;
 		mes "[Totoy]";
-		mes "Ed bit the monsters leg with all his might to let me get away. But I don't know what happened to him afterwards. Sniff~";
+		mes "Ed bit the monster's leg with all his might to let me get away. But I don't know what happened to him afterwards. Sniff~";
 		next;
 		mes "[Totoy]";
 		mes "That's when I hurt my eye. To tell you the truth I don't even remember how I came back.";
@@ -4147,7 +4147,7 @@ ma_in01,47,101,3	script	Totoy#buwaya	577,7,7,{
 		mes "I need some time alone. I need to make a tombstone for Ed. If you want to meet the ^FF0000Master of Hunting^000000, you'll find him near the Weapon Store.";
 		next;
 		mes "[Totoy]";
-		mes "And tell everyone else to stop spreading rumors about treasure. They don't know what I went through. Sniff! I'm going to put Ancient Worms in everyones clothes!";
+		mes "And tell everyone else to stop spreading rumors about treasure. They don't know what I went through. Sniff! I'm going to put Ancient Worms in everyone's clothes!";
 		set malaya_buwaya,5;
 		erasequest 2272;
 		setquest 2273;
@@ -4297,7 +4297,7 @@ OnInit:
 
 ma_in01,44,105,3	script	Drawer#buwaya	844,{
 	if (malaya_buwaya == 3) {
-		mes "- You look for the Green Potion in Totoys drawer. -";
+		mes "- You look for the Green Potion in Totoy's drawer. -";
 		next;
 		mes "- Rummaging, fumbling. -";
 		next;
@@ -4336,7 +4336,7 @@ malaya,290,152,5	script	Master of Hunting#buwaya	578,{
 		mes "[Master of Hunting]";
 		mes "So you came here to learn all about my excellent hunting skills? Or to ask me to publish an essay on Master of Hunting? Ho!";
 		next;
-		if (select("About Totoys monster:Interrupt.") == 2) {
+		if (select("About Totoy's monster:Interrupt.") == 2) {
 			mes "[Master of Hunting]";
 			mes "Oh? Hey! Where are you going?!";
 			close;
@@ -4356,7 +4356,7 @@ malaya,290,152,5	script	Master of Hunting#buwaya	578,{
 		mes "There's a saying that someone surprised to see a Permeter, will also be surprised to see a peach tree. Ha ha!";
 		next;
 		mes "[Master of Hunting]";
-		mes "You shouldn't lie to an adult. I understand you want the Master of Huntings attention. Ha ha!";
+		mes "You shouldn't lie to an adult. I understand you want the Master of Hunting's attention. Ha ha!";
 		next;
 		if (select("I will prove it.:Suspicious of Totoy.") == 2) {
 			mes "[Master of Hunting]";
@@ -4371,7 +4371,7 @@ malaya,290,152,5	script	Master of Hunting#buwaya	578,{
 		mes "Every living thing leaves some kind of trace behind. You also leave behind traces and scents wherever you go. Especially in private places, I mean. He he!";
 		next;
 		mes "[Master of Hunting]";
-		mes "Try collecting 10 Animal Samples from where the kid saw the monster. I will look for traces of that monster from the samples.";
+		mes "Try collecting 10 Collected Samples from where the kid saw the monster. I will look for traces of that monster from the samples.";
 		next;
 		mes "[Master of Hunting]";
 		mes (Sex == SEX_MALE) ? "It won't be pleasant but any brave man could easily do it, don't you agree?" : "I don't want the hands of a pretty girl to smell bad but I could care less with someone like you. Ha ha!";
@@ -4395,7 +4395,7 @@ malaya,290,152,5	script	Master of Hunting#buwaya	578,{
 		mes "Every living thing leaves some kind of trace behind. You also leave behind traces and scents wherever you go. Especially in private places, I mean. He he!";
 		next;
 		mes "[Master of Hunting]";
-		mes "Try collecting 10 Animal Samples from where the kid saw the monster. I will look for traces of that monster from the samples.";
+		mes "Try collecting 10 Collected Samples from where the kid saw the monster. I will look for traces of that monster from the samples.";
 		next;
 		mes "[Master of Hunting]";
 		mes (Sex == SEX_MALE) ? "It won't be pleasant but any brave man could easily do it, don't you agree?" : "I don't want the hands of a pretty girl to smell bad but I could care less with someone like you. Ha ha!";
@@ -4547,7 +4547,7 @@ OnInit:
 			sc_start SC_POISON,5000,0;
 			close;
 		}
-		mes "- You slowing and cautiously collect the squashy and slightly warm substance. -";
+		mes "- You slowly and cautiously collect the squashy and slightly warm substance. -";
 		next;
 		mes "[" + strcharinfo(0) + "]";
 		mes "It's warm as a mother's bosom.";
@@ -4618,7 +4618,7 @@ malaya,290,340,3	script	Guard Leader#buwaya	571,{
 		mes "[Guard Leader]";
 		mes "Good. I will trust you.";
 		mes "I need to know where Buwaya will likely appear in order to secure villagers living area.";
-		mes "Guess Buwayas nest will be the best bet.";
+		mes "Guess Buwaya's nest will be the best bet.";
 		next;
 		mes "[Guard Leader]";
 		mes "^3131FFShoot a smoke bomb^000000 once you reach the area.";
@@ -4642,7 +4642,7 @@ malaya,290,340,3	script	Guard Leader#buwaya	571,{
 		mes "This can't be happening.";
 		next;
 		mes "[Guard Leader]";
-		mes "I'm way out of men to assign to the Buwaya situation but well have to do something with what we got.";
+		mes "I'm way out of men to assign to the Buwaya situation but we'll have to do something with what we got.";
 		next;
 		mes "[Guard Leader]";
 		mes "Here, this is a symbol of our gratitude.";
@@ -4798,7 +4798,7 @@ ma_fild02,312,259,3	script	Dog#buwaya	81,{
 		close;
 	} else if (malaya_buwaya == 12) {
 		mes "[" + strcharinfo(0) + "]";
-		mes "Lets first bring Ed to Totoy and then go back to the Guard Leader.";
+		mes "Let's first bring Ed to Totoy and then go back to the Guard Leader.";
 		close;
 	}
 	end;
@@ -4877,7 +4877,7 @@ malaya,275,333,5	script	Singing Woman#bako1	579,{
 		mes "story of an old lady that became a dragon.";
 		next;
 		mes "[Singing Woman]";
-		mes "The son that was suppose to return after the moon sets for the 90th time";
+		mes "The son that was supposed to return after the moon sets for the 90th time";
 		mes "never did come back even after the moon had set for a few hundred times~";
 		mes "The moon has swallowed the old lady's son~";
 		next;
@@ -5096,7 +5096,7 @@ malaya,285,332,4	script	Old Legend Teller#bako1	574,{
 				mes "[Old Legend Teller]";
 				mes "There is a ^FF0000Slate Piece^000000 he left.";
 				mes "But the piece is small and damaged,";
-				mes "its hard to identify it.";
+				mes "it's hard to identify it.";
 				next;
 				mes "[Old Legend Teller]";
 				mes "First, bring it to me.";
@@ -5145,7 +5145,7 @@ malaya,285,332,4	script	Old Legend Teller#bako1	574,{
 		mes "[Old Legend Teller]";
 		mes "Good, you have the Slate Piece.";
 		mes "Hold on to it and don't lose it.";
-		mes "It will be of helpful in tracking down the legend.";
+		mes "It will be of help in tracking down the legend.";
 		next;
 		mes "[Old Legend Teller]";
 		mes "I heard there is a man that lives by himself";
@@ -5262,7 +5262,7 @@ ma_fild02,40,240,4	script	Malaya Immigrant#bako1	578,{
 		mes "You must have a brave heart";
 		mes "to come to such a remote place.";
 		mes "How is Port Malaya these days?";
-		mes "I heard the monster that lives at the lake, Baknoawa";
+		mes "I heard the monster that lives at the lake, Bakonawa";
 		mes "is threatening the villagers.";
 		mes "I am in the dark about what is going on because I'm here all the time.";
 		close;
@@ -5271,7 +5271,7 @@ ma_fild02,40,240,4	script	Malaya Immigrant#bako1	578,{
 		mes "You must have a brave heart";
 		mes "to come to such a remote place.";
 		mes "How is Port Malaya these days?";
-		mes "I heard the monster that lives at the lake, Baknoawa";
+		mes "I heard the monster that lives at the lake, Bakonawa";
 		mes "is threatening the villagers.";
 		mes "I am in the dark about what is going on because I'm here all the time.";
 		next;
@@ -5293,7 +5293,7 @@ ma_fild02,40,240,4	script	Malaya Immigrant#bako1	578,{
 		case 2:
 			mes "[Malaya Immigrant]";
 			mes "It is a very old Slate Piece.";
-			mes "I'm sorry but I never seen this before.";
+			mes "I'm sorry but I've never seen this before.";
 			mes "There is some kind of writing here";
 			mes "but I can't make it out.";
 			close;
@@ -5305,7 +5305,7 @@ ma_fild02,40,240,4	script	Malaya Immigrant#bako1	578,{
 			mes "^0000FFOnce healed, he made a Wooden Doll^000000";
 			next;
 			mes "[Malaya Immigrant]";
-			mes "^0000FFthat is suppose to chase away evil spirits ^000000";
+			mes "^0000FFthat is supposed to chase away evil spirits ^000000";
 			mes "^0000FFas a token of gratitude,^000000";
 			mes "^0000FFand left for Baryo Mahiwaga.^000000";
 			next;
@@ -5327,13 +5327,13 @@ ma_fild02,40,240,4	script	Malaya Immigrant#bako1	578,{
 		case 4:
 			mes "[Malaya Immigrant]";
 			mes "Well, there is a lack of information";
-			mes "so I can't make say for sure but";
+			mes "so I can't say for sure but";
 			mes "I'm skeptical if he was in fact even a merchant.";
 			mes "Coming to a town with a";
 			mes "critical wound seems too suspicious...";
 			next;
 			mes "[Malaya Immigrant]";
-			mes "And craving a Wooden Doll";
+			mes "And carving a Wooden Doll";
 			mes "could be seen to have some kind of ritualistic meaning.";
 			mes "Protecting one from some evil force...";
 			mes "that kind of thing.";
@@ -5350,13 +5350,13 @@ ma_fild02,40,240,4	script	Malaya Immigrant#bako1	578,{
 		mes "I will tell you again slowly";
 		mes "the story that has been passed on.";
 		mes "Listen carefully and repeat...";
-		mes "no, I mean, you don't have repeat it.";
+		mes "no, I mean, you don't have to repeat it.";
 		next;
 		mes "[Orally Transmitted Story]";
 		mes "^0000FFA wounded man who I had never seen before^000000";
 		mes "^0000FFcame to my house and asked for help.^000000";
 		mes "^0000FFOnce healed, as a token of gratitude, he made a Wooden Doll^000000";
-		mes "^0000FFthat is suppose to chase away evil sprits.^000000";
+		mes "^0000FFthat is supposed to chase away evil spirits.^000000";
 		mes "^0000FFThen he left for Baryo Mahiwaga.^000000";
 		next;
 		mes "From Baryo Mahiwaga village, using keyword ^0000FFMalaya^000000,";
@@ -5519,8 +5519,8 @@ L_Record:
 	mes "the monster would come.";
 	next;
 	mes "[Record left by a swordsman from a hundred years ago]";
-	mes "^0000FFSometimes transforming into a child, or even a old lady,^000000";
-	mes "I know that ^0000FFBakonawa^000000has been";
+	mes "^0000FFSometimes transforming into a child, or even an old lady,^000000";
+	mes "I know that ^0000FFBakonawa^000000 has been";
 	mes "chasing after me in secret to kill me.";
 	mes "Because of that critical injury the monster * sustained,";
 	next;
@@ -5613,7 +5613,7 @@ malaya,276,269,5	script	Calm Woman#bako2	579,{
 		mes "- He seems cautious of you. -";
 		close;
 	}
-	mes "[Calm Little Girl]";
+	mes "[Calm Woman]";
 	mes "It is too dangerous to fight against";
 	mes "Bakonawa. There is a chance";
 	mes "it will get more angry and put children and";
@@ -5657,7 +5657,7 @@ malaya,283,265,4	script	Village Chief#bako2	580,{
 	if (malaya_bakona2 == 0) {
 		if (malaya_bakona1 <= 5) {
 			mes "[Village Chief]";
-			mes "I'm don't know what's the right decision.";
+			mes "I don't know what's the right decision.";
 			mes "To fight against Bakonawa,";
 			mes "or calm it by offering it a sacrificial gift.";
 		} else {
@@ -6449,7 +6449,7 @@ ma_scene01,175,170,5	script	Sentimental Worker#bako2	578,{
 	if (malaya_bakona2 < 13) {
 		mes "[Sentimental Worker]";
 		mes "Village Chief told me to wait for you here.";
-		mes "Is there a some kind of surprise event?";
+		mes "Is there some kind of surprise event?";
 		mes "My heart is beating faster~";
 		close;
 	} else if (malaya_bakona2 == 13) {
@@ -6464,11 +6464,11 @@ ma_scene01,175,170,5	script	Sentimental Worker#bako2	578,{
 		mes "Now that the trap is set,";
 		mes "Are we going to report back to Village Chief?";
 		mes "Oh what fun!";
-		mes "It sounds so exiting!";
+		mes "It sounds so exciting!";
 		close;
 	} else {
 		mes "[Sentimental Worker]";
-		mes "More I think about it, more exited I get.";
+		mes "More I think about it, more excited I get.";
 		mes "I'm secretly guarding the trap!";
 		mes "I want to hear out loud.";
 		mes "I have a trap in front of me! Ha ha ha ha~";
@@ -6782,7 +6782,7 @@ L_Bangungot:
 	mes "There's a story saying that it used to be a wood fairy.";
 	next;
 	mes "[Nurse Maenne]";
-	mes "Anyway, it doesnt change the fact that she killed the patients of this hospital and turned them into monsters.";
+	mes "Anyway, it doesn't change the fact that she killed the patients of this hospital and turned them into monsters.";
 	next;
 	return;
 
@@ -6867,7 +6867,7 @@ malaya,55,72,4	script	Nurse#ma_n1	569,{
 			mes "[Nurse]";
 			mes "Oh~";
 			mes "I'm so glad!";
-			mes "I was literally waiting all day for someone to some by.";
+			mes "I was literally waiting all day for someone to come by.";
 			cutin "malaya_nurseA02",2;
 			next;
 			switch(select("About the hospital:Reason for stalling me:Ignore.")) {
@@ -7039,7 +7039,7 @@ malaya,55,72,4	script	Nurse#ma_n1	569,{
 			cutin "malaya_nurseA03",2;
 			next;
 			mes "[Nurse Las]";
-			mes "2 Rotten Bandages should do to wrap both my feet. They may look dirty, but they have special liquid on that have with amazing effects.";
+			mes "2 Rotten Bandages should do to wrap both my feet. They may look dirty, but they have special liquid on them that have amazing effects.";
 			close2;
 			cutin "",255;
 			end;
@@ -7253,7 +7253,7 @@ malaya,55,72,4	script	Nurse#ma_n1	569,{
 		mes "That's a secret~";
 		mes "My mom will kill me if she knew I was here!";
 		next;
-		switch(select("About entering the hospital.:About it's mom.:About ???:Quit.")) {
+		switch(select("About entering the hospital.:About its mom.:About ???:Quit.")) {
 		case 1:
 			mes "[???]";
 			mes "A few days ago, the old lady who lives near us went around the hospital sticking some kind of sticks into the ground.";
@@ -7320,7 +7320,7 @@ malaya,55,72,4	script	Nurse#ma_n1	569,{
 		cutin "malaya_nurseA04",2;
 		next;
 		mes "[Nurse Las]";
-		mes "Oh, me? I'll look be looking around here.";
+		mes "Oh, me? I'll be looking around here.";
 		next;
 		mes "[Nurse Las]";
 		mes "As you know, my feet hurt...";
@@ -7487,7 +7487,7 @@ ma_dun01,152,23,4	script	Suspicious Wooden Stick::MalayaStick0	858,{
 		mes "*Giggle*";
 		next;
 		mes "[Nurse Las]";
-		mes "Human's are so dumb. You show them a pretty little helpless look and they fall for it.";
+		mes "Humans are so dumb. You show them a pretty little helpless look and they fall for it.";
 		next;
 		mes "[Nurse Las]";
 		mes "*Snigger*";
@@ -8240,7 +8240,7 @@ ma_fild01,1,1,4	script	Pintados Manager#pin	894,{
 	mes "Dyestuffs Value: ("+$malaya_pintados_03+"/300)";
 	mes "Recent Tattoo Creator: "+$malaya_pintados_04$;
 	next;
-	switch(select("Eastern Medicine Button ? Start & End:Detail Button ? Adjust Value:Start Timer:End Timer")) {
+	switch(select("Eastern Medicine Button - Start & End:Detail Button - Adjust Value:Start Timer:End Timer")) {
 	case 1:
 		mes "This is the Eastern Medicine Control Button.";
 		mes "You can set the Start or End values for the festival.";
@@ -8435,7 +8435,7 @@ ma_fild01,179,260,2	script	Festival Helper Boy#pin	577,{
 			mes "An adventurer named "+$malaya_pintados_04$+" is famous in the village.";
 			next;
 			mes "[Isco]";
-			mes "Have you every seen ^FF8440Bakonawa^000000, the monster known to swallow the moon? They say he is really ferocious.";
+			mes "Have you ever seen ^FF8440Bakonawa^000000, the monster known to swallow the moon? They say he is really ferocious.";
 			close;
 		} else if ($malaya_pintados_00 > 245 && $malaya_pintados_00 < 295) {
 			emotion ET_CRY;
@@ -8468,7 +8468,7 @@ ma_fild01,179,260,2	script	Festival Helper Boy#pin	577,{
 		mes "I was going back to the village delivering 1000 Lesser Agimats, 1000 Silver Crosses, and 300 Dyestuffs as an errand from Port Malaya.";
 		next;
 		mes "[Isco]";
-		mes "But '^FF8440Bongisungisu^000000' appeared out of nowhere and took the items away from me.";
+		mes "But '^FF8440Bungisngis^000000' appeared out of nowhere and took the items away from me.";
 		next;
 		select("Are you hurt?");
 		emotion ET_OHNO;
@@ -8761,7 +8761,7 @@ ma_fild01,172,223,6	script	Tattooist#pin	574,{
 	specialeffect EF_FLAMELAUNCHER,AREA,"Ancient Grudge#03";
 	specialeffect EF_FLAMELAUNCHER,AREA,"Ancient Grudge#04";
 	specialeffect EF_FLAMELAUNCHER,AREA,"Ancient Grudge#05";
-	mes "The Ancient Grudge lit up and tools starts to glow. He smiled satisfyingly at the glowing tools and materials.";
+	mes "The Ancient Grudge lit up and tools start to glow. He smiled satisfyingly at the glowing tools and materials.";
 	next;
 	mes "And then "+.@name$+" stared intensely at the doll as if to remember every detail of it in his head.";
 	next;
@@ -8860,7 +8860,7 @@ ma_fild01,172,223,6	script	Tattooist#pin	574,{
 		mes "[Tattooist]";
 		mes "Ergh! I told you not to interrupt!";
 		next;
-		mes "The glowing light from his hands faded away. He starred at his hands for a while and then ripped up the drawing irritably.";
+		mes "The glowing light from his hands faded away. He stared at his hands for a while and then ripped up the drawing irritably.";
 		next;
 		mes "[Tattooist]";
 		mes "I was this close to completing a wonderful piece but you ruined it. Not in a good mood. You can take the remaining materials.";
