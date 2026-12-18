@@ -86,3 +86,8 @@ npc/re/instances/BakonawaLake.txt  # wave 4
 npc/re/instances/BangungotHospital.txt  # wave 4
 npc/re/warps/other/ba_maison.txt  # wave 4: no errors found
 npc/re/warps/other/ba_pw.txt  # wave 4: no errors found
+npc/jobs/2-2/bard.txt  # wave 4
+npc/battleground/bg_common.txt  # wave 4
+npc/quests/bard_quest.txt  # wave 4
+npc/quests/skills/bard_skills.txt  # wave 4
+npc/re/warps/fields/bif_fild.txt  # wave 4: no errors found

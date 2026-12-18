@@ -241,7 +241,7 @@ prontera,174,328,3	script	Young Man#bard_q1	89,3,3,{
 							mes "[Timid Young Man]";
 							mes "The Bard seemed offended";
 							mes "and claimed it was perfectly";
-							mes "that a few people have died";
+							mes "safe, and that only a few people have died";
 							mes "by jumping. Then, he just...";
 							mes "He gave me this intense look.";
 							next;
@@ -519,7 +519,7 @@ morocc_in,169,72,7	script	Spiteful-Looking Bard#bs	741,3,3,{
 				mes "your use of this skill! Don't";
 				mes "use it recklessly, or people";
 				mes "will come to hate you as they";
-				mes "hate me. But ''Pang Voice'' can be welcome is certain situations.";
+				mes "hate me. But ''Pang Voice'' can be welcome in certain situations.";
 				next;
 				mes "[Riott]";
 				mes "Subject your enemies to";
@@ -601,7 +601,7 @@ morocc_in,169,72,7	script	Spiteful-Looking Bard#bs	741,3,3,{
 				mes "your use of this skill! Don't";
 				mes "use it recklessly, or people";
 				mes "will come to hate you as they";
-				mes "hate me. But ''Pang Voice'' can be welcome is certain situations.";
+				mes "hate me. But ''Pang Voice'' can be welcome in certain situations.";
 				next;
 				mes "[Riott]";
 				mes "Subject your enemies to";
@@ -626,7 +626,7 @@ morocc_in,169,72,7	script	Spiteful-Looking Bard#bs	741,3,3,{
 				mes "me ^4D4DFF1 Munak Doll^000000. I know that";
 				mes "Yao Jun's Munak Dolls are";
 				mes "masterpieces, and I am an";
-				mes "an avid collector of her work.";
+				mes "avid collector of her work.";
 				next;
 				mes "[Riott]";
 				if (countitem(574) > 0) {
@@ -721,7 +721,7 @@ morocc_in,169,72,7	script	Spiteful-Looking Bard#bs	741,3,3,{
 				mes "blown hug? Come on, now!";
 				mes "That was totally on purpose!";
 				mes "Wh-what? My h-hand! It's...";
-				mes "It's moving my itself?!";
+				mes "It's moving by itself?!";
 				next;
 				mes "[More Drunken Guy]";
 				mes "Ack! Wh-what are";
@@ -914,7 +914,7 @@ niflheim,239,70,1	script	Yhelle#bard_chick1	800,3,3,{
 	disablenpc "Yhelle#bard_chick1";
 	donpcevent "Yhelle#bard_chick2::OnEnable";
 	mes "^3355FFUpon sensing your";
-	mes "presense, the hen";
+	mes "presence, the hen";
 	mes "quickly ran away.^000000";
 	close;
 
@@ -947,7 +947,7 @@ niflheim,185,205,3	script	Yhelle#bard_chick2	800,3,3,{
 	disablenpc "Yhelle#bard_chick2";
 	donpcevent "Yhelle#bard_chick3::OnEnable";
 	mes "^3355FFUpon sensing your";
-	mes "presense, the hen";
+	mes "presence, the hen";
 	mes "quickly ran away.^000000";
 	close;
 
@@ -973,7 +973,7 @@ niflheim,85,203,5	script	Yhelle#bard_chick3	800,3,3,{
 	disablenpc "Yhelle#bard_chick3";
 	donpcevent "Yhelle#bard_chick4::OnEnable";
 	mes "^3355FFUpon sensing your";
-	mes "presense, the hen";
+	mes "presence, the hen";
 	mes "quickly ran away.^000000";
 	close;
 
@@ -999,7 +999,7 @@ niflheim,149,81,7	script	Yhelle#bard_chick4	800,3,3,{
 	disablenpc "Yhelle#bard_chick4";
 	donpcevent "Yhelle#bard_chick5::OnEnable";
 	mes "^3355FFUpon sensing your";
-	mes "presense, the hen";
+	mes "presence, the hen";
 	mes "quickly ran away.^000000";
 	close;
 
@@ -1025,7 +1025,7 @@ niflheim,209,144,3	script	Yhelle#bard_chick5	800,3,3,{
 	disablenpc "Yhelle#bard_chick5";
 	donpcevent "Yhelle#bard_chick1::OnEnable";
 	mes "^3355FFUpon sensing your";
-	mes "presense, the hen";
+	mes "presence, the hen";
 	mes "quickly ran away.^000000";
 	close;
 
@@ -1088,7 +1088,7 @@ morocc_in,178,73,3	script	Customer#bard_skill01	54,{
 	mes "blown hug? Come on, now!";
 	mes "That was totally on purpose!";
 	mes "Wh-what? My h-hand! It's...";
-	mes "It's moving my itself?!";
+	mes "It's moving by itself?!";
 	next;
 	mes "[More Drunken Guy]";
 	mes "Ack! Wh-what are";
@@ -1148,7 +1148,7 @@ morocc_in,175,70,7	script	Customer#bard_skill02	50,{
 	mes "blown hug? Come on, now!";
 	mes "That was totally on purpose!";
 	mes "Wh-what? My h-hand! It's...";
-	mes "It's moving my itself?!";
+	mes "It's moving by itself?!";
 	next;
 	mes "[More Drunken Guy]";
 	mes "Ack! Wh-what are";
@@ -1264,7 +1264,7 @@ function	script	F_BardSkillYhelle	{
 		disablenpc "Yhelle#bard_chick"+getarg(0);
 		donpcevent "Yhelle#bard_chick"+getarg(1)+"::OnEnable";
 		mes "^3355FFUpon sensing your";
-		mes "presense, the hen";
+		mes "presence, the hen";
 		mes "quickly ran away.^000000";
 		if (qskill_bard > 1 && qskill_bard < 7) {
 			mes "^3355FFYou found ^3333331 Egg^3355FF in the";
@@ -1278,7 +1278,7 @@ function	script	F_BardSkillYhelle	{
 		disablenpc "Yhelle#bard_chick"+getarg(0);
 		donpcevent "Yhelle#bard_chick"+getarg(1)+"::OnEnable";
 		mes "^3355FFUpon sensing your";
-		mes "presense, the hen";
+		mes "presence, the hen";
 		mes "quickly ran away.^000000";
 	}
 	return;

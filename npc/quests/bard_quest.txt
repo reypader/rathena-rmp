@@ -70,7 +70,7 @@ geffen,132,38,3	script	Bard#2	51,{
 			mes "Right.";
 			next;
 			mes "[Errende]";
-			mes "I would like to express my gratitute. But, what would be appropriate for an adventurer";
+			mes "I would like to express my gratitude. But, what would be appropriate for an adventurer";
 			mes "like yourself?";
 		}
 		next;
@@ -168,7 +168,7 @@ geffen,132,38,3	script	Bard#2	51,{
 	} else if (gef_bard_q == 11) {
 		cutin "bard_eland01",2;
 		mes "[Errende]";
-		mes "Mr. Skezti has a small book store on the book street at the right side of Mineta in Juno. If you show him the seal, he'll help you out.";
+		mes "Mr. Sketzi has a small book store on the book street at the right side of Mineta in Juno. If you show him the seal, he'll help you out.";
 		close3;
 
 	} else if (gef_bard_q == 10) {
@@ -286,7 +286,7 @@ geffen,132,38,3	script	Bard#2	51,{
 			next;
 			mes "[Errende]";
 			mes "Let me ask you a favor.";
-			mes "If perchance you happen to meet ^483D8BGunther Doubleharmony^000000, please inform him of my dilemna.";
+			mes "If perchance you happen to meet ^483D8BGunther Doubleharmony^000000, please inform him of my dilemma.";
 			next;
 			mes "[Errende]";
 			mes "Tell him that ^483D8BMinty Errende^000000 happened to forget a line of the song, ^483D8BAt One, I Fall in Love^000000. The line is called ^483D8B8th love^000000.";
@@ -411,7 +411,7 @@ geffen,132,38,3	script	Bard#2	51,{
 
 			if(select("Well, I should help him then...:Ignore him anyway.")==1) {
 				mes "[" + @name$ + "]";
-				mes "Hey. Hey, Errende. Stop singing this song. It's embarassing, okay? Alright, I'll go find the original song for you.";
+				mes "Hey. Hey, Errende. Stop singing this song. It's embarrassing, okay? Alright, I'll go find the original song for you.";
 				next;
 				mes "[Errende]";
 				mes "*Gasp!* Really! Are you sure? Thank you! Thank you so much!";
@@ -646,7 +646,7 @@ geffen,132,38,3	script	Bard#2	51,{
 			mes "Gunther!";
 			next;
 			mes "[Errende]";
-			mes "Let me ask you a favor. If perchance you happen to meet ^3355FFGunther Doubleharmony^000000, please inform him of my dilemna.";
+			mes "Let me ask you a favor. If perchance you happen to meet ^3355FFGunther Doubleharmony^000000, please inform him of my dilemma.";
 			next;
 			mes "[Errende]";
 			mes "Tell him that ^483D8BMinty Errende^000000 happened to forget a line of the song, ^483D8BAt One, I Fall in Love^000000. The line is called ^483D8B8th love^000000.";
@@ -750,7 +750,7 @@ geffen,132,38,3	script	Bard#2	51,{
 
 			if(select("Well, I should help him then...:Ignore him anyway.")==1) {
 				mes "[" + @name$ + "]";
-				mes "Hey. Hey, Errende. Stop singing this song. It's embarassing, okay? Alright, I'll go find the original song for you.";
+				mes "Hey. Hey, Errende. Stop singing this song. It's embarrassing, okay? Alright, I'll go find the original song for you.";
 				next;
 				cutin "bard_eland01",2;
 				mes "[Errende]";
@@ -809,7 +809,7 @@ geffen,132,38,3	script	Bard#2	51,{
 		mes "Ah, perhaps not yet.";
 		next;
 		mes "[Errende]";
-		mes "*Sigh* I've lost the heart to sing ever since I forgotten that line to the song. I just... can't. My spirit is unmoved. There's no inspiration.";
+		mes "*Sigh* I've lost the heart to sing ever since I've forgotten that line to the song. I just... can't. My spirit is unmoved. There's no inspiration.";
 		next;
 		mes "[Errende]";
 		mes "Please ask ^483D8BGunther^000000 about the ^483D8B8th love^000000 in ^483D8BAt One, I Fall in Love^000000. Thank you in advance.";
@@ -1002,7 +1002,7 @@ S_StorySong:
 	switch(select("Tell me a story.:Would you play a song?:Eh, maybe later.")) {
 	case 1:
 		mes "[Errende]";
-		mes "You like stories, huh? What kind of story would you like me to tell? I'll you whatever I know... Just for you, of course. *Grins*";
+		mes "You like stories, huh? What kind of story would you like me to tell? I'll tell you whatever I know... Just for you, of course. *Grins*";
 		next;
 
 		if(select("News and rumors~:Cancel.")==1) {
@@ -1030,7 +1030,7 @@ S_StorySong:
 				cutin "bard_eland02",2;
 				mes "[Errende]";
 				mes "I guess when someone acts even";
-				mes "a little flirtacious towards those girls, their father's spirit takes over. I should know.";
+				mes "a little flirtatious towards those girls, their father's spirit takes over. I should know.";
 				next;
 				mes "[Errende]";
 				mes "I guess a father's love endures forever, even into the afterlife. Of course, I wouldn't know.";
@@ -1184,10 +1184,10 @@ S_StorySong:
 				mes "Those doors.^000000";
 				next;
 				mes "^483D8BGodly warriors";
-				mes "Step into Yggdrassil";
+				mes "Step into Yggdrasil";
 				mes "Towards their fate.";
 				mes "With pride and honor,";
-				mes "They accept Valyrie's";
+				mes "They accept Valkyrie's";
 				mes "Welcome.^000000";
 				next;
 				mes "^483D8BWarriors fallen in battle";
@@ -1288,7 +1288,7 @@ S_StorySong:
 					mes "happens next...!";
 					next;
 					mes "[Errende]";
-					mes "You're an adventurer, aren't you? So you must travel quite a bit? It's embarassing for me to ask,";
+					mes "You're an adventurer, aren't you? So you must travel quite a bit? It's embarrassing for me to ask,";
 					mes "but I have a favor to ask...!";
 					next;
 
@@ -1300,7 +1300,7 @@ S_StorySong:
 						mes "I've got it! Gunther!";
 						next;
 						mes "[Errende]";
-						mes "If perchance you happen to meet ^483D8BGunther Doubleharmony^000000, please inform him of my dilemna.";
+						mes "If perchance you happen to meet ^483D8BGunther Doubleharmony^000000, please inform him of my dilemma.";
 						next;
 						mes "[Errende]";
 						mes "Tell him that ^483D8BMinty Errende^000000 happened to forget a line of the song, ^483D8BAt One, I Fall in Love^000000. The line is called ^483D8B8th love^000000.";
@@ -1414,7 +1414,7 @@ morocc,134,111,3	script	Bard#3	741,{
 				mes "give Alberich's treasure";
 				mes "To the Giants for Freya's return.";
 				mes "Loki tricked Alberich,";
-				mes "Stealing his ring or power.^000000";
+				mes "Stealing his ring of power.^000000";
 				next;
 				mes "^D43D1ABut Alberich cursed his ring";
 				mes "Before it was returned to him,";
@@ -1473,7 +1473,7 @@ morocc,134,111,3	script	Bard#3	741,{
 				mes "little princess.";
 				next;
 				mes "[Kino Kitty]";
-				mes "This song is about Sigfried, who was invincible, except for a single spot on his back. Just singing this reminds me of the influence women have over the world.";
+				mes "This song is about Siegfried, who was invincible, except for a single spot on his back. Just singing this reminds me of the influence women have over the world.";
 				close;
 
 			} else {
@@ -1492,11 +1492,11 @@ morocc,134,111,3	script	Bard#3	741,{
 				mes "I'm not boring you, am I? I just wanted to tell you about the village of Umbala, which is above that last place I was telling you about. Have you ever been there?";
 				next;
 				mes "[Kino Kitty]";
-				mes "Umbala itself is a pretty interesting place. But I'm really interested in this giant tree in Umbala. I've heard that it leads to Niffheim...";
+				mes "Umbala itself is a pretty interesting place. But I'm really interested in this giant tree in Umbala. I've heard that it leads to Niflheim...";
 				next;
 				mes "[Kino Kitty]";
 				mes "I wonder...";
-				mes "Could that tree be Yggdrasil? Is it possible that I could meet her in the Niffheim, realm of the dead?";
+				mes "Could that tree be Yggdrasil? Is it possible that I could meet her in the Niflheim, realm of the dead?";
 				close;
 			}
 		
@@ -1564,7 +1564,7 @@ morocc,134,111,3	script	Bard#3	741,{
 				mes "little princess.";
 				next;
 				mes "[Kino Kitty]";
-				mes "This song is about Sigfried, who was invincible, except for a single spot on his back. Just singing this reminds me of the influence women have over the world.";
+				mes "This song is about Siegfried, who was invincible, except for a single spot on his back. Just singing this reminds me of the influence women have over the world.";
 				close;
 
 			} else if (.@random == 2) {
@@ -1636,11 +1636,11 @@ morocc,134,111,3	script	Bard#3	741,{
 				mes "I'm not boring you, am I? I just wanted to tell you about the village of Umbala, which is above that last place I was telling you about. Have you ever been there?";
 				next;
 				mes "[Kino Kitty]";
-				mes "Umbala itself is a pretty interesting place. But I'm really interested in this giant tree in Umbala. I've heard that it leads to Niffheim...";
+				mes "Umbala itself is a pretty interesting place. But I'm really interested in this giant tree in Umbala. I've heard that it leads to Niflheim...";
 				next;
 				mes "[Kino Kitty]";
 				mes "I wonder...";
-				mes "Could that tree be Yggdrasil? Is it possible that I could meet her in the Niffheim, realm of the dead?";
+				mes "Could that tree be Yggdrasil? Is it possible that I could meet her in the Niflheim, realm of the dead?";
 				close;
 			}
 		
@@ -1803,7 +1803,7 @@ morocc,134,111,3	script	Bard#3	741,{
 			mes "Oh...";
 			mes "I'm sorry, princess.";
 			mes "It won't happen again.";
-			mes "Your Unclde Kino will";
+			mes "Your Uncle Kino will";
 			mes "try to be good";
 			mes "from now on.";
 			next;
@@ -1968,7 +1968,7 @@ morocc,134,111,3	script	Bard#3	741,{
 				mes "Oh, you're most admirable. You truly do respect Bards, don't you?";
 				next;
 				mes "[Mysterious Bard]";
-				mes "Now that I think about it, are you look for anything, or is there a reason you wish to speak to me?";
+				mes "Now that I think about it, are you looking for anything, or is there a reason you wish to speak to me?";
 				next;
 
 				if(select("I'm looking for Kino Kitty...:Nothing, really.")==1) {
@@ -2006,7 +2006,7 @@ morocc,134,111,3	script	Bard#3	741,{
 					next;
 					mes "[Kino Kitty]";
 					mes "Oh...";
-					mes "I'm sorry, princess. It won't happen again. Your Unclde Kino will try to be good from now on.";
+					mes "I'm sorry, princess. It won't happen again. Your Uncle Kino will try to be good from now on.";
 					next;
 					mes "[Kino Kitty]";
 					mes "*Sigh...*";
@@ -2017,7 +2017,7 @@ morocc,134,111,3	script	Bard#3	741,{
 					next;
 					mes "[Kino Kitty]";
 					mes "I wonder...";
-					mes "How did Errende happen to know the original lyrics? In any case, I'm sorry about all this. I supposed I'm a little jaded.";
+					mes "How did Errende happen to know the original lyrics? In any case, I'm sorry about all this. I suppose I'm a little jaded.";
 					next;
 					mes "[Kino Kitty]";
 					mes "You know, maybe you should go to Juno. There's a small book store on the book street, and you can probably find the song in that store.";
@@ -2032,7 +2032,7 @@ morocc,134,111,3	script	Bard#3	741,{
 					mes "[Mysterious Bard]";
 					mes "Really now?";
 					mes "That's strange.";
-					mes "You adventurers are always one some kind of adventure, aren't you? I mean, that's the very definition of the word.";
+					mes "You adventurers are always on some kind of adventure, aren't you? I mean, that's the very definition of the word.";
 					close;
 				}
 
@@ -2187,7 +2187,7 @@ yuno_in01,172,100,3	script	Old Man#bq1	712,{
 		mes "You must be looking for something special and rare. But we only carry one kind of book around here.";
 		next;
 		mes "[Sketzi Bundin]";
-		mes "If you're looking for monster information, why don't you check the Pronrera Library or the Monster Museum here in Juno?";
+		mes "If you're looking for monster information, why don't you check the Prontera Library or the Monster Museum here in Juno?";
 		close;
 	}
 }
@@ -2340,7 +2340,7 @@ yuno_in01,173,96,0	script	Luke's Songs Vol.1	111,{
 			next;
 			mes "[We]";
 			mes "Towner: 'Then why the hell do you guys make discords sometimes?!'";
-			mes "Bard: 'Well... Nobody's perfect!";
+			mes "Bard: 'Well... Nobody's perfect!'";
 			next;
 			mes "[Luke's Note]";
 			mes "This song is good to be sung during festivals, as the intentional discord encourages the audience to participate. Aside from that, this song is pretty meaningless.";
@@ -2499,7 +2499,7 @@ payon,181,172,3	script	Bard#4	51,{
 			input .@inputstr$;
 			if (.@inputstr$ == "Minty Errende") {
 				mes "[Gunther Doubleharmony]";
-				mes "Yes, that's my friend! Minty Errende! We used to so close to each other, so I'll write every word of the song for my friend Minty Errende, so turn around please!";
+				mes "Yes, that's my friend! Minty Errende! We used to be so close to each other, so I'll write every word of the song for my friend Minty Errende, so turn around please!";
 				next;
 				mes "^3355FFGunther furiously scribbled something upon your back.^000000";
 				next;
@@ -2562,7 +2562,7 @@ payon,181,172,3	script	Bard#4	51,{
 					mes "[Gunther Doubleharmony]";
 					mes "Gunther sings!";
 					mes "Gunther dances!";
-					mes "The tile of this song is~";
+					mes "The title of this song is~";
 					mes "'The Rich Mr. Kim~!'";
 					next;
 					mes "^228B22Merchant of Payon";
@@ -2640,7 +2640,7 @@ payon,181,172,3	script	Bard#4	51,{
 					mes "With eternal flame.";
 					mes "The evil dragon Nidhogg";
 					mes "Living between Yggdrasil";
-					mes "and Niffheim.^000000";
+					mes "and Niflheim.^000000";
 					next;
 					mes "^228B22Evergreen Yggdrasil~";
 					mes "Giant ashen tree";
@@ -2843,7 +2843,7 @@ yuno_in04,20,123,7	script	Representative#bq	95,{
 		mes "Hmmm?";
 		mes "Adventurers of this organization? Ah, you say you're looking for a Bard?";
 		next;
-		mes "[Marlin Putuir]";
+		mes "[Marlin Putiur]";
 		mes "Yes, we have a few Bard members who regularly send us information related to monsters.";
 		next;
 		mes "[Marlin Putiur]";
@@ -2864,7 +2864,7 @@ yuno_in04,20,123,7	script	Representative#bq	95,{
 			mes "Kino Kitty, Kino Kitty... Oh, here we are. He sent us a letter that says, 'I will stay in the desert until I find my real self.'";
 			next;
 			mes "[Marlin Putiur]";
-			mes "He doesn't seem healthy, but I guess he's still traveling. Trying seeking him out in Morocc, and give my regards to him if you get the chance.";
+			mes "He doesn't seem healthy, but I guess he's still traveling. Try seeking him out in Morocc, and give my regards to him if you get the chance.";
 			close;
 
 		} else if (.@inputstr$ == "Gunther Doubleharmony") {

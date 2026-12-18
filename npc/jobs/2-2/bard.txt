@@ -266,7 +266,7 @@ comodo,226,123,5	script	Wandering Bard	741,{
 			mes "I wonder what he's doing now...";
 		}
 		else if(countitem(703) > 0) {
-			mes "Aah... the cute Hinelle...";
+			mes "Aah... the cute Hinalle...";
 			mes "It doesn't have a scent but it's a very moderate cute flower.";
 			next;
 			delitem 703,1; //Hinalle
@@ -281,7 +281,7 @@ comodo,226,123,5	script	Wandering Bard	741,{
 			delitem 704,1; //Aloe
 			mes "[Lalo]";
 			mes "The leaves are good and Aloe Vera is delicious, too..";
-			mes "but it's defnitely the most beautiful when it's a flower.";
+			mes "but it's definitely the most beautiful when it's a flower.";
 		}
 		else if(countitem(708) > 0) {
 			mes "Ment... You can forget about all your hardships with one of these.";
@@ -325,7 +325,7 @@ comodo,226,123,5	script	Wandering Bard	741,{
 			next;
 			delitem 710,1; //Illusion_Flower
 			mes "[Lalo]";
-			mes "Than you very much, aah... I feel like heaven is in front of my eyes.";
+			mes "Thank you very much, aah... I feel like heaven is in front of my eyes.";
 			mes "What a wonderful feeling! I'm really happy!";
 		}
 		//Bad Flowers
@@ -389,7 +389,7 @@ comodo,226,123,5	script	Wandering Bard	741,{
 		}
 		else {
 			cutin "job_bard_aiolo02",2;
-			mes "Hmm? What... you didnt' bring anything.";
+			mes "Hmm? What... you didn't bring anything.";
 			mes "Didn't I ask you to bring a flower?";
 			next;
 			mes "[Lalo]";
@@ -872,7 +872,7 @@ comodo,226,123,5	script	Wandering Bard	741,{
 					}
 					cutin "job_bard_aiolo01",2;
 					mes "[Lalo]";
-					mes "Mmm? Seems like you haven't prepared all trunks the yet? ";
+					mes "Mmm? Seems like you haven't prepared all the trunks yet? ";
 					mes "Do you want to just change jobs anyways?";
 					next;
 					if (select("Yes, just change my job already.:No, I'll go prepare them.") == 2)
