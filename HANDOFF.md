@@ -5,18 +5,29 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
 # Step 2: proofreading NPC dialog (typos and names)
 
 ## State as of 2026-12-18 (wave 7 done, wave 8 ready to start)
-- **Next: wave 8, batches 001-012.** Wave 7's proposals are in `work/proposals/wave7/`, and `mkref.py` and
-  `plan.py` were rerun after the bug fixes and the no-breakage change, so `work/batches.tsv` is current. Start at step 2 of "One wave" in
-  the proofread README. If `work/batches.tsv` is missing or `npc/` or `db/` has changed since, do step 1
-  first.
+- **Next: wave 8, batches 001-012.** `mkref.py` and `plan.py` were rerun after the last script and DB change, so
+  `work/batches.tsv` is current, and `work/proposals/` holds only finished waves. Start at step 2 of "One wave"
+  in the proofread README. If `work/batches.tsv` is missing or `npc/` or `db/` has changed since, do step 1 first.
   - Contents: 001 Lost Farm, Louyang; 002 Louyang quests; 003 Lutie, level 4 weapon quest, Mage; 004-005
     the two halves of `quests_malangdo.txt` (keep them together); 006-007 the two halves of
     `quests_malaya.txt` (keep them together); 008 Malangdo, Malaya, Manuk, marriage, Maze of Oz, Mechanic;
     009 Megingjard seal, mercenaries, Merchant; 010 Minstrel, Mjolnir seal; 011 Monk, monster museum; 012
     monster race, monster tamers, Mora.
   - Agents must save their TSV after every file, so a usage limit cannot lose work (wave 6).
+  - Check agents' claims before using them. In wave 7 one had a spelling count backwards, and several reported
+    script bugs were harmless or misread. Collect real script bugs and ask the user before fixing them.
+  - Some wave 8 files (`quests_malangdo.txt`, `malangdo_costume.txt`, `mjolnir_seal.txt`) were reworded for "No
+    equipment breakage" (see "Open"). Their "fails" wording is deliberate.
   - The map, char, login and db containers were left running. If they are down, `docker compose up -d
     db login char map` in `tools/docker/`.
+  - To wait for a map server restart, give `--since` a time zone, or old log lines match or none do:
+    `T=$(date +%Y-%m-%dT%H:%M:%S%:z)` before the restart, then `docker logs --since $T rathena-map`.
+- **Not pushed:** `metaling` is ahead of `origin`. Push only when the user asks.
+- **Waiting for an in-game check by the user:** a failed refine with normal and HD ore, card separation, a failed
+  enchant (Mora), the Sous Chef's Bun errand in Lasagna, and the "Swordsman" job name in the client.
+- **Later, by the user (2026-12-18): a full scan of the client** for text that is still Korean or does not match the
+  server. Not part of wave 8. Known so far: navigation names (`data.grf` `navi_*_krpri.lub`) are Korean,
+  monster names were never audited, and the refine window may still warn that gear can be destroyed.
 - **Scope, by the user:** typos and names only (items, monsters, skills, NPCs, places, proper
   nouns). No rewording or style changes in this pass.
 - **Method:** Sonnet agents read the scripts in batches and propose changes as TSV rows; they
