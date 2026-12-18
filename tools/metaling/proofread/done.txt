@@ -290,3 +290,14 @@ npc/airports/lighthalzen.txt  # wave 7
 npc/cities/lighthalzen.txt  # wave 7
 npc/re/guides/guides_lighthalzen.txt  # wave 7
 npc/jobs/2-1a/LordKnight.txt  # wave 7
+npc/re/instances/LostFarm.txt  # wave 8
+npc/cities/louyang.txt  # wave 8
+npc/quests/quests_louyang.txt  # wave 8
+npc/re/guides/guides_louyang.txt  # wave 8
+npc/cities/lutie.txt  # wave 8
+npc/quests/quests_lutie.txt  # wave 8
+npc/re/guides/guides_lutie.txt  # wave 8
+npc/quests/lvl4_weapon_quest.txt  # wave 8
+npc/re/jobs/1-1/mage.txt  # wave 8
+npc/quests/skills/mage_skills.txt  # wave 8
+npc/quests/mage_solution.txt  # wave 8

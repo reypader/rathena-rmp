@@ -115,8 +115,8 @@ geffen_in,164,124,4	script	Mage Guildsman#mage	123,{
 			mes "First of all, you have to reach Novice Job Level 10 and learn all of the Basic Skills.";
 			next;
 			mes "[Mage Guildsman]";
-			mes "In the past, there was a complicated potion making test. Because of that, we'd lost an aplicant slowly.";
-			mes "So, we decided to accept all aplicants who meet the basic requirements.";
+			mes "In the past, there was a complicated potion making test. Because of that, we'd lost an applicant slowly.";
+			mes "So, we decided to accept all applicants who meet the basic requirements.";
 			next;
 			mes "[Mage Guildsman]";
 			mes "Don't hesitate. Just be a magician!";

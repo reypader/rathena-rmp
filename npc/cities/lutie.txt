@@ -208,7 +208,7 @@ xmas_in,27,103,4	script	Lenient Aunt	701,{
 		mes "[Thachentze]";
 		mes "Hohohohoh hohohohoho !";
 		mes "Let's see, let's see...";
-		mes "Thank you dear,Thank you.";
+		mes "Thank you dear, Thank you.";
 		next;
 		set xmas_npc,8;
 		mes "^3355FFYou gave her the";
@@ -286,7 +286,7 @@ xmas,117,304,4	script	Poze	713,{
 		mes "Oh, there is someone who knows how Snowysnow came to be able to speak. That person would be ^3355FFUncle Hairy Cantata^000000...";
 		next;
 		mes "[Poze]";
-		mes "One day when apprentice of the great alchemist visited Lutie, I came to listen in on a conversation between him and Uncle Hairy.";
+		mes "One day when an apprentice of the great alchemist visited Lutie, I came to listen in on a conversation between him and Uncle Hairy.";
 		next;
 		mes "[Poze]";
 		mes "Long ago, a great alchemist came by Snowysnow's hometown and happened to meet Snowysnow dying, melting down into water. However, Snowysnow was miraculously revived by that Alchemist.";
@@ -401,7 +401,7 @@ xmas,176,236,4	script	Uncle Hairy	712,{
 			next;
 			mes "[Cantata]";
 			mes "^3355FF1 Squid Ink^000000 and";
-			mes "^3355FF1 Sticky Muscus^000000!";
+			mes "^3355FF1 Sticky Mucus^000000!";
 			next;
 			mes "[Cantata]";
 			mes "Wahhahaha! What the hell is that look for?! Never you mind my gourmet sense of taste! Now get to work~!";
@@ -610,7 +610,7 @@ xmas,134,112,4	script	Snowman	710,{
 				mes "[Snowysnow]";
 				mes "'^3355FFThe roughest";
 				mes "salt in the world^000000...'";
-				mes "Wow. Now, that's rough! Aunt Tachentze is always making pickles, so she sure could use it soon!";
+				mes "Wow. Now, that's rough! Aunt Thachentze is always making pickles, so she sure could use it soon!";
 				close2;
 				cutin "",255;
 				end;
@@ -693,7 +693,7 @@ xmas,134,112,4	script	Snowman	710,{
 					cutin "rutie_snownow02.bmp",2;
 					mes "[Snowysnow]";
 					mes "Aren't you lucky!";
-					mes "^3355FF1 Piece Of Cake^000000!";
+					mes "^3355FF1 Piece of Cake^000000!";
 					break;
 				case 6:
 					set xmas_npc,11;
@@ -709,7 +709,7 @@ xmas,134,112,4	script	Snowman	710,{
 					cutin "rutie_snownow02.bmp",2;
 					mes "[Snowysnow]";
 					mes "Oh woooooow~!";
-					mes "^3355FF5 Cookie^000000!";
+					mes "^3355FF5 Well-baked Cookie^000000!";
 					break;
 				case 8:
 					set xmas_npc,11;
@@ -717,7 +717,7 @@ xmas,134,112,4	script	Snowman	710,{
 					cutin "rutie_snownow02.bmp",2;
 					mes "[Snowysnow]";
 					mes "*Gasp!* Ooh~";
-					mes "^3355FF10 Cookie^000000!";
+					mes "^3355FF10 Well-baked Cookie^000000!";
 					break;
 				}
 				next;
@@ -732,7 +732,7 @@ xmas,134,112,4	script	Snowman	710,{
 				mes "Hello hello!";
 				next;
 				mes "[Snowysnow]";
-				mes "You're always welcome in Lutie, especially by me, Snowysnow! Happy Kwanza, Happy Hannukah and Merry Christmas~!";
+				mes "You're always welcome in Lutie, especially by me, Snowysnow! Happy Kwanzaa, Happy Hanukkah and Merry Christmas~!";
 				close2;
 				cutin "",255;
 				end;
@@ -778,7 +778,7 @@ xmas,146,136,4	script	Hashokii	715,{
 		mes "Ooh, I'm trying to think of a good show to put on for Charu Charu and Marcell!";
 		next;
 		mes "[Hashokii]";
-		mes "They are getting smarter and wittier everyday, and now it seems that they don't laugh at my best jokes anymore. How did they get to be so clever?";
+		mes "They are getting smarter and wittier every day, and now it seems that they don't laugh at my best jokes anymore. How did they get to be so clever?";
 		next;
 		mes "[Hashokii]";
 		mes "Well, if I work hard enough, they can't help but laugh at my hilarious jokes! So... I better start inventing better jokes. Like, pronto.";
@@ -792,7 +792,7 @@ xmas,146,136,4	script	Hashokii	715,{
 		if (xmas_npc == 8) {
 			mes "[Hashokii]";
 			mes "Dum di Dum di Dum";
-			mes "Ah ha! So you wanna learn more about Snowyshow! Let's see...";
+			mes "Ah ha! So you wanna learn more about Snowysnow! Let's see...";
 			next;
 			mes "[Hashokii]";
 			mes "Well, there are two naughty kids,";

@@ -52,14 +52,14 @@ xmas,117,295,4	script	Vending Machine Man	704,{
 		mes "Oh right! You need to know what kind of items to put into the Vending Machine to get what you want, yes? Go ahead... Ask me~";
 		emotion ET_AHA;
 		next;
-		switch(select("Raccoon Hat:Spore Hat:Wonder Nutshell:Ranbow Eggshell:Blush:Chef Hat:Candle:Cake Hat:End Conversation")) {
+		switch(select("Raccoon Hat:Spore Hat:Wonder Nutshell:Rainbow Eggshell:Blush:Chef Hat:Candle:Cake Hat:End Conversation")) {
 		case 1:
 			mes "[Titicupe]";
 			mes "Raccoon Hat?";
 			mes "1 Kitty Band";
 			mes "20 Dragon Scale";
 			mes "200 Tough Scalelike Stem";
-			mes "300 Sea-otter Fur";
+			mes "300 Sea-Otter Fur";
 			break;
 		case 2:
 			mes "[Titicupe]";
@@ -110,7 +110,7 @@ xmas,117,295,4	script	Vending Machine Man	704,{
 			mes "10 Candy";
 			mes "5 Candy Cane";
 			mes "15 Well-baked Cookie";
-			mes "20 Piece Of Cake";
+			mes "20 Piece of Cake";
 			mes "10 Steel";
 			break;
 		case 9:
@@ -135,7 +135,7 @@ xmas,117,295,4	script	Vending Machine Man	704,{
 		mes "Vending Machine.";
 		emotion ET_CHUPCHUP;
 		next;
-		mes "^3355FFToy factory manager Titicupe begins to jump around and emit screams of unbridled ecstacy. At this point, it's not difficult to doubt his sanity, as well as his genius.";
+		mes "^3355FFToy factory manager Titicupe begins to jump around and emit screams of unbridled ecstasy. At this point, it's not difficult to doubt his sanity, as well as his genius.";
 		close;
 	}
 }

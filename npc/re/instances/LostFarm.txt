@@ -15,8 +15,8 @@ ba_maison,311,206,3	script	Luina#greeen	4_EP17_BASIC_B,{
 		close;
 	}
 	if (BaseLevel < 150) {
-		mes "[Cotton]";
-		mes "Well, you look to weak to work. I don't think you can do it right now.";
+		mes "[Luina]";
+		mes "Well, you look too weak to work. I don't think you can do it right now.";
 		next;
 		mes "- This quest is for level 150 or higher -";
 		close;
@@ -142,7 +142,7 @@ ba_maison,311,206,3	script	Luina#greeen	4_EP17_BASIC_B,{
 		select( "Boss Kitty?" );
 		mes "[Luina]";
 		mes "I just call him that, He is a little different from the other, it's hiding in a place that's hard to see.";
-		mes "If you want to see him around, you'll have to sprink the food and make it a little noisy around the farm.";
+		mes "If you want to see him around, you'll have to sprinkle the food and make it a little noisy around the farm.";
 		next;
 		mes "[Luina]";
 		mes "I'm the one in charge of the harvest, so please talk to me anytime you want!";
@@ -180,10 +180,10 @@ ba_maison,311,206,3	script	Luina#greeen	4_EP17_BASIC_B,{
 		next;
 		mes "[Luina]";
 		mes "...";
-		mes "Is this what the guests would say as 'embarassed'?";
+		mes "Is this what the guests would say as 'embarrassed'?";
 		npctalk "*Croak*", "Kitty#greeen", bc_self;
 		next;
-		mes "- When Luina reached out her hand to the cat, it put it's heads up to her hand. -";
+		mes "- When Luina reached out her hand to the cat, it put its heads up to her hand. -";
 		next;
 		mes "- Luina's face became complex with a satisfied expression while petting the cat. -";
 		next;
@@ -228,7 +228,7 @@ ba_maison,311,206,3	script	Luina#greeen	4_EP17_BASIC_B,{
 	}
 	.@party_id = getcharid(1);
 	if (.@party_id < 1) {
-		mes "^FF0000You must organize for atleast one person or join a party to enter.^000000";
+		mes "^FF0000You must organize for at least one person or join a party to enter.^000000";
 		close;
 	}
 	.@md_name$ = "Farm Lost in Time";
@@ -312,8 +312,8 @@ OnTouch:
 	}
 	if ('lost_farm == 0) {
 		mes "[Silk]";
-		mes "Welcome to the breeding ground! I'm silk the one in charge of collecting!";
-		npctalk "Silk : Welcome to the breeding ground! I'm silk the one in charge of collecting!";
+		mes "Welcome to the breeding ground! I'm Silk the one in charge of collecting!";
+		npctalk "Silk : Welcome to the breeding ground! I'm Silk the one in charge of collecting!";
 		next;
 		mes "[Silk]";
 		mes "Eeek... Save me!";
@@ -664,8 +664,8 @@ OnMobDead:
 		unittalk getcharid(3), "" + strcharinfo(0) + " : Are you okay?";
 		next;
 		mes "[Silk]";
-		mes "I think it's a little different from geting used to a guest and getting used to this kind of work.";
-		npctalk "Silk : I think it's a little different from geting used to a guest and getting used to this kind of work";
+		mes "I think it's a little different from getting used to a guest and getting used to this kind of work.";
+		npctalk "Silk : I think it's a little different from getting used to a guest and getting used to this kind of work";
 		next;
 		mes "[Silk]";
 		mes "Let's move on to the next location!";
@@ -792,8 +792,8 @@ OnMobDead:
 		npctalk "Silk : As expected... Joy comes with a price.";
 		next;
 		mes "[Silk]";
-		mes "To enjoy it's cuteness, I'm ready to give my arms and legs...!";
-		npctalk "Silk : To enjoy it's cuteness, I'm ready to give my arms and legs...!";
+		mes "To enjoy its cuteness, I'm ready to give my arms and legs...!";
+		npctalk "Silk : To enjoy its cuteness, I'm ready to give my arms and legs...!";
 		next;
 		mes "[Silk]";
 		mes "I saw the guests again. I respect you. Oh, of course, it was admirable from the beginning.";
@@ -865,8 +865,8 @@ OnMobDead:
 		npctalk "Silk : I'm worried...";
 		next;
 		mes "[Silk]";
-		mes "There's no distinction between us, but how canthey tell us apart?";
-		npctalk "Silk : There's no distinction between us, but how canthey tell us apart?";
+		mes "There's no distinction between us, but how can they tell us apart?";
+		npctalk "Silk : There's no distinction between us, but how can they tell us apart?";
 		next;
 		mes "[Silk]";
 		mes "Do I smell...? Sniff, sniff.";
@@ -917,8 +917,8 @@ OnMobDead:
 		npctalk "Silk : ...it will bite well...?";
 		next;
 		mes "[Silk]";
-		mes "To enjoy it's cuteness, I'm ready to give it not only arms and legs but also my colleagues...!";
-		npctalk "Silk : To enjoy it's cuteness, I'm ready to give it not only arms and legs but also my colleagues...!";
+		mes "To enjoy its cuteness, I'm ready to give it not only arms and legs but also my colleagues...!";
+		npctalk "Silk : To enjoy its cuteness, I'm ready to give it not only arms and legs but also my colleagues...!";
 		next;
 		mes "[Silk]";
 		mes "How about it... Dear guest?";
@@ -1102,9 +1102,9 @@ OnTouch_:
 	'banghae[4] = 1;
 	.@event$ = instance_npcname("Wooden Box#10") + "::OnMobDead";
 	monster 'map_lost$,139,317,"Onyx",20660,1, .@event$;
-	monster 'map_lost$,139,318,"Tanzite",20663,1, .@event$;
+	monster 'map_lost$,139,318,"Tanzanite",20663,1, .@event$;
 	monster 'map_lost$,132,314,"Jasper",20660,1, .@event$;
-	monster 'map_lost$,137,313,"Rodonite",20660,1, .@event$;
+	monster 'map_lost$,137,313,"Rhodonite",20660,1, .@event$;
 	monster 'map_lost$,133,319,"Jet",20662,1, .@event$;
 	end;
 }
@@ -1202,9 +1202,9 @@ OnTouch_:
 	'banghae[4] = 1;
 	.@event$ = instance_npcname("Wooden Box#10") + "::OnMobDead";
 	monster 'map_lost$,201,317,"Onyx",20662,1, .@event$;
-	monster 'map_lost$,199,315,"Tanzite",20663,1, .@event$;
+	monster 'map_lost$,199,315,"Tanzanite",20663,1, .@event$;
 	monster 'map_lost$,201,314,"Jasper",20660,1, .@event$;
-	monster 'map_lost$,202,317,"Rodonite",20660,1, .@event$;
+	monster 'map_lost$,202,317,"Rhodonite",20660,1, .@event$;
 	monster 'map_lost$,202,318,"Jet",20662,1, .@event$;
 	end;
 }

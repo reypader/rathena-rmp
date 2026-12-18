@@ -59,7 +59,7 @@ geffen_in,151,119,4	script	Great Wizard	64,{
 		next;
 		mes "[BLIZZARDRISS]";
 		mes "three ^3355FFGlass Bead^000000 ";
-		mes "one ^3355FF1 carat Diamond^000000 ";
+		mes "one ^3355FF1carat Diamond^000000 ";
 		mes "five ^3355FFShell^000000 ";
 		mes "one ^3355FFSolid Shell^000000 ";
 		mes "Bring me these items.";
@@ -71,7 +71,7 @@ geffen_in,151,119,4	script	Great Wizard	64,{
 		mes "either be a wizard or mage job level 35+.";
 		next;
 		mes "[BLIZZARDRISS]";
-		mes "Wizards already have already";
+		mes "Wizards have already";
 		mes "experienced the role of a mage";
 		mes "and so do not require a job level.";
 		mes "In any case, one who wishes to";
@@ -123,7 +123,7 @@ geffen_in,151,119,4	script	Great Wizard	64,{
 			mes "[BLIZZARDRISS]";
 			mes ". . . . .";
 			mes "It is done. . .";
-			mes "You know have the ";
+			mes "You now have the ";
 			mes "elite skill of ^3355FF' Energy Coat '^000000 .";
 			mes "Use it well.";
 			next;

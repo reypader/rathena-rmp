@@ -119,7 +119,7 @@ lou_fild01,190,100,7	script	Girl#1lou	815,{
 	mes "If you like this";
 	mes "area, why don't you";
 	mes "stay and enjoy the";
-	mes "the food and the sights!";
+	mes "food and the sights!";
 	next;
 	if (Sex == SEX_MALE) {
 		mes "[Girl]";

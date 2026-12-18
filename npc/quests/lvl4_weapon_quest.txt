@@ -96,7 +96,7 @@ umbala,117,285,3	script	Bazo#lv4	85,{
 	if (lv4_weapon > 7) {
 		mes "[Bazo]";
 		mes "Hmm...";
-		mes "I sense something different about you. I can't quite describe it, but I get the distince feeling that there's nothing I can do for you.";
+		mes "I sense something different about you. I can't quite describe it, but I get the distinct feeling that there's nothing I can do for you.";
 		next;
 		mes "[Bazo]";
 		mes "In any case, I wish you safety in your travels, adventurer.";
@@ -356,7 +356,7 @@ umbala,117,285,3	script	Bazo#lv4	85,{
 			next;
 			mes "[Bazo]";
 			mes "Okay, now I need";
-			mes "some time to preprare...";
+			mes "some time to prepare...";
 			mes "Talk to you later!";
 			delitem 969,10; //Gold
 			delitem 999,50; //Steel
@@ -940,7 +940,7 @@ um_in,156,77,5	script	Tabezthan#lv4	788,{
 		mes "I feel something different from you. You are a stranger around here, are you not?";
 		next;
 		mes "[Tabezthan]";
-		mes "Allow me to introduce myself. I am Tabezthan, a veritable fountain of knowledge and a renown genius in Umbala. Ha ha ha!";
+		mes "Allow me to introduce myself. I am Tabezthan, a veritable fountain of knowledge and a renowned genius in Umbala. Ha ha ha!";
 		next;
 		mes "[Tabezthan]";
 		mes "I have two disciples: Hibilaithan, who is a fool, and Bazo, who is quite intelligent and shows potential.";
@@ -1134,13 +1134,13 @@ um_in,156,77,5	script	Tabezthan#lv4	788,{
 			close;
 		}
 		else if (.@dap < 1) {
-			mes "Unfortunately, you weren't able to guess any of them correctly. It seems that your luck is charged with negative energy. We'll need to expel this bad luck with 10 of your Phologopite.";
+			mes "Unfortunately, you weren't able to guess any of them correctly. It seems that your luck is charged with negative energy. We'll need to expel this bad luck with 10 of your Phlogopite.";
 			next;
 			mes "[Tabezthan]";
 			mes "Do not be disheartened. Losing 10 "+getitemname(.@itemreq)+" is much better than losing 30 on a failed crafting attempt.";
 			next;
 			mes "[Tabezthan]";
-			mes "Please come back with 30 Phologopite, and we shall try this mind reading game once again. I shall be waiting for you right here.";
+			mes "Please come back with 30 Phlogopite, and we shall try this mind reading game once again. I shall be waiting for you right here.";
 			close;
 		}
 	}
@@ -1291,7 +1291,7 @@ um_in,156,77,5	script	Tabezthan#lv4	788,{
 	mes "I feel something different from you. You are a stranger around here, are you not?";
 	next;
 	mes "[Tabezthan]";
-	mes "Allow me to introduce myself. I am Tabezthan, a veritable fountain of knowledge and a renown genius in Umbala. Ha ha ha!";
+	mes "Allow me to introduce myself. I am Tabezthan, a veritable fountain of knowledge and a renowned genius in Umbala. Ha ha ha!";
 	next;
 	mes "[Tabezthan]";
 	mes "I have two disciples: Hibilaithan, who is a fool, and Bazo, who is quite intelligent and shows potential.";
@@ -1444,7 +1444,7 @@ aldebaran,178,239,3	script	Bill Thayer#lv4	712,{
 		mes "[Bill Thayer]";
 		mes "Hmm...";
 		mes "You'll need 30 Phlogopite,";
-		mes "Citrine and Pyroxene. I'm sure those are the materials you need, but I have no idea what the end product is supposed to be...";
+		mes "Citrin and Pyroxene. I'm sure those are the materials you need, but I have no idea what the end product is supposed to be...";
 		next;
 		mes "[Bill Thayer]";
 		mes "^333333*Sniff*^000000";
@@ -1481,7 +1481,7 @@ aldebaran,178,239,3	script	Bill Thayer#lv4	712,{
 			mes "[Bill Thayer]";
 			mes "Hmm...";
 			mes "You'll need 30 Phlogopite,";
-			mes "Citrine and Pyroxene. I'm sure those are the materials you need, but I have no idea what the end product is supposed to be...";
+			mes "Citrin and Pyroxene. I'm sure those are the materials you need, but I have no idea what the end product is supposed to be...";
 			next;
 			mes "[Bill Thayer]";
 			mes "^333333*Sniff*^000000";
@@ -2224,7 +2224,7 @@ niflheim,99,268,5	script	Reyghema#lv4	794,{
 			mes "^333333*Sigh*^000000 I can feel it happening again. My memories are starting to slip away. Can't I be allowed to hold on to this memory?";
 			next;
 			mes "[Reyghema]";
-			mes "I guess the dead aren't supposed to remember their past. But thank you for letting achieve my life long desire, even if this moment is short lived.";
+			mes "I guess the dead aren't supposed to remember their past. But thank you for letting me achieve my life long desire, even if this moment is short lived.";
 			next;
 			mes "[Reyghema]";
 			mes "If you ever get the chance, come back and help me remember my";
@@ -2250,7 +2250,7 @@ niflheim,99,268,5	script	Reyghema#lv4	794,{
 			mes "^333333*Sigh*^000000 I can feel it happening again. My memories are starting to slip away. Can't I be allowed to hold on to this memory?";
 			next;
 			mes "[Reyghema]";
-			mes "I guess the dead aren't supposed to remember their past. But thank you for letting achieve my life long desire, even if this moment is short lived.";
+			mes "I guess the dead aren't supposed to remember their past. But thank you for letting me achieve my life long desire, even if this moment is short lived.";
 			next;
 			mes "[Reyghema]";
 			mes "If you ever get the chance, come back and help me remember my";
@@ -2275,7 +2275,7 @@ niflheim,99,268,5	script	Reyghema#lv4	794,{
 		mes "Alright, we're going to play '^660000Rock, Paper, Scissors^000000.' You've gotta win 2 out of 3 for us to go ahead with the forging.";
 		next;
 		mes "[Reyghema]";
-		mes "If your luck is bad and you lose, we'll need to dump a bunch of one of the ores your brought to get rid of your bad luck. That's how it works.";
+		mes "If your luck is bad and you lose, we'll need to dump a bunch of one of the ores you brought to get rid of your bad luck. That's how it works.";
 		next;
 		mes "[Reyghema]";
 		mes "Alright, here's a piece of paper. When I say so, you write down 'Rock,' 'Paper' or 'Scissors.' Alright? Let's start.";
@@ -2626,7 +2626,7 @@ niflheim,187,280,3	script	Hein#lv4	795,{
 	}
 	if (lv4_weapon == 0) {
 		mes "[Hein]";
-		mes "It looks like you want to ask me something. Heh, my customers used to have that look on that faces too when I worked as a weaponsmith...";
+		mes "It looks like you want to ask me something. Heh, my customers used to have that look on their faces too when I worked as a weaponsmith...";
 		next;
 		mes "[Hein]";
 		mes "Back during those days,";
@@ -2656,7 +2656,7 @@ niflheim,187,280,3	script	Hein#lv4	795,{
 	}
 	if ((lv4_weapon < 40) || (lv4_weapon > 48)) {
 		mes "[Hein]";
-		mes "Mm? I can tell you've here because you've got something to do. It's weird enough to see a living being here, and weirder still to see one who's here for a good reason.";
+		mes "Mm? I can tell you're here because you've got something to do. It's weird enough to see a living being here, and weirder still to see one who's here for a good reason.";
 		next;
 		mes "[Hein]";
 		mes "Do me a favor";
@@ -2964,7 +2964,7 @@ niflheim,187,280,3	script	Hein#lv4	795,{
 	}
 	if (lv4_weapon == 41) {
 		mes "[Hein]";
-		mes "It looks like you want to ask me something. Heh, my customers used to have that look on that faces too when I worked as a weaponsmith...";
+		mes "It looks like you want to ask me something. Heh, my customers used to have that look on their faces too when I worked as a weaponsmith...";
 		next;
 		mes "[Hein]";
 		mes "Back during those days,";
@@ -3012,7 +3012,7 @@ niflheim,187,280,3	script	Hein#lv4	795,{
 	}
 	if (lv4_weapon == 40) {
 		mes "[Hein]";
-		mes "It looks like you want to ask me something. Heh, my customers used to have that look on that faces too when I worked as a weaponsmith...";
+		mes "It looks like you want to ask me something. Heh, my customers used to have that look on their faces too when I worked as a weaponsmith...";
 		next;
 		mes "[Hein]";
 		mes "Back during those days,";
@@ -3032,7 +3032,7 @@ niflheim,187,280,3	script	Hein#lv4	795,{
 		close;
 	}
 	mes "[Hein]";
-	mes "It looks like you want to ask me something. Heh, my customers used to have that look on that faces too when I worked as a weaponsmith...";
+	mes "It looks like you want to ask me something. Heh, my customers used to have that look on their faces too when I worked as a weaponsmith...";
 	next;
 	mes "[Hein]";
 	mes "Back during those days,";
@@ -3127,7 +3127,7 @@ niflheim,331,72,3	script	Waltboughst#lv4	795,{
 				getitem 1140,1; //Byeorrun_Gum
 			}
 			else {
-				mes "With my skill and your luck, there was zero probability for failure. Behold... Exorcise!";
+				mes "With my skill and your luck, there was zero probability for failure. Behold... Exorciser!";
 				getitem 1233,1; //Exercise
 			}
 			set lv4_weapon,0;
@@ -3442,7 +3442,7 @@ niflheim,331,72,3	script	Waltboughst#lv4	795,{
 			mes "I left unfinished in life, and I will let you keep the finished product. All I wish to do is complete my life's work.";
 			next;
 			mes "[Waltboughst]";
-			mes "It seems that being deceased has impaired my rententive faculties. Give me some time to remember the things I'll need to conduct my experiment. We shall talk later.";
+			mes "It seems that being deceased has impaired my retentive faculties. Give me some time to remember the things I'll need to conduct my experiment. We shall talk later.";
 			close;
 		}
 		else {

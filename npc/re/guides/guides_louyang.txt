@@ -22,7 +22,7 @@ louyang,224,104,4	script	Luoyang Guide#01louyang	818,{
 	mes "of bravery.";
 	next;
 	mes "[Representative]";
-	mes "We now provide an ocean lane to accomodate foreign travelers and intercultural exchange from which all can benefit.";
+	mes "We now provide an ocean lane to accommodate foreign travelers and intercultural exchange from which all can benefit.";
 	next;
 	mes "[Representative]";
 	mes "^8B4513Luoyang^000000 is famous for";

@@ -58,7 +58,7 @@ OnTouch_:
 				mes "[Chang Pai]";
 				mes "Wait, who are you?!";
 				mes "Put that down and get";
-				mes "of out here right now!";
+				mes "out of here right now!";
 				next;
 				mes "^3131FFYou have failed^000000";
 				mes "^3131FFto steal the pot.^000000";
@@ -71,7 +71,7 @@ OnTouch_:
 				mes "[Chang Pai]";
 				mes "Wait, who are you?!";
 				mes "Put that down and get";
-				mes "of out here right now!";
+				mes "out of here right now!";
 				next;
 				mes "^3131FFYou have failed^000000";
 				mes "^3131FFto steal the pot.^000000";
@@ -84,7 +84,7 @@ OnTouch_:
 				mes "[Chang Pai]";
 				mes "Wait, who are you?!";
 				mes "Put that down and get";
-				mes "of out here right now!";
+				mes "out of here right now!";
 				next;
 				mes "^3131FFYou have failed^000000";
 				mes "^3131FFto steal the pot.^000000";
@@ -216,7 +216,7 @@ lou_in02,61,175,3	script	Employee#3	818,2,2,{
 			next;
 			emotion ET_SWEAT;
 			mes "[Ya Hua]";
-			mes "Oh, if by any chance you came to try the Dragon Soup, I'm sorry, but it's no longer availalbe.";
+			mes "Oh, if by any chance you came to try the Dragon Soup, I'm sorry, but it's no longer available.";
 			next;
 			mes "[Ya Hua]";
 			mes "But don't be too disappointed, we serve many other delicious foods that you can choose from!";
@@ -307,7 +307,7 @@ lou_in02,62,183,3	script	Chef#1-2	820,2,2,{
 		mes "Hm? Aren't you a customer? I am Wang Shi Long, the chef of this restaurant.";
 		next;
 		mes "[Wang Shi Long]";
-		mes "My family has served food to Lord Bai Long for a long time. This restaurant is own by my family and I am the successor.";
+		mes "My family has served food to Lord Bai Long for a long time. This restaurant is owned by my family and I am the successor.";
 		next;
 		mes "[Wang Shi Long]";
 		mes "Every dish my family cooks is counted among the most delicious food in Luoyang.";
@@ -619,7 +619,7 @@ lou_fild01,175,173,3	script	Jiu Lian Bu#1-2	819,{
 		next;
 		mes "[Jiu Lian Bu]";
 		mes "Whenever I'm depressed";
-		mes "or need to relax, I just sit here in enjoy the breeze. It helps me forget all my worries.";
+		mes "or need to relax, I just sit here and enjoy the breeze. It helps me forget all my worries.";
 		next;
 		mes "[Jiu Lian Bu]";
 		mes "Heh heh, the best part is, this place is far away from my older sister. Man, that woman can nag, nag, nag, all day long.";
@@ -728,7 +728,7 @@ lou_in02,50,185,5	script	Pot#1	111,{
 			else if (gettime(DT_HOUR) >= 14 && gettime(DT_HOUR) < 17) {
 				mes "^3131FFOnly the restaurant";
 				mes "employees are around,";
-				mes "and they busy chatting";
+				mes "and they are busy chatting";
 				mes "amongst each other.^000000";
 			}
 			else if (gettime(DT_HOUR) >= 17 && gettime(DT_HOUR) < 22) {
@@ -800,7 +800,7 @@ lou_in02,49,185,5	script	Pot#2	111,{
 			else if (gettime(DT_HOUR) >= 14 && gettime(DT_HOUR) < 17) {
 				mes "^3131FFOnly the restaurant";
 				mes "employees are around,";
-				mes "and they busy chatting";
+				mes "and they are busy chatting";
 				mes "amongst each other.^000000";
 			}
 			else if (gettime(DT_HOUR) >= 17 && gettime(DT_HOUR) < 22) {
@@ -890,7 +890,7 @@ lou_in02,58,183,5	script	Chef Assistant#lou1	823,5,5,{
 	next;
 	emotion ET_BEST;
 	mes "[Jin Wei Ling]";
-	mes "Hahahaha! Look these perfect vergetable slices! Muhahahaha!!";
+	mes "Hahahaha! Look at these perfect vegetable slices! Muhahahaha!!";
 	mes "I will continue to hone my martial arts through cooking!";
 	close;
 
@@ -1142,7 +1142,7 @@ lou_in02,265,69,5	script	Doctor#lyang	814,{
 		mes "I'm in trouble...";
 		next;
 		mes "[Hua Tuo]";
-		mes "I cannot do anything without my medicine. But one my patients";
+		mes "I cannot do anything without my medicine. But one of my patients";
 		mes "needs immediate treatment and";
 		mes "I can't leave the office...";
 		emotion ET_PROFUSELY_SWEAT;
@@ -1385,7 +1385,7 @@ lou_in02,265,69,5	script	Doctor#lyang	814,{
 		}
 		mes "[Hua Tuo]";
 		mes "Ah, finally...";
-		mes "You've brought what I need. Thank you so much, it's such a relief to have this medicine onhand again.";
+		mes "You've brought what I need. Thank you so much, it's such a relief to have this medicine on hand again.";
 		next;
 		mes "[Hua Tuo]";
 		mes "I apologize in advance,";
@@ -1483,7 +1483,7 @@ lou_in02,265,69,5	script	Doctor#lyang	814,{
 	}
 	mes "[Hua Tuo]";
 	mes "Your health is affected by";
-	mes "many factors. Nutricious food and medicine alone cannot guarantee";
+	mes "many factors. Nutritious food and medicine alone cannot guarantee";
 	mes "a healthy lifestyle.";
 	next;
 	mes "[Hua Tuo]";
@@ -1733,7 +1733,7 @@ lou_in02,201,166,4	script	Storage Keeper#lou	819,{
 			mes "'^ff0000Sandy Dust Phenomenon Report^000000'.";
 		}
 		else if (ch_par == 8) {
-			mes "^ff0000Communication Proposal^000000.'";
+			mes "'^ff0000Communication Proposal^000000.'";
 		}
 		next;
 		mes "[Jiang Xiayou]";
@@ -1854,7 +1854,7 @@ lou_in02,210,47,0	script	City Hall Officer#lou	825,{
 			next;
 			mes "[Jin Chiyuan]";
 			mes "^333333*Whispers*";
-			mes "Well, there is a way that you can, shall we say, expediate our processing of your request...^000000";
+			mes "Well, there is a way that you can, shall we say, expedite our processing of your request...^000000";
 			next;
 			if (select("Huh? Come again?:A little zeny to cut the red tape, eh?") == 1) {
 				mes "[Jin Chiyuan]";
@@ -1886,7 +1886,7 @@ lou_in02,210,47,0	script	City Hall Officer#lou	825,{
 					next;
 					mes "[Jin Chiyuan]";
 					mes "^666666*Whispers*^000000";
-					mes "^333333When you go up stairs, another officer will give you the document you want.^000000 ^666666*Ahem*^000000 Luoyang thanks you!";
+					mes "^333333When you go upstairs, another officer will give you the document you want.^000000 ^666666*Ahem*^000000 Luoyang thanks you!";
 					set Zeny, Zeny-.@input;
 					if (ch_par == 5) {
 						set ch_par,11;
@@ -2030,7 +2030,7 @@ lou_in02,156,38,0	script	Studying Officer#lou	822,{
 		next;
 		mes "[Huang Zhishu]";
 		mes "Read as many books as you can. Without books and the knowledge";
-		mes "of others, you'll never grasp the essense of life.";
+		mes "of others, you'll never grasp the essence of life.";
 		next;
 		mes "^3355FF*Rummage rummage...*^000000";
 		close;
@@ -2043,7 +2043,7 @@ lou_in02,156,38,0	script	Studying Officer#lou	822,{
 		mes "For humans seeking to enrich their lives, books are an important part of their education, as they can impart various kinds of knowledge.";
 		next;
 		mes "[Huang Zhishu]";
-		mes "Read as many books as you can. Without books and the knowledge of others, you'll never grasp the essense of life.";
+		mes "Read as many books as you can. Without books and the knowledge of others, you'll never grasp the essence of life.";
 		next;
 		mes "[Huang Zhishu]";
 		mes "^3355FF*Rummage rummage...*^000000";
@@ -2488,7 +2488,7 @@ lou_in02,123,39,4	script	Poison King#lou	824,{
 					if (select("frost:dew:pebbles:snow") == 1)
 						set .@answer_poet,.@answer_poet + 10;
 					mes "[Nagash Arses]";
-					mes "Now to see if you see really understand the poem. It's no use to just know the words. They must be a part of you as well.";
+					mes "Now to see if you really understand the poem. It's no use to just know the words. They must be a part of you as well.";
 					next;
 					mes "[Nagash Arses]";
 					mes "How would you describe the overall mood and tone of the speaker of this poem?";
@@ -2534,7 +2534,7 @@ lou_in02,123,39,4	script	Poison King#lou	824,{
 						set .@answer_poet,.@answer_poet + 10;
 					next;
 					mes "[Nagash Arses]";
-					mes "Now to see if you see really understand the poem. It's no use to just know the words. To know this poem by heart is to truly take it to heart.";
+					mes "Now to see if you really understand the poem. It's no use to just know the words. To know this poem by heart is to truly take it to heart.";
 					next;
 					mes "[Nagash Arses]";
 					mes "According to the poem,";
@@ -2583,7 +2583,7 @@ lou_in02,123,39,4	script	Poison King#lou	824,{
 						set .@answer_poet,.@answer_poet + 10;
 					next;
 					mes "[Nagash Arses]";
-					mes "Now to see if you see really understand the poem. It's not enough to just know the words. You must know what they truly mean.";
+					mes "Now to see if you really understand the poem. It's not enough to just know the words. You must know what they truly mean.";
 					next;
 					mes "[Nagash Arses]";
 					mes "In the first two lines, what two images are being linked by the poet?";
@@ -2630,7 +2630,7 @@ lou_in02,123,39,4	script	Poison King#lou	824,{
 						set .@answer_poet,.@answer_poet + 10;
 					next;
 					mes "[Nagash Arses]";
-					mes "Now to see if you see really understand the poem. It's no";
+					mes "Now to see if you really understand the poem. It's no";
 					mes "use to just know the words. They must be a part of you as well.";
 					next;
 					mes "[Nagash Arses]";
@@ -2673,7 +2673,7 @@ lou_in02,123,39,4	script	Poison King#lou	824,{
 				mes "heard of Morocc...";
 				next;
 				mes "[Nagash Arses]";
-				mes "A city built in the middle of the desert, its founders had to combat the harsh and unforgiving forces of nature everyday.";
+				mes "A city built in the middle of the desert, its founders had to combat the harsh and unforgiving forces of nature every day.";
 				next;
 				mes "[Nagash Arses]";
 				mes "Yeah, the blazing sun never";
@@ -2757,7 +2757,7 @@ lou_in02,123,39,4	script	Poison King#lou	824,{
 							mes "[Nagash Arses]";
 							mes "Wait...";
 							mes "Let me think...";
-							mes "Now how did I becoming interested in the use of poison...?";
+							mes "Now how did I become interested in the use of poison...?";
 							close;
 						}
 					}
@@ -2780,7 +2780,7 @@ lou_in02,123,39,4	script	Poison King#lou	824,{
 					mes "One day, I was hired by the Alberta Merchant Guild to assassinate an enemy that had been threatening them. However, I never got to complete that mission.";
 					next;
 					mes "[Nagash Arses]";
-					mes "While I was on the ship to procceed with my mission, we encountered heavy wind and waves and the ship sank. I believe I was the only survivor of that accident.";
+					mes "While I was on the ship to proceed with my mission, we encountered heavy wind and waves and the ship sank. I believe I was the only survivor of that accident.";
 					next;
 					mes "[Nagash Arses]";
 					mes "I was floated helplessly on the ocean and somehow managed";
@@ -2809,7 +2809,7 @@ lou_in02,123,39,4	script	Poison King#lou	824,{
 					mes "all of them respectable and highly skilled martial artists, fell in battle. The number of monsters we had to contend with was just overwhelming.";
 					next;
 					mes "[Nagash Arses]";
-					mes "Still, I managed to continue my poison research, even during those tough times. I studied medicine in this town and was able use that knowledge to enhance my understanding of poisons.";
+					mes "Still, I managed to continue my poison research, even during those tough times. I studied medicine in this town and was able to use that knowledge to enhance my understanding of poisons.";
 					next;
 					mes "[Nagash Arses]";
 					mes "I created a new skill based on all of my knowledge, and learned how";
@@ -3027,7 +3027,7 @@ lou_in02,123,39,4	script	Poison King#lou	824,{
 				mes "Yeah, I don't blame you.";
 				mes "I know I look stupid. Legally,";
 				mes "I'm a criminal after all.";
-				mes "I don't any friends and";
+				mes "I don't have any friends and";
 				mes "there's no one I can trust.";
 				close;
 			case 2:
@@ -3136,7 +3136,7 @@ lou_in02,123,39,4	script	Poison King#lou	824,{
 		mes "How was he?";
 		next;
 		mes "[Nagash Arses]";
-		mes "He was sick all the time when he was young, so he worried me a lot. But now I'm proud of him and he's doing as well just any other fine young man.";
+		mes "He was sick all the time when he was young, so he worried me a lot. But now I'm proud of him and he's doing as well as just any other fine young man.";
 		next;
 		mes "[Nagash Arses]";
 		mes "I am living only for him,";
@@ -3147,7 +3147,7 @@ lou_in02,123,39,4	script	Poison King#lou	824,{
 		mes "You look pale...";
 		mes "Did something happen?";
 		next;
-		switch(select("Nothing.:I want to talk about your diciple.:I don't feel good.")) {
+		switch(select("Nothing.:I want to talk about your disciple.:I don't feel good.")) {
 		case 1:
 			mes "[Nagash Arses]";
 			mes "Oh...";
@@ -3164,7 +3164,7 @@ lou_in02,123,39,4	script	Poison King#lou	824,{
 			mes "I've been worried since he hasn't come to visit me since you last came to speak with me.";
 			next;
 			if (countitem(678) > 1) {
-				if (select("Give him Poison Bottle.:Cancel and go to 'Song Zhi Du.") == 1) {
+				if (select("Give him Poison Bottle.:Cancel and go to 'Song Zhi Du.'") == 1) {
 					delitem 678,1; //Poison_Bottle
 					mes "[Nagash Arses]";
 					mes "Huh!?";
@@ -3309,7 +3309,7 @@ lou_in02,123,39,4	script	Poison King#lou	824,{
 		mes "Thank God I've";
 		mes "lived this long.";
 		mes "And... I just realized";
-		mes "something while you away.";
+		mes "something while you were away.";
 		next;
 		mes "[Nagash Arses]";
 		mes "This is a journal that I have been writing for 15 years about my feelings of guilt, and what really happened in the past. I hope you can deliver this to the lord for me.";
@@ -3515,7 +3515,7 @@ lou_in02,253,45,0	script	Employee#poison	822,{
 		next;
 		mes "[Song Zhi Du]";
 		mes "I can't forgive what";
-		mes "they've have done to my master!";
+		mes "they have done to my master!";
 		mes "I want to grind their bones";
 		mes "to powder! And that's before";
 		mes "I kill them!";
@@ -3567,7 +3567,7 @@ lou_in02,253,45,0	script	Employee#poison	822,{
 		mes "I am knowledgable about medicine, especially the use of poison. I can tell you that I'm one of the best.";
 		next;
 		mes "[Song Zhi Du]";
-		mes "Poison can kill people but it can also be used to save lifes. The people who destroyed my master";
+		mes "Poison can kill people but it can also be used to save lives. The people who destroyed my master";
 		mes "will pay the price.";
 		next;
 		mes "[Song Zhi Du]";
@@ -3639,7 +3639,7 @@ lou_in02,253,45,0	script	Employee#poison	822,{
 			mes "[Song Zhi Du]";
 			mes "^0000FF4 Bee Sting,";
 			mes "10 Venom Canine,";
-			mes "10 Empty Potion,";
+			mes "10 Empty Potion Bottle,";
 			mes "30 Green Potion^000000.";
 			set ch_poison,7;
 			changequest 11071,11072;
@@ -3703,7 +3703,7 @@ lou_in02,253,45,0	script	Employee#poison	822,{
 		mes "[Song Zhi Du]";
 		mes "^0000FF4 Bee Sting,";
 		mes "10 Venom Canine,";
-		mes "10 Empty Potion,";
+		mes "10 Empty Potion Bottle,";
 		mes "30 Green Potion^000000.";
 		specialeffect EF_ENDURE;
 		close;
@@ -4365,7 +4365,7 @@ lou_in01,107,163,0	script	 #lou_drink1	111,{
 			changequest 11079,11080;
 			close;
 		}
-		mes "^3355FFIt seems that you need switch Bai Long's drinking bottle with something else. Just taking the drink bottle would arouse suspicion.^000000";
+		mes "^3355FFIt seems that you need to switch Bai Long's drinking bottle with something else. Just taking the drink bottle would arouse suspicion.^000000";
 		next;
 		mes "^3355FFMaybe if you found some kind of empty bottle and filled it with something, like Sticky Mucus...^000000";
 		close;
@@ -4429,7 +4429,7 @@ lou_in01,99,158,4	script	Lord#bailong	821,{
 			mes "to Bai Long. He reads it intently, slowly turning each page.^000000";
 			next;
 			mes "^3355FFHe's completely silent for about fifteen minutes, and focuses all";
-			mes "of his attention of the journal.^000000";
+			mes "of his attention on the journal.^000000";
 			next;
 			mes "^3355FFA single tear trickles";
 			mes "from his eye as he reads";
@@ -4463,7 +4463,7 @@ lou_in01,99,158,4	script	Lord#bailong	821,{
 			next;
 			next;
 			mes "[Lord Bai Long]";
-			mes "Please, take this as a token of gratitute. And please deliver this letter to Nagash and Song Zhi Du for me.";
+			mes "Please, take this as a token of gratitude. And please deliver this letter to Nagash and Song Zhi Du for me.";
 			set ch_poison,19;
 			changequest 11081,11802;
 			getitem 603,1; //Old_Blue_Box
@@ -4727,7 +4727,7 @@ lou_in02,77,37,7	script	Hermit	824,{
 					close;
 				}
 				mes "[Sun Mao]";
-				mes "At long last, there are eight of you. Now, I believe there is among manpower amongst you to carry out this mission. Please listen carefully.";
+				mes "At long last, there are eight of you. Now, I believe there is enough manpower amongst you to carry out this mission. Please listen carefully.";
 				next;
 				mes "[Sun Mao]";
 				mes "The martial arts organizations of Luoyang, as you may well know, have been divided between those that fight for justice, and those that serve evil purposes.";
@@ -4742,7 +4742,7 @@ lou_in02,77,37,7	script	Hermit	824,{
 				mes "Without him, we cannot continue the gunpowder research, or produce the gunpowder we'll need for our movement. We must contact him so that he may make gunpowder for us.";
 				next;
 				mes "[Sun Mao]";
-				mes "Unfortunately, many of us cannot contact him, as our identities are known to the officials. However, since you are new recruits, as well as Midgardians, they will not know how you are.";
+				mes "Unfortunately, many of us cannot contact him, as our identities are known to the officials. However, since you are new recruits, as well as Midgardians, they will not know who you are.";
 				next;
 				mes "[Sun Mao]";
 				mes "Your mission will be to deliver these chemicals to our comrade Hao Chenryu who is held captive by the government.";
@@ -4769,13 +4769,13 @@ lou_in02,77,37,7	script	Hermit	824,{
 					close;
 				case 3:
 					mes "Hmmm...";
-					mes "Having trouble finding a forth person to add to your party? I understand that it's important that you find someone you can trust. Be careful and don't get caught!";
+					mes "Having trouble finding a fourth person to add to your party? I understand that it's important that you find someone you can trust. Be careful and don't get caught!";
 					close;
 				case 4:
 					mes "Having trouble finding a fifth person to add to your party? I understand that it's important that you find someone you can trust. Be careful and don't get caught!";
 					close;
 				case 5:
-					mes "Having trouble finding a six person to add to your party? It's important that you find someone that is trustworthy. Be careful and don't get caught!";
+					mes "Having trouble finding a sixth person to add to your party? It's important that you find someone that is trustworthy. Be careful and don't get caught!";
 					close;
 				case 6:
 					mes "Having trouble finding a seventh person to add to your party? It's important that you find someone that is trustworthy. Be careful and don't get caught!";
@@ -4836,7 +4836,7 @@ lou_in02,77,37,7	script	Hermit	824,{
 				mes "Your mission is to take the materials I have given you and your party members, and to smuggle them to Hao Chenryu.";
 				next;
 				mes "[Sun Mao]";
-				mes "Hao Chenryu is currently held captive by corrupt members of the government. Remember to divide the materials equally among your party members so that the officials do find them.";
+				mes "Hao Chenryu is currently held captive by corrupt members of the government. Remember to divide the materials equally among your party members so that the officials do not find them.";
 				close;
 			}
 			mes "[Sun Mao]";
@@ -4934,7 +4934,7 @@ lou_in01,43,147,3	script	Gunpowder Expert	750,{
 			mes "[Hao Chenryu]";
 			mes "If you came for the";
 			mes "gunpowder, you should";
-			mes "get some chemcials";
+			mes "get some chemicals";
 			mes "from your party leader.";
 			close;
 		}
