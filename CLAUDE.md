@@ -4,6 +4,8 @@ A customized rAthena (renewal) server for the **metaling** client, a Korean `202
 running under Wine with an English translation. The server runs in Docker (Podman) on this machine.
 
 ## Branches
+- Remotes: `origin` is our public fork, `reypader/rathena-rmp` (push `metaling` there). `upstream` is the
+  official `rathena/rathena`; only pull from it. Anything committed and pushed is public.
 - `master`: tracks upstream `rathena/rathena`. Never commit customizations here.
 - `metaling`: all of our work. Bring in upstream fixes with
   `git switch master && git pull && git switch metaling && git rebase master`, or cherry-pick
