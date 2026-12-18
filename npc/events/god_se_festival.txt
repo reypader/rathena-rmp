@@ -35,7 +35,7 @@ yuno,1,1,0	script	Festival Manager#gq_fes0	891,{
 		mes "[Festival Manager]";
 		mes "Ending festivals and disabling NPCs.";
 		donpcevent "Rmimi Ravies#gq_fes01::Onover";
-		donpcevent "Rmimi Ravies#gq_fes01::Onover";
+		donpcevent "Rmimi Ravies#gq_fes01::OnDisable";
 		close;
 	case 2:
 		mes "[Festival Manager]";

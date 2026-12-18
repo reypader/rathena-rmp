@@ -427,9 +427,9 @@ S_PurchaseGift:
 
 S_Kvasir:
 	.@fromid = getarg(1);
-	.@fromname$ = getarg(2);
+	.@fromname$ = getarg(0);
 	.@toid = getarg(3);
-	.@toname$ = getarg(4);
+	.@toname$ = getarg(2);
 	
 	mes "[ClickClick MeowMeow-GX]";
 	// One of Kvasir's Rings and 10 Siege_Guild_Coin

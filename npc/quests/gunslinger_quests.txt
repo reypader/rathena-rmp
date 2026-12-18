@@ -282,7 +282,7 @@ SubGarrison:
 				mes "To create a Garrison, I need...";
 				mes "50 Steel, 3 Eluniums,";
 				mes "1 Oridecon, 50 Coal,";
-				mes "50 Rusty Screws,";
+				mes "20 Rusty Screws,";
 				mes "and there's a fee of 30,000 Zeny";
 				mes "Don't forget.";
 				close;

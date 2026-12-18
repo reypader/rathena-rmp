@@ -47,11 +47,11 @@ OnEnable:
 	end;
 
 OnKill:
-	killmonster "schg_dun01","Monster Controler1#sch::OnMyMObDead";
+	killmonster "schg_dun01","Monster Controler1#sch::OnMyMobDead";
 	end;
 
 OnMyMobDead:
-	if (mobcount("schg_dun01","Monster Controler1#sch::OnMyMObDead") == 0) {
+	if (mobcount("schg_dun01","Monster Controler1#sch::OnMyMobDead") == 0) {
 		mapannounce "schg_dun01", "Kublin: Aargh!",bc_map,"0x99CC00";
 		mapannounce "schg_dun01", "Morestone: I thought I heard Kublin screaming!! Who is there? What happened to Kublin? Hey you!",bc_map,"0x99CC00";
 		donpcevent "Dwarf#sch_gd::OnEnable";
@@ -1523,8 +1523,7 @@ schg_dun01,5,5,1	script	Event controller#sch_gd	81,{
 		switch(select("Reset.:No, thanks.")) {
 		case 1:
 			mes "Completed.";
-			donpcevent "Monster Controler1#sch::OnControler1#sch_gd";
-			donpcevent "Monster Controler1#sch::OnControler1#sch_gd";
+			donpcevent "Monster Controler#sch_gd::OnInit";
 			disablenpc "Dwarf#sch_gd";
 			set $@gdeventv_s1,0;
 			set $@gdeventv_s2,0;

@@ -760,6 +760,7 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes "[Lhimetorra]";
 			mes " That is what it believes to be wealth. Oooh! ";
 			break;
+		case 27:	// metaling: had no text
 		case 28:
 			mes " The Medusa does not enjoy playing with money. If you are attempting to use money other than the way it should be used, you should stop. Why? ";
 			next;
@@ -1426,6 +1427,7 @@ payon_in03,117,128,5	script	Fortune Teller	4_M_BIBI,{
 			mes "[Lhimetorra]";
 			mes " One thing for sure is that you will be very happy! Congratulations young one! ";
 			break;
+		case 55:	// metaling: had no text
 		case 56:
 			mes " Jakk says you may be frustrated in the future. ";
 			mes " He says to overcome the frustration, it is necessary to think of happy thoughts. ";

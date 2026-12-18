@@ -1148,7 +1148,7 @@
 				}
 			}
 			else if (countitem(7251) > 0) {
-				if ((guildrelay_q == 97) && (Class == Job_Monk)) {
+				if ((guildrelay_q == 97) && (BaseJob == Job_Monk)) {
 					mes "[" + .@name$ + "]";
 					mes "Ah, " + strcharinfo(0) + ",";
 					mes "congratulations on a job";
@@ -1497,6 +1497,7 @@
 					mes "How about that, eh?";
 					delitem 7237,1; //Soul_Of_Partnership
 					set guildrelay_q,5;
+					set guildtime,BaseLevel;	// metaling: the level tests never passed
 					close;
 				}
 				if ((BaseLevel > 57) && (BaseLevel < 76)) {
@@ -1508,6 +1509,7 @@
 					mes "How about that, eh?";
 					delitem 7237,1; //Soul_Of_Partnership
 					set guildrelay_q,6;
+					set guildtime,BaseLevel;	// metaling: the level tests never passed
 					close;
 				}
 				if ((BaseLevel > 75) && (BaseLevel < 94)) {
@@ -1519,6 +1521,7 @@
 					mes "How about that, eh?";
 					delitem 7237,1; //Soul_Of_Partnership
 					set guildrelay_q,7;
+					set guildtime,BaseLevel;	// metaling: the level tests never passed
 					close;
 				}
 				if (BaseLevel > 93) {
@@ -1535,7 +1538,7 @@
 					close;
 				}
 			}
-			if (((BaseLevel + 2) < (BaseLevel)) && (guildrelay_q == 5)) {
+			if ((BaseLevel > guildtime + 2) && (guildrelay_q == 5)) {
 				mes "[" + .@name$ + "]";
 				mes "You got a little stronger,";
 				mes "eh? Fine, fine. You pass.";
@@ -1547,7 +1550,7 @@
 				getitem 7238,1; //Soul_Of_Correspondence
 				close;
 			}
-			if (((BaseLevel + 1) < (BaseLevel)) && (guildrelay_q == 6)) {
+			if ((BaseLevel > guildtime + 1) && (guildrelay_q == 6)) {
 				mes "[" + .@name$ + "]";
 				mes "You got a little stronger,";
 				mes "eh? Fine, fine. You pass.";
@@ -1559,7 +1562,7 @@
 				getitem 7238,1; //Soul_Of_Correspondence
 				close;
 			}
-			if ((BaseLevel < (BaseLevel)) && (guildrelay_q == 7)) {
+			if ((BaseLevel > guildtime) && (guildrelay_q == 7)) {
 				mes "[" + .@name$ + "]";
 				mes "You got a little stronger,";
 				mes "eh? Fine, fine. You pass.";
@@ -1819,7 +1822,7 @@
 					mes "is. Please give this spirit";
 					mes "to a ^42426FBard^000000, ^42426FMinstrel^000000, ^42426FDancer^000000,";
 					mes "or ^42426FGypsy^000000. Good luck to you.";
-					set guildrelay_q,81;
+					set guildrelay_q,71;	// metaling: was 81, which nothing checks
 					getitem 7241,1; //Soul_Of_Agreement
 					close;
 				}
@@ -2135,6 +2138,7 @@
 					mes "this goal. Good luck to you.";
 					delitem 7244,1; //Soul_Of_Unity
 					set guildrelay_q,12;
+					set guildtime,BaseLevel;	// metaling: the level tests never passed
 					close;
 				}
 				else if ((BaseLevel > 60) && (BaseLevel < 76)) {
@@ -2147,6 +2151,7 @@
 					mes "this goal. Good luck to you.";
 					delitem 7244,1; //Soul_Of_Unity
 					set guildrelay_q,13;
+					set guildtime,BaseLevel;	// metaling: the level tests never passed
 					close;
 				}
 				else if ((BaseLevel > 75) && (BaseLevel < 97)) {
@@ -2159,6 +2164,7 @@
 					mes "this goal. Good luck to you.";
 					delitem 7244,1; //Soul_Of_Unity
 					set guildrelay_q,14;
+					set guildtime,BaseLevel;	// metaling: the level tests never passed
 					close;
 				}
 				else if (BaseLevel > 96) {
@@ -2189,7 +2195,7 @@
 					close;
 				}
 			}
-			if ((BaseLevel + 2) < (BaseLevel) && (guildrelay_q == 12)) {
+			if ((BaseLevel > guildtime + 2) && (guildrelay_q == 12)) {
 				mes "[" + .@name$ + "]";
 				mes "I see that you've";
 				mes "completed the task";
@@ -2207,7 +2213,7 @@
 				getitem 7245,1; //Soul_Of_Friendship
 				close;
 			}
-			else if ((BaseLevel + 1) < (BaseLevel) && (guildrelay_q == 13)) {
+			else if ((BaseLevel > guildtime + 1) && (guildrelay_q == 13)) {
 				mes "[" + .@name$ + "]";
 				mes "I see that you've";
 				mes "completed the task";
@@ -2225,7 +2231,7 @@
 				getitem 7245,1; //Soul_Of_Friendship
 				close;
 			}
-			else if ((BaseLevel < BaseLevel) && (guildrelay_q == 14)) {
+			else if ((BaseLevel > guildtime) && (guildrelay_q == 14)) {
 				mes "[" + .@name$ + "]";
 				mes "I see that you've";
 				mes "completed the task";
@@ -2626,6 +2632,7 @@
 					mes "when you are ready.";
 					delitem 7247,1; //Soul_Of_Spirit
 					set guildrelay_q,18;
+					set guildtime,BaseLevel;	// metaling: the level tests never passed
 					close;
 				}
 				if ((BaseLevel > 60) && (BaseLevel < 76)) {
@@ -2644,6 +2651,7 @@
 					mes "when you are ready.";
 					delitem 7247,1; //Soul_Of_Spirit
 					set guildrelay_q,19;
+					set guildtime,BaseLevel;	// metaling: the level tests never passed
 					close;
 				}
 				if ((BaseLevel > 75) && (BaseLevel < 97)) {
@@ -2662,6 +2670,7 @@
 					mes "when you are ready.";
 					delitem 7247,1; //Soul_Of_Spirit
 					set guildrelay_q,20;
+					set guildtime,BaseLevel;	// metaling: the level tests never passed
 					close;
 				}
 				if (BaseLevel > 96) {
@@ -2685,7 +2694,7 @@
 					close;
 				}
 			}
-			if (((BaseLevel + 2) < (BaseLevel)) && (guildrelay_q == 18)) {
+			if ((BaseLevel > guildtime + 2) && (guildrelay_q == 18)) {
 				mes "[" + .@name$ + "]";
 				mes "Huh. I see that you've";
 				mes "become much stronger,";
@@ -2705,7 +2714,7 @@
 				getitem 7249,1; //Soul_Of_Service
 				close;
 			}
-			if (((BaseLevel + 1) < (BaseLevel)) && (guildrelay_q == 19)) {
+			if ((BaseLevel > guildtime + 1) && (guildrelay_q == 19)) {
 				mes "[" + .@name$ + "]";
 				mes "Huh. I see that you've";
 				mes "become much stronger,";
@@ -2725,7 +2734,7 @@
 				getitem 7249,1; //Soul_Of_Service
 				close;
 			}
-			if ((BaseLevel < BaseLevel) && (guildrelay_q == 20)) {
+			if ((BaseLevel > guildtime) && (guildrelay_q == 20)) {
 				mes "[" + .@name$ + "]";
 				mes "Huh. I see that you've";
 				mes "become much stronger,";

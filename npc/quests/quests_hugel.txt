@@ -2672,7 +2672,7 @@ hu_in01,256,40,3	script	Herico	897,{
 		mes "of Rekenber's Lighthalzen headquarters.";
 		mes "Can you sneak into the place and bring me their research data?";
 		close2;
-		cutin "heri1.bmp",255;
+		cutin "",255;
 		end;
 	} else if (hg_tre == 53) {
 		mes "[Herico]";
@@ -9366,6 +9366,7 @@ OnTouch_:
 		mes "you for all your help, friend.";
 		next;
 		set hg_odin,59;
+		changequest 11007,11008;	// metaling: was missing
 		mes "[Ashe]";
 		mes "Don't worry, my comrade";
 		mes "at Morocc's South Gate will";

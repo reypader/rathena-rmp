@@ -47,11 +47,11 @@ OnEnable:
 	end;
 
 OnKill:
-	killmonster "arug_dun01","Monster Controler1#aru::OnMyMObDead";
+	killmonster "arug_dun01","Monster Controler1#aru::OnMyMobDead";
 	end;
 
 OnMyMobDead:
-	if (mobcount("arug_dun01","Monster Controler1#aru::OnMyMObDead") == 0) {
+	if (mobcount("arug_dun01","Monster Controler1#aru::OnMyMobDead") == 0) {
 		mapannounce "arug_dun01", "Kublin: Aargh!",bc_map,"0x99CC00";
 		mapannounce "arug_dun01", "Morestone: I thought I heard Kublin screaming!! Who is there? What happened to Kublin? Hey you!",bc_map,"0x99CC00";
 		donpcevent "Dwarf#aru_gd::OnEnable";
@@ -325,7 +325,6 @@ arug_dun01,199,195,5	script	Dwarf#aru_gd	826,{
 		if ($@gdevents_a$ == .@chk_yourgdname$) {
 			set .@chk_urquest1,checkquest(2144);
 			if ((.@chk_urquest1 == 0) || (.@chk_urquest1 == 1)) {
-				mes "[Morestone]";
 				mes "[Morestone]";
 				mes "I, Morestone, have made an alliance with the "+$@gdevents_a$+" guild.";
 				mes "Oh, you are a member.";
@@ -1524,8 +1523,7 @@ arug_dun01,5,5,1	script	Event controller#aru_gd	81,{
 		switch(select("Reset.:No, thanks.")) {
 		case 1:
 			mes "Completed.";
-			donpcevent "Monster Controler1#aru::OnControler1#aru_gd";
-			donpcevent "Monster Controler1#aru::OnControler1#aru_gd";
+			donpcevent "Monster Controler#aru_gd::OnInit";
 			disablenpc "Dwarf#aru_gd";
 			set $@gdeventv_a1,0;
 			set $@gdeventv_a2,0;

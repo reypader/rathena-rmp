@@ -302,7 +302,7 @@ dali,83,67,5	script	Old Sign#1	4_BOARD3,{
 	else
 		.@time_txt$ = callfunc( "F_InsertPlural", .@time_m, "Minute" ) + " " + callfunc( "F_InsertPlural", .@time_s, "Second" );
 	if (.@face_member > 0)
-		.@string$ =  " with ^ff0044" + .@face_member + " party " + ( .@face_member > 1 ? "members" : "members" )  + "^000000";
+		.@string$ =  " with ^ff0044" + .@face_member + " party " + ( .@face_member > 1 ? "members" : "member" )  + "^000000";
 	mes "-- Faceworm's Nest Records --";
 	mes "Best time belongs to adventurer ^ff0044" + .@face_name$ + "^000000" + .@string$ + ".";
 	mes "Current record time is ^0000ff" + .@time_txt$ + "^000000.";
@@ -2181,7 +2181,7 @@ OnT_s2:
 		if (!.@face_member)
 			announce .@winner_name$ + " beat the best record for completing the Faceworm's Nest (" + .@time_txt$ + ").",bc_all,"0xffff33",FW_NORMAL,15;
 		else
-			announce .@winner_name$ + " with " + .@face_member + " party " + ( .@face_member > 1 ? "members" : "members" ) + " beat the best record for completing the Faceworm's Nest (" + .@time_txt$ + ").",bc_all,"0xffff33",FW_NORMAL,15;
+			announce .@winner_name$ + " with " + .@face_member + " party " + ( .@face_member > 1 ? "members" : "member" ) + " beat the best record for completing the Faceworm's Nest (" + .@time_txt$ + ").",bc_all,"0xffff33",FW_NORMAL,15;
 		$120719_str_face$ = .@winner_name$;
 		$120719_num_face = .@current_timer;
 		$120903_num_face = .@face_member;
@@ -2674,6 +2674,7 @@ OnTimer1000:
 	case 24:
 		setarray .@xy[0],233,99;
 		setarray .@item[0],727,6652;	// White_Jewel, Old_Photo_Album
+		break;	// metaling: was missing
 	case 25:
 		setarray .@xy[0],280,158;
 		setarray .@item[0],718,6653;	// Dark_Red_Jewel, Shabby_Pill

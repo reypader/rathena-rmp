@@ -2386,7 +2386,7 @@ OnTouch_:
 		disablenpc "#3rdgc_room01_mag01";
 	} else {
 		mes "You don't have to come here now.";
-		close;
+		close2;
 		warp "veins",178,62;
 		set $@3rdgc_room01, 0;
 		end;

@@ -578,6 +578,7 @@ gon_in,165,16,4	script	Man in hangover#gon	748,{
 						mes "area near the chief's house was";
 						mes "brighter than any other area...";
 						mes "It was odd...";
+						next;
 						mes "[Xue Bong]";
 						mes "So I kept watching it and";
 						mes "all of a sudden, I saw something";
@@ -2100,7 +2101,6 @@ gon_dun03,62,222,0	script	Strange dead body#gnbs	111,{
 	}
 	else if (b_sword > 6 && b_sword < 11) {
 		mes "There's a written message between the bones of the corpse.";
-		mes "of the corpse.";
 		mes "Take a look?";
 		next;
 		if (select("Yes.:Eew, no!") == 1) {
@@ -3534,7 +3534,7 @@ yuno_in01,99,101,4	script	Doctor#gnbs	744,{
 			mes "There isn't much time for Lyroo.";
 			close;
 		case 25:
-			if (countitem(608) > 0 && countitem(704) > 0 && countitem(1061) > 2 && countitem(7066) > 2) {
+			if (countitem(608) > 0 && countitem(704) > 0 && countitem(1061) > 4 && countitem(7097) > 2 && countitem(7066) > 2) {
 				mes "[Cylrnel]";
 				mes "Hmm...";
 				mes "Good, you got them all.";
