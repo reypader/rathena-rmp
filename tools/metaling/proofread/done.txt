@@ -188,3 +188,10 @@ npc/instances/EndlessTower.txt  # wave 5
 npc/re/quests/quests_exp_175.txt  # wave 5
 npc/quests/quests_hugel.txt  # wave 6
 npc/re/quests/quests_illusion_dungeons.txt  # wave 6
+npc/cities/gonryun.txt  # wave 6
+npc/other/guildpvp.txt  # wave 6
+npc/quests/guildrelay.txt  # wave 6
+npc/quests/quests_gonryun.txt  # wave 6
+npc/re/guides/guides_gonryun.txt  # wave 6
+npc/re/merchants/guild_warehouse.txt  # wave 6
+npc/re/warps/guildcastles.txt  # wave 6

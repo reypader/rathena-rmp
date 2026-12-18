@@ -185,7 +185,7 @@ gon_in,17,93,5	script	Chief#gon	775,{
 				mes "Haven't found it yet?";
 				mes "There's no rush, take it easy.";
 				mes "You have to take care of";
-				mes "youself first before";
+				mes "yourself first before";
 				mes "doing favors for others.";
 				close;
 			case 6:
@@ -344,7 +344,7 @@ gon_in,17,93,5	script	Chief#gon	775,{
 			next;
 			mes "[Shi Yan Wen]";
 			mes "Although I hope you'll be";
-			mes "be able to repair my";
+			mes "able to repair my";
 			mes "sword soon, you've";
 			mes "already done so much for";
 			mes "me. I feel sorry for";
@@ -540,7 +540,7 @@ gon_in,165,16,4	script	Man in hangover#gon	748,{
 			mes "I need something...";
 			mes "Moan~ Uh, hey you!";
 			mes "Could you give me one";
-			mes "of your ^00FF00Green_Potion^000000s?";
+			mes "of your ^00FF00Green Potion^000000s?";
 			mes "I think I'm going to barf...";
 			next;
 			switch(select("No.:Here, drink this!")) {
@@ -2229,7 +2229,7 @@ gonryun,100,241,0	script	Stranger#gnbs	733,{
 				}
 				mes "[Zuo Hei]";
 				mes "Grr...";
-				mes "Why should you care about the";
+				mes "Why should you care about";
 				mes "someone else's personality?";
 				mes "That's none of your business.";
 				mes "Take a look in the mirror first";
@@ -2285,7 +2285,7 @@ gonryun,100,241,0	script	Stranger#gnbs	733,{
 				}
 				mes "[Zuo Hei]";
 				mes "Grr...";
-				mes "Why should you care about the";
+				mes "Why should you care about";
 				mes "someone else's personality?";
 				mes "That's none of your business.";
 				mes "Take a look in the mirror first";
@@ -2350,7 +2350,7 @@ gonryun,100,241,0	script	Stranger#gnbs	733,{
 					mes "the sword eh?";
 					mes "Did you also get asked to repair it?";
 					next;
-					if (select("Exactly.:No, i'm just...") == 1) {
+					if (select("Exactly.:No, I'm just...") == 1) {
 						mes "[Zuo Hei]";
 						mes "Hmm...";
 						mes "Since it's been shattered,";
@@ -2369,7 +2369,7 @@ gonryun,100,241,0	script	Stranger#gnbs	733,{
 				}
 				mes "[Zuo Hei]";
 				mes "Grr...";
-				mes "Why should you care about the";
+				mes "Why should you care about";
 				mes "someone else's personality?";
 				mes "That's none of your business.";
 				mes "Take a look in the mirror first";
@@ -2695,7 +2695,7 @@ geffen_in,71,112,2	script	Blacksmith#SaYumMoon	731,{
 								mes "................";
 								mes "You want to cure her";
 								mes "no matter what?";
-								mes "How're going to do that?";
+								mes "How're you going to do that?";
 								mes "What if it turns worse,";
 								mes "Huh?";
 								next;
@@ -2742,7 +2742,7 @@ geffen_in,71,112,2	script	Blacksmith#SaYumMoon	731,{
 			mes "[Aumgarl]";
 			mes "Ahh...";
 			mes "Lyroo is upstairs...";
-			mes "Bue she's in pain.";
+			mes "But she's in pain.";
 			mes "Try not to talk to her";
 			mes "for too long.";
 			close;
@@ -2787,7 +2787,7 @@ geffen_in,71,112,2	script	Blacksmith#SaYumMoon	731,{
 				mes "broken sword to Aumgarl.";
 				mes "....................";
 				mes "Aumgarl took a careful look";
-				mes "at the pieces for awhile...^000000";
+				mes "at the pieces for a while...^000000";
 				next;
 				mes "...";
 				mes "...";
@@ -2976,7 +2976,7 @@ geffen_in,71,112,2	script	Blacksmith#SaYumMoon	731,{
 				mes "[Aumgarl]";
 				mes "I haven't seen quality";
 				mes "of this magnitude in a";
-				mes "in a long time.";
+				mes "a long time.";
 				mes "I envy you...";
 				mes "Hehehe......";
 				next;
@@ -3136,7 +3136,7 @@ prontera,275,86,2	script	Young man#SaYumMoon	97,{
 	mes "hospital, stuck lying in bed...";
 	mes "No one knew what was wrong";
 	mes "with me...but I grew weaker";
-	mes "everyday...";
+	mes "every day...";
 	next;
 	mes "[Neil]";
 	mes "But then, this ^FF5000doctor from Juno^000000";
@@ -3165,7 +3165,7 @@ yuno,208,164,4	script	Active little girl#gnbs	101,{
 		mes "This town is so boring.";
 		mes "No events, no festivals...";
 		mes "All people do all day is stay at";
-		mes "at home and study. How dull!";
+		mes "home and study. How dull!";
 		close;
 	}
 	mes "[Hisa]";
@@ -3478,7 +3478,7 @@ yuno_in01,99,101,4	script	Doctor#gnbs	744,{
 			}
 			mes "[Cylrnel]";
 			mes "Hmm.....";
-			mes "Aright. I'll trust you.";
+			mes "Alright. I'll trust you.";
 			mes "Now, go get these ingredients.";
 			mes "Get them as fast as possible.";
 			mes "Alright?";
@@ -3488,7 +3488,7 @@ yuno_in01,99,101,4	script	Doctor#gnbs	744,{
 				mes "^FF00002 Yggdrasil Seeds";
 				mes "3 Aloes";
 				mes "1 Witherless Rose";
-				mes "10 Witch Starsands";
+				mes "10 Witched Starsands";
 				mes "5 Burning Hearts";
 				mes "5 Ice Cubics";
 				set b_sword,26;
@@ -3502,7 +3502,7 @@ yuno_in01,99,101,4	script	Doctor#gnbs	744,{
 				mes "^FF00002 Yggdrasil Seeds";
 				mes "3 Aloes";
 				mes "1 Witherless Rose";
-				mes "10 Witch Starsands";
+				mes "10 Witched Starsands";
 				mes "5 Burning Hearts";
 				mes "5 Ice Cubics";
 				next;
@@ -3511,7 +3511,7 @@ yuno_in01,99,101,4	script	Doctor#gnbs	744,{
 				mes "[Cylrnel]";
 				mes "^FF00001 Yggdrasil Seed";
 				mes "1 Aloe";
-				mes "5 Witch Starsands";
+				mes "5 Witched Starsands";
 				mes "3 Burning Hearts";
 				mes "3 Ice Cubics";
 				set b_sword,25;
@@ -3524,7 +3524,7 @@ yuno_in01,99,101,4	script	Doctor#gnbs	744,{
 				mes "[Cylrnel]";
 				mes "^FF00001 Yggdrasil Seed";
 				mes "1 Aloe";
-				mes "5 Witch Starsands";
+				mes "5 Witched Starsands";
 				mes "3 Burning Hearts";
 				mes "3 Ice Cubics";
 				next;
@@ -3578,9 +3578,9 @@ yuno_in01,99,101,4	script	Doctor#gnbs	744,{
 			mes "Go get them all right away.";
 			next;
 			mes "[Cylrnel]";
-			mes "^FF00001 Seed of Yggdrasil";
+			mes "^FF00001 Yggdrasil Seed";
 			mes "1 Aloe";
-			mes "5 Witch Starsands";
+			mes "5 Witched Starsands";
 			mes "3 Burning Hearts";
 			mes "3 Ice Cubics";
 			next;
@@ -3635,7 +3635,7 @@ yuno_in01,99,101,4	script	Doctor#gnbs	744,{
 			mes "^FF00002 Yggdrasil Seeds";
 			mes "3 Aloes";
 			mes "1 Witherless Rose";
-			mes "10 Witch Starsands";
+			mes "10 Witched Starsands";
 			mes "5 Burning Hearts";
 			mes "5 Ice Cubics";
 			next;
@@ -3795,7 +3795,7 @@ gonryun,237,226,3	script	Han Ran Jiao#gon	776,{
 	}
 	if (nakha == 3) {
 		mes "[Han Ran Jiao]";
-		mes "My neighbor seemed looked pretty bothered about something...";
+		mes "My neighbor looked pretty bothered about something...";
 		mes "Oh well, I have better things to worry about than his fancy tea.";
 		close;
 	}

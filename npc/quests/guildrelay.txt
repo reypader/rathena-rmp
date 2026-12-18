@@ -215,7 +215,7 @@
 					next;
 					mes "[" + .@name$ + "]";
 					mes "The Spirit of Trust must";
-					mes "be delivered to ^4D4DFFY" + .@name3$ + "^000000,";
+					mes "be delivered to ^4D4DFF" + .@name3$ + "^000000,";
 					mes "so don't forget to relay";
 					mes "that information to your";
 					mes "Sage or Scholar. Very well,";
@@ -402,7 +402,7 @@
 					mes "When you do find a Knight,";
 					mes "give him the Spirit of Guild";
 					mes "and ask him to find " + .@name2$ + "";
-					mes "since he will conducting";
+					mes "since he will be conducting";
 					mes "the trial. Good luck";
 					mes "to you, master.";
 					close;
@@ -706,7 +706,7 @@
 					mes "this with your guild before";
 					mes "you decide to commit to";
 					mes "taking the test. Feel free";
-					mes "free to visit me again later.";
+					mes "to visit me again later.";
 					close;
 				}
 			}
@@ -715,7 +715,7 @@
 			if (countitem(7234) > 0) {
 				if (BaseJob == Job_Knight) {
 					mes "[" + .@name$ + "]";
-					mes "Hello," + strcharinfo(0) + ".";
+					mes "Hello, " + strcharinfo(0) + ".";
 					mes "So you were the one chosen";
 					mes "by your guild master? I see.";
 					mes "You should deliver that Spirit";
@@ -736,7 +736,7 @@
 			else if (countitem(7235) > 0) {
 				if ((guildrelay_q == 88) && (BaseJob == Job_Knight)) {
 					mes "[" + .@name$ + "]";
-					mes "Ah," + strcharinfo(0) + "";
+					mes "Ah, " + strcharinfo(0) + "";
 					mes "Congratulations. It looks";
 					mes "like you did a good job.";
 					mes "Please give the Spirit of";
@@ -752,7 +752,7 @@
 				}
 				else if (BaseJob == Job_Blacksmith) {
 					mes "[" + .@name$ + "]";
-					mes "Hello," + strcharinfo(0) + ".";
+					mes "Hello, " + strcharinfo(0) + ".";
 					mes "Ah, I see that you have";
 					mes "the Spirit of Charge.";
 					mes "Heh heh, it's always exciting";
@@ -774,7 +774,7 @@
 			else if (countitem(7237) > 0) {
 				if ((guildrelay_q == 87) && (BaseJob == Job_Blacksmith)) {
 					mes "[" + .@name$ + "]";
-					mes "Hello," + strcharinfo(0) + ".";
+					mes "Hello, " + strcharinfo(0) + ".";
 					mes "I commend you on your work.";
 					mes "Please give that spirit to";
 					mes "the next person so that the";
@@ -790,7 +790,7 @@
 				else if (BaseJob == Job_Alchemist) {
 					mes "[" + .@name$ + "]";
 					mes "Hello, " + strcharinfo(0) + ".";
-					mes "I see that you posess";
+					mes "I see that you possess";
 					mes "the Spirit of Association.";
 					mes "Good luck with your test.";
 					close;
@@ -809,7 +809,7 @@
 			else if (countitem(7238) > 0) {
 				if ((guildrelay_q == 86) && (BaseJob == Job_Alchemist)) {
 					mes "[" + .@name$ + "]";
-					mes "Hello," + strcharinfo(0) + ".";
+					mes "Hello, " + strcharinfo(0) + ".";
 					mes "I commend you on your work.";
 					mes "Please give that spirit to";
 					mes "the next person so that the";
@@ -825,7 +825,7 @@
 				else if (BaseJob == Job_Hunter) {
 					mes "[" + .@name$ + "]";
 					mes "Hello, " + strcharinfo(0) + ".";
-					mes "I see that you posess";
+					mes "I see that you possess";
 					mes "the Spirit of Coordination.";
 					mes "Good luck on your test.";
 					close;
@@ -887,7 +887,7 @@
 			else if (countitem(7241) > 0) {
 				if ((guildrelay_q == 71) && (BaseJob == Job_Sage)) {
 					mes "[" + .@name$ + "]";
-					mes "Hello," + strcharinfo(0) + ".";
+					mes "Hello, " + strcharinfo(0) + ".";
 					mes "I commend you on your work.";
 					mes "Please give that spirit to";
 					mes "the next person so that the";
@@ -925,7 +925,7 @@
 			else if (countitem(7242) > 0) {
 				if ((guildrelay_q == 72) && ((BaseJob == Job_Bard) || (BaseJob == Job_Dancer))) {
 					mes "[" + .@name$ + "]";
-					mes "Hello," + strcharinfo(0) + ".";
+					mes "Hello, " + strcharinfo(0) + ".";
 					mes "I commend you on your work.";
 					mes "Please give that spirit to";
 					mes "the next person so that the";
@@ -1045,7 +1045,7 @@
 			else if (countitem(7247) > 0) {
 				if ((guildrelay_q == 95) && (BaseJob == Job_Priest)) {
 					mes "[" + .@name$ + "]";
-					mes "Hello," + strcharinfo(0) + ".";
+					mes "Hello, " + strcharinfo(0) + ".";
 					mes "I commend you on your work.";
 					mes "Please give that spirit to";
 					mes "the next person so that the";
@@ -1080,7 +1080,7 @@
 			else if (countitem(7249) > 0) {
 				if ((guildrelay_q == 98) && (BaseJob == Job_Priest)) {
 					mes "[" + .@name$ + "]";
-					mes "Hello," + strcharinfo(0) + ".";
+					mes "Hello, " + strcharinfo(0) + ".";
 					mes "I commend you on your work.";
 					mes "Please give that spirit to";
 					mes "the next person so that the";
@@ -1115,7 +1115,7 @@
 			else if (countitem(7250) > 0) {
 				if ((guildrelay_q == 96) && (BaseJob == Job_Crusader)) {
 					mes "[" + .@name$ + "]";
-					mes "Hello," + strcharinfo(0) + ".";
+					mes "Hello, " + strcharinfo(0) + ".";
 					mes "I commend you on your work.";
 					mes "Please give that spirit to";
 					mes "the next person so that the";
@@ -1399,7 +1399,7 @@
 				next;
 				mes "[" + .@name$ + "]";
 				mes "^FF0000just waiting.^000000";
-				mes "Justing wait and kill";
+				mes "Just wait and kill";
 				mes "some time. You can do";
 				mes "whatever you want to";
 				mes "do during that time.";
@@ -1595,7 +1595,7 @@
 						mes "Great! Don't worry,";
 						mes "your Falcon will be safe";
 						mes "under our care, and will";
-						mes "be use to scout areas and";
+						mes "be used to scout areas and";
 						mes "deliver mail. That's why";
 						mes "I asked you for it.";
 						next;
@@ -2118,7 +2118,7 @@
 				mes "and defeat. Remember that.";
 				next;
 				mes "[" + .@name$ + "]";
-				mes "Hey," + strcharinfo(0) + ",";
+				mes "Hey, " + strcharinfo(0) + ",";
 				mes "if you really want to become";
 				mes "strong enough to protect your";
 				mes "guild, then you must level up.";
@@ -2164,7 +2164,7 @@
 				else if (BaseLevel > 96) {
 					mes "[" + .@name$ + "]";
 					mes "Hm. You're much stronger";
-					mes "that I expected. There's no";
+					mes "than I expected. There's no";
 					mes "need for me to encourage";
 					mes "you to develop your strength.";
 					mes "I admit that you are strong.";
@@ -2451,7 +2451,7 @@
 				mes "Please give that to";
 				mes "a ^FF0000Rogue^000000 or ^FF0000Stalker^000000";
 				mes "in your guild, and then";
-				mes "ask him bring it to me.";
+				mes "ask him to bring it to me.";
 				close;
 			}
 			else {
@@ -2873,7 +2873,7 @@
 					mes "Please bring";
 					mes "^FF000030 Dokebi Horns^000000,";
 					mes "^FF000030 Fish Tails^000000, and";
-					mes "^FF000030 Celestial Robes^000000.";
+					mes "^FF000030 Transparent Celestial Robes^000000.";
 					mes "I shall be waiting";
 					mes "for you right here.";
 					delitem 7250,1; //Soul_Of_Glory
@@ -2895,7 +2895,7 @@
 					mes "Please bring";
 					mes "^FF000030 Worn-out Kimonos^000000,";
 					mes "^FF000030 Anolian Skins^000000, and";
-					mes "^FF000030 PecoPeco Feathers^000000.";
+					mes "^FF000030 Peco Peco Feathers^000000.";
 					mes "I shall be waiting";
 					mes "for you right here.";
 					delitem 7250,1; //Soul_Of_Glory
@@ -2907,7 +2907,7 @@
 				mes "[" + .@name$ + "]";
 				mes "Well, well. You've";
 				mes "gathered those items";
-				mes "more quickly that I thought";
+				mes "more quickly than I thought";
 				mes "you would. Good job. Now,";
 				mes "please give this to your ^FF0000Guild";
 				mes "Master^000000 as soon as you can.";
@@ -2930,7 +2930,7 @@
 				mes "[" + .@name$ + "]";
 				mes "Well, well. You've";
 				mes "gathered those items";
-				mes "more quickly that I thought";
+				mes "more quickly than I thought";
 				mes "you would. Good job. Now,";
 				mes "please give this to your ^FF0000Guild";
 				mes "Master^000000 as soon as you can.";
@@ -2955,7 +2955,7 @@
 				mes "[" + .@name$ + "]";
 				mes "Well, well. You've";
 				mes "gathered those items";
-				mes "more quickly that I thought";
+				mes "more quickly than I thought";
 				mes "you would. Good job. Now,";
 				mes "please give this to your ^FF0000Guild";
 				mes "Master^000000 as soon as you can.";
@@ -2971,7 +2971,7 @@
 				mes "Please bring";
 				mes "^FF000030 Worn-out Kimonos^000000,";
 				mes "^FF000030 Anolian Skins^000000, and";
-				mes "^FF000030 PecoPeco Feathers^000000.";
+				mes "^FF000030 Peco Peco Feathers^000000.";
 				mes "I shall be waiting";
 				mes "for you right here.";
 				close;
@@ -3044,7 +3044,7 @@
 			}
 			if (guildrelay_q == 97) {
 				mes "[" + .@name$ + "]";
-				mes "You're a nenown explorer,";
+				mes "You're a renowned explorer,";
 				mes "and I see in you the potential";
 				mes "to accomplish even more";
 				mes "great things. However,";

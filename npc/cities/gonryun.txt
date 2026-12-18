@@ -23,7 +23,7 @@
 	mes "Let me invite you all";
 	mes "to my homeland, Kunlun.";
 	mes "It is my honor to guide";
-	mes "such distinguished quests from";
+	mes "such distinguished guests from";
 	mes "the Rune-Midgarts kingdom.";
 	next;
 	switch(select("About Kunlun:Visit Kunlun:Cancel")) {
@@ -53,7 +53,7 @@
 		mes "I've heard that on the";
 		mes "Rune-Midgarts continent,";
 		mes "there is another city that is";
-		mes "is kept aloft in the sky by";
+		mes "kept aloft in the sky by";
 		mes "an ancient, mysterious power...";
 		next;
 		mes "[Wa Bai Hu]";
@@ -118,7 +118,7 @@
 		mes "I see. However, whenever you";
 		mes "change your mind, please let";
 		mes "me know. It would be a great";
-		mes "please to serve you, most";
+		mes "pleasure to serve you, most";
 		mes "honorable guest.";
 		close;
 	case 3:
@@ -293,8 +293,8 @@ gon_in,73,82,5	script	Ji Chung Zhe#gon	778,{
 	if (nakha == 3) {
 		// set cha,1;// unused
 		mes "[Ji Chung Zhe]";
-		mes "I am Ji Chung Zhe, a renown brewer";
-		mes "of teas. Everyday, I put all my";
+		mes "I am Ji Chung Zhe, a renowned brewer";
+		mes "of teas. Every day, I put all my";
 		mes "efforts in making scrumptious, delicious tea.";
 		next;
 		mes "[Ji Chung Zhe]";
@@ -317,7 +317,7 @@ gon_in,173,27,3	script	Yu Jiu Xia#gon	774,{
 	mes "[Yu Jiu Xia]";
 	mes "Geez, just as I thought.";
 	mes "They won't sell alcohol to me.";
-	mes "Maybe its cuz I'm too young...";
+	mes "Maybe it's cuz I'm too young...";
 	mes "Hmmm...I wonder how it tastes...";
 	next;
 	mes "[Yu Jiu Xia]";
