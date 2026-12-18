@@ -424,7 +424,7 @@ jawaii,214,168,5	script	Honeymoon Helper#Jawaii	71,{
 			mes "special to the both of you.";
 			close;
 		}
-		mes "'Sweet Memory of Marriage' is 50,000 zeny. But don't seem to have enough money with you right now. Maybe you and your partner could help each other to buy the Sweet Memory of Marriage?";
+		mes "'Sweet Memory of Marriage' is 50,000 zeny. But you don't seem to have enough money with you right now. Maybe you and your partner could help each other to buy the Sweet Memory of Marriage?";
 		close;
 	}
 	mes "[Helper]";
@@ -933,7 +933,7 @@ jawaii_in,28,124,0	script	Bartender#jaw	46,{
 				mes "[Bartender]";
 				mes "I recommend a '^0000FFBlack Russian Double^000000.' It will make you dream of lying in a vast Russian field...";
 				next;
-				mes "^3355FFYou examined the large glass holding a dark brown liquid chilled with ice cubes. There's a faint sweetness in the aroma, as well";
+				mes "^3355FFYou examined the large glass holding a dark brown liquid chilled with ice cubes. There's a faint sweetness in the aroma, as well as";
 				mes "a musk that reminds you of an old, mustached man.^000000";
 				next;
 				mes "[Bartender]";
@@ -980,7 +980,7 @@ jawaii_in,28,124,0	script	Bartender#jaw	46,{
 				next;
 				mes "[Bartender]";
 				mes "Okay, how about";
-				mes "a '^0000FFWhite Margarita'^000000?'";
+				mes "a '^0000FFWhite Margarita^000000?'";
 				next;
 				mes "[Bartender]";
 				mes "You will smell a sourish lemon scent which makes your mouth water. As you taste it, you will be filled with a pleasant, comforting warmth that spreads throughout your body.";
@@ -1049,7 +1049,7 @@ jawaii_in,28,124,0	script	Bartender#jaw	46,{
 			mes "This is for one who wants to relive wild, youthful days, honor those who have fought for justice and liberty, or just to drink alcohol until they vomit stomach acid.";
 			mes "for one who wants to remember people fighting for liberty...";
 			next;
-			mes "^3355FFYou receive a tumbler filled with brown liquid. It a has a very thick, machine like smell. It kind of reminds you of gunpowder.^000000";
+			mes "^3355FFYou receive a tumbler filled with brown liquid. It has a very thick, machine like smell. It kind of reminds you of gunpowder.^000000";
 			next;
 			mes "[Bartender]";
 			mes "It might look too big to drink at once, but I suggest that you finish it in one gulp. If you drink it slowly, you'll pass out.";
@@ -1246,7 +1246,7 @@ prt_in,173,13,4	script	Customer#SoloHan	86,{
 		emotion ET_BEST, getnpcid(0, "Customer#Bachewcca");
 		next;
 		mes "[SoloHan]";
-		mes "It's doesn't really matter whether you're married";
+		mes "It doesn't really matter whether you're married";
 		mes "or not, right buddy? Right?!";
 		mes "Come on! Drink with me!!";
 		next;
@@ -1443,7 +1443,7 @@ prt_in,170,14,0	script	Customer#Bachewcca	89,{
 
 	case 3:
 		mes "[Helper]";
-		mes "There's there no better way to share special, secluded moments with your beloved than through";
+		mes "There's no better way to share special, secluded moments with your beloved than through";
 		mes "a secret trip to a remote, exotic area.";
 		next;
 		mes "[Helper]";

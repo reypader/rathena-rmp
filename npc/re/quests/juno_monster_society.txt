@@ -134,7 +134,7 @@ rachel,142,152,5	script	Assistant Mumuz#ra	4_M_CRU_HEAD,{
 	mes "Hey, I'm Mumuz, the assistant of the Juno Monster Society.";
 	mes "How can I help you?";
 	next;
-	if (select( "Guide to the Map Examiner's place.", "Listen to the work of the Juno Monster Association." ) == 2) {
+	if (select( "Guide to the Map Examiner's place.", "Listen to the work of the Juno Monster Society." ) == 2) {
 		mes .@npc_name$;
 		mes "The Juno Monster Society is literally a monster research facility in Juno.";
 		next;
@@ -207,7 +207,7 @@ alberta,124,59,5	script	Assistant Dunea#alb	4_M_CRU_HEAD,{
 	mes "I, Dunea, assistant to the Juno Monster Society!";
 	mes "I will assist adventurers for the sake of the world.";
 	next;
-	if (select( "Guide to the Map Examiner's place.", "Listen to the work of the Juno Monster Association." ) == 2) {
+	if (select( "Guide to the Map Examiner's place.", "Listen to the work of the Juno Monster Society." ) == 2) {
 		mes .@npc_name$;
 		mes "The Juno Monster Society is literally a conference that researches and studies monsters with Juno as a base.";
 		mes "These days, some local monsters have become overly ferocious or have a large number.";
@@ -281,18 +281,18 @@ einbroch,246,186,5	script	Assistant Remain#ein	4_M_CRU_HEAD,{
 	mes "This is Remain, the assistant of the Juno Monster Society!";
 	mes "How can I help you?";
 	next;
-	if (select( "Guide to the Map Examiner's place.", "Listen to the work of the Juno Monster Association." ) == 2) {
+	if (select( "Guide to the Map Examiner's place.", "Listen to the work of the Juno Monster Society." ) == 2) {
 		mes .@npc_name$;
 		mes "The Juno Monster Society is literally a monster research facility in Juno.";
 		mes "According to recent investigations, it has been found that some regional monsters have become excessively ferocious or have increased their numbers.";
 		next;
 		mes .@npc_name$;
 		mes "That's why we're sending Map Examiners to such an area to subdue monsters.";
-		mes "I'm Lemaine, the assistant to the Map Examiners!";
+		mes "I'm Remain, the assistant to the Map Examiners!";
 		next;
 		mes .@npc_name$;
 		mes "Promoting the work of the Juno Monster Society for righteous people like this from the city...";
-		mes "I will promote the Carbonated Water Vending Machineor guide you to the place where the inspector is!";
+		mes "I will promote the Carbonated Water Vending Machine or guide you to the place where the inspector is!";
 		close;
 	}
 	mes .@npc_name$;
@@ -355,7 +355,7 @@ geffen,151,68,5	script	Assistant Kihana#gef	4_M_CRU_HEAD,{
 	mes "I, Kihana, an assistant to the Juno Monster Society!";
 	mes "Nice to meet you. How can I help you?";
 	next;
-	if (select( "Guide to the Map Examiner's place.", "Listen to the work of the Juno Monster Association." ) == 2) {
+	if (select( "Guide to the Map Examiner's place.", "Listen to the work of the Juno Monster Society." ) == 2) {
 		mes .@npc_name$;
 		mes "The Juno Monster Society is literally a conference that researches and studies monsters with Juno as a base.";
 		mes "These days, some local monsters have become overly ferocious or have a large number.";
@@ -429,7 +429,7 @@ yuno,177,179,3	script	Assistant Avery#yu	4_M_CRU_HEAD,{
 	mes "This is Avery, the assistant of the Juno Monster Society!";
 	mes "Hey, how can I help you?";
 	next;
-	if (select( "Guide to the Map Examiner's place.", "Listen to the work of the Juno Monster Association." ) == 2) {
+	if (select( "Guide to the Map Examiner's place.", "Listen to the work of the Juno Monster Society." ) == 2) {
 		mes .@npc_name$;
 		mes "The Juno Monster Society is literally a conference that researches and studies monsters with Juno as a base.";
 		mes "These days, some local monsters have become overly ferocious or have a large number.";
@@ -503,7 +503,7 @@ veins,215,122,5	script	Assistant Eureka#ve	4_M_CRU_HEAD,{
 	mes "This is Eureka, an assistant to the Juno Monster Society.";
 	mes "How can I help you?";
 	next;
-	if (select( "Guide to the Map Examiner's place.", "Listen to the work of the Juno Monster Association." ) == 2) {
+	if (select( "Guide to the Map Examiner's place.", "Listen to the work of the Juno Monster Society." ) == 2) {
 		mes .@npc_name$;
 		mes "These days, some local monsters have become overly ferocious or have increased numbers.";
 		mes "So we came to the Juno Monster Society to coordinate this.";
@@ -577,7 +577,7 @@ lighthalzen,171,106,5	script	Assistant Staff#lig	4_M_CRU_HEAD,{
 	mes "Staff, the assistant of the Juno Monster Society!!!";
 	mes "Do you need my help!!!";
 	next;
-	if (select( "Guide to the Map Examiner's place.", "Listen to the work of the Juno Monster Association." ) == 2) {
+	if (select( "Guide to the Map Examiner's place.", "Listen to the work of the Juno Monster Society." ) == 2) {
 		mes .@npc_name$;
 		mes "The Juno Monster Society is literally a conference that studies monsters!!!";
 		mes "...and in Juno.";
@@ -654,7 +654,7 @@ prontera,168,125,5	script	Assistant Alonzo#prt	4_M_CRU_HEAD,{
 	mes "This is Alonzo, assistant to the Juno Monster Society!";
 	mes "How can I help you?";
 	next;
-	if (select( "Guide to the Map Examiner's place.", "Listen to the work of the Juno Monster Association." ) == 2) {
+	if (select( "Guide to the Map Examiner's place.", "Listen to the work of the Juno Monster Society." ) == 2) {
 		mes .@npc_name$;
 		mes "The Juno Monster Society is literally a conference that researches and studies monsters with Juno as a base.";
 		mes "These days, some local monsters have become overly ferocious or have a large number.";
@@ -1171,7 +1171,7 @@ mal_dun01,141,126,4	script	Map Examiner Mother One#yma	4_F_TAEKWON,{
 			setquest 5926;
 			mes .@npc_name$;
 			mes "Were you a guest? Then you should be kind.";
-			mes "All you have to do is catch 80 monsters in the Starlight Coral Zone, because even if you catch shellfish, crab, and ester, they don't count! You don't have to catch them. Then, hard work!!";
+			mes "All you have to do is catch 80 monsters in the Starlight Coral Zone, because even if you catch shellfish, crab, and Aster, they don't count! You don't have to catch them. Then, hard work!!";
 			close;
 		case 2:
 			mes .@npc_name$;
@@ -1181,7 +1181,7 @@ mal_dun01,141,126,4	script	Map Examiner Mother One#yma	4_F_TAEKWON,{
 			mes "This is a quest to catch monsters in the Starlight Coral to control the number of individuals.";
 			next;
 			mes .@npc_name$;
-			mes "Clams, crabs, and esters do not need to be caught because there is no need to control the population.";
+			mes "Clams, crabs, and Asters do not need to be caught because there is no need to control the population.";
 			next;
 			mes .@npc_name$;
 			mes "Don't ask why. I don't know because I work part-time. Customer!";
@@ -1204,7 +1204,7 @@ mal_dun01,141,126,4	script	Map Examiner Mother One#yma	4_F_TAEKWON,{
 			end;
 		case 4:
 			mes .@npc_name$;
-			mes "Ahhh?! Really!! They are so disturbing. Do you see Esther standing over there? You must be able to speak, but when I talk to you, you don't answer?";
+			mes "Ahhh?! Really!! They are so disturbing. Do you see Aster standing over there? You must be able to speak, but when I talk to you, you don't answer?";
 			next;
 			mes .@npc_name$;
 			mes "Obviously, when you see adventurers passing by, you seem to be having a conversation. Are you shy? Why don't you talk to me?";
@@ -1217,7 +1217,7 @@ mal_dun01,141,126,4	script	Map Examiner Mother One#yma	4_F_TAEKWON,{
 		mes "If you catch 80 monsters in the Starlight Coral Zone, talk to me.";
 		next;
 		mes .@npc_name$;
-		mes "Clams, crabs, and esters are not counted even if you catch them, so don't come and ask them later.";
+		mes "Clams, crabs, and Asters are not counted even if you catch them, so don't come and ask them later.";
 		close;
 	case 2:
 		getexp 90880,85440;
@@ -1441,14 +1441,14 @@ tur_dun01,159,46,4	script	Map Examiner Tural#yma	4_M_BRZ_MAN1,{
 		case 1:
 			setquest 5922;
 			mes .@npc_name$;
-			mes "Except for Tara Frog, you can catch 80 monsters on Turtle Island. If you catch them all, come to me and receive a reward.";
+			mes "Except for Thara Frog, you can catch 80 monsters on Turtle Island. If you catch them all, come to me and receive a reward.";
 			close;
 		case 2:
 			mes .@npc_name$;
 			mes "This is a quest that requires you to catch 80 monsters on Turtle Island.";
 			next;
 			mes .@npc_name$;
-			mes "Ah! By the way, even if you catch Tara Frog, it doesn't count. If you don't touch anything, it's a gentle monster, so you can avoid it.";
+			mes "Ah! By the way, even if you catch Thara Frog, it doesn't count. If you don't touch anything, it's a gentle monster, so you can avoid it.";
 			close;
 		case 3:
 			mes .@npc_name$;
@@ -1471,7 +1471,7 @@ tur_dun01,159,46,4	script	Map Examiner Tural#yma	4_M_BRZ_MAN1,{
 			mes "Yes, I am. I'm a cook. I'm tired from work I'm not used to right now, so I can't remember.";
 			next;
 			mes .@npc_name$;
-			mes "I feel like I wrote in the document that I was definitely looking for a part-time job as a kitchen assistant. When I woke up, somehow, I was working here as an Map Examiner for subjugation.";
+			mes "I feel like I wrote in the document that I was definitely looking for a part-time job as a kitchen assistant. When I woke up, somehow, I was working here as a Map Examiner for subjugation.";
 			next;
 			mes .@npc_name$;
 			mes "Really why? I can't do this roughly, I'd be thrilled.";
@@ -1481,7 +1481,7 @@ tur_dun01,159,46,4	script	Map Examiner Tural#yma	4_M_BRZ_MAN1,{
 	case 0:
 	case 1:
 		mes .@npc_name$;
-		mes "Other than Tara Frog, catch 80 monsters on Turtle Island and come to me to receive a reward.";
+		mes "Other than Thara Frog, catch 80 monsters on Turtle Island and come to me to receive a reward.";
 		close;
 	case 2:
 		getexp 86920,80660;
@@ -1594,7 +1594,7 @@ ein_fild03,135,46,5	script	Map Examiner Tailing#tailing	1_M_YOUNGKNIGHT,{
 			end;
 		case 3:
 			mes .@npc_name$;
-			mes "Sometimes ago, the phenomenon of monster colonies expanding was discovered.";
+			mes "Some time ago, the phenomenon of monster colonies expanding was discovered.";
 			next;
 			mes .@npc_name$;
 			mes "At one time, subjugation was actively carried out, but these days, it can be seen as a result of a little neglect.";
@@ -1691,7 +1691,7 @@ lhz_fild03,167,344,3	script	Map Examiner Modaka#madaka	4_F_JOB_KNIGHT,{
 	switch( checkquest(3473,HUNTING) ) {
 	case -1:
 		mes .@npc_name$;
-		mes "Hello!! You're here again! I'm Modaka, an Map Examiner dispatched from the Juno Monster Society!";
+		mes "Hello!! You're here again! I'm Modaka, a Map Examiner dispatched from the Juno Monster Society!";
 		next;
 		switch( select( "Receive a subjugation quest.", "Teleport to a nearby city.", "Ask about a subjugation quest.", "Come next." ) ) {
 		case 1:
@@ -1733,7 +1733,7 @@ lhz_fild03,167,344,3	script	Map Examiner Modaka#madaka	4_F_JOB_KNIGHT,{
 			end;
 		case 3:
 			mes .@npc_name$;
-			mes "Sometimes ago, the phenomenon of monster colonies expanding was discovered.";
+			mes "Some time ago, the phenomenon of monster colonies expanding was discovered.";
 			next;
 			mes .@npc_name$;
 			mes "At one time, subjugation was actively carried out, but these days, it can be seen as a result of a little neglect.";
@@ -1853,7 +1853,7 @@ tur_dun02,151,256,4	script	Map Examiner Tidun#yma	4_M_NINJA_BLUE,{
 			close;
 		case 2:
 			mes .@npc_name$;
-			mes "I was looking for a quiet place, and I found a suitable job, so I applied as an Map Examiner.";
+			mes "I was looking for a quiet place, and I found a suitable job, so I applied as a Map Examiner.";
 			next;
 			mes .@npc_name$;
 			mes "The problem is that my stay is getting longer than I expected.";
@@ -1985,7 +1985,7 @@ tur_dun03,125,186,6	script	Map Examiner Tsensor#yma	4_M_SIT_NOVICE,{
 			mes "What are you talking about? It's just a quest to catch monsters.";
 			next;
 			mes .@npc_name$;
-			mes "But what! You received a request for 20 permuters and 20 freezers, and you got all the permuters, but there are still five freezers?";
+			mes "But what! You received a request for 20 permeters and 20 freezers, and you got all the permeters, but there are still five freezers?";
 			next;
 			mes .@npc_name$;
 			mes "How good is it to just kill all the monsters in this neighborhood so this doesn't happen? Isn't it?";
@@ -2089,7 +2089,7 @@ ra_fild12,50,219,1	script	Map Examiner Chakari#chakari	4_F_JOB_ASSASSIN,{
 	switch( checkquest(3475,HUNTING) ) {
 	case -1:
 		mes .@npc_name$;
-		mes "Hello! I'm Chakarina, an Map Examiner dispatched from the Juno Monster Society~!";
+		mes "Hello! I'm Chakari, a Map Examiner dispatched from the Juno Monster Society~!";
 		next;
 		switch( select( "Receive a subjugation quest.", "Teleport to a nearby city.", "Ask about a subjugation quest.", "Come next." ) ) {
 		case 1:
@@ -2227,7 +2227,7 @@ ice_dun01,161,13,3	script	Map Examiner Dove#dove123	8_F_GIRL,{
 	switch( checkquest(3483,HUNTING) ) {
 	case -1:
 		mes .@npc_name$;
-		mes "Hello!! You're here again! I'm Dove, an Map Examiner dispatched from the Juno Monster Society!";
+		mes "Hello!! You're here again! I'm Dove, a Map Examiner dispatched from the Juno Monster Society!";
 		next;
 		switch( select( "Receive a subjugation quest.", "Teleport to a nearby city.", "Ask about a subjugation quest.", "Come next." ) ) {
 		case 1:
@@ -2269,7 +2269,7 @@ ice_dun01,161,13,3	script	Map Examiner Dove#dove123	8_F_GIRL,{
 			end;
 		case 3:
 			mes .@npc_name$;
-			mes "Sometimes ago, the phenomenon of monster colonies expanding was discovered.";
+			mes "Some time ago, the phenomenon of monster colonies expanding was discovered.";
 			next;
 			mes .@npc_name$;
 			mes "At one time, subjugation was actively carried out, but these days, it can be seen as a result of a little neglect.";
@@ -2763,7 +2763,7 @@ ra_fild03,368,183,5	script	Map Examiner Lauren#85	4_M_MOC_SOLDIER,{
 
 	if (BaseLevel < 86) {
 		mes .@npc_name$;
-		mes "Juno MonsterThe Society is in the process of subjugation quests. But you still look a little weak to carry out the quest.";
+		mes "The Juno Monster Society is in the process of subjugation quests. But you still look a little weak to carry out the quest.";
 		close;
 	}
 	switch( checkquest(8664,PLAYTIME) ) {
@@ -2819,7 +2819,7 @@ ra_fild03,368,183,5	script	Map Examiner Lauren#85	4_M_MOC_SOLDIER,{
 		switch( select( "Subjugation Quest", "Move to a nearby city", "Stop" ) ) {
 		case 1:
 			mes .@npc_name$;
-			mes "Iida Plain, if you kill 80 monsters within this field that I can see, our society will recognize your achievements and give you experience points.";
+			mes "Ida Plain, if you kill 80 monsters within this field that I can see, our society will recognize your achievements and give you experience points.";
 			next;
 			if (select( "Accept", "Refuse" ) == 2) {
 				mes .@npc_name$;
@@ -3139,7 +3139,7 @@ ra_fild01,224,319,5	script	Map Examiner Ciara#85	4_M_MOC_SOLDIER,{
 			next;
 			if (select( "Give me 1 " + .@item_name$ + ", Rachel", "No" ) == 2) {
 				mes .@npc_name$;
-				mes "Oh... Then what can I do?no.";
+				mes "Oh... Then what can I do?";
 				mes "When will I try again...";
 				close;
 			}
@@ -3257,7 +3257,7 @@ ve_fild01,354,280,3	script	Map Examiner Yirun Seo#suiroon	4_F_SISTER,{
 	switch( checkquest(3481,HUNTING) ) {
 	case -1:
 		mes .@npc_name$;
-		mes "Hello!! My name is Irun Seo, an Map Examiner dispatched from the Juno Monster Society!";
+		mes "Hello!! My name is Yirun Seo, a Map Examiner dispatched from the Juno Monster Society!";
 		next;
 		switch( select( "Receive a subjugation quest.", "Teleport to a nearby city.", "Ask about a subjugation quest.", "Come next." ) ) {
 		case 1:
@@ -3299,7 +3299,7 @@ ve_fild01,354,280,3	script	Map Examiner Yirun Seo#suiroon	4_F_SISTER,{
 			end;
 		case 3:
 			mes .@npc_name$;
-			mes "Sometimes ago, the phenomenon of monster colonies expanding was discovered.";
+			mes "Some time ago, the phenomenon of monster colonies expanding was discovered.";
 			next;
 			mes .@npc_name$;
 			mes "At one time, subjugation was actively carried out, but these days, it can be seen as a result of a little neglect.";
@@ -3448,7 +3448,7 @@ S_Quest:
 	switch( getarg(1) ) {
 	case 0:	// quest 8675
 		mes .@npc_name$;
-		mes "Hello. This is Ranya from the Juno Monster Society.";
+		mes "Hello. This is Rana from the Juno Monster Society.";
 		mes "I am asking adventurers to investigate monster subjugation, how do you feel?";
 		break;
 	case 1:	// quest 8677

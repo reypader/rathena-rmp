@@ -263,3 +263,12 @@ npc/quests/quests_izlude.txt  # wave 7
 npc/re/cities/izlude.txt  # wave 7
 npc/re/guides/guides_izlude.txt  # wave 7
 npc/re/warps/cities/izlude.txt  # wave 7
+npc/cities/jawaii.txt  # wave 7
+npc/quests/juice_maker.txt  # wave 7
+npc/re/guides/guides_juno.txt  # wave 7
+npc/re/quests/juno_monster_society.txt  # wave 7
+npc/quests/quests_juperos.txt  # wave 7
+npc/re/other/kachua_key.txt  # wave 7
+npc/re/kafras/Kafra_Teleportation_Services.txt  # wave 7
+npc/kafras/kafras.txt  # wave 7
+npc/re/kafras/kafras.txt  # wave 7

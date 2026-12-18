@@ -62,7 +62,7 @@ prt_in,49,172,3	script	Marianne#juice	53,{
 	mes "[Housewife Marianne]";
 	mes "Morrison!! Please eat some fruits!! Please~!";
 	next;
-	mes "[Housewife Marinaa]";
+	mes "[Housewife Marianne]";
 	mes "Sigh~!! Like father, like son...";
 	next;
 	switch(select("Talk:Cancel")) {
@@ -83,7 +83,7 @@ prt_in,47,173,3	script	Morrison#juice	97,{
 	if ((MISC_QUEST&1) || morison_meat == 15) {
 		mes "[Little Morrison]";
 		mes "Bleh... Forget it.";
-		mes "I'm just going to shrivel to death just eating fruits. Don't bother worrying about me .";
+		mes "I'm just going to shrivel to death just eating fruits. Don't bother worrying about me.";
 		close;
 	}
 	if (morison_meat > 9) {
@@ -327,7 +327,7 @@ payon_in03,188,146,5	script	Marx Hansen#juice	86,{
 		}
 		mes "[Merchant Marx Hansen]";
 		mes "Hey!";
-		mes "If you vist";
+		mes "If you visit";
 		mes "somebody, talk to them!";
 		close;
 	}

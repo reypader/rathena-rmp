@@ -399,7 +399,7 @@ cmd_fild07,136,134,4	script	Kafra Employee::kaf_cmd_fild07	721,{
 	mes "on your side~";
 	callfunc "F_Kafra",5,0,1,80,1000;
 	savepoint "cmd_fild07",127,134,1,1;
-	callfunc "F_KafEnd",0,1,"in Pyros Lighthouse";
+	callfunc "F_KafEnd",0,1,"in Pharos Lighthouse";
 }
 
 // Izlude

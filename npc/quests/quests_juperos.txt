@@ -129,7 +129,7 @@ function Func_JupHist;
 			mes "So far, it's alright, but";
 			mes "quite frankly it's incomplete.";
 			mes "I mean, you don't have much in";
-			mes "in the way of conjecture, much";
+			mes "the way of conjecture, much";
 			mes "less any evidence to back up";
 			mes "any of your statements.";
 			next;
@@ -277,7 +277,7 @@ function Func_JupHist;
 			mes "Nothing, huh?";
 			mes "My life is also fairly";
 			mes "uneventful, but somehow,";
-			mes "I'm don't think I'm content.";
+			mes "I don't think I'm content.";
 			close;
 		}
 	case 4:
@@ -470,7 +470,7 @@ function Func_JupHist;
 		mes "I'll be with you";
 		mes "in just a second!";
 		mes "I think I just made";
-		mes "a real through...!";
+		mes "a real breakthrough...!";
 		next;
 	case 9:
 		mes "[Fayruz]";
@@ -591,7 +591,7 @@ function Func_JupHist {
 		mes "Everyone can relate";
 		mes "to these old, classic";
 		mes "stories. I hope this tale had";
-		mes "as meaning for you as it did";
+		mes "as much meaning for you as it did";
 		mes "for me when I first heard it.";
 		next;
 		mes "[Fayruz]";
@@ -690,7 +690,7 @@ function Func_JupHist {
 			mes "information this may provide...";
 			next;
 			mes "[Fayruz]";
-			mes "Still, I'm sure this will";
+			mes "Still, I'm sure this will be";
 			mes "helpful in my research. I just";
 			mes "won't be as making progress";
 			mes "as quickly as I had projected.";
@@ -808,7 +808,7 @@ function Func_JupHist {
 			mes "information this may provide...";
 			next;
 			mes "[Fayruz]";
-			mes "Still, I'm sure this will";
+			mes "Still, I'm sure this will be";
 			mes "helpful in my research. I just";
 			mes "won't be as making progress";
 			mes "as quickly as I had projected.";
@@ -957,7 +957,7 @@ yuno_in04,186,125,4	script	Bundle of Files	111,{
 					mes "ruin are still nebulous...^000000";
 					next;
 					mes "^8B6914There is much speculation";
-					mes "about the reasons for Jupero's";
+					mes "about the reasons for Juperos's";
 					mes "downfall, but any documentation";
 					mes "from that time period has been";
 					mes "difficult to find. As for now, any evidence we have regarding";
@@ -1037,7 +1037,7 @@ yuno_in04,186,125,4	script	Bundle of Files	111,{
 				mes "itself on its advancement";
 				mes "in the sciences which played";
 				mes "a permeating role in civilized";
-				mes "life. Science was reponsible for Juperos's rise and downfall.";
+				mes "life. Science was responsible for Juperos's rise and downfall.";
 				close;
 			case 3:
 				if (yuno_hist < 10) {
@@ -1059,7 +1059,7 @@ yuno_in04,186,125,4	script	Bundle of Files	111,{
 				mes "is recent evidence, including";
 				mes "a first hand written account,";
 				mes "regarding the role of one of";
-				mes "Jupero's foremost scientists";
+				mes "Juperos's foremost scientists";
 				mes "in that city's rise and fall.";
 				next;
 				mes "^8B6914If these writings are";
@@ -1072,8 +1072,8 @@ yuno_in04,186,125,4	script	Bundle of Files	111,{
 				mes "^8B6914This one man and Ymir's";
 				mes "Heart are credited with";
 				mes "the success and prosperity";
-				mes "of the Jupero's civilization.";
-				mes "However, there are various accounts prior to Jupero's fall";
+				mes "of the Juperos's civilization.";
+				mes "However, there are various accounts prior to Juperos's fall";
 				mes "detailing his work with chimera...^000000";
 				next;
 				mes "^8B6914This scientist, supposedly";
@@ -1082,7 +1082,7 @@ yuno_in04,186,125,4	script	Bundle of Files	111,{
 				mes "method for immortality by using";
 				mes "chimera for testing, was driven";
 				mes "insane. He experimented on";
-				mes "himself with disatrous results.^000000";
+				mes "himself with disastrous results.^000000";
 				next;
 				mes "^8B6914There was an error in the";
 				mes "energy calibration of Ymir's";
@@ -1097,7 +1097,7 @@ yuno_in04,186,125,4	script	Bundle of Files	111,{
 				mes "countless people. Apparently,";
 				mes "a team of scientists were able";
 				mes "to salvage a fragment of Ymir's";
-				mes "Heart, and use it to lauch part";
+				mes "Heart, and use it to launch part";
 				mes "of Juperos into the sky.^000000";
 				next;
 				mes "^8B6914That section of Juperos";
@@ -1132,7 +1132,7 @@ yuno_in04,186,125,4	script	Bundle of Files	111,{
 			mes "ruin are still nebulous...^000000";
 			next;
 			mes "^8B6914There is much speculation";
-			mes "about the reasons for Jupero's";
+			mes "about the reasons for Juperos's";
 			mes "downfall, but any documentation";
 			mes "from that time period has been";
 			mes "difficult to find. As for now, any evidence we have regarding";
@@ -4366,7 +4366,7 @@ jupe_ele_r,51,98,0	script	Switch#ufe	844,{
 	end;
 
 OnTimer2000:
-	mapannounce "jupe_ele_r","My descendents...",bc_map,"0x66FF00";
+	mapannounce "jupe_ele_r","My descendants...",bc_map,"0x66FF00";
 	end;
 
 OnTimer3000:
@@ -4715,7 +4715,7 @@ OnTimer2000:
 	end;
 
 OnTimer5000:
-	mapannounce "jupe_ele","as magnificient as you thought.",bc_map,"0xFF0000";
+	mapannounce "jupe_ele","as magnificent as you thought.",bc_map,"0xFF0000";
 	end;
 
 OnTimer8000:
