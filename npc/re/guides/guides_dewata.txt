@@ -47,7 +47,7 @@ dewata,202,106,4	script	Dewata Guide#dewata01	4_M_DEWWOMAN,{
 			viewpoint 1,146,109,4,0xFF1493;
 			break;
 		case 6:
-			callsub L_Mark, F_Navi("Krakau Gatekeeper","dewata,235,56","^8A2BE2");
+			callsub L_Mark, F_Navi("Krakatau Gatekeeper","dewata,235,56","^8A2BE2");
 			viewpoint 1,235,56,5,0x8A2BE2;
 			break;
 		case 7:

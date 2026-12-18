@@ -139,7 +139,7 @@ job_duncer,43,93,4	script	Aile#da	724,{
 		mes "Welcome~!";
 		mes "This is the";
 		mes "'Comodo Dance School,'";
-		mes "where we teach various dances from different countries. We provide entertainement for travelers from all over the world.";
+		mes "where we teach various dances from different countries. We provide entertainment for travelers from all over the world.";
 		next;
 		mes "[Aile]";
 		mes "We also provide the opportunity for aspiring Dancers to become famous throughout the Rune-Midgarts Kingdom! Doesn't dancing in the spotlight sound spectacular?";
@@ -237,7 +237,7 @@ job_duncer,43,93,4	script	Aile#da	724,{
 			set DANC_Q,2;
 			changequest 7000,7001;
 			mes "[Aile]";
-			mes "First, there's the tuition fee of ^CD688910,000 Zeny^000000. Then, you'll about ^CD688920 Sticky Mucus^000000 for shoe polish.";
+			mes "First, there's the tuition fee of ^CD688910,000 Zeny^000000. Then, you'll need about ^CD688920 Sticky Mucus^000000 for shoe polish.";
 			next;
 			mes "[Aile]";
 			mes "Then, bring ^CD68893 Jellopy^000000 and ^CD68895 Red Potions^000000 to use as ointment. And of course, you'll need a pair of ^CD6889Shoes^000000.";
@@ -533,7 +533,7 @@ job_duncer,95,93,4	script	Bijou#da	101,{
 			if (select("Beach city.:Dancer Job Change.:Always dark like the night.:Dungeons in 3 directions.:A lot of Thieves.") == 5)
 				set .@da_score,.@da_score+10;
 			mes "[Bijou]";
-			mes "5. Before Comodo, what is the region name of the region NorthEast of Pharoah's Lighthouse Island?";
+			mes "5. Before Comodo, what is the region name of the region NorthEast of Pharos Lighthouse Island?";
 			next;
 			if (select("Elmeth Plateau:Comuko Beach:Comodo Beach:Ginai Swamp") == 3)
 				set .@da_score,.@da_score+10;
@@ -865,10 +865,10 @@ job_duncer,95,93,4	script	Bijou#da	101,{
 		mes "You were great!";
 		next;
 		mes "[Bijou]";
-		mes "Your performance shows that you are than qualified to become a Dancer. Well then, let me change your job.";
+		mes "Your performance shows that you are more than qualified to become a Dancer. Well then, let me change your job.";
 		next;
 		mes "[Bijou]";
-		mes "With the blessing of our goddess, you shall be reborn as a Dancer. From now on, no one will leave your presense without a smile~";
+		mes "With the blessing of our goddess, you shall be reborn as a Dancer. From now on, no one will leave your presence without a smile~";
 		next;
 		set .@jlevel,JobLevel;
 		mes "[Bijou]";

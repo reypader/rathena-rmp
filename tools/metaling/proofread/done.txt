@@ -130,3 +130,10 @@ npc/kafras/cool_event_corp.txt  # wave 4
 npc/quests/cooking_quest.txt  # wave 4
 npc/quests/counteragent_mixture.txt  # wave 4
 npc/re/instances/CorOperation.txt  # wave 4
+npc/jobs/2-2/dancer.txt  # wave 4
+npc/quests/skills/crusader_skills.txt  # wave 4
+npc/quests/skills/dancer_skills.txt  # wave 4
+npc/re/cities/dewata.txt  # wave 4
+npc/re/guides/guides_dewata.txt  # wave 4
+npc/re/instances/DeepForest.txt  # wave 4
+npc/re/instances/DevilTower.txt  # wave 4

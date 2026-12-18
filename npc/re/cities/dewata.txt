@@ -103,7 +103,7 @@ dewata,221,237,5	script	Young Man#dew-1	536,{
 			mes "If you want to know how to use Palm Oil, go find Memo on the north side of Dewata island. Everyday, he makes traditional drinks with Palm Oil.";
 		next;
 		mes "[Fruit Fancier]";
-		mes "Anyways, we refer to the oil that comes from the Palm fruit as Palm oil or Coconut oil, which is well known for it's quality.";
+		mes "Anyways, we refer to the oil that comes from the Palm fruit as Palm oil or Coconut oil, which is well known for its quality.";
 		next;
 		mes "[Fruit Fancier]";
 		mes "The leftovers from oil production gets dried, and used for fuel in cooking or heating.";
@@ -182,7 +182,7 @@ dewata,114,243,6	script	Lazy Young Man#dew	536,1,1,{
 	}
 	if (countitem(11534)) {
 		mes "[Lazy Young Man]";
-		mes "Wewt~!! Isn't that Palm Juice?";
+		mes "Wewt~!! Isn't that Coconut Juice?";
 		mes "Can you give me that? I just woke";
 		mes "up, and my throat is parched!";
 		next;
@@ -200,14 +200,14 @@ dewata,114,243,6	script	Lazy Young Man#dew	536,1,1,{
 		}
 	}
 	mes "[Lazy Young Man]";
-	mes "Ah~ Thristy~ Anyone have some Palm";
-	mes "juice for me?~";
+	mes "Ah~ Thirsty~ Anyone have some Coconut";
+	mes "Juice for me?~";
 	close;
 OnTouch:
 	if (countitem(11534) == 0) {
 		mes "[Lazy Young Man]";
 		mes "Arrgg~ I'm thirsty~~ so thirsty~~";
-		mes "Give me Palm juice... Palm Juuiice~~";
+		mes "Give me Coconut Juice... Coconut Juuiice~~";
 		emotion ET_FRET;
 		next;
 		emotion ET_FRET;
@@ -605,7 +605,7 @@ dewata,69,101,6	script	Monk#dewt2	834,{
 		mes "Buddha is the guardian of souls whom often described in traditional dance as fighting against the magician Rangda.";
 		next;
 		mes "[Monk]";
-		mes "In Dewata we belive there are many deities protecting each island and tribal locale,";
+		mes "In Dewata we believe there are many deities protecting each island and tribal locale,";
 		next;
 		mes "[Monk]";
 		mes "so we do have different manifestations of the Buddha, usually described as a bear, tiger, dragon, snake, or lion";
@@ -659,7 +659,7 @@ OnTouch:
 	mes "How come more and more couples come here?";
 	next;
 	mes "[Lodge employee]";
-	mes "And why do they have act so lovey-dovey? What's up with that?";
+	mes "And why do they have to act so lovey-dovey? What's up with that?";
 	next;
 	mes "[Lodge employee]";
 	mes "C'mon, show some respect to the people who work here...";
@@ -771,7 +771,7 @@ OnTouch:
 	mes "... ... ... ...";
 	next;
 	mes "[Sarr]";
-	mes "Ninty nine~ One hundred!!! Now I'm coming~";
+	mes "Ninety nine~ One hundred!!! Now I'm coming~";
 	close;
 }
 
@@ -856,7 +856,7 @@ OnTouch:
 	emotion ET_KEK;
 	next;
 	mes "[Mum]";
-	mes "I can't take my eyes of her for a second...";
+	mes "I can't take my eyes off her for a second...";
 	next;
 	mes "[Mum]";
 	mes "Ukki~";
@@ -919,7 +919,7 @@ dewata,280,277,4	script	Happily Married Grandma	535,{
 	mes "And since then, he only asks me";
 	mes "to make ^006400fried rice^000000 for dinner.";
 	mes "Over 40 years of marriage";
-	mes "and he still doesn't get tired ot it.";
+	mes "and he still doesn't get tired to it.";
 	next;
 	mes "[Happily Married Grandma]";
 	mes "I always think it was lucky";
@@ -1019,7 +1019,7 @@ dewata,179,204,4	script	Young Lady#dew	537,{
 	next;
 	mes "[Young Lady]";
 	mes "You know the dangers of this world.";
-	mes "It's never hurts to be careful";
+	mes "It never hurts to be careful";
 	mes "even if it's just an urban legend.";
 	//emotion ET_SCRATCH; //TODO
 	close;
@@ -1068,7 +1068,7 @@ dewata,204,230,6	script	Dieting Lady#dew	537,{
 		mes "[Dieting Lady]";
 		mes "Thanks so much!";
 		mes "I've been so hungry~!!";
-		mes "This smell of this ^006400Satay^000000";
+		mes "The smell of this ^006400Satay^000000";
 		mes "is so good~!";
 		next;
 		getitem 11533,1; //Satay

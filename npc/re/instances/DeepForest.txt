@@ -172,7 +172,7 @@ OnMobDead:
 		disablenpc instance_npcname("Guard#md2");
 		sleep2 2000;
 		setpcblock( PCBLOCK_NPC, false );
-		mapannounce 'map_1exsh$, "Guard : You'll have to deal with us if you don't want go back!!!!", bc_map, 0xB7EE,FW_NORMAL,16;
+		mapannounce 'map_1exsh$, "Guard : You'll have to deal with us if you don't want to go back!!!!", bc_map, 0xB7EE,FW_NORMAL,16;
 		if ('step == 3)
 			donpcevent instance_npcname("doram_job_change_mob_2") + "::OnStart";
 		end;

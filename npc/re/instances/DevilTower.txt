@@ -28,7 +28,7 @@ dali02,134,119,5	script	Historian Shep#tnm01	4_F_NOVICE,{
 		mes "Your body needs to recover from the time traveling.";
 		next;
 		mes "[Shep]";
-		mes "Take a rest day and come back tomorrow.!";
+		mes "Take a rest day and come back tomorrow!";
 		mes "You understand?";
 		close;
 	case 2:
@@ -156,7 +156,7 @@ dali02,134,119,5	script	Historian Shep#tnm01	4_F_NOVICE,{
 		mes "I can't use any of your info.";
 		next;
 		mes "[Shep]";
-		mes "There is nothing we can do .";
+		mes "There is nothing we can do.";
 		mes "There's always opportunities for other expeditions.";
 		setquest 7577;// Space distortion
 		erasequest 7568;
@@ -223,7 +223,7 @@ dali02,137,121,3	script	Magic Scholar Artie#tnm	4_M_FAIRYKID6,{
 		mes "You'd better gather a party for this expedition.";
 		next;
 		mes "[Artie]";
-		mes "Don't take any unncessary risks, okay?";
+		mes "Don't take any unnecessary risks, okay?";
 		close;
 	}
 	if (is_party_leader() == false) {
@@ -425,7 +425,7 @@ OnTimer17000:
 	npctalk "An aide: The good news is the demons have stopped attacking.", instance_npcname("An aide#tnm02");
 	end;
 OnTimer21000:
-	npctalk "Officer Heim: We can't just be stuck here and can go further. Why did the demons stop attacking ?", instance_npcname("Officer Heim#heim0");
+	npctalk "Officer Heim: We can't just be stuck here and can go further. Why did the demons stop attacking?", instance_npcname("Officer Heim#heim0");
 	end;
 OnTimer24000:
 	npctalk "A tirailleur: It seems like there is something going on up there...", instance_npcname("A tirailleur#tnm01");
@@ -2107,7 +2107,7 @@ OnBossDead:
 	next;
 	mes "[Loki]";
 	mes "But no matter, you obviously shouldn't be here, now.";
-	mes "Will stay here any longer?";
+	mes "Will you stay here any longer?";
 	mes "I can send you back where and when you belong.";
 	next;
 	if (select( "Get out of here.", "Take a look around." ) == 2) {
