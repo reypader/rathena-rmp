@@ -4,18 +4,19 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
 
 # Step 2: proofreading NPC dialog (typos and names)
 
-## State as of 2026-12-18 (wave 6 done, wave 7 ready to start)
-- **Next: wave 7, batches 001-012.** Set up on 2026-12-18: wave 6's proposals are in
-  `work/proposals/wave6/`, and `mkref.py` and `plan.py` were rerun after the last script change, so
-  `work/batches.tsv` is current. Start at step 2 of "One wave" in the proofread README. If
-  `work/batches.tsv` is missing or `npc/` has changed since, do step 1 first.
-  - Contents: 001 Hugel city, Hunter, Infinite Space, Izlude; 002 Jawaii, Juno monster society; 003
-    Juperos, Kafra; 004-005 the two halves of `kiel_hyre_quest.txt` (keep them together); 006 Kagerou and
-    Oboro, Knight, KVM; 007-008 the two halves of `lasagna_npcs.txt` (keep them together); 009-011 the
-    three parts of `quests_lighthalzen.txt` (keep them together); 012 Lighthalzen city, Last Room.
-  - Agents must save their TSV after every file: in wave 6 the usage limit stopped all 12 at once and only
-    one had saved anything. They resumed with `SendMessage` and lost nothing.
-  - After the wave, run `namecheck.py` as a cross-check (its arguments are in its docstring).
+## State as of 2026-12-18 (wave 7 text done, wave 8 ready to start)
+- **Waiting for the user:** the script bugs found in wave 7 are listed under "Open" and are **not fixed
+  yet**. Fix them once approved, as in earlier waves.
+- **Next: wave 8, batches 001-012.** Wave 7's proposals are in `work/proposals/wave7/`, and `mkref.py` and
+  `plan.py` were rerun after its commits, so `work/batches.tsv` is current. Start at step 2 of "One wave" in
+  the proofread README. If `work/batches.tsv` is missing or `npc/` or `db/` has changed since (the bug fixes
+  will do that), do step 1 first.
+  - Contents: 001 Lost Farm, Louyang; 002 Louyang quests; 003 Lutie, level 4 weapon quest, Mage; 004-005
+    the two halves of `quests_malangdo.txt` (keep them together); 006-007 the two halves of
+    `quests_malaya.txt` (keep them together); 008 Malangdo, Malaya, Manuk, marriage, Maze of Oz, Mechanic;
+    009 Megingjard seal, mercenaries, Merchant; 010 Minstrel, Mjolnir seal; 011 Monk, monster museum; 012
+    monster race, monster tamers, Mora.
+  - Agents must save their TSV after every file, so a usage limit cannot lose work (wave 6).
   - The map, char, login and db containers were left running. If they are down, `docker compose up -d
     db login char map` in `tools/docker/`.
 - **Scope, by the user:** typos and names only (items, monsters, skills, NPCs, places, proper
@@ -79,8 +80,15 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   6651 "Rusty Bracelet" was fixed under the same rule. Client item names were rebuilt and installed (backup
   `translation_kit/out/itemInfo_true.before_wave6.lub`). The map server load was clean; nothing was played
   through in game.
-- **Left:** 256 files, about 141k `mes` lines, 62 batches (wave 7 is the first 12). Agents took 1-3
-  min and 85-285k tokens each. Run in waves of 8-12 agents, one region per review and commit. After
+- **Done: wave 7, Hugel city to Lighthalzen** (commits cb86a7a-ec0c64e). 12 Sonnet agents covered 47
+  files: Hugel, Hunter, Infinite Space, Izlude, Jawaii, the Juno monster society, Juperos, the Kafras, the
+  Kiel Hyre quest, Kagerou and Oboro, Knight, KVM, Lasagna and Lighthalzen. They proposed 598 rows; with the
+  orchestrator's additions, 603 were applied plus 1 hand fix, on 556 lines (267 typo, 148 item, 97 NPC, 38
+  skill, 24 proper-noun, 17 monster and 12 place rows). `spell.sh` over every range found 2 misses
+  ("descendents", "Lullabye"). `namecheck.py` found 11 candidates: the agents had covered the real ones.
+  Precedents settled every unsure row. The map server load was clean; nothing was played through in game.
+- **Left:** 209 files, about 114k `mes` lines, 50 batches (wave 8 is the first 12). Agents took 1-3
+  min and 85-290k tokens each. Run in waves of 8-12 agents, one region per review and commit. After
   each wave, move its proposals to `work/proposals/waveN/`, since batch numbers restart at 001.
 - **Pilot lessons:**
   - Agents must read every line. One pilot agent only spellchecked its range; the full-read rerun
@@ -177,6 +185,44 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
     (they now share the next card's); `quests_hugel.txt` Ashe's touch trigger skipped `changequest`.
   - `quests_illusion_dungeons.txt`: daily markers (`iillusion_moonlight`) and four `npctalk` targets.
     `garden_of_time.txt`: the Dimension Prison names.
+- **Content bugs from wave 7: NOT fixed yet, waiting for the user's approval.** Line numbers are from
+  commit ec0c64e.
+  - `lasagna_npcs.txt`: the Sous Chef's Bun errand. Quest 14564 is missing from `db/re/quest_db.yml`, so
+    `setquest` fails after the timer quest is erased, and the hand-in loop (7520) starts at 14565; the NPC then
+    says nothing. 7764 `||` should be `&&` (Machie's later lines never show). 3182 `switch(.@quest_id)` lacks
+    `[.@i]`, so every old job pays the Secret Ingredient reward. 3480 checks item 921 but takes 918. 2280
+    lists 28423 twice (the second should be 28424).
+  - `quests_lighthalzen.txt`: 8429 `lght_boss` should be `lhz_boss` (Karl never closes quests 12015-12027; the
+    admin NPC at 10254 has the same misspelling). 3805 and 4108: the curse condition can never be true (`&&`
+    for `||`). 235-269: `.@player_name$` is used before it is set. 11977/11981: the admin switch calls labels
+    that do not exist.
+  - `juice_maker.txt`: 68 the "Talk" menu has no `case` labels, so Talk does nothing; 103 `close` comes
+    before the Candy is given.
+  - `quests_juperos.txt` 325: the fourth plate (7355) passes 7352, so `delitem` fails.
+  - `kiel_hyre_quest.txt`: 4656 `.@KHSTitle$` (a married woman gets no title); 5369 mixed `&&`/`||` (the old
+    lady keeps saying "hurry" after the quest).
+  - `Kafra_Teleportation_Services.txt` 164: Veins' "Thor Volcano East Field" goes to `ra_fild04`; Rachel's
+    entry of the same name goes to `ve_fild04` with the same coordinates.
+  - `kvm02.txt`: 42 warp at y=21 (the other rooms use 211); 81 `OnDisable` disables room 3's NPC.
+  - `kvm_item_pay.txt` 290: weapon purchases also print "reduced by 0 points".
+  - `juno_monster_society.txt`: 1100 and 1499 test another examiner's quests for the quest marker.
+  - `InfiniteSpace.txt` 121: the party name is stored in an integer variable, so the announcement lacks it.
+  - `guides_juno.txt` 81: Juphero Plaza navigates to 115,57; the map mark is at 115,157.
+  - `InfiniteSpace_merchants.txt` 309: `.@chance` should be `.@break_chance`. Initializing enchants never
+    breaks the gear, though the NPC warns that it can. The fix would make it break 30% of the time.
+- **Parked in wave 7:**
+  - Garbled or cut off: `quests_lighthalzen.txt` 486-488 (the start of Fishbone's sentence is missing),
+    927-929 "you find a key / Key inside the box. You / to keep this Yellow Key" and 4908 "your brother's
+    @lhz_ghost"; `juno_monster_society.txt` 532 "WKi, you can purchase", 717 "BNP" and 764 "INPU"; raw Korean
+    bytes at `juno_monster_society.txt` 3744.
+  - "Mrs. Crank" (`kiel_hyre_quest.txt` 1036) may be Mrs. Lecollane. "Condensed Magic Spell Scrolls" (4460) is
+    "Condensed Memory Scroll" elsewhere. Both left.
+  - Lasagna: captain "Tomei-Tomas" / "Tomatomas" / "Thomas" has no NPC header to settle it. "Kaluna" milk
+    (NPC talk and the title of quest 14567) vs item 22984 "Kahluna Milk": only the item mentions were changed.
+  - Mob 3011 "Corrupt Baby Desert Wol" is cut off by the 23-character mob name limit, not misspelled.
+  - "Free Ticket for Airship" / "Free Airship Ticket" in `airports/yuno.txt` and `airports/rachel.txt`,
+    "Malang Sp Can" in `Zonda_Teleportation_Services.txt` and "Marvelous Medal" in `poring_war.txt` still need
+    the DB names (files not proofread yet).
 - **Parked in wave 6:**
   - Garbled or cut off: `quests_illusion_dungeons.txt` 5132 "Berome", 8204, 8216, 10452; `eye_of_hellion.txt`
     905 and 2171; `quests_hugel.txt` 9390 "I'm so not get involved"; `genetic.txt` 272; `god_se_festival.txt`

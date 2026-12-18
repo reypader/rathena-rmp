@@ -117,6 +117,17 @@ repo root. Generated files go in `work/` (gitignored).
     "Karu", "Mao", "Wootan tribe", "Kanainne"/"Manainne", "Flavius" (not Flavian).
   - A missing space at a concatenation can go through `apply.py`: `old` "Hello,", `new` "Hello, ".
   - `killmonster` and `mobcount` compare event names case-sensitively; labels elsewhere are not.
+- **Settled in wave 7 (2026-12-18, precedents applied by the orchestrator):**
+  - An NPC that **introduces itself** under another spelling gets its header name ("I'm Lemaine" → Remain).
+    A longer form of the header name stays ("[Sigmund Ting]" for Sigmund).
+  - **Quiz questions** about skills and items use the DB names too (Kagerou/Oboro quiz).
+  - Lasagna: "Gamberi", "Peperoncino", "Machie", "Shaman meow", "Con-Chliina", "Ravioli Plain"/"Ravioli
+    Forest", "Basilac Clam" (not Basilrock or basil lock), "Kahluna Milk", "Kahlunac".
+  - "Regenschirm", "Digotz", "Gushaar", "Weierstrass", "Hes O'Neil", "Kazien", "Ahman", "Rosimier", "Steel
+    Box" (7491), "Girocker", "Lister", "Juno Monster Society", "Demon God Morocc".
+  - "Prize Medal" (7515, not Marvelous Medal), "Cats Invest Certificate" (6489), "Thanks Invest Ticket"
+    (6488), "Free Ticket for Flyship" (7311), "Malangdo Canned Specialties" (12636).
+  - Story talk about imitation "Ymir Heart Pieces" and the spawn names "Thug" (1592) and "Bomb" (1745) stay.
 - **Plural of an "X of Y" item name** pluralizes the head noun: "10 Communication Chips of
   Automatic Doll", "10 Stones That Contained Sea".
 - A **literal " ? "** where a dash was lost in conversion becomes " - ". Mojibake of CP949
