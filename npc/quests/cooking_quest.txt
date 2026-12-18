@@ -163,7 +163,7 @@
 			emotion ET_BIGTHROB;
 			mes "[Charles Orleans]";
 			mes "She is lovely and";
-			mes "quite although she";
+			mes "quiet although she";
 			mes "doesn't look like you.";
 			mes "Even her cat looks adorable.";
 			break;
@@ -374,7 +374,7 @@
 			set cooking_q,4;
 			mes "[Charles Orleans]";
 			mes "Mmm, why don't we";
-			mes "make ''Frog Egg and";
+			mes "make ''Frog Egg";
 			mes "Squid Ink Soup?'' Those";
 			mes "bereft of gourmet taste may";
 			mes "think it's disgusting, but it's";
@@ -416,7 +416,7 @@
 		next;
 		mes "[Charles Orleans]";
 		mes "We'll need";
-		mes "^4D4DFF1 Frying Pan^000000,";
+		mes "^4D4DFF1 Old Frying Pan^000000,";
 		mes "^4D4DFF5 Yoyo Tails^000000, and";
 		mes "^4D4DFF1 Cooking Oil^000000.";
 		goto L_End;
@@ -648,7 +648,7 @@
 			mes "What are you doing?";
 			mes "You're supposed to be";
 			mes "preparing ingredients";
-			mes "for Frog Egg and Squid";
+			mes "for Frog Egg Squid";
 			mes "Ink Soup right now!";
 			goto L_End;
 		}
@@ -657,7 +657,7 @@
 		mes "when you're handling Frog";
 		mes "Eggs. If you feed them raw to";
 		mes "somebody, well, their flavor is";
-		mes "decidely less than magnifique.";
+		mes "decidedly less than magnifique.";
 		goto L_End;
 	}
 	else if (cooking_q == 5) {
@@ -768,9 +768,9 @@
 			mes "[Charles Orleans]";
 			mes "You better go prepare";
 			mes "those ingredients for Fried";
-			mes "Monkey Tails are quickly as";
+			mes "Monkey Tails as quickly as";
 			mes "you can. In a real restaurant,";
-			mes "you'd never able to take your";
+			mes "you'd never be able to take your";
 			mes "time like this. Toute allure!";
 			goto L_End;
 		}
@@ -1055,7 +1055,7 @@
 		mes "I can't imagine a great";
 		mes "man like him to be in any";
 		mes "sort of trouble. It makes me";
-		mes "me laugh whenever anyone";
+		mes "laugh whenever anyone";
 		mes "suggests that he is hiding";
 		mes "in the Schwarzwald Republic...";
 		next;
@@ -1100,7 +1100,7 @@
 				cutin "orleans_5",0;
 				mes "[Charles Orleans]";
 				mes "Hmm...";
-				mes "I asked to you to";
+				mes "I asked you to";
 				mes "enter a level from";
 				mes "1 to 5. Those are the";
 				mes "only cookbooks that I will";
@@ -1247,7 +1247,7 @@
 						mes "[Charles Orleans]";
 						mes "Perfect, you've brought";
 						mes "me 10 Pumpkins! I can't";
-						mes "want to taste these flavors";
+						mes "wait to taste these flavors";
 						mes "that I used to experience";
 						mes "everyday in my childhood.";
 						next;
@@ -1379,7 +1379,7 @@
 						mes "Goodness, these are";
 						mes "some high quality Shoots!";
 						mes "These look so good, I'm";
-						mes "sure that you you can";
+						mes "sure that you can";
 						mes "even eat them raw!";
 						next;
 					}
@@ -1515,7 +1515,7 @@ L_End:
 			mes "work that goes into cooking,";
 			mes "as well as a lot of finesse.";
 			mes "I have to control fire better";
-			mes "tham a firefighter and craft";
+			mes "than a firefighter and craft";
 			mes "my dishes like an artist.";
 			next;
 			mes "[Madeleine Chu]";
@@ -1550,7 +1550,7 @@ L_End:
 			mes "I swear I saw winged hearts~!";
 			next;
 			mes "[Madeleine Chu]";
-			mes "Sadly, I'm a still long way";
+			mes "Sadly, I'm still a long way";
 			mes "from learning how to make ";
 			mes "his specialty, Handmade";
 			mes "Chocolates. Before that, I need";
@@ -1600,7 +1600,7 @@ L_End:
 		mes "you of the ingredients you need";
 		mes "if you've forgotten them~";
 		next;
-		switch(select("Fried Grasshopper Legs:Grape Juice Herbal Tea:Honey Grape Juice:Frog Egg and Squid Ink Soup:Steamed Crab Nippers:Fried Monkey Tails")) {
+		switch(select("Fried Grasshopper Legs:Grape Juice Herbal Tea:Honey Grape Juice:Frog Egg Squid Ink Soup:Steamed Crab Nippers:Fried Monkey Tails")) {
 		case 1:
 			mes "[Madeleine Chu]";
 			mes "Oh! You'll need";
@@ -1632,7 +1632,7 @@ L_End:
 			mes "^4D4DFF1 Bag of Grain^000000,";
 			mes "^4D4DFF10 Spawns^000000, and";
 			mes "^4D4DFF1 Squid Ink^000000 for Frog";
-			mes "Egg and Squid Ink soup.";
+			mes "Egg Squid Ink Soup.";
 			break;
 
 		case 5:
@@ -1647,7 +1647,7 @@ L_End:
 		case 6:
 			mes "[Madeleine Chu]";
 			mes "Oh! You'll need";
-			mes "^4D4DFF1 Frying Pan^000000,";
+			mes "^4D4DFF1 Old Frying Pan^000000,";
 			mes "^4D4DFF5 Yoyo Tails^000000, and";
 			mes "^4D4DFF1 Cooking Oil^000000 for";
 			mes "Fried Monkey Tails.";
@@ -2176,7 +2176,7 @@ payon,209,127,3	script	Servant	88,{
 	if (cooking_q == 10) {
 		mes "[Chulsoo]";
 		mes "When you get the chance,";
-		mes "please give Madeline my";
+		mes "please give Madeleine my";
 		mes "thanks. I'll visit Prontera";
 		mes "soon to see her, as well as";
 		mes "make amends with Sir Charles.";
@@ -2185,7 +2185,7 @@ payon,209,127,3	script	Servant	88,{
 	else if (cooking_q == 9) {
 		mes "[Chulsoo]";
 		mes "How would you like";
-		mes "to buy a Rice Cake?";
+		mes "to buy a Traditional Rice Cake?";
 		mes "It's only 200 zeny, but";
 		mes "it's oh-so-delicious~";
 		next;
@@ -2195,7 +2195,7 @@ payon,209,127,3	script	Servant	88,{
 				mes "[Chulsoo]";
 				mes "Oh, I'm sorry, but";
 				mes "you don't have enough";
-				mes "money to buy a Rice Cake...";
+				mes "money to buy a Traditional Rice Cake...";
 				mes "Still, it should be easy to";
 				mes "raise 200 zeny, right?";
 				close;
@@ -2205,7 +2205,7 @@ payon,209,127,3	script	Servant	88,{
 			mes "[Chulsoo]";
 			mes "Thank you very";
 			mes "much! I hope you";
-			mes "enjoy your Rice Cake~";
+			mes "enjoy your Traditional Rice Cake~";
 			close;
 
 		case 2:
@@ -2213,7 +2213,7 @@ payon,209,127,3	script	Servant	88,{
 			mes "Are you sure about";
 			mes "that? You won't get";
 			mes "the chance to have a";
-			mes "Rice Cake this delicious";
+			mes "Traditional Rice Cake this delicious";
 			mes "anywhere else. Oh well,";
 			mes "that means more for me~";
 			close;
@@ -2249,7 +2249,7 @@ payon,209,127,3	script	Servant	88,{
 				mes "help improve your cooking.^000000";
 				next;
 				mes "^333333 Sir Charles always wished";
-				mes "that you'd expand your repetoire, and that you'd make these kinds";
+				mes "that you'd expand your repertoire, and that you'd make these kinds";
 				mes "of foods someday. The person";
 				mes "that delivered this food also";
 				mes "cooked it. Please try it...^000000";
@@ -2357,7 +2357,7 @@ payon,209,127,3	script	Servant	88,{
 	else {
 		mes "[Chulsoo]";
 		mes "How would you like";
-		mes "to buy a Rice Cake?";
+		mes "to buy a Traditional Rice Cake?";
 		mes "It's only 200 zeny, but";
 		mes "it's oh-so-delicious~";
 		next;
@@ -2366,7 +2366,7 @@ payon,209,127,3	script	Servant	88,{
 				mes "[Chulsoo]";
 				mes "Oh, I'm sorry, but";
 				mes "you don't have enough";
-				mes "money to buy a Rice Cake...";
+				mes "money to buy a Traditional Rice Cake...";
 				mes "Still, it should be easy to";
 				mes "raise 200 zeny, right?";
 				close;
@@ -2376,14 +2376,14 @@ payon,209,127,3	script	Servant	88,{
 			mes "[Chulsoo]";
 			mes "Thank you very";
 			mes "much! I hope you";
-			mes "enjoy your Rice Cake~";
+			mes "enjoy your Traditional Rice Cake~";
 			close;
 		}
 		mes "[Chulsoo]";
 		mes "Are you sure about";
 		mes "that? You won't get";
 		mes "the chance to have a";
-		mes "Rice Cake this delicious";
+		mes "Traditional Rice Cake this delicious";
 		mes "anywhere else. Oh well,";
 		mes "that means more for me~";
 		close;

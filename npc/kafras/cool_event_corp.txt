@@ -27,7 +27,7 @@ function	script	F_CoolEventCorp	{
 	mes "[Cool Event Corp. Staff]";
 	mes "Welcome to Cool Event Corp.";
 	mes "Our staff is always working";
-	mes "to surpass your expactations";
+	mes "to surpass your expectations";
 	mes "for quality service. So how";
 	mes "may I assist you today?";
 	next;

@@ -124,3 +124,9 @@ npc/other/comodo_gambling.txt  # wave 4
 npc/quests/quests_comodo.txt  # wave 4
 npc/re/cities/comodo.txt  # wave 4: no errors found
 npc/re/guides/guides_comodo.txt  # wave 4
+npc/jobs/2-2a/Creator.txt  # wave 4: no errors found
+npc/jobs/2-2/crusader.txt  # wave 4
+npc/kafras/cool_event_corp.txt  # wave 4
+npc/quests/cooking_quest.txt  # wave 4
+npc/quests/counteragent_mixture.txt  # wave 4
+npc/re/instances/CorOperation.txt  # wave 4

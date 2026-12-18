@@ -106,7 +106,7 @@ OnDaily01:
 
 OnDaily02:
 	viewpointmap 'map$,1,172,223,5,0xFFFFFF;
-	mapannounce 'map$,"Elena Volkova : Once you've finish all of it, come to the barracks and Elyumina will guide you!",bc_map,0xFFFF99;
+	mapannounce 'map$,"Elena Volkova : Once you've finished all of it, come to the barracks and Elyumina will guide you!",bc_map,0xFFFF99;
 	enablenpc instance_npcname("Elyumina#171_cmd_1");
 	end;
 
@@ -226,8 +226,8 @@ OnTouch:
 		next;
 		cutin "ep171_elyumina03",0;
 		mes "[Elyumina]";
-		mes "After you've cleared the four traps, EL1_A17T will come out, and this lady here will bring you to the same place as last time.";
-		npctalk "Elyumina : After you've cleared the four traps, EL1_A17T will come out, and this lady here will bring you to the same place as last time.",.@elyumina$;
+		mes "After you've cleared the four traps, EL1-A17T will come out, and this lady here will bring you to the same place as last time.";
+		npctalk "Elyumina : After you've cleared the four traps, EL1-A17T will come out, and this lady here will bring you to the same place as last time.",.@elyumina$;
 		next;
 		cutin "ep171_elyumina04",0;
 		mes "[Elyumina]";
@@ -266,7 +266,7 @@ OnTouch:
 	mes "[Elyumina]";
 	mes "... are you going straight for my EL1-A17T?";
 	mapannounce 'map$,"Elena Volkova : Yeah, damn criminal! Why don't you open the portal right now?",bc_map,0xFFFF99;
-	npctalk "Elyumina : ... are you going straight for my EL1_A17T?";
+	npctalk "Elyumina : ... are you going straight for my EL1-A17T?";
 	next;
 	if (select("Go in.:Don't go in yet.") == 2) {
 		cutin "ep171_elyumina02",0;
@@ -781,7 +781,7 @@ OnTimer10000:
 
 OnSummonStory:
 	.@event$ = instance_npcname(strnpcinfo(0)) + "::OnBossKill";
-	monster 'map$,137,221,"EL1_A17T",20340,1,.@event$;
+	monster 'map$,137,221,"EL1-A17T",20340,1,.@event$;
 	'boss_gid = $@mobid[0];
 	getunitdata 'boss_gid,.@boss_data;
 	getunitdata $@mobid[0],.@boss_data;
@@ -794,7 +794,7 @@ OnSummonStory:
 
 OnSummonDaily:
 	.@event$ = instance_npcname(strnpcinfo(0)) + "::OnBossKill";
-	monster 'map$,137,221,"EL1_A17T",20340,1,.@event$;
+	monster 'map$,137,221,"EL1-A17T",20340,1,.@event$;
 	'boss_gid = $@mobid[0];
 	donpcevent instance_npcname(strnpcinfo(0)) + "::OnSummonSkill";
 	initnpctimer;

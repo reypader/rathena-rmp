@@ -77,13 +77,13 @@
 		mes "I see that you have been called to become a Crusader. We are assured of your will, but now we must test your capabilities.";
 		next;
 		mes "[Michael Halig]";
-		mes "Meet with Moorenak Miyol who is training in the underground dungeon of the Prontera Castle. Go, and speak with him first.";
+		mes "Meet with Murnak Mijoul who is training in the underground dungeon of the Prontera Castle. Go, and speak with him first.";
 		next;
 		delitem 1004, 1;
 		delitem 1009, 1;
 		set CRUS_Q,4;
 		mes "[Michael Halig]";
-		mes "Moorenak and others like him will test the limits of your capabilities and help you find your path. Return to me after you have completed their tests...";
+		mes "Murnak and others like him will test the limits of your capabilities and help you find your path. Return to me after you have completed their tests...";
 		close;
 	}
 	else if(CRUS_Q == 0) {
@@ -148,14 +148,14 @@
 					mes "I see that you have been called to become a Crusader. We are assured of your will, but now we must test your capabilities.";
 					next;
 					mes "[Michael Halig]";
-					mes "Meet with Moorenak Miyol who is training in the underground dungeon of the Prontera Castle. Go, and speak with him first.";
+					mes "Meet with Murnak Mijoul who is training in the underground dungeon of the Prontera Castle. Go, and speak with him first.";
 					next;
 					delitem 1004, 1;
 					delitem 1009, 1;
 					set CRUS_Q,4;
 					setquest 3009;
 					mes "[Michael Halig]";
-					mes "Moorenak and others like him will test the limits of your capabilities and help you find your path. Return to me after you have completed their tests...";
+					mes "Murnak and others like him will test the limits of your capabilities and help you find your path. Return to me after you have completed their tests...";
 					close;
 				}
 				mes "[Michael Halig]";
@@ -241,7 +241,7 @@
 			mes "I must acknowledge your efforts and determination. You may now proceed to take the next test.";
 			next;
 			mes "[Michael Halig]";
-			mes "Meet with Moorenak Miyol who is training in the underground dungeon of the Prontera Castle. Go, and speak with him first.";
+			mes "Meet with Murnak Mijoul who is training in the underground dungeon of the Prontera Castle. Go, and speak with him first.";
 			next;
 			delitem .@item1, 10;
 			delitem .@item2, 10;
@@ -258,7 +258,7 @@
 				changequest 3008,3009;
 			}
 			mes "[Michael Halig]";
-			mes "Moorenak and others like him will test the limits of your capabilities and help you find your path. Return to me after you have completed their tests...";
+			mes "Murnak and others like him will test the limits of your capabilities and help you find your path. Return to me after you have completed their tests...";
 			close;
 		}
 		mes "[Michael Halig]";
@@ -279,7 +279,7 @@
 			mes "You haven't finished learning everything as a Swordsman. Use all of your remaining skill points, and then return to me.";
 			close;
 		}
-		mes "Congratulations on completing all of your tests. You are truly worthy of fighting alongside side us in the Holy War as a Crusader.";
+		mes "Congratulations on completing all of your tests. You are truly worthy of fighting alongside us in the Holy War as a Crusader.";
 		next;
 		mes "[Michael Halig]";
 		mes "Together, let us ready ourselves and be victorious over evil and tyranny!";
@@ -305,7 +305,7 @@
 		mes "And use this in times of dire peril. It will give you strength when your wounds are most grievous.";
 		next;
 		mes "[Michael Halig]";
-		mes "Never forget that the Holy War is approaching. We must be prepare for the inevitable tide of evil that will sweep this world. Now, go forth and fight for the principles of freedom and justice!";
+		mes "Never forget that the Holy War is approaching. We must be prepared for the inevitable tide of evil that will sweep this world. Now, go forth and fight for the principles of freedom and justice!";
 		close;
 	}
 	mes "It seems that you have not yet completed all of the testing. You will not be ready to become a Crusader until you have completed the tests set before you.";
@@ -532,7 +532,7 @@ prt_church,95,127,3	script	Crusader	745,{
 		set .@cru_m,rand(1,3);
 		if (.@cru_m == 1) {
 			mes "[Gabriel Valentine]";
-			mes "1. Which attribute is the most effective in atttacking the Undead?";
+			mes "1. Which attribute is the most effective in attacking the Undead?";
 			next;
 			if (select("Neutral:Earth:Undead:Holy") == 4)
 				set .@cru_t,.@cru_t+10;
@@ -546,7 +546,7 @@ prt_church,95,127,3	script	Crusader	745,{
 			mes "[Gabriel Valentine]";
 			mes "3. What item can you not get from an Evil Druid?";
 			next;
-			if (select("Monk Hat:Yggdrasil leaf:White Herb:Amulet ") == 1)
+			if (select("Monk Hat:Yggdrasil Leaf:White Herb:Amulet ") == 1)
 				set .@cru_t,.@cru_t+10;
 
 			mes "[Gabriel Valentine]";
@@ -565,7 +565,7 @@ prt_church,95,127,3	script	Crusader	745,{
 			mes "[Gabriel Valentine]";
 			mes "6. Which card grants you tolerance to Undead property attacks?";
 			next;
-			if (select("Orc Skeleton Card:Orc Zombie Card:Ghoul Card:Skel Worker Card") == 2)
+			if (select("Orc Skeleton Card:Orc Zombie Card:Ghoul Card:Skeleton Worker Card") == 2)
 				set .@cru_t,.@cru_t+10;
 
 			mes "[Gabriel Valentine]";
@@ -577,7 +577,7 @@ prt_church,95,127,3	script	Crusader	745,{
 			mes "[Gabriel Valentine]";
 			mes "8. Which of the following monsters is not aggressive?";
 			next;
-			if (select("Soldier Skeleton:Orc Skeleton:Skeleton:Skel Worker") == 3)
+			if (select("Soldier Skeleton:Orc Skeleton:Skeleton:Skeleton Worker") == 3)
 				set .@cru_t,.@cru_t+10;
 
 			mes "[Gabriel Valentine]";
@@ -620,7 +620,7 @@ prt_church,95,127,3	script	Crusader	745,{
 			mes "[Gabriel Valentine]";
 			mes "5. Which Demon monster is a different size than the others?";
 			next;
-			if (select("Ghostring:Whisper:Deviruchi:Baphomet Junior") == 1)
+			if (select("Ghostring:Whisper:Deviruchi:Baphomet Jr.") == 1)
 				set .@cru_t,.@cru_t+10;
 
 			mes "[Gabriel Valentine]";
@@ -650,7 +650,7 @@ prt_church,95,127,3	script	Crusader	745,{
 			mes "[Gabriel Valentine]";
 			mes "10. Which of the following is an effective way to react when encountering a demon monster?";
 			next;
-			if (select("Scream, 'Evil one, go away!':Offer your soul and get a deal.:Put Holy Water on a weapon and attack.:Put on a Deviruchi hat.") == 3)
+			if (select("Scream, 'Evil one, go away!':Offer your soul and get a deal.:Put Holy Water on a weapon and attack.:Put on a Deviruchi Hat.") == 3)
 				set .@cru_t,.@cru_t+10;
 		}
 		else {
@@ -661,7 +661,7 @@ prt_church,95,127,3	script	Crusader	745,{
 				set .@cru_t,.@cru_t+10;
 
 			mes "[Gabriel Valentine]";
-			mes "2. If your INT is 30, including INT bonuses from quipment, at level 55, how much HP does Level 5 Heal recover?";
+			mes "2. If your INT is 30, including INT bonuses from equipment, at level 55, how much HP does Level 5 Heal recover?";
 			next;
 			if (select("396:440:484:528") == 2)
 				set .@cru_t,.@cru_t+10;
@@ -675,7 +675,7 @@ prt_church,95,127,3	script	Crusader	745,{
 			mes "[Gabriel Valentine]";
 			mes "4. Which of the following spears can attack Nightmare, which is endowed with the Ghost attribute?";
 			next;
-			if (select("Lance:Bill Guisarme:Cresent scythe:Zephyrus") == 4)
+			if (select("Lance:Bill Guisarme:Crescent Scythe:Zephyrus") == 4)
 				set .@cru_t,.@cru_t+10;
 
 			mes "[Gabriel Valentine]";
@@ -774,7 +774,7 @@ prt_church,95,127,3	script	Crusader	745,{
 		close;
 	} 
 	else if(CRUS_Q == 8 || CRUS_Q == 9) {
-		mes "Like I mentioned before, you should go to Prontera Castle and meet with Bliant Piyord to take your next test. Good luck, and become a Crusder soon, alright?";
+		mes "Like I mentioned before, you should go to Prontera Castle and meet with Bliant Piyord to take your next test. Good luck, and become a Crusader soon, alright?";
 		close;
 	}
 	else if(CRUS_Q == 10) {
@@ -901,11 +901,11 @@ prt_church,95,127,3	script	Crusader	745,{
 			}
 			else if(countitem(523) < 1) {
 				mes "[Bliant Piyord]";
-				mes "For the battle test, please prepare one ^3355FFHoly water^000000.";
+				mes "For the battle test, please prepare one ^3355FFHoly Water^000000.";
 				mes "I told you just to purify the candidates.";
 				next;
 				mes "[Bliant Piyord]";
-				mes "Get prepares and come back to here.";
+				mes "Get prepared and come back to here.";
 				mes "I will wait for you.";
 				close;
 			}
@@ -1170,8 +1170,8 @@ OnInit:
 	monster "job_cru",98,80,"Familiar",1005,1,"Summoner#cr3::OnDead";
 	monster "job_cru",98,85,"Familiar",1005,1,"Summoner#cr3::OnDead";
 	monster "job_cru",98,90,"Familiar",1005,1,"Summoner#cr3::OnDead";
-	monster "job_cru",90,34,"Mushroom",1182,1,"Summoner#cr3::OnDead";
-	monster "job_cru",105,34,"Mushroom",1182,1,"Summoner#cr3::OnDead";
+	monster "job_cru",90,34,"Thief Mushroom",1182,1,"Summoner#cr3::OnDead";
+	monster "job_cru",105,34,"Thief Mushroom",1182,1,"Summoner#cr3::OnDead";
 	initnpctimer;
 	end;
 
@@ -1186,8 +1186,8 @@ OnStart:
 	monster "job_cru",98,80,"Familiar",1005,1,"Summoner#cr3::OnDead";
 	monster "job_cru",98,85,"Familiar",1005,1,"Summoner#cr3::OnDead";
 	monster "job_cru",98,90,"Familiar",1005,1,"Summoner#cr3::OnDead";
-	monster "job_cru",90,34,"Mushroom",1182,1,"Summoner#cr3::OnDead";
-	monster "job_cru",105,34,"Mushroom",1182,1,"Summoner#cr3::OnDead";
+	monster "job_cru",90,34,"Thief Mushroom",1182,1,"Summoner#cr3::OnDead";
+	monster "job_cru",105,34,"Thief Mushroom",1182,1,"Summoner#cr3::OnDead";
 	initnpctimer;
 	end;
 
