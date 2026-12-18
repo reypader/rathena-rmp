@@ -145,7 +145,7 @@ alberta_in,173,76,4	script	Monster Tamer#alb	125,{
 			mes "[Iwado]";
 			mes "Oh! You have all the items necessary to make 1 Wild Flower! Good! Good! With all my pride as a monster tamer, I will make one for you right away.";
 			next;
-			mes "[IWado]";
+			mes "[Iwado]";
 			mes "Got to twist this...";
 			mes "Just right...";
 			next;
@@ -237,7 +237,7 @@ aldeba_in,168,175,4	script	Monster Tamer#alde	125,{
 		mes "1 ^3355FFEgg Shell^000000.";
 		next;
 		mes "[YuU]";
-		mes "1 Rocker Glassess requires";
+		mes "1 Rocker Glasses requires";
 		mes "^3355FF400 Zeny^000000,";
 		mes "2 ^3355FFZargon^000000 and";
 		mes "1 ^3355FFRibbon^000000. ";
@@ -315,7 +315,7 @@ aldeba_in,168,175,4	script	Monster Tamer#alde	125,{
 		}
 	case 4:
 		mes "[YuU]";
-		mes "This is not an item that a normal human would dare to wear! Its name? ^3355FFSilk Ribbon^000000! Its perfect for monsters!";
+		mes "This is not an item that a normal human would dare to wear! Its name? ^3355FFSilk Ribbon^000000! It's perfect for monsters!";
 		next;
 		if (countitem(2208) > 0) {
 			mes "[YuU]";
@@ -373,7 +373,7 @@ aldeba_in,168,175,4	script	Monster Tamer#alde	125,{
 		}
 		else {
 			mes "[YuU]";
-			mes "For the monster owner that want the best for their cute pet, we provide a wait to create 1 Stellar Hairpin!";
+			mes "For the monster owner that want the best for their cute pet, we provide a way to create 1 Stellar Hairpin!";
 			next;
 			mes "[YuU]";
 			mes "Just bring me...";
@@ -473,20 +473,20 @@ aldeba_in,168,175,4	script	Monster Tamer#alde	125,{
 	mes "We will gather items";
 	mes "for your Cute Pets.";
 	next;
-	switch(select("^3355FF' Monster Taming '^000000?:Order ^3355FF' Book of Devil '^000000:Order ^3355FF' No Recipient '^000000:Order ^3355FF' Orc Trophy '^000000:Cancel")) {
+	switch(select("^3355FF' Monster Taming '^000000?:Order ^3355FF' Book of the Devil '^000000:Order ^3355FF' No Recipient '^000000:Order ^3355FF' Orc Trophy '^000000:Cancel")) {
 	case 1:
 		mes "[Shogo]";
 		mes "The monster taming items are necessary to communicate with the monster of your choice! We Monster Tamer guild members have a very reasonable offer...";
 		next;
 		mes "[Shogo]";
 		mes "We provide a system that allows you to get your hands on these cool items with less of the hassle!";
-		mes "Book of Devil!";
+		mes "Book of the Devil!";
 		mes "No Recipient!";
 		mes "Orc Trophy!";
 		next;
 		mes "[Shogo]";
-		mes "For 1 Book of Devil, you can exchange:";
-		mes "^3355FF1 Old Magic Book^000000";
+		mes "For 1 Book of the Devil, you can exchange:";
+		mes "^3355FF1 Old Magicbook^000000";
 		mes "^3355FF2 Horrendous Mouth^000000.";
 		next;
 		mes "[Shogo]";
@@ -501,11 +501,11 @@ aldeba_in,168,175,4	script	Monster Tamer#alde	125,{
 		close;
 	case 2:
 		mes "[Shogo]";
-		mes "This is an item far beyond what humans can read! Its name? ^3355FFBook of Devil^000000! A very mysterious item that can supposedly summon demons...";
+		mes "This is an item far beyond what humans can read! Its name? ^3355FFBook of the Devil^000000! A very mysterious item that can supposedly summon demons...";
 		next;
 		if ((countitem(1006) > 0) && (countitem(958) > 1)) {
 			mes "[Shogo]";
-			mes "Oh! You have all the items necessary to make 1 Book of Devil! Good, good! With all my pride as a monster tamer, I will make one for you right away.";
+			mes "Oh! You have all the items necessary to make 1 Book of the Devil! Good, good! With all my pride as a monster tamer, I will make one for you right away.";
 			next;
 			mes "[Shogo]";
 			mes "Let's see...";
@@ -518,7 +518,7 @@ aldeba_in,168,175,4	script	Monster Tamer#alde	125,{
 			mes "Please take it for";
 			mes "the cute monster you";
 			mes "are raising.";
-			mes "Book of Devil!";
+			mes "Book of the Devil!";
 			delitem 958,2;  //Horrendous_Mouth
 			delitem 1006,1;  //Old_Magic_Book
 			getitem 642,1; // Book_Of_Devil
@@ -526,7 +526,7 @@ aldeba_in,168,175,4	script	Monster Tamer#alde	125,{
 		}
 		else {
 			mes "[Shogo]";
-			mes "For the owner that wishes to raise a monster that can be summoned using the Book of Devil, we provide a way to create 1 Book of Devil!";
+			mes "For the owner that wishes to raise a monster that can be summoned using the Book of the Devil, we provide a way to create 1 Book of the Devil!";
 			next;
 			mes "[Shogo]";
 			mes "Just bring me...";
@@ -560,7 +560,7 @@ aldeba_in,168,175,4	script	Monster Tamer#alde	125,{
 		}
 		else {
 			mes "[Shogo]";
-			mes "For the monster owner that is fond of No Recipient, we provide a way to create to special item!";
+			mes "For the monster owner that is fond of No Recipient, we provide a way to create a special item!";
 			next;
 			mes "[Shogo]";
 			mes "Just bring me...";
@@ -599,8 +599,8 @@ aldeba_in,168,175,4	script	Monster Tamer#alde	125,{
 		else {
 			mes "[Shogo]";
 			mes "For the monster owner";
-			mes "who is fond of Horror of Tribe...";
-			mes "One way to make Horror of Tribe !";
+			mes "who is fond of Orc Trophy...";
+			mes "One way to make Orc Trophy !";
 			mes "^3355FF 1 Chivalry Emblem^000000!";
 			mes "^3355FF 1 Scorpion Tail^000000!";
 			next;
@@ -639,10 +639,10 @@ comodo,112,182,0	script	Munak's Grandma	103,{
 		mes "was, but when I lived in Payon, I";
 		mes "had a cute granddaughter. She";
 		mes "was really happy when I made her";
-		mes "hair like ^000077Danggie^000000...";
+		mes "hair like ^000077Daenggie^000000...";
 		next;
 		mes "[Munak's Grandma]";
-		mes "She was alwaying working with the";
+		mes "She was always working with the";
 		mes "village chief... She was such a sweet";
 		mes "girl, and always got along with";
 		mes "chief's son...";
@@ -684,7 +684,7 @@ comodo,112,182,0	script	Munak's Grandma	103,{
 				else {
 					mes "Young lady... I'll read this to you if";
 				}
-				mes "you give it to me with a Danggie,";
+				mes "you give it to me with a Daenggie,";
 				mes "please. I no longer have anything";
 				mes "that belonged to her now...";
 				next;
@@ -748,7 +748,7 @@ comodo,112,182,0	script	Munak's Grandma	103,{
 				next;
 				mes "[Munak's Grandma]";
 				mes "I really wish I could make her hair";
-				mes "into a ^000077Danggie^000000 again. I really";
+				mes "into a ^000077Daenggie^000000 again. I really";
 				mes "wish... Oh, oh my granddaughter...";
 				close;
 			}

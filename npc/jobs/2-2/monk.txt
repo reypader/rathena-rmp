@@ -107,7 +107,7 @@ prt_monk,59,247,1	script	Guarding Monk#mk	120,6,2,{
 		case 3:
 			mes "[Tohobu]";
 			mes "Yes, we all need to take a rest once in a while...";
-			mes "It is a good idea not to stress your self.";
+			mes "It is a good idea not to stress yourself.";
 			mes "Come in and make yourself comfortable.";
 			mes "Rest as long as you need to.";
 			next;
@@ -170,7 +170,7 @@ prt_monk,59,247,1	script	Guarding Monk#mk	120,6,2,{
 			case 3:
 				mes "[Tohobu]";
 				mes "Yes, we all need to take a rest once in a while...";
-				mes "It is a good idea not to stress your self.";
+				mes "It is a good idea not to stress yourself.";
 				mes "Come in and make yourself comfortable.";
 				mes "Rest as long as you need to.";
 				next;
@@ -253,7 +253,7 @@ prt_monk,59,247,1	script	Guarding Monk#mk	120,6,2,{
 			case 3:
 				mes "[Tohobu]";
 				mes "Yes, we all need to take a rest once in a while...";
-				mes "It is a good idea not to stress your self.";
+				mes "It is a good idea not to stress yourself.";
 				mes "Come in and make yourself comfortable.";
 				mes "Rest as long as you need to.";
 				next;
@@ -480,7 +480,7 @@ monk_in,99,58,1	script	Sensei Moohae#mk	60,{
 		next;
 		if (countitem(905) > 29 && countitem(909) > 4 && countitem(955) > 9) {
 			mes "[Sensei Moohae]";
-			mes "See, that wasn't so bad you real found all the items.";
+			mes "See, that wasn't so bad you really found all the items.";
 			mes "I will tell this to the elders.";
 			set MONK_Q,10;
 			changequest 3019,3024;
@@ -592,7 +592,7 @@ monk_in,99,58,1	script	Sensei Moohae#mk	60,{
 			mes "How can you think to be done?";
 			mes "You do not have what I asked for!";
 			mes "10 Tooth of Bat,";
-			mes "5 Bear's Foot skin";
+			mes "5 Bear's Footskin";
 			mes "20 Poison Spore";
 			mes "These are the items I require, go find them all.";
 			close;
@@ -698,7 +698,7 @@ monk_in,99,58,1	script	Sensei Moohae#mk	60,{
 				close;
 			}
 			mes "[Sensei Moohae]";
-			mes "Will you punishing those who are against";
+			mes "Will you punish those who are against";
 			mes "veritas and aequitas? ^CCCCCC(Truth and Justice)^000000";
 			next;
 			if (select("Yes.:No.") == 2) {
@@ -1858,7 +1858,7 @@ prt_monk,199,169,3	script	Door Keeper#mk	746,{
 		mes "Huh? Did you just say Boohae?";
 		next;
 		mes "[Keeper Chorip]";
-		mes "Boohae... tends to hide in some quite places, so you might not be able to find him. For instance... a corner...";
+		mes "Boohae... tends to hide in some quiet places, so you might not be able to find him. For instance... a corner...";
 		close;
 	}
 	else if (MONK_Q > 14 && MONK_Q < 25) {
@@ -1933,26 +1933,26 @@ monk_test,329,61,3	script	Bashu#mk	753,{
 }
 
 monk_test,386,388,4	script	Apprentice Monk#mk	110,{
-	mes "[Monk Apprentice]";
+	mes "[Apprentice Monk]";
 	mes "W... welcome!";
 	mes "Th... this place is for testing the tolerance of monk candidates!";
 	next;
-	mes "[Monk Apprentice]";
+	mes "[Apprentice Monk]";
 	mes "Ju... just run...";
 	mes "until you're told to stop,";
 	mes "Ru...ruu....run!";
 	next;
-	mes "[Monk Apprentice]";
+	mes "[Apprentice Monk]";
 	mes "M... m... me? I'll run one of these days!";
 	next;
-	mes "[Monk Apprentice]";
+	mes "[Apprentice Monk]";
 	mes "M... monk... are you going to be... a... m...m...monk??";
 	next;
-	mes "[Monk Apprentice]";
+	mes "[Apprentice Monk]";
 	mes "Ar...are...you...sure you are.. aren't... going to quit?";
 	next;
 	if (select("Quit.:Keep running.") == 1) {
-		mes "[Monk Apprentice]";
+		mes "[Apprentice Monk]";
 		mes "" + strcharinfo(0) + "...q.q..q. .quit! ...the marathon!! Y...you do not have what it takes to be a m... monk!";
 		mapannounce "monk_test","" + strcharinfo(0) + "...q.q..q. .quit! ...the marathon!! Y...you do not have what it takes to be a m... monk!",bc_map;
 		close2;
@@ -1961,7 +1961,7 @@ monk_test,386,388,4	script	Apprentice Monk#mk	110,{
 		warp "prt_monk",194,168;
 		end;
 	}
-	mes "[Monk Apprentice]";
+	mes "[Apprentice Monk]";
 	mes "Until you're told to stop,";
 	mes "Ru...ruu....run!";
 	close;
@@ -2060,7 +2060,7 @@ job_monk,225,180,1	script	Hyunmoo#mk	89,{
 		mes "We planted a garden in order to survive as well as to discipline our minds.";
 		next;
 		mes "[Hyunmoo]";
-		mes "I believe there is no better way to find true inner peace then to be one with nature.";
+		mes "I believe there is no better way to find true inner peace than to be one with nature.";
 		mes "So we created our garden, however these mushrooms started sprouting up everywhere!";
 		next;
 		mes "[Hyunmoo]";
@@ -2579,7 +2579,7 @@ OnEnable:
 
 monk_test,137,338,1	script	switchreset#monkmonk	79,{
 	mes "Grrrr...";
-	mes "All monsters in the monk job chance place have been reset.";
+	mes "All monsters in the monk job change place have been reset.";
 	mes "Timer's activated.";
 	donpcevent "mob_monk#1_1::OnDisable";
 	donpcevent "mob_monk#1_2::OnDisable";

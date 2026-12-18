@@ -286,13 +286,13 @@ p_track01,67,45,5	script	Medal Distributor#single	845,{
 				mes "have a winning ticket for";
 				mes "a Single Monster Race! So ";
 				mes "would you like to exchange your";
-				mes "Racing Ticket for Prize Medals?";
+				mes "Monster Ticket for Prize Medals?";
 				next;
 				if (select("Yes, please.:No, thanks.") == 2) {
 					mes "[Medal Distributor]";
 					mes "Um, are you sure? You ";
 					mes "can only exchange a winning";
-					mes "Racing Ticket for Prize Medals";
+					mes "Monster Ticket for Prize Medals";
 					mes "for a short time after the race. If you made a mistake, you";
 					mes "should ask me again quickly.";
 					close;
@@ -389,7 +389,7 @@ OnTimer1000:
 	mapannounce "p_track01","The Monster Race is finished! Congratulations to all the winners!",bc_map,"0xFFFF00";
 	end;
 OnTimer4000:
-	mapannounce "p_track01","Please give your Racing Ticket to the Medal Distributor if you bet on the winning monster.",bc_map,"0xFFFF00";
+	mapannounce "p_track01","Please give your Monster Ticket to the Medal Distributor if you bet on the winning monster.",bc_map,"0xFFFF00";
 	end;
 OnTimer7000:
 	mapannounce "p_track01","You have 5 minutes to exchange a winning ticket for Prize Medals from the Medal Distributor.",bc_map,"0xFFFF00";
@@ -401,7 +401,7 @@ OnTimer13000:
 	mapannounce "p_track01","Please leave the Race Arena before this 5 minute period elapses. Thank you.",bc_map,"0xFFFF00";
 	end;
 OnTimer240000:
-	mapannounce "p_track01","Attention. We will being preparing for the next race shortly...",bc_map,"0xFFFF00";
+	mapannounce "p_track01","Attention. We will begin preparing for the next race shortly...",bc_map,"0xFFFF00";
 	end;
 OnTimer243000:
 	mapannounce "p_track01","We will close the Racing Arena in 1 minute to prepare for the next race.",bc_map,"0xFFFF00";
@@ -444,7 +444,7 @@ p_track01,76,36,1	script	Exit Guide#single	798,{
 	mes "If you have a winning Racing";
 	mes "Ticket, please make sure that";
 	mes "you redeem it for Prize Medals";
-	mes "now. All Racing Tickets become";
+	mes "now. All Monster Tickets become";
 	mes "void once the next race begins.";
 	next;
 	mes "[Exit Guide]";
@@ -471,7 +471,7 @@ p_track01,76,36,1	script	Exit Guide#single	798,{
 		mes "[Exit Guide]";
 		mes "In accordance with our";
 		mes "policies, I must take your";
-		mes "Racing Ticket before you leave.";
+		mes "Monster Ticket before you leave.";
 		mes "Thank you for your patronage,";
 		mes "and I hope you enjoy your time";
 		mes "here in the Monster Race Arena.";
@@ -525,8 +525,8 @@ hugel,58,72,6	script	Eckar Ellebird#single	798,{
 		mes "gambling is illegal here...";
 		next;
 		mes "[Eckar Ellebird]";
-		mes "Once you enter the Race Arena, you will receive a Racing Ticket.";
-		mes "Keep in mind that winning Racing Tickets can only be exchanged for";
+		mes "Once you enter the Race Arena, you will receive a Monster Ticket.";
+		mes "Keep in mind that winning Monster Tickets can only be exchanged for";
 		mes "Prize Medals during a 5 minute window after the end of the race.";
 		next;
 	}
@@ -541,7 +541,7 @@ hugel,58,72,6	script	Eckar Ellebird#single	798,{
 	mes "Otherwise, I'll help get you";
 	mes "started if you're interested";
 	mes "in a Single Monster Race.";
-	mes "Would you like wager on";
+	mes "Would you like to wager on";
 	mes "a Single Monster Race?";
 	next;
 	if (select("Yes, please.:No, thanks.") == 2) {
@@ -570,9 +570,9 @@ hugel,58,72,6	script	Eckar Ellebird#single	798,{
 	if (countitem("Monster_Ticket")) {
 		mes "[Eckar Ellebird]";
 		mes "Hm? What are you doing";
-		mes "with an expired Racing Ticket?";
+		mes "with an expired Monster Ticket?";
 		mes "Well, I better get rid of it for you before it can get mixed up";
-		mes "with your new Racing Ticket.";
+		mes "with your new Monster Ticket.";
 		delitem 7514,1; //Monster_Ticket
 		next;
 		if ($@mon_time_1_1 == 1) {
@@ -709,15 +709,15 @@ p_track01,39,49,3	script	Game Guide#single	845,{
 		mes "gambling is illegal here...";
 		next;
 		mes "[Game Guide]";
-		mes "Once you enter the Race Arena, you will receive a Racing Ticket.";
-		mes "Keep in mind that winning Racing Tickets can only be exchanged for";
+		mes "Once you enter the Race Arena, you will receive a Monster Ticket.";
+		mes "Keep in mind that winning Monster Tickets can only be exchanged for";
 		mes "Prize Medals during a 5 minute window after the end of the race.";
 		next;
 		break;
 	case 2:
 		mes "[Game Guide]";
 		mes "Before placing a wager, you";
-		mes "must get a free Racing Ticket";
+		mes "must get a free Monster Ticket";
 		mes "from the Ticket Helper. There,";
 		mes "I've marked the Ticket Helper";
 		mes "on your Mini-Map, so you can";
@@ -736,7 +736,7 @@ p_track01,39,49,3	script	Game Guide#single	845,{
 		next;
 		mes "[Game Guide]";
 		mes "However, you must exchange";
-		mes "your Racing Ticket with the";
+		mes "your Monster Ticket with the";
 		mes "Medal Distributor within the";
 		mes "5 minute window after the end";
 		mes "of the race. ^FF0000Your ticket becomes^FFFFFF ^FF0000 void after these 5 minutes.^000000";
@@ -749,7 +749,7 @@ p_track01,39,49,3	script	Game Guide#single	845,{
 		next;
 		mes "[Game Guide]";
 		mes "If you haven't received";
-		mes "your free Racing Ticket,";
+		mes "your free Monster Ticket,";
 		mes "then please visit the Ticket";
 		mes "Helper. There, I've just marked";
 		mes "his location on your Mini-Map.";
@@ -1023,7 +1023,7 @@ OnTimer3000:
 	end;
 
 OnTimer6000:
-	mapannounce "p_track02","Please give your Racing Ticket to the Medal Distributor if you bet on the winning monster.",bc_map,"0xFFFF00";
+	mapannounce "p_track02","Please give your Monster Ticket to the Medal Distributor if you bet on the winning monster.",bc_map,"0xFFFF00";
 	end;
 
 OnTimer9000:
@@ -1039,7 +1039,7 @@ OnTimer15000:
 	end;
 
 OnTimer240000:
-	mapannounce "p_track02","Attention. We will being preparing for the next race shortly...",bc_map,"0xFFFF00";
+	mapannounce "p_track02","Attention. We will begin preparing for the next race shortly...",bc_map,"0xFFFF00";
 	end;
 
 OnTimer243000:
@@ -1112,8 +1112,8 @@ hugel,62,69,1	script	Eckar Erenes#double	798,{
 		mes "gambling is illegal here...";
 		next;
 		mes "[Eckar Erenes]";
-		mes "Once you enter the Race Arena, you will receive a Racing Ticket.";
-		mes "Keep in mind that winning Racing Tickets can only be exchanged for";
+		mes "Once you enter the Race Arena, you will receive a Monster Ticket.";
+		mes "Keep in mind that winning Monster Tickets can only be exchanged for";
 		mes "Prize Medals during a 5 minute window after the end of the race.";
 		next;
 	}
@@ -1159,9 +1159,9 @@ hugel,62,69,1	script	Eckar Erenes#double	798,{
 	if (countitem(7514)) {
 		mes "[Eckar Erenes]";
 		mes "Hm? What are you doing";
-		mes "with an expired Racing Ticket?";
+		mes "with an expired Monster Ticket?";
 		mes "Well, I better get rid of it for you before it can get mixed up";
-		mes "with your new Racing Ticket.";
+		mes "with your new Monster Ticket.";
 		delitem 7514,1; //Monster_Ticket
 		next;
 		if ($@mon_time_2_1 == 1) {
@@ -1181,7 +1181,7 @@ hugel,62,69,1	script	Eckar Erenes#double	798,{
 			mes "[Eckar Erenes]";
 			mes "We're still finishing our";
 			mes "preparations for the next";
-			mes "Double Monster Race, so";
+			mes "Dual Monster Race, so";
 			mes "we ask that you please";
 			mes "wait a little while longer...";
 			close;
@@ -1202,7 +1202,7 @@ hugel,62,69,1	script	Eckar Erenes#double	798,{
 			mes "[Eckar Erenes]";
 			mes "We're still finishing our";
 			mes "preparations for the next";
-			mes "Double Monster Race, so";
+			mes "Dual Monster Race, so";
 			mes "we ask that you please";
 			mes "wait a little while longer...";
 			close;
@@ -1264,7 +1264,7 @@ p_track02,73,22,1	script	Ticket Helper#2	899,{
 		mes "Welcome to the";
 		mes "Monster Race Arena.";
 		mes "If you'd like to participate";
-		mes "in the ^3131FFDouble Monster Race^000000,";
+		mes "in the ^3131FFDual Monster Race^000000,";
 		mes "then please select 1 out of";
 		mes "the 6 monsters from the list.";
 		next;
@@ -1378,7 +1378,7 @@ p_track02,73,22,1	script	Ticket Helper#2	899,{
 			mes "two types of monster races. First, we have the Single Monster Race,";
 			mes "in which those that wagered on the 1st place monster are rewarded.";
 			next;
-			mes "[Eclar Ellbird]";
+			mes "[Ticket Helper]";
 			mes "Then, we have the Dual Monster";
 			mes "Race in which those that wagered on the 1st and 2nd place monsters";
 			mes "are equally rewarded. The house";
@@ -1401,8 +1401,8 @@ p_track02,73,22,1	script	Ticket Helper#2	899,{
 			mes "gambling is illegal here...";
 			next;
 			mes "[Ticket Helper]";
-			mes "Once you enter the Race Arena, you will receive a Racing Ticket.";
-			mes "Keep in mind that winning Racing Tickets can only be exchanged for";
+			mes "Once you enter the Race Arena, you will receive a Monster Ticket.";
+			mes "Keep in mind that winning Monster Tickets can only be exchanged for";
 			mes "Prize Medals during a 5 minute window after the end of the race.";
 			next;
 			mes "[Ticket Helper]";
@@ -1487,15 +1487,15 @@ p_track02,39,49,3	script	Game Guide#double	845,{
 		mes "gambling is illegal here...";
 		next;
 		mes "[Game Guide]";
-		mes "Once you enter the Race Arena, you will receive a Racing Ticket.";
-		mes "Keep in mind that winning Racing Tickets can only be exchanged for";
+		mes "Once you enter the Race Arena, you will receive a Monster Ticket.";
+		mes "Keep in mind that winning Monster Tickets can only be exchanged for";
 		mes "Prize Medals during a 5 minute window after the end of the race.";
 		next;
 		break;
 	case 2:
 		mes "[Game Guide]";
 		mes "Before placing a wager, you";
-		mes "must get a free Racing Ticket";
+		mes "must get a free Monster Ticket";
 		mes "from the Ticket Helper. There,";
 		mes "I've marked the Ticket Helper";
 		mes "on your Mini-Map, so you can";
@@ -1514,7 +1514,7 @@ p_track02,39,49,3	script	Game Guide#double	845,{
 		next;
 		mes "[Game Guide]";
 		mes "However, you must exchange";
-		mes "your Racing Ticket with the";
+		mes "your Monster Ticket with the";
 		mes "Medal Distributor within the";
 		mes "5 minute window after the end";
 		mes "of the race. ^FF0000Your ticket becomes^FFFFFF ^FF0000 void after these 5 minutes.^000000";
@@ -1527,7 +1527,7 @@ p_track02,39,49,3	script	Game Guide#double	845,{
 		next;
 		mes "[Game Guide]";
 		mes "If you haven't received";
-		mes "your free Racing Ticket,";
+		mes "your free Monster Ticket,";
 		mes "then please visit the Ticket";
 		mes "Helper. There, I've just marked";
 		mes "his location on your Mini-Map.";
@@ -1585,7 +1585,7 @@ p_track02,67,45,5	script	Medal Distributor#medal	845,{
 		mes "of a Dual Monster Race, so you";
 		mes "must be really lucky! Would you";
 		mes "like to exchange your winning";
-		mes "Racing Ticket for Prize Medals?";
+		mes "Monster Ticket for Prize Medals?";
 		next;
 		if (select("Yes, please.:No, thanks.") == 1) {
 			mes "[Medal Distributor]";
@@ -1603,7 +1603,7 @@ p_track02,67,45,5	script	Medal Distributor#medal	845,{
 		mes "[Medal Distributor]";
 		mes "Um, are you sure? You ";
 		mes "can only exchange a winning";
-		mes "Racing Ticket for Prize Medals";
+		mes "Monster Ticket for Prize Medals";
 		mes "for a short time after the race. If you made a mistake, you";
 		mes "should ask me again quickly.";
 		close;
@@ -1640,7 +1640,7 @@ p_track02,76,38,1	script	Exit Guide#double	798,{
 	mes "If you have a winning Racing";
 	mes "Ticket, please make sure that";
 	mes "you redeem it for Prize Medals";
-	mes "now. All Racing Tickets become";
+	mes "now. All Monster Tickets become";
 	mes "void once the next race begins.";
 	next;
 	mes "[Exit Guide]";
@@ -1667,7 +1667,7 @@ p_track02,76,38,1	script	Exit Guide#double	798,{
 		mes "[Exit Guide]";
 		mes "In accordance with our";
 		mes "policies, I must take your";
-		mes "Racing Ticket before you leave.";
+		mes "Monster Ticket before you leave.";
 		mes "Thank you for your patronage,";
 		mes "and I hope you enjoy your time";
 		mes "here in the Monster Race Arena.";
@@ -1916,7 +1916,7 @@ ein_in01,85,208,5	script	Ei'felle#repay01	854,{
 		mes "Curses! We need to deliver";
 		mes "what our customers ordered,";
 		mes "but we've been making nothing";
-		mes "but shipshod products! If we";
+		mes "but slipshod products! If we";
 		mes "only had that metal, we could";
 		mes "pump up our product quality!";
 		next;
@@ -1978,7 +1978,7 @@ ein_in01,85,208,5	script	Ei'felle#repay01	854,{
 		mes "donating so many medals,";
 		mes "they've been helpful in my";
 		mes "research. Still, I need more";
-		mes "and more of them everyday...";
+		mes "and more of them every day...";
 		next;
 		if (countitem("Marvelous_Medal")) {
 			mes "[Ei'felle]";
@@ -2077,7 +2077,7 @@ ein_in01,85,208,5	script	Ei'felle#repay01	854,{
 					mes "Oh, you must mean";
 					mes "the Glittering Jacket that";
 					mes "I developed earlier. After";
-					mes "all, I have any other items";
+					mes "all, I don't have any other items";
 					mes "to offer you for now...";
 					next;
 					callsub S_BonusReward,500,2319;
@@ -2157,7 +2157,7 @@ ein_in01,85,208,5	script	Ei'felle#repay01	854,{
 		next;
 		switch(.@m) {
 			case 0:
-				.@weapon$ = "Ginnungagap:Grimtooth:Dragon Killer:Mail Breaker:Bazerald:Sword Breaker:Ice Pick:Sucsamad:Kitchen Knife:Azoth:Exorciser:Assassin Dagger:Moonlight Dagger:Weeder Knife:Cursed Dagger:Dagger of Counter:Combat Knife:Fortune Sword";
+				.@weapon$ = "Ginnungagap:Grimtooth:Dragon Killer:Mailbreaker:Bazerald:Swordbreaker:Ice Pick:Sucsamad:Kitchen Knife:Azoth:Exorciser:Assassin Dagger:Moonlight Dagger:Weeder Knife:Cursed Dagger:Dagger of Counter:Combat Knife:Fortune Sword";
 				setarray .@weapon_id, 13002,1237,13001,1225,1231,1224,1230,1236,1229,1235,1233,1232,1234,1227,1241,1242,1228,1223;
 				break;
 			case 1:
@@ -2177,7 +2177,7 @@ ein_in01,85,208,5	script	Ei'felle#repay01	854,{
 				setarray .@weapon_id, 1524,1528,1525,1523,1526,1527;
 				break;
 			case 5:
-				.@weapon$ = "Roguemaster's Bow:Dragon Wing:Rudra's Bow:Ballista";
+				.@weapon$ = "Roguemaster's Bow:Dragon Wing:Rudra Bow:Ballista";
 				setarray .@weapon_id, 1719,1724,1720,1722;
 				break;
 			case 6:
@@ -2188,7 +2188,7 @@ ein_in01,85,208,5	script	Ei'felle#repay01	854,{
 				setarray .@weapon_id, 1559,1557,1558,1561;
 				break;
 			case 8:
-				.@weapon$ = "Gae Bolg:Gelerdria:Gungnir:Skewer:Longinus's Spear:Brionac:Bill Guisarme:Zephyrus:Crescent Scythe:Tjungkuletti:Hellfire";
+				.@weapon$ = "Gae Bolg:Gelerdria:Gungnir:Brocca:Longinus's Spear:Brionac:Bill Guisarme:Zephyrus:Crescent Scythe:Tjungkuletti:Hellfire";
 				setarray .@weapon_id, 1474,1414,1413,1415,1469,1470,1467,1468,1466,1416,1471;
 				break;
 			case 9:
@@ -2200,7 +2200,7 @@ ein_in01,85,208,5	script	Ei'felle#repay01	854,{
 				setarray .@weapon_id, 1815,1814,1813;
 				break;
 			case 11:
-				.@weapon$ = "Lariat:Rapture Rose:Blade Whip:Chemeti:Queen's Whip";
+				.@weapon$ = "Lariat Whip:Rapture Rose:Blade Whip:Chemeti Whip:Queen's Whip";
 				setarray .@weapon_id, 1962,1963,1969,1964,1970;
 				break;
 			case 12:
@@ -2415,7 +2415,7 @@ S_Reward:
 			mes "Er, just use the medals";
 			mes "to further your manufacturing";
 			mes "research, and then you can";
-			mes "pay me back if your develop";
+			mes "pay me back if you develop";
 			mes "something new. It's, um, like";
 			mes "an investment in your work!";
 			next;
@@ -2516,7 +2516,7 @@ S_Reward:
 			next;
 			mes "[Ei'felle]";
 			mes "As of now, I have the metal";
-			mes "from ^FF0000"+ ein_medal01 +"^000000 Prizes Medals that";
+			mes "from ^FF0000"+ ein_medal01 +"^000000 Prize Medals that";
 			mes "you've donated to me. The more";
 			mes "that you bring, the closer I can get to making a new breakthrough!";
 			close;
@@ -2668,7 +2668,7 @@ hugel,71,83,4	script	Wayne	900,{
 		.@m = select(.@menu$) - 1;
 		switch (.@m) {
 			case 0: 
-				.@items$ = "2 Hinale Leaflets:2 Aloe Leaflets:1 Mastela Fruit:5 Witch Starsands:4 Condensed Red Potions";
+				.@items$ = "2 Hinalle Leaflets:2 Aloe Leaflets:1 Mastela Fruit:5 Witched Starsands:4 Condensed Red Potions";
 				setarray .@item_array, 520,2,521,2,522,1,1061,5,545,4;
 				break;
 			case 1:
@@ -2768,7 +2768,7 @@ hugel,85,93,5	script	Mudie#dummy01	866,{
 	mes "If you want to go visit";
 	mes "the Monster Race Arena,";
 	mes "just head towards the";
-	mes "7 'o clock direction on";
+	mes "7 o'clock direction on";
 	mes "your Mini-Map, and look for";
 	mes "the hill surrounded by a fence.";
 	next;
@@ -2897,7 +2897,7 @@ p_track01,69,31,1	script	Blacksmith Guildsman#sin	107,{
 	mes "Yeah, I've been assigned";
 	mes "by the Einbroch Factory to";
 	mes "get some Prize Medals since";
-	mes "they're made of this rare medal. But it looks like they picked";
+	mes "they're made of this rare metal. But it looks like they picked";
 	mes "the wrong guy for this job...";
 	next;
 	mes "[Blacksmith Guildsman]";

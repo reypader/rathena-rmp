@@ -323,3 +323,10 @@ npc/merchants/milk_trader.txt  # wave 8
 npc/re/jobs/3-2/minstrel.txt  # wave 8
 npc/re/guild/mission_main.txt  # wave 8
 npc/quests/seals/mjolnir_seal.txt  # wave 8
+npc/jobs/2-2/monk.txt  # wave 8
+npc/quests/skills/monk_skills.txt  # wave 8
+npc/other/monster_museum.txt  # wave 8
+npc/other/monster_race.txt  # wave 8
+npc/quests/monstertamers.txt  # wave 8
+npc/re/cities/mora.txt  # wave 8
+npc/re/guides/guides_mora.txt  # wave 8

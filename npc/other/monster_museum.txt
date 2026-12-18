@@ -73,7 +73,7 @@ yuno_in03,33,21,1	script	#DEVIACE	111,{
 	next;
 	mes "Explanation :";
 	mes "This monster dwells under the deep";
-	mes "sea and has a round body with a";
+	mes "sea and has a round body with an";
 	mes "acetabulum on its dorsal side.";
 	mes "Although its sharp teeth are";
 	mes "intimidating, it has a very mellow";
@@ -267,7 +267,7 @@ yuno_in03,10,45,5	script	Assulter#yuno	1315,{
 }
 yuno_in03,12,45,1	script	#ASSULTER	111,{
 	mes " ";
-	mes " Scientific name : Assulter";
+	mes " Scientific name : Assaulter";
 	mes " Size : Medium";
 	mes " Attribute : Wind";
 	next;
@@ -384,21 +384,21 @@ yuno_in03,16,111,5	script	Arclouz#yuno	1194,{
 }
 yuno_in03,18,111,1	script	#ARCLOUSE	111,{
 	mes " ";
-	mes " Scientific name : Arclouz";
+	mes " Scientific name : Arclouze";
 	mes " Size : Medium";
 	mes " Attribute : Earth";
 	next;
 	mes "Explanation :";
 	mes "Hard shelled monster that coils";
 	mes "its body to attack its enemy.";
-	mes "Arclouz tend to stay in groups";
+	mes "Arclouze tend to stay in groups";
 	mes "and are very aggressive";
 	mes "creatures.";
 	next;
 	mes "They have incredibly fast";
 	mes "movement speed, contrary to";
 	mes "their looks, and are often";
-	mes "compared to PecoPecos.";
+	mes "compared to Peco Pecos.";
 	close;
 }
 	
@@ -484,7 +484,7 @@ yuno_in03,46,105,1	script	#MANDRAGORA	111,{
 	mes "anything alive. When it finds";
 	mes "its prey, it strikes it first";
 	mes "with a long tentacle to";
-	mes "to paralyze it.";
+	mes "paralyze it.";
 	next;
 	mes "Once paralyzed, its prey is";
 	mes "put in a large tube attached";
@@ -520,7 +520,7 @@ yuno_in03,46,108,1	script	#GEOGRAPHER	111,{
 	mes "Unlike Mandragora, Geographer";
 	mes "does not have a tube to";
 	mes "store its prey. So it slowly";
-	mes "eats it's prey, little by little.";
+	mes "eats its prey, little by little.";
 	next;
 	mes "Although Geographer has small";
 	mes "and short roots, the roots are";
@@ -584,7 +584,7 @@ yuno_in03,24,124,3	script	Blazzer#yuno	1367,{
 }
 yuno_in03,24,122,1	script	#BLAZZER	111,{
 	mes " ";
-	mes " Scientific name : Blazzer";
+	mes " Scientific name : Blazer";
 	mes " Size : Medium";
 	mes " Attribute : Fire";
 	next;
@@ -596,10 +596,10 @@ yuno_in03,24,122,1	script	#BLAZZER	111,{
 	mes "volcanic activity may occur";
 	mes "sooner or later near Juno.";
 	next;
-	mes "Blazzer blows out noxious gas";
+	mes "Blazer blows out noxious gas";
 	mes "which harm passersby. It is";
 	mes "unknown whether or not these";
-	mes "are attacks or the Blazzer's";
+	mes "are attacks or the Blazer's";
 	mes "form of communication.";
 	close;
 }
@@ -609,7 +609,7 @@ yuno_in03,28,124,5	script	Ride Word#yuno	1195,{
 }
 yuno_in03,28,122,1	script	#RIDEWORD	111,{
 	mes " ";
-	mes " Scientific name : Ride Word";
+	mes " Scientific name : Rideword";
 	mes " Size : Small";
 	mes " Attribute : Neutral";
 	next;
