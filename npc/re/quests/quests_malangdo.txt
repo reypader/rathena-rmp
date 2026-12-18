@@ -60,7 +60,7 @@ mal_in02,134,31,5	script	Investment Cat Helper	505,{
 		mes "You made the right decision to be here to invest in the Cat Paw Merchant Association~";
 		next;
 		mes "[Investment Cat Helper]";
-		mes "First, you need to have ten pieces of Malangdo cans if you want to open an account.";
+		mes "First, you need to have ten pieces of Malangdo Canned Specialties if you want to open an account.";
 		next;
 		while(1) {
 			switch(select("Open an account:Ask about benefits:Cancel")) {
@@ -68,9 +68,9 @@ mal_in02,134,31,5	script	Investment Cat Helper	505,{
 				if (countitem(12636) < 10) {
 					mes "[Investment Cat Helper]";
 					mes "Hmm!";
-					mes "I'd love to give you account for";
+					mes "I'd love to give you an account for";
 					mes "free but as you know, this is for";
-					mes "advertising investers of the trader group, sorry.";
+					mes "advertising investors of the trader group, sorry.";
 					close;
 				}
 				delitem 12636,10; //Malang_Sp_Can
@@ -91,7 +91,7 @@ mal_in02,134,31,5	script	Investment Cat Helper	505,{
 				next;
 				mes "[Investment Cat Helper]";
 				mes "You have an account now.";
-				mes "Will get an investment of a certain nunber of cans next time.";
+				mes "Will get an investment of a certain number of cans next time.";
 				next;
 				mes "[Investment Cat Helper]";
 				mes "I wish to get lots of investments";
@@ -145,15 +145,15 @@ mal_in02,134,31,5	script	Investment Cat Helper	505,{
 		} else {
 			set .@cans,20;
 			mes "[Investment Cat Helper]";
-			mes "Such a stong smell!!";
+			mes "Such a strong smell!!";
 			mes "Then it must be!!";
 			next;
 			mes "[Investment Cat Helper]";
-			mes "A VIP invester!!!!!!";
+			mes "A VIP investor!!!!!!";
 			mes "You're here to invest? Welcome!";
 			next;
 			mes "[Investment Cat Helper]";
-			mes "A VIP invester with over 10,000 accounts";
+			mes "A VIP investor with over 10,000 accounts";
 			mes "can get another account with 20 cans.";
 			mes "A good investment!";
 		}
@@ -444,7 +444,7 @@ mal_in02,22,62,3	script	Tomas#mal	556,{
 		emotion ET_HUK, getnpcid(0, "Samuel#mal");
 		next;
 		mes "[Tomas, Village Chief]";
-		mes "It it not.";
+		mes "It is not.";
 		mes "Sea cucumbers, sea squirts, sea anemones to the right. Seaweed and kelp downstairs. Anchovies and drums to the gathering place. Let the rest stack assortatively in the corner.";
 		emotion ET_THINK;
 		next;
@@ -717,7 +717,7 @@ mal_in02,178,66,5	script	Scottfold#mal	422,{
 		mes "Of course, though she is always with ^0000FFBiscuit, who speaks the official language a bit^000000, it seems to be difficult to have a conversation in depth.";
 		next;
 		mes "[President of Meeting]";
-		mes "Besides, Star Candy is in a very important position that our Malangdo's existance depends upon. Many others think it's necessary to talk about our future direction directly.";
+		mes "Besides, Star Candy is in a very important position that our Malangdo's existence depends upon. Many others think it's necessary to talk about our future direction directly.";
 		next;
 		mes "[President of Meeting]";
 		mes "Then for the next... yes, Koon please speak now.";
@@ -755,7 +755,7 @@ mal_in02,177,58,7	script	Koon#mal	546,{
 		mes "Then, how's the study of Dr. Devore going?";
 		next;
 		mes "[President of Meeting]";
-		mes "The language of Starfish is not undertandable even for the linguist, Dr. Devore...";
+		mes "The language of Starfish is not understandable even for the linguist, Dr. Devore...";
 		next;
 		mes "[Linguist Devore]";
 		mes "President! As for that matter, I'd like to speak for myself about the study.";
@@ -978,7 +978,7 @@ mal_in02,179,57,1	script	Geologist Mali#mal	559,{
 		emotion ET_HUK, getnpcid(0, "Brie#mal");
 		next;
 		mes "[President of Meeting]";
-		mes "Mr. Brie!! I understand what your situation is, but please clam dowm, since we're having a meeting.";
+		mes "Mr. Brie!! I understand what your situation is, but please calm down, since we're having a meeting.";
 		set ma_tomas,6;
 		changequest 11213,11214;
 		emotion ET_WRAP, getnpcid(0, "Brie#mal");
@@ -1004,7 +1004,7 @@ mal_in02,179,57,1	script	Geologist Mali#mal	559,{
 		mes "[Geologist Mali]";
 		mes "Although I visited so many places following the group, I've never seen ground as soft as Malangdo.";
 		mes "If you press the ground by mistake...";
-		mes "it has magic so that you end up continously doing it over and over.";
+		mes "it has magic so that you end up continuously doing it over and over.";
 		next;
 		mes "[Geologist Mali]";
 		mes "Soft and sticky feeling like this...";
@@ -1041,7 +1041,7 @@ mal_in02,179,57,1	script	Geologist Mali#mal	559,{
 		case 1:
 			mes "[Geologist Mali]";
 			mes "Khhh!!!";
-			mes "What a beatiful young person in this hard world!!!";
+			mes "What a beautiful young person in this hard world!!!";
 			mes "Whenever I come across a person like you, I feel this life is still good to live, mew~";
 			emotion ET_CRY;
 			next;
@@ -1061,7 +1061,7 @@ mal_in02,179,57,1	script	Geologist Mali#mal	559,{
 	} else if (ma_tomas == 14) {
 		mes "[Geologist Mali]";
 		mes "Khhh!!!";
-		mes "What a beatiful young person in this hard world!!!";
+		mes "What a beautiful young person in this hard world!!!";
 		mes "Whenever I come across a person like you, I feel this life is still good to live, mew~";
 		emotion ET_CRY;
 		next;
@@ -1647,7 +1647,7 @@ mal_in01,114,169,5	script	Rican#mal	547,{
 		mes "At that time I was out of my mind and thought I would die.";
 		next;
 		mes "[Rican]";
-		mes "I don't know the about the other ships, but this ship Navi luckily landed here in this island.";
+		mes "I don't know about the other ships, but this ship Navi luckily landed here in this island.";
 		next;
 		mes "[Rican]";
 		mes "Khhh khhh!";
@@ -1668,7 +1668,7 @@ mal_in01,114,169,5	script	Rican#mal	547,{
 		mes "That was the land of you, human beings.";
 		next;
 		mes "[Rican]";
-		mes "Regardless of the process, we found the new area to trade as we had first intended... we still have a small problem of not knowing how to get back to our howmetown yet...";
+		mes "Regardless of the process, we found the new area to trade as we had first intended... we still have a small problem of not knowing how to get back to our hometown yet...";
 		next;
 		mes "[Rican]";
 		mes "We cats started selling with powerful viability.";
@@ -1917,7 +1917,7 @@ mal_in01,116,168,0	script	Dry Machine#mal	563,{
 		donpcevent "Water Sand"+strnpcinfo(2)+"#mal::OnEnable";
 		close;
 	}
-	mes "- Seeems suspicious. -";
+	mes "- Seems suspicious. -";
 	mes "- But it's just sand... -";
 	close;
 OnEnable:
@@ -2032,7 +2032,7 @@ mal_dun01,136,122,3	script	Biscuit#mal	551,{
 		mes "Huh? Biscuit said 'Well, that fellow is often the one ignoring my words. He wavers with words to say and makes me uncomfortable.'?";
 		next;
 		mes "[Linguist Devore]";
-		mes "What? What are you taling about?";
+		mes "What? What are you talking about?";
 		mes "I cannot hear anything.";
 		emotion ET_QUESTION, getnpcid(0, "Linguist Devore#mald");
 		next;
@@ -2104,13 +2104,13 @@ mal_dun01,136,122,3	script	Biscuit#mal	551,{
 				emotion ET_ANGER;
 				next;
 				mes "[Biscuit]";
-				mes "You shouldn've recognized the previous and mysterious feeling from Star Candy!";
+				mes "You should've recognized the previous and mysterious feeling from Star Candy!";
 				mes "She's the one who's really gorgeous.";
 				next;
 				mes "[Biscuit]";
 				mes "How gorgeous she is that... umm...";
 				mes "Just gorgeous.";
-				mes "She is so gorgeous... but I don't know how to explaing it...";
+				mes "She is so gorgeous... but I don't know how to explain it...";
 				emotion ET_PROFUSELY_SWEAT;
 				next;
 				mes "[Biscuit]";
@@ -2287,7 +2287,7 @@ mal_dun01,136,122,3	script	Biscuit#mal	551,{
 		mes "Hey, you there...";
 		mes "Even as I ask like this, will you just ignore me and stand there?";
 		next;
-		select("I'll help.:It's unavoidable, so I'll help.:I'll admit this is my destiny, so I'll and help.:I'll do anything I can for Star Candy.");
+		select("I'll help.:It's unavoidable, so I'll help.:I'll admit this is my destiny, so I'll help.:I'll do anything I can for Star Candy.");
 		mes "[Biscuit]";
 		mes "Good attitude!";
 		mes "Hoo hoo~";
@@ -2442,10 +2442,10 @@ OnTouch:
 	mes "[Cleaning Staff]";
 	mes "All yours. There are various cleaning tools here.";
 	next;
-	switch(select("Bucket:Cleaning Brush:Stop.")) {
+	switch(select("Pail:Cleaning Brush:Stop.")) {
 	case 1:
 		mes "[Cleaning Staff]";
-		mes "You mean the Bucket!";
+		mes "You mean the Pail!";
 		mes "Here we go~";
 		next;
 		mes "[Cleaning Staff]";
@@ -2490,7 +2490,7 @@ malangdo,246,184,0	script	1st Rate Point	111,{
 	}
 	if (countitem(6431) == 0) {
 		mes "- To get water -";
-		mes "- you need a ^0000FFBucket^000000. -";
+		mes "- you need a ^0000FFPail^000000. -";
 		close;
 	}
 	mes "- The water seems so pure. -";
@@ -2559,7 +2559,7 @@ mal_dun01,133,125,5	script	Star Candy#mal	552,{
 		next;
 		mes "[Biscuit]";
 		mes "Ah, ah...";
-		mes "What a beatiful mind...";
+		mes "What a beautiful mind...";
 		next;
 		mes "[Biscuit]";
 		mes "Once she moved a bit when she felt uncomfortable, and saw them in panic. She hasn't moved at all since then. I'm worried if she's not well.";
@@ -2768,7 +2768,7 @@ malangdo,137,200,6	script	Pipielle	549,{
 		mes "Wow, this is nice weather. Do you like this kind of weather, too? But I need to do my work now.";
 		next;
 		mes "[Pipielle]";
-		mes "I would ask for your help, if you were a stronger advanturer...";
+		mes "I would ask for your help, if you were a stronger adventurer...";
 		next;
 		mes "^770099This cat is working on something, but she asks for help above level 60.^000000";
 		close;
@@ -2777,7 +2777,7 @@ malangdo,137,200,6	script	Pipielle	549,{
 	if (countitem(6451) > 29)
 		set .@fish_ss2$, "I caught a lot of strange fishes!";
 	else
-		set .@fish_ss2$, (30-countitem(6451))+" of ^bbbbbbUnidentified Fish are required.^000000";
+		set .@fish_ss2$, (30-countitem(6451))+" of ^bbbbbbUnknown Fish are required.^000000";
 	if (ma_tomas == 100)
 		set .@fish_ss3$, "I met an Admiral Tomas...";
 	mes "[Pipielle]";
@@ -2801,7 +2801,7 @@ malangdo,137,200,6	script	Pipielle	549,{
 		next;
 		select("How's your research going?");
 		mes "[Pipielle]";
-		mes "I was a good friend of admiral Thomas but our ship hasn't gone back to sea since we arrived here.";
+		mes "I was a good friend of admiral Tomas but our ship hasn't gone back to sea since we arrived here.";
 		next;
 		mes "[Pipielle]";
 		mes "The shipmates seem to be pretty lonely.";
@@ -2827,10 +2827,10 @@ malangdo,137,200,6	script	Pipielle	549,{
 		mes "There is a monster called a Pouring who's eating all fish in the Octopus and Culvert dungeon.";
 		next;
 		mes "[Pipielle]";
-		mes "It suddenly appeared during the winter, so could you collect the specimens of Unidentified Fish after getting rid of it?";
+		mes "It suddenly appeared during the winter, so could you collect the specimens of Unknown Fish after getting rid of it?";
 		next;
 		mes "[Pipielle]";
-		mes "You can get Unidentified Fish from the Pouring monsters, so please collect 30 of them.";
+		mes "You can get Unknown Fish from the Pouring monsters, so please collect 30 of them.";
 		close;
 	case 2:
 		if (countitem(6451) > 29) {
@@ -2847,7 +2847,7 @@ malangdo,137,200,6	script	Pipielle	549,{
 			close;
 		}
 		mes "[Pipielle]";
-		mes "I'm sorry, but please collect 30 Unidentified Fish specimens.";
+		mes "I'm sorry, but please collect 30 Unknown Fish specimens.";
 		close;
 	case 3:
 		mes "[Pipielle]";
@@ -2879,7 +2879,7 @@ malangdo,137,200,6	script	Pipielle	549,{
 		mes "And this is a small gift for looking after admiral Tomas.";
 		set ma_tomas,101;
 		getitem 6422,200; //Egrade_Coin
-		mes "^0000ffReceived 200 E Class Coins.^000000";
+		mes "^0000ffReceived 200 E Grade Coins.^000000";
 		close;
 	}
 }
@@ -2929,7 +2929,7 @@ malangdo,175,206,3	script	Gobonge#ml	561,{
 			next;
 			mes "[Gobonge]";
 			mes "There were lots of cans.";
-			mes "I thougt it was new due to different shape";
+			mes "I thought it was new due to different shape";
 			mes "but it was bad cans!";
 			mes "I ate too much and";
 			mes "got in bed right away";
@@ -2937,7 +2937,7 @@ malangdo,175,206,3	script	Gobonge#ml	561,{
 			next;
 			mes "[Gobonge]";
 			mes "And by the way, you have...";
-			mes "nice colthes.";
+			mes "nice clothes.";
 			mes "I can't let you go,";
 			mes "that hurts me so badly!";
 			emotion ET_CRY;
@@ -3027,7 +3027,7 @@ malangdo,175,206,3	script	Gobonge#ml	561,{
 		mes "I want you to go first to soothe him instead.";
 		mes "How about it?";
 		next;
-		switch(select("It's troublsome, I quit.:Sure I will!")) {
+		switch(select("It's troublesome, I quit.:Sure I will!")) {
 		case 1:
 			mes "[Gobonge]";
 			mes "Haha, you think it is a bad word.";
@@ -3105,7 +3105,7 @@ malangdo,180,202,3	script	Gobyungee#ml1	547,{
 
 malangdo,186,201,3	script	Gosigee#ml1	547,{
 	mes "[Gosigee]";
-	mes "I wish I had some peppy bistmuth pills...";
+	mes "I wish I had some peppy bismuth pills...";
 	mes "Meanwhile the Captain only thinks about catching the bad guys and getting revenge!";
 	mes "...";
 	next;
@@ -3289,7 +3289,7 @@ malangdo,171,163,3	script	Awfully Suspious Dealer	543,{
 			close;
 		}
 		mes "[Awfully Suspious Dealer]";
-		mes "Oh! That's ^0000FFa sack of bad cans^000000, isn't it?";
+		mes "Oh! That's ^0000FFa Bad Canned Food Sack^000000, isn't it?";
 		mes "Where did you get it? Amazing!";
 		next;
 		switch(select("Do not pretend not to know!:Need to show them our general!")) {
@@ -3308,7 +3308,7 @@ malangdo,171,163,3	script	Awfully Suspious Dealer	543,{
 			mes "To be honest, I am a member of raccoon hurray team.";
 			mes "A homeless community of raccoons";
 			mes "became a black market group.";
-			mes "I will make headquater of raccoon hurray team here";
+			mes "I will make headquarters of raccoon hurray team here";
 			mes "after kick out group of cats.";
 			next;
 			switch(select("Are you the leader?:Let me clear the usage of bad can.:Can it be worked as you want?")) {
@@ -3351,9 +3351,9 @@ malangdo,171,163,3	script	Awfully Suspious Dealer	543,{
 		}
 	} else if (malang_bad_guys == 7) {
 		mes "[Awfully Suspious Dealer]";
-		mes "Plese forget what I have told you.";
+		mes "Please forget what I have told you.";
 		mes "Please...";
-		mes "After you got 30 pcs of bad cans";
+		mes "After you got 30 pcs of Bad Canned Food";
 		mes "in shining coral area";
 		mes "do not tell the cats";
 		mes "or report this fact!";
@@ -3501,7 +3501,7 @@ malangdo,129,146,3	script	Crime Prevention Staff#ml	545,{
 	mes "[Crime Prevention Staff]";
 	mes "A group of cats that";
 	mes "ate bad cans got";
-	mes "pain in stomache.";
+	mes "pain in stomach.";
 	mes "They are lying at the north";
 	mes "of place but still rolling with anger.";
 	next;
@@ -3804,7 +3804,7 @@ mal_in02,76,63,7	script	Cleanyang	544,{
 		mes "Chef will give a scolding again!";
 		next;
 		mes "[Cleanyang]";
-		mes "So let me see you everyday from provided cat's ship biscuit tomorrow.";
+		mes "So let me see you every day from provided cat's ship biscuit tomorrow.";
 		mes "You did good job. This is a token of thanks.";
 		set mal_qook,6;
 		getitem 12636,30; //Malang_Sp_Can
@@ -3958,14 +3958,14 @@ mal_in02,29,67,0	script	#CaptainRoom3	844,{
 			mes "Lots of junk are piled up in a corner of captain's room.";
 			mes "Cleanyang might not clean in a corner because it is not within his hand.";
 			next;
-			mes "[Admiral Thomas]";
+			mes "[Admiral Tomas]";
 			mes "Uh? What are you doing over there?";
 			mes "Do not touch that!";
 			cutin "ma_tomas03",2;
 			next;
 			switch(select("Sorry.:I'll clean up!")) {
 			case 1:
-				mes "[Admiral Thomas]";
+				mes "[Admiral Tomas]";
 				mes "We have a common interest to talk.";
 				mes "There is no reason to search there like you.";
 				mes "Please leave me alone.";
@@ -3974,7 +3974,7 @@ mal_in02,29,67,0	script	#CaptainRoom3	844,{
 				break;
 			case 2:
 				cutin "ma_tomas03",255;
-				mes "Ignoring Thomas and search under the junk.";
+				mes "Ignoring Tomas and search under the junk.";
 				mes "And at that time...";
 				next;
 				emotion ET_HUK;
@@ -4004,7 +4004,7 @@ mal_in02,29,67,0	script	#CaptainRoom3	844,{
 	if (checkquest(7268) != -1) {
 		if (checkquest(7261) == -1) {
 			mes "Lots of junk are piled up in a corner of captain's room.";
-			mes "Cleanyng might not clean in a corner because it is not within his hand.";
+			mes "Cleanyang might not clean in a corner because it is not within his hand.";
 			mes "He reached out and search under the junk.";
 			next;
 			mes "And at that time...";
@@ -4084,7 +4084,7 @@ mal_in02,103,22,0	script	#MalBed5	844,{
 			mes "This is bed for sailors. There is too much hair and so messy.";
 			mes "At the corner of under the bed is does not reached hand so I'm thinking too much about that.";
 			next;
-			switch(select("Raise the matress slightly.:Search under the bed.")) {
+			switch(select("Raise the mattress slightly.:Search under the bed.")) {
 			case 1:
 				mes "I slightly push and raise the part that touched edge of wall.";
 				mes "And at that time...";
@@ -4324,7 +4324,7 @@ mal_in01,24,72,0	script	#FootholdTower11	844,{
 		close;
 	}
 	mes "This cat tower is for playing and resting in Malangdo.";
-	mes "When I look cats on the cat tower, It looks like a tree landen with cats...";
+	mes "When I look cats on the cat tower, It looks like a tree laden with cats...";
 	close;
 }
 
@@ -4384,7 +4384,7 @@ mal_in02,187,58,3	script	Chef Nyas	548,{
 			break;
 		}
 		mes "[Chef Nyas]";
-		mes "So this is happening because of cat buscuit?";
+		mes "So this is happening because of cat biscuit?";
 		mes "Yes, is this story about that?";
 		next;
 		select("You are quick understand.");
@@ -4393,7 +4393,7 @@ mal_in02,187,58,3	script	Chef Nyas	548,{
 		mes "In addition, What? Find another one in captain's room?!";
 		next;
 		mes "[Chef Nyas]";
-		mes "Thomas......";
+		mes "Tomas......";
 		mes "He has position that should take the lead to sailors, but he got a wrong?";
 		mes "Ududuk.";
 		next;
@@ -4432,7 +4432,7 @@ mal_in02,187,58,3	script	Chef Nyas	548,{
 			next;
 			mes "[Chef Nyas]";
 			mes "Anything is possible to grind flour and knead dough.";
-			mes "Please bring that kind of ^4d4dff10 Grain^000000 and ^4d4dff 1 Plain Sauce^000000.";
+			mes "Please bring that kind of ^4d4dff10 Bags of Grain^000000 and ^4d4dff 1 Savory Sauce^000000.";
 			mes "Replace salt with seawater..";
 			next;
 			mes "[Chef Nyas]";
@@ -4461,7 +4461,7 @@ mal_in02,187,58,3	script	Chef Nyas	548,{
 			mes "That is enough to process.";
 			next;
 			mes "[Chef Nyas]";
-			mes "If you are ok, I want to get these food everyday.";
+			mes "If you are ok, I want to get these food every day.";
 			mes "If you don't mind, just come back tomorrow.";
 			delitem 577,10; //Grain
 			delitem 7454,1; //Plain_Sauce
@@ -4476,7 +4476,7 @@ mal_in02,187,58,3	script	Chef Nyas	548,{
 		next;
 		mes "[Chef Nyas]";
 		mes "Anything is possible to grind flour and knead dough.";
-		mes "Please bring that kind of ^4d4dff10 Grain^000000 and ^4d4dff 1 Plain Sauce^000000.";
+		mes "Please bring that kind of ^4d4dff10 Bags of Grain^000000 and ^4d4dff 1 Savory Sauce^000000.";
 		mes "Replace salt with seawater...";
 		close;
 	}
@@ -4516,7 +4516,7 @@ mal_in02,187,58,3	script	Chef Nyas	548,{
 			erasequest 7276;
 		next;
 		mes "[Chef Nyas]";
-		mes "Could you bring some ingrediednts for cat's ship biscuit from land?";
+		mes "Could you bring some ingredients for cat's ship biscuit from land?";
 		mes "If you say so, I have one more thing to request...";
 		next;
 		switch(select("I'm busy today.:Sure, what are you need?")) {
@@ -4524,7 +4524,7 @@ mal_in02,187,58,3	script	Chef Nyas	548,{
 			mes "[Chef Nyas]";
 			mes "That is sad news.";
 			mes "However, it's ok. Cat's ship biscuit is originally prepared food.";
-			mes "Anyway, today's biscuit wll be provided when the second moon is full.";
+			mes "Anyway, today's biscuit will be provided when the second moon is full.";
 			next;
 			switch(select("So teeth grinder?:Worm castle...:Do not throw away?")) {
 			case 1:
@@ -4554,7 +4554,7 @@ mal_in02,187,58,3	script	Chef Nyas	548,{
 		case 2:
 			if (mal_food == 0) {
 				mes "[Chef Nyas]";
-				mes "The ingredients of cat's ship biscuit are 10 Grain and 1 Plain Sauce as usual.";
+				mes "The ingredients of cat's ship biscuit are 10 Bags of Grain and 1 Savory Sauce as usual.";
 				mes "And I'd like to study food of human, so bring one of them.";
 				next;
 				mes "[Chef Nyas]";
@@ -4799,7 +4799,7 @@ malangdo,165,223,4	script	Expert Cat#nya_01	561,{
 		case 2:
 			mes "[Rato]";
 			mes "Why don't you look at such a nice picture?";
-			mes "I'm disapointed.";
+			mes "I'm disappointed.";
 			close;
 		}
 	}
@@ -4828,7 +4828,7 @@ malangdo,211,203,4	script	[Meow Team] Charo#nya_11	560,{
 			mes "Isn't this the last one?";
 			next;
 			mes "[Rosy]";
-			mes "Um... you don't even get tried of it?";
+			mes "Um... you don't even get tired of it?";
 			mes "Anyway, we are in trouble.";
 			mes "The glass bead is broken.";
 			next;
@@ -4867,7 +4867,7 @@ malangdo,211,203,4	script	[Meow Team] Charo#nya_11	560,{
 				mes "Try this whenever you want to!!";
 				next;
 				mes "[Charo]";
-				mes "Advanturer! This is a delicious can.";
+				mes "Adventurer! This is a delicious can.";
 				mes "You can get whatever you want with cans in this island. It is tradable.";
 				mes "Rosy, Roku and I collected them.";
 				next;
@@ -5045,7 +5045,7 @@ malangdo,211,203,4	script	[Meow Team] Charo#nya_11	560,{
 			setquest 7246;
 			next;
 			mes "[Charo]";
-			mes "The great detective and his friend will be acound ship Navi.";
+			mes "The great detective and his friend will be around ship Navi.";
 			close;
 		case 2:
 			mes "[Charo]";
@@ -5121,8 +5121,8 @@ malangdo,211,203,4	script	[Meow Team] Charo#nya_11	560,{
 		close;
 	} else if (nyadven == 13) {
 		mes "[Charo]";
-		mes "Please give this pating to Rato.";
-		mes "We drawed this painting to show Rato.";
+		mes "Please give this painting to Rato.";
+		mes "We drew this painting to show Rato.";
 		mes "Please.";
 		close;
 	} else {
@@ -5267,17 +5267,17 @@ malangdo,215,201,3	script	[Meow Team] Roku#nya_10	553,{
 			erasequest 7244;
 			erasequest 7245;
 			next;
-			switch(select("Give me one more chance!:Okay.I will try tomorrow.")) {
+			switch(select("Give me one more chance!:Okay. I will try tomorrow.")) {
 			case 1:
 				if (countitem(12636) == 0) {
 					mes "[Roku]";
 					mes "Um... Um... Well...";
-					mes "If you bring a Malangdo Can,";
+					mes "If you bring a Malangdo Canned Specialties,";
 					mes "I will give you one more chance.";
 					close;
 				}
 				mes "[Roku]";
-				mes "Okay. Do you want to exchange 1 Malangdo Can for a Adventure Card?";
+				mes "Okay. Do you want to exchange 1 Malangdo Canned Specialties for an Adventure Card?";
 				next;
 				switch(select("Exchange for Adventure Card A.:Stop it.")) {
 				case 1:
@@ -5352,8 +5352,8 @@ malangdo,215,201,3	script	[Meow Team] Roku#nya_10	553,{
 			erasequest 7257;
 		next;
 		mes "[Roku]";
-		mes "You need a Adventure Card to challenge again.";
-		mes "Do you want to exchange 1 Malangdo Can for a Adventure Card?";
+		mes "You need an Adventure Card to challenge again.";
+		mes "Do you want to exchange 1 Malangdo Canned Specialties for an Adventure Card?";
 		next;
 		switch(select("Buy Adventure Card.:Just stop it.")) {
 		case 1:
@@ -5365,7 +5365,7 @@ malangdo,215,201,3	script	[Meow Team] Roku#nya_10	553,{
 			if (countitem(12636) == 0) {
 				mes "[Roku]";
 				mes "There is nothing for free.";
-				mes "You need a Malangdo Can.";
+				mes "You need a Malangdo Canned Specialties.";
 				close;
 			}
 			mes "[Roku]";
@@ -5625,7 +5625,7 @@ malangdo,175,163,0	script	Meowbell#nya_12	844,{
 		next;
 		if (nyadven == 3) {
 			mes "[Deckhand Bubi]";
-			mes "Oh, I'm suprised.";
+			mes "Oh, I'm surprised.";
 			mes "You rang the Meowbell in a short time.";
 			mes "I think you have the talent to be an adventurer.";
 			next;
@@ -5831,13 +5831,13 @@ malangdo,172,178,7	script	Cat Detective#nya_14	560,{
 		mes "Do you want to buy a new one?";
 		next;
 		mes "[Nyangson]";
-		mes "It costs one Malangdo Can.";
+		mes "It costs one Malangdo Canned Specialties.";
 		next;
 		switch(select("Buy Adventure Card.:Do not buy.")) {
 		case 1:
 			if (countitem(12636) == 0) {
 				mes "[Homnya]";
-				mes "I said I can exchange Adventure Card with one Malango Can~";
+				mes "I said I can exchange Adventure Card with one Malangdo Canned Specialties~";
 				close2;
 				break;
 			}
@@ -5853,11 +5853,11 @@ malangdo,172,178,7	script	Cat Detective#nya_14	560,{
 		case 2:
 			mes "[Homnya]";
 			mes "What?";
-			mes "But you came here to buy a Adventure Card.";
+			mes "But you came here to buy an Adventure Card.";
 			mes "......";
 			next;
 			mes "[Nyangson]";
-			mes "If you buy a Adventure Card there won't be any bloodshed...";
+			mes "If you buy an Adventure Card there won't be any bloodshed...";
 			close2;
 			break;
 		}
@@ -5873,7 +5873,7 @@ malangdo,172,178,7	script	Cat Detective#nya_14	560,{
 		mes "[Homnya]";
 		mes "Hidden treasure?";
 		mes "Very similar!";
-		mes "It will be hidden in serveral places inside the cabin.";
+		mes "It will be hidden in several places inside the cabin.";
 		mes "You should find them!";
 		next;
 		switch(select("I feel tired of it now.:Oh, yes!")) {
@@ -5914,7 +5914,7 @@ malangdo,172,178,7	script	Cat Detective#nya_14	560,{
 			mes "[Homnya]";
 			mes "You've found all the treasure.";
 			mes "Yes, exactly.";
-			mes "You might thought this painting was just a normal painting.";
+			mes "You might have thought this painting was just a normal painting.";
 			next;
 			mes "[Homnya]";
 			mes "But...!";
@@ -5993,7 +5993,7 @@ malangdo,172,178,7	script	Cat Detective#nya_14	560,{
 		mes "[Nyangson]";
 		mes "I always admire your keen insight.";
 		mes "He looks like that for sure.";
-		mes "Then he will buy Adventure Card with Malangdo Can?";
+		mes "Then he will buy Adventure Card with Malangdo Canned Specialties?";
 		next;
 		mes "[Homnya]";
 		mes "You are getting better";
@@ -6026,7 +6026,7 @@ malangdo,172,178,7	script	Cat Detective#nya_14	560,{
 				case 1:
 					if (countitem(12636) == 0) {
 						mes "[Homnya]";
-						mes "How many Malangdo Cans for an Adventure Card?";
+						mes "How many Malangdo Canned Specialties for an Adventure Card?";
 						next;
 						mes "[Nyangson]";
 						mes "Only one can, dear.";
@@ -6161,8 +6161,8 @@ malangdo,174,175,0	script	Noisy Machine#nya_13	844,{
 	mes "Please take this small gift.";
 	next;
 	mes "[Nyangson]";
-	mes "You can get it after you have been through all the difficulties from the Meow Advanture Team.";
-	mes "And we are not sure if this machine will try to blow up agian, so please come again tomorrow.";
+	mes "You can get it after you have been through all the difficulties from the Meow Bravery Team.";
+	mes "And we are not sure if this machine will try to blow up again, so please come again tomorrow.";
 	if (nyadven == 7) {
 		set nyadven,9;
 		erasequest 7247;
@@ -6184,7 +6184,7 @@ malangdo,174,175,0	script	Noisy Machine#nya_13	844,{
 		mes "[Homnya]";
 		mes "Hidden treasure?";
 		mes "Very similar!";
-		mes "It will be hidden in serveral places inside the cabin.";
+		mes "It will be hidden in several places inside the cabin.";
 		mes "You should find them!";
 		next;
 		switch(select("I feel tired of it now.:Oh, yes!")) {
@@ -6339,7 +6339,7 @@ mal_in02,187,45,0	script	Box#nya01	844,{
 		"F_Mal_Picture",
 		7251,1,
 		"There is an uncommon box in the corner of the cabin.",
-		"It seems to tell me that it has a teasure inside.",
+		"It seems to tell me that it has a treasure inside.",
 		"I can see a piece of paper sticking out."
 	)) {
 	case 1:
@@ -6416,7 +6416,7 @@ mal_in02,31,57,0	script	Seashell#nya04	844,{
 	switch(callfunc(
 		"F_Mal_Picture",
 		7254,0,
-		"This cabin is large and clean, and it seems to for the captain.",
+		"This cabin is large and clean, and it seems to be for the captain.",
 		"My eyes kept straying over to the seashell and conch for decoration in the corner of the room.",
 		"There is a rolled up paper in the conch."
 	)) {
@@ -6564,7 +6564,7 @@ mal_in01,31,210,2	script	Cat Gamers Director	549,{
 		mes "[Cat Gamers Director]";
 		mes "For the other reason. Hmm!";
 		mes "This could be related with the previous reason.";
-		mes "No ^DD2234aggresive point betting^000000 at all.";
+		mes "No ^DD2234aggressive point betting^000000 at all.";
 		next;
 		mes "[Cat Gamers Director]";
 		mes "Other teams bet on games that they think will win, and bet low when they are not confident.";
@@ -6572,7 +6572,7 @@ mal_in01,31,210,2	script	Cat Gamers Director	549,{
 		next;
 		mes "[Cat Gamers Director]";
 		mes "Hmm, can this be a reason?";
-		mes "For some reason there were ^DD2234players disappearing right before the match up^000000 and I guess this could have effected our game spirit.";
+		mes "For some reason there were ^DD2234players disappearing right before the match up^000000 and I guess this could have affected our game spirit.";
 		next;
 		mes "[Cat Gamers Director]";
 		mes "Hmm... So the reason of our losing streak will be,";
@@ -6581,7 +6581,7 @@ mal_in01,31,210,2	script	Cat Gamers Director	549,{
 		mes "and players disappearing?";
 		set malang_gamer,2;
 		next;
-		mes "It seems like the gentle looking cat has finished thinking. Let's interrupt the conversion.";
+		mes "It seems like the gentle looking cat has finished thinking. Let's interrupt the conversation.";
 		close;
 	} else if (malang_gamer == 2) {
 		mes "[Cat Gamers Director]";
@@ -7058,7 +7058,7 @@ mal_in01,31,210,2	script	Cat Gamers Director	549,{
 		getitem 2872,1; //G_Honor_Certificate
 		next;
 		mes "[Cat Gamers Director]";
-		mes "Heh~ I may be worrying too much... But, please wear this '^0000FFCat Gamers Certificate^000000', and play the game. Heh~";
+		mes "Heh~ I may be worrying too much... But, please wear this '^0000FFG Honor Certificate^000000', and play the game. Heh~";
 		close;
 	} else if (malang_gamer == 20) {
 		// fall through
@@ -7112,7 +7112,7 @@ mal_in01,31,210,2	script	Cat Gamers Director	549,{
 		mes "Heh~ These days, there are so many cats and humans without proper manners. Heh~";
 		next;
 		mes "[Cat Gamers Director]";
-		mes "We also have some of thme in our 'Cat Gamers'. They are so arrogant every time we win the game... Heh~";
+		mes "We also have some of them in our 'Cat Gamers'. They are so arrogant every time we win the game... Heh~";
 		next;
 		mes "[Cat Gamers Director]";
 		mes "Heh~ There should be more people like you, "+strcharinfo(0)+". Heh~";
@@ -7129,7 +7129,7 @@ mal_in01,31,210,2	script	Cat Gamers Director	549,{
 		emotion ET_KIK;
 		next;
 		mes "[Cat Gamers Director]";
-		mes "Heh~ I saw players puting notes in the 'Petition box'. Heh~ Guess that was your work. Let me see...";
+		mes "Heh~ I saw players putting notes in the 'Petition box'. Heh~ Guess that was your work. Let me see...";
 		next;
 		break;
 	}
@@ -7149,7 +7149,7 @@ mal_in01,31,210,2	script	Cat Gamers Director	549,{
 			close;
 		}
 	} else if (checkquest(5075,HUNTING) > -1) {
-		mes "Heh~ Hmm, 50 Marses, and 30 Milk Bottles... Heh~";
+		mes "Heh~ Hmm, 50 Marses, and 30 Milk... Heh~";
 		next;
 		if (checkquest(5075,HUNTING) == 2 && countitem(519) >= 30) {
 			delitem 519,30; //Milk
@@ -7157,7 +7157,7 @@ mal_in01,31,210,2	script	Cat Gamers Director	549,{
 				"Heh~ Guess they wanted some healthy food. Heh~ They should have just told me... Let me show you my skills. Heh~";
 		} else {
 			mes "[Cat Gamers Director]";
-			mes "Heh~ But, where are 50 Marses and 30 Milk Bottles? Heh~ Please see if you haven't missed them...";
+			mes "Heh~ But, where are 50 Marses and 30 Milk? Heh~ Please see if you haven't missed them...";
 			close;
 		}
 	} else if (checkquest(5076,HUNTING) > -1) {
@@ -7231,19 +7231,19 @@ mal_in01,31,210,2	script	Cat Gamers Director	549,{
 			close;
 		}
 	} else if (checkquest(5082) > -1) {
-		mes "Heh~ Give us 10 Ice Pieces or 10 Ice Creams!! Heh~ I personally prefer Ice Cream, just so you know.";
+		mes "Heh~ Give us 10 Ice Cubics or 10 Ice Creams!! Heh~ I personally prefer Ice Cream, just so you know.";
 		next;
 		if (countitem(7066) >= 10) {
 			delitem 7066,10; //Ice_Piece
 			callsub L_CompleteQuest,5082,
-				"Heh~ Oh, you brought Ice Pieces. Heh~ The players will love it.";
+				"Heh~ Oh, you brought Ice Cubics. Heh~ The players will love it.";
 		} else if (countitem(536) >= 10) {
 			delitem 536,10; //Ice_Cream
 			callsub L_CompleteQuest,5082,
 				"Heh~ Oh, you brought Ice Creams. Heh~ The players will love it.";
 		} else {
 			mes "[Cat Gamers Director]";
-			mes "Heh~ Where are the Ice Pieces or Ice Creams? You should get them before they melt...";
+			mes "Heh~ Where are the Ice Cubics or Ice Creams? You should get them before they melt...";
 			close;
 		}
 	} else if (checkquest(5083) > -1 || checkquest(5084) > -1) {
@@ -7446,7 +7446,7 @@ malangdo,127,111,4	script	Strange Cat#gamer	547,{
 		mes "Meow~ Aren't you "+strcharinfo(0)+"? I heard Cat Gamers Director ordered a special certificate, meow~";
 		next;
 		mes "[Manager Cat]";
-		mes "When practicing, you must equip the '^0000FFCat Gamers Certificate^000000' item~ Don't forget, meow~";
+		mes "When practicing, you must equip the '^0000FFG Honor Certificate^000000' item~ Don't forget, meow~";
 		close;
 	} else if (malang_gamer == 20) {
 		// fall through
@@ -7871,14 +7871,14 @@ malangdo,230,197,4	script	Stew#gamer	555,{
 				mes "Ok meow~ Go ahead meow~";
 				next;
 				mes "["+strcharinfo(0)+"]";
-				mes "Thank you! We were right about out cat customers with big hearts.";
+				mes "Thank you! We were right about our cat customers with big hearts.";
 				next;
 				mes "["+strcharinfo(0)+"]";
 				mes "I met dog customers last week and they didn't answer me at all...";
 				mes "And they were so rude~ You know.";
 				next;
 				mes "[Stew]";
-				mes "Dogs are natually like that~";
+				mes "Dogs are naturally like that~";
 				mes "You humans know animals~";
 				emotion ET_OK;
 				next;
@@ -7894,7 +7894,7 @@ malangdo,230,197,4	script	Stew#gamer	555,{
 				mes "["+strcharinfo(0)+"]";
 				mes "Well, how did that happen?";
 				mes "You seem to have good skills.";
-				mes "Fast and big hearted, its a pity that you quit already.";
+				mes "Fast and big hearted, it's a pity that you quit already.";
 				next;
 				mes "[Stew]";
 				mes "Meow~ Meow~ Meow~ Yes, Stew was something meow.";
@@ -7919,7 +7919,7 @@ malangdo,230,197,4	script	Stew#gamer	555,{
 				emotion ET_THANKS, playerattached();
 				next;
 				mes "[Stew]";
-				mes "Meow? Did you aks anything meow?";
+				mes "Meow? Did you ask anything meow?";
 				next;
 				mes "["+strcharinfo(0)+"]";
 				mes "I already asked you everything...";
@@ -8004,7 +8004,7 @@ malangdo,230,197,4	script	Stew#gamer	555,{
 	} else {
 		if (malang_gamer < 6) {
 			mes "[Stew]";
-			mes "Meow Meow~ Good bye to 'Cat Gamer's meow~ Who are you meow?";
+			mes "Meow Meow~ Good bye to 'Cat Gamers' meow~ Who are you meow?";
 			next;
 			mes "This cat might hit you. Let's get away.";
 			close2;
@@ -8334,8 +8334,8 @@ malangdo,181,119,7	script	Eff#gamer	560,{
 				next;
 				mes "["+strcharinfo(0)+"]";
 				mes "You can always get a loan!!";
-				mes "This a like 100 times result for sure!!";
-				mes "How can you loose a chance like this?";
+				mes "This is like 100 times result for sure!!";
+				mes "How can you lose a chance like this?";
 				mes "You should do whatever it takes!";
 				next;
 				mes "["+strcharinfo(0)+"]";
@@ -8345,7 +8345,7 @@ malangdo,181,119,7	script	Eff#gamer	560,{
 				next;
 				mes "[Eff]";
 				mes "Meow!! 1... 1,000...";
-				mes "Moew~ I am a Pro Gamer.";
+				mes "Meow~ I am a Pro Gamer.";
 				mes "Meow~ But, I quit~ Meow~";
 				next;
 				mes "["+strcharinfo(0)+"]";
@@ -8354,7 +8354,7 @@ malangdo,181,119,7	script	Eff#gamer	560,{
 				next;
 				mes "["+strcharinfo(0)+"]";
 				mes "Let's say we invest 1,000 cans after getting that loan.";
-				mes "One, Ten, Hundred, Tousand. Woot!";
+				mes "One, Ten, Hundred, Thousand. Woot!";
 				mes "I can't believe this.";
 				mes "The result will be 100,000 cans, 100,000!!";
 				next;
@@ -8532,7 +8532,7 @@ mal_in01,91,216,4	script	Ser#gamer	544,{
 		mes "... ... ...";
 		next;
 		mes "[Ser]";
-		mes "Where is your Cat Gamers Certificate? It seems like nothing, but you can't play this game without it!";
+		mes "Where is your G Honor Certificate? It seems like nothing, but you can't play this game without it!";
 		next;
 		mes "[Ser]";
 		mes "Please go get the certificate.";
@@ -8790,7 +8790,7 @@ mal_in01,91,216,4	script	Ser#gamer	544,{
 		mes "When we are playing a lot, it gets really crazy hot, hard for us to bear. You know how hysterical we cats can be, right?";
 		next;
 		mes "[Ser]";
-		mes "Please get us either 10 Ice Pieces or 10 Ice Creams. Our Cat Gamers Director should know what to do with them.";
+		mes "Please get us either 10 Ice Cubics or 10 Ice Creams. Our Cat Gamers Director should know what to do with them.";
 		close;
 	case 10:
 		setquest 5083;
@@ -8876,7 +8876,7 @@ mal_in01,86,222,4	script	Paa#gamer	544,{
 		mes "... ... ...";
 		next;
 		mes "[Paa]";
-		mes "Where is your Cat Gamers Certificate meow? It seems like nothing, but you can't play this game without it meow!";
+		mes "Where is your G Honor Certificate meow? It seems like nothing, but you can't play this game without it meow!";
 		next;
 		mes "[Paa]";
 		mes "Go get the certificate meow.";
@@ -8945,7 +8945,7 @@ mal_in01,86,222,4	script	Paa#gamer	544,{
 		}
 		mes "Try your best meow!";
 		next;
-		mes "[Ser & "+strcharinfo(0)+"]";
+		mes "[Paa & "+strcharinfo(0)+"]";
 		mes "Rock! Paper! Scissors!";
 		next;
 
@@ -8955,7 +8955,7 @@ mal_in01,86,222,4	script	Paa#gamer	544,{
 		emotion .@emote[.@npc];
 		mes "["+strcharinfo(0)+"] "+.@rps$[.@pc];
 		mes "--------------------------------";
-		mes "[Ser] "+.@rps$[.@npc];
+		mes "[Paa] "+.@rps$[.@npc];
 		if (.@pc == .@npc) {
 			set .@tie,1;
 			set .@result$, "Hmm, we are even. Let's play again meow.";
@@ -9122,7 +9122,7 @@ mal_in01,86,222,4	script	Paa#gamer	544,{
 		mes "When we are playing a lot, it gets really crazy hot, hard for us to bear meow. You know how hysterical we cats can be, right meow?";
 		next;
 		mes "[Paa]";
-		mes "Get me either 10 Ice Pieces or 10 Ice Creams. Our Cat Gamers Director should know what to do with them meow.";
+		mes "Get me either 10 Ice Cubics or 10 Ice Creams. Our Cat Gamers Director should know what to do with them meow.";
 		close;
 	case 10:
 		setquest 5083;
@@ -9451,10 +9451,10 @@ mal_in01,91,222,4	script	Kuka#gamer	422,{
 		mes "Malangdo is a good place for a cat to live yo~ But, it gets very hot when we play games yo~";
 		next;
 		mes "[Kuka]";
-		mes "When we are playing a lot, it gets really crazy hot yo~ Crazy cats are scary yo~ We need Ice Pieces or Ice Cream yo~";
+		mes "When we are playing a lot, it gets really crazy hot yo~ Crazy cats are scary yo~ We need Ice Cubics or Ice Cream yo~";
 		next;
 		mes "[Kuka]";
-		mes "Get us either 10 Ice Pieces or 10 Ice Creams, and report to our Cat Gamers Director yo~";
+		mes "Get us either 10 Ice Cubics or 10 Ice Creams, and report to our Cat Gamers Director yo~";
 		close;
 	case 10:
 		setquest 5083;
@@ -9854,10 +9854,10 @@ mal_in01,134,221,4	script	KungKung#gamer	422,{
 		mes "Malangdo is a good place for a cat to live. But, it gets hot easily.";
 		next;
 		mes "[KungKung]";
-		mes "On a hot days like this, we could use some Ice Pieces or Ice Cream.";
+		mes "On hot days like this, we could use some Ice Cubics or Ice Cream.";
 		next;
 		mes "[KungKung]";
-		mes "Get either 10 Ice Pieces or 10 Ice Creams. Our Cat Gamers Director should know what to do with them.";
+		mes "Get either 10 Ice Cubics or 10 Ice Creams. Our Cat Gamers Director should know what to do with them.";
 		break;
 	case 10:
 		setquest 5083;
@@ -9937,7 +9937,7 @@ mal_in01,133,214,6	script	Leader#gamer	546,{
 	}
 	if (!isequipped(2872)) {
 		mes "[Leader]";
-		mes "Do you want to challege?";
+		mes "Do you want to challenge?";
 		next;
 		mes "[Leader]";
 		mes "... ... ...";
@@ -9953,7 +9953,7 @@ mal_in01,133,214,6	script	Leader#gamer	546,{
 	} else if (checkquest(5073) == 2)
 		erasequest 5073;
 	mes "[Leader]";
-	mes "Do you want to challege?";
+	mes "Do you want to challenge?";
 	next;
 	switch(select("Challenge.:Who are you?:Ask about the rules.")) {
 	case 1:
@@ -10187,7 +10187,7 @@ mal_in01,133,214,6	script	Leader#gamer	546,{
 		} else {
 			if (.@cat_flags_waved == 5) {
 				mes "[Leader]";
-				mes "Congrats "+strcharinfo(0)+". You have succeed on not waving your flag.";
+				mes "Congrats "+strcharinfo(0)+". You have succeeded on not waving your flag.";
 				next;
 				mes "[Leader]";
 				mes "But! This is flag waving game, so this doesn't count.";
@@ -10312,7 +10312,7 @@ mal_in01,136,215,2	script	Row#gamer	559,{
 		mes "Hut! Human, you came to see me, Row the Great? What? No?";
 		next;
 		mes "[Row]";
-		mes "What do want then? Get lost. Ah...!!";
+		mes "What do you want then? Get lost. Ah...!!";
 		next;
 		mes "[Row]";
 		mes "You want to play the Flag Game? I see. Show me what you've got.";
@@ -10356,7 +10356,7 @@ mal_in01,136,213,2	script	Libs#gamer	421,{
 		emotion ET_FRET;
 		next;
 		mes "[Libs]";
-		mes "Hey you. What do you think? I know you've hearing me!";
+		mes "Hey you. What do you think? I know you're hearing me!";
 		next;
 		mes "[Libs]";
 		mes "... ... ...";
@@ -10374,7 +10374,7 @@ mal_in01,136,213,2	script	Libs#gamer	421,{
 		mes "A human? What are you doing here?";
 		next;
 		mes "[Libs]";
-		mes "Oh! I see. Our director is looking a practicing partner, why don't you apply?";
+		mes "Oh! I see. Our director is looking for a practicing partner, why don't you apply?";
 		close;
 	}
 	end;
@@ -10489,11 +10489,11 @@ mal_in01,155,222,2	script	Uneet#gamer	890,{
 
 mal_in01,30,222,4	script	Interview Cat#gamer	560,{
 	mes "[Interview Cat]";
-	mes "I want join 'Cat Gamers'.";
+	mes "I want to join 'Cat Gamers'.";
 	mes "But it seems the Cat Gamers Director is busy now. Should I just leave?";
 	next;
 	mes "[Interview Cat]";
-	mes "What? You also want join this group?";
+	mes "What? You also want to join this group?";
 	close;
 }
 
@@ -10655,7 +10655,7 @@ mal_in01,15,16,3	script	Fallen Angel#mal	403,{
 		mes "[Fallen Angel]";
 		mes "Initialization requires ^0000ff3 units of Silvervine Fruit^000000. The wing will not be damaged except for the enchanted capability.";
 		next;
-		if(select("Let me consider...:Ok, I want initialize it.") == 1) {
+		if(select("Let me consider...:Ok, I want to initialize it.") == 1) {
 			mes "[Fallen Angel]";
 			mes "Ok! Take your time to consider!";
 			close;
