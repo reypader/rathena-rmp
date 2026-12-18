@@ -97254,7 +97254,7 @@ Body:
         StealProtected: true
   - Id: 3750
     AegisName: ILL_DRAINLIAR
-    Name: Matt Drainliar
+    Name: Matte Drainliar    # metaling: upstream has "Matt Drainliar"
     Level: 137
     Hp: 242246
     Sp: 0

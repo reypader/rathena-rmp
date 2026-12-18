@@ -15600,7 +15600,7 @@ Body:
       NoAuction: true
   - Id: 6010
     AegisName: Pickaxe
-    Name: Hoe
+    Name: Pickaxe    # metaling: upstream has "Hoe"
     Type: Etc
     Weight: 10
     Flags:
@@ -21064,7 +21064,7 @@ Body:
     Weight: 10
   - Id: 6651
     AegisName: Rusty_Bracelet
-    Name: Rusty Bracalet
+    Name: Rusty Bracelet    # metaling: upstream has "Rusty Bracalet"
     Type: Etc
     Buy: 10
     Weight: 10
