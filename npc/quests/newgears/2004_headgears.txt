@@ -880,6 +880,7 @@ yuno,241,52,3	script	Old Blacksmith#hgear	813,{
 				}
 				else {
 					if (countitem(2254) > 0 && countitem(2286) > 0 && Zeny > 19999) {
+						mes "[Hatbyr Mhore]";
 						mes "Alright...";
 						mes "Let's get a groove on!";
 						specialeffect EF_REPAIRWEAPON;

@@ -599,7 +599,7 @@ hu_in01,205,204,7	script	Praying Nun#benew	79,{
 		mes "Are you here to pray, "+(Sex == SEX_MALE?"brother":"sister")+"?";
 		next;
 		mes "[" + strcharinfo(0) + "]";
-		mes "I came here to say hello from Priest Dayan from Prontera.";
+		mes "I came here to say hello from Priest Dayan in Umbala.";
 		next;
 		mes "[Vinue]";
 		mes "Ah, Priest Dayan.";
@@ -1215,7 +1215,7 @@ OnTouch:
 		close2;
 		nude;
 		if (countitem(2798))
-			delitem 2798,(2798); //Will_Of_Exhausted_Angel
+			delitem 2798,countitem(2798); //Will_Of_Exhausted_Angel
 		delitem 6154,countitem(6154); //Broken_Horn_Pipe
 		mapwarp "job3_arch02","job3_arch01",29,29;
 		end;

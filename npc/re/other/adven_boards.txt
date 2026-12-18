@@ -250,6 +250,7 @@ glast_01,372,298,0	script	Signposts#Glastheim	2_BULLETIN_BOARD,{
 			1310,"Majoruros","Monster with an appearance of a cow. It swings its hammer much more fiercely than a Minorous.",
 			1281,"Sage Worm","These worms possess much more intellect, being worshipped as a god by other worms. It's a passive monster that will only attack with its encyclopedia when it senses danger.",
 			1196,"Skeleton Prisoner","Once an unjustly incarcerated prisoner, only its regret remained after its death as a monster.",
+			1206,"Anolian","Adventurer's tips are needed.",	// metaling: was missing
 			1207,"Sting","Monster covered in mud; its attacks are long and hard to dodge. Be cautious around this monster.",
 			1117,"Evil Druid","Once a proud high priest corrupted and turned into a monster by Demon's schemes. It maintains its strength as a former high priest.",
 			1257,"Injustice","Adventurer's tips are needed.",
@@ -1365,7 +1366,7 @@ alb2trea,75,101,0	script	Signposts#Sunken Ship	2_BULLETIN_BOARD,{
 			1071,"Pirate Skeleton","Dead sailors revived as an Undead monster. It still wears previously worn pirate bandana on its skull.",
 			1191,"Mimic","Adventurer's tips are needed.",
 			1216,"Penomena","It looks similar to a Hydra, but it is capable of moving and its attacks are much stronger. Underestimating it will result in quick death. Be cautious around this monster.",
-			1120,"Ghostring","A mutated giant poring. It wanders around with other Porings.",
+			1120,"Ghostring","A dead poring that turned into a Ghost monster due to powerful ghost's influence. Normal weapons are ineffective against this monster.",
 			1143,"Marionette","Demon with the appearance of a marionette doll used in puppet theatre. Normal weapons is ineffective against its spiritual body.^000000",
 			1208,"Wanderer","Stray Samurai that is revived as an Undead monster. It attacks using previously mastered swordsmanship techniques, precise enough to slice flying insects in half.",
 			1112,"Drake","Attempted to find phantom treasures but ended up dying in the process, Pirate King. Due to its strong regret, the pirates were cursed to walk the world of the living as an Undead. It protects its treasures from adventurers." );

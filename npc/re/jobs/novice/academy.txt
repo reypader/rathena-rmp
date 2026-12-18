@@ -4517,7 +4517,7 @@ iz_ac01,59,83,3	script	Battle Instructor#08	4_M_NOV_HUNT,{
 						erasequest .@quest_id;
 					else if (checkquest(.@quest_id,HUNTING) == 2) {
 						erasequest .@quest_id;
-						if (countitem(.@material[.@i]) >= .@count[i]) {
+						if (countitem(.@material[.@i]) >= .@count[.@i]) {	// metaling: was .@count[i]
 							delitem .@material[.@i],.@count[.@i];
 							getexp .@bexp[.@i],.@jexp[.@i];
 							getitem 7059,1;// Cargo_Free_Ticket
@@ -6417,7 +6417,7 @@ iz_ac02_d,152,79,3	duplicate(Noisy Trainee#ac)	Noisy Trainee#ac_d	4_M_HUBOY
 
 // - Quiet Trainee
 // -----------------------------------------------------------------------------
-iz_ac02,143,77,3	script	Quite Trainee#ac	4_F_KID2,{
+iz_ac02,143,77,3	script	Quiet Trainee#ac	4_F_KID2,{
 	if (Class == Job_Novice) {
 		mes "[Quiet Trainee]";
 		switch(rand(1,5)) {
@@ -6451,10 +6451,10 @@ iz_ac02,143,77,3	script	Quite Trainee#ac	4_F_KID2,{
 	}
 }
 
-iz_ac02_a,143,77,3	duplicate(Quite Trainee#ac)	Quite Trainee#ac_a	4_F_KID2
-iz_ac02_b,143,77,3	duplicate(Quite Trainee#ac)	Quite Trainee#ac_b	4_F_KID2
-iz_ac02_c,143,77,3	duplicate(Quite Trainee#ac)	Quite Trainee#ac_c	4_F_KID2
-iz_ac02_d,143,77,3	duplicate(Quite Trainee#ac)	Quite Trainee#ac_d	4_F_KID2
+iz_ac02_a,143,77,3	duplicate(Quiet Trainee#ac)	Quiet Trainee#ac_a	4_F_KID2
+iz_ac02_b,143,77,3	duplicate(Quiet Trainee#ac)	Quiet Trainee#ac_b	4_F_KID2
+iz_ac02_c,143,77,3	duplicate(Quiet Trainee#ac)	Quiet Trainee#ac_c	4_F_KID2
+iz_ac02_d,143,77,3	duplicate(Quiet Trainee#ac)	Quiet Trainee#ac_d	4_F_KID2
 
 // - Frightened Trainee
 // -----------------------------------------------------------------------------
@@ -6826,7 +6826,7 @@ iz_ac02,143,55,3	script	Cream Puff#ac	4_M_KID1,{
 	next;
 	mes "You find out that "+.@question_02_01$+" is the "+.@question_02_02$+" of very rich family in Alberta and Punks attacked while "+.@question_02_01$+" was on an errand for the family";
 	next;
-	mes "What kind of errand was he doing?";
+	mes "What kind of errand was "+.@question_02_01$+" doing?";
 	next;
 	switch(select("Delivering an important object", "Deliver a small souvenir", "Deliver a message")) {
 	case 1:
@@ -6835,15 +6835,15 @@ iz_ac02,143,55,3	script	Cream Puff#ac	4_M_KID1,{
 		.@magician_p = .@magician_p + 1;
 		break;
 	case 2:
-		.@thief_p = thief_p + 1;
+		.@thief_p = .@thief_p + 1;	// metaling: was thief_p
 		.@taekwon_p = .@taekwon_p + 1;
 		break;
 	case 3:
 		.@acolyte_p = .@acolyte_p + 1;
 		break;
 	}
-	mes "For your bravery, "+.@question_02_01+" becomes your friend and decides to go on a trip.";
-	mes "Where is "+.@question_02_01+" going?";
+	mes "For your bravery, "+.@question_02_01$+" becomes your friend and decides to go on a trip.";
+	mes "Where is "+.@question_02_01$+" going?";
 	next;
 	switch(select("Capital city, Prontera", "Mountain city, Payon", "Port city, Alberta", "Magic city, Geffen", "Satellite city, Izlude", "Desert city, Morocc", "Industrial city, Einbroch", "World of natural life, Amatsu", "Garden city, Hugel")) {
 	case 1:
@@ -6982,7 +6982,7 @@ iz_ac02,143,55,3	script	Cream Puff#ac	4_M_KID1,{
 		.@taekwon_p = .@taekwon_p + 1;
 		.@gunslinger_p = .@gunslinger_p + 1;
 	}else {
-		.@ninja_p = ninja_p + 1;
+		.@ninja_p = .@ninja_p + 1;	// metaling: was ninja_p
 		.@merchant_p = .@merchant_p + 1;
 	}
 	mes "You read everything in a magazine?";
@@ -6990,7 +6990,7 @@ iz_ac02,143,55,3	script	Cream Puff#ac	4_M_KID1,{
 	if (select("Yes", "No") == 1) {
 		.@magician_p = .@magician_p + 1;
 	} else {
-		.@archer_p = archer_p + 1;
+		.@archer_p = .@archer_p + 1;	// metaling: was archer_p
 		.@gunslinger_p = .@gunslinger_p + 1;
 	}
 	mes "Do you take the time to worry about what you are wearing?";
@@ -7120,7 +7120,7 @@ iz_ac02,143,55,3	script	Cream Puff#ac	4_M_KID1,{
 	mes "I think about something else while talking to others.";
 	next;
 	if (select("Yes", "No") == 1) {
-		.@magician_p = .@agician_p + 1;
+		.@magician_p = .@magician_p + 1;	// metaling: was .@agician_p
 	} else {
 		.@ninja_p = .@ninja_p + 1;
 		.@archer_p = .@archer_p + 1;
