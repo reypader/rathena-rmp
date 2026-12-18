@@ -61637,7 +61637,7 @@ Body:
     Refineable: true
   - Id: 13078
     AegisName: Mikatsuki
-    Name: Mikacheuki
+    Name: Mikatsuki    # metaling: upstream has "Mikacheuki"
     Type: Weapon
     SubType: Dagger
     Buy: 40000

@@ -22212,7 +22212,7 @@ Body:
       BuyingStore: true
   - Id: 6803
     AegisName: Piece_Of_Gigantes
-    Name: Fragments Of Gigan
+    Name: Shard Of Gigantes    # metaling: upstream has "Fragments Of Gigan"
     Type: Etc
     Buy: 10
     Weight: 10

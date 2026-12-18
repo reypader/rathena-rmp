@@ -17,15 +17,7 @@ is settled, remove it here and record the outcome with the details below.
   "Tomei-Tomas" / "Tomatomas" / "Thomas", "Eden Sabre I/II" / "Eden Saber III" (item DB).
 - **Quest text against quest data:** quest 7538 names other monsters than `quest_db` wants (`mission_main.txt` 374);
   `quests_louyang.txt` 3166 needs 2 Poison Bottles but takes 1.
-- **Script bugs from wave 10:** fix them? See "Content bugs from wave 10" in step 2.
-- **Item 6803 "Fragments Of Gigan":** cut off in the DB. All dialog and the quest title say "shard(s) of Gigantes". Rename
-  the item "Shard Of Gigantes" (client rebuild)?
 - **"Sara" / "Sarah" Irene:** `SaraMemory.txt` (headers included) says Sara, `SarahAndFenrir.txt` and the DB say Sarah.
-- **Item 13078 "Mikacheuki":** the AegisName and the NPC dialog say "Mikatsuki". Fix the DB name (client rebuild), or
-  change the dialog (`npc/re/quests/ninja_quests.txt` 215, 235, 249, 305)?
-- **Garbled and untranslated Korean lines:** guess, translate or leave? Listed by wave under "Open" in step 2.
-- **Item names (step 1):** 44 cut off at 49 characters (the user said to leave them for now, 2026-12-14), and 1,182
-  marked `# !todo check english name`.
 
 The "Parked in wave N" lists in step 2 have the line numbers and the smaller items.
 
@@ -34,8 +26,7 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
 ## State as of 2026-12-19 (wave 10 done, wave 11 ready to start)
 - **Next: wave 11, batches 001-014, which is all that is left** (59 files, about 31k `mes` lines). `mkref.py` and
   `plan.py` were rerun after the wave 10 commits, so `work/batches.tsv` is the plan to use. Follow "One wave" in the
-  proofread README. If `work/batches.tsv` is missing or `npc/` or `db/` has changed since (the wave 10 script bugs, for
-  example), do step 1 first.
+  proofread README. If `work/batches.tsv` is missing or `npc/` or `db/` has changed since, do step 1 first.
   - Contents: 001 Stalker, Star Gladiator, Super Novice, Sura, Swordsman; 002-004 the three parts of
     `the_sign_quest.txt` (keep them together); 005 Taekwon, WoE TE, Temple of Demon God, Thanatos, Thief, Thor; 006-008
     Tierra, training zone, first class tutorials; 009 Turbo Track, Twilight Garden, Umbala, Valkyrie; 010-011
@@ -345,8 +336,12 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
   - Display or GM only: `NightmarishJitterbug.txt` 721 (bubble says "man", dialog "woman") and 3104 (wrong Ferre
     speaks); `OldGlastHeim_merchants.txt` 514 speaker tag; `partyrelay.txt` 1959-1960 "Understood?" twice;
     `quests_mora.txt` 1459 `ep4_1_bs` in a GM menu.
-- **Content bugs from wave 10: NOT fixed yet, waiting for the user's approval.** All were checked against the code. Line
-  numbers are from commit 87fa396.
+- **Content bugs from wave 10: fixed 2026-12-19** (approved by the user). Checked by a clean map server load only. Line
+  numbers are from commit 87fa396. The Rock Ridge Job EXP is now 90600 (the user agreed to the guess), Mr. Smith asks for the
+  5 Raccoon Leaves he takes, and `quests_nameless.txt` 7652 had the same wrong "Odd"/"Even" text as 7413.
+- **Item names 13078 and 6803** (user's decision, 2026-12-19): "Mikatsuki" (was Mikacheuki; also in `enchan_ko.txt`) and
+  "Shard Of Gigantes" (was "Fragments Of Gigan"), fixed in the item DB. Client item names were rebuilt and installed
+  (backup `translation_kit/out/itemInfo_true.before_wave10b.lub`).
   - `SkyFortress.txt` 1233 and 1305: `mobcount` looks at `'sthd_map$`, but the Cursed Knight and the Wind Ghost are on
     `'sthc_map$`, so "Fell down..." is announced 2 seconds after they appear.
   - `rune_knight.txt` 895: with more than 20 rune stones, Renoa passes the player without `changequest 3214,3215`, so the
