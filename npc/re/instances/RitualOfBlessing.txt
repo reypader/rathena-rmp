@@ -163,7 +163,7 @@ OnEvent:
 	sleep 2000;
 	npctalk "Don't give me that look. I have wasted my time here as well, you know.", .@intruder$;
 	sleep 3000;
-	npctalk "Well, I'll get going without casing a scene this time.", .@intruder$;
+	npctalk "Well, I'll get going without causing a scene this time.", .@intruder$;
 	sleep 3000;
 	npctalk "Ha! What good does all the power do when you don't know how to use it? I guess you don't need this anymore.", .@intruder$;
 	sleep 3000;
@@ -610,7 +610,7 @@ OnDisable:
 		next;
 		mes "[Kronecker]";
 		mes "Let's get out of here now.";
-		mes "There is much left for use to find out.";
+		mes "There is much left for us to find out.";
 		erasequest 7692;
 		setquest 7693;// Surprise Attack
 		ep16_royal = 9;

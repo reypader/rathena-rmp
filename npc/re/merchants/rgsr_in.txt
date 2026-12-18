@@ -257,7 +257,7 @@ rgsr_in,131,187,5	script	Ore Researcher#rg02	MD_ED_M_SCIENCE,{
 		case 3:
 			mes "[Grid]";
 			mes "Don't have enough ore? Then there's something I'm specifically collecting...";
-			mes "Do you have a shadow decon?";
+			mes "Do you have a Shadowdecon?";
 			close2;
 			callshop("barter_rgsr_in_3");
 			end;

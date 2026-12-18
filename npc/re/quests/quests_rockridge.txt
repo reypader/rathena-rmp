@@ -758,7 +758,7 @@ har_in01,20,30,5	script	Wyatt Warp#har_in01	4_M_YATTWARP,{
 	if (rock_main_quest == 21) {
 		if (countitem(25248) < 1) {// note: player can't finish the quest without the item
 			mes "[Wyatt Warp]";
-			mes "Shawn said you'd bring the ore box. Where is it?";
+			mes "Shawn said you'd bring the Purple Ore Crate. Where is it?";
 			mes "If you left it somewhere because it's heavy, please go bring it.";
 			close;
 		}
@@ -783,13 +783,13 @@ har_in01,20,30,5	script	Wyatt Warp#har_in01	4_M_YATTWARP,{
 		next;
 		mes "[Wyatt Warp]";
 		mes "Both badges are worn by us Vigilantes, but they provide different effects.";
-		mes "I have " + mesitemlink( 28495, false, "Vigilante Badge (L)" );
-		mes "and " + mesitemlink( 28496, false, "Vigilante Badge (R)" ) + ".";
+		mes "I have " + mesitemlink( 28495, false, "Sheriff's Left Badge" );
+		mes "and " + mesitemlink( 28496, false, "Sheriff's Right Badge" ) + ".";
 		mes "Pick one you like.";
 		next;
-		setarray .@item_name$[0], "Vigilante Badge (L)", "Vigilante Badge (R)";
+		setarray .@item_name$[0], "Sheriff's Left Badge", "Sheriff's Right Badge";
 		setarray .@item_id[0], 28495, 28496;
-		.@s = select( "Vigilante Badge (L)", "Vigilante Badge (R)" ) - 1;
+		.@s = select( "Sheriff's Left Badge", "Sheriff's Right Badge" ) - 1;
 		mes "[Wyatt Warp]";
 		mes "Do you want " + mesitemlink( .@item_id[.@s], false, .@item_name$[.@s] ) + "?";
 		mes "Excellent choice!";
@@ -1080,7 +1080,7 @@ har_in01,89,26,5	script	Johnny James#har_in01	4_M_JOHNNYJAMES,{
 		mes "[" + .@player_name$ + "]";
 		mes "Besides, we also want the mine back. We're not at all comfortable making a deal with him.";
 		mes "Johnny, if you help us, we could get the ores back without spending money.";
-		npctalk "You're right, Mr. Future Mayor. You're genius!", "Ivoka Skudi#har02", bc_self;
+		npctalk "You're right, Mr. Future Mayor. You're a genius!", "Ivoka Skudi#har02", bc_self;
 		next;
 		mes "[" + .@player_name$ + "]";
 		mes "And if you help us, we'll take care of Albert for you. He gets in our way to get the mine back, anyway.";
@@ -1616,7 +1616,7 @@ rockrdg2,347,216,5	script	Shawn McCurdy#rockrdg2	4_M_SEANMCCURDY,{
 		mes "Now it's our turn to be firm with them.";
 		next;
 		mes "[Shawn McCurdy]";
-		mes "Please ^4d4dffeliminate Buffalo Bandits and take 5 Brown Mufflers and 5 Bandit Scarves with you^000000 on your way there.";
+		mes "Please ^4d4dffeliminate Buffalo Bandits and take 5 Brown Mufflers and 5 Bandit's Scarves with you^000000 on your way there.";
 		mes "Let's drive Albert into a corner!";
 		close;
 	}
@@ -1699,7 +1699,7 @@ rockmi2,10,86,5	script	Shawn McCurdy#rockmi2	4_M_SEANMCCURDY,{
 		mes "but this proves their stupidity.";
 		next;
 		mes "[Shawn McCurdy]";
-		mes "Check the location of the ores, and bring only ^4d4dff1 Ore Box^000000 with you.";
+		mes "Check the location of the ores, and bring only ^4d4dff1 Purple Ore Crate^000000 with you.";
 		mes "I'll move the rest someplace else.";
 		next;
 		mes "[Shawn McCurdy]";
@@ -1713,7 +1713,7 @@ rockmi2,10,86,5	script	Shawn McCurdy#rockmi2	4_M_SEANMCCURDY,{
 	if (rock_main_quest == 17) {
 		mes "[Shawn McCurdy]";
 		mes "The broken elevator is to the north from the center of this mine.";
-		mes "Check the location of the ores, and bring only ^4d4dff1 Ore Box^000000 with you.";
+		mes "Check the location of the ores, and bring only ^4d4dff1 Purple Ore Crate^000000 with you.";
 		mes "I'll move the rest someplace else.";
 		next;
 		mes "[Shawn McCurdy]";
@@ -1738,7 +1738,7 @@ rockmi2,10,86,5	script	Shawn McCurdy#rockmi2	4_M_SEANMCCURDY,{
 		mes "Oh, but you first need to ^4d4dfftalk to him.^000000";
 		next;
 		mes "[Shawn McCurdy]";
-		mes "Please ^4d4dffeliminate Buffalo Bandits and take 5 Brown Mufflers and 5 Bandit Scarves with you^000000 on your way there.";
+		mes "Please ^4d4dffeliminate Buffalo Bandits and take 5 Brown Mufflers and 5 Bandit's Scarves with you^000000 on your way there.";
 		next;
 		mes "[Shawn McCurdy]";
 		mes "They'll help create the situation Sheriff Warp wants.";
@@ -2302,18 +2302,18 @@ rockrdg1,341,133,3	script	Mrs. Cacturon#rrrem01	4_M_CACTUSLADY,{
 				close;
 			}
 			mes "[" + .@player_name$ + "]";
-			mes "Sure, I can do that. You want me to ^0000CDfind 5 Agave Juice Mixes and hunt 30 Coyotes^000000, right?";
+			mes "Sure, I can do that. You want me to ^0000CDfind 5 Juice Mix Packages and hunt 30 Coyotes^000000, right?";
 			next;
 			mes "[Mrs. Cacturon]";
 			mes "Yes. Thank you.";
 			mes "I doubt you could find all 7 packs. At least a couple of them must be torn and spilled by now.";
 			next;
 			mes "[Mrs. Cacturon]";
-			mes "Just bring ^0000CD5 Agave Juice Mixes^000000. That'll be enough to make my son happy.";
+			mes "Just bring ^0000CD5 Juice Mix Packages^000000. That'll be enough to make my son happy.";
 			mes "^FF0000They could be buried in the ground, picked up by someone, or found by coyotes.^000000";
 			next;
 			mes "[Mrs. Cacturon]";
-			mes "Look around while you hut, will you? Thank you.";
+			mes "Look around while you hunt, will you? Thank you.";
 			setquest 16078;// Peace of the Family
 			close;
 		case 0:
@@ -2321,7 +2321,7 @@ rockrdg1,341,133,3	script	Mrs. Cacturon#rrrem01	4_M_CACTUSLADY,{
 			if (countitem(25246) < 5) {
 				mes "[Mrs. Cacturon]";
 				mes "Strange Adventurer. I've asked you to hunt ^0000CD30 Coyotes^000000. How are you doing with it?";
-				mes "Thank you for doing this for me. And finding ^0000CD5 juice mixes^000000. Things would've been a lot more difficult if it weren't for you. Thank you.";
+				mes "Thank you for doing this for me. And finding ^0000CD5 Juice Mix Packages^000000. Things would've been a lot more difficult if it weren't for you. Thank you.";
 				close;
 			}
 			mes "[Mrs. Cacturon]";
@@ -2524,7 +2524,7 @@ rockrdg1,182,124,3	script	Suspicious Sand Mound#rremef05	4_ENERGY_RED,15,15,{
 		.@name$ = strcharinfo(0);
 		mes "[" + .@name$ + "]";
 		mes "Even Mrs. Cacturon doesn't think she could get all seven packages back.";
-		mes "This should be enough. I'd better end; to the village and report to her.";
+		mes "This should be enough. I'd better return to the village and report to her.";
 		if (checkquest(16078,HUNTING) < 2) {
 			next;
 			mes "[" + .@name$ + "]";
@@ -2547,7 +2547,7 @@ rockrdg1,182,124,3	duplicate(Suspicious Sand Mound#rremef05)	Suspicious Sand Mou
 
 rockrdg1,286,247,3	script	Suspicious Sand Mound#rremef06	4_ENERGY_RED,15,15,{
 	if (checkweight(1301,3) == 0) {
-		mes "- There's something weird about this mound of sand, but but I'm carrying too much to examine it. I'd better lighten my bag first. -";
+		mes "- There's something weird about this mound of sand, but I'm carrying too much to examine it. I'd better lighten my bag first. -";
 		close;
 	}
 	.@quest_id = callsub( S_Quest );
@@ -2572,7 +2572,7 @@ rockrdg1,286,247,3	script	Suspicious Sand Mound#rremef06	4_ENERGY_RED,15,15,{
 			.@name$ = strcharinfo(0);
 			mes "[" + .@name$ + "]";
 			mes "Even Mrs. Cacturon doesn't think she could get all seven packages back.";
-			mes "This should be enough. I'd better end; to the village and report to her.";
+			mes "This should be enough. I'd better return to the village and report to her.";
 			if (checkquest(16078,HUNTING) < 2) {
 				next;
 				mes "[" + .@name$ + "]";
@@ -2682,7 +2682,7 @@ rockrdg1,146,164,1	script	Wasteland Cactuten#rremef01	4_ENERGY_RED,15,15,{
 			mes "I've been looking for some juice mix packages because I know someone has lost them.";
 			next;
 			mes "[" + .@player_name$ + "]";
-			mes "And this one of them, and it doesn't belong to you.";
+			mes "And this is one of them, and it doesn't belong to you.";
 			next;
 			mes "[Wasteland Cactuten]";
 			mes "You're right. It doesn't belong to me.";
@@ -2900,7 +2900,7 @@ OnTouch:
 			close;
 		}
 		.@player_name$ = strcharinfo(0);
-		mes "- A coyote is so absorbed in playing with something in its mouth that it doesn't know I'm near. Maybe it has Mr. Cacturon's juice mix package. -";
+		mes "- A coyote is so absorbed in playing with something in its mouth that it doesn't know I'm near. Maybe it has Mrs. Cacturon's juice mix package. -";
 		next;
 		mes "- Maybe I should yell and scare it away. What should I yell? -";
 		input .@string$;
@@ -3453,7 +3453,7 @@ OnTouch:
 	else if (.@r == 3)
 		npctalk "Hey, you're in my space. Move away, will you?", "Enthusiastic Job Seeker#5";
 	else if (.@r == 4)
-		npctalk "Enthusiastic Job Seeker: Did you just get here, fresh off the boat? Stop pacing around?you're getting on my nerves.", "Enthusiastic Job Seeker#7";
+		npctalk "Enthusiastic Job Seeker: Did you just get here, fresh off the boat? Stop pacing around - you're getting on my nerves.", "Enthusiastic Job Seeker#7";
 	else if (.@r == 5)
 		npctalk "Enthusiastic Job Seeker: Why wouldn't you accept me? I'm strong enough to hunt coyotes out there!", "Enthusiastic Job Seeker#9";
 	else
@@ -3494,7 +3494,7 @@ harboro1,357,155,3	script	Steel Vigilante#1	4_M_MASKMAN,{
 		next;
 		select("No. I'm just a tourist.");
 		mes "[Steel Vigilante]";
-		mes "Come on, don't be so heartless. I'm trying to strike up a conversation here. I've got a proposition that you might be interested. What do you say?";
+		mes "Come on, don't be so heartless. I'm trying to strike up a conversation here. I've got a proposition that you might be interested in. What do you say?";
 		next;
 		if (select( "Alright, let me hear it.", "No, thanks." ) == 2) {
 			mes "[Steel Vigilante]";
@@ -3865,7 +3865,7 @@ harboro1,334,135,6	script	Desalination Facility Manager	4_M_YURI,{
 		mes "[Desalination Facility Manager]";
 		mes "And you. How much were you going to ask me for? Just so you know, we don't allow payroll advances.";
 		next;
-		if (select( "I'm just a passersby.", "I want 100 million Zeny in advance." ) == 2) {
+		if (select( "I'm just a passerby.", "I want 100 million Zeny in advance." ) == 2) {
 			mes "[Desalination Facility Manager]";
 			mes "...";
 			next;
@@ -3874,7 +3874,7 @@ harboro1,334,135,6	script	Desalination Facility Manager	4_M_YURI,{
 			close;
 		}
 		mes "[Desalination Facility Manager]";
-		mes "Mm? But you look too strong to be a simple passersby.";
+		mes "Mm? But you look too strong to be a simple passerby.";
 		next;
 		select("Well, I don't have any business here. I should go.");
 		mes "[Desalination Facility Manager]";
@@ -3938,7 +3938,7 @@ harboro1,334,135,6	script	Desalination Facility Manager	4_M_YURI,{
 		next;
 		select("What happens if I say no?");
 		mes "[Desalination Facility Manager]";
-		mes "This village will run out of drinking water. Someone has to do this. Believe it or not, I'm doing doing this entirely for profit.";
+		mes "This village will run out of drinking water. Someone has to do this. Believe it or not, I'm doing this entirely for profit.";
 		next;
 		mes "[Desalination Facility Manager]";
 		mes "Say, is that good enough motivation for you? If you still don't want to help us, I won't force you.";
@@ -4391,7 +4391,7 @@ harboro2,164,80,5	script	Demon#srdg01	4_M_NFMAN,{
 		npctalk "Tsk, tsk. You're big and shy. How cute!", "", bc_self;
 		next;
 		mes "[Midnight]";
-		mes "Yo tell him.";
+		mes "You tell him.";
 		next;
 		emotion ET_HNG;
 		mes "[Demon]";
@@ -4610,7 +4610,7 @@ harboro2,164,80,5	script	Demon#srdg01	4_M_NFMAN,{
 		mes "Why, so you could rob the mine?";
 		next;
 		mes "[Demon]";
-		mes "No. Technically speaking, we'd ^0000cdreclaim the mine^000000. Have you seen what's going in the village? Since those buffaloes took over the mine, most of the people lost their jobs.";
+		mes "No. Technically speaking, we'd ^0000cdreclaim the mine^000000. Have you seen what's going on in the village? Since those buffaloes took over the mine, most of the people lost their jobs.";
 		next;
 		mes "[Demon]";
 		mes "Without a job, they can't make money, and without money, they can't feed themselves. This is terrible.";
@@ -4838,7 +4838,7 @@ rockrdg2,295,328,5	script	Frail Ghast#rockdaily	4_M_COWRAIDERS2,{
 		next;
 		mes "[Frail Ghast]";
 		mes "Now, I've been assigned to go on patrol inside the mine, and I can't do it because of them.";
-		mes "But we Taurases take pride in our physical superiority. How can I tell the others that I can't do my job because I'm allergic to some gas?";
+		mes "But we Tauruses take pride in our physical superiority. How can I tell the others that I can't do my job because I'm allergic to some gas?";
 		next;
 		mes "[Frail Ghast]";
 		mes "So I'm thinking";
@@ -5284,7 +5284,7 @@ rockrdg1,43,145,3	script	Hole#rkq1321	4_CRACK,{
 		}
 		mes "It has something inside it. -";
 		next;
-		mes "- This must be what Mr. McPhy is looking for. I should bring it to her. -";
+		mes "- This must be what Mrs. McPhy is looking for. I should bring it to her. -";
 		erasequest .@list[.@i];
 		setquest 1328;// Found Missing Items
 		cloakonnpcself( "#rkq1321" );
@@ -5431,7 +5431,7 @@ harboro1,344,61,5	script	Mr. McPhy#rockdaily	4W_M_02,{
 			mes "We should do this just once a day. They would know something is amiss if we get rid of too many of them at once. Please come back tomorrow after 4:00 a.m.";
 			next;
 			mes "[Mr. McPhy]";
-			mes "Oh, right?here's your payment I promised. Thank you.";
+			mes "Oh, right - here's your payment I promised. Thank you.";
 			erasequest 1331;
 			setquest 1332;
 			getitem 25250,2;// Coin_Of_Rr
@@ -5550,11 +5550,11 @@ rockrdg1,331,111,3	script	Juanitas#rockc02	4_M_CACTUSCHILD,5,5,{
 	mes "[Juanitas]";
 	mes "I'm the best coyote-hunting adventurer! I'm going to hunt a hundred coyotes!";
 	next;
-	mes "[Agile Scorpion]";
+	mes "[Swift Scorpion]";
 	mes "I-I'm Captain Adventurer! I'm going to hunt a hundred-hundred-hundred-hundred coyotes!";
 	next;
 	mes "[Curt Snake]";
-	mes "You rascals, I told you not to play adventurers?they're not playing!";
+	mes "You rascals, I told you not to play adventurers - they're not playing!";
 	close;
 
 OnTouch:
@@ -5566,7 +5566,7 @@ OnTouch:
 }
 
 rockrdg1,327,109,5	script	Swift Scorpion#rockc03	4_F_CACTUSCHILD2,{
-	mes "[Agile Scorpion]";
+	mes "[Swift Scorpion]";
 	mes "*Whine* But we want to hunt coyotes like them. Yap! Yap, yap! Hoi!";
 	next;
 	mes "[Karintas]";
@@ -5858,16 +5858,16 @@ OnTouch_:
 
 harboro1,100,77,4	script	Maybell#rockn02	8_F,{
 	mes "[Maybell]";
-	mes "Rock Ridge is a seaside village. In the beginning?well, even now it's battling with the sea.";
+	mes "Rock Ridge is a seaside village. In the beginning - well, even now it's battling with the sea.";
 	next;
 	mes "[Maybell]";
 	mes "Did you know there's one more level underneath this village? That was the original Rock Ridge, and it became uninhabitable because of seawater erosion and groundwater inundation.";
 	next;
 	mes "[Maybell]";
-	mes "Mayor Costell's solution was to bury the first level and build a new village on top of it. And now what used to be the first floor is the basement. The second floor is actually the first.";
+	mes "Mayor Costello's solution was to bury the first level and build a new village on top of it. And now what used to be the first floor is the basement. The second floor is actually the first.";
 	next;
 	mes "[Maybell]";
-	mes "We still have to pump out water on a daily basis to prevent flooding, but that's just a minor setback?we took one step back to move two steps forward. Rock Ridge will continue to grow.";
+	mes "We still have to pump out water on a daily basis to prevent flooding, but that's just a minor setback - we took one step back to move two steps forward. Rock Ridge will continue to grow.";
 	close;
 }
 
@@ -6009,7 +6009,7 @@ harboro1,93,201,1	script	Roland Burts#rockwn17	4_M_ILYA,{
 	emotion ET_KEK;
 	mes "[Roland Burts]";
 	mes "Our biggest threat is undoubtedly the Buffalo Bandits, but we also have problems with some wild animals.";
-	mes "And under the village, there's?*Shudder* let's not go there.";
+	mes "And under the village, there's - *Shudder* let's not go there.";
 	close;
 }
 
@@ -6703,7 +6703,7 @@ harboro1,278,195,5	script	Carola Firth#rockn17	4_F_CAPEGIRL,{
 	npctalk "Boo!", "Lucas Richie#rockn08", bc_self;
 	mes "[Carola Firth]";
 	mes "Some workers went down to the basement for repair work and heard strange rustling noises.";
-	mes "When they found the source of noise? kyaaaahhh!";
+	mes "When they found the source of noise - kyaaaahhh!";
 	next;
 	npctalk "Carola, you do things that scare most men, and yet you're scared of something that doesn't even exist.", "Lucas Richie#rockn08", bc_self;
 	npctalk "That's why I'm scared: I don't want to be haunted by the spirit of everyone I've wronged.", "", bc_self;
@@ -6812,7 +6812,7 @@ harboro1,311,53,5	script	Joyce Leslie#rockn06	4_F_01,{
 	next;
 	mes "[Joyce Leslie]";
 	mes "But at least I have work to do and food to eat, thanks to some people.";
-	mes "Where do I get work and food? Head up to the eastern gate. You'll see the along the way.";
+	mes "Where do I get work and food? Head up to the eastern gate. You'll see them along the way.";
 	close;
 }
 
@@ -6834,7 +6834,7 @@ harboro1,324,124,7	script	Joe	4_MAL_CAPTAIN,{
 	mes "Are you going to go in?";
 	next;
 	if (select( "Yes.", "No." ) == 2) {
-		mes "[Donovan]";
+		mes "[Joe]";
 		mes "...";
 		close;
 	}
@@ -6984,7 +6984,7 @@ harboro2,142,155,7	script	Buffalo Bandit#srdg01	4_M_COWRAIDERS1,{
 
 harboro2,144,156,1	script	Buffalo Bandit#srdg02	4_M_COWRAIDERS3,{
 	mes "[Buffalo Bandit]";
-	mes "Aside from the main gate, there are are a few more entrances that only we know, and we guard one of them.";
+	mes "Aside from the main gate, there are a few more entrances that only we know, and we guard one of them.";
 	next;
 	mes "[Buffalo Bandit]";
 	mes "Why are you telling me this?";

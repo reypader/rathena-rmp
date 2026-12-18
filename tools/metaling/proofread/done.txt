@@ -409,3 +409,8 @@ npc/re/merchants/quivers.txt
 npc/re/merchants/refine.txt
 npc/re/merchants/renters.txt
 npc/re/other/pvp.txt
+npc/re/guides/guides_rockridge.txt
+npc/re/instances/RitualOfBlessing.txt
+npc/re/merchants/rgsr_in.txt
+npc/re/other/resetskill.txt
+npc/re/quests/quests_rockridge.txt

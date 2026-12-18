@@ -44,7 +44,7 @@ izlude,127,175,3	script	Hypnotist#novice	124,{
 	switch(select("^FF0000Stat/Skill Reset?:Reset stats:Reset skills^000000:Cancel")) {
 	case 1:
 		mes "[Hypnotist]";
-		mes "Stat/Skill Resets allow adventuers";
+		mes "Stat/Skill Resets allow adventurers";
 		mes "to redistribute their Skill";
 		mes "Points if they are unhappy";
 		mes "with their current skills.";
@@ -141,7 +141,7 @@ izlude,127,175,3	script	Hypnotist#novice	124,{
 		mes "Mage, Thief, Archer,";
 		mes "Merchant, Taekwon";
 		mes "Boy, Taekwon Girl,";
-		mes "Gunslinder and Ninja^000000.";
+		mes "Gunslinger and Ninja^000000.";
 		close;
 	}
 }
