@@ -6,6 +6,8 @@
 //= failure, the equipment is not destroyed; rather, its
 //= refine level decreases by 1. The success rate is identical
 //= to that for Enriched ores.
+//= metaling: a failure keeps the refine level, so there is no
+//= Blacksmith Blessing offer.
 //= - "Blacksmith Mighty Hammer" only refines from +7~9.
 //= - "Basta" only refines from +10 and up.
 //===== Changelog: ===========================================
@@ -22,7 +24,7 @@
 	mes "I refine only items that are ^CC0000+7 to +9^000000.";
 	next;
 	mes "[Blacksmith Mighty Hammer]";
-	mes "My specialty is that even if my refining fails, the refine level decreases by 1 without losing the gear. Isn't it great?";
+	mes "My specialty is that even if my refining fails, the refine level never drops. Isn't it great?";
 	next;
 	mes "[Blacksmith Mighty Hammer]";
 	mes "So lets kick this into overdrive, what d' ya say? What item do you want to refine?";
@@ -103,31 +105,10 @@
 	if (getequippercentrefinery(.@part) < 100) {
 		mes "[Blacksmith Mighty Hammer]";
 		mes "It looks like this item will likely fail to be refined.";
-		mes "Well, even if it fails, it only decreases by 1 refine level.";
+		mes "Well, even if it fails, the refine level stays the same.";
 		mes "Would you like to continue refining?";
 		next;
-		if (countitem(6635) < .@blacksmith_blessing_count)
-			setarray .@menu$[0], "", "Yes", "Not yet";
-		else {
-			mes "[Blacksmith Mighty Hammer]";
-			mes "Ah! Is it the ^0000ffBlacksmith Blessing^000000?";
-			mes "With the Blacksmith Blessing, the refine level won't drop if the refine fails!";
-			next;
-			mes "[Blacksmith Mighty Hammer]";
-			if ( .@itemtype != IT_WEAPON )
-				mes "For +" + getequiprefinerycnt(.@part) + " equipment, refine with^316AC5 " + .@blacksmith_blessing_count + " unit(s) Blacksmith Blessing^000000 can prevent the refine level from dropping. Do you want use it to refine?";
-			else
-				mes "For +" + getequiprefinerycnt(.@part) + " weapon, refine with^316AC5 " + .@blacksmith_blessing_count + " unit(s) Blacksmith Blessing^000000 can prevent the refine level from dropping. Do you want use it to refine?";
-			next;
-			setarray .@menu$[0], "Use it to refine", "Refine directly without it", "Don't refine yet";
-		}
-		switch( select(.@menu$[0], .@menu$[1], .@menu$[2]) ) {
-		case 1:
-			.@bless_who = 1;
-			break;
-		case 2:
-			break;
-		case 3:
+		if (select("Yes:Not yet") == 2) {
 			mes "[Blacksmith Mighty Hammer]";
 			mes "Only those who overcome fear of failure will obtain a masterpiece.";
 			close;
@@ -176,14 +157,14 @@
 		mes "Aiya! I am faceless now. HmHm.";
 		close;
 	}
-	downrefitem .@part;
+	failedrefitem .@part;
 	next;
 	emotion ET_HUK;
 	mes "[Blacksmith Mighty Hammer]";
 	mes "Oops!!";
 	next;
 	mes "[Blacksmith Mighty Hammer]";
-	mes "I am sure a person like you would never blame me for a decrease in refine level by 1. Hmm.";
+	mes "I am sure a person like you would never blame me for a single failure. Hmm.";
 	close;
 }
 prt_in,59,54,3	duplicate(MightyHammer)	Mighty Hammer#prt	4_M_DWARF
@@ -289,36 +270,18 @@ lhz_in02,280,19,3	duplicate(MightyHammer)	Mighty Hammer#lhz	4_M_DWARF
 	if (getequippercentrefinery(.@part, true) < 100) {
 		mes "[Basta]";
 		mes "This " + .@type$ + " has already been refined pretty high.";
-		mes "If you try to refine it more, the refine level could decrease.";
+		mes "If you try to refine it more, it could fail.";
 		next;
 		mes "[Basta]";
 		mes "I am different from the blacksmiths in others places.";
 		mes "It is impossible that the refine level will drop by, say, 3 or 4... that sounds scary.";
-		mes "Here it can only decrease by 1 level.";
+		mes "Here it never drops at all.";
 		next;
-		if (.@blacksmith_blessing_count == 0 || countitem(6635) < .@blacksmith_blessing_count) {
-			mes "[Basta]";
-			mes "Compared to other blacksmiths, the risk is smaller.";
-			mes "I've given all precautions. Do you want to try it?";
-			next;
-			setarray .@menu$[0], "", "Yes", "No";
-		}
-		else {
-			mes "[Basta]";
-			mes "Woah~ Is it the ^316AC5Blacksmith Blessing^000000? It is difficult to get~ But, you have it!";
-			next;
-			mes "[Basta]";
-			mes "For +" + .@refine_count + " " + .@type$ + " need ^316AC5" + .@blacksmith_blessing_count + " unit(s) Blacksmith Blessing^000000 can prevent the refine level from dropping. Do you want to refine with Blacksmith Blessing?";
-			next;
-			setarray .@menu$[0], "Refine with Blacksmith Blessing", "Refine without Blacksmith Blessing", "Don't refine yet";
-		}
-		switch( select(.@menu$[0], .@menu$[1], .@menu$[2]) ) {
-		case 1:
-			.@bless_who = 1;
-			break;
-		case 2:
-			break;
-		case 3:
+		mes "[Basta]";
+		mes "Compared to other blacksmiths, the risk is smaller.";
+		mes "I've given all precautions. Do you want to try it?";
+		next;
+		if (select("Yes:No") == 2) {
 			mes "[Basta]";
 			mes "Well~";
 			mes "Not challenging at all could also be a kind of wisdom in life.";
@@ -370,7 +333,7 @@ lhz_in02,280,19,3	duplicate(MightyHammer)	Mighty Hammer#lhz	4_M_DWARF
 		mes "doesn't guarantee 100% success~";
 	}
 	else {
-		downrefitem .@part;
+		failedrefitem .@part;
 		next;
 		emotion (!rand(5))?ET_MONEY:ET_HUK;
 		mes "[Basta]";
@@ -378,7 +341,7 @@ lhz_in02,280,19,3	duplicate(MightyHammer)	Mighty Hammer#lhz	4_M_DWARF
 		next;
 		mes "[Basta]";
 		mes "Damn it!";
-		mes "Refining has failed and refine level has decreased!";
+		mes "Refining has failed!";
 		mes "Even the best blacksmith in the world doesn't guarantee 100% success!";
 	}
 	mes "Too bad.";

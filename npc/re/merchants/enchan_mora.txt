@@ -765,7 +765,7 @@ L_Socket:
 		} else if (.@equip_card[1] == 0 && .@allowed_slot < 2) {
 			set .@slot,2;
 			mes "[Artifact Researcher]";
-			mes "Let's start the third enhancement. I can give the best stats at this stage but remember, ^990000there is now a chance for it to fail, or for previous enhancements to be erased^000000. Continue?";
+			mes "Let's start the third enhancement. I can give the best stats at this stage but remember, ^990000there is now a higher chance for it to fail^000000. Previous enhancements won't be affected. Continue?";
 		} else {
 			mes "[Artifact Researcher]";
 			mes "This artifact has been strengthened to the limit. Further enhancement is impossible at its current state.";
@@ -1080,6 +1080,10 @@ L_Socket:
 			mes "Well I guess I was wrong...";
 			close;
 		}
+
+		// metaling: a failure never erases earlier enhancements
+		if (.@enchant == 0)
+			set .@enchant,9;
 
 		// anti-hack
 		if (callfunc("F_IsEquipIDHack", .@part, .@equip_id) ||
@@ -1589,7 +1593,7 @@ mora,105,176,4	script	Master Tailor#pa0829	509,{
 		mes "So if you have with you an army padding mended to your liking, put it in a safe place and come back.";
 		next;
 		mes "[Master Tailor]";
-		mes "And another thing - once I fail to add art to it, it becomes unusable... you'll need to buy a new one in that case.";
+		mes "And another thing - if I fail to add art to it, the coins are gone... but your army padding will be fine.";
 		next;
 		switch(select("Come on, what's the rush?:Okay! Let's do it!!")) {
 		case 1:

@@ -1279,7 +1279,7 @@ mal_in01,22,113,3	script	Aver De Dosh#cos_ect	4_WHITETIGER,{
 	}
 	mes "^FF0000   !!! Caution !!!^000000";
 	mes "^ff0000This upgrade can fail.^000000";
-	mes "^ff0000If the item already has an enchant, it will be reset and only the costume will be returned.^000000";
+	mes "^ff0000If it fails, only the enchant stone is lost. If it succeeds, any existing enchant is replaced.^000000";
 	mes "^FF0000Are you sure about upgrading this item?^000000";
 	next;
 	if (select( "Yes.", "No." ) == 2) {
@@ -1293,8 +1293,8 @@ mal_in01,22,113,3	script	Aver De Dosh#cos_ect	4_WHITETIGER,{
 	if (callfunc("F_IsEquipIDHack", .@part, .@equip_id) || callfunc("F_IsEquipCardHack", .@part, .@card[0], .@card[1], .@card[2], .@card[3]) || callfunc("F_IsEquipRefineHack", .@part, .@equip_refine))
 		close;
 
-	delequip .@part;
 	if (rand(1,100) < 51) {
+		delequip .@part;
 		mes "[Aver De Dosh]";
 		mes "Wow... Elegance!!";
 		mes "This is perfect... Wow!";
@@ -1305,7 +1305,7 @@ mal_in01,22,113,3	script	Aver De Dosh#cos_ect	4_WHITETIGER,{
 		mes "History is known for failure...";
 		mes "Just like the history of fashion...";
 		mes "Sorry...to disappoint you..~ LoL.";
-		.@card[.@slot] = 0;
+		close; // metaling: the costume and its enchant are kept
 	}
 	getitem2 .@equip_id,1,1,.@equip_refine,0,.@card[0],.@card[1],.@card[2],.@card[3];
 	close;
@@ -1438,7 +1438,7 @@ mal_in01,20,107,3	script	Lace La Zard#cos_ect	4_FROG,{
 	}
 	mes "^FF0000   !!! Caution !!!^000000";
 	mes "^ff0000This upgrade can fail.^000000";
-	mes "^ff0000If the item already has an enchant, it will be reset and only the " + .@data$[.@s+2] + " will be returned.^000000";
+	mes "^ff0000If it fails, only the enchant stone is lost. If it succeeds, any existing enchant is replaced.^000000";
 	mes "^ff0000Are you sure about upgrading this item?^000000";
 	next;
 	if (select( "Yes.", "No." ) == 2) {
@@ -1452,8 +1452,8 @@ mal_in01,20,107,3	script	Lace La Zard#cos_ect	4_FROG,{
 		close;
 
 	delitem .@id, 1;
-	delequip .@part;
 	if (rand(100) < 50) {
+		delequip .@part;
 		mes "[Lace La Zard]";
 		mes "Beautiful!!";
 		mes "Did I really made this myself?!!!";
@@ -1463,7 +1463,7 @@ mal_in01,20,107,3	script	Lace La Zard#cos_ect	4_FROG,{
 		mes "[Lace La Zard]";
 		mes "Oh no!";
 		mes "Crash!!!!! I cannot show this failure to the world!!!";
-		.@card[0] = 0;
+		close; // metaling: the costume and its enchant are kept
 	}
 	getitem2 .@equip_id,1,1,.@equip_refine,0,.@card[0],.@card[1],.@card[2],.@card[3];
 	close;

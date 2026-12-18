@@ -693,7 +693,7 @@ lhz_dun_n,134,265,2	script	Wandering Mind#JCv2	4_CENERE,{
 			case 29102:	// Steel2Lv
 			case 29112:	// Mercy2Lv
 			case 29707:	// Tenacity2Lv
-				mes "3rd... level... reinforcement?... If you succeed... you will... gain... much stronger powers... but if you fail... you'll lose the powers... that you've gathered... so far...";
+				mes "3rd... level... reinforcement?... If you succeed... you will... gain... much stronger powers... but if you fail... you'll lose the fragments... that you've gathered... so far...";
 				.@requirement = 40;
 				.@enchant_level = 2;
 				.@enchant_rate = 50;
@@ -705,7 +705,7 @@ lhz_dun_n,134,265,2	script	Wandering Mind#JCv2	4_CENERE,{
 			case 29103:	// Steel3Lv
 			case 29113:	// Mercy3Lv
 			case 29708:	// Tenacity3Lv
-				mes "4th... level... reinforcement?... If you succeed... you will... gain... much stronger powers... but if you fail... you'll lose the powers... that you've gathered... so far...";
+				mes "4th... level... reinforcement?... If you succeed... you will... gain... much stronger powers... but if you fail... you'll lose the fragments... that you've gathered... so far...";
 				.@requirement = 50;
 				.@enchant_level = 3;
 				.@enchant_rate = 35;
@@ -824,7 +824,7 @@ lhz_dun_n,134,265,2	script	Wandering Mind#JCv2	4_CENERE,{
 		}
 		mes "[Wandering Mind]";
 		mes "Krr.. hehe... It's... the power of the grudge... I think... this power... is strong... enough to...";
-		mes "^FF0000*Equipment smelting level, card, equipment loss doesn't occur. However, the enchantment level may be downgraded, depending on the success or failure.*^000000";
+		mes "^FF0000*Equipment smelting level, card, equipment and enchantment level loss doesn't occur, even if it fails.*^000000";
 		next;
 		if (select( "Perform the enchantment.", "Do not perform the enchantment." ) == 2) {
 			mes "[Wandering Mind]";
@@ -901,8 +901,14 @@ lhz_dun_n,134,265,2	script	Wandering Mind#JCv2	4_CENERE,{
 			// enchant leveling
 			if (.@enchant_rate > rand(100))
 				.@level_dt = 1;
-			else
-				.@level_dt = -1;
+			else {
+				// metaling: a failure keeps the enchantment level
+				specialeffect2 EF_SUI_EXPLOSION;
+				mes "[Wandering Mind]";
+				mes "K..aargh...!! The power of the grudge... was driven... into a frenzy... However... fortunately... your power... is still... stable...";
+				mes "^FF0000*The enchantment has failed. The enchantment level stays the same.*^000000";
+				close;
+			}
 			.@enchant_level += .@level_dt;
 			.@card[1] += .@level_dt;
 			if ((.@card[1] < 29061 || .@card[1] > 29120) && (.@card[1] < 29706 || .@card[1] > 29715)) {

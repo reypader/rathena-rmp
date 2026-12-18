@@ -116,7 +116,7 @@ itemmall,29,71,3	script	Devil Enchant Master#prq	63,{
 			mes "This equipment has been enchanted! You need to initialize first before you want to enchant it again.";
 			close;
 		}
-		mes "The enchant process might fail, and ^ff0000it will reduce partial refine level^000000, but the slotted card and weapon will not be broken! Are you sure you want to continue?";
+		mes "The enchant process might fail, and ^ff0000the Enchant Book will be used up^000000, but the refine level, the slotted card and the weapon will not be affected! Are you sure you want to continue?";
 		next;
 		if (select("Next time!:Start now!") == 1) {
 			mes "[Devil Enchant Master]";
@@ -222,8 +222,8 @@ itemmall,29,71,3	script	Devil Enchant Master#prq	63,{
 		if (.@enchant == 0) {
 			specialeffect EF_SHIELDCHARGE;
 			mes "Oh! Unbelievable!! It failed!! Please come again!";
-			set .@lost_refine, rand(0,.@equip_refine);
-			set .@equip_refine, .@equip_refine - .@lost_refine;
+			delitem 6484,1; //Enchant_Book
+			close; // metaling: the refine level is kept
 		} else {
 			specialeffect EF_REPAIRWEAPON;
 			mes "The slot ^9900004^000000 has been enchanted!";
@@ -239,12 +239,6 @@ itemmall,29,71,3	script	Devil Enchant Master#prq	63,{
 
 //		GetNonSlotItemSock2 .@equip_refine .@equip_id .@equip_card[0] .@equip_card[1] .@equip_card[2] .@enchant
 		getitem2 .@equip_id,1,1,.@equip_refine,0,.@equip_card[0],.@equip_card[1],.@equip_card[2],.@enchant;
-
-		if (.@lost_refine) {
-			next;
-			mes "[Devil Enchant Master]";
-			mes "The failure has reduced the refine by "+callfunc("F_InsertPlural",.@lost_refine,"level")+"! Don't be depressed!";
-		}
 		close;
 	} else if (.@select == 2) {
 		if (Zeny < 100000) {

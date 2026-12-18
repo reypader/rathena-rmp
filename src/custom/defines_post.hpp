@@ -19,4 +19,7 @@
 /// Used in clif.cpp (refine and grade windows), script.cpp (failedrefitem) and skill.cpp (Upgrade Weapon).
 #define METALING_NO_REFINE_BREAK
 
+/// A failed refine with HD ore does not lower the refine level either. Used in status.cpp (refine database).
+#define METALING_NO_HD_DOWNGRADE
+
 #endif /* CONFIG_CUSTOM_DEFINES_POST_HPP */

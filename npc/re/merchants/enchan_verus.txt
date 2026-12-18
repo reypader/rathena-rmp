@@ -243,7 +243,7 @@ verus04,71,106,5	script	Mass Charleston#2	4_F_CHARLESTON01,{
 			mes "I'll be Upgrading the second ability. The existing Upgrade level and cards will not be damaged.";
 			next;
 			mes "[Mass Charleston]";
-			mes "Though there is a slight chance of failure, in which case the existing Upgrade level will be reset. What would you like to do?";
+			mes "Though there is a slight chance of failure, in which case only the materials are lost. What would you like to do?";
 			next;
 			if (select( "I'll come back later.", "Continue." ) == 1) {
 				mes "[Mass Charleston]";
@@ -254,7 +254,7 @@ verus04,71,106,5	script	Mass Charleston#2	4_F_CHARLESTON01,{
 		else if (.@card[1] < 1 && .@max_slot < 2) {
 			.@slot = 2;
 			mes "[Mass Charleston]";
-			mes "I'll be Upgrading the 3rd ability. This highest Upgrade stage incurs a chance of ^990000failing or resetting the existing Upgrade level.^000000 Do you want to continue?";
+			mes "I'll be Upgrading the 3rd ability. This highest Upgrade stage incurs a ^990000higher chance of failing.^000000 Do you want to continue?";
 			next;
 			if (select( "I'll come back later.", "Continue." ) == 1) {
 				mes "[Mass Charleston]";
@@ -718,6 +718,9 @@ verus04,71,106,5	script	Mass Charleston#2	4_F_CHARLESTON01,{
 			mes "An unknown error has occurred.";
 			close3;
 		}
+		// metaling: a failure never resets the existing upgrades
+		if (.@en_name == 0)
+			.@en_name = 9;
 		if (Zeny < 100000 || countitem(6752) < 1) {
 			mes "[Mass Charleston]";
 			mes "Things needed for commodity upgrades seem inadequate!";

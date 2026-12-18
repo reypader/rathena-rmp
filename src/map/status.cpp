@@ -387,6 +387,12 @@ uint64 RefineDatabase::parseBodyNode( const ryml::NodeRef& node ){
 								}
 							}
 
+#ifdef METALING_NO_HD_DOWNGRADE // metaling: HD ore failures keep the refine level
+							if( index == REFINE_COST_HD ){
+								cost->downgrade_amount = 0;
+							}
+#endif
+
 							if( !cost_exists ){
 								level_info->costs[index] = cost;
 							}
