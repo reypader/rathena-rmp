@@ -176,7 +176,7 @@ OnEvent02:
 	sleep2 3000;
 	mapannounce 'map$,"Est : Echo's reception is not smooth. Re-transmit the message.",bc_map,0x00EEEE;
 	sleep2 10000;
-	mapannounce 'map$,"Alpha : It's an ambush! Current coordinates are are Oscar Sierra 9...@$%**!",bc_map,0xCCCC00;
+	mapannounce 'map$,"Alpha : It's an ambush! Current coordinates are Oscar Sierra 9...@$%**!",bc_map,0xCCCC00;
 	sleep2 6000;
 	mapannounce 'map$,"Est : Alpha retransmit your coordinates. Alpha!!! Please respond!!.",bc_map,0x00EEEE;
 	sleep2 6000;
@@ -359,7 +359,7 @@ OnTimer10000:
 	mes "Krrr. I guess you're not someone of Regenschirm. Can you move aside, I have something to say to that person.";
 	next;
 	cutin "",255;
-	mes "^0000FFThe mutant who's life is running out is trying to say something.^000000";
+	mes "^0000FFThe mutant whose life is running out is trying to say something.^000000";
 	close;
 }
 
@@ -473,7 +473,7 @@ OnTimer10000:
 1@os_a,187,195,5	script	Operation Officer#171_osd	4_M_ILYA,{
 	if (isbegin_quest(12454) == 1) {
 		mes "[Operation Officer]";
-		mes "You've dealt with a CP7 Mutant by yourself... did the battle went well?";
+		mes "You've dealt with a CP7 Mutant by yourself... did the battle go well?";
 		next;
 		mes "[Operation Officer]";
 		mes "Here are the supplies and experience given to the troops that joined the operation. Take it.";
@@ -567,9 +567,9 @@ OnEvent01:
 OnEvent03:
 	mapannounce 'map$,"Operation Officer : We received a precaution within this area.",bc_map,0x00EEEE;
 	sleep 6000;
-	mapannounce 'map$,"Operation Officer : A mutant labeled with A013 is a independent mutant unrelated to its base.",bc_map,0x00EEEE;
+	mapannounce 'map$,"Operation Officer : A mutant labeled with A013 is an independent mutant unrelated to its base.",bc_map,0x00EEEE;
 	sleep 6000;
-	mapannounce 'map$,"Operation Officer : It is said that it's combat ability is stronger than of ordinary mutants, avoid combat unless you are willing to fight.",bc_map,0x00EEEE;
+	mapannounce 'map$,"Operation Officer : It is said that its combat ability is stronger than of ordinary mutants, avoid combat unless you are willing to fight.",bc_map,0x00EEEE;
 	initnpctimer;
 	end;
 

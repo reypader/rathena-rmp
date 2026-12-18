@@ -113,7 +113,7 @@ glast_01,212,273,4	script	Hugin's Magician#pa0829	1_F_01,{
 		mes "You can keep obtain ^0000FFCoagulated Spell^000000 through your travel times.";
 		next;
 		mes "[Hugin's Magician]";
-		mes "I can enchant your Temporal Boots items depands on the amount of that item. ^0000FFNot normal type boots^000000. Only possible for those 6 expanded version boots.";
+		mes "I can enchant your Temporal Boots items depends on the amount of that item. ^0000FFNot normal type boots^000000. Only possible for those 6 expanded version boots.";
 		next;
 		mes "[Hugin's Magician]";
 		mes "But, once you put a socket into the item, you cannot enchant it. Make sure to remember that.";
@@ -361,7 +361,7 @@ glast_01,184,283,4	script	Dark magic master#pa082	1_F_01,{
 	next;
 	if (select( "How does the enchanting work?", "Give effect to my Temporal Boots" ) == 1) {
 		mes "[Dark magic master]";
-		mes "You should ask Hugin's magic master all the basic things. I want deeper conversation about enchating work.";
+		mes "You should ask Hugin's magic master all the basic things. I want deeper conversation about enchanting work.";
 		next;
 		mes "[Dark magic master]";
 		mes "I need 4 items. ^0000ff" + callfunc("F_InsertComma",.@cost_zeny) + ", " + getitemname(.@polluted_id) + ", " + getitemname(.@coagulated_id) + ", Temporal Boots(Socket) Series^000000. If you don't have any of these, I cannot help you.";
@@ -535,7 +535,7 @@ glast_01,216,292,5	script	Portrait collector#0002	4_M_OILMAN,{
 	.@khalitzburg_card = 4609;	// Khaliz_Knightage_Card
 
 	mes "[Portrait collector]";
-	mes "I have been collecting portraits for an year already. Now it's time to show people my collection.";
+	mes "I have been collecting portraits for a year already. Now it's time to show people my collection.";
 	next;
 	mes "[Portrait collector]";
 	mes "Hey, do you have a lot of " + getitemname(.@polluted_id) + " or " + getitemname(.@coagulated_id) + "? If so, why don't you trade a nice portrait that I have?";

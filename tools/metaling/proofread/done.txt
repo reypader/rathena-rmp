@@ -361,3 +361,14 @@ npc/quests/obb_quest.txt
 npc/re/instances/OctopusCave.txt
 npc/quests/okolnir.txt
 npc/merchants/old_pharmacist.txt
+npc/re/instances/OldGlastHeim.txt
+npc/re/merchants/OldGlastHeim_merchants.txt
+npc/instances/OrcsMemory.txt
+npc/re/instances/OsOccupation.txt
+npc/jobs/2-2a/Paladin.txt
+npc/quests/partyrelay.txt
+npc/guild/payg_cas01.txt
+npc/guild/payg_cas02.txt
+npc/guild/payg_cas03.txt
+npc/guild/payg_cas04.txt
+npc/guild/payg_cas05.txt

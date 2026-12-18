@@ -1401,7 +1401,7 @@ OnTouch_:
 	monster .@map$,.@x,.@y, "Corrupted Palace Guard", 2468,1, .@event$;
 	monster .@map$,.@x,.@y, "Archer of Death", 2469,1, .@event$;
 	monster .@map$,.@x,.@y, "Corrupted Abysmal Knight", 2470,1, .@event$;
-	monster .@map$,.@x,.@y, "Suffered Khalitzburg", 2471,1, .@event$;
+	monster .@map$,.@x,.@y, "Suffering Khalitzburg", 2471,1, .@event$;
 	monster .@map$,.@x,.@y, "Bloody Knight", 2472,1, .@event$;
 	initnpctimer;
 	end;
@@ -1514,15 +1514,15 @@ OnStart:
 	monster 'map_name$[1],237,158, "Corrupted Abysmal Knight",2470,1, .@label$;
 	monster 'map_name$[1],206,159, "Corrupted Abysmal Knight",2470,1, .@label$;
 	monster 'map_name$[1],172,120, "Corrupted Abysmal Knight",2470,1, .@label$;
-	monster 'map_name$[1],226, 30, "Suffered Khalitzburg",2471,1, .@label$;
-	monster 'map_name$[1],226, 38, "Suffered Khalitzburg",2471,1, .@label$;
-	monster 'map_name$[1],228, 29, "Suffered Khalitzburg",2471,1, .@label$;
-	monster 'map_name$[1],226, 63, "Suffered Khalitzburg",2471,1, .@label$;
-	monster 'map_name$[1],268,137, "Suffered Khalitzburg",2471,1, .@label$;
-	monster 'map_name$[1],263,138, "Suffered Khalitzburg",2471,1, .@label$;
-	monster 'map_name$[1],259,138, "Suffered Khalitzburg",2471,1, .@label$;
-	monster 'map_name$[1],259,138, "Suffered Khalitzburg",2471,1, .@label$;
-	monster 'map_name$[1],187,121, "Suffered Khalitzburg",2471,1, .@label$;
+	monster 'map_name$[1],226, 30, "Suffering Khalitzburg",2471,1, .@label$;
+	monster 'map_name$[1],226, 38, "Suffering Khalitzburg",2471,1, .@label$;
+	monster 'map_name$[1],228, 29, "Suffering Khalitzburg",2471,1, .@label$;
+	monster 'map_name$[1],226, 63, "Suffering Khalitzburg",2471,1, .@label$;
+	monster 'map_name$[1],268,137, "Suffering Khalitzburg",2471,1, .@label$;
+	monster 'map_name$[1],263,138, "Suffering Khalitzburg",2471,1, .@label$;
+	monster 'map_name$[1],259,138, "Suffering Khalitzburg",2471,1, .@label$;
+	monster 'map_name$[1],259,138, "Suffering Khalitzburg",2471,1, .@label$;
+	monster 'map_name$[1],187,121, "Suffering Khalitzburg",2471,1, .@label$;
 	monster 'map_name$[1],265, 52, "Bloody Knight",2472,1, .@label$;
 	monster 'map_name$[1],265, 55, "Bloody Knight",2472,1, .@label$; 
 	monster 'map_name$[1],264, 79, "Bloody Knight",2472,1, .@label$; 
@@ -1930,7 +1930,7 @@ OnTimer5000:
 		break;
 	case 8:
 		donpcevent instance_npcname("Varmundt's Ghost#Buff3") + "::OnEvent";
-		areamonster 'map_name$[1],140,220,175,255,"Suffered Khalitzburg",2471,6, instance_npcname("#ghmemorialmob08") + "::OnMobDead";
+		areamonster 'map_name$[1],140,220,175,255,"Suffering Khalitzburg",2471,6, instance_npcname("#ghmemorialmob08") + "::OnMobDead";
 		break;
 	case 7:
 		donpcevent instance_npcname("Varmundt's Ghost#Buff3") + "::OnEvent";
@@ -2067,7 +2067,7 @@ OnTimer10000:
 	next;
 	if (select("Let me look around more:Please let me out") == 1) {
 		mes "[Hugin]";
-		mes "Really? This place will be break down soon. Please look around quickly.";
+		mes "Really? This place will break down soon. Please look around quickly.";
 		close;
 	}
 	close2;

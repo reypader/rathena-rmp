@@ -39,7 +39,7 @@ payon,103,113,3	script	Ledrion#payon::RelayLedrion	109,{
 	if ((countitem(7741) > 0) && .@partyleader == true && (getcharid(2) > 0) && (.@partymembercount > 5)) {
 		mes "[Ledrion]";
 		mes "Ah, you've brought the";
-		mes "last ticket from Rospii.";
+		mes "last ticket from Lospii.";
 		mes "Now I'm convinced that";
 		mes "you and your group really";
 		mes "work well together. Good";
@@ -126,7 +126,7 @@ payon,103,113,3	script	Ledrion#payon::RelayLedrion	109,{
 		mes "of the trials, okay? Here's";
 		mes "a little reward for your";
 		mes "effort thus far, and the";
-		mes "nineth ticket for your guild.";
+		mes "ninth ticket for your guild.";
 		delitem 7737,1; //Mission_Certificate8
 		set party_relay,23;
 		getitem 603,3; //Old_Blue_Box
@@ -1347,7 +1347,7 @@ payon,83,327,3	script	Gatan#payon::RelayGatan	86,{
 		mes "Ah, very nice!";
 		mes "Now please give this";
 		mes "ticket to the Thief Class";
-		mes "member of the your group,";
+		mes "member of your group,";
 		mes "and ask him to deliver";
 		mes "it to Bafhail. Easy, right?";
 		next;
@@ -2124,7 +2124,7 @@ payon,204,221,3	script	Bafhail#payon::RelayBafhail	731,{
 		mes "[Bafhail]";
 		mes "^4D4DFF10 Dark Masks^000000,";
 		mes "^4D4DFF10 Dokebi Horns^000000, and";
-		mes "^4D4DFF10 PecoPeco Feathers^000000.";
+		mes "^4D4DFF10 Peco Peco Feathers^000000.";
 		mes "I'll be here waiting for";
 		mes "you during the hours";
 		mes "I just described, okay?";
@@ -2149,7 +2149,7 @@ payon,204,221,3	script	Bafhail#payon::RelayBafhail	731,{
 		mes "[Bafhail]";
 		mes "^4D4DFF10 Dark Masks^000000,";
 		mes "^4D4DFF10 Dokebi Horns^000000, and";
-		mes "^4D4DFF10 PecoPeco Feathers^000000.";
+		mes "^4D4DFF10 Peco Peco Feathers^000000.";
 		next;
 		delitem 7735,1; //Mission_Certificate6
 		set party_relay,18;
