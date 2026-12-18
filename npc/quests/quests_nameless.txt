@@ -210,7 +210,7 @@ ra_in01,308,59,1	script	Waiter#pc	930,{
 		mes "Welcome to";
 		mes "Rachel's Palate, one";
 		mes "of Rachel's finest and";
-		mes "most exquisite restraunts.";
+		mes "most exquisite restaurants.";
 		if (aru_monas < 6) {
 			close;
 		}
@@ -261,7 +261,7 @@ ra_in01,301,50,3	script	Normal-Looking Man	927,{
 	mes "I love the food in";
 	mes "this restaurant!";
 	mes "They don't serve";
-	mes "anything this this";
+	mes "anything this";
 	mes "good anywhere else!";
 	close;
 }
@@ -393,7 +393,7 @@ OnTouch:
 		mes "Out of the corner of my eye,";
 		mes "I saw him bringing in his";
 		mes "catch for the day, Veins";
-		mes "Golden Strip Stickleback!";
+		mes "Golden Stripe Stickleback!";
 		mes "I bought all of his fish";
 		mes "right then and there.";
 		next;
@@ -1198,7 +1198,7 @@ nameless_i,259,218,3	script	Larjes#Aru	97,{
 	if (aru_monas < 18) {
 		mes "[Larjes]";
 		mes "I don't like this place.";
-		mes "You'd be better be careful";
+		mes "You'd better be careful";
 		mes "around here with those weird";
 		mes "creatures running around.";
 		close;
@@ -1214,13 +1214,13 @@ nameless_i,259,218,3	script	Larjes#Aru	97,{
 		next;
 		if(select("Yes:No")==1) {
 			mes "[Larjes]";
-			mes "Alight, let's go.";
+			mes "Alright, let's go.";
 			close2;
 			warp "ve_fild07",130,130;
 			end;
 		}
 		mes "[Larjes]";
-		mes "Alright, but becareful.";
+		mes "Alright, but be careful.";
 		mes "Those creatures almost";
 		mes "got you once, you know.";
 		close;
@@ -1265,7 +1265,7 @@ nameless_n,259,218,3	script	Larjes#Boat1	97,{
 				end;
 			case 2:
 				mes "[Larjes]";
-				mes "Alright, but becareful.";
+				mes "Alright, but be careful.";
 				mes "Those creatures almost";
 				mes "got you once, you know.";
 				close;
@@ -1273,7 +1273,7 @@ nameless_n,259,218,3	script	Larjes#Boat1	97,{
 		} else {
 			mes "[Larjes]";
 			mes "I don't believe it...";
-			mes "That guy was Tristam III?!";
+			mes "That guy was Tristan III?!";
 			mes "This explains a lot, I suppose.";
 			mes "I'll report this along with the";
 			mes "voucher. So Arunafeltz was";
@@ -1310,7 +1310,7 @@ nameless_n,259,218,3	script	Larjes#Boat1	97,{
 		end;
 	case 2:
 		mes "[Larjes]";
-		mes "Alright, but becareful.";
+		mes "Alright, but be careful.";
 		mes "Those creatures almost";
 		mes "got you once, you know.";
 		close;
@@ -1693,7 +1693,7 @@ ra_temple,165,57,5	script	Niren#ss	915,{
 				mes "[Niren]";
 				mes "Hmm, this sounds really";
 				mes "bad. This is tragic, especially";
-				mes "we kept so many important";
+				mes "since we kept so many important";
 				mes "people over there. I'll request";
 				mes "to dispatch troops there right";
 				mes "away. Something must be done.";
@@ -1783,7 +1783,7 @@ ra_temple,165,57,5	script	Niren#ss	915,{
 			mes "creatures, even humans!";
 			mes "And Zhed and I... Could do";
 			mes "nothing but pray to Freya.";
-			mes "Only war can this this chaos!";
+			mes "Only war can end this chaos!";
 			next;
 			mes "[High Priestess Niren]";
 			mes "We need to start all";
@@ -1983,7 +1983,7 @@ ra_temple,165,57,5	script	Niren#ss	915,{
 			next;
 			mes "[High Priestess Niren]";
 			mes "Yes, they've been by her";
-			mes "side twenty-fours a day.";
+			mes "side twenty-four hours a day.";
 			mes "It's been like that for years.";
 			next;
 			emotion ET_KEK;
@@ -2085,7 +2085,7 @@ ra_temple,165,57,5	script	Niren#ss	915,{
 				mes "[High Priestess Niren]";
 				mes "Perfect! This forgery is";
 				mes "so well done, I'm sure";
-				mes "that even Vildt won't be";
+				mes "that even Vildt won't";
 				mes "know if he wrote it or not.";
 				next;
 				mes "[High Priestess Niren]";
@@ -2094,7 +2094,7 @@ ra_temple,165,57,5	script	Niren#ss	915,{
 				mes "send the priests and followers";
 				mes "on vacation. Then me and Zhed";
 				mes "can talk to the pope without";
-				mes "any unecessary interruptions.";
+				mes "any unnecessary interruptions.";
 				next;
 				mes "[High Priestess Niren]";
 				mes "I really don't want to burden";
@@ -2279,7 +2279,7 @@ moc_ruins,77,167,4	script	Foreign Merchant#aru1	880,5,5,{
 			mes "[Foreign Merchant]";
 			mes "I... I just told you.";
 			mes "I heard that Morocc is";
-			mes "full customers willing to";
+			mes "full of customers willing to";
 			mes "buy things at premium prices.";
 			mes "Ugh, but it's a burning hell!";
 			next;
@@ -2325,7 +2325,7 @@ moc_ruins,77,167,4	script	Foreign Merchant#aru1	880,5,5,{
 			mes "*Pant Pant*";
 			mes "*Sweat*";
 			next;
-			switch(select("Give Fruit Wine:Quietly Watch Him")) {
+			switch(select("Give Morocc Fruit Wine:Quietly Watch Him")) {
 			case 1:
 				mes "[Foreign Merchant]";
 				mes "Oh, thank you! This";
@@ -3796,7 +3796,7 @@ cmd_fild01,55,160,0	script	Heap of Earth	844,{
 		mes "[Dorian]";
 		mes "I am Inventor Dorian,";
 		mes "and I welcome you to my";
-		mes "workship. All I create is";
+		mes "workshop. All I create is";
 		mes "infused with art's essence~";
 		mes "So... How may I assist you?";
 		next;
@@ -3805,7 +3805,7 @@ cmd_fild01,55,160,0	script	Heap of Earth	844,{
 			mes "[Dorian]";
 			mes "Magic Dryer? No, no, no.";
 			mes "That, my friend, is my";
-			mes "Mystic Heater de Elegance.";
+			mes "Mystic Dryer de Elegance.";
 			mes "Don't disgrace my creation";
 			mes "like that. What, pray tell,";
 			mes "do you need to dry?";
@@ -3874,7 +3874,7 @@ cmd_fild01,55,160,0	script	Heap of Earth	844,{
 					mes "Hm. Well then, let me";
 					mes "ask you this: what is the";
 					mes "main theory by which the";
-					mes "Mystic Heater de Elegance";
+					mes "Mystic Dryer de Elegance";
 					mes "operates? Hmm? Well?";
 					next;
 					input .@input$;
@@ -4027,7 +4027,7 @@ cmd_fild01,55,160,0	script	Heap of Earth	844,{
 		case 3:
 			mes "[Dorian]";
 			mes "I don't have enough";
-			mes "time for trivel, so";
+			mes "time for drivel, so";
 			mes "please leave me to my";
 			mes "artistic endeavors and";
 			mes "bother me no longer.";
@@ -4373,7 +4373,7 @@ OnTouch:
 				}
 				else if ((.@engine == 1) && (.@bolt_suc < 1)) {
 					mes "^3355FFYou need to tighten";
-					mes "the scren before you can";
+					mes "the screw before you can";
 					mes "start the engine safely.";
 					next;
 				}
@@ -4572,7 +4572,7 @@ OnTouch:
 							close;
 						case 4:
 							if (.@green >= 0) {
-								mes "^3355FFPzzzzz Pzzzz*^000000";
+								mes "^3355FF*Pzzzzz Pzzzz*^000000";
 								mes "^3355FF*Clang...!*^000000";
 								next;
 								mes "^3355FFThe machine's";
@@ -4659,7 +4659,7 @@ moc_ruins,152,147,5	script	Ibrahim	732,3,3,{
 		mes "[Ibrahim]";
 		mes "You're carrying too much";
 		mes "stuff with you. Dump it";
-		mes "in Kafra Storge, sell it,";
+		mes "in Kafra Storage, sell it,";
 		mes "drop it, whatever, before";
 		mes "you come talk to me, okay?";
 		close;
@@ -4677,7 +4677,7 @@ moc_ruins,152,147,5	script	Ibrahim	732,3,3,{
 	if ((diamond_edq == 14) && (BaseLevel > 65)) {
 		mes "[Ibrahim]";
 		mes "" + strcharinfo(0) + ", right?";
-		mes "Don't be too suprised.";
+		mes "Don't be too surprised.";
 		mes "I've heard of you here";
 		mes "and there. Heh heh~!";
 		next;
@@ -4941,7 +4941,7 @@ moc_ruins,152,147,5	script	Ibrahim	732,3,3,{
 		mes "How about the jewel?";
 		mes "Did you retrieve it?";
 		next;
-		select("Give Diamond of Destruction");
+		select("Give Diamond of Ruin");
 		mes "[Ibrahim]";
 		mes "Oh! Great! So it was";
 		mes "in the Z Gang's hideout?";
@@ -5030,9 +5030,9 @@ moc_ruins,152,147,5	script	Ibrahim	732,3,3,{
 					next;
 					mes "[Ibrahim]";
 					mes "You already met several";
-					mes "renown jewelers while";
+					mes "renowned jewelers while";
 					mes "you were looking for the";
-					mes "dimaond. Why don't you ask";
+					mes "diamond. Why don't you ask";
 					mes "them if they'll buy that";
 					mes "Unlucky Emerald from you?";
 					set jewel_nd,1;
@@ -5048,7 +5048,7 @@ moc_ruins,152,147,5	script	Ibrahim	732,3,3,{
 					next;
 					mes "[Ibrahim]";
 					mes "This man is an antique";
-					mes "appraiser, an specialist in";
+					mes "appraiser, a specialist in";
 					mes "ancient artifacts and treasure.";
 					mes "I highly recommend consulting";
 					mes "him since he's been invaluable";
@@ -5213,7 +5213,7 @@ alberta,102,80,3	script	Jhonnita	86,{
 			mes "wouldn't appreciate its true";
 			mes "value. I wanted it so badly,";
 			mes "but that Ibrahim was much";
-			mes "luckier that I was...";
+			mes "luckier than I was...";
 			next;
 			mes "[Jhonnita]";
 			mes "It makes me so upset to";
@@ -5483,7 +5483,7 @@ geffen,128,153,3	script	Leblo	883,{
 		next;
 		emotion ET_HUK, playerattached();
 		mes "[Leblo]";
-		mes "Don't be so suprised:";
+		mes "Don't be so surprised:";
 		mes "word travels fast in the";
 		mes "jewel industry. Well, if you";
 		mes "want to learn more, you'll";
@@ -5715,7 +5715,7 @@ payon_in03,167,149,3	script	Wola	75,2,2,{
 		mes "[" + strcharinfo(0) + "]";
 		mes "I... I don't know";
 		mes "what you're talking";
-		mes "about. I'm just wanted";
+		mes "about. I just wanted";
 		mes "to talk to Doctor Wola.";
 		next;
 		mes "[Wola]";
@@ -5889,7 +5889,7 @@ payon_in03,167,149,3	script	Wola	75,2,2,{
 				mes "you didn't like him much...";
 				next;
 				mes "[Wola]";
-				mes "What are saying?";
+				mes "What are you saying?";
 				mes "I'm a doctor: we're duty";
 				mes "bound to heal everyone we can!";
 				mes "That's not to say that some";
@@ -6128,7 +6128,7 @@ in_rogue,366,46,3	script	Rogue Investigator	828,{
 			else {
 				mes "[Investigator]";
 				mes "Aw, what am I gonna";
-				mes "do if my boss askes to";
+				mes "do if my boss asks to";
 				mes "see the money? We've got";
 				mes "to make this bribe authentic!";
 				close;
@@ -6202,7 +6202,7 @@ in_rogue,366,46,3	script	Rogue Investigator	828,{
 				mes "Hey, this isn't enough";
 				mes "money. I thought people";
 				mes "in your job made more";
-				mes "zeny than this everyday!";
+				mes "zeny than this every day!";
 				close;
 			}
 		case 2:
@@ -6515,7 +6515,7 @@ prontera,148,326,3	script	Chief Officer#edq	734,{
 		mes "listed in the Wanted notice?";
 		mes "I'm sorry, but you're not";
 		mes "ready for that kind of task...";
-		mes "But I encourge you to train!";
+		mes "But I encourage you to train!";
 		mes "Thank you.";
 		close;
 	}
@@ -6554,7 +6554,7 @@ prontera,148,326,3	script	Chief Officer#edq	734,{
 			mes "[Chief Officer]";
 			mes "You wanted to know more";
 			mes "about the Z Gang members?";
-			mes "I don'tknow much about them,";
+			mes "I don't know much about them,";
 			mes "but I can divulge what";
 			mes "little I've heard.";
 			next;
@@ -6740,7 +6740,7 @@ prt_in,168,18,1	script	Valdes	65,2,2,{
 			mes "Heh, I just ran out of wine!";
 			mes "Gimme, um, ^0000FFMorocc Fruit Wine^000000!";
 			mes "5 bottles! Then... Maybe...";
-			mes "I'll tell you want you really";
+			mes "I'll tell you what you really";
 			mes "wanna know. Heh heh~ ^666666*Hic!*^000000";
 			changequest 3120,3121;
 			set zdan_edq,3;
@@ -7201,7 +7201,7 @@ in_rogue,359,116,3	script	Marybell	747,{
 		mes "the informer carrying this";
 		mes "letter, but he just vanished";
 		mes "during the chase... Like, by";
-		mes "magic, I guess. So we don't";
+		mes "magic, I guess. So we don't know";
 		mes "the hideout's exact place.";
 		next;
 		mes "[Marybell]";
@@ -7349,7 +7349,7 @@ payon,244,62,3	script	Moonho Ahn	897,{
 			mes "wrong, then it's a victory";
 			mes "for the coin shaker. ";
 			next;
-			mes "[Moohno Ahn]";
+			mes "[Moonho Ahn]";
 			mes "We each take turns,";
 			mes "switching roles.";
 			mes "If it's your turn to";
@@ -7795,7 +7795,7 @@ payon,244,62,3	script	Moonho Ahn	897,{
 			mes "wrong, then it's a victory";
 			mes "for the coin shaker. ";
 			next;
-			mes "[Moohno Ahn]";
+			mes "[Moonho Ahn]";
 			mes "We each take turns,";
 			mes "switching roles.";
 			mes "If it's your turn to";
@@ -8125,7 +8125,7 @@ moc_ruins,90,67,3	script	Suspicious Man#1	4W_M_03,4,4,{
 			next;
 			mes "[" + strcharinfo(0) + "]";
 			mes "You know what?";
-			mes "Never mind. I'm won't";
+			mes "Never mind. I won't";
 			mes "take you to be jailed by";
 			mes "the Prontera Knights.";
 			mes "I'll drop you off";
@@ -9112,7 +9112,7 @@ morocc,143,63,3	script	Ragged Man#nd	929,{
 						mes "[Ragged Man]";
 						mes "Remember that hidden";
 						mes "treasure I was looking for?";
-						mes "There's a rumor that it's";
+						mes "There's a rumor that its";
 						mes "location has finally been";
 						mes "confirmed. Why don't you";
 						mes "try finding it for yourself?";
@@ -9183,14 +9183,14 @@ morocc,143,63,3	script	Ragged Man#nd	929,{
 				mes "[Ragged Man]";
 				mes "Remember that hidden";
 				mes "treasure I was looking for?";
-				mes "There's a rumor that it's";
+				mes "There's a rumor that its";
 				mes "location has finally been";
 				mes "confirmed. Why don't you";
 				mes "try finding it for yourself?";
 				next;
 				mes "[Ragged Man]";
 				mes "I'd rather that it end up in";
-				mes "he hands of someone like";
+				mes "the hands of someone like";
 				mes "you than a rival treasure";
 				mes "hunter. This hunter that";
 				mes "stays north in town apparently confirmed the treasure's location.";
@@ -9704,7 +9704,7 @@ comodo,339,224,3	script	Man in Hiding#nd	881,{
 			if (treasure_nd == 7) {
 				mes "^3355FFYou received a torn";
 				mes "document that reads";
-				mes "''^FF0000Seseame]^000000.''";
+				mes "''^FF0000Sesame]^000000.''";
 				set treasure_nd,10;
 				next;
 			}
@@ -9956,7 +9956,7 @@ moc_fild18,108,116,0	script	#treasure	844,{
 	}
 	else if (treasure_nd == 11) {
 		if (zdan_edq > 0) {
-			mes "^3355FFSomone must have";
+			mes "^3355FFSomeone must have";
 			mes "checked the treasure";
 			mes "site after you left:";
 			mes "whoever it was left";
@@ -10134,7 +10134,7 @@ alberta_in,70,109,5	script	Shaman	788,{
 		mes "[Shaman]";
 		mes "The spiritual realm is";
 		mes "the source of my sorcery.";
-		mes "Do not understimate the";
+		mes "Do not underestimate the";
 		mes "power of the spirits!";
 		close;
 	}
@@ -10160,7 +10160,7 @@ alberta_in,70,109,5	script	Shaman	788,{
 		mes "imperative that you give me";
 		mes "500,000 zeny immediately";
 		mes "so that I can comfort their";
-		mes "souls before they wreck";
+		mes "souls before they wreak";
 		mes "havoc on your life!";
 		next;
 		select("Actually, I have a Cursed Jewel.");
@@ -10364,7 +10364,7 @@ alberta_in,70,109,5	script	Shaman	788,{
 			mes "He's... He's just been in";
 			mes "a fight? I can smell...";
 			mes "His bloodlust. I can't tell";
-			mes "if he cursed the jewel of";
+			mes "if he cursed the jewel or";
 			mes "if he's another victim...";
 			next;
 			mes "[Shaman]";
@@ -10561,7 +10561,7 @@ yuno_in04,38,48,3	script	Archeologist	55,{
 		mes "Oh, I've heard about you";
 		mes "from that antique appraiser";
 		mes "in Comodo... You're the one";
-		mes "that dig up the Unlucky";
+		mes "that dug up the Unlucky";
 		mes "Emerald, right? Would";
 		mes "you mind if I take a look?";
 		next;
@@ -10659,7 +10659,7 @@ yuno_in04,38,48,3	script	Archeologist	55,{
 		mes "people with huge debts to";
 		mes "kill themselves, or for";
 		mes "warriors to perish while";
-		mes "fighting Cobolds. Still...";
+		mes "fighting Kobolds. Still...";
 		mes "I'll see what I can learn.";
 		next;
 		mes "[Archeologist]";
@@ -10684,7 +10684,7 @@ yuno_in04,38,48,3	script	Archeologist	55,{
 		mes "[Archeologist]";
 		mes "What's interesting is that";
 		mes "the warrior you keep talking";
-		mes "about wasn't killed by Cobolds";
+		mes "about wasn't killed by Kobolds";
 		mes "at all, according to what this";
 		mes "guy wrote. Let's see...";
 		mes "Ah, it's over here.";
@@ -10782,14 +10782,14 @@ prontera,140,304,5	script	Old Soldier	901,{
 			next;
 			mes "[Retired Soldier]";
 			mes "We received a report about";
-			mes "a Cobold threat, so we were";
+			mes "a Kobold threat, so we were";
 			mes "dispatched to the fields";
 			mes "west of Geffen. But the";
 			mes "battle was over once we";
 			mes "arrived. We were too late.";
 			next;
 			mes "[Retired Soldier]";
-			mes "All the Cobolds were slain,";
+			mes "All the Kobolds were slain,";
 			mes "but... There was one warrior";
 			mes "left, covered in blood. When";
 			mes "he saw us, he just started";
@@ -10825,7 +10825,7 @@ prontera,140,304,5	script	Old Soldier	901,{
 		mes "[Retired Soldier]";
 		mes "I don't regret that we";
 		mes "had to kill that warrior.";
-		mes "We did had we had to";
+		mes "We did what we had to";
 		mes "back in those days.";
 		close;
 	}
@@ -11072,7 +11072,7 @@ gef_fild08,182,185,0	script	The Wanderer	739,{
 			mes "world's greatest warrior.";
 			mes "I had that emerald on me";
 			mes "when we encountered a huge";
-			mes "group of vicious Cobolds.";
+			mes "group of vicious Kobolds.";
 			next;
 			mes "[The Wanderer]";
 			mes "No matter how many";
@@ -11099,11 +11099,11 @@ gef_fild08,182,185,0	script	The Wanderer	739,{
 	else if (jewel_nd == 22) {
 		mes "[The Wanderer]";
 		mes "You again? Why do you still";
-		mes "hold the jewel?! Didn't I just";
+		mes "hold the jewel?! Didn't I just tell you";
 		mes "what happened to me and";
 		mes "my comrades! We all died";
 		mes "that day, that day the";
-		mes "Cobolds overpowered us!";
+		mes "Kobolds overpowered us!";
 		next;
 		mes "[The Wanderer]";
 		mes "Just let me return";
@@ -11118,7 +11118,7 @@ gef_fild08,182,185,0	script	The Wanderer	739,{
 		mes "is it you want from me?";
 		mes "Can't you leave me alone?";
 		next;
-		select("Were you really killed by Cobolds?");
+		select("Were you really killed by Kobolds?");
 		mes "[The Wanderer]";
 		mes "Argh! What is it you're";
 		mes "trying to say?! Leave now!";
@@ -11134,7 +11134,7 @@ gef_fild08,182,185,0	script	The Wanderer	739,{
 		mes "to return to this plane...";
 		mes "What is it this time?";
 		next;
-		select("You weren't killed by Cobolds, were you?");
+		select("You weren't killed by Kobolds, were you?");
 		mes "[The Wanderer]";
 		mes "How many times must I tell";
 		mes "you? Are you saying that";
@@ -11163,7 +11163,7 @@ gef_fild08,182,185,0	script	The Wanderer	739,{
 				mes "[The Wanderer]";
 				mes "It's a little hazy...";
 				mes "I... We tried to kill as";
-				mes "many Cobolds as we ";
+				mes "many Kobolds as we ";
 				mes "could... Everyone was...";
 				mes "Everyone was dead.";
 				mes "Everyone but me.";
@@ -11171,7 +11171,7 @@ gef_fild08,182,185,0	script	The Wanderer	739,{
 				mes "[The Wanderer]";
 				mes "I was all alone.";
 				mes "We killed all the";
-				mes "Cobolds, but I was...";
+				mes "Kobolds, but I was...";
 				mes "Then... The next thing...";
 				mes "I was covered in blood.";
 				mes "Then, something appeared?";
@@ -11187,14 +11187,14 @@ gef_fild08,182,185,0	script	The Wanderer	739,{
 		mes "[The Wanderer]";
 		mes "I was killed... No, wait.";
 		mes "I survived the battle with";
-		mes "the Cobolds. Then, some";
+		mes "the Kobolds. Then, some";
 		mes "coward killed me from";
 		mes "behind, and stole my";
 		mes "emerald. That must be it!";
 		next;
 		select("How did your comrades die?");
 		mes "[The Wanderer]";
-		mes "The Cobolds killed them!";
+		mes "The Kobolds killed them!";
 		mes "I was too weak to protect";
 		mes "my comrades. Too weak...";
 		mes "When I came back to my";
@@ -11245,7 +11245,7 @@ gef_fild08,182,185,0	script	The Wanderer	739,{
 				mes "[The Wanderer]";
 				mes "It's a little hazy...";
 				mes "I... We tried to kill as";
-				mes "many Cobolds as we ";
+				mes "many Kobolds as we ";
 				mes "could... Everyone was...";
 				mes "Everyone was dead.";
 				mes "Everyone but me.";
@@ -11253,7 +11253,7 @@ gef_fild08,182,185,0	script	The Wanderer	739,{
 				mes "[The Wanderer]";
 				mes "I was all alone.";
 				mes "We killed all the";
-				mes "Cobolds, but I was...";
+				mes "Kobolds, but I was...";
 				mes "Then... The next thing...";
 				mes "I was covered in blood.";
 				mes "Then, something appeared?";
@@ -11269,14 +11269,14 @@ gef_fild08,182,185,0	script	The Wanderer	739,{
 		mes "[The Wanderer]";
 		mes "I was killed... No, wait.";
 		mes "I survived the battle with";
-		mes "the Cobolds. Then, some";
+		mes "the Kobolds. Then, some";
 		mes "coward killed me from";
 		mes "behind, and stole my";
 		mes "emerald. That must be it!";
 		next;
 		select("How did your comrades die?");
 		mes "[The Wanderer]";
-		mes "The Cobolds killed them!";
+		mes "The Kobolds killed them!";
 		mes "I was too weak to protect";
 		mes "my comrades. Too weak...";
 		mes "When I came back to my";
@@ -11313,7 +11313,7 @@ gef_fild08,182,185,0	script	The Wanderer	739,{
 		next;
 		select("How did your comrades die?");
 		mes "[The Wanderer]";
-		mes "The Cobolds killed them!";
+		mes "The Kobolds killed them!";
 		mes "I was too weak to protect";
 		mes "my comrades. Too weak...";
 		mes "When I came back to my";
@@ -11480,7 +11480,7 @@ in_rogue,355,28,5	script	Rogue Agent	118,{
 		mes "Take a load off, put";
 		mes "your extra stuff in";
 		mes "Kafra Storage: that's";
-		mes "what's it's for~";
+		mes "what it's for~";
 		close;
 	}
 	if (rumour_nd == 0) {
@@ -11681,7 +11681,7 @@ aldebaran,114,56,5	script	Rogue Agent#nd0	828,{
 		mes "Listen, I'm working on";
 		mes "an important assignment";
 		mes "for the Rogue Guild.";
-		mes "Would let lemme alone";
+		mes "Would you lemme alone";
 		mes "so I can do what I gotta?";
 		close;
 	}
@@ -11699,13 +11699,13 @@ aldebaran,114,56,5	script	Rogue Agent#nd0	828,{
 			mes "They've been telling";
 			mes "people there's gonna be";
 			mes "a war comin', but... It";
-			mes "seems like a load of huey.";
+			mes "seems like a load of hooey.";
 			mes "The Z Gang's captured so";
 			mes "the rumor'll just die out...";
 			next;
 			mes "[Agent]";
 			mes "Do me a favor, and";
-			mes "get this report over";
+			mes "get this report over to";
 			mes "the agent in Geffen?";
 			mes "Thanks, I'd appreciate it.";
 			next;
@@ -11733,12 +11733,12 @@ aldebaran,114,56,5	script	Rogue Agent#nd0	828,{
 			mes "I'm not sure who, but";
 			mes "someone's probably just";
 			mes "spreading this rumor to";
-			mes "get people to panick.";
+			mes "get people to panic.";
 			mes "It's kinda workin', though...";
 			next;
 			mes "[Agent]";
 			mes "Do me a favor, and";
-			mes "get this report over";
+			mes "get this report over to";
 			mes "the agent in Geffen?";
 			mes "Thanks, I'd appreciate it.";
 			next;
@@ -11854,14 +11854,14 @@ geffen,91,36,5	script	Rogue Guild Agent#nd1	828,{
 			mes "^FF00001 Golden Hair^000000,";
 			mes "^FF00001 Little Evil Horn^000000,";
 			mes "^FF00001 Horseshoe^000000, and";
-			mes "^FF00001 Jack O' Pumpkin^000000.";
+			mes "^FF00001 Jack o' Pumpkin^000000.";
 			mes "That oughta do it.";
 			next;
 			mes "[Rogue Guild Agent]";
 			mes "We just need to get";
 			mes "a little concrete proof";
 			mes "so that the people can";
-			mes "calm down, and not panick.";
+			mes "calm down, and not panic.";
 			mes "Hurry it up before a riot";
 			mes "breaks out or somethin'.";
 			set rumour_nd,5;
@@ -11933,7 +11933,7 @@ geffen,91,36,5	script	Rogue Guild Agent#nd1	828,{
 			mes "^FF00001 Golden Hair^000000,";
 			mes "^FF00001 Little Evil Horn^000000,";
 			mes "^FF00001 Horseshoe^000000, and";
-			mes "^FF00001 Jack O' Pumpkin^000000.";
+			mes "^FF00001 Jack o' Pumpkin^000000.";
 			mes "Don't forget this time!";
 			close;
 		}
@@ -11979,14 +11979,14 @@ geffen,91,36,5	script	Rogue Guild Agent#nd1	828,{
 			mes "^FF00001 Golden Hair^000000,";
 			mes "^FF00001 Little Evil Horn^000000,";
 			mes "^FF00001 Horseshoe^000000, and";
-			mes "^FF00001 Jack O' Pumpkin^000000.";
+			mes "^FF00001 Jack o' Pumpkin^000000.";
 			mes "That oughta do it.";
 			next;
 			mes "[Rogue Guild Agent]";
 			mes "We just need to get";
 			mes "a little concrete proof";
 			mes "so that the people can";
-			mes "calm down, and not panick.";
+			mes "calm down, and not panic.";
 			mes "Hurry it up before a riot";
 			mes "breaks out or somethin'.";
 			set rumour_nd,5;
@@ -12014,14 +12014,14 @@ geffen,91,36,5	script	Rogue Guild Agent#nd1	828,{
 			mes "^FF00001 Golden Hair^000000,";
 			mes "^FF00001 Little Evil Horn^000000,";
 			mes "^FF00001 Horseshoe^000000, and";
-			mes "^FF00001 Jack O' Pumpkin^000000.";
+			mes "^FF00001 Jack o' Pumpkin^000000.";
 			mes "That oughta do it.";
 			next;
 			mes "[Rogue Guild Agent]";
 			mes "We just need to get";
 			mes "a little concrete proof";
 			mes "so that the people can";
-			mes "calm down, and not panick.";
+			mes "calm down, and not panic.";
 			mes "Hurry it up before a riot";
 			mes "breaks out or somethin'.";
 			set rumour_nd,26;
@@ -12092,7 +12092,7 @@ geffen,91,36,5	script	Rogue Guild Agent#nd1	828,{
 				mes "^FF00001 Golden Hair^000000,";
 				mes "^FF00001 Little Evil Horn^000000,";
 				mes "^FF00001 Horseshoe^000000, and";
-				mes "^FF00001 Jack O' Pumpkin^000000.";
+				mes "^FF00001 Jack o' Pumpkin^000000.";
 				mes "Don't forget this time!";
 				close;
 			}
@@ -12153,7 +12153,7 @@ geffen,91,36,5	script	Rogue Guild Agent#nd1	828,{
 				mes "^FF00001 Golden Hair^000000,";
 				mes "^FF00001 Little Evil Horn^000000,";
 				mes "^FF00001 Horseshoe^000000, and";
-				mes "^FF00001 Jack O' Pumpkin^000000.";
+				mes "^FF00001 Jack o' Pumpkin^000000.";
 				mes "Don't forget this time!";
 			}
 		}
@@ -12172,7 +12172,7 @@ geffen,91,36,5	script	Rogue Guild Agent#nd1	828,{
 			mes "[Agent]";
 			mes "Keep up the good work!";
 			mes "With guys like you on";
-			mes "our side, the Z Gang'll";
+			mes "our side, the Z Gang'll be";
 			mes "caught sooner than later.";
 		}
 		close;
@@ -12205,7 +12205,7 @@ payon,209,44,5	script	Rogue Guild Agent#nd2	828,{
 		mes "[Agent]";
 		mes "Nothin', huh?";
 		mes "Guess you should";
-		mes "be talking a Rogue";
+		mes "be talking to a Rogue";
 		mes "agent in one of the";
 		mes "other towns.";
 		emotion ET_ANGER;
@@ -12374,7 +12374,7 @@ payon,209,44,5	script	Rogue Guild Agent#nd2	828,{
 		mes "[Agent]";
 		mes "Hey, you're back!";
 		mes "You're much quicker";
-		mes "that I thought you'd be~";
+		mes "than I thought you'd be~";
 		next;
 		if (countitem(511) > 0) {
 			delitem 511,1; //Green_Herb
@@ -12400,7 +12400,7 @@ payon,209,44,5	script	Rogue Guild Agent#nd2	828,{
 		mes "[Agent]";
 		mes "Hey, you're back!";
 		mes "You're much quicker";
-		mes "that I thought you'd be~";
+		mes "than I thought you'd be~";
 		next;
 		if (countitem(507) > 0) {
 			if (countitem(511) > 0) {
@@ -12661,7 +12661,7 @@ payon,209,44,5	script	Rogue Guild Agent#nd2	828,{
 		mes "if I'm a bit of a hassle";
 		mes "to work with. I might lack";
 		mes "book smarts, but I make";
-		mes "up for it some with my saavy.";
+		mes "up for it some with my savvy.";
 		close;
 	}
 }
@@ -12737,9 +12737,9 @@ comodo,233,199,5	script	Rogue Guild Agent#nd3	810,{
 			mes "I'm pretty sure the, uh,";
 			mes "perp is wearing a mask to";
 			mes "fool people into thinkin'";
-			mes "fhe's monster. This means...";
+			mes "he's a monster. This means...";
 			mes "Your mission is to bring";
-			mes "me some monsters masks.";
+			mes "me some monster masks.";
 			next;
 			mes "[Agent]";
 			mes "Heh...";
@@ -12960,7 +12960,7 @@ morocc,116,39,3	script	Rogue Guild Agent#nd4	779,{
 	}
 	else if ((rumour_nd > 1) && (rumour_nd < 20)) {
 		mes "[Agent]";
-		mes "Ahhh, what'd I do";
+		mes "Ahhh, what I'd do";
 		mes "for a nice jug of";
 		mes "frosty beer now~";
 		mes "...What?";

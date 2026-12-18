@@ -337,3 +337,4 @@ npc/quests/quests_morocc.txt
 npc/re/quests/quests_morocc.txt
 npc/re/guides/guides_morroc.txt
 npc/quests/quests_moscovia.txt
+npc/quests/quests_nameless.txt
