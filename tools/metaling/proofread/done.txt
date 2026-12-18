@@ -273,3 +273,11 @@ npc/re/kafras/Kafra_Teleportation_Services.txt  # wave 7
 npc/kafras/kafras.txt  # wave 7
 npc/re/kafras/kafras.txt  # wave 7
 npc/quests/kiel_hyre_quest.txt  # wave 7
+npc/re/jobs/2e/kagerou_oboro.txt  # wave 7
+npc/jobs/2-1/knight.txt  # wave 7
+npc/quests/skills/knight_skills.txt  # wave 7
+npc/merchants/kunai_maker.txt  # wave 7
+npc/battleground/kvm/kvm01.txt  # wave 7
+npc/battleground/kvm/kvm02.txt  # wave 7
+npc/battleground/kvm/kvm03.txt  # wave 7
+npc/battleground/kvm/kvm_enter.txt  # wave 7

@@ -37,7 +37,7 @@ prt_in,85,99,3	script	Knight#kabuto	734,{
 			mes "Ah, I see that you've";
 			mes "made tremendous progress";
 			mes "in your pursuit of strength.";
-			mes "Transcendance is no small";
+			mes "Transcendence is no small";
 			mes "feat, and it is a great honor";
 			mes "to achieve Lord Knight rank.";
 			next;
@@ -217,7 +217,7 @@ prt_in,85,99,3	script	Knight#kabuto	734,{
 			next;
 			mes "[Essofeit]";
 			mes "It's so disheartening...";
-			mes "I don't why we're Knights";
+			mes "I don't know why we're Knights";
 			mes "or what we're training for.";
 			mes "When I was your age, well,";
 			mes "I wanted to risk my life and";
@@ -241,7 +241,7 @@ prt_in,85,99,3	script	Knight#kabuto	734,{
 		}
 		if (KNGT_SK == 1) {
 			mes "[Essofeit]";
-			mes "Hm, why don't take a";
+			mes "Hm, why don't you take a";
 			mes "tour of the 7th Division";
 			mes "and see the attitude of my";
 			mes "comrades for yourself? You'll";
@@ -262,7 +262,7 @@ prt_in,85,99,3	script	Knight#kabuto	734,{
 			mes "May I ask which division";
 			mes "you are from? Ah, you're";
 			mes "a Knight that's been granted";
-			mes "royal permisson to journey";
+			mes "royal permission to journey";
 			mes "as you please. That must be";
 			mes "great, the freedom you have.";
 			next;
@@ -334,7 +334,7 @@ OnTouch:
 	}
 	mes "^3355FFThis group of Knights";
 	mes "appear to be undergoing";
-	mes "so pretty grueling training,";
+	mes "some pretty grueling training,";
 	mes "judging from the wailing pitch";
 	mes "of their battle screams.^000000";
 	close;
@@ -430,7 +430,7 @@ prontera,73,357,5	script	Knight#drake	734,{
 		close;
 	}
 	mes "[A Knight]";
-	mes "Maybe I'm not not so good";
+	mes "Maybe I'm not so good";
 	mes "at fighting or defending the";
 	mes "weak, but this Knight position";
 	mes "is a pretty good job. Working";
@@ -479,7 +479,7 @@ prontera,66,358,5	script	Knight#gattack	733,{
 		mes "Essofeit? He can't";
 		mes "just skip daily training,";
 		mes "even if he has the distinction";
-		mes "of killing countless ^FF0000Mystcases^000000";
+		mes "of killing countless ^FF0000Myst Cases^000000";
 		mes "and ^FF0000Obeaunes^000000 in his time.";
 		next;
 		mes "[Gatack]";

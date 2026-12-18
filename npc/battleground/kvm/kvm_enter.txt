@@ -86,7 +86,7 @@ bat_room,167,178,5	script	Guillaume Knight#kvm	417,{
 		next;
 		mes "[Guillaume Knight]";
 		mes "Therefore, to select the best adventurers, we are holding the KVM.";
-		mes "We exspect responses from many adventurers.";
+		mes "We expect responses from many adventurers.";
 		next;
 		mes "[Guillaume Knight]";
 		mes "And we will give them rewards for their participation!";
@@ -204,7 +204,7 @@ bat_room,167,121,1	script	Croix Knight#kvm	413,{
 		next;
 		mes "[Croix Knight]";
 		mes "Therefore, to select the best adventurers, we are holding the KVM.";
-		mes "We exspect responses from many adventurers.";
+		mes "We expect responses from many adventurers.";
 		next;
 		mes "[Croix Knight]";
 		mes "And we will give them rewards for their participation!";

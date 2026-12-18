@@ -241,7 +241,7 @@ job_ko,25,115,4	script	Old Man#ko	588,{
 			next;
 			percentheal -99,0;
 			mes "Pow!!";
-			mes "^1A95E6You lose conscience with the great impact.^000000";
+			mes "^1A95E6You lose consciousness with the great impact.^000000";
 			close2;
 			warp "amatsu",147,136;
 			end;
@@ -568,7 +568,7 @@ job_ko,25,115,4	script	Old Man#ko	588,{
 			mes "It is told that the man that earned the loyalty of the two warriors was a humorous person.";
 			next;
 			mes "[Leader Gion]";
-			mes "He like the jokes and conversations better than quarrels and he liked women over men.";
+			mes "He liked the jokes and conversations better than quarrels and he liked women over men.";
 			next;
 			mes "[Leader Gion]";
 			mes "Hmm... I don't know why this part of the story was kept alive all these years but this man wanted to bring these two warriors together.";
@@ -657,7 +657,7 @@ job_ko,25,115,4	script	Old Man#ko	588,{
 		mes "The target is a monster called the ^FF0000Clan Secret^000000.";
 		next;
 		mes "[Leader Gion]";
-		mes "You will have to be careful because there are many similiar shaped and named monsters in test site.";
+		mes "You will have to be careful because there are many similar shaped and named monsters in test site.";
 		next;
 		mes "[Leader Gion]";
 		mes "And if you are lucky, there will be others targeting the monster.";
@@ -851,50 +851,50 @@ job_ko,81,124,4	script	Kuuga Gai#ko	730,{
 			switch (.@n[.@i-1]) {
 				case 1: callsub L_Question,"What is the DEX + LUK total for a Job Master?",2,"8:10:12:14"; break;
 				case 2: callsub L_Question,"What is the highest job level for a ninja?",1,"70:50:99:100"; break;
-				case 3: callsub L_Question,"How many skill points do you need to master the Throw Coins skill?",3,"25:30:35:37"; break;
+				case 3: callsub L_Question,"How many skill points do you need to master the Throw Zeny skill?",3,"25:30:35:37"; break;
 				case 4: callsub L_Question,"Which of the following is the correct number of Evasion and effect duration for Mirror Image level 10?",4,"Up to 7 and 200 seconds:Up to 5 and 220 seconds:Up to 6 and 240 seconds:Up to 5 and 240 seconds"; break;
 				case 5: callsub L_Question,"How many skill points do you need to master the Cicada Skin Shedding?",1,"5:3:1:4"; break;
-				case 6: callsub L_Question,"If Dagger Throwing Practice is at 7, how much ATK is added to Shuriken attacks?",2,"18:21:27:30"; break;
+				case 6: callsub L_Question,"If Shuriken Training is at 7, how much ATK is added to Shuriken attacks?",2,"18:21:27:30"; break;
 				case 7: callsub L_Question,"What is the basic attack range for Throw Shuriken?",3,"7 blocks:8 blocks:9 blocks:10 blocks"; break;
 				case 8: callsub L_Question,"What is the maximum moving range of Shadow Leap?",4,"6 blocks:7 blocks:8 blocks:9 blocks"; break;
-				case 9: callsub L_Question,"How much money is used for Throw Coins level 6?",4,"2000-8000:1000-6000:3000-8000:3000-6000"; break;
-				case 10: callsub L_Question,"What is the most important aspect of increasing ATK for the Killing Strike skill?",2,"VIT:MAXHP:INT:MAXSP"; break;
+				case 9: callsub L_Question,"How much money is used for Throw Zeny level 6?",4,"2000-8000:1000-6000:3000-8000:3000-6000"; break;
+				case 10: callsub L_Question,"What is the most important aspect of increasing ATK for the Final Strike skill?",2,"VIT:MAXHP:INT:MAXSP"; break;
 				case 11: callsub L_Question,"What is not the effect you get after reaching the STR status?",3,"Close range attack increase:Weight limit increase:Magic attack increase:Weapon attack increase"; break;
 				case 12: callsub L_Question,"What is not the effect you get after reaching the INT status?",4,"MAXSP increase:MATK increase:Magic damage increase:Staff attack increase"; break;
 				case 13: callsub L_Question,"What is not the effect you get after reaching the DEX status?",2,"Casting time decrease:Evasion increase:Accuracy increase:Long range attack increase"; break;
 				case 14: callsub L_Question,"What is not the effect you get after reaching the AGI status?",1,"Accuracy increase:Flee increase:Attack speed increase:Delay after attack decrease"; break;
 				case 15: callsub L_Question,"What is not the effect you get after reaching the VIT status?",4,"Weapon defense increase:MAXHP increase:Magic defense increase:Attack increase"; break;
 				case 16: callsub L_Question,"What is not the effect you get after reaching the LUK status?",3,"Accuracy increase:Complete evasion increase:Magic damage decrease:Critical rate increase"; break;
-				case 17: callsub L_Question,"You need to equip a card to your shoes to enhance Killing Strike attack. Which of the following is the appropriate card to equip?",2,"Gold Acidus Card:Matyr Card:Odium of Thantos Card:Eddga Card"; break;
-				case 18: callsub L_Question,"You need a catalyst to use ninja skills. Which of the following skills does not need a catalyst?",3,"Blaze Shield:Watery Evasion:Flaming Petals:Snow Flake Draft"; break;
-				case 19: callsub L_Question,"How much does STR/INT go up when Ninja Aura level 5 is used?",2,"4:5:6:7"; break;
+				case 17: callsub L_Question,"You need to equip a card to your shoes to enhance Final Strike attack. Which of the following is the appropriate card to equip?",2,"Gold Acidus Card:Matyr Card:Odium of Thanatos Card:Eddga Card"; break;
+				case 18: callsub L_Question,"You need a catalyst to use ninja skills. Which of the following skills does not need a catalyst?",3,"Crimson Fire Formation:Hidden Water:Crimson Fire Petal:Ice Meteor"; break;
+				case 19: callsub L_Question,"How much does STR/INT go up when Soul level 5 is used?",2,"4:5:6:7"; break;
 				case 20: callsub L_Question,"You are hunting the Orc Warrior. Which Kunai would you use? ",1,"Heat Wave Kunai:Icicle Kunai:Fell Poison Kunai:High Wind Kunai"; break;
 				case 21: callsub L_Question,"Which village is the Ninja Guild located in?",2,"Lutie:Amatsu:Dewata:Comodo"; break;
 				case 22: callsub L_Question,"How do Ninjas get promoted?",3,"By Val Kiwi:By Randgris:None:By Valkyrie"; break;
 				case 23: callsub L_Question,"What was next to me when you first met me?",4,"A cushion:A folding screen:A flowerpot:A brazier"; break;
-				case 24: callsub L_Question,"What is the level of Dagger Throwing Practice you have to reach to learn the Killing Strike skill?",1,"7:5:6:8"; break;
+				case 24: callsub L_Question,"What is the level of Shuriken Training you have to reach to learn the Final Strike skill?",1,"7:5:6:8"; break;
 				case 25: callsub L_Question,"How many hits does a Throw Kunai give to a monster?",2,"2:3:4:5"; break;
-				case 26: callsub L_Question,"When your First Wind is at level 4, what will go with the MATK and range?",3,"MATK400, 8 blocks:MATK500, 7 blocks:MATK500, 8 blocks:MATK400, 7 blocks"; break;
-				case 27: callsub L_Question,"Which of the following skills can't you learn at Dagger Throwing Practice level 7?",4,"Throw Kunai:Throw Huuma Shuriken:Killing Strike:Throw Coins"; break;
-				case 28: callsub L_Question,"What level do you have to be in Dagger Throwing Practice in order to learn the Throw Coins skill?",4,"4:6:8:10"; break;
-				case 29: callsub L_Question,"What is the attack range for the Exploding Dragon?",3,"3*3:4*4:5*5:6*6"; break;
-				case 30: callsub L_Question,"How long is the effect time for the Watery Evasion level 7 skill?",2,"40 seconds:45 seconds:50 seconds:55 seconds"; break;
-				case 31: callsub L_Question,"What is the attack effect for Haze Slasher level 4?",1,"140%:150%:160%:170%"; break;
+				case 26: callsub L_Question,"When your Kamaitachi is at level 4, what will go with the MATK and range?",3,"MATK400, 8 blocks:MATK500, 7 blocks:MATK500, 8 blocks:MATK400, 7 blocks"; break;
+				case 27: callsub L_Question,"Which of the following skills can't you learn at Shuriken Training level 7?",4,"Throw Kunai:Throw Huuma Shuriken:Final Strike:Throw Zeny"; break;
+				case 28: callsub L_Question,"What level do you have to be in Shuriken Training in order to learn the Throw Zeny skill?",4,"4:6:8:10"; break;
+				case 29: callsub L_Question,"What is the attack range for the Raging Fire Dragon?",3,"3*3:4*4:5*5:6*6"; break;
+				case 30: callsub L_Question,"How long is the effect time for the Hidden Water level 7 skill?",2,"40 seconds:45 seconds:50 seconds:55 seconds"; break;
+				case 31: callsub L_Question,"What is the attack effect for Vanishing Slash level 4?",1,"140%:150%:160%:170%"; break;
 				case 32: callsub L_Question,"How much power is in the Huuma Blaze Shuriken weapon?",1,"Fireball 5 , DEX-2:Fireball 5 , DEX-3:Fireball 4 , DEX-2:Fireball 4 , DEX-3"; break;
 				case 33: callsub L_Question,"How much power is in the Murasame weapon?",2,"Human attack 10%:Human critical +10:Demon attack 10%:Demon critical +10"; break;
-				case 34: callsub L_Question,"What is the maximum hit number for Blaze Shield level 10?",3,"7:8:9:10"; break;
-				case 35: callsub L_Question,"What is the property of the Lightning Jolt?",4,"Fire:Water:Ground:Wind"; break;
-				case 36: callsub L_Question,"You are creating a weapon for small monsters. What is the best card to use?",4,"Hydra Card:Minorous Card:Skel Woker Card:Desert Wolf Card"; break;
-				case 37: callsub L_Question,"You are creating a weapon for mid-sized monsters. What is the best card to use?",3,"Hydra Card:Minorous Card:Skel Woker Card:Desert Wolf Card"; break;
-				case 38: callsub L_Question,"You are creating a weapon for huge monsters. What is the best card to use?",2,"Hydra Card:Minorous Card:Skel Woker Card:Desert Wolf Card"; break;
+				case 34: callsub L_Question,"What is the maximum hit number for Crimson Fire Formation level 10?",3,"7:8:9:10"; break;
+				case 35: callsub L_Question,"What is the property of the Lightning Strike of Destruction?",4,"Fire:Water:Ground:Wind"; break;
+				case 36: callsub L_Question,"You are creating a weapon for small monsters. What is the best card to use?",4,"Hydra Card:Minorous Card:Skeleton Worker Card:Desert Wolf Card"; break;
+				case 37: callsub L_Question,"You are creating a weapon for mid-sized monsters. What is the best card to use?",3,"Hydra Card:Minorous Card:Skeleton Worker Card:Desert Wolf Card"; break;
+				case 38: callsub L_Question,"You are creating a weapon for huge monsters. What is the best card to use?",2,"Hydra Card:Minorous Card:Skeleton Worker Card:Desert Wolf Card"; break;
 				case 39: callsub L_Question,"Which NPC promotes you?",1,"Valkyrie:Val Kiwi:Balp Hiri:Elephant"; break;
-				case 40: callsub L_Question,"Which catalyst do you need to use the Blaze Shield skill?",2,"Ice Stone:Flame Stone:Wind Stone:Earth Stone"; break;
-				case 41: callsub L_Question,"Which of the following is not an effect of the Watery Evasion skill?",4,"Movement speed decrease:Waterball availability:Holy Water craftability:VIT decrease"; break;
-				case 42: callsub L_Question,"Which of the following matches are incorrect for skill and property?",3,"Flaming Petals-Fire:Snow Flake Draft-Water:Freezing Spear-Ground:Lightning Jolt-Wind"; break;
-				case 43: callsub L_Question,"Which of the following is the best skill to use when attacking a ground property enemy?",2,"First Wind:Exploding Dragon:Snow Flake Draft:Wind Blade"; break;
-				case 44: callsub L_Question,"Which Ninja Mastery skill level do you need to learn the Exploding Dragon skill?",1,"10:9:8:1"; break;
-				case 45: callsub L_Question,"What is the attack range when you master Flip Tatami?",3,"5:7:3:1"; break;
-				case 46: callsub L_Question,"What weapon cannot be made by the blacksmith Khaibara?",4,"Khukri:Murasame:Hakujin:Humma Wing Shuriken"; break;
+				case 40: callsub L_Question,"Which catalyst do you need to use the Crimson Fire Formation skill?",2,"Ice Stone:Flame Stone:Wind Stone:Earth Stone"; break;
+				case 41: callsub L_Question,"Which of the following is not an effect of the Hidden Water skill?",4,"Movement speed decrease:Waterball availability:Holy Water craftability:VIT decrease"; break;
+				case 42: callsub L_Question,"Which of the following matches are incorrect for skill and property?",3,"Crimson Fire Petal-Fire:Ice Meteor-Water:Spear of Ice-Ground:Lightning Strike of Destruction-Wind"; break;
+				case 43: callsub L_Question,"Which of the following is the best skill to use when attacking a ground property enemy?",2,"Kamaitachi:Raging Fire Dragon:Ice Meteor:Wind Blade"; break;
+				case 44: callsub L_Question,"Which Spirit of the Blade skill level do you need to learn the Raging Fire Dragon skill?",1,"10:9:8:1"; break;
+				case 45: callsub L_Question,"What is the attack range when you master Improvised Defense?",3,"5:7:3:1"; break;
+				case 46: callsub L_Question,"What weapon cannot be made by the blacksmith Khaibara?",4,"Khukri:Murasame:Hakujin:Huuma Wing Shuriken"; break;
 				case 47: callsub L_Question,"Which of the following correctly matches material needed to make a Icicle Kunai?",2,"4 Nimbus Shuriken, 2 Ice Stone:8 Nimbus Shuriken, 2 Ice Stone:2 Nimbus Shuriken, 1 Ice Stone:1 Nimbus Shuriken, 2 Ice Stone"; break;
 				case 48: callsub L_Question,"Which of the following Kunai will give the most damage to the ground property monster, Porcellio?",1,"Heat Wave Kunai:Icicle Kunai:Fell Poison Kunai:High Wind Kunai"; break;
 				case 49: callsub L_Question,"Which of the following blacksmiths do not create ninja items?",2,"Khaibara:Aiku:Tetsu:Toshu"; break;
@@ -1545,7 +1545,7 @@ OnTouch:
 	next;
 	mes "Consume 2 ^FD0260LP^000000 and roll the dice twice.";
 	next;
-	mes "If the sum of the numbers from both dice is lower than 5, move to block 30, if it higher than 5, move to block 19.";
+	mes "If the sum of the numbers from both dice is lower than 5, move to block 30, if it is higher than 5, move to block 19.";
 	next;
 	callfunc "F_KO_Survival_dice2",18;
 	mes "Second dice result is " + @job_ko_dice2 + ".";
@@ -1555,11 +1555,11 @@ OnTouch:
 	set @job_ko_dice1,0;
 	set @job_ko_dice2,0;
 	if (.@dice_sum < 5) {
-		mes "You total is lower than 5. Press Close to move to block 30.";
+		mes "Your total is lower than 5. Press Close to move to block 30.";
 		callfunc "F_KO_Survival_warp",30;
 		end;
 	} else {
-		mes "You total is larger than 5. Press Close to move to block 19.";
+		mes "Your total is larger than 5. Press Close to move to block 19.";
 		callfunc "F_KO_Survival_warp",19;
 		end;
 	}
@@ -1634,13 +1634,13 @@ OnTouch:
 		mes @job_ko_dice1 + " + " + @job_ko_dice2 + " = " + .@dice_sum;
 		set @job_ko_dice1,0;
 		set @job_ko_dice2,0;
-		mes "You total is larger than 8. Please choose a block to move between blocks 25 through 30.";
+		mes "Your total is larger than 8. Please choose a block to move between blocks 25 through 30.";
 		callfunc "F_KO_Survival_warp", select("Move to block 25:Move to block 26:Move to block 27:Move to block 28:Move to block 29:Move to block 30") + 24;
 		end;
 	} else {
 		set @job_ko_dice1,0;
 		set @job_ko_dice2,0;
-		mes "You total is lower than 8. Press Close to move to block 19.";
+		mes "Your total is lower than 8. Press Close to move to block 19.";
 		callfunc "F_KO_Survival_warp",19;
 		end;
 	}
@@ -1667,7 +1667,7 @@ OnTouch:
 			close;
 		case 2:
 			if (rand(1,10) == 4) {
-				mes "Its a wise decision to do nothing.";
+				mes "It's a wise decision to do nothing.";
 				next;
 			} else {
 				mes "Nothing happened. Still need to do something.";
@@ -1802,7 +1802,7 @@ OnTouch:
 			end;
 		}
 	} else {
-		mes "Press Close to move to forward " + .@dice + " blocks.";
+		mes "Press Close to move forward " + .@dice + " blocks.";
 		callfunc "F_KO_Survival_warp", ((.@dice <= 3) ? .@dice + 36 : 40);
 		end;
 	}
@@ -1814,7 +1814,7 @@ job_ko,33,31,4	script	Sight#ko_37	858,1,1,{
 OnTouch:
 	mes "There are tiny letters on the sign.";
 	next;
-	mes "There are only 3 blocks left to the finish line but you can't you go so easily.";
+	mes "There are only 3 blocks left to the finish line but you can't go so easily.";
 	next;
 	mes "If you get 1, 3, or 5, move to the arrival point; if you get 2, 4, or 6, go back to the starting point.";
 	next;
@@ -1987,7 +1987,7 @@ job_ko,127,125,4	script	Red Leopard Joe#ko	730,{
 		mes "I spoke more than I intended to.";
 		next;
 		mes "[Red Leopard Joe]";
-		mes "Did you bring enough ^6848B7Iron Ore, Iron, Steel, Phracon, Emveretaron, Rough Oridecon, and Rough Elunium^000000?";
+		mes "Did you bring enough ^6848B7Iron Ore, Iron, Steel, Phracon, Emveretarcon, Rough Oridecon, and Rough Elunium^000000?";
 		next;
 		mes "[Red Leopard Joe]";
 		mes "Let's now create a new prototype weapon.";
@@ -2020,7 +2020,7 @@ job_ko,127,125,4	script	Red Leopard Joe#ko	730,{
 			mes "Hmm... Is this an Ordinary Huuma?";
 			next;
 			mes "[Red Leopard Joe]";
-			mes "Ahh, Its not an Ordinary Huuma.";
+			mes "Ahh, It's not an Ordinary Huuma.";
 		} else {
 			mes "[Red Leopard Joe]";
 			mes "Ahh, how is it possible? You don't have weapons? Maybe you equipped it?";
@@ -2078,7 +2078,7 @@ job_ko,127,125,4	script	Red Leopard Joe#ko	730,{
 			if (isbegin_quest(5144)) erasequest 5144;
 			erasequest 5145;
 			mes "[Red Leopard Joe]";
-			mes "Well! Lets try to make it again!";
+			mes "Well! Let's try to make it again!";
 			close;
 		}
 		mes "[Red Leopard Joe]";
@@ -2596,7 +2596,7 @@ job_ko,148,46,4	script	Leader Gion#ko2	588,{
 		next;
 		donpcevent "Kuuga Gai#ko2::OnDisable";
 		mes "[Red Leopard Joe]";
-		mes "Puhahaha! Gai is all talk. I know I was know valuable to you than that Gai.";
+		mes "Puhahaha! Gai is all talk. I know I was more valuable to you than that Gai.";
 		next;
 		if (isbegin_quest(5143) == 2) {
 			set .@item,13075; //Kurenai

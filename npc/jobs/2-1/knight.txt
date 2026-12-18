@@ -231,7 +231,7 @@ prt_in,88,101,4	script	Chivalry Captain#knt	56,{
 	else if (KNIGHT_Q == 7) callsub L_Mission,0;
 	else if (KNIGHT_Q == 8) {
 		callsub L_Mission,1;
-		mes "Sir Windor...?";
+		mes "Sir Windsor...?";
 		mes "Who must this";
 		mes "Swordman visit";
 		mes "next?";
@@ -492,7 +492,7 @@ prt_in,75,107,4	script	Sir Andrew#knt	65,{
 			mes "Prontera Chivalry.";
 			next;
 			mes "[Sir Andrew]";
-			mes "You might that you're";
+			mes "You might think that you're";
 			mes "weak right now, but someday";
 			mes "you'll become stronger.";
 			next;
@@ -618,7 +618,7 @@ prt_in,75,107,4	script	Sir Andrew#knt	65,{
 		}
 		if (countitem(.@items[0]) >= .@items[1] && countitem(.@items[2]) >= .@items[3] && countitem(.@items[4]) >= .@items[5] && countitem(.@items[6]) >= .@items[7] && countitem(.@items[8]) >= .@items[9] && countitem(.@items[10]) >= .@items[11]) {
 			mes "[Sir Andrew]";
-			mes "Perfect! We appreciate your effort in gathering these items. Thesee will be used to support the Chivalry's finances.";
+			mes "Perfect! We appreciate your effort in gathering these items. These will be used to support the Chivalry's finances.";
 			next;
 			delitem .@items[0],.@items[1];
 			delitem .@items[2],.@items[3];
@@ -861,9 +861,9 @@ prt_in,71,91,0	script	Sir Siracuse#knt	65,{
 			}
 		}
 		mes "[Sir Siracuse]";
-		mes "A Knight must possess great strength, defense, speed, and the skill to wield a Two-Handed Sword. Which of the following weapons are not affected by the Two Hand Quicken skill?";
+		mes "A Knight must possess great strength, defense, speed, and the skill to wield a Two-Handed Sword. Which of the following weapons are not affected by the Twohand Quicken skill?";
 		next;
-		if (select("Katana:Slayer:Broadsword:Flamberge") != 4) {
+		if (select("Katana:Slayer:Broad Sword:Flamberge") != 4) {
 			set KNIGHT_Q,5;
 			mes "[Sir Siracuse]";
 			mes "Wrong!";
@@ -877,7 +877,7 @@ prt_in,71,91,0	script	Sir Siracuse#knt	65,{
 		mes "[Sir Siracuse]";
 		mes "Good, now let me ask about some skills. Which of the following is not necessary to learn Bowling Bash?";
 		next;
-		if (select("Two Handed Sword Mastery Lv.5:Magnum Break Lv.3:Provoke Lv.10:Bash Lv.10") != 3) {
+		if (select("Two-Handed Sword Mastery Lv.5:Magnum Break Lv.3:Provoke Lv.10:Bash Lv.10") != 3) {
 			set KNIGHT_Q,5;
 			mes "[Sir Siracuse]";
 			mes "Wrong!";
@@ -887,7 +887,7 @@ prt_in,71,91,0	script	Sir Siracuse#knt	65,{
 		mes "[Sir Siracuse]";
 		mes "Knights can also use Spears, unlike other jobs, and have skills related to Spears as well. What skills are not necessary to learn the skill Brandish Spear?";
 		next;
-		if (select("Pierce Lv.5:Spear Stab Lv.3:Spear Boomerang Lv.3:Peco Peco Ride Lv.1") != 3) {
+		if (select("Pierce Lv.5:Spear Stab Lv.3:Spear Boomerang Lv.3:Peco Peco Riding Lv.1") != 3) {
 			set KNIGHT_Q,5;
 			mes "[Sir Siracuse]";
 			mes "Wrong! You need to learn that to learn Brandish Spear! How can you not know about Knights if you want to become one?";
@@ -1388,7 +1388,7 @@ OnEnable:
 	if (!checkre(0)) {
 		set .MyMobs,7;
 		monster "job_knt",147,167,"Goblin Archer",1258,1,"Knight3::OnMyMobDead";
-		monster "job_knt",136,158,"Steam Goblin",1280,1,"Knight3::OnMyMobDead";
+		monster "job_knt",136,158,"Goblin Steamrider",1280,1,"Knight3::OnMyMobDead";
 	}
 	else
 		set .MyMobs,5;
@@ -1972,10 +1972,10 @@ OnEnable:
 	monster "job_knt",143,53,"Chonchon",1011,1,"Timer#knt::OnMyMobDead";
 	monster "job_knt",143,61,"Chonchon",1011,1,"Timer#knt::OnMyMobDead";
 	//These monsters were out of bounds. Adjusted to put them in bounds.
-	monster "job_knt",165,54,"Mushroom",1182,1,"Timer#knt::OnMyMobDead";
-	monster "job_knt",165,57,"Mushroom",1182,1,"Timer#knt::OnMyMobDead";
-	monster "job_knt",122,54,"Mushroom",1182,1,"Timer#knt::OnMyMobDead";
-	monster "job_knt",122,57,"Mushroom",1182,1,"Timer#knt::OnMyMobDead";
+	monster "job_knt",165,54,"Thief Mushroom",1182,1,"Timer#knt::OnMyMobDead";
+	monster "job_knt",165,57,"Thief Mushroom",1182,1,"Timer#knt::OnMyMobDead";
+	monster "job_knt",122,54,"Thief Mushroom",1182,1,"Timer#knt::OnMyMobDead";
+	monster "job_knt",122,57,"Thief Mushroom",1182,1,"Timer#knt::OnMyMobDead";
 	initnpctimer;
 	end;
 
@@ -2195,7 +2195,7 @@ prt_in,87,92,4	script	Sir Gray#knt	119,{
 			mes "But why gain strength?";
 			next;
 			mes "[Sir Gray]";
-			mes "Is it to show off to others? To attain fame? Or do you have a diferent reason? What do you think is so good about gaining strength as a Knight?";
+			mes "Is it to show off to others? To attain fame? Or do you have a different reason? What do you think is so good about gaining strength as a Knight?";
 			next;
 			switch(select("Gain wealth and fame.:I can protect myself.:I can protect others.")) {
 			case 1:
@@ -2291,7 +2291,7 @@ prt_in,87,92,4	script	Sir Gray#knt	119,{
 				set .@knight_t,.@knight_t+5;
 				mes "[Sir Gray]";
 				mes "Oh no...";
-				mes "What you see isn't what really counts. A Swordman may be stronger than a Knight, and even Knight may grow weak if he becomes lazy.";
+				mes "What you see isn't what really counts. A Swordman may be stronger than a Knight, and even a Knight may grow weak if he becomes lazy.";
 				next;
 				break;
 			}
