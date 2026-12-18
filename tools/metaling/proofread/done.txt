@@ -316,3 +316,10 @@ npc/cities/manuk.txt  # wave 8
 npc/other/marriage.txt  # wave 8
 npc/re/instances/MazeofOz.txt  # wave 8
 npc/re/jobs/3-1/mechanic.txt  # wave 8
+npc/quests/seals/megingard_seal.txt  # wave 8
+npc/other/mercenary_rent.txt  # wave 8
+npc/re/jobs/1-1/merchant.txt  # wave 8
+npc/merchants/milk_trader.txt  # wave 8
+npc/re/jobs/3-2/minstrel.txt  # wave 8
+npc/re/guild/mission_main.txt  # wave 8
+npc/quests/seals/mjolnir_seal.txt  # wave 8

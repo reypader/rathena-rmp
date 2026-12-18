@@ -106,7 +106,7 @@ alberta,196,133,4	script	Bard#job_min	486,{
 			mes "Umm...";
 			next;
 			mes "[Karian]";
-			mes "If you are interested, why don't help me find out where ^f57d7d'Maestro Song'^000000 is?";
+			mes "If you are interested, why don't you help me find out where ^f57d7d'Maestro Song'^000000 is?";
 			next;
 			if(select("Ok.:No.") == 2) {
 				mes "["+strcharinfo(0)+"]";
@@ -298,7 +298,7 @@ prontera,140,331,6	script	Glasses-wearing Man	883,{
 		changequest 11136,11137;
 		close;
 	} else if (job_min == 3) {
-		mes "It would better to ask the ^f57d7dwoman standing in front of the tool shop^000000.";
+		mes "It would be better to ask the ^f57d7dwoman standing in front of the tool shop^000000.";
 		close;
 	}
 	mes "100 hit songs!!";
@@ -613,7 +613,7 @@ hu_in01,361,103,3	script	Tone-deaf person	995,{
 		next;
 		mes "[Tone-deaf person]";
 		mes "Rummaging rummaging.";
-		mes "Browsing browsing .";
+		mes "Browsing browsing.";
 		set job_min,8;
 		close;
 	} else if (job_min == 8) {

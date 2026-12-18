@@ -266,7 +266,7 @@ OnInit:
 	setarray .npcname$[0],
 		"[Altir]","[Alshine]","[Denev]","[Tarazed]","[Mirah]","[Almark]","[Becrux]","[Acrux]";
 	setarray .region$[0],
-		"Valkyrie Realm","Greenwood Lake","Britoria","Luina","Valfreyja","Nidhoggur","Kafragarten","Gloria";
+		"Valkyrie Realm","Greenwood Lake","Britoniah","Luina","Valfreyja","Nidhoggur","Kafragarten","Gloria";
 	setarray .weekday[0], // Day of the week. 0 = Sunday, 6 = Saturday.
 		0,0,0,0,0,0,6,6;
 	setarray .start_time[0],
@@ -338,7 +338,7 @@ OnInit:
 				mes "Hunt down 30 or more of all 3 types of Abyss Kobolds.";
 				break;
 			case 7527:
-				mes "^4d4dffYou should kill furious 'Pyuriel' and warrior 'Lora'.^000000";
+				mes "^4d4dffYou should kill furious 'Pyuriel' and warrior 'Laura'.^000000";
 				return 1;
 			case 7528:
 				mes "^4d4dffHunt 50 or more of Giant Hornets and Ancient Worms, respectively.^000000";
@@ -353,7 +353,7 @@ OnInit:
 				mes "^4d4dffHunt 50 or more Zombie Masters and Wraith Deads, respectively.^000000";
 				break;
 			case 7532:
-				mes "^4d4dffHunt 50 GLD_DARK_SHADOW, 20 GLD_DARK_FRAME, and 20 GLD_DARK_PRIEST monsters.^000000";
+				mes "^4d4dffHunt 50 Dark Shadow, 20 Dark Frame, and 20 Dark Priest monsters.^000000";
 				break;
 			case 7533:
 				mes "They are ^4d4dff'Kades' and 'Rudo' who wander around the dead's hill.^000000";
@@ -365,10 +365,10 @@ OnInit:
 				mes "^4d4dffHunt 45 or more Skeleton General, 20 or more Am Mut and 25 or more Gajomart, respectively.^000000";
 				break;
 			case 7536:
-				mes "^4d4dffThey are Old Empire's General 'Daehyon' and Guard 'Soheon'.^000000";
+				mes "^4d4dffThey are Old Empire's General 'Daehyun' and Guard 'Soheon'.^000000";
 				return 1;
 			case 7537:
-				mes "^4d4dffHunt 50 or more Hell Apocalypse and Zakudam, respectively.^000000";
+				mes "^4d4dffHunt 50 or more Hell Vesper and Zakudam, respectively.^000000";
 				break;
 			case 7538:
 				mes "^4d4dffHunt 35 or more Heavy Metaling and Cobalt Mineral, respectively.^000000";

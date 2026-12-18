@@ -234,7 +234,7 @@ prontera,124,297,3	script	Tialfi	706,{
 					next;
 					mes "[Tialfi]";
 					mes "I should be able to give you";
-					mes "one of our family heirlooms if you can bring be 50 Rough Oridecons and 50 Rough Eluniums.";
+					mes "one of our family heirlooms if you can bring me 50 Rough Oridecons and 50 Rough Eluniums.";
 					next;
 					mes "[Tialfi]";
 					mes "You don't have to do that if you don't want to. But it seems our family heirlooms would be more useful to an adventurer such as yourself...";
@@ -301,7 +301,7 @@ prontera,124,297,3	script	Tialfi	706,{
 				next;
 				mes "[Tialfi]";
 				mes "In this dream, I traveled";
-				mes "with Thor to Jotunnheim, land of giants. During our journey, he told me many interesting stories about gods and heroes.";
+				mes "with Thor to Jotunheim, land of giants. During our journey, he told me many interesting stories about gods and heroes.";
 				next;
 				mes "[Tialfi]";
 				mes "Of course, I can't remember everything clearly, but it was truly fantastic.";
@@ -383,7 +383,7 @@ prt_fild01,196,47,3	script	Roskva	703,{
 		mes "can be found to the East.";
 		next;
 		mes "[Roskva]";
-		mes "Travel in a clock wise direction around Midgard and seek out the other Dwarves in order. Your final destination will be to the North.";
+		mes "Travel in a clockwise direction around Midgard and seek out the other Dwarves in order. Your final destination will be to the North.";
 		next;
 		mes "[Roskva]";
 		mes "If you happen to speak to them in the wrong order, please go talk to my brother Tialfi again.";
@@ -402,7 +402,7 @@ prt_fild01,196,47,3	script	Roskva	703,{
 		mes "can be found to the North.";
 		next;
 		mes "[Roskva]";
-		mes "Travel in a counter clock wise direction around Midgard and seek out the other Dwarves in order. Your final destination will be to the East.";
+		mes "Travel in a counter clockwise direction around Midgard and seek out the other Dwarves in order. Your final destination will be to the East.";
 		next;
 		mes "[Roskva]";
 		mes "If you happen to speak to them in the wrong order, please go talk to my brother Tialfi again.";
@@ -502,7 +502,7 @@ mjolnir_11,149,247,5	script	Dwarf Blacksmith#east	826,{
 							if (.@talk_to == 0) {
 								mes "[Austri]";
 								mes "So what did";
-								mes "want to ask";
+								mes "you want to ask";
 								mes "me about?";
 								next;
 								switch(select("...:About Mjolnir.")) {
@@ -517,7 +517,7 @@ mjolnir_11,149,247,5	script	Dwarf Blacksmith#east	826,{
 								mes "[Austri]";
 								mes "Mjolnir...?";
 								mes "Thor's legendary weapon?";
-								mes "The hammer than can shake the earth and tear the sky asunder? Out of all of legendary weapons, Mjolnir is perhaps greatest.";
+								mes "The hammer that can shake the earth and tear the sky asunder? Out of all of legendary weapons, Mjolnir is perhaps greatest.";
 								next;
 								mes "[Austri]";
 								mes "As a matter of fact, it was forged by my ancestor. Mjolnir was the perfect weapon, except for one minor flaw.";
@@ -758,7 +758,7 @@ mjolnir_11,149,247,5	script	Dwarf Blacksmith#east	826,{
 							if (.@talk_to == 0) {
 								mes "[Austri]";
 								mes "So what did";
-								mes "want to ask";
+								mes "you want to ask";
 								mes "me about?";
 								next;
 								switch(select("...:About Mjolnir.")) {
@@ -773,7 +773,7 @@ mjolnir_11,149,247,5	script	Dwarf Blacksmith#east	826,{
 								mes "[Austri]";
 								mes "Mjolnir...?";
 								mes "Thor's legendary weapon?";
-								mes "The hammer than can shake the earth and tear the sky asunder? Out of all of legendary weapons, Mjolnir is perhaps greatest.";
+								mes "The hammer that can shake the earth and tear the sky asunder? Out of all of legendary weapons, Mjolnir is perhaps greatest.";
 								next;
 								mes "[Austri]";
 								mes "As a matter of fact, it was forged by my ancestor. Mjolnir was the perfect weapon, except for one minor flaw.";
@@ -2072,7 +2072,7 @@ mjolnir_01,35,136,7	script	Dwarf Blacksmith#west	826,{
 					mes "I-It's alright!";
 					mes "Bad things happen";
 					mes "sometimes. Let's just";
-					mes "think of it as both us";
+					mes "think of it as both";
 					mes "of us having a bad day.";
 					mes "Yeah, no regrets!";
 					next;
@@ -2291,7 +2291,7 @@ mjolnir_01,35,136,7	script	Dwarf Blacksmith#west	826,{
 					mes "I-It's alright!";
 					mes "Bad things happen";
 					mes "sometimes. Let's just";
-					mes "think of it as both us";
+					mes "think of it as both";
 					mes "of us having a bad day.";
 					mes "Yeah, no regrets!";
 					next;
@@ -2347,7 +2347,7 @@ mjolnir_01,35,136,7	script	Dwarf Blacksmith#west	826,{
 			next;
 			mes "[Vestri]";
 			mes "Upgrading is always enjoyable!";
-			mes "I have no regrets when failure, and I'm always pleased when I'm successful. I'll upgrade everyday to make the best of my life~";
+			mes "I have no regrets when failure, and I'm always pleased when I'm successful. I'll upgrade every day to make the best of my life~";
 			close;
 		}
 		else {
@@ -2460,7 +2460,7 @@ mjolnir_12,18,18,7	script	Dwarf Blacksmith#north	826,{
 							next;
 							mes "[Nordri]";
 							mes "In truth, Thor was tricked, and the opponent that defeated him was not";
-							mes "actually a giant. Illusion was used to disguise Thor's opponent, but I forget was it was. Do you know?";
+							mes "actually a giant. Illusion was used to disguise Thor's opponent, but I forget what it was. Do you know?";
 							next;
 							switch(select("Greed:Sea:Blaze:Hog")) {
 							default:
@@ -2525,7 +2525,7 @@ mjolnir_12,18,18,7	script	Dwarf Blacksmith#north	826,{
 							mes "There will always be someone or something more powerful than you. It is important to always do your best and have an attitude of humility.";
 							next;
 							mes "[Nordri]";
-							mes "Try to live as good a life as you can. Remember that you can't have everything that you want. Obssession and irrationality go hand in hand.";
+							mes "Try to live as good a life as you can. Remember that you can't have everything that you want. Obsession and irrationality go hand in hand.";
 							next;
 							set god_mjo_4,2;
 							mes "[Nordri]";

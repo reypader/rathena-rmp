@@ -199,7 +199,7 @@
 			else {
 				mes "[Mercenary Manager]";
 				mes "Congratulations! It looks";
-				mes "like you're planning in taking";
+				mes "like you're planning on taking";
 				mes "on some very dangerous work";
 				mes "since you're hiring a 10th";
 				mes "Grade Mercenary. I wish you";
@@ -259,7 +259,7 @@ pay_arche,99,167,4	duplicate(Mercenary Manager#main)	Mercenary Manager#Bow	4_M_J
 		mes "I'm sorry, but you don't";
 		mes "have enough zeny for this";
 		mes "many potions. Well, I'll be";
-		mes "be here when you're ready";
+		mes "here when you're ready";
 		mes "to purchase something";
 		mes "for your Mercenaries.";
 		close;

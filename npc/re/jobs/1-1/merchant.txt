@@ -100,7 +100,7 @@ alberta_in,53,43,6	script	Merchant#mer	86,{
 		}
 	case 2:
 		mes "[Guildsman Mahnsoo]";
-		mes "Merchant? To put it simply, the person who sells good and makes money is a merchant.";
+		mes "Merchant? To put it simply, the person who sells goods and makes money is a merchant.";
 		mes "Not good at fighting and doesn't have special attack/recovery skills... but a merchant can buy things at a low price and then sell them and make money.";
 		next;
 		mes "[Guildsman Mahnsoo]";
