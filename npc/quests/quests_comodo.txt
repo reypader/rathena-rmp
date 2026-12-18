@@ -47,7 +47,7 @@ comodo,228,159,3	script	Hair Ornament Girl	700,{
 	mes "[Hair Ornament Girl]";
 	mes "If you give me a few simple items then I can make a gorgeous Hair Band. If you have any questions, go ahead and have a look.";
 	next;
-	switch(select("Cross Hat:Bulb Band:Stripe Hairband:Blue Hairband")) {
+	switch(select("Cross Hat:Bulb Band:Striped Hairband:Blue Hairband")) {
 	case 1:
 		if ((countitem(2608) > 0) && (countitem(7069) > 499)) {
 			mes "[Hair Ornament Girl]";
@@ -142,7 +142,7 @@ comodo,228,159,3	script	Hair Ornament Girl	700,{
 	case 3:
 		if (countitem(1099) > 1499) {
 			mes "[Hair Ornament Girl]";
-			mes "You've chosen Stripe band?";
+			mes "You've chosen Striped Hairband?";
 			mes "If you brought all the required items, I will make it for you~";
 			next;
 			mes "[Hair Ornament Girl]";
@@ -166,7 +166,7 @@ comodo,228,159,3	script	Hair Ornament Girl	700,{
 		}
 		else {
 			mes "[Hair Ornament Girl]";
-			mes "Oh, you've chosen the Stripe band? There are some required items needed to make this headband.";
+			mes "Oh, you've chosen the Striped Hairband? There are some required items needed to make this headband.";
 			next;
 			mes "[Hair Ornament Girl]";
 			mes "I'll need...";
@@ -237,11 +237,11 @@ comodo,273,137,4	script	Traveler#head	702,{
 	mes "[Isac Mari]";
 	mes "I know how to make all sorts of worldly hats. But right now, I can't make these since I don't have the right items.";
 	next;
-	switch(select("Mine Helmet:Parcel Hat:Grief for Greed:Opera Phantom Mask")) {
+	switch(select("Mine Hat:Parcel Hat:Grief for Greed:Opera Phantom Mask")) {
 	case 1:
 		if ((countitem(5009) > 0) && (countitem(5028) > 0) && (countitem(999) > 24) && (countitem(747) > 0)) {
 			mes "[Isac Mari]";
-			mes "Mine Helmet was designed for the miners in the coal mines to have light in the dark. If you brought all the required items, I will go ahead and make it for you~";
+			mes "Mine Hat was designed for the miners in the coal mines to have light in the dark. If you brought all the required items, I will go ahead and make it for you~";
 			next;
 			mes "[Isac Mari]";
 			mes "But can you check that the items in your inventory aren't upgraded or have cards compounded into them? If any of the required items have forged upgrades or cards, those will be lost once I create the Mine Hat.";
@@ -273,13 +273,13 @@ comodo,273,137,4	script	Traveler#head	702,{
 		}
 		else {
 			mes "[Isac Mari]";
-			mes "I hear Mine Helmets are used in the mines near Geffen. As you know, it's not possible to work without light, even though it attracts monsters in the caves.";
+			mes "I hear Mine Hats are used in the mines near Geffen. As you know, it's not possible to work without light, even though it attracts monsters in the caves.";
 			next;
 			mes "[Isac Mari]";
-			mes "One day, a miner remodeled his own Safety Helmet so that he could work with both hands. Since then, it's been called the Mine Helm.";
+			mes "One day, a miner remodeled his own Safety Helmet so that he could work with both hands. Since then, it's been called the Mine Hat.";
 			next;
 			mes "[Isac Mari]";
-			mes "If you want to make Mine Helmet,";
+			mes "If you want to make Mine Hat,";
 			mes "^3355FF1 Safety Helmet^000000";
 			mes "^3355FF1 Candle^000000 ";
 			mes "^3355FF1 Crystal Mirror^000000";
@@ -354,7 +354,7 @@ comodo,273,137,4	script	Traveler#head	702,{
 			mes "If you brought all the required items, I'll go ahead and make it for you~";
 			next;
 			mes "[Isac Mari]";
-			mes "But can you check that the items in your inventory aren't upgraded or have cards compounded into them? If any of the required items have forged upgrades or cards, those will be lost once I create the Money Loser's Grief.";
+			mes "But can you check that the items in your inventory aren't upgraded or have cards compounded into them? If any of the required items have forged upgrades or cards, those will be lost once I create the Grief for Greed.";
 			next;
 			mes "[Isac Mari]";
 			mes "It's better to keep only the items used to make the Grief for Greed in your inventory. Did you check? If so, let's get started.";
@@ -415,12 +415,12 @@ comodo,273,137,4	script	Traveler#head	702,{
 			mes "Frightening, but also tragic and romantic. If you brought all the required items, I will make it for you~";
 			next;
 			mes "[Isac Mari]";
-			mes "But can you check that the items in your inventory aren't upgraded or have cards compounded into them? If any of the required items have forged upgrades or cards, those will be lost once I create the Opera Masque.";
+			mes "But can you check that the items in your inventory aren't upgraded or have cards compounded into them? If any of the required items have forged upgrades or cards, those will be lost once I create the Opera Phantom Mask.";
 			next;
 			mes "[Isac Mari]";
-			mes "It's better to keep only the items used to make the Opera Mask in your inventory. Did you check? If so, let's get started.";
+			mes "It's better to keep only the items used to make the Opera Phantom Mask in your inventory. Did you check? If so, let's get started.";
 			next;
-			switch(select("Give me a minute~!:Let's make the Opera Masque.")) {
+			switch(select("Give me a minute~!:Let's make the Opera Phantom Mask.")) {
 			case 1:
 				mes "[Isac Mari]";
 				mes "Alright. Please check your items again. It's much better to be safe than sorry.";
@@ -457,10 +457,10 @@ comodo,273,137,4	script	Traveler#head	702,{
 			mes "She deeply cared for him, but was in love with another singer. The Phantom disappeared, perhaps to haunt some other place, and all that was left of him was his mask...";
 			next;
 			mes "[Isac Mari]";
-			mes "The mask that he was wearing is differently shaped that other opera masks, and was made to cover his particular facial scarring.";
+			mes "The mask that he was wearing is differently shaped than other opera masks, and was made to cover his particular facial scarring.";
 			next;
 			mes "[Isac Mari]";
-			mes "If you want to make Phantom of Opera. You will need:";
+			mes "If you want to make Opera Phantom Mask. You will need:";
 			mes "^3355FF1 Opera Masque^000000";
 			mes "^3355FF50 Horrendous Hair^000000";
 			next;
@@ -560,7 +560,7 @@ comodo,206,310,4	script	Campground Boy#cmd	704,{
 		mes "Chief? Don't tell me";
 		mes "he had to cancel--we've";
 		mes "been planning this outing";
-		mes "with him for a quite a while...";
+		mes "with him for quite a while...";
 		next;
 		mes "^3355FFYou give Rochito the";
 		mes "Koserahserah seasoning,";
@@ -569,7 +569,7 @@ comodo,206,310,4	script	Campground Boy#cmd	704,{
 		next;
 		mes "[Rochito]";
 		mes "Awww, nuts. I guess he's";
-		mes "got responsbilities, but it's";
+		mes "got responsibilities, but it's";
 		mes "still a little disappointing.";
 		mes "He's a buddy, after all. Well,";
 		mes "at least he was kind enough";
@@ -800,9 +800,9 @@ comodo,209,305,4	script	Camping Maiden#cmd	71,{
 	mes "Rockha, we still have";
 	mes "to finish our mission:";
 	mes "eat all of the barbeque";
-	mes "that that we possibly can!";
+	mes "that we possibly can!";
 	mes "Let's just stuff ourselves...";
-	mes "All the way until tommorrow!";
+	mes "All the way until tomorrow!";
 	close;
 }
 
@@ -973,7 +973,7 @@ cmd_in02,32,140,4	script	Chief#cmd	49,{
 		mes "Village Chief and protector.";
 		next;
 		mes "^3355FFYou give Tausupa the";
-		mes "Meruchieligu wine that";
+		mes "Mureuchieligu wine that";
 		mes "Rochito asked you to deliver.^000000";
 		next;
 		mes "[Tausupa]";
@@ -1038,7 +1038,7 @@ cmd_in02,32,140,4	script	Chief#cmd	49,{
 				mes "[Tausupa]";
 				mes "I'd like nothing better";
 				mes "than to join them, but I must";
-				mes "stay here. The witch does exist, and one my jobs is to make sure";
+				mes "stay here. The witch does exist, and one of my jobs is to make sure";
 				mes "that she does not revive by using my sword's power to suppress her.";
 				next;
 				mes "[Tausupa]";
@@ -1064,7 +1064,7 @@ cmd_in02,32,140,4	script	Chief#cmd	49,{
 			case 2:
 				mes "[Tausupa]";
 				mes "Please take this special";
-				mes "Koserserah seasoning to";
+				mes "Koserahserah seasoning to";
 				mes "my friend ^3355FFRochito^000000 at the";
 				mes "barbeque campground. Thanks";
 				mes "again for your help, adventurer.";
@@ -1191,7 +1191,7 @@ comodo,88,97,4	script	Toruna#cmd	109,{
 			mes "before it was an exotic";
 			mes "village of excitement and";
 			mes "leisure, Comodo was once";
-			mes "a haven for evil creatures, ruled by a witch named Meropusum?";
+			mes "a haven for evil creatures, ruled by a witch named Mariposum?";
 			next;
 			mes "[Toruna]";
 			mes "This witch lay dormant for";
@@ -1210,7 +1210,7 @@ comodo,88,97,4	script	Toruna#cmd	109,{
 			next;
 			mes "[Toruna]";
 			mes "However, the threat of";
-			mes "Meropusum still exists,";
+			mes "Mariposum still exists,";
 			mes "so I would be careful when";
 			mes "exploring the uninhabited";
 			mes "areas of the Comodo region.";
@@ -1287,7 +1287,7 @@ comodo,169,284,4	script	Kichiri#cmd	98,{
 		mes "aside from Comodo Cheese?";
 		mes "I don't see why he's so excited";
 		mes "about the stuff! Everyone knows";
-		mes "it's just an old wive's tale.";
+		mes "it's just an old wives' tale.";
 		next;
 		mes "[Kichiri]";
 		mes "Would you do";
@@ -1349,7 +1349,7 @@ comodo,163,280,4	script	Magatu#cmd	55,{
 		mes "Well, I happen to know";
 		mes "someone who knows someone";
 		mes "that might be able to give you";
-		mes "the chance to try it for yourself! His name is ^3355FFManzi^000000 , and you can";
+		mes "the chance to try it for yourself! His name is ^3355FFManzi^000000, and you can";
 		mes "find him in Comodo's Casino.";
 		next;
 		mes "[Magatu]";
@@ -1404,10 +1404,10 @@ cmd_in02,189,99,4	script	Manzi#cmd	85,{
 		next;
 		mes "^3355FFYou give Manzi the";
 		mes "lucky bottle cap that you";
-		mes "received from Magatsu.^000000";
+		mes "received from Magatu.^000000";
 		next;
 		mes "[Manzi]";
-		mes "Whoa, Magatsu gave you";
+		mes "Whoa, Magatu gave you";
 		mes "this? Ah, okay, so you must";
 		mes "be looking for that Comodo";
 		mes "Cheese he keeps talking about.";
@@ -1433,7 +1433,7 @@ cmd_in02,189,99,4	script	Manzi#cmd	85,{
 		mes "[Manzi]";
 		mes "Ah, she won't take you";
 		mes "very seriously unless you";
-		mes "show her this. Magatsu gave";
+		mes "show her this. Magatu gave";
 		mes "you his lucky bottle cap, so I'm gonna give you my lucky coin!";
 		mes "The old crone'll recognize it~";
 		next;
@@ -1479,13 +1479,13 @@ comodo,187,153,4	script	Hullaris#cmd	701,{
 	case 10:
 		mes "[Hullaris]";
 		mes "Hula~hula~hula~";
-		mes "Love togther, love together,";
+		mes "Love together, love together,";
 		mes "we've groovin' on some more~";
-		mes "Love togther, love together,";
+		mes "Love together, love together,";
 		mes "we've living on the floor~";
 		next;
-		if (select("Present Muzi's Coin:Um... Comodo Cheese?") == 1) {
-			mes "^3355FFYou present Muzi's lucky";
+		if (select("Present Manzi's Coin:Um... Comodo Cheese?") == 1) {
+			mes "^3355FFYou present Manzi's lucky";
 			mes "coin to the old woman.^000000";
 			next;
 			mes "[Hullaris]";
@@ -1493,7 +1493,7 @@ comodo,187,153,4	script	Hullaris#cmd	701,{
 			mes "Love together~";
 			mes "Love! Love!";
 			mes "Love togeth-hm?";
-			mes "Oh, that's um, Muzi's";
+			mes "Oh, that's um, Manzi's";
 			mes "cheat coin, isn't it?";
 			next;
 			mes "[Hullaris]";
@@ -1567,7 +1567,7 @@ comodo,187,153,4	script	Hullaris#cmd	701,{
 			next;
 			mes "[Hullaris]";
 			mes "Now, you should be";
-			mes "able to find Nigiroban";
+			mes "able to find Nigirboran";
 			mes "training somewhere in one";
 			mes "of Comodo's Dungeon Caves.";
 			mes "I'll send him a message to";
@@ -1605,7 +1605,7 @@ comodo,187,153,4	script	Hullaris#cmd	701,{
 		next;
 		mes "[Hullaris]";
 		mes "Now, you should be";
-		mes "able to find Nigiroban";
+		mes "able to find Nigirboran";
 		mes "training somewhere in one";
 		mes "of Comodo's Dungeon Caves.";
 		mes "I'll send him a message to";
@@ -1762,7 +1762,7 @@ beach_dun3,30,220,4	script	Nigirboran#cmd	704,{
 			switch(rand(1,3)) {
 			case 1:
 				mes "^3355FFA powerful current of";
-				mes "warmth immediately coarses";
+				mes "warmth immediately courses";
 				mes "through your body from head";
 				mes "to toe, and you struggle to";
 				mes "keep yourself from writhing.^000000";
@@ -1785,7 +1785,7 @@ beach_dun3,30,220,4	script	Nigirboran#cmd	704,{
 				break;
 			case 2:
 				mes "^3355FFA powerful current of";
-				mes "warmth immediately coarses";
+				mes "warmth immediately courses";
 				mes "through your body from head";
 				mes "to toe, and you struggle to";
 				mes "keep yourself from writhing.^000000";
@@ -1808,7 +1808,7 @@ beach_dun3,30,220,4	script	Nigirboran#cmd	704,{
 				break;
 			case 3:
 				mes "^3355FFA powerful current of";
-				mes "warmth immediately coarses";
+				mes "warmth immediately courses";
 				mes "through your body from head";
 				mes "to toe, and you struggle to";
 				mes "keep yourself from writhing.^000000";
@@ -1847,7 +1847,7 @@ beach_dun3,30,220,4	script	Nigirboran#cmd	704,{
 				mes "but I do know that you'll need";
 				mes "the ^3355FFAwakening Stone^000000, the ^3355FFBook^000000";
 				mes "^3355FFof the Lamb^000000 and the ^3355FFSlate of^000000";
-				mes "^3355FFMurniel^000000 to even have a chance of obtaining one of those swords.";
+				mes "^3355FFMuriniel^000000 to even have a chance of obtaining one of those swords.";
 				next;
 				mes "[Nigirboran]";
 				mes "Let's see... After you";
@@ -1868,7 +1868,7 @@ beach_dun3,30,220,4	script	Nigirboran#cmd	704,{
 		}
 		else {
 			mes "^3355FFA torrent of warmth";
-			mes "coarses through your";
+			mes "courses through your";
 			mes "entire body, and you";
 			mes "immediately faint from";
 			mes "the rush of energy.^000000";
@@ -1895,7 +1895,7 @@ beach_dun3,30,220,4	script	Nigirboran#cmd	704,{
 		mes "but I do know that you'll need";
 		mes "the ^3355FFAwakening Stone^000000, the ^3355FFBook^000000";
 		mes "^3355FFof the Lamb^000000 and the ^3355FFSlate of^000000";
-		mes "^3355FFMurniel^000000 to even have a chance";
+		mes "^3355FFMuriniel^000000 to even have a chance";
 		mes "of obtaining a forbidden sword.";
 		next;
 		mes "[Nigirboran]";
@@ -2066,7 +2066,7 @@ aldebaran,44,53,4	script	Meteurengut#cmd	64,{
 			mes "[Meteurengut]";
 			mes "I see that you've brought";
 			mes "me a Cobweb. It's hard to";
-			mes "believe, but it's integreal to";
+			mes "believe, but it's integral to";
 			mes "creating the Slate of Muriniel.";
 			mes "Now, if you'll wait a moment,";
 			mes "I shall complete the slate...";
@@ -2178,7 +2178,7 @@ morocc,201,30,4	script	Zaka#cmd	99,{
 		mes "I'm fully aware that only";
 		mes "those that seek to own one";
 		mes "of the doomed swords would";
-		mes "trouble themselve to obtain";
+		mes "trouble themselves to obtain";
 		mes "those items. All that is left for you is the Book of the Lamb...";
 		next;
 		mes "[Zaka]";
@@ -2246,8 +2246,8 @@ morocc,201,30,4	script	Zaka#cmd	99,{
 			next;
 			mes "[Zaka]";
 			mes "Next, you need to bring";
-			mes "me ^3355FF1 Shining Shell^000000. Hurry";
-			mes "and bring you to me before";
+			mes "me ^3355FF1 Shining Scale^000000. Hurry";
+			mes "and bring it to me before";
 			mes "I finish this part of the process, okay? Wait, actually, I think";
 			mes "you can take your time...";
 			delitem 936,1; //Scales_Shell
@@ -2311,7 +2311,7 @@ morocc,201,30,4	script	Zaka#cmd	99,{
 			mes "What...?!";
 			mes "That's it? Well, um,";
 			mes "it's done. That felt";
-			mes "rather anticlimatic, but";
+			mes "rather anticlimactic, but";
 			mes "I can finally see this";
 			mes "thing with my own eyes!";
 			next;
@@ -2324,7 +2324,7 @@ morocc,201,30,4	script	Zaka#cmd	99,{
 			mes "one of the doomed swords.";
 			next;
 			mes "[Zaka]";
-			mes "There is man that you";
+			mes "There is a man that you";
 			mes "must find in Comodo named";
 			mes "^3355FFWon^000000. He will judge you, and";
 			mes "then give you the proof that";
@@ -2334,7 +2334,7 @@ morocc,201,30,4	script	Zaka#cmd	99,{
 			mes "[Zaka]";
 			mes "He looks like a simple";
 			mes "man, but he is a true living";
-			mes "legend renown for his wisdom.";
+			mes "legend renowned for his wisdom.";
 			mes "If you really want a doomed";
 			mes "sword, you need to speak to";
 			mes "Won and ask him to guide you.";
@@ -2389,7 +2389,7 @@ comodo,232,87,4	script	Won#cmd	106,{
 		next;
 		mes "[Won]";
 		mes "To a man like me, the";
-		mes "presenses of the Book of the";
+		mes "presences of the Book of the";
 		mes "Lamb, the Slate of Muriniel,";
 		mes "and one that has eaten of the";
 		mes "Awakening Stone are unmistakable.";
@@ -2422,7 +2422,7 @@ comodo,232,87,4	script	Won#cmd	106,{
 		mes "ill intent from you at all.";
 		mes "That's very good. Huh, you";
 		mes "seem pretty experienced in battle, so I'm sure you have the stamina";
-		mes "to handle to a doomed sword...";
+		mes "to handle a doomed sword...";
 		next;
 		mes "[Won]";
 		mes "Ah, but most importantly,";

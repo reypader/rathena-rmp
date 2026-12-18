@@ -120,3 +120,7 @@ npc/re/merchants/coin_exchange.txt  # wave 4
 npc/re/other/bulletin_boards.txt  # wave 4
 npc/re/other/CashShop_Functions.txt  # wave 4
 npc/re/other/clans.txt  # wave 4
+npc/other/comodo_gambling.txt  # wave 4
+npc/quests/quests_comodo.txt  # wave 4
+npc/re/cities/comodo.txt  # wave 4: no errors found
+npc/re/guides/guides_comodo.txt  # wave 4

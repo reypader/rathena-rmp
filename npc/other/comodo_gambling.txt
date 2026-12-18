@@ -67,7 +67,7 @@ comodo,219,158,6	script	Kachua	4_F_02,{
 	mes "Are you sure you don't mind";
 	mes "giving this to me? Thank you";
 	mes "so much! I don't have much in";
-	mes "the way of money, but i can give";
+	mes "the way of money, but I can give";
 	mes "you something from one of my";
 	mes "collections~";
 	next;
@@ -429,7 +429,7 @@ comodo,210,154,2	script	Suspicious Guy#cmd	2_M_THIEFMASTER,{
 			mes "Ha ha ha!";
 			mes "...^660000Dork^000000!";
 			mes "I'm just jivin'";
-			mes "sp fuggedabout it!";
+			mes "so fuggedabout it!";
 			next;
 			mes "[Cain]";
 			mes "Ah right. Supposedly, there's a mountain where tons of diamonds are buried. A pal o' mine says there's a mine near the mountain too, so I guess if you went to the mine, you'd find Diamonds.";
@@ -541,7 +541,7 @@ mjolnir_02,85,362,3	script	Blacksmith Miner	4_F_JOB_BLACKSMITH,{
 			mes "[Dwayne]";
 			mes "Errr...";
 			mes "You're carrying too many items.";
-			mes "I don't think give you anything if there's no room in your inventory. Why don't you put some of your stuff into Kafra Storage?";
+			mes "I don't think I can give you anything if there's no room in your inventory. Why don't you put some of your stuff into Kafra Storage?";
 			close;
 		}
 		Zeny = Zeny - .@cost;
