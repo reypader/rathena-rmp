@@ -51,7 +51,7 @@ um_in,39,122,5	script	Wootan Chief	784,{
 		mes "[Karkatan]";
 		mes "Everyone from Rune-Midgarts";
 		mes "that I've met had the same";
-		mes "same expression on their";
+		mes "expression on their";
 		mes "face as you do right now";
 		mes "when they first came here.";
 		next;
@@ -151,7 +151,7 @@ um_in,39,122,5	script	Wootan Chief	784,{
 				mes "Alright. I am sure you are";
 				mes "qualified to learn the Wootan";
 				mes "language. I will teach you how";
-				mes "speak and to read in Wootan from";
+				mes "to speak and to read in Wootan from";
 				mes "now on.";
 				next;
 				mes "[Karkatan]";
@@ -461,12 +461,12 @@ um_in,44,71,2	script	Wootan Shaman	782,{
 		set event_umbala,7;
 		close;
 	case 7:
-		mes "[Putsuchiritan]";
+		mes "[Puchuchartan]";
 		mes "I don't know whether my talents";
 		mes "will be useful to you, but I'll";
 		mes "help you anyway.";
 		next;
-		mes "[Putsuchiritan]";
+		mes "[Puchuchartan]";
 		mes "I can create elemental essence from natural objects,";
 		mes "or, dismantle elemental stones into their component essences.";
 		mes "Which would you like to do?";
@@ -1219,7 +1219,7 @@ umbala,145,217,3	script	Chabimatan	783,{
 		mes "he's certainly not";
 		mes "romantic. Those pick-up";
 		mes "lines of his could";
-		mes "some work, maybe";
+		mes "use some work, maybe";
 		mes "even some clean up.";
 		close;
 	}
@@ -1318,7 +1318,7 @@ OnTouch_:
 		mes "what may belong to other people.";
 		next;
 		mes "[" + strcharinfo(0) + "]";
-		mes "Yeah, I'm a such good person.";
+		mes "Yeah, I'm such a good person.";
 		close2;
 		disablenpc "#unpc";
 	}

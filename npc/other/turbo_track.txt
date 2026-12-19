@@ -2394,7 +2394,7 @@ OnTimer20000:
 	if (compare(.@w$,"4"))
 		mapannounce strnpcinfo(4),"In the meantime, winners must proceed to receive their rewards as soon as possible.",bc_map,"0x33FF66";
 	else
-		mapannounce strnpcinfo(4),"Players within the arena must be in ready to enter the warp.",bc_map,"0x33FF66";
+		mapannounce strnpcinfo(4),"Players within the arena must be ready to enter the warp.",bc_map,"0x33FF66";
 	end;
 
 OnTimer24000:
@@ -2404,7 +2404,7 @@ OnTimer24000:
 
 OnTimer25000:
 	set .@w$,callfunc("F_tt");
-	if (!compare(.@w$,"4")) mapannounce strnpcinfo(4),"In the meantime, winners must procceed to receive their rewards as soon as possible.",bc_map,"0x33FF66";
+	if (!compare(.@w$,"4")) mapannounce strnpcinfo(4),"In the meantime, winners must proceed to receive their rewards as soon as possible.",bc_map,"0x33FF66";
 	end;
 	
 OnTimer28000:
@@ -2700,7 +2700,7 @@ OnTimer16000:
 	end;
 
 OnTimer20000:
-	mapannounce strnpcinfo(4),"In the meantime, the winner must procceed to receive rewards as soon as possible.",bc_map,"0x33FF66";
+	mapannounce strnpcinfo(4),"In the meantime, the winner must proceed to receive rewards as soon as possible.",bc_map,"0x33FF66";
 	end;
 
 OnTimer24000:
@@ -3756,7 +3756,7 @@ turbo_room,99,120,4	script	Turbo Track Guide	124,{
 					mes "consisting of piles and piles";
 					mes "of boxes. You can climb over";
 					mes "some boxes, but cannot pass";
-					mes ",through others. You'll have to navigate and find the best path.";
+					mes "through others. You'll have to navigate and find the best path.";
 					next;
 					break;
 				case 2:
@@ -3845,7 +3845,7 @@ turbo_room,99,120,4	script	Turbo Track Guide	124,{
 			mes "[Turbo Track Guide]";
 			mes "If you play Solo Mode,";
 			mes "you can experience every";
-			mes "course, and the name of time";
+			mes "course, and the name and time";
 			mes "of the fastest player will be";
 			mes "recorded in our Hall of Honor.";
 			next;
@@ -3861,7 +3861,7 @@ turbo_room,99,120,4	script	Turbo Track Guide	124,{
 			mes "The following skills cannot";
 			mes "be used during Turbo Track";
 			mes "races: Snatch, Teleport, Warp";
-			mes "Portal, Hiding, Cloaking, Stealth, Cure, Ice Wall, Berserk, Basilica, Sheltering Bless and Spear Dynamo.";
+			mes "Portal, Hiding, Cloaking, Stealth, Cure, Ice Wall, Frenzy, Basilica, Sheltering Bliss and Spear Quicken.";
 			next;
 			//this appears supposed to fall through.
 		case 5:
@@ -4040,7 +4040,7 @@ turbo_room,93,117,5	script	Point Exchange Helper	125,{
 		mes "Right now, you're carrying";
 		mes "too many items with you.";
 		mes "Please come back after";
-		mes "putting storing some of your";
+		mes "storing some of your";
 		mes "things using the Kafra Service.^000000";
 		close;
 	}
@@ -4067,7 +4067,7 @@ turbo_room,93,117,5	script	Point Exchange Helper	125,{
 			mes "^3355FF40 TTP^000000: Experience Points";
 			next;
 			mes "[Item Exchange Helper]";
-			mes "^3355FF150 TTP^000000: 1 3 Carat Diamond";
+			mes "^3355FF150 TTP^000000: 1 3carat Diamond";
 			mes "^3355FF300 TTP^000000: 1 Gift Box";
 			mes "^3355FF400 TTP^000000: 1 Speed Potion";
 			next;
@@ -4100,7 +4100,7 @@ turbo_room,93,117,5	script	Point Exchange Helper	125,{
 			mes "which you'd like to exchange";
 			mes "your Turbo Track Points.";
 			next;
-			switch(select("Free Ticket for Kafra Transportation:Level 5 Magic Scroll:Experience Points:3 Carat Diamond:Gift Box:Speed Potion:Cancel.")) {
+			switch(select("Free Ticket for Kafra Transportation:Level 5 Magic Scroll:Experience Points:3carat Diamond:Gift Box:Speed Potion:Cancel.")) {
 			case 1:
 				mes "[Item Exchange Helper]";
 				mes "Each Free Ticket for";
@@ -4161,7 +4161,7 @@ turbo_room,93,117,5	script	Point Exchange Helper	125,{
 					break;
 				case 2:
 					set .@scroll,689; //Cold_Scroll_1_5
-					set .@name$,"Cold Boltl";
+					set .@name$,"Cold Bolt";
 					break;
 				case 3:
 					set .@scroll,691; //Fire_Scroll_1_5
@@ -4278,7 +4278,7 @@ turbo_room,93,117,5	script	Point Exchange Helper	125,{
 				mes "[Item Exchange Helper]";
 				mes "You can exchange";
 				mes "150 Turbo Track Points";
-				mes "for ^3131FF1 3 Carat Diamond^000000.";
+				mes "for ^3131FF1 3carat Diamond^000000.";
 				mes "Please enter the number of";
 				mes "diamonds you would like to receive.";
 				mes "To cancel, enter ''^3355FF0^000000.''";
@@ -4600,7 +4600,7 @@ OnTouch_:
 		mes "Right now, you're carrying";
 		mes "too many items with you.";
 		mes "Please come back after";
-		mes "putting storing some of your";
+		mes "storing some of your";
 		mes "things using the Kafra Service.^000000";
 		close;
 	}
@@ -4683,7 +4683,7 @@ alde_gld,186,199,3	script	Turbo Track Guide#Entran	845,{
 		mes "Peco Pecos, Grand Pecos, Dragons, Gryphons, Wargs and Magic Gears are prohibited inside the Turbo Track Arena.";
 	else
 		mes "Peco Pecos are prohibited inside the Turbo Track Arena.";
-	mes "But anyone riding on a Peco Peco will receive a Free Peco Peco Mount Ticket at the Turbo Track Entrance and automatically dismount.";
+	mes "But anyone riding on a Peco Peco will receive a Free Ticket for Peco Ride at the Turbo Track Entrance and automatically dismount.";
 	next;
 	mes "[Guide]";
 	mes "Well then,";
@@ -4712,7 +4712,7 @@ alde_gld,186,199,3	script	Turbo Track Guide#Entran	845,{
 				set .@mount$,"Grand Peco";
 			}
 			set .@skill,63;
-			set .@skill$,"Peco Peco Ride";
+			set .@skill$,"Peco Peco Riding";
 			set .@riding, checkriding();
 			set .@i,1;
 		} else {
@@ -4725,7 +4725,7 @@ alde_gld,186,199,3	script	Turbo Track Guide#Entran	845,{
 			} else {
 				set .@mount$,"Gryphon";
 				set .@skill,63;
-				set .@skill$,"Peco Peco Ride";
+				set .@skill$,"Peco Peco Riding";
 				set .@riding, checkriding();
 				set .@i,1;
 			}
@@ -4733,7 +4733,7 @@ alde_gld,186,199,3	script	Turbo Track Guide#Entran	845,{
 	} else if (Class == Job_Mechanic || Class == Job_Mechanic_T || Class == Job_Baby_Mechanic) {
 		set .@mount$,"Magic Gear";
 		set .@skill,2255;
-		set .@skill$,"Magic Gear License";
+		set .@skill$,"Mado License";
 		set .@riding, checkmadogear();
 		set .@i,3;
 	} else {

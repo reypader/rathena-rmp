@@ -55,7 +55,7 @@ OnTouch:
 		'twilight_story = 1;
 		npctalk "Est : It's dark and quiet. If you want to execute the plan, now's the perfect time. Right?";
 		sleep 2000;
-		npctalk "Est : Elena said she'd join us later, but there's a good chance she won't able to join.";
+		npctalk "Est : Elena said she'd join us later, but there's a good chance she won't be able to join.";
 		sleep 2000;
 		npctalk "Est : Even so, there's no need to worry. The others are prepared and waiting for the ambush signal.";
 		sleep 2000;
@@ -198,7 +198,7 @@ OnMobDead:
 		next;
 		cutin "ep162_est01",2;
 		mes "[Est]";
-		mes "For that reason, I'd like to ask you to escort Almon here to check the repeater.";
+		mes "For that reason, I'd like to ask you to escort Almond here to check the repeater.";
 		mes "I'll look around and find other routes.";
 		next;
 		cutin "ep172_beta",0;
@@ -302,7 +302,7 @@ OnMobDead:
 	if ('twilight_story == 19)
 		end;
 	if ('twilight_story == 20) {
-		npctalk "Shouldn't you talk to Est? Looks like she've been waiting.";
+		npctalk "Shouldn't you talk to Est? Looks like she's been waiting.";
 		end;
 	}
 	end;
@@ -316,7 +316,7 @@ OnFollow00:
 	unitwalk 'guide,245,248, instance_npcname("Almond#amond01") + "::OnEvent01";
 	end;
 OnEvent01:
-	npctalk "Let's go see the Repeater that is oftenly hacked.";
+	npctalk "Let's go see the Repeater that is often hacked.";
 	sleep 2000;
 	npctalk "Huh? What are you carrying right now? Take it out and show it to me.";
 	'twilight_story = 8;
@@ -507,7 +507,7 @@ OnTouch:
 		for ( .@i = 6; .@i < 9; ++.@i )
 			disablenpc instance_npcname("Heart Hunter#md_hh0" + .@i);
 		sleep 1000;
-		npctalk "What? Did they ran?! Move out!";
+		npctalk "What? Did they run?! Move out!";
 		sleep 2000;
 		for ( .@i = 1; .@i < 5; ++.@i )
 			disablenpc instance_npcname("Rebellion#md_rb0" + .@i);
@@ -572,7 +572,7 @@ OnTouch:
 		next;
 		cutin "ep172_beta",2;
 		mes "[Almond]";
-		mes "Were on the way to the other one.";
+		mes "We're on the way to the other one.";
 		mes "But it's quite far from here.";
 		next;
 		cutin "ep162_est01",2;

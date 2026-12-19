@@ -471,3 +471,9 @@ npc/quests/first_class/tu_sword.txt
 npc/quests/first_class/tu_thief01.txt
 npc/re/other/TrainingZone123.txt
 npc/re/warps/other/TrainingZone123.txt
+npc/cities/umbala.txt
+npc/jobs/valkyrie.txt
+npc/other/turbo_track.txt
+npc/quests/quests_umbala.txt
+npc/re/guides/guides_umbala.txt
+npc/re/instances/TwilightGarden.txt

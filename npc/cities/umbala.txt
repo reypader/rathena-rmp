@@ -161,7 +161,7 @@ cmd_in01,175,120,3	script	Iriya#um	69,{
 cmd_in01,164,115,1	script	Niels#um	731,{
 	mes "[Niels]";
 	mes "Hmm? What's that look for?";
-	mes "Ah~ You must of heard the rumors";
+	mes "Ah~ You must have heard the rumors";
 	mes "of me finding some kind of";
 	mes "treasure. Yeah, that's understandable...";
 	next;
@@ -194,7 +194,7 @@ cmd_in01,164,115,1	script	Niels#um	731,{
 	mes "[Niels]";
 	mes "And then!";
 	mes "I finally found it.";
-	mes "The patch to 'the place'";
+	mes "The path to 'the place'";
 	mes "that no one has ever found!";
 	next;
 	mes "[Niels]";
@@ -496,7 +496,7 @@ umbala,177,153,3	script	Pasto#um	97,{
 	next;
 	mes "[Pasto]";
 	mes "Sometimes, what you say or do";
-	mes "or do could be misinterpreted as";
+	mes "could be misinterpreted as";
 	mes "having the totally opposite meaning.";
 	next;
 	mes "[Pasto]";
@@ -533,7 +533,7 @@ umbala,80,146,4	script	Yuwooki#um	753,{
 	mes "[Yuwooki]";
 	mes "Well, now I am kind of used to my";
 	mes "circumstances. Even though it";
-	mes "took me a while to used to";
+	mes "took me a while to get used to";
 	mes "Wootan culture. Hahahaha~!";
 	next;
 	mes "[Yuwooki]";
@@ -569,7 +569,7 @@ umbala,140,157,6	script	Wootan Man#1	785,{
 		mes "[Jertan]";
 		mes "Bungee jumping can be dangerous,";
 		mes "and you can risk your life doing";
-		mes "it. We Wootans have consider";
+		mes "it. We Wootans have considered";
 		mes "bungee jumping an important";
 		mes "part of the ceremony of";
 		mes "becoming an adult.";
@@ -757,7 +757,7 @@ umbala,92,159,4	script	Bertan#um	785,{
 			next;
 			mes "[Bertan]";
 			mes "Out of nowhere, this";
-			mes "Grand PecoPeco appears";
+			mes "Grand Peco appears";
 			mes "and is all '^CC0000I'll give you";
 			mes "a ride, baby. Careful, this";
 			mes "road can get buuuuumpy.^000000'";

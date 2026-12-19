@@ -89,7 +89,7 @@ valkyrie,48,86,4	script	Valkyrie#	811,{
 			mes "[Valkyrie]";
 			mes "I see you've already";
 			mes "released yourself from";
-			mes "all worldy attachments,";
+			mes "all worldly attachments,";
 			mes ""+ strcharinfo(0) +".";
 			next;
 			mes "[Valkyrie]";
@@ -299,7 +299,7 @@ yuno_in02,93,207,1	script	Book of Ymir	111,{
 			next;
 			mes "[The Book of Ymir]";
 			mes "Adventurers of great strength";
-			mes "and bravery will be lead by";
+			mes "and bravery will be led by";
 			mes "Valkyrie to Valhalla, the Hall";
 			mes "of Honor. There, they will be";
 			mes "given a new life.";
