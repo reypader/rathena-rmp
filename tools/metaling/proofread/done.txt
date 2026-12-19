@@ -448,3 +448,4 @@ npc/re/jobs/1-1/swordman.txt
 npc/re/jobs/3-2/sura.txt
 npc/re/jobs/novice/supernovice_ex.txt
 npc/re/other/stone_change.txt
+npc/quests/the_sign_quest.txt

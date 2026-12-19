@@ -95,7 +95,7 @@ prt_in,227,45,0	script	Archeologist#sign	804,{
 				next;
 				if (BaseLevel < 50) {
 					mes "[Metz]";
-					mes "Uh, it pains me to say this, but I don't think you qualified to help me out. Once you gain enough experience though, I'll be happy to have you on board~";
+					mes "Uh, it pains me to say this, but I don't think you're qualified to help me out. Once you gain enough experience though, I'll be happy to have you on board~";
 					break;
 				}
 				else {
@@ -329,7 +329,7 @@ prt_in,227,45,0	script	Archeologist#sign	804,{
 	else if (sign_q < 71) {
 		mes "Keep up the good work.";
 		mes "I'm sorry that I don't have";
-		mes "have much information for";
+		mes "much information for";
 		mes "you to follow, but someone";
 		mes "with your abilities should";
 		mes "be able to find a way.";
@@ -703,7 +703,7 @@ prt_in,227,45,0	script	Archeologist#sign	804,{
 			mes "Engel Howard yet?";
 			mes "He's the only one";
 			mes "who can unlock the";
-			mes "the Sign's power for you...";
+			mes "Sign's power for you...";
 		}
 	}
 	else if (sign_q == 201) {
@@ -757,7 +757,7 @@ prt_in,227,45,0	script	Archeologist#sign	804,{
 		mes "Thank you so much";
 		mes "for helping me make";
 		mes "my dream come true.";
-		mes "can work on another";
+		mes "We can work on another";
 		mes "project together.";
 		next;
 		mes "[Metz]";
@@ -933,7 +933,7 @@ prt_in,228,26,5	script	Steward#sign	55,{
 		mes "[Vandez]";
 		mes "Master Metz has informed";
 		mes "me that he wishes for you";
-		mes "to restore find someone";
+		mes "to find someone";
 		mes "to restore the Sobbing";
 		mes "Starlight. I wish you luck";
 		mes "in that endeavor.";
@@ -998,7 +998,7 @@ prt_in,248,23,0	script	Maid#sign2	111,{
 				mes "to go out with you or";
 				mes "not? Hm, maybe if";
 				mes "you're really nice";
-				mes "to me, , "+ strcharinfo(0) +".";
+				mes "to me, "+ strcharinfo(0) +".";
 				close;
 			case 2:
 				mes "[Elle]";
@@ -1025,7 +1025,7 @@ prt_in,248,23,0	script	Maid#sign2	111,{
 				mes "Maybe it's because";
 				mes "I don't go out too";
 				mes "often. You have nice";
-				mes "I don't go out too, "+ strcharinfo(0) +"~";
+				mes "skin too, "+ strcharinfo(0) +"~";
 				close;
 			case 2:
 				mes "[Elle]";
@@ -1090,7 +1090,7 @@ prt_in,248,23,0	script	Maid#sign2	111,{
 			mes "[Elle]";
 			mes "Oh, you didn't";
 			mes "need to do this,";
-			mes "but that you soooo";
+			mes "but thank you soooo";
 			mes "much! Ahhhhhhh~";
 			delitem 504,1; //White_Potion
 			close2;
@@ -1143,7 +1143,7 @@ prt_in,248,23,0	script	Maid#sign2	111,{
 		mes "she has a unique";
 		mes "style of beauty. Well,";
 		mes "different than mine or";
-		mes "Jesquienne's anyway...";
+		mes "Jesqurienne's anyway...";
 		close;
 	}
 	else if (sign_q == 54) {
@@ -1238,7 +1238,7 @@ morocc_in,115,154,5	script	Rogue#sign	810,{
 			mes "^0000FF"+ strcharinfo(0) +"^000000?";
 			mes "Yeah, okay. Metz did";
 			mes "mention something about";
-			mes "about you. You're here";
+			mes "you. You're here";
 			mes "for the test, right?";
 			next;
 			mes "[Arian]";
@@ -1370,7 +1370,7 @@ morocc_in,115,154,5	script	Rogue#sign	810,{
 			}
 			mes "Damn, you sure took your";
 			mes "sweet time bringing over this";
-			mes "over this crap. Okay, now bring";
+			mes "this crap. Okay, now bring";
 			mes "^FF000020 Rotten Bandages^000000.";
 			set sign_q,7;
 			close;
@@ -1425,7 +1425,7 @@ morocc_in,115,154,5	script	Rogue#sign	810,{
 			}
 			mes "My grandma coulda grown";
 			mes "out her beard in the time";
-			mes "it tookyou to come back.";
+			mes "it took you to come back.";
 			mes "Now hurry it up and get";
 			mes "me ^FF000010 Coral Reefs^000000!";
 			set sign_q,9;
@@ -1458,7 +1458,7 @@ morocc_in,115,154,5	script	Rogue#sign	810,{
 			mes "Alright. Go talk";
 			mes "to the guy to my left.";
 			mes "The dude at the counter.";
-			mes "What's-his-face, Ganaan.";
+			mes "What's-his-face, Gaanan.";
 			set sign_q,11;
 			close;
 		case 11:
@@ -1467,7 +1467,7 @@ morocc_in,115,154,5	script	Rogue#sign	810,{
 			mes "Alright. Go talk";
 			mes "to the guy to my left.";
 			mes "The dude at the counter.";
-			mes "What's-his-face, Ganaan.";
+			mes "What's-his-face, Gaanan.";
 			next;
 			mes "[Arian]";
 			mes "You wanna leave me";
@@ -1486,7 +1486,7 @@ morocc_in,115,154,5	script	Rogue#sign	810,{
 			next;
 			mes "[Arian]";
 			mes "Geez...";
-			mes "You're givin' Ganaan";
+			mes "You're givin' Gaanan";
 			mes "a hard time. You hear";
 			mes "me? That's my job!";
 			set sign_q,11;
@@ -1494,7 +1494,7 @@ morocc_in,115,154,5	script	Rogue#sign	810,{
 		case 13:
 			mes "[Arian]";
 			mes "Alright. The answers";
-			mes "you gave Ganaan tell me";
+			mes "you gave Gaanan tell me";
 			mes "you're not a total dumbass.";
 			mes "Now you're supposed to go see Daewoon in Payon. And don't forget to show him this Star thingee.";
 			if (checkre(3)) {
@@ -1625,7 +1625,7 @@ morocc_in,114,162,4	script	Young Man#sign	118,{
 			set .@point_s,.@point_s+1;
 			break;
 		}
-		mes "[Ganaan]";
+		mes "[Gaanan]";
 		mes "Here's the fourth question.";
 		mes "You're with your friends inside";
 		mes "a mansion with no exit. What do";
@@ -1862,7 +1862,7 @@ payon_in03,13,31,4	script	Maid#f2	111,{
 	next;
 	mes "[Chamberlain]";
 	mes "It's famous for easing";
-	mes "sores and fatigure, preventing";
+	mes "sores and fatigue, preventing";
 	mes "cold and ^333333*Ahem*^000000 enhancing male vigor. Now, open wide, master~";
 	close;
 }
@@ -2034,7 +2034,7 @@ payon_in03,11,31,4	script	Daewoon#sign	808,{
 				mes "[Daewoon]";
 				mes "How can you be";
 				mes "so ridiculous at";
-				mes "at time like this?";
+				mes "a time like this?";
 				mes "Either mind your manners";
 				mes "or don't take this test at";
 				mes "all! ^333333*SLAP--!!*^000000";
@@ -2181,7 +2181,7 @@ payon_in03,11,31,4	script	Daewoon#sign	808,{
 				mes "greater the glory.";
 				next;
 				mes "[Daewoon]";
-				mes "Even if you are having hard time,";
+				mes "Even if you are having a hard time,";
 				mes "try to take a firm stand.";
 				mes "One day, you will realise how strong you have become.";
 				next;
@@ -2265,7 +2265,7 @@ payon_in03,11,31,4	script	Daewoon#sign	808,{
 			mes "as well as formidable enemies.";
 			next;
 			mes "[Daewoon]";
-			mes "Now, during one of your.";
+			mes "Now, during one of your";
 			mes "hunts, you happen to meet";
 			mes "a member of one of your enemy guilds. The two of you are the only people on that map. Suddenly, he finds himself in mortal danger!";
 			next;
@@ -2507,7 +2507,7 @@ payon_in03,11,31,4	script	Daewoon#sign	808,{
 			mes "Please make good use of";
 			mes "the power you have obtained.";
 			mes "I am counting on you to be";
-			mes "responsbile and to never lose";
+			mes "responsible and to never lose";
 			mes "that smile on your face, okay?";
 			mes "Mwah ah hah~!";
 			close;
@@ -2657,7 +2657,7 @@ aldeba_in,155,101,3	script	Sir Jore#sign	805,7,7,{
 				mes "N-now, d-don't worry.";
 				mes "The items are actually";
 				mes "quite easy to get. It's";
-				mes "five hours part that's";
+				mes "the five hours part that's";
 				mes "hard. Now, let's see...";
 				next;
 				set sign_q,16;
@@ -2665,7 +2665,7 @@ aldeba_in,155,101,3	script	Sir Jore#sign	805,7,7,{
 				mes "Just bring me";
 				mes "10 Empty Test Tubes,";
 				mes "10 Green Herbs and";
-				mes "2 Yggdrasil Leafs.";
+				mes "2 Yggdrasil Leaves.";
 				next;
 				mes "[Sir Jore]";
 				mes "You see, l-lately I've";
@@ -2679,7 +2679,7 @@ aldeba_in,155,101,3	script	Sir Jore#sign	805,7,7,{
 				mes "[Sir Jore]";
 				mes "Oh, and make sure to";
 				mes "bring those things to me";
-				mes "me before I go to bed at";
+				mes "before I go to bed at";
 				mes "precisely 10:00 PM PST.";
 				mes "I do have a regular sleeping";
 				mes "schedule, you know.";
@@ -2736,7 +2736,7 @@ aldeba_in,155,101,3	script	Sir Jore#sign	805,7,7,{
 				mes "Please bring m-me";
 				mes "10 Empty Test Tube,";
 				mes "10 Green Herb and";
-				mes "2 Leaf of Yggdrasil";
+				mes "2 Yggdrasil Leaf";
 				mes "so that I can make a";
 				mes "new research sample.";
 				close;
@@ -3021,7 +3021,7 @@ aldeba_in,156,118,4	script	Piru Piru#sign	102,{
 		}
 	}
 	else if ((gettime(DT_HOUR) >= 6) && (gettime(DT_HOUR) < 12)) {
-		mes "Everyday we study and";
+		mes "Every day we study and";
 		mes "take notes and test and";
 		mes "experiment and record";
 		mes "results and... Horrible!";
@@ -3167,11 +3167,11 @@ prt_maze02,14,183,4	script	Gordon#sign	51,{
 		next;
 		donpcevent "Pleur#sign::OnKis2";
 		mes "[Pleur]";
-		mes "Don't worry father, I understand. For now, this is the only place where we can relax and live inpeace. I think we deserve to rest after accomplishing our goals...";
+		mes "Don't worry father, I understand. For now, this is the only place where we can relax and live in peace. I think we deserve to rest after accomplishing our goals...";
 		next;
 		emotion ET_CRY;
 		mes "[Gordon]";
-		mes "Thank you, Pluer.";
+		mes "Thank you, Pleur.";
 		mes "I have no regrets about";
 		mes "our work, but sometimes";
 		mes "I do wish for a more";
@@ -3231,7 +3231,7 @@ prt_maze02,14,183,4	script	Gordon#sign	51,{
 					mes "[Gordon]";
 					mes "All I've heard is that";
 					mes "the Stone of Sage might";
-					mes "be a catylst to transmute";
+					mes "be a catalyst to transmute";
 					mes "materials into gold. If it";
 					mes "really existed, it would be";
 					mes "the ultimate alchemic item.";
@@ -3337,7 +3337,7 @@ prt_maze02,14,183,4	script	Gordon#sign	51,{
 			mes "[Gordon]";
 			mes "All I've heard is that";
 			mes "the Stone of Sage might";
-			mes "be a catylst to transmute";
+			mes "be a catalyst to transmute";
 			mes "materials into gold. If it";
 			mes "really existed, it would be";
 			mes "the ultimate alchemic item.";
@@ -3439,7 +3439,7 @@ geffen_in,59,74,4	script	Jesqurienne#sign	803,{
 			mes "[Jesqurienne]";
 			mes "Ahhhhhh~";
 			mes "Hm? Why hello there,";
-			if (Sex == SEX_MALE) mes "you fine speciman of a man~";
+			if (Sex == SEX_MALE) mes "you fine specimen of a man~";
 			else mes "you precious, adorable girl~";
 			mes "I'm Jesqurienne. You've heard";
 			mes "of me, haven't you? Aren't you surprised to see me?";
@@ -3609,7 +3609,7 @@ geffen_in,59,74,4	script	Jesqurienne#sign	803,{
 		next;
 		emotion ET_FRET;
 		mes "[Jesqurienne]";
-		mes "I'd insult you if it weren't for the fact that you embarassed yourself enough during the Quiz Challenge. As a matter of fact, I'll even forgive you for wounding my pride earlier.";
+		mes "I'd insult you if it weren't for the fact that you embarrassed yourself enough during the Quiz Challenge. As a matter of fact, I'll even forgive you for wounding my pride earlier.";
 		next;
 		emotion ET_KIK;
 		mes "[Jesqurienne]";
@@ -3763,7 +3763,7 @@ geffen_in,61,72,7	script	Aaron#sign	754,{
 			mes "a different size";
 			mes "than the others.";
 			next;
-			if (select("Giant Whisper:Marine:Cornutus:Kobold Archer") == 2) set .@user_p,.@user_p+1;
+			if (select("Giant Whisper:Marine Sphere:Cornutus:Kobold Archer") == 2) set .@user_p,.@user_p+1;
 			break;
 		}
 		if (rand(1,10) < 9 ) {
@@ -3798,7 +3798,7 @@ geffen_in,61,72,7	script	Aaron#sign	754,{
 			mes "is not related to the creation";
 			mes "of a Condensed White Potion.";
 			next;
-			if (select("Medicine Bowl:Witch Starsand:Empty Bottle:Empty Potion Bottle") == 3) set .@user_p,.@user_p+1;
+			if (select("Medicine Bowl:Witched Starsand:Empty Bottle:Empty Potion Bottle") == 3) set .@user_p,.@user_p+1;
 			break;
 		case 3:
 			mes "[Aaron]";
@@ -4047,7 +4047,7 @@ geffen_in,61,72,7	script	Aaron#sign	754,{
 			mes "[Aaron]";
 			mes "6. Choose the";
 			mes "correct DEF for";
-			mes "the Indian Filet item.";
+			mes "the Indian Fillet item.";
 			next;
 			if (select("0:1:2:3") == 4) set .@user_p,.@user_p+1;
 			break;
@@ -4405,7 +4405,7 @@ geffen_in,61,72,7	script	Aaron#sign	754,{
 			mes "I should know!";
 			mes "Not only do I teach";
 			mes "classes, but I'm also";
-			mes "a Quiz Challenge moderater";
+			mes "a Quiz Challenge moderator";
 			mes "master in my spare time~";
 			mes "You're truly a jewel...";
 		}
@@ -4463,7 +4463,7 @@ cmd_in02,88,51,4	script	Strange Guy#sign	806,{
 			case 1:
 				mes "[Dearles]";
 				mes "Wha...? You bother";
-				mes "me and make lose this";
+				mes "me and make me lose this";
 				mes "game for nothing? For that,";
 				mes "I'll freakin' beat you to near";
 				mes "freakin' death! Bam bam bam!";
@@ -4679,7 +4679,7 @@ cmd_in02,88,51,4	script	Strange Guy#sign	806,{
 				mes "[Dearles]";
 				mes "And by crafts I don't mean";
 				mes "potions, weapons, equipment,";
-				mes "none of that. Just think of, well, stuff you'd show off in your rooom and you'll be on the right track. Remember, variety!";
+				mes "none of that. Just think of, well, stuff you'd show off in your room and you'll be on the right track. Remember, variety!";
 				close;
 			}
 		case 30:
@@ -4841,7 +4841,7 @@ cmd_in02,88,51,4	script	Strange Guy#sign	806,{
 		mes "Hey, why are you";
 		mes "still talkin' to me?";
 		mes "You finished my test.";
-		mes "It's over. Not get outta";
+		mes "It's over. Now get outta";
 		mes "here before I jack some";
 		mes "more of your cash!";
 		emotion ET_KIK;
@@ -5052,7 +5052,7 @@ OnDisableAll:
 	return;
 
 OnTimer2000:
-	mapannounce "cmd_in01","The test will be begin shortly. Please do your best~",bc_map,"0xFFFF00";
+	mapannounce "cmd_in01","The test will begin shortly. Please do your best~",bc_map,"0xFFFF00";
 	end;
 
 OnTimer4000:
@@ -5542,7 +5542,7 @@ alberta_in,125,101,5	script	Wealthy-looking Merchant	807,{
 	else if (sign_q == 36) {
 		mes "Hmm...? You've";
 		mes "finished all of the";
-		mes "tests up until Dearle's";
+		mes "tests up until Dearles'";
 		mes "challenge? Prove it to me";
 		mes "with your pieces of the";
 		mes "Sobbing Starlight...";
@@ -5601,7 +5601,7 @@ alberta_in,125,101,5	script	Wealthy-looking Merchant	807,{
 		mes "me that you've completed";
 		mes "the delivery. Well, um, he now";
 		mes "has another assignment for";
-		mes "for you to complete. So";
+		mes "you to complete. So";
 		mes "please talk to him again.";
 		set sign_q,41;
 		close;
@@ -5624,7 +5624,7 @@ alberta_in,125,101,5	script	Wealthy-looking Merchant	807,{
 		mes "to take care of tradings with Kunlun and Amatsu.";
 		next;
 		mes "[Bakerlan]";
-		mes "I found Seyling while I was trading with Amatsu few years ago.";
+		mes "I found Seylin while I was trading with Amatsu few years ago.";
 		mes "I introduced her brother to the royal family of Prontera, too.";
 		mes "But anyways,";
 		next;
@@ -6490,7 +6490,7 @@ alberta_in,114,178,5	script	Refined Steward	109,{
 		mes "You haven't delivered";
 		mes "the Stone yet? Please take";
 		mes "good care of it since it's very";
-		mes "rare. Don't use it or lose it.";
+		mes "rare. Don't use it or lose it";
 		mes "before it's delivered!";
 		mes "Take care, now...";
 		close;
@@ -6554,7 +6554,7 @@ alberta_in,114,178,5	script	Refined Steward	109,{
 		mes "Thank you for helping her.";
 		mes "I will send a message to my master.";
 		next;
-		mes "Mahatra]";
+		mes "[Mahatra]";
 		mes "If there is anything else, he will let you pass the test.";
 		mes "Good luck.";
 		set sign_q,52;
@@ -6814,7 +6814,7 @@ yuno,330,100,4	script	Knight#ss	734,{
 						mes "I thought you might have";
 						mes "really lost it! Say, would you";
 						mes "bring it to me as soon as";
-						mes "can? I'll wait for you here.";
+						mes "I can? I'll wait for you here.";
 						close;
 					}
 				}
@@ -7064,11 +7064,11 @@ geffen_in,171,42,3	script	Cute Girl	703,{
 			mes "[Liana]";
 			mes "Oh, this?";
 			mes "It's a letter for my daddy.";
-			mes "Mom said that some "+((Sex == SEX_MALE)?"guy":"lady")+" is gonna try to find my dad, so I'm making this so "+((Sex == SEX_MALE)?"":"s")+"he can take it him~";
+			mes "Mom said that some "+((Sex == SEX_MALE)?"guy":"lady")+" is gonna try to find my dad, so I'm making this so "+((Sex == SEX_MALE)?"":"s")+"he can take it to him~";
 			close;
 		case 2:
 			mes "[Liana]";
-			mes "Yeah, Uncle Hollegrehenn and Aragham come to visit sometimes and we all play. But, it's more fun to see my dad, even though he's not back yet. ^333333*Pout*^000000";
+			mes "Yeah, Uncle Hollgrehenn and Aragham come to visit sometimes and we all play. But, it's more fun to see my dad, even though he's not back yet. ^333333*Pout*^000000";
 			next;
 			switch(select("Don't you miss your dad?:He also misses you a lot.")) {
 			case 1:
@@ -7184,7 +7184,7 @@ mjo_dun02,88,295,4	script	Flaming Spirit Man	85,{
 		}
 		else {
 			mes "I hope you understand that";
-			mes "this forge isn't really open to the public. I'm doing some intensive training,so I'd appreciate it if you would just leave now.";
+			mes "this forge isn't really open to the public. I'm doing some intensive training, so I'd appreciate it if you would just leave now.";
 			emotion ET_HNG;
 			close2;
 			warp "mjo_dun02",372,346;
@@ -7193,7 +7193,7 @@ mjo_dun02,88,295,4	script	Flaming Spirit Man	85,{
 	}
 	else if (sign_q < 56) {
 		mes "I hope you understand that";
-		mes "this forge isn't really open to the public. I'm doing some intensive training,so I'd appreciate it if you would just leave now.";
+		mes "this forge isn't really open to the public. I'm doing some intensive training, so I'd appreciate it if you would just leave now.";
 		close2;
 		emotion ET_HNG;
 		end;
@@ -7214,8 +7214,8 @@ mjo_dun02,88,295,4	script	Flaming Spirit Man	85,{
 			case 1:
 				mes "[Engel]";
 				mes "Well, I'd like to help you,";
-				mes "but now isn't a good for me.";
-				mes "plenty of other good smiths out there who can help you with the work that you want done. Farewell.";
+				mes "but now isn't a good time for me.";
+				mes "There are plenty of other good smiths out there who can help you with the work that you want done. Farewell.";
 				close;
 			case 2:
 				mes "[Engel]";
@@ -7239,7 +7239,7 @@ mjo_dun02,88,295,4	script	Flaming Spirit Man	85,{
 					mes "I see, I see!";
 					next;
 					mes "[Engel]";
-					mes "Long ago, my old master told me that there are these strange ores that have fallen from the sky. The most beautiful and mysterious is the one shines just like a star.";
+					mes "Long ago, my old master told me that there are these strange ores that have fallen from the sky. The most beautiful and mysterious is the one that shines just like a star.";
 					next;
 					mes "[Engel]";
 					mes "Most people may know it as Sobbing Starlight, but my master used to call it God's Tear Drop.";
@@ -7294,7 +7294,7 @@ mjo_dun02,88,295,4	script	Flaming Spirit Man	85,{
 		}
 	}
 	else if (sign_q == 57) {
-		mes "As I've told you before, I'm more likely to succeed in my work if I'm able to use a higher quality anvil. Let's me see what you've brought...";
+		mes "As I've told you before, I'm more likely to succeed in my work if I'm able to use a higher quality anvil. Let me see what you've brought...";
 		next;
 		if ((countitem(612) > 4) && (countitem(615) > 1) && ((countitem(986) > 0) || (countitem(987) > 0) || (countitem(988) > 0) || (countitem(989) > 0))) {
 			mes "[Engel]";
@@ -7307,7 +7307,7 @@ mjo_dun02,88,295,4	script	Flaming Spirit Man	85,{
 			}
 			else if (countitem(987) > 0) {
 				mes "Ah...";
-				mes "An Oridecon Avil.";
+				mes "An Oridecon Anvil.";
 				mes "This isn't too bad,";
 				mes "but there's a good risk";
 				mes "that this might not work.";
@@ -7379,7 +7379,7 @@ mjo_dun02,88,295,4	script	Flaming Spirit Man	85,{
 			mes "This was one of the most difficult jobs I've ever done. But look! It was beautiful when broken in fragments but now it's absolutely dazzling! This was really worth my effort.";
 			next;
 			mes "[Engel]";
-			mes "In any case, I worked really hard to do a good job on this, so I hope you treasure this Sobbling Starlight, young adventurer.";
+			mes "In any case, I worked really hard to do a good job on this, so I hope you treasure this Sobbing Starlight, young adventurer.";
 			close;
 		}
 		else switch(sign_q) {
@@ -7391,7 +7391,7 @@ mjo_dun02,88,295,4	script	Flaming Spirit Man	85,{
 				next;
 				mes "[Engel]";
 				mes "^333333*Ahem*^000000";
-				mes "Just as I've warned you, this attempt to restore the Sobbling Starlight failed because the anvil you gave me wasn't up to the job. I'm sorry about that.";
+				mes "Just as I've warned you, this attempt to restore the Sobbing Starlight failed because the anvil you gave me wasn't up to the job. I'm sorry about that.";
 				next;
 				mes "[Engel]";
 				mes "However, I only";
@@ -7421,13 +7421,13 @@ mjo_dun02,88,295,4	script	Flaming Spirit Man	85,{
 				next;
 				mes "[Engel]";
 				mes "While I was trying to restore the ";
-				mes "Sobbling Starlight, I was attacked ";
+				mes "Sobbing Starlight, I was attacked ";
 				mes "by monsters all of a sudden. If only";
 				mes "I paid more attention to my";
 				mes "surroundings...";
 				next;
 				mes "[Engel]";
-				mes "Please understand that I get very deeply engrossed in my smithing work. If you don't mind, I'll try this again you'll bring all the tools just like the last time.";
+				mes "Please understand that I get very deeply engrossed in my smithing work. If you don't mind, I'll try this again if you'll bring all the tools just like the last time.";
 				next;
 				mes "[Engel]";
 				mes "^FF00005 Mini Furnace^000000 and";
@@ -7449,7 +7449,7 @@ mjo_dun02,88,295,4	script	Flaming Spirit Man	85,{
 			}
 			else if (countitem(988) > 0) {
 				mes "Good, good.";
-				mes "I see that you've brought a Golden Anvil. Now I can get started right away! Still, I'm a little about those monsters showing up again, so would you keep a lookout?";
+				mes "I see that you've brought a Golden Anvil. Now I can get started right away! Still, I'm a little worried about those monsters showing up again, so would you keep a lookout?";
 			}
 			else if (countitem(989) > 0) {
 				mes "Excellent! You've brought an Emperium Anvil! Now, keep a lookout for monsters while I repair these ore fragments. We can't have those beasts ruin my work again, right? Thank you.";
@@ -7895,7 +7895,7 @@ um_in,27,23,3	script	Fastidious-Looking Guy	121,{
 			mes "[Cyon]";
 			mes "Sweet lord...";
 			mes "This is 'God's Tear Drop!'";
-			mes "The Sobbling Starlight!";
+			mes "The Sobbing Starlight!";
 			mes "He finally made it....";
 			next;
 			mes "[Cyon]";
@@ -8084,7 +8084,7 @@ alberta,165,83,4	script	Fastidious Old Man	755,{
 						mes "This is... I see. You want me to translate this ancient language. Ah, you're rather fortunate. I'm probably the only person in the world who can translate this.";
 						next;
 						mes "[Frank]";
-						mes "Hmm, as far as I can tell, this is a sophisticated language spoken by the ancient gods. It's complex and confusing, but I'll do my best for you. Come back to me later, and I'll what I've learned.";
+						mes "Hmm, as far as I can tell, this is a sophisticated language spoken by the ancient gods. It's complex and confusing, but I'll do my best for you. Come back to me later, and I'll tell you what I've learned.";
 						delitem 2203,1; //Glasses
 						delitem 7275,1; //Ancient_Document
 						set sign_q,79;
@@ -8113,7 +8113,7 @@ alberta,165,83,4	script	Fastidious Old Man	755,{
 	else if (sign_q == 79) {
 		if (rand(1,50) == 9) {
 			mes "I've finally completed the translation. It was a challenge deciphering the meaning of some";
-			mes "of these words. Even translated in our own language, this contents of this text are fairly ambiguous.";
+			mes "of these words. Even translated in our own language, the contents of this text are fairly ambiguous.";
 			next;
 			mes "[Frank]";
 			mes "Well, I've written down the best translation that I could for you. It's been a long time since I've had this kind of challenge. Thanks, youngster.";
@@ -8342,7 +8342,7 @@ himinn,48,86,5	script	Valkyrie#sign	811,{
 		next;
 		mes "[Valkyrie Sandra]";
 		mes "Although you have failed,";
-		mes "I hope that you find your";
+		mes "I hope that you find";
 		mes "another way to win back";
 		mes "the favor of the gods...";
 		set sign_q,203;
@@ -8630,7 +8630,7 @@ que_sign01,196,39,4	script	Serin#serin	90,{
 				mes "Even though you tried";
 				mes "to stop me, I still don't wish";
 				mes "to take your life. I understand";
-				mes "that you've merely trying to";
+				mes "that you're merely trying to";
 				mes "protect your Midgard.";
 				next;
 				mes "[Serin]";
@@ -8669,7 +8669,7 @@ que_sign01,196,39,4	script	Serin#serin	90,{
 				mes "Even though you tried";
 				mes "to stop me, I still don't wish";
 				mes "to take your life. I understand";
-				mes "that you've merely trying to";
+				mes "that you're merely trying to";
 				mes "protect your Midgard.";
 				next;
 				mes "[Serin]";
@@ -8832,7 +8832,7 @@ que_sign01,197,195,4	script	Serin#witch	90,{
 			next;
 			mes "[Serin]";
 			mes "And that poor little girl,";
-			mes "Alakina Anne? She still";
+			mes "Alakina Ann? She still";
 			mes "hasn't realized that she's dead!";
 			next;
 			mes "[Serin]";
@@ -8972,7 +8972,7 @@ que_sign01,197,195,4	script	Serin#witch	90,{
 				mes "Even though you tried";
 				mes "to stop me, I still don't wish";
 				mes "to take your life. I understand";
-				mes "that you've merely trying to";
+				mes "that you're merely trying to";
 				mes "protect your Midgard.";
 				next;
 				mes "[Serin]";
@@ -9019,7 +9019,7 @@ que_sign01,197,195,4	script	Serin#witch	90,{
 				mes "Even though you tried";
 				mes "to stop me, I still don't wish";
 				mes "to take your life. I understand";
-				mes "that you've merely trying to";
+				mes "that you're merely trying to";
 				mes "protect your Midgard.";
 				next;
 				mes "[Serin]";
@@ -9120,7 +9120,7 @@ niflheim,313,70,4	script	Pleasant-Featured Lady#s	90,{
 		case 1:
 			mes "[Serin]";
 			mes "I know I can't stop";
-			mes "you from pursing your";
+			mes "you from pursuing your";
 			mes "path to glory. But if you";
 			mes "should change your mind...!";
 			close;
@@ -9143,7 +9143,7 @@ niflheim,313,70,4	script	Pleasant-Featured Lady#s	90,{
 			case 1:
 				mes "[Serin]";
 				mes "I know I can't stop";
-				mes "you from pursing your";
+				mes "you from pursuing your";
 				mes "path to glory. But if you";
 				mes "should change your mind...!";
 				close;
@@ -9306,7 +9306,7 @@ niflheim,313,70,4	script	Pleasant-Featured Lady#s	90,{
 			mes "She usually rules from her";
 			mes "castle, Hell, but sometimes she goes out to tour Niflheim. That's all I really know about her.";
 			next;
-			select("About the Symbol of Nine Realms");
+			select("About the Symbol of the Nine Realms");
 			mes "[Serin]";
 			mes "Oh that...?";
 			mes "Sometimes it's called";
@@ -9447,7 +9447,7 @@ niflheim,313,70,4	script	Pleasant-Featured Lady#s	90,{
 	else if (sign_q < 118) {
 		mes "[Serin]";
 		mes "If you obtain the";
-		mes "Symbol of Nine Realms,";
+		mes "Symbol of the Nine Realms,";
 		mes "please bring it to me";
 		mes "right away, "+strcharinfo(0)+".";
 		close;
@@ -9475,7 +9475,7 @@ niflheim,313,70,4	script	Pleasant-Featured Lady#s	90,{
 		next;
 		mes "[Serin]";
 		mes "Isn't it suspicious that she";
-		mes "hasn't explained her intentions to you? The Symbol of Nine Realms";
+		mes "hasn't explained her intentions to you? The Symbol of the Nine Realms";
 		mes "is one of the most powerful objects in Niflheim. Whatever she's planning has to be large scale.";
 		next;
 		mes "[Serin]";
@@ -9486,7 +9486,7 @@ niflheim,313,70,4	script	Pleasant-Featured Lady#s	90,{
 		case 1:
 			mes "[Serin]";
 			mes "Well, I can't really tell";
-			mes "you what to do, but I don't think it's a good idea to let that witch have the Symbol of Nine Realms. There's no telling what she'll";
+			mes "you what to do, but I don't think it's a good idea to let that witch have the Symbol of the Nine Realms. There's no telling what she'll";
 			mes "use its power for.";
 			next;
 			mes "[Serin]";
@@ -9630,7 +9630,7 @@ niflheim,313,70,4	script	Pleasant-Featured Lady#s	90,{
 		mes "we've got to stop her from";
 		mes "summoning Dark Lord in order";
 		mes "to protect Midgard from";
-		mes "total annihiliation.";
+		mes "total annihilation.";
 		next;
 		mes "[Serin]";
 		mes "I used to be a pretty";
@@ -9720,7 +9720,7 @@ niflheim,313,70,4	script	Pleasant-Featured Lady#s	90,{
 		mes "What could have happened to her?^000000";
 		if (countitem(2642) > 0) {
 			next;
-			mes "^33555FFSuddenly, Serin's";
+			mes "^3355FFSuddenly, Serin's";
 			mes "gold ring sparkled";
 			mes "with a soft glow and";
 			mes "faded away.^000000";
@@ -9864,7 +9864,7 @@ que_sign01,122,141,4	script	Witch#s	792,{
 			mes "Now...";
 			mes "What I need you to do is";
 			mes "ask the Queen of the Dead";
-			mes "for the Symbol of Nine Realms.";
+			mes "for the Symbol of the Nine Realms.";
 			next;
 			select("What is that?");
 			mes "[Kirkena]";
@@ -9894,7 +9894,7 @@ que_sign01,122,141,4	script	Witch#s	792,{
 			mes "earn the queen's favor";
 			mes "in order to even have";
 			mes "a chance of obtaining";
-			mes "the Symbol of Nine Realms.";
+			mes "the Symbol of the Nine Realms.";
 			next;
 			mes "[Kirkena]";
 			mes "Now, there is a rumor";
@@ -9932,7 +9932,7 @@ que_sign01,122,141,4	script	Witch#s	792,{
 			mes "[Kirkena]";
 			mes "If I can help it,";
 			mes "I won't tolerate";
-			mes "Serin's presense here";
+			mes "Serin's presence here";
 			mes "in Niflheim. If I could";
 			mes "banish her, I'd do it!";
 			close;
@@ -9955,7 +9955,7 @@ que_sign01,122,141,4	script	Witch#s	792,{
 	else if (sign_q < 118) {
 		mes "It may be almost";
 		mes "impossible to obtain";
-		mes "the Symbol of Nine Realms.";
+		mes "the Symbol of the Nine Realms.";
 		mes "Still, you and I both need it.";
 		next;
 		mes "[Kirkena]";
@@ -9967,7 +9967,7 @@ que_sign01,122,141,4	script	Witch#s	792,{
 		close;
 	}
 	else if (sign_q == 118) {
-		mes "The Symbol of Nine Realms?";
+		mes "The Symbol of the Nine Realms?";
 		mes "How were you able to get that?!";
 		mes "Ah, you must have found the Queen of the Dead's mother, Angrboda, right? Great work~";
 		next;
@@ -10042,7 +10042,7 @@ que_sign01,122,141,4	script	Witch#s	792,{
 		mes "[Kirkena]";
 		mes "I didn't explain the";
 		mes "reason I wanted the Symbol";
-		mes "of Nine Realms to prevent Serin";
+		mes "of the Nine Realms to prevent Serin";
 		mes "from getting suspicious and forcing you to reveal my plans. You see, Serin isn't fit for Niflheim.";
 		next;
 		mes "[Kirkena]";
@@ -10149,7 +10149,7 @@ que_sign01,122,141,4	script	Witch#s	792,{
 				mes "Without her memories,";
 				mes "Serin should also lose";
 				mes "her twisted ambitions.";
-				mes "Now, with the Symbol of Nine Realms, Serin cannot refuse drinking this potion.";
+				mes "Now, with the Symbol of the Nine Realms, Serin cannot refuse drinking this potion.";
 				next;
 				mes "[Kirkena]";
 				mes "That's why having the";
@@ -10218,7 +10218,7 @@ que_sign01,122,141,4	script	Witch#s	792,{
 			mes "[Kirkena]";
 			mes "Let your allies know";
 			mes "that they have to take";
-			mes "the secret passge through";
+			mes "the secret passage through";
 			mes "the right side of the portrait";
 			mes "on the castle's second floor.";
 			mes "Then, I can send them to Serin. ";
@@ -10602,7 +10602,7 @@ OnTouch_:
 			mes "Now...";
 			mes "What I need you to do is";
 			mes "ask the Queen of the Dead";
-			mes "for the Symbol of Nine Realms.";
+			mes "for the Symbol of the Nine Realms.";
 			next;
 			select("What is that?");
 			mes "[Kirkena]";
@@ -10636,7 +10636,7 @@ OnTouch_:
 				mes "earn the queen's favor";
 				mes "in order to even have";
 				mes "a chance of obtaining";
-				mes "the Symbol of Nine Realms.";
+				mes "the Symbol of the Nine Realms.";
 				next;
 				mes "[Kirkena]";
 				mes "Now, there is a rumor";
@@ -10721,7 +10721,7 @@ OnTouch_:
 		mes "earn the queen's favor";
 		mes "in order to even have";
 		mes "a chance of obtaining";
-		mes "the Symbol of Nine Realms.";
+		mes "the Symbol of the Nine Realms.";
 		next;
 		mes "[Kirkena]";
 		mes "Now, there is a rumor";
@@ -11062,7 +11062,7 @@ niflheim,146,241,0	script	Depressing Man	735,{
 		mes "to be a dangerous search.";
 		next;
 		mes "[Gen]";
-		mes "They are plenty of";
+		mes "There are plenty of";
 		mes "other parties that are";
 		mes "interested in the thing";
 		mes "which you're seeking...";
@@ -11134,7 +11134,7 @@ niflheim,146,241,0	script	Depressing Man	735,{
 		mes "[Gen]";
 		mes "You must hurry and";
 		mes "stop the summoning";
-		mes "before your world in";
+		mes "before your world is";
 		mes "cast into immense peril!";
 		next;
 		mes "[Gen]";
@@ -11285,7 +11285,7 @@ niflheim,102,54,4	script	Mad Man#s	739,{
 		mes "[Laichin]";
 		mes "If I was gonna risk my soul,";
 		mes "I'd wanna enjoy the rest of my";
-		mes "afterlife as my much as I could";
+		mes "afterlife as much as I could";
 		mes "before the gods offed me. Man,";
 		mes "I'd need at least 40,000 Zeny to even have a decent time...";
 		next;
@@ -11631,7 +11631,7 @@ niflheim,102,54,4	script	Mad Man#s	739,{
 		mes "[Laichin]";
 		mes "I know he's always in";
 		mes "disguise as some sorta";
-		mes "really ^666666despressing guy^000000";
+		mes "really ^666666depressing guy^000000";
 		mes "and I can't remember his";
 		mes "name for the life of me, but";
 		mes "he's around here somewhere...";
@@ -11774,7 +11774,7 @@ OnTouch_:
 		mes "Mountain sunset to the west";
 		mes "Where the purple dusk falls ";
 		mes "Surrounded by beautiful melody";
-		mes "^You become the key that ignores its master";
+		mes "You become the key that ignores its master";
 		close;
 	}
 	else if (sign_q == 86) {
@@ -12011,7 +12011,7 @@ function	script	F_SignSeal	{
 	}
 	if (getarg(1,0)) {
 		mes "^3355FFUpon obtaining the last piece";
-		mes "of Agrboda's soul, all four soul pieces emitted a strange light, rose to the air and combined into";
+		mes "of Angrboda's soul, all four soul pieces emitted a strange light, rose to the air and combined into";
 		mes "a single transparent jewel.^000000";
 		next;
 		mes "^3355FFThe jewel floated";
@@ -12020,7 +12020,7 @@ function	script	F_SignSeal	{
 		mes "voice speak directly into";
 		mes "the depths of your heart...^000000";
 		next;
-		mes "[Agrboda's Soul]";
+		mes "[Angrboda's Soul]";
 		mes "^333333I'm...";
 		mes "I'm leaving my soul";
 		mes "with you. Please guide";
@@ -12559,7 +12559,7 @@ function	script	F_UpdateSignVars	{
 		// With the new script, So I am resetting the quest to the start
 		// of this step.
 		if (signlaichin >= 1) { 
-			mes "^FF0000You stumble and drop the your^000000";
+			mes "^FF0000You stumble and drop your^000000";
 			if (countitem(7306)) {
 				mes "^FF0000"+getitemname(7306)+"^000000";
 			}
@@ -12569,7 +12569,7 @@ function	script	F_UpdateSignVars	{
 			if (countitem(7307)) {
 				mes "^FF0000"+getitemname(7307)+"^000000";
 			}
-			mes "^FF0000pieces on the ground and they vanish! Perhaps you should talk to Lachin.^000000";
+			mes "^FF0000pieces on the ground and they vanish! Perhaps you should talk to Laichin.^000000";
 			delitem 7306,countitem(7306); //Fragment_Of_Soul
 			delitem 7307,countitem(7307); //Whisper_Of_Soul
 			set sign_q,rand(97,100); 
@@ -12577,7 +12577,7 @@ function	script	F_UpdateSignVars	{
 
 		// Same BS as above, unable to save pickup time for 'The Sign' from Engel.
 		if (signengelhour) { 
-			mes "^FF0000You see that Engel has forgotten to look at 'The Sign', how you got it back is a mystery too you, but you should remind Engel that he needs to look at it.^000000";
+			mes "^FF0000You see that Engel has forgotten to look at 'The Sign', how you got it back is a mystery to you, but you should remind Engel that he needs to look at it.^000000";
 			getitem 7314,1; //The_Sign
 			set sign_q,139;
 		}
@@ -12602,7 +12602,7 @@ function	script	F_UpdateSignVars	{
 
 		// Unable to save when the Sign should be picked up from Metz
 		if (signmetzhour) { 
-			mes "^FF0000You see that Metz has forgotten to look at 'The Sign', how you got it back is a mystery too you, but you should remind Metz that he needs to look at it.^000000";
+			mes "^FF0000You see that Metz has forgotten to look at 'The Sign', how you got it back is a mystery to you, but you should remind Metz that he needs to look at it.^000000";
 			getitem 7314,1; //The_Sign
 			set sign_q,138;
 		}
