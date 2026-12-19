@@ -17,33 +17,30 @@ is settled, remove it here and record the outcome with the details below.
   "Tomei-Tomas" / "Tomatomas" / "Thomas", "Eden Sabre I/II" / "Eden Saber III" (item DB).
 - **Quest text against quest data:** quest 7538 names other monsters than `quest_db` wants (`mission_main.txt` 374);
   `quests_louyang.txt` 3166 needs 2 Poison Bottles but takes 1.
+- **Script bugs from wave 11:** fix them? See "Content bugs from wave 11" in step 2.
+- **Item 516 "Potato":** the AegisName is Sweet_Potato, and most dialog (`books.txt`, Bard, Veins) says "Sweet Potato"; only
+  `aldebaran.txt` says Potato. Rename the item (client rebuild)?
 - **"Sara" / "Sarah" Irene:** `SaraMemory.txt` (headers included) says Sara, `SarahAndFenrir.txt` and the DB say Sarah.
 
 The "Parked in wave N" lists in step 2 have the line numbers and the smaller items.
 
 # Step 2: proofreading NPC dialog (typos and names)
 
-## State as of 2026-12-19 (wave 10 done, wave 11 ready to start)
-- **Next: wave 11, batches 001-014, which is all that is left** (59 files, about 31k `mes` lines). `mkref.py` and
-  `plan.py` were rerun after the wave 10 commits, so `work/batches.tsv` is the plan to use. Follow "One wave" in the
-  proofread README. If `work/batches.tsv` is missing or `npc/` or `db/` has changed since, do step 1 first.
-  - Contents: 001 Stalker, Star Gladiator, Super Novice, Sura, Swordsman; 002-004 the three parts of
-    `the_sign_quest.txt` (keep them together); 005 Taekwon, WoE TE, Temple of Demon God, Thanatos, Thief, Thor; 006-008
-    Tierra, training zone, first class tutorials; 009 Turbo Track, Twilight Garden, Umbala, Valkyrie; 010-011
-    `quests_veins.txt`; 012 Veins and Villa of Deception to Whitesmith; 013-014 the rest.
-  - Wave 10 gave each agent an assignment file (`work/assign/<batch>.md`: ranges plus the lessons below). Every agent
-    read its whole range and saved after each file. Write new ones for wave 11; the old ones have the same numbers.
-  - Check the end of each agent's range: in wave 9, batch 005 reported a full read, but its rows stopped 600 lines
-    early, and batch 003 missed about half of the errors in its range. `spell.sh` shows the first kind at once.
-  - Agents must save their TSV after every file, so a usage limit cannot lose work (wave 6).
-  - Tell each agent to write only rows for its own files. In wave 8 the batch 008 file briefly held copies of batch
-    002's rows; merge by file, not only by batch.
-  - Check agents' claims before using them. In wave 7 one had a spelling count backwards, and several reported
-    script bugs were harmless or misread. Collect real script bugs and ask the user before fixing them.
-  - The map, char, login and db containers were left running. If they are down, `docker compose up -d
-    db login char map` in `tools/docker/`.
-  - To wait for a map server restart, give `--since` a time zone, or old log lines match or none do:
-    `T=$(date +%Y-%m-%dT%H:%M:%S%:z)` before the restart, then `docker logs --since $T rathena-map`.
+## State as of 2026-12-19 (proofreading complete, all 11 waves done)
+- **All 499 loaded dialog files are proofread.** `plan.py` shows 0 files left. What remains of step 2 is for the user: the
+  "Parked decisions" at the top of this file, the script bugs from wave 11, and the in-game checks below.
+- **Next: milestone step 3, easier dialog navigation** (see `CLAUDE.md`).
+- **After pulling from upstream:** new or changed dialog is not proofread. Remove changed files from `done.txt`, rerun
+  `mkref.py` and `plan.py`, and follow "One wave" in the proofread README. Lessons for running agents:
+  - Give each agent an assignment file (`work/assign/wave10/` and `wave11/` have examples).
+  - A usage limit stopped two agents in wave 11. Nothing was lost: they save after every file, and `SendMessage` to the
+    same agent resumes it.
+  - Merge by file, not only by batch: agents share a scratchpad, and rows of other batches turned up twice.
+  - Check claims against the code. Several reported script bugs were harmless or misread.
+  - If the map server never gets ready, look at `docker ps` first: after a reboot all containers are down (`docker compose
+    up -d db login char map` in `tools/docker/`).
+  - To wait for a restart, give `--since` a time zone: `T=$(date +%Y-%m-%dT%H:%M:%S%:z)` before it, then `docker logs
+    --since $T rathena-map`.
 - **Not pushed:** `metaling` is ahead of `origin`. Push only when the user asks.
 - **Waiting for an in-game check by the user:** a failed refine with normal and HD ore, card separation, a failed
   enchant (Mora), the Sous Chef's Bun errand in Lasagna, and the "Swordsman" job name in the client. From wave 8:
@@ -146,9 +143,15 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
   Item DB names 6269 "A Master's Brush" (was Blush) and 2796/2797 "Magical Stone" (was Rocks) were fixed in place under the
   AegisName rule; client item names were rebuilt and installed (backup
   `translation_kit/out/itemInfo_true.before_wave10.lub`). The map server load was clean; nothing was played through in game.
-- **Left:** 59 files, about 31k `mes` lines, 14 batches. Agents took 1-5
-  min and 60-290k tokens each. Run in waves of 8-12 agents, one region per review and commit. After
-  each wave, move its proposals to `work/proposals/waveN/`, since batch numbers restart at 001.
+- **Done: wave 11, Stalker to Juno** (commits e30fcbb-3fbd565), the last one. 14 Sonnet agents covered 59 files: Star
+  Gladiator, Super Novice, Sura, Swordsman, The Sign, WoE TE, Temple of Demon God, Thanatos, Thief, Tierra Gorge, the
+  training zone, the first class tutorials, Turbo Track, Twilight Garden, Umbala, Valkyrie, Veins, the two villas,
+  Wanderer, Warlock, Water Garden, Wizard, Wolfchev's Laboratory, Wolves and Juno. 608 rows (28 by the orchestrator) plus 2
+  hand fixes, on 593 lines (347 typo, 101 item, 54 skill, 37 monster, 37 proper-noun, 27 NPC and 5 place rows). `spell.sh`
+  over every range found 1 miss ("Engoloria"); a scan for missing words found 5. `namecheck.py` found nothing real. Item DB
+  names 6604 "Essence Of Rune" (was "Essence Rune Magic") and 22566 "Frost Crystal" (was "Last Year's Frost") were fixed in
+  place under the AegisName rule; client item names were rebuilt and installed (backup
+  `translation_kit/out/itemInfo_true.before_wave11.lub`). The map server load was clean; nothing was played through in game.
 - **Pilot lessons:**
   - Agents must read every line. One pilot agent only spellchecked its range; the full-read rerun
     found 7 more real errors on the same lines.
@@ -363,6 +366,37 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
     always says "Even"; `guides_payon.txt` 251 has a stray comma in the navigation target.
   - Claimed by an agent, but fine: `OnTouch_` in `warps/cities/prontera.txt` is a valid label; Rock Ridge's two shops share
     one door.
+- **Content bugs from wave 11: NOT fixed yet, waiting for the user's approval.** All were checked against the code. Line
+  numbers are from commit 3fbd565.
+  - `supernovice_ex.txt` 662: `EX_SUPNOV_Q_` should be `EXSUPNOV_Q_`. Giving Nudor all your money with 300,001 to 1,000,000
+    zeny sets no reward tier.
+  - `wanderer.txt`: 898 `&&` should be `||`, so the job, Base Level 99 and Job Level 50 check never stops anyone. 378 "Use
+    Dazzler" checks `DC_UGLYDANCE` (Hip Shaker) instead of `DC_SCREAM`.
+  - `WolfchevLaboratory.txt`: 1089-1093 no `break`, so "Clockwise" on the left valve also counts as the other direction.
+    1353-1372 no `break`s, so one pressure warning opens every valve from the rolled number up to 6 (probably meant to be one).
+  - `tierra_enter.txt` 255: the Croix officer of the first battleground counts players on `bat_a02`, not `bat_a01`.
+    `tierra01.txt` and `tierra02.txt` 313-315: Croix guardians use the Guillaume NPC's event, so they stay when Guillaume
+    takes the flag back.
+  - `cities/yuno.txt` 169-184: Le Morpheus has the herbs swapped. Red should show the truth, Blue should make you forget.
+  - `quests_veins.txt`: 1092 repeats `que_sch < 19` (should be `< 26`), so Jesse never says the prisoner escaped. 6588 enables
+    Colonel Vito #1 instead of #2.
+  - `the_sign_quest.txt` 9762 and 12450: `!= 124 || != 125 || != 126` is always true (should be `&&`), so the quest owner
+    with one Witch's Medal left is treated as a helper. 4738 and 4744: levels 70-79 get more EXP (1900) than 80-89 (1200) or
+    90+ (1700); the sister branch gives 1000, so 1000 is the likely value, but a guess.
+  - `turbo_track.txt`: 414 Master#n16 is on `turbo_n_8`, not `turbo_n_16`. 4486 "6 AP -> 3 TTP" pays 2, and 4573-4575 always say
+    2 points for 1. 2558 `hour_start`/`hour_end` lack `.@` (races over midnight). 2415 `OnTimer30000` lacks `end;`. 2565
+    can never be true, so the "no new record" text is never shown.
+  - `quests_umbala.txt` 787, 791 and 795: `input_want` should be `.@input` (the amount shows as 0).
+  - Display only: `swordman_skills.txt` 227 lacks a `break` (Leon says the line twice); `guides_umbala.txt` 74 marks 221,176, the
+    Bungee Jump is at 140,197; `TempleOfDemonGod.txt` 392 always says Shnaim's soul (also for Ahat) and 64-66 use unset variables.
+  - Maybe deliberate: `tu_thief01.txt` 350 asks for 10 Feather of Birds but never takes them.
+- **Parked in wave 11:**
+  - Garbled or cut off: `the_sign_quest.txt` 291-292 "Once / know right away", 6758 "waiting for my order and they" and
+    8486-8488; `TempleOfDemonGod.txt` 153-155. Raw Korean bytes at `ThorGunsuBase.txt` 295.
+  - `the_sign_quest.txt` 9801: at step 90 Kirkena checks Serin's Gold Ring (2642) but talks about a spell book. Unclear.
+  - Story words kept: "Witch's spell books" (7304 is "Witch's Spell Scroll"), "pyrometer" (7704 is "Broken Thermometer"),
+    "Kafra's Paychecks" and "Small Wooden Boxes" (WoE TE mission titles, same in `quest_db`).
+  - Hidden white text was left: "kamenriderblack" (`tu_magician01.txt` 591) and "cobo" (The Sign).
 - **Parked in wave 10:**
   - Garbled or cut off: `rune_knight.txt` 214 "....1.S..." and 1309 "it's the magical power made with".
   - `refine.txt` 73 "Ringgel" and 350 "Linggell" are the same anvil maker, one use each.

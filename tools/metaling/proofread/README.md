@@ -156,6 +156,14 @@ repo root. Generated files go in `work/` (gitignored).
   - Skills: "Create Elemental Converter", "Elemental Change Fire" (and Water, Earth, Wind), "Decorate Cart",
     "Thunderstorm", "Lightning Bolt", "Signum Crucis". Fenrir's shouted spells use the DB names too.
   - A misspelled **wrong answer** in a quiz is deliberate ("Naffleheim").
+- **Settled in wave 11 (2026-12-19, precedents applied by the orchestrator):**
+  - "Gaanan" and "Laichin" (The Sign), "Saraman", "Curdie", "Chamelepu" and "Bizlleta" (Veins), "Shurank" and "Muetro"
+    (Swordsman tutorial), "Raulel" (Wizard), "Egnoloria" (Warlock), "Puchuchartan" (Umbala), "Almond", "Bagot", "Angrboda",
+    "Jormungand" (not Yormungard), "Mjolnir" (not Mjornir), "Morroc" inside `TempleOfDemonGod.txt`.
+  - "TE Woe ..." (WoE TE gear, not TE Siege), "Symbol of the Nine Realms" (7305), "Varmunt's Note" (11011), "Old Purple
+    Box" (617), "3carat Diamond" (732), "Papila Ruba", "Papila Cae" and "Silva Papilia" (Water Garden).
+  - Skills: "Pushcart", "Overcharge", "Enlarge Weight Limit", "Improve Dodge", "Moving HP-Recovery", "Mado License".
+  - A singular DB name in a "10 Tooth of Bat" list stays as written.
 - **"Swordsman"** (not Swordman; also "Swordsmen", "Swordsmanship") and **"Wootan"** (not Utan), everywhere,
   item names and NPC headers included. (User decision, 2026-12-18.)
 - When searching for a word, remember that a color code can sit right before it: `\b` does not match in
