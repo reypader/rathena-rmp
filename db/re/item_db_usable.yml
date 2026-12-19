@@ -57305,7 +57305,7 @@ Body:
       /* TODO */
   - Id: 22566
     AegisName: Frost_Crystal
-    Name: Last Year's Frost
+    Name: Frost Crystal    # metaling: upstream has "Last Year's Frost"
     Type: Usable
     Buy: 10
     Trade:

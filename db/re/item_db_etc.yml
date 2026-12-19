@@ -20845,7 +20845,7 @@ Body:
       BuyingStore: true
   - Id: 6604
     AegisName: Essence_Of_Rune
-    Name: Essence Rune Magic
+    Name: Essence Of Rune    # metaling: upstream has "Essence Rune Magic"
     Type: Etc
     Flags:
       BuyingStore: true
