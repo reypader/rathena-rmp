@@ -474,18 +474,18 @@ OnTouch_:
 	mes "That's right, you foolish humans!";
 	mes "I died once, so that I could circle around the world and embrace it in my arms.";
 	mes "I've been reborn to engulf this world.";
-	npctalk "Morocc: I died once, so that I could circle around the world and embrace it in my arms. I've been reborn to engulf this world.";
+	npctalk "Morroc: I died once, so that I could circle around the world and embrace it in my arms. I've been reborn to engulf this world.";
 	sleep2 2000;
 	next;
 	mes "[Morroc]";
 	mes "I'll create a new world and become its Creator.";
 	mes "Let me ask you, the first creatures that have stepped into my newborn land.";
-	npctalk "Morocc: I'll create a new world and become its Creator. Let me ask you, the first creatures that have stepped into my newborn land.";
+	npctalk "Morroc: I'll create a new world and become its Creator. Let me ask you, the first creatures that have stepped into my newborn land.";
 	sleep2 2000;
 	next;
 	mes "[Morroc]";
 	mes "How'd you like to follow me and watch the birth of a new world?";
-	npctalk "Morocc: How'd you like to follow me and watch the birth of a new world?";
+	npctalk "Morroc: How'd you like to follow me and watch the birth of a new world?";
 	close2;
 	setpcblock PCBLOCK_NPC, true;
 	cutin "",255;
@@ -995,7 +995,7 @@ OnTouch_:
 	mes "[Morroc]";
 	mes "You're good.";
 	mes "Can you take on the wolf that swallowed the sun?";
-	npctalk "Morroc: You're good. Can you taken on the wolf that swallowed the sun?";
+	npctalk "Morroc: You're good. Can you take on the wolf that swallowed the sun?";
 	next;
 	mes "[Morroc]";
 	mes "If you can't handle him, then you can't handle a god now, can you?";
@@ -1520,7 +1520,7 @@ OnTouch:
 		close;
 	}
 	mes "[Nidhogg]";
-	mes "Skoll... Skoll and Haati...";
+	mes "Skoll... Skoll and Hatii...";
 	mes "Everything in here is a mere copy of that in the outside world.";
 	mes "He's not a creator.";
 	close;

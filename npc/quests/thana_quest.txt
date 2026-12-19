@@ -178,7 +178,7 @@ tha_t01,149,78,4	script	Guide	90,{
 			mes "who built it, and its purpose";
 			mes "are all mysteries. There are";
 			mes "many rumors about it being a";
-			mes "Mage lab, a hero's momunent,";
+			mes "Mage lab, a hero's monument,";
 			mes "or a demon fortress...";
 			next;
 			mes "[Ditze]";
@@ -327,9 +327,9 @@ L_Contract:
 		mes " ";
 		mes "1. This employment agreement";
 		mes "is effective between Rekenber";
-		mes "Corporation (''Employer'') and "+strcharinfo(0)+"(''Employee'').";
+		mes "Corporation (''Employer'') and "+strcharinfo(0)+" (''Employee'').";
 		mes "1-1. This employment agreement";
-		mes "is classified as a Mercernary";
+		mes "is classified as a Mercenary";
 		mes "contract between both parties.";
 		mes "2. The terms of this contract";
 		mes "immediately take effect once";
@@ -337,12 +337,12 @@ L_Contract:
 		mes "(Employer and Employee).";
 		mes "3. When the Employee performs";
 		mes "a mission, the mission results";
-		mes "must be verified with acceptible physical proof that must be";
+		mes "must be verified with acceptable physical proof that must be";
 		mes "presented to the Employer.";
 		mes "3-1. Please refer to Section";
-		mes "7A for examples of acceptible";
+		mes "7A for examples of acceptable";
 		mes "proof of monster extermination.";
-		mes "3-2. Acceptible proof is";
+		mes "3-2. Acceptable proof is";
 		mes "determined and defined by a";
 		mes "representative of the Employer.";
 		mes "4. Employer will allot rewards";
@@ -357,7 +357,7 @@ L_Contract:
 		mes ".................................................";
 		mes ".................................................";
 		mes "13. This contract's terms are";
-		mes "only applicable witin Thanatos";
+		mes "only applicable within Thanatos";
 		mes "Tower.";
 		mes "14. Employees will receive";
 		mes "a discount on the Entry Fee";
@@ -580,7 +580,7 @@ tha_t02,231,161,5	script	Entrance Guide	874,{
 		mes "After the 4th Floor, passages";
 		mes "between floors only travel one";
 		mes "way, meaning you can't exit the";
-		mes "same way you that you entered.";
+		mes "same way that you entered.";
 		next;
 		mes "[Burled]";
 		mes "You see, there's a strange";
@@ -655,7 +655,7 @@ tha_t02,231,161,5	script	Entrance Guide	874,{
 			mes "The day after that happened...";
 			next;
 			mes "[Burled]";
-			mes "...anyway, there were some accidently spawned monsters and some troubles...";
+			mes "...anyway, there were some accidentally spawned monsters and some troubles...";
 			mes "We and the Rekenber Corporation are in shock.";
 			mes "We were influenced economically, but the more serious thing is...";
 			next;
@@ -755,13 +755,13 @@ tha_t02,231,161,5	script	Entrance Guide	874,{
 			mes "[Burled]";
 			mes "Any new progress?";
 			next;
-			select("I found Varmunt's Journal...");
-			mes "- You show him Varmunt's Journal.";
+			select("I found Varmunt's Note...");
+			mes "- You show him Varmunt's Note.";
 			mes "Burled reads it. -";
 			next;
 			mes "[Burled]";
 			mes "...I recognize this.";
-			mes "This is the hologragh of the wise man Varmunt.";
+			mes "This is the hologram of the wise man Varmunt.";
 			mes "Regenschirm from Rekenber's huge research institute has...";
 			next;
 			mes "[Burled]";
@@ -784,7 +784,7 @@ tha_t02,231,161,5	script	Entrance Guide	874,{
 			next;
 			mes "[Burled]";
 			mes "Originally everything we found out in this tower was under control of the Rekenber Corporation.";
-			mes "This is supposed to theirs, but...";
+			mes "This is supposed to be theirs, but...";
 			next;
 			mes "[Burled]";
 			mes "How would you like to keep this, "+strcharinfo(0)+"?";
@@ -808,9 +808,9 @@ tha_t02,231,161,5	script	Entrance Guide	874,{
 			mes "[Burled]";
 			mes "I hope that these will be useful for you, "+strcharinfo(0)+".";
 			next;
-			mes "- Burled gives you the note and an Old Violet Box. -";
+			mes "- Burled gives you the note and an Old Purple Box. -";
 			mes " ";
-			mes "^4d4dffYou acquire one Old Violet Box,";
+			mes "^4d4dffYou acquire one Old Purple Box,";
 			mes "as well as a little EXP.^000000";
 			set thana_tower, 10;
 			completequest 7053;
@@ -865,7 +865,7 @@ L_Request:
 	next;
 	mes "He seriously wants to know about it.";
 	mes "His hands are trembling now...";
-	mes "I nodd without answering.";
+	mes "I nod without answering.";
 	set thana_tower, 4;
 	setquest 7048;
 	return;
@@ -986,14 +986,14 @@ L_Key:
 		mes "dangerous by itself, but I sealed it";
 		mes "because of one man's strong desires...";
 		next;
-		mes "^b22222I wouldn't recommend to go futher.";
+		mes "^b22222I wouldn't recommend to go further.";
 		mes "You would need to challenge that poor";
 		mes "being, who I've named this tower after.";
 		mes "His soul still rests here...";
 		next;
 		mes "^b22222Nobody believed me, the crazy scientist.";
 		mes "Though I wanted to keep this a secret, somebody";
-		mes "must get to know about it. That's way I created";
+		mes "must get to know about it. That's why I created";
 		mes "this rune device, and hid this message.";
 		next;
 		mes "^b22222Please show that my experience";
@@ -1087,7 +1087,7 @@ tha_t04,195,195,0	script	Rune Device#tt2	111,3,3,{
 				getitem 7422,1; //Key_Yellow
 				if (thana_tower != 5) close;
 				mes "^4d4dffA fierce feeling passes through your head.";
-				mes "You seen an illusion of light, like when you acquired the first key.^000000";
+				mes "You see an illusion of light, like when you acquired the first key.^000000";
 				next;
 				switch(select("Ignore it.:Concentrate on it.")) {
 				case 1:
@@ -1264,11 +1264,11 @@ tha_t06,226,230,0	script	Brilliant Statue#tt4	111,3,3,{
 			mes "and match them by corresponding color, the Stone Statue will snap open.";
 			mes "You can see small wheels are moving inside.";
 			next;
-			switch(select("Investigate the Machine Chasis:Investigate the Wheels:Cancel")) {
+			switch(select("Investigate the Machine Chassis:Investigate the Wheels:Cancel")) {
 			case 1:
 				mes "^3355FFThe key in your inventory";
 				mes "does not seem to be affecting";
-				mes "the machine's chasis. The";
+				mes "the machine's chassis. The";
 				mes "screen mounted on the side";
 				mes "is still blank and deactivated.^000000";
 				close;
@@ -1575,7 +1575,7 @@ tha_t06,204,181,0	script	Splendid Sword#tt5	111,3,3,{
 					mes "Maybe this notebook is the one that Rekenber wants to find, even with all the sacrifices.";
 					next;
 					mes "^4d4dffYou decide to show the notebook and the keys to Burled.";
-					mes "You received Varmunt's Journal.^000000";
+					mes "You received Varmunt's Note.^000000";
 					set thana_tower, 9;
 					changequest 7052,7053;
 					getitem 11011,1; //Barmund_Note
@@ -1924,7 +1924,7 @@ tha_t12,129,86,0	script	Dark Devil Statue#tt	111,{
 			next;
 			if(select("Insert the Black Charm Stone.:Run away.") == 2) close;
 			if ($@thana_summon == 4) {
-				mes "After inserting the Red Charm Stone into the eye socket, the statue begins to react.";
+				mes "After inserting the Black Charm Stone into the eye socket, the statue begins to react.";
 				specialeffect EF_BEGINSPELL7;
 				delitem 7430,1; //Magic_Gem_Black
 				set $@thana_summon, 5;

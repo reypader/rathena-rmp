@@ -75,7 +75,7 @@ moc_prydb1,154,128,4	script	Alcouskou	118,{
 				mes "The way I see it, we live in a";
 				mes "world where survival of the fittest";
 				mes "rules our lives. ";
-				mes "They may think less of me for use";
+				mes "They may think less of me for using";
 				mes "this special skill. . . What is this skill?";
 				mes "This is the sand blinding skill.";
 				next;
@@ -88,14 +88,14 @@ moc_prydb1,154,128,4	script	Alcouskou	118,{
 				next;
 				mes "[Alcouskou]";
 				mes "Well, we have to survive too.";
-				mes "Its either us or them. . .";
+				mes "It's either us or them. . .";
 				mes "I think it is important and vital";
 				mes "that we prepare a little sand.";
 				mes "What do you think? If you like it ";
 				mes "go and get five Fine Grit.";
 				next;
 				mes "[Alcouskou]";
-				mes "I am sure you eager to learn this";
+				mes "I am sure you are eager to learn this";
 				mes "skill, but you must first gather five Fine Grit";
 				mes "Until you have gathered them,";
 				mes "I cannot teach you this skill.";
@@ -187,7 +187,7 @@ moc_prydb1,154,128,4	script	Alcouskou	118,{
 		mes "have realized while fighting that";
 		mes "despite the fact that our dodging";
 		mes "is superior, if we are hit once we are";
-		mes "serious danger.";
+		mes "in serious danger.";
 		next;
 		mes "[Alcouskou]";
 		mes "It is true that at times we";
@@ -195,7 +195,7 @@ moc_prydb1,154,128,4	script	Alcouskou	118,{
 		mes "we easily dodge their attacks.";
 		mes "But if we are attacked by many at";
 		mes "once, you must remember that we";
-		mes "may not even have room to doge.";
+		mes "may not even have room to dodge.";
 		next;
 		mes "[Alcouskou]";
 		mes "You must make a quick decision";
@@ -236,7 +236,7 @@ moc_prydb1,154,128,4	script	Alcouskou	118,{
 			mes "Your zeal is truly sincere.";
 			mes "Okay, Shall we begin your training?";
 			mes "Stone throwing . . . . .";
-			mes "Find a smoot stone with a good weight.";
+			mes "Find a smooth stone with a good weight.";
 			next;
 			mes "[Alcouskou]";
 			mes "Picking the right stone is ";
@@ -307,14 +307,14 @@ moc_prydb1,154,128,4	script	Alcouskou	118,{
 		mes "does require that you put in a full";
 		mes "effort . . .-";
 		mes ". . . . . *Ahem* . . . . .";
-		mes "Let first begin by practicing how to pick up";
+		mes "Let's first begin by practicing how to pick up";
 		mes "one ^3355FFBear's Footskin^000000 to familiarize the action.";
 		next;
 		mes "[Alcouskou]";
 		mes "And in lieu of a stone, try picking up";
 		mes " a ^3355FFZargon^000000 !";
 		mes "Would that be too little ?";
-		mes "Lets add ^3355FF5 Spawn^000000 !!";
+		mes "Let's add ^3355FF5 Spawn^000000 !!";
 		mes "Show me your skill !";
 		mes "Retrieve these items by any means you see fit.";
 		close;
@@ -334,7 +334,7 @@ moc_prydb1,154,128,4	script	Alcouskou	118,{
 			mes "[Alcouskou]";
 			mes "Strike~~~!!";
 			mes "That was excellent !";
-			mes "You know have sufficient";
+			mes "You now have sufficient";
 			mes "power and skill.";
 			next;
 			mes "[Alcouskou]";
@@ -420,7 +420,7 @@ moc_prydb1,154,128,4	script	Alcouskou	118,{
 	mes "well at their job. However,";
 	mes "the skills that I can teach them";
 	mes "cannot be learned anywhere else.";
-	mes "If you every decide to";
+	mes "If you ever decide to";
 	next;
 	mes "[Alcouskou]";
 	mes "become a thief or assassin,";
@@ -476,7 +476,7 @@ payon,91,77,3	script	Bag Seller	99,{
 		}
 		mes "[RuRumuni]";
 		mes "Find Alcouskou of the thief guild";
-		mes "to place and order for a leather bag of infinity.";
+		mes "to place an order for a leather bag of infinity.";
 		mes "You should know that the leather bag of infinity";
 		mes "takes much time and skill to make.";
 		mes "In order to make such an item, you";
@@ -492,7 +492,7 @@ payon,91,77,3	script	Bag Seller	99,{
 	case 2:
 		mes "[RuRumuni]";
 		mes "Here is your leather bag of infinity.";
-		mes "Take this to the Thief guilds";
+		mes "Take this to the Thief guild's";
 		mes "Alcouskou and let him know ";
 		mes "that you are now ready to learn";
 		mes "the skill.";

@@ -449,3 +449,13 @@ npc/re/jobs/3-2/sura.txt
 npc/re/jobs/novice/supernovice_ex.txt
 npc/re/other/stone_change.txt
 npc/quests/the_sign_quest.txt
+npc/jobs/1-1e/taekwon.txt
+npc/quests/skills/thief_skills.txt
+npc/quests/thana_quest.txt
+npc/re/instances/TempleOfDemonGod.txt
+npc/re/instances/ThorGunsuBase.txt
+npc/re/jobs/1-1/thief.txt
+npc/re/merchants/te_merchant.txt
+npc/re/quests/woe_te/te_goditem_alde1.txt
+npc/re/quests/woe_te/te_goditem_prt01.txt
+npc/re/quests/woe_te/te_mission_main.txt

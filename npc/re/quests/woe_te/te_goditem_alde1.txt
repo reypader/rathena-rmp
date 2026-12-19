@@ -274,18 +274,18 @@ te_aldecas1,226,34,3	script	Blacksmith Cano#tegod01	4_M_RACHMAN1,{
 	mes "It's strange.";
 	mes "I can't tell how I feel.";
 	mes "Am I having some kind of a health problem?";
-	mes "Is it something uncurable?";
+	mes "Is it something incurable?";
 	close;
 
 S_Material:
 	.@npc_name$ = getarg(0);
 	next;
 	mes "["+ .@npc_name$ +"]";
-	mes "^4d4dff4 Presberk's Leather";
-	mes "1 Spirit of Hugin";
-	mes "1 Spirit of Munin";
-	mes "4 Giant's Chisel";
-	mes "1 Jormungand's Rib";
+	mes "^4d4dff4 Skin Of Hraesvelg";
+	mes "1 Spirit Of Hugin";
+	mes "1 Spirit Of Munin";
+	mes "4 Chisel Of Giant";
+	mes "1 Rib Of Jormungand";
 	mes "1 Wizardry Staff";
 	mes "1 Muspellium and Essence of Rune, respectively^000000";
 	next;
@@ -296,7 +296,7 @@ S_Material:
 	next;
 	mes "["+ .@npc_name$ +"]";
 	mes "In order to make Muspellium, you need to ^4d4dffcombine 50 Eluniums and 50 Oridecons^000000.";
-	mes "For Essence of Rune, you need to ^4d4dffcombine 200 Ancient Rough Runestones and 100 Mystic Rough Runestones^000000.";
+	mes "For Essence of Rune, you need to ^4d4dffcombine 200 Ancient Runes and 100 Mystic Runes^000000.";
 	next;
 	mes "["+ .@npc_name$ +"]";
 	mes "I'll make Muspellium and Essence of Rune anytime upon your request,";
@@ -352,7 +352,7 @@ S_Fuse:
 			close;
 		}
 		mes "For Essence of Rune,";
-		mes "^4d4dffyou need 200 Ancient Rough Runestones and 100 Mystic Rough Runestones.^000000";
+		mes "^4d4dffyou need 200 Ancient Runes and 100 Mystic Runes.^000000";
 		next;
 		mes "["+ .@npc_name$ +"]";
 		mes "Surely, it takes a lot...";
@@ -511,7 +511,7 @@ OnTimer4205000:
 	mapannounce "te_aldecas1","Girls: Jormungand should be made for us!",bc_map,"0x00ff00",FW_NORMAL,12;
 	end;
 OnTimer4210000:
-	mapannounce "te_aldecas1","Girls: Come on, cut if off! You guys are so persistent!!",bc_map,"0x00ff00",FW_NORMAL,12;
+	mapannounce "te_aldecas1","Girls: Come on, cut it off! You guys are so persistent!!",bc_map,"0x00ff00",FW_NORMAL,12;
 	end;
 OnTimer4220000:
 	mapannounce "te_aldecas1","Aira: Ah! I can't take it anymore! Girls, come here!",bc_map,"0x00ff00",FW_NORMAL,12;

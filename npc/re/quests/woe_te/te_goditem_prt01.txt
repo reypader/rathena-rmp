@@ -274,18 +274,18 @@ te_prtcas01,204,204,3	script	Blacksmith Kai#tegod01	4_M_RACHMAN2,{
 	mes "It's strange.";
 	mes "I can't tell how I feel.";
 	mes "Am I having some kind of a health problem?";
-	mes "Is it something uncurable?";
+	mes "Is it something incurable?";
 	close;
 
 S_Material:
 	.@npc_name$ = getarg(0);
 	next;
 	mes "["+ .@npc_name$ +"]";
-	mes "^4d4dff2 of Velund's Hammer";
-	mes "1 Velund's Anvil";
-	mes "4 Bronze bars with magical power";
-	mes "3 of Velund's Bracelet";
-	mes "1 Rune characters' Secret";
+	mes "^4d4dff2 Hammers Of Velund";
+	mes "1 Anvil Of Velund";
+	mes "4 Magic Bronze Bullions";
+	mes "3 Bracelets Of Velund";
+	mes "1 Secret Of Rune";
 	mes "1 Valkyrja's Shield";
 	mes "1 Muspellium and Essence of Rune, respectively^000000";
 	next;
@@ -296,11 +296,11 @@ S_Material:
 	next;
 	mes "["+ .@npc_name$ +"]";
 	mes "In order to make Muspellium, you need to ^4d4dffcombine 50 Eluniums and 50 Oridecons^000000.";
-	mes "For Essence of Rune, you need to ^4d4dffcombine 200 Ancient Rough Runestones and 100 Mystic Rough Runestones^000000.";
+	mes "For Essence of Rune, you need to ^4d4dffcombine 200 Ancient Runes and 100 Mystic Runes^000000.";
 	next;
 	mes "["+ .@npc_name$ +"]";
 	mes "I'll make Muspellium and Essence of Rune anytime upon your request,";
-	mes "and of course, I'll make Jormungand as soon as we gather all the materials needed.";
+	mes "and of course, I'll make Hervor as soon as we gather all the materials needed.";
 	next;
 	mes "["+ .@npc_name$ +"]";
 	if (getarg(1))
@@ -352,7 +352,7 @@ S_Fuse:
 			close;
 		}
 		mes "For Essence of Rune,";
-		mes "^4d4dffyou need 200 Ancient Rough Runestones and 100 Mystic Rough Runestones.^000000";
+		mes "^4d4dffyou need 200 Ancient Runes and 100 Mystic Runes.^000000";
 		next;
 		mes "["+ .@npc_name$ +"]";
 		mes "Surely, it takes a lot...";
@@ -511,7 +511,7 @@ OnTimer4205000:
 	mapannounce "te_prtcas01", "Girls: Hervor should be made for us!",bc_map,"0x00ff00",FW_NORMAL,12;
 	end;
 OnTimer4210000:
-	mapannounce "te_prtcas01", "Girls: Come on, cut if off! You guys are so persistent!!",bc_map,"0x00ff00",FW_NORMAL,12;
+	mapannounce "te_prtcas01", "Girls: Come on, cut it off! You guys are so persistent!!",bc_map,"0x00ff00",FW_NORMAL,12;
 	end;
 OnTimer4220000:
 	mapannounce "te_prtcas01", "Aira: Ah! I can't take it anymore! Girls, come here!",bc_map,"0x00ff00",FW_NORMAL,12;
