@@ -51,7 +51,7 @@ rachel,169,245,3	script	Ordinary Person#sms04	4_EP18_GW_WOMAN01,{
 		}
 		cutin "ep18_suad_01.png",2;
 		mes "[Suad]";
-		mes "When we enter here, we can go towards the side entrance of the temple. We'll enter when we receive a response after sending the signal over there. Adventure, can you send the signal?";
+		mes "When we enter here, we can go towards the side entrance of the temple. We'll enter when we receive a response after sending the signal over there. Adventurer, can you send the signal?";
 		next;
 
 		.@md_name$ = "Wolves Gathering Place";
@@ -130,7 +130,7 @@ rachel,167,244,5	script(CLOAKED)	Priest#sms01	4_F_TRAINEE,{
 		mes "- Currently you're carrying -";
 		mes "- too many items with you. -";
 		mes "- Please try again -";
-		mes "- after you loose some weight. -";
+		mes "- after you lose some weight. -";
 		close;
 	}
 	if (ep18_main < 52)
@@ -252,7 +252,7 @@ S_Take:
 		if (isbegin_quest(17522) == 0 && isbegin_quest(17524) == 0) {
 			setquest 17522;
 			mes "[Priest]";
-			mes "Raid on the defected temple guards.Is that so? Understood.";
+			mes "Raid on the defected temple guards. Is that so? Understood.";
 			next;
 			mes "[Priest]";
 			mes "Then please let me know when you're ready.";
@@ -1739,7 +1739,7 @@ OnTouch:
 		select( "The Heart Hunters were undercover." );
 		cutin "ep18_miriam_03.png",2;
 		mes "[Miriam]";
-		mes "Hearthunter... you're working with those mad scientists you were talking about... from the very beginning...!";
+		mes "Heart Hunter... you're working with those mad scientists you were talking about... from the very beginning...!";
 		next;
 		cutin "",255;
 		mes "[" + strcharinfo(0) + "]";

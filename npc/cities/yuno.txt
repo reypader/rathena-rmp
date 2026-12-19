@@ -141,7 +141,7 @@ yuno,343,68,4	script	Juno Despot#juno	730,{
 		warp "prontera",182,206;
 		end;
 	}
-	mes "Have you ever heard of an Egyptian king who was once believed to be a son of a god? His name is ^3355FFPharoah^000000.";
+	mes "Have you ever heard of an Egyptian king who was once believed to be a son of a god? His name is ^3355FFPharaoh^000000.";
 	next;
 	mes "[Ninno]";
 	mes "He was rumored to be a high sorcerer that used his power to curse innocents. It is said that he is still around, placing his curses on people.";
@@ -217,11 +217,11 @@ yuno,157,205,4	script	Juno Artisan#juno	54,{
 		mes "Therefore, this equipment is more powerful over some kinds of monsters such as Ghosts or the Undead.";
 		next;
 		mes "[Artisan]";
-		mes "However it is rumored that only a few chosen Crusaders are able to obtain those items due of their rarity.";
+		mes "However it is rumored that only a few chosen Crusaders are able to obtain those items due to their rarity.";
 		close;
 	case 2:
 		mes "[Artisan]";
-		mes "It looks like a simple scroll marked with concentric circles and a star. Although the ^FF3355Worn-Out Magic Scroll^000000 is very old, it's wanted by many Sages for research purposes.";
+		mes "It looks like a simple scroll marked with concentric circles and a star. Although the ^FF3355Worn-out Magic Scroll^000000 is very old, it's wanted by many Sages for research purposes.";
 		next;
 		mes "[Artisan]";
 		mes "It seems you can use that item when you chant a high-level magic spell.";
@@ -345,7 +345,7 @@ yuno,142,183,5	script	Airship Representative	100,{
 	mes "about the Juno Airship which";
 	mes "we plan to operate in the near future.";
 	next;
-	mes "[Air ship Representative]";
+	mes "[Airship Representative]";
 	mes "Unfortunately, it is still in";
 	mes "development, and we've yet";
 	mes "to complete testing. However,";

@@ -133,7 +133,7 @@ gef_tower,111,37,4	script	Wizard Guildsman	70,{
 				if (JobLevel == 50) {
 					mes "[Catherine]";
 					mes "Hmm, come to think of it, you're at job level 50!?";
-					mes "You must have worked very hard. Your going to become a very powerful Wizard, I can feel it in you.";
+					mes "You must have worked very hard. You're going to become a very powerful Wizard, I can feel it in you.";
 					next;
 					mes "[Catherine]";
 					mes "Ok. You already passed the 1st test then.";
@@ -260,7 +260,7 @@ gef_tower,111,37,4	script	Wizard Guildsman	70,{
 		mes "Stop wasting your time and get the items I initially requested. For goodness sakes...This is the easiest part of the exam.";
 		next;
 		mes "[Catherine]";
-		mes "^3355FFCrystsal Blue^000000 5 each,";
+		mes "^3355FFCrystal Blue^000000 5 each,";
 		mes "^3355FFGreen Live^000000 5 each,";
 		mes "^3355FFRed Blood^000000 5 each,";
 		mes "^3355FFWind of Verdure^000000 5 each,";
@@ -270,7 +270,7 @@ gef_tower,111,37,4	script	Wizard Guildsman	70,{
 	else if (WIZ_Q == 3) {
 		mes "[Catherine]";
 		mes "What is it? You didn't go talk to the guy in the corner?";
-		mes "You can't become a Wizard by just brining the items I requested, no no, that just wont do...";
+		mes "You can't become a Wizard by just bringing the items I requested, no no, that just won't do...";
 		next;
 		mes "[Catherine]";
 		mes "You can only prove yourself Wizard material after you take the two remaining tests.";
@@ -351,7 +351,7 @@ gef_tower,111,37,4	script	Wizard Guildsman	70,{
 		}
 		next;
 		mes "[Catherine]";
-		mes "Well then, see you soon! *crosses fingers* dont end up like the others before you! May God rest thier souls...huh? Oh nothing! ~Hehehehe";
+		mes "Well then, see you soon! *crosses fingers* don't end up like the others before you! May God rest their souls...huh? Oh nothing! ~Hehehehe";
 		mes "Hurry, he's waiting for you!";
 		close;
 	}
@@ -377,7 +377,7 @@ gef_tower,111,37,4	script	Wizard Guildsman	70,{
 		mes "[Catherine]";
 		if (Sex == SEX_MALE) {
 			mes "Granted you're a mage, but how could a guy be so weak?!";
-			mes "Well, at least your alive still. Go back and try harder this time. ~tehehehe";
+			mes "Well, at least you're alive still. Go back and try harder this time. ~tehehehe";
 		}
 		else {
 			mes "Don't pretend to be weak just because you're a girl. Look at me! I did it, and so can you. You can't ask for sympathy.";
@@ -416,7 +416,7 @@ gef_tower,111,37,4	script	Wizard Guildsman	70,{
 		mes "Congratulations, congrats, congrats! Wooopiiieeeee! ~Hehehehehehe";
 		next;
 		mes "[Catherine]";
-		mes "Well, no need to wait, I congratulate you. I hearby deem you Wizard.";
+		mes "Well, no need to wait, I congratulate you. I hereby deem you Wizard.";
 		next;
 		completequest 9018;
 		callfunc "Job_Change",Job_Wizard;
@@ -443,7 +443,7 @@ gef_tower,111,37,4	script	Wizard Guildsman	70,{
 		mes "I gave them to you as a present, so don't go out and sell it. Use it for yourself, ok?";
 		next;
 		mes "[Catherine]";
-		mes "Well, then...*sight*...live a wonderful life as a Wizard, become the strongest out there!";
+		mes "Well, then...*sigh*...live a wonderful life as a Wizard, become the strongest out there!";
 		close;
 	}
 }
@@ -456,7 +456,7 @@ gef_tower,102,24,2	script	Gloomy Wizard	735,{
 			mes "If you are a person that uses magic, then you need to make sure you are well informed about it.";
 			next;
 			mes "[Raulel]";
-			mes "Don't live dishonestly, or impolitely, or else one day you'll be caught in a spell you can't control, and BOOM, your dead!";
+			mes "Don't live dishonestly, or impolitely, or else one day you'll be caught in a spell you can't control, and BOOM, you're dead!";
 			if (Sex == SEX_MALE) {
 				mes "If you don't want that to happen, then learn how to use spells properly!";
 				next;
@@ -475,7 +475,7 @@ gef_tower,102,24,2	script	Gloomy Wizard	735,{
 		else if (BaseJob == Job_Priest) {
 			mes "[Raulel]";
 			mes "Go away, one who works for the Church!";
-			mes "Magic repels Holy power, jeez...your messing up my aura.";
+			mes "Magic repels Holy power, jeez...you're messing up my aura.";
 			next;
 			mes "[Raulel]";
 			mes "And plus, *cough* *cough* my health isn't all that good right now either...";
@@ -568,7 +568,7 @@ gef_tower,102,24,2	script	Gloomy Wizard	735,{
 			next;
 			if (select("Because of you, I want to live as a normal Mage now.:I would like to continue with the tests.") == 1) {
 				mes "[Raulel]";
-				mes "Hahahaha~ Surprising, comming from you, that's a very wise choice...*cough* *cough*";
+				mes "Hahahaha~ Surprising, coming from you, that's a very wise choice...*cough* *cough*";
 				mes "If i were you, i would never, ever dream of becoming a Wizard again. Gre...Greaa...*sneeze* Greater Magic wasn't meant for humans to use.";
 				next;
 				mes "[Raulel]";
@@ -592,7 +592,7 @@ gef_tower,102,24,2	script	Gloomy Wizard	735,{
 			if (select("Fire Bolt Lv 4:Fire Ball Lv 5:Sight Lv 1:Napalm Beat Lv 4") == 4)
 				set .@wizard_t,.@wizard_t+10;
 			mes "[Raulel]";
-			mes "2. Regaurdless of it's previous attribute, What does the monster's attribute change to when you cast Frost Diver on it?";
+			mes "2. Regardless of its previous attribute, What does the monster's attribute change to when you cast Frost Diver on it?";
 			next;
 			if (select("Water:Earth:Fire:Wind") == 1)
 				set .@wizard_t,.@wizard_t+10;
@@ -728,7 +728,7 @@ gef_tower,102,24,2	script	Gloomy Wizard	735,{
 			mes "[Raulel]";
 			mes "8. Which item can a Mage not equip?";
 			next;
-			if (select("Knife:Boys Cap:Sandle:Eye of Dullahan") == 2)
+			if (select("Knife:Boy's Cap:Sandals:Eye of Dullahan") == 2)
 				set .@wizard_t,.@wizard_t+10;
 			mes "[Raulel]";
 			mes "9. Which of the following is the catalyst when making the Mage test solution 3?";
@@ -743,10 +743,10 @@ gef_tower,102,24,2	script	Gloomy Wizard	735,{
 		}
 		mes "[Raulel]";
 		if (WIZ_Q == 4) {
-			mes "Good job, you finished answered all the questions... Go buy yourself some potions or something if you have the Zeny. Haha...";
+			mes "Good job, you finished answering all the questions... Go buy yourself some potions or something if you have the Zeny. Haha...";
 			next;
 			mes "[Raulel]";
-			mes "Your score is... " + .@wizard_t + "points.....";
+			mes "Your score is... " + .@wizard_t + " points.....";
 			if (.@wizard_t == 100) {
 				set WIZ_Q,5;
 				changequest 9016,9017;
@@ -755,7 +755,7 @@ gef_tower,102,24,2	script	Gloomy Wizard	735,{
 				next;
 				mes "[Raulel]";
 				mes "*sneeze* Don't relax just yet, there's still the matter of the third and final test.";
-				mes "I advise you to rest a bit while the final test is prepared. Your gonna need it. Hahahahaha~";
+				mes "I advise you to rest a bit while the final test is prepared. You're gonna need it. Hahahahaha~";
 				close;
 			}
 			else if (.@wizard_t == 90) {
@@ -766,7 +766,7 @@ gef_tower,102,24,2	script	Gloomy Wizard	735,{
 				next;
 				mes "[Raulel]";
 				mes "*sneeze* Don't relax just yet, there's still the matter of the third and final test.";
-				mes "I advise you to rest a bit while the final test is prepared. Your gonna need it. Hahahahaha~";
+				mes "I advise you to rest a bit while the final test is prepared. You're gonna need it. Hahahahaha~";
 				close;
 			}
 			else if (.@wizard_t == 80) {
@@ -777,7 +777,7 @@ gef_tower,102,24,2	script	Gloomy Wizard	735,{
 				next;
 				mes "[Raulel]";
 				mes "*sneeze* Don't relax just yet, there's still the matter of the third and final test.";
-				mes "I advise you to rest a bit while the final test is prepared. Your gonna need it. Hahahahaha~";
+				mes "I advise you to rest a bit while the final test is prepared. You're gonna need it. Hahahahaha~";
 				close;
 			}
 			else {
@@ -789,7 +789,7 @@ gef_tower,102,24,2	script	Gloomy Wizard	735,{
 				close;
 			}
 		}
-		mes "Hmmm...Good job, you finished answering all the questions, go buy yourself some potions or something, thats IF you have the Zeny. Hahahahahahahah~";
+		mes "Hmmm...Good job, you finished answering all the questions, go buy yourself some potions or something, that's IF you have the Zeny. Hahahahahahahah~";
 		next;
 		mes "[Raulel]";
 		mes "Your score is... " + .@wizard_t + " points!";
@@ -833,14 +833,14 @@ gef_tower,102,24,2	script	Gloomy Wizard	735,{
 		next;
 		if (select("No, it's ok, I'm ready.:I would like to listen.") == 1) {
 			mes "[Raulel]";
-			mes "What a rash person. Your the type that rushes into battle without thinking, what in the world are you doing here instead of with the Prontera Chivalry? Heck, go for it! *cough* Not my fault if you end up dying.";
+			mes "What a rash person. You're the type that rushes into battle without thinking, what in the world are you doing here instead of with the Prontera Chivalry? Heck, go for it! *cough* Not my fault if you end up dying.";
 			mes "Just consider yourself a glass cannon...because the monsters are going to break you into pieces. Hahahahahahahahaha~";
 			next;
 			set WIZ_Q,6;
 			savepoint "geffen",120,107,1,1;
 			mes "[Raulel]";
 			mes "Then, as you wish. I'll send you there right now.";
-			mes "Oh, if you see a white light at the end of a tunnel, that means your pathetic cause you failed! Hahahahahah~";
+			mes "Oh, if you see a white light at the end of a tunnel, that means you're pathetic cause you failed! Hahahahahah~";
 			close2;
 			warp "job_wiz",57,154;
 			end;
@@ -882,7 +882,7 @@ gef_tower,102,24,2	script	Gloomy Wizard	735,{
 		set WIZ_Q,6;
 		mes "[Raulel]";
 		mes "Good thinking. This is a better choice for you. Hahahahah~";
-		mes "Go back and live a easy life, Greater Magic is a force that should not be wield by types like yourself.";
+		mes "Go back and live an easy life, Greater Magic is a force that should not be wield by types like yourself.";
 		close2;
 		warp "geffen",120,110;
 		end;
@@ -928,7 +928,7 @@ gef_tower,102,24,2	script	Gloomy Wizard	735,{
 				set WIZ_Q2,0;
 				set WIZ_Q,7;
 				mes "[Raulel]";
-				mes "Even though your not Grade A Wizard material, I can tell your serious about wanting the Greater Magic. I'll tell Catherine that you passed. Hahahahahahahahah~";
+				mes "Even though you're not Grade A Wizard material, I can tell you're serious about wanting the Greater Magic. I'll tell Catherine that you passed. Hahahahahahahahah~";
 				mes "You went through a lot of trouble here, and that is the true purpose for us selecting Wizards. Only those who will devote themselves to the art will ever become Wizards. Good luck to you. Become much Stronger. Hahahahahaha~";
 				close;
 			}
@@ -938,7 +938,7 @@ gef_tower,102,24,2	script	Gloomy Wizard	735,{
 		mes "Geez...you already failed the battle test! Hahahahahahahaha~ So you like magic that much, eh?";
 		next;
 		mes "[Raulel]";
-		mes "Since your so weak that you can't finish this final test on your own...you need a separate test to help you out.";
+		mes "Since you're so weak that you can't finish this final test on your own...you need a separate test to help you out.";
 		mes "*Cough* If you can't pass the battle test, then do a good job with this one. Hahahahahahah~";
 		next;
 		mes "[Raulel]";
@@ -967,7 +967,7 @@ gef_tower,102,24,2	script	Gloomy Wizard	735,{
 		mes "[Raulel]";
 		mes "5. Choose the monster that can move.";
 		next;
-		if (select("Hydra:Madragora:Greatest General:Frilldora") == 4)
+		if (select("Hydra:Mandragora:Greatest General:Frilldora") == 4)
 			set .@wizard_t,.@wizard_t+20;
 		mes "[Raulel]";
 		mes "*pfft* Do it right, so I don't have to ask again.";
@@ -987,7 +987,7 @@ gef_tower,102,24,2	script	Gloomy Wizard	735,{
 			mes "You failed! Go study some more!";
 			next;
 			mes "[Raulel]";
-			mes "You lack something...*sneez*...like intelligence. That's why you keep on failing. Hahahahahahahaha~";
+			mes "You lack something...*sneeze*...like intelligence. That's why you keep on failing. Hahahahahahahaha~";
 			close;
 		}
 		if (select("Begin the test please.:Can I get another explanation?") == 1) {
@@ -998,7 +998,7 @@ gef_tower,102,24,2	script	Gloomy Wizard	735,{
 			percentheal 100,100;
 			mes "[Raulel]";
 			mes "Then, as you wish. I'll send you to fight.";
-			mes "Oh! If you see some tall pearly gates and hear a booming deep voice from behind it, that means that your a failure when it comes to Magic. Hahahahahahahahaha~";
+			mes "Oh! If you see some tall pearly gates and hear a booming deep voice from behind it, that means that you're a failure when it comes to Magic. Hahahahahahahahaha~";
 			close2;
 			warp "job_wiz",57,154;
 			end;
@@ -1009,7 +1009,7 @@ gef_tower,102,24,2	script	Gloomy Wizard	735,{
 		next;
 		mes "[Raulel]";
 		mes "There are 3 parts to this final test.";
-		mes "The order is...*sneez*...the Water Room, Earth Room, and then the Fire Room. Each room has monsters of that attribute in it.";
+		mes "The order is...*sneeze*...the Water Room, Earth Room, and then the Fire Room. Each room has monsters of that attribute in it.";
 		next;
 		mes "[Raulel]";
 		mes "You'll see what monsters they are when you enter.";
@@ -1037,7 +1037,7 @@ gef_tower,102,24,2	script	Gloomy Wizard	735,{
 			end;
 		}
 		mes "[Raulel]";
-		mes "Comming from you, thats some darn good thinking. That's more a fit for you anyways. Hahahahahahahahaha~";
+		mes "Coming from you, that's some darn good thinking. That's more a fit for you anyways. Hahahahahahahahaha~";
 		mes "Go back and live a quiet and peaceful life!";
 		close2;
 		warp "geffen",120,110;
@@ -1046,7 +1046,7 @@ gef_tower,102,24,2	script	Gloomy Wizard	735,{
 	else if (WIZ_Q == 7) {
 		mes "[Raulel]";
 		mes "You shouldn't have any more business with me as far as I'm concerned.";
-		mes "But, since your so darned persistent, I'll let you take the test again. Hahahahaha~";
+		mes "But, since you're so darned persistent, I'll let you take the test again. Hahahahaha~";
 		next;
 		mes "[Raulel]";
 		mes "Go! Go and become the Wizard you really want to be.";
@@ -1681,7 +1681,7 @@ gef_tower,107,36,4	script	White Dog#wiz	81,{
 		else {
 			cutin "job_wizard_maria02",2;
 			mes "[Dog]";
-			mes "Sheesh...Why would a person that can't even cast a spell a single spell come up here?";
+			mes "Sheesh...Why would a person that can't even cast a single spell come up here?";
 			mes "*Pfft* If you're that bored, do the world a favor and climb to the top of this building via the outside, then proceed to do some acrobatics if you get there.";
 		}
 		next;
@@ -1711,7 +1711,7 @@ gef_tower,107,36,4	script	White Dog#wiz	81,{
 			next;
 			mes "[Dog]";
 			mes "*Bark* It's not common that you see a Dog talking I suppose. bark~";
-			mes "...Yes i suppose it is a rare site...*grrr*...Stop Gawking for goodness sakes!";
+			mes "...Yes i suppose it is a rare sight...*grrr*...Stop Gawking for goodness sakes!";
 			next;
 			mes "[Dog]";
 			mes "My name is 'Maria Splodofska'. Just call me 'Maria'.";
@@ -1762,7 +1762,7 @@ gef_tower,107,36,4	script	White Dog#wiz	81,{
 		next;
 		mes "[Maria]";
 		mes "I can tell you more about the job change process, but I can't hold back a busy person now can I?";
-		mes "What do you think? Should I explain some about whats in store for Mages that wish to become Wizards?";
+		mes "What do you think? Should I explain some about what's in store for Mages that wish to become Wizards?";
 		next;
 		switch(select("Yes, please! I would like that.:No, it's ok.:A talking dog...")) {
 		case 1:
@@ -1780,7 +1780,7 @@ gef_tower,107,36,4	script	White Dog#wiz	81,{
 			next;
 			mes "[Maria]";
 			mes "Second test is a magic quiz,";
-			mes "The gloomy Laurel in the corner is in charge of that part.";
+			mes "The gloomy Raulel in the corner is in charge of that part.";
 			next;
 			mes "[Maria]";
 			mes "There are questions about magic, monsters, and Mages.";
@@ -1830,7 +1830,7 @@ gef_tower,107,36,4	script	White Dog#wiz	81,{
 		next;
 		mes "[Maria]";
 		mes "But since this is only the first test, don't depend on others.";
-		mes "Complete it yourself. Thats the best way.";
+		mes "Complete it yourself. That's the best way.";
 		next;
 		mes "[Maria]";
 		mes "From what I've heard, you have to gather gemstones...";
@@ -1846,7 +1846,7 @@ gef_tower,107,36,4	script	White Dog#wiz	81,{
 		next;
 		mes "[Maria]";
 		mes "And...*woof* to get Blue Gemstones. Try going to the Byalan Dungeons.";
-		mes "Cornutus, Vadon, and monsters like Mars can drop those Gems.";
+		mes "Cornutus, Vadon, and monsters like Marc can drop those Gems.";
 		next;
 		mes "[Maria]";
 		mes "Of course you can get blue Gemstones at the magic shop here in town...";
@@ -1867,7 +1867,7 @@ gef_tower,107,36,4	script	White Dog#wiz	81,{
 		next;
 		mes "[Maria]";
 		mes "But since this is only the first test, don't depend on others for help.";
-		mes "Complete it yourself, thats the best way.";
+		mes "Complete it yourself, that's the best way.";
 		next;
 		mes "[Maria]";
 		mes "From what I've heard, you have to gather elemental stones...";
@@ -1886,7 +1886,7 @@ gef_tower,107,36,4	script	White Dog#wiz	81,{
 		mes "Elder Willows, Metallers or Scorpions found in the desert would work well too.";
 		next;
 		mes "[Maria]";
-		mes "For Wind of Verdue. Hornet, Stainer, Steel Chonchon.";
+		mes "For Wind of Verdure. Hornet, Stainer, Steel Chonchon.";
 		mes "If you try just a bit, you can get them really easily.";
 		next;
 		mes "[Maria]";
@@ -1912,7 +1912,7 @@ gef_tower,107,36,4	script	White Dog#wiz	81,{
 		next;
 		cutin "job_wizard_maria02",2;
 		mes "[Maria]";
-		mes "*wimper*...Blizadris...you suck...Zzz...";
+		mes "*whimper*...Blizadris...you suck...Zzz...";
 		close2;
 		cutin "job_wizard_maria02",255;
 		end;
@@ -1924,7 +1924,7 @@ gef_tower,107,36,4	script	White Dog#wiz	81,{
 		next;
 		mes "[Maria]";
 		mes "Well, try your best to the very end.";
-		mes "Laurel is waiting.";
+		mes "Raulel is waiting.";
 		close2;
 		cutin "job_wizard_maria01",255;
 		end;

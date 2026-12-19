@@ -490,3 +490,12 @@ npc/re/instances/WernerLaboratoryCentralRoom.txt
 npc/re/jobs/3-1/warlock.txt
 npc/re/jobs/3-2/wanderer.txt
 npc/re/warps/other/verus.txt
+npc/airports/yuno.txt
+npc/cities/yuno.txt
+npc/jobs/2-1/wizard.txt
+npc/quests/quests_yuno.txt
+npc/quests/skills/wizard_skills.txt
+npc/re/guides/guides_woe_te.txt
+npc/re/instances/WolfchevLaboratory.txt
+npc/re/instances/Wolves.txt
+npc/re/kafras/Zonda_Teleportation_Services.txt

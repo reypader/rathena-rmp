@@ -22,8 +22,8 @@ y_airport,143,43,5	script	Airport Staff#y_air1a::y_airport1	90,{
 		mes "[Airport Staff]";
 		mes "The boarding fee for all";
 		mes "flights is 1,200 zeny. If you";
-		mes "use a Free Ticket for Airship,";
-		mes "the boarding fee will be waived.So would you like to depart?";
+		mes "use a Free Ticket for Flyship,";
+		mes "the boarding fee will be waived. So would you like to depart?";
 		next;
 		if (select("Yes:No") == 1) {
 			if (countitem(7311) > 0) {

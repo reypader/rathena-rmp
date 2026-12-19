@@ -394,7 +394,7 @@ OnTouch:
 		mes "I feel good to see a human";
 		mes "in a long time, but I gotta go. Kihihihi.";
 		next;
-		mes "- Wolfchev ran away giving a awkward laughing sound. -";
+		mes "- Wolfchev ran away giving an awkward laughing sound. -";
 		next;
 		erasequest 5109;
 		setquest 5110;
@@ -471,7 +471,7 @@ que_lhz,147,224,4	script	Researcher#04	4_LGTSCIENCE,{
 		next;
 		emotion ET_SURPRISE;
 		mes "[Wolfchev]";
-		mes "Well! May be....";
+		mes "Well! Maybe....";
 		next;
 		mes "[Wolfchev]";
 		mes "If you come to me for the experimentation, I can treat you better.";
@@ -671,7 +671,7 @@ lhz_dun04,151,276,3	script	Researcher#memo	4_LGTSCIENCE,{
 			close;
 		}
 		mes "[Researcher]";
-		mes "Stop wondering here, and be on your way. Will you? Khh Khh.";
+		mes "Stop wandering here, and be on your way. Will you? Khh Khh.";
 		close;
 	} else if (lght_duk01 == 6) {
 		mes "It seems experimental creatures cannot come near the laboratory, just like Wolfchev said.";
@@ -680,7 +680,7 @@ lhz_dun04,151,276,3	script	Researcher#memo	4_LGTSCIENCE,{
 		mes "Hey, is there any way to stop those creatures? You should know something, you made those things!";
 		next;
 		mes "[Wolfchev]";
-		mes "Urrgg.. I didn't expect them to loose control like that...";
+		mes "Urrgg.. I didn't expect them to lose control like that...";
 		next;
 		mes "[Wolfchev]";
 		mes "What is wrong with this whole thing?";
@@ -736,7 +736,7 @@ lhz_dun04,151,276,3	script	Researcher#memo	4_LGTSCIENCE,{
 				mes "I didn't know pressing the emergency alarm would cause such problem. The management system seems to be changed to emergency mode.";
 				next;
 				mes "[Wolfchev]";
-				mes "There are so many systems set up inside of the laboratory, so eve I cannot be sure how systems are twisted by now.";
+				mes "There are so many systems set up inside of the laboratory, so even I cannot be sure how systems are twisted by now.";
 				next;
 				mes "[Wolfchev]";
 				mes "Ah! If the emergency system is activating, only the leader of party should control everything. It is a lot of pressure I understand.";
@@ -782,7 +782,7 @@ lhz_dun04,151,276,3	script	Researcher#memo	4_LGTSCIENCE,{
 							next;
 							if (select("I am not sure", "Why not") == 1) {
 								mes "[Wolfchev]";
-								mes "I see. I understand why you are hesitating, and don't want to press you any more. But, still I'm not sure why you want go there anyways,";
+								mes "I see. I understand why you are hesitating, and don't want to press you any more. But, still I'm not sure why you want to go there anyways,";
 								next;
 							} else {
 								for(.@i = 5113; .@i <= 5125; .@i++) {
@@ -803,7 +803,7 @@ lhz_dun04,151,276,3	script	Researcher#memo	4_LGTSCIENCE,{
 							next;
 							if (select("I am not sure", "Why not") == 1) {
 								mes "[Wolfchev]";
-								mes "I see. I understand why you are hesitating, and don't want to press you any more. But, still I'm not sure why you want go there anyways,";
+								mes "I see. I understand why you are hesitating, and don't want to press you any more. But, still I'm not sure why you want to go there anyways,";
 								next;
 							} else {
 								for(.@i = 5113; .@i <= 5125; .@i++) {
@@ -831,7 +831,7 @@ lhz_dun04,151,276,3	script	Researcher#memo	4_LGTSCIENCE,{
 					next;
 					progressbar "FF00FF", 2;
 					mes "[Wolfchev]";
-					mes "Alright! I have marked lan entering system code as";
+					mes "Alright! I have marked lab entering system code as";
 					mes "^0000ff"+ strcharinfo(1) +"^000000 party leader's name ^0000ff"+ strcharinfo(0) +"^000000!!.";
 					next;
 					mes "[Wolfchev]";
@@ -849,7 +849,7 @@ lhz_dun04,151,276,3	script	Researcher#memo	4_LGTSCIENCE,{
 			}
 		} else {
 			mes "[Wolfchev]";
-			mes "Are you trying to go there along? That is a suicide! Our lab entering system is not as easy as you thinkz`.";
+			mes "Are you trying to go there alone? That is a suicide! Our lab entering system is not as easy as you think.";
 			close;
 		}
 	} else {
@@ -1022,7 +1022,7 @@ OnMyMobDead:
 				mes "Turn the right valve Counterclockwise once, Clockwise once, Counterclockwise twice";
 				break;
 			default:
-				mes "This is a unknown Error. If you get the same problem after trying one more time, contact GM.";
+				mes "This is an unknown error. If you get the same problem after trying one more time, contact GM.";
 				break;
 			}
 			break;
@@ -1130,7 +1130,7 @@ OnEnable:
 //============================================================
 1@lhz,52,172,0	script	Valve#1_3	CLEAR_NPC,{
 	.@open_portal = 0;
-	mes "This is the left valve for the emergency access.";
+	mes "This is the right valve for the emergency access.";
 	if (is_party_leader() == true) {
 		next;
 		mes "To which direction do you wish to turn?";
@@ -1640,7 +1640,7 @@ OnTimer372000:
 	end;
 
 OnTimer552000:
-	mapannounce instance_mapname("1@lhz"),"[Security System] Fourth security system of The Lab No.3activated !! The persons concerned have to evacuate.",bc_map,"0xff9977";
+	mapannounce instance_mapname("1@lhz"),"[Security System] Fourth security system of The Lab No.3 activated !! The persons concerned have to evacuate.",bc_map,"0xff9977";
 	donpcevent instance_npcname("MobCtrl3#mob03")+"::On04";
 	end;
 
@@ -1961,9 +1961,9 @@ OnEnable:
 	specialeffect EF_SUI_EXPLOSION;
 
 	if (strnpcinfo(0) == "Seyren Windsor#boss01")
-		monster .@map$,129,154,"Load Knight Seyren",1646,1,.@label$;
+		monster .@map$,129,154,"Lord Knight Seyren",1646,1,.@label$;
 	else if (strnpcinfo(0) == "Cecile Damon#boss02")
-		monster .@map$,125,150,"Sniper Cecile",1650,1,.@label$;
+		monster .@map$,125,150,"Sniper Cecil",1650,1,.@label$;
 	else if (strnpcinfo(0) == "Gertie Wie#boss03")
 		monster .@map$,121,146,"Stalker Gertie",2239,1,.@label$;
 	else if (strnpcinfo(0) == "Eremes Guile#boss04")
@@ -1973,7 +1973,7 @@ OnEnable:
 	else if (strnpcinfo(0) == "Chen Liu#boss06")
 		monster .@map$,121,121,"Champion Chen",2238,1,.@label$;
 	else if (strnpcinfo(0) == "Alphochio Basil#boss07")
-		monster .@map$,125,117,"Crown Alphochio",2240,1,.@label$;
+		monster .@map$,125,117,"Clown Alphoccio",2240,1,.@label$;
 	else if (strnpcinfo(0) == "Flamel Emul#boss08")
 		monster .@map$,129,113,"Creator Flamel",2236,1,.@label$;
 	else if (strnpcinfo(0) == "Randel Lawrence#boss09")
@@ -1985,7 +1985,7 @@ OnEnable:
 	else if (strnpcinfo(0) == "Margaretha Sorin#boss12")
 		monster .@map$,158,125,"High Priest Margaretha",1649,1,.@label$;
 	else if (strnpcinfo(0) == "Howard Alt-Eisen#boss13")
-		monster .@map$,158,142,"White Smith Howard",1648,1,.@label$;
+		monster .@map$,158,142,"Whitesmith Howard",1648,1,.@label$;
 
 	end;
 
@@ -2023,7 +2023,7 @@ OnMyMobDead:
 		else if (strnpcinfo(0) == "Margaretha Sorin#boss12")
 			mapannounce .@map$,"My good boy.. Don't cry... ah.... our Great Odin.. please save us...",bc_map,"0xFD3B02";
 		else if (strnpcinfo(0) == "Howard Alt-Eisen#boss13")
-			mapannounce .@map$,"oh...no.... can't breath.... and my sister...?? sister!!",bc_map,"0xFD3B02";
+			mapannounce .@map$,"oh...no.... can't breathe.... and my sister...?? sister!!",bc_map,"0xFD3B02";
 
 		donpcevent instance_npcname("Wolfchev#last")+"::OnEnable";
 		donpcevent instance_npcname(strnpcinfo(0))+"::OnDisable";
@@ -2087,7 +2087,7 @@ OnMyMobDead:
 			mes "When I met you for the first time, you seemed mad but sad, even if you could commit those cruel and horrific experiments.";
 			next;
 			mes "["+ strcharinfo(0) +"]";
-			mes "But actually, you did that because you was lonely,.. you just concentrated on that for this reason, huh?";
+			mes "But actually, you did that because you were lonely,.. you just concentrated on that for this reason, huh?";
 			next;
 			mes "[Wolfchev]";
 			mes "HAHAHAHA. Loneliness... you say?";

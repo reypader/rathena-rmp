@@ -40,7 +40,7 @@
 yuno_in03,26,39,3	script	Metto#juno	709,{
 	mes "[Metto]";
 	if (metto_q == 0) {
-		mes "In the Lab today, in the Lab tomorrow! Everyday is filled with research! Even if it takes my entire life, I will not give up until I have made a new Juno...";
+		mes "In the Lab today, in the Lab tomorrow! Every day is filled with research! Even if it takes my entire life, I will not give up until I have made a new Juno...";
 		next;
 		mes "[Metto]";
 		mes "A new Juno in which all will bask in the light of my genius! If I can just harness the power of flight... I know I can do it!";
@@ -108,7 +108,7 @@ yuno_in03,26,39,3	script	Metto#juno	709,{
 		mes "......";
 		next;
 		mes "[Metto]";
-		mes "How can this happen 3 times in a row? Its true, the Gods have forsaken me! I'm ruined... RUINED!!!";
+		mes "How can this happen 3 times in a row? It's true, the Gods have forsaken me! I'm ruined... RUINED!!!";
 		next;
 		mes "[Metto]";
 		mes "What can I do now...? Has the time really come for me to forfeit all my years of research?";
@@ -127,7 +127,7 @@ yuno_in03,26,39,3	script	Metto#juno	709,{
 		mes "Maybe I should look into a job change. I hear it is a popular decision these days.";
 		next;
 		mes "[Metto]";
-		mes "I wonder what I should look into? All I know for sure is that I don't want to be scientist anymore. I'm done with research...";
+		mes "I wonder what I should look into? All I know for sure is that I don't want to be a scientist anymore. I'm done with research...";
 		close;
 	}
 	else {
@@ -330,7 +330,7 @@ yuno_in01,19,183,5	script	Kato#juno	55,{
 		if (select("I want to stop you from making a mistake.:Just saying hello.") == 1) {
 			set metto_q,5;
 			mes "[Kato]";
-			mes "What? Metto said, my Great Z is inferior to Stangckles research?!";
+			mes "What? Metto said, my Great Z is inferior to Stangckle's research?!";
 			next;
 			mes "[Kato]";
 			mes "H-he said I should rename my invention to 'Lame Z?' *Sniff* I... I don't believe it... *Sob*";
@@ -352,10 +352,10 @@ yuno_in01,19,183,5	script	Kato#juno	55,{
 		mes "I am interested in researching artificial intelligence. You know, like robots.";
 		next;
 		mes "[Kato]";
-		mes "I know it a very difficult feat to accomplish, but where there's a will, there's a way.";
+		mes "I know it is a very difficult feat to accomplish, but where there's a will, there's a way.";
 		next;
 		mes "[Kato]";
-		mes "If you ever see something really amazing like this, you'll know its my handiwork.";
+		mes "If you ever see something really amazing like this, you'll know it's my handiwork.";
 		close;
 	}
 	else {
@@ -463,8 +463,8 @@ yuno_in01,103,157,3	script	Bain#juno	98,{
 		mes "Write it down if you need to.";
 		next;
 		mes "[Bain]";
-		mes "^FF00001 Mixture^000000, ^FF00005 Mini-Furnace^000000,";
-		mes "^FF00005 Burnt Tree^000000 , ^FF00005 Coal^000000,";
+		mes "^FF00001 Mixture^000000, ^FF00005 Mini Furnace^000000,";
+		mes "^FF00005 Burnt Tree^000000, ^FF00005 Coal^000000,";
 		mes "^FF00005 Fine Sand^000000, ^FF00003 Rough Elunium^000000,";
 		mes "^FF00003 Rough Oridecon^000000^000000.";
 		next;
@@ -476,7 +476,7 @@ yuno_in01,103,157,3	script	Bain#juno	98,{
 	}
 	if (bros_q == 0) {
 		mes "[Bain]";
-		mes "We are going to invent a doll that can can talk and communicate! Well, at least, I'm trying to.";
+		mes "We are going to invent a doll that can talk and communicate! Well, at least, I'm trying to.";
 		next;
 		mes "[Bain]";
 		mes "I got the idea from a historical legend. I figure that if it's been done before, this project is definitely possible.";
@@ -504,8 +504,8 @@ yuno_in01,103,157,3	script	Bain#juno	98,{
 			mes "needing.";
 			next;
 			mes "[Bain]";
-			mes "^FF00001 Mixture^000000, ^FF00005 Mini-Furnace^000000,";
-			mes "^FF00005 Burnt Tree^000000 , ^FF00005 Coal^000000,";
+			mes "^FF00001 Mixture^000000, ^FF00005 Mini Furnace^000000,";
+			mes "^FF00005 Burnt Tree^000000, ^FF00005 Coal^000000,";
 			mes "^FF00005 Fine Sand^000000, ^FF00003 Rough Elunium^000000,";
 			mes "^FF00003 Rough Oridecon^000000^000000.";
 			next;
@@ -596,8 +596,8 @@ yuno_in01,100,153,7	script	Bajin	47,0,0,{
 		mes "Write it down if you need to.";
 		next;
 		mes "[Bajin]";
-		mes "^FF00001 Mixture^000000, ^FF00005 Mini-Furnace^000000,";
-		mes "^FF00005 Burnt Tree^000000 , ^FF00005 Coal^000000,";
+		mes "^FF00001 Mixture^000000, ^FF00005 Mini Furnace^000000,";
+		mes "^FF00005 Burnt Tree^000000, ^FF00005 Coal^000000,";
 		mes "^FF00005 Fine Sand^000000, ^FF00003 Rough Elunium^000000,";
 		mes "^FF00003 Rough Oridecon^000000^000000.";
 		next;
@@ -609,7 +609,7 @@ yuno_in01,100,153,7	script	Bajin	47,0,0,{
 	}
 	if (bros_q == 0) {
 		mes "[Bajin]";
-		mes "We are going to invent a doll that can can talk and communicate! Well, at least, I'm trying to.";
+		mes "We are going to invent a doll that can talk and communicate! Well, at least, I'm trying to.";
 		next;
 		mes "[Bajin]";
 		mes "I got the idea from a historical legend. I figure that if it's been done before, this project is definitely possible.";
@@ -636,8 +636,8 @@ yuno_in01,100,153,7	script	Bajin	47,0,0,{
 			mes "needing.";
 			next;
 			mes "[Bajin]";
-			mes "^FF00001 Mixture^000000, ^FF00005 Mini-Furnace^000000,";
-			mes "^FF00005 Burnt Tree^000000 , ^FF00005 Coal^000000,";
+			mes "^FF00001 Mixture^000000, ^FF00005 Mini Furnace^000000,";
+			mes "^FF00005 Burnt Tree^000000, ^FF00005 Coal^000000,";
 			mes "^FF00005 Fine Sand^000000, ^FF00003 Rough Elunium^000000,";
 			mes "^FF00003 Rough Oridecon^000000^000000.";
 			next;
@@ -846,7 +846,7 @@ yuno,261,99,4	script	Sage Yklah#juno	735,{
 				mes "^3355FFI hereby grant you this column of light. The Three Sages of Juno will be your guide^000000.";
 				next;
 				mes "[Yklah]";
-				mes "Well, if you already know a little bit about Juno, you'd know that Juno consists of 3 islands that represent propsperity, knowledge and honor.";
+				mes "Well, if you already know a little bit about Juno, you'd know that Juno consists of 3 islands that represent prosperity, knowledge and honor.";
 				next;
 				mes "[Yklah]";
 				mes "The 3 sages described in the song represent each island. By now, you've probably guessed that I am one of them.";
@@ -947,7 +947,7 @@ yuno,305,207,4	script	Sage Syklah#juno	735,{
 			mes "Yklah gave me an idea about the Stamp of Muriniel you've brought, so we'll try it out as well.";
 			next;
 			mes "[Syklah]";
-			mes "The pattern engraved on the Stamp of Muriniel has shapes that are similar to the pattern engraved on this^3355FFStatue of the Goddess Snotora^000000.";
+			mes "The pattern engraved on the Stamp of Muriniel has shapes that are similar to the pattern engraved on this ^3355FFStatue of the Goddess Snotora^000000.";
 			next;
 			mes "^3355FFYou see for yourself that, indeed, the pattern on the statue of the Goddess Snotora matches that on the Stamp of Muriniel.^000000";
 			next;
@@ -1063,10 +1063,10 @@ yuno,213,298,4	script	Sage Esklah#juno	735,{
 			mes "However, it's my job to test whether or not you are truly qualified to possess it.";
 			next;
 			mes "[Esklah]";
-			mes "Let me tell you about the stamp craftman ^3355FFMuriniel^000000.";
+			mes "Let me tell you about the stamp craftsman ^3355FFMuriniel^000000.";
 			next;
 			mes "[Esklah]";
-			mes "This man lived long ago, somewhere in Mt. Mjornir. He was eager in his studies, and wanted to recreate every pattern that existed in the world.";
+			mes "This man lived long ago, somewhere in Mt. Mjolnir. He was eager in his studies, and wanted to recreate every pattern that existed in the world.";
 			next;
 			mes "[Esklah]";
 			mes "Believing that people were obstacles to his study of patterns, he lived in seclusion, studying alone.";
@@ -1157,7 +1157,7 @@ yuno,213,298,4	script	Sage Esklah#juno	735,{
 				next;
 				mes "^3355FFIn the direction the compass is pointing, some words are engraved...^000000";
 				next;
-				mes "^3355FF- Mountain Mjornir -^000000";
+				mes "^3355FF- Mountain Mjolnir -^000000";
 				mes "^3355FF- mjolnir_02 . 170 193 -^000000";
 				next;
 				mes "[Esklah]";
@@ -1176,7 +1176,7 @@ yuno,213,298,4	script	Sage Esklah#juno	735,{
 		case 30:
 			mes "^3355FFYou look into the compass of Muriniel and take note of the engraving...^000000";
 			next;
-			mes "^3355FF- Mountain Mjornir -^000000";
+			mes "^3355FF- Mountain Mjolnir -^000000";
 			mes "^3355FF- mjolnir_02 . 170 193 -^000000";
 			close;
 		}
@@ -1218,7 +1218,7 @@ mjolnir_02,170,193,4	script	Muriniel's Cottage#juno	111,{
 			mes "You, who are in the future, let me introduce myself.";
 			next;
 			mes "[Muriniel's Recording]";
-			mes "My name is Muriniel, the stamp craftman living in your past. I appreciate that you have overcome many obstacles to reach this place.";
+			mes "My name is Muriniel, the stamp craftsman living in your past. I appreciate that you have overcome many obstacles to reach this place.";
 			next;
 			mes "[Muriniel's Recording]";
 			mes "However, you must first prove that you are qualified to wield the great power of the doomed sword.";

@@ -358,7 +358,7 @@ prt_in,82,98,3	script	Simon Mayace#q_wiz	46,{
 		mes "[Simon]";
 		mes "Ah, you must be a skilled";
 		mes "practitioner of magic. Mmm,";
-		mes "you must one of those Wizards.";
+		mes "you must be one of those Wizards.";
 		mes "High Wizards? I can't really";
 		mes "tell the difference. Ah, may";
 		mes "I be of service to you?";

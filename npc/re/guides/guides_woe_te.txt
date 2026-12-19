@@ -80,7 +80,7 @@ te_prt_gld,122,151,4	script	Guide in Gloria#tes04	8W_SOLDIER,{
 	mes "Some of them are not related to Emperiums, so challenge yourself!";
 	next;
 	mes "[Guide Soldier]";
-	mes "The royal family and Kafra Service have prepared a variety of retal items for you.";
+	mes "The royal family and Kafra Service have prepared a variety of rental items for you.";
 	mes "Although the rental period is relatively short, it's all free. So, don't miss the chance!";
 	close;
 }
