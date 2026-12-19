@@ -63,12 +63,12 @@ alberta_in,70,51,5	script	Guarnien	4W_M_02,{
 			mes "The Vending skill is an active skill which allows you to open your own shop where you stand. Vending allows you to do real business with other people.";
 			next;
 			mes "[Guarnien]";
-			mes "However, you can only vend items that are stored in your PushCart,";
+			mes "However, you can only vend items that are stored in your Pushcart,";
 			mes "so you'll need one of those. The maximum price you can set for";
 			mes "each item is 99,990,000 Zeny.";
 			next;
 			mes "[Guarnien]";
-			mes "Basically, you've got to learn the Push Cart skill first before you can learn the Vending skill.";
+			mes "Basically, you've got to learn the Pushcart skill first before you can learn the Vending skill.";
 			next;
 			mes "[Guarnien]";
 			mes "The higher the level of the Vending skill, the more items you can vend at one time. Vending is mastered at Skill Level 10.";
@@ -145,40 +145,40 @@ alberta_in,70,51,5	script	Guarnien	4W_M_02,{
 		.@chk_cart = getskilllv("MC_PUSHCART");
 		if (tu_merchant == 13) {
 			mes "Now to talk about";
-			mes "^871F78Push Cart^000000. First off, you need to know Level 5 Increase Weight Limit before you can even learn the Push Cart skill.";
+			mes "^871F78Pushcart^000000. First off, you need to know Level 5 Enlarge Weight Limit before you can even learn the Pushcart skill.";
 			next;
 			mes "[Guarnien]";
-			mes "Push Cart can be mastered at";
-			mes "Skill Level 10. This skill allows you to carry a Push Cart with you. You can carry a maximum of 100 different kinds of items that weigh less than 8,000.";
+			mes "Pushcart can be mastered at";
+			mes "Skill Level 10. This skill allows you to carry a Pushcart with you. You can carry a maximum of 100 different kinds of items that weigh less than 8,000.";
 			next;
 			mes "[Guarnien]";
-			mes "As you can see, this skill is an advanced form of the Increase Weight Limit skill. You can procure a PushCart from most Kafra Ladies for a certain fee.";
+			mes "As you can see, this skill is an advanced form of the Enlarge Weight Limit skill. You can procure a Pushcart from most Kafra Ladies for a certain fee.";
 			next;
 			mes "[Guarnien]";
-			mes "Once you have rented a Cart, you can hold on to it so long as you don't take it off. The disadvantage to using a PushCart is that your movement speed is reduced to";
+			mes "Once you have rented a Cart, you can hold on to it so long as you don't take it off. The disadvantage to using a Pushcart is that your movement speed is reduced to";
 			mes "almost half! Horrible, isn't it?";
 			next;
 			mes "[Guarnien]";
 			mes "Fortunately, when you increase";
-			mes "the level of the Push Cart skill, your movement speed will slowly be restored. With Push Cart Level 10, a PushCart won't slow you";
+			mes "the level of the Pushcart skill, your movement speed will slowly be restored. With Pushcart Level 10, a Pushcart won't slow you";
 			mes "down at all!";
 			next;
 			erasequest 8237;
 			.@chk_cart = getskilllv("MC_PUSHCART");
 			mes "[Guarnien]";
 			if(.@chk_cart > 3 && .@chk_cart < 10){
-				mes "Ah, and I see that you've been focusing on learning Push Cart. Although you might still have a problem with your movement";
+				mes "Ah, and I see that you've been focusing on learning Pushcart. Although you might still have a problem with your movement";
 				mes "speed, it shouldn't be a big deal.";
 				mes "Well done~";
 				getexp 162,52;
 			} else if(.@chk_cart == 10){
 				mes "Wonderful! You've already";
-				mes "mastered the Push Cart skill.";
+				mes "mastered the Pushcart skill.";
 				mes "You truly deserve a little bit of a reward~";
 				getexp 186,60;
 			} else {
 				mes "For now, why don't";
-				mes "you learn the Push Cart";
+				mes "you learn the Pushcart";
 				mes "skill up to Level 4? Once";
 				mes "you do that, I can go on to";
 				mes "my next lecture.";
@@ -190,7 +190,7 @@ alberta_in,70,51,5	script	Guarnien	4W_M_02,{
 		}
 		else {
 			mes "So, have you";
-			mes "learned Push Cart up";
+			mes "learned Pushcart up";
 			mes "to Level 4 like I asked?";
 			next;
 			mes "[Guarnien]";
@@ -203,13 +203,13 @@ alberta_in,70,51,5	script	Guarnien	4W_M_02,{
 				getexp 162,52;
 			} else if(.@chk_cart == 10){
 				mes "Excellent!";
-				mes "You've actually went above and beyond mastered the Push Cart skill. Great work!";
+				mes "You've actually went above and beyond mastered the Pushcart skill. Great work!";
 				getexp 186,60;
 			} else {
 				mes "Still not there, huh?";
 				mes "Well, remember that you need";
-				mes "Level 5 Increase Weight Limit before you can learn the Push";
-				mes "Cart skill. I hope that helps.";
+				mes "Level 5 Enlarge Weight Limit before you can learn the";
+				mes "Pushcart skill. I hope that helps.";
 				close;
 			}
 			erasequest 8238;
@@ -228,25 +228,25 @@ alberta_in,70,51,5	script	Guarnien	4W_M_02,{
 			mes "learn already,";
 			mes "are you? Alright,";
 			mes "let me tell you";
-			mes "about ^871F78Over Charge^000000.";
+			mes "about ^871F78Overcharge^000000.";
 			next;
 			mes "[Guarnien]";
-			mes "Like Discount, Over Charge is a Passive skill that can be mastered at Skill Level 10. Therefore, it doesn't require SP to use it.";
+			mes "Like Discount, Overcharge is a Passive skill that can be mastered at Skill Level 10. Therefore, it doesn't require SP to use it.";
 			next;
 			mes "[Guarnien]";
-			mes "Over Charge allows you to sell items to NPC shops for more Zeny. The higher your Over Charge Skill Level, the more Zeny you'll receive for items sold to NPCs.";
+			mes "Overcharge allows you to sell items to NPC shops for more Zeny. The higher your Overcharge Skill Level, the more Zeny you'll receive for items sold to NPCs.";
 			next;
 			mes "[Guarnien]";
 			erasequest 8235;
 			.@chk_over = getskilllv("MC_OVERCHARGE");
 			if(.@chk_over > 3 && .@chk_over < 10){
-				mes "Ah, you've already learned Level 4 Over Charge. Perfect! Let me give you a little reward~";
+				mes "Ah, you've already learned Level 4 Overcharge. Perfect! Let me give you a little reward~";
 				getexp 126,27;
 			} else if(.@chk_over == 10){
-				mes "Amazing! You've already mastered the Over Charge skill! You must have wanted this reward badly~";
+				mes "Amazing! You've already mastered the Overcharge skill! You must have wanted this reward badly~";
 				getexp 142,33;
 			} else {
-				mes "Personally, I think you should learn this skill for sure! For your next assignment, learn Over Charge up to Level 4. It shouldn't be too difficult to do.";
+				mes "Personally, I think you should learn this skill for sure! For your next assignment, learn Overcharge up to Level 4. It shouldn't be too difficult to do.";
 				tu_merchant = 12;
 				setquest 8236;
 				next;
@@ -263,7 +263,7 @@ alberta_in,70,51,5	script	Guarnien	4W_M_02,{
 			mes "So...";
 			mes "How is it going";
 			mes "with learning that";
-			mes "^871F78Over Charge^000000 skill?";
+			mes "^871F78Overcharge^000000 skill?";
 			next;
 			mes "[Guarnien]";
 			if(.@chk_over > 3 && .@chk_over < 10){
@@ -276,12 +276,12 @@ alberta_in,70,51,5	script	Guarnien	4W_M_02,{
 			} else if(.@chk_over == 10){
 				mes "Whoa...";
 				mes "You actually";
-				mes "mastered Over Charge?";
+				mes "mastered Overcharge?";
 				mes "Most impressive! You deserve a small reward for your work!";
 				getexp 142,33;
 			} else {
 				mes "Mm? You haven't";
-				mes "learned Over Charge";
+				mes "learned Overcharge";
 				mes "up to Skill Level 4 yet?";
 				mes "There's no rush, but I won't be able to lecture on anything until you finish this little task.";
 				close;
@@ -293,7 +293,7 @@ alberta_in,70,51,5	script	Guarnien	4W_M_02,{
 		next;
 		mes "[Guarnien]";
 		mes "Next time, I'll discuss the";
-		mes "Push Cart skill. Be ready for this lecture, as Push Cart is one of the more important skills for a Merchant.";
+		mes "Pushcart skill. Be ready for this lecture, as Pushcart is one of the more important skills for a Merchant.";
 		close;
 	case 10:
 		mes "Let me see those";
@@ -324,7 +324,7 @@ alberta_in,70,51,5	script	Guarnien	4W_M_02,{
 		next;
 		mes "[Guarnien]";
 		mes "Alright, next time, we'll talk about the skill that you can learn after knowing how to Discount:";
-		mes "^871F78Over Charge^000000.";
+		mes "^871F78Overcharge^000000.";
 		close;
 	case 6:
 	case 7:
@@ -469,7 +469,7 @@ alberta_in,70,51,5	script	Guarnien	4W_M_02,{
 	case 1:
 		mes "So...";
 		mes "Did you learn the";
-		mes "Increase Weight Limit";
+		mes "Enlarge Weight Limit";
 		mes "skill up to Level 4";
 		mes "like I asked?";
 		next;
@@ -524,22 +524,22 @@ alberta_in,70,51,5	script	Guarnien	4W_M_02,{
 			mes callfunc("F_SexMes","Atta girl~!","Atta boy~!");
 			mes "But first things first!";
 			mes "You better learn the";
-			mes "^871F78Increase Weight Limit^000000 skill!";
+			mes "^871F78Enlarge Weight Limit^000000 skill!";
 			next;
 			mes "[Guarnien]";
 			mes "You can't really be a Merchant if you can't even carry around goods to sell. As you increase the level of this skill, you can carry around more items.";
 			next;
 			mes "[Guarnien]";
 			mes "Why don't you upgrade your";
-			mes "Increase Weight Limit skill up to Level 4? After that, we can talk more about becoming a true Merchant.";
+			mes "Enlarge Weight Limit skill up to Level 4? After that, we can talk more about becoming a true Merchant.";
 			close;
 		} else {
 			mes "[Guarnien]";
 			mes "Great...!";
-			mes "Ah, and I see that you've learned the ^871F78Increase Weight Limit^000000 skill to at least Level 4. You're a real go-getter, aren't you?";
+			mes "Ah, and I see that you've learned the ^871F78Enlarge Weight Limit^000000 skill to at least Level 4. You're a real go-getter, aren't you?";
 			next;
 			mes "[Guarnien]";
-			mes "Since your Increase Weight";
+			mes "Since your Enlarge Weight";
 			mes "Limit skill level is high enough, you must be able to see a new skill in your Skill Window: ^871F78Discount^000000!";
 			next;
 			mes "[Guarnien]";
@@ -643,7 +643,7 @@ L_Potions:
 			next;
 			mes "[Sagle]";
 			mes "Whoa, hold on!";
-			mes "There's no way you carry all of this! Why don't you put some of your stuff in Kafra Storage before coming back?";
+			mes "There's no way you can carry all of this! Why don't you put some of your stuff in Kafra Storage before coming back?";
 		} else {
 			Zeny = Zeny - .@cost;
 			tu_merchant = getarg(1);

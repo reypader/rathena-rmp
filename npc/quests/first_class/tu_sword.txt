@@ -227,7 +227,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 		set .@chk_endure, getskilllv("SM_ENDURE");
 		if(.@chk_endure > 1){
 			mes "[Shurank]";
-			mes "From that gleen of toughness upon your skin, I see now that I was foolish to ask. Well done~";
+			mes "From that gleam of toughness upon your skin, I see now that I was foolish to ask. Well done~";
 			set tu_swordman, 13;
 			erasequest 8221;
 			setquest 8222;
@@ -268,7 +268,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "[Shurank]";
 			mes "As you've noticed, receiving any damage causes you to reel in pain, stunning you for an instant. Thus, rapidly attacking enemies are dangerous since it's difficult to counter or escape them.";
 			next;
-			mes "[Shunrank]";
+			mes "[Shurank]";
 			mes "Activating Endure enables you to shrug off attacks. You'll receive damage, but enemy attacks will not impede you as much. This means you can counter enemy attacks or escape if you need to.";
 			next;
 			mes "[Shurank]";
@@ -292,7 +292,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			end;
 		} else if(.@chk_endure > 1){
 			mes "[Shurank]";
-			mes "From that gleen of toughness upon your skin, I see now that I was foolish to ask. Well done~";
+			mes "From that gleam of toughness upon your skin, I see now that I was foolish to ask. Well done~";
 			set tu_swordman, 13;
 			erasequest 8221;
 			setquest 8222;
@@ -326,7 +326,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "[Shurank]";
 			mes "As you've noticed, receiving any damage causes you to reel in pain, stunning you for an instant. Thus, rapidly attacking enemies are dangerous since it's difficult to counter or escape them.";
 			next;
-			mes "[Shunrank]";
+			mes "[Shurank]";
 			mes "Activating Endure enables you to shrug off attacks. You'll receive damage, but enemy attacks will not impede you as much. This means you can counter enemy attacks or escape if you need to.";
 			next;
 			mes "[Shurank]";
@@ -372,7 +372,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			close;
 		} else if(.@chk_endure > 1){
 			mes "[Shurank]";
-			mes "Hm. But judging from the gleen of toughness on your skin, I suppose teaching you about Endure would be a waste of your time. Well done!";
+			mes "Hm. But judging from the gleam of toughness on your skin, I suppose teaching you about Endure would be a waste of your time. Well done!";
 			set tu_swordman, 13;
 			erasequest 8221;
 			setquest 8222;
@@ -442,7 +442,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 		if((.@chk_provoke > 0) && (.@chk_provoke < 5)){
 			mes "[Shurank]";
 			mes "Ah, now I can see that you";
-			mes "know how to use it. That's a vast improvement over not being able to use it at all. Let me refesh you on Provoke's details.";
+			mes "know how to use it. That's a vast improvement over not being able to use it at all. Let me refresh you on Provoke's details.";
 			next;
 			mes "[Shurank]";
 			mes "In order to effectively use Provoke, you must understand";
@@ -505,7 +505,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 		next;
 		mes "[Shurank]";
 		mes "I see...";
-		mes "Well, now that we taken care";
+		mes "Well, now that we've taken care";
 		mes "of that, let me continue your instruction on Swordsman skills. This time, we'll cover Provoke.";
 		next;
 		set .@chk_provoke, getskilllv("SM_PROVOKE");
@@ -664,7 +664,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "[Shurank]";
 			mes "But judging from that";
 			mes "scrawny frame of yours,";
-			mes "its looks like you haven't learned the Increase HP Recovery Skill at all...!";
+			mes "it looks like you haven't learned the Increase HP Recovery Skill at all...!";
 			next;
 			mes "[Shurank]";
 			mes "The Increase HP Recovery Skill";
@@ -756,7 +756,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "Let me review the use of the Bash skill to you. If you've heard this before, it'll be a good refresher.";
 			next;
 			mes "[Shurank]";
-			mes "Bash is an active skill, mastered at Level 10, which allows you to smash your target. In essense,";
+			mes "Bash is an active skill, mastered at Level 10, which allows you to smash your target. In essence,";
 			mes "it's a highly damaging attack!";
 			next;
 			mes "[Shurank]";
@@ -797,7 +797,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 		}
 	case 1:
 		mes "Have you been learning";
-		mes "the art of using Bash? I fervently believe that the Bash skill is the essense of Swordsmanship!";
+		mes "the art of using Bash? I fervently believe that the Bash skill is the essence of Swordsmanship!";
 		next;
 		set .@chk_bash, getskilllv("SM_BASH");
 		if((.@chk_bash > 0) && (.@chk_bash < 5)){
@@ -806,7 +806,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "a little bit about the Bash skill. But still, it's not enough. Let me explain in detail...";
 			next;
 			mes "[Shurank]";
-			mes "Bash is an active skill, mastered at Level 10, which allows you to smash your target. In essense,";
+			mes "Bash is an active skill, mastered at Level 10, which allows you to smash your target. In essence,";
 			mes "it's a highly damaging attack!";
 			next;
 			mes "[Shurank]";
@@ -840,7 +840,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "a little bit about the Bash skill. But still, it's not enough. Let me explain in detail...";
 			next;
 			mes "[Shurank]";
-			mes "Bash is an active skill, mastered at Level 10, which allows you to smash your target. In essense,";
+			mes "Bash is an active skill, mastered at Level 10, which allows you to smash your target. In essence,";
 			mes "it's a highly damaging attack!";
 			next;
 			mes "[Shurank]";
@@ -921,7 +921,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "a little bit about the Bash skill. But still, it's not enough. Let me explain in detail...";
 			next;
 			mes "[Shurank]";
-			mes "Bash is an active skill, mastered at Level 10, which allows you to smash your target. In essense,";
+			mes "Bash is an active skill, mastered at Level 10, which allows you to smash your target. In essence,";
 			mes "it's a highly damaging attack!";
 			next;
 			mes "[Shurank]";
@@ -947,7 +947,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "I see that you've gained some proficiency with the Bash skill. But still, it's not enough. Let me explain...";
 			next;
 			mes "[Shurank]";
-			mes "Bash is an active skill, mastered at Level 10, which allows you to smash your target. In essense,";
+			mes "Bash is an active skill, mastered at Level 10, which allows you to smash your target. In essence,";
 			mes "it's a highly damaging attack!";
 			next;
 			mes "[Shurank]";
@@ -1088,7 +1088,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 	}
 	if(tu_swordman == 19){
 		mes "[Dequ'ee]";
-		mes "What are still doing here?";
+		mes "What are you still doing here?";
 		mes "Hurry and check on Bankley!";
 		mes "There's no telling what";
 		mes "he might be up to!";
@@ -1353,7 +1353,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 			switch(select("Muetro:Geil:Bankley")) {
 			case 1:
 				mes "[Dequ'ee]";
-				mes "Muestro's...?";
+				mes "Muetro's...?";
 				mes "Alright, then";
 				mes "the person with";
 				mes "the third code";
@@ -1520,7 +1520,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 			switch(select("Muetro:Hans:Bankley")) {
 			case 1:
 				mes "[Dequ'ee]";
-				mes "Muestro's...?";
+				mes "Muetro's...?";
 				mes "Alright, then";
 				mes "the person with";
 				mes "the third code";
@@ -1579,7 +1579,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 				}
 			case 2:
 				mes "[Dequ'ee]";
-				mes "Han's...?";
+				mes "Hans's...?";
 				mes "Alright, then";
 				mes "the person with";
 				mes "the third code";
@@ -1694,7 +1694,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 			switch(select("Muetro:Hans:Geil")) {
 			case 1:
 				mes "[Dequ'ee]";
-				mes "Muestro's...?";
+				mes "Muetro's...?";
 				mes "Alright, then";
 				mes "the person with";
 				mes "the third code";
@@ -2019,7 +2019,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 		mes "message to Shurank.";
 		next;
 		mes "[Dequ'ee]";
-		mes "Let him now that we aren't";
+		mes "Let him know that we aren't";
 		mes "sure of the killer's identity,";
 		mes "but we have a list of suspects.";
 		mes "Sooner or later, we'll figure";
@@ -2054,7 +2054,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 				switch(select("Why are we...:What are we...")) {
 				case 1:
 					mes "[" + strcharinfo(0) + "]";
-					mes "Why are sitting";
+					mes "Why are we sitting";
 					mes "around, doing nothing?!";
 					next;
 					mes "[Dequ'ee]";
@@ -2065,7 +2065,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 					mes "[Dequ'ee]";
 					mes "Hmm...";
 					mes "That doesn't seem to";
-					mes "be the message I'm supposed to receive from Shurack. I need his exact message or I can't send";
+					mes "be the message I'm supposed to receive from Shurank. I need his exact message or I can't send";
 					mes "a response...";
 					close;
 				case 2:
@@ -2081,7 +2081,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 					mes "[Dequ'ee]";
 					mes "Hmm...";
 					mes "That doesn't seem to";
-					mes "be the message I'm supposed to receive from Shurack. I need his exact message or I can't send";
+					mes "be the message I'm supposed to receive from Shurank. I need his exact message or I can't send";
 					mes "a response...";
 					close;
 				}
@@ -2094,7 +2094,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 				switch(select("Why are we...:What are we...")) {
 				case 1:
 					mes "[" + strcharinfo(0) + "]";
-					mes "Why are sitting";
+					mes "Why are we sitting";
 					mes "around, doing nothing?!";
 					next;
 					mes "[Dequ'ee]";
@@ -2105,7 +2105,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 					mes "[Dequ'ee]";
 					mes "Hmm...";
 					mes "That doesn't seem to";
-					mes "be the message I'm supposed to receive from Shurack. I need his exact message or I can't send";
+					mes "be the message I'm supposed to receive from Shurank. I need his exact message or I can't send";
 					mes "a response...";
 					close;
 				case 2:
@@ -2121,7 +2121,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 					mes "[Dequ'ee]";
 					mes "Hmm...";
 					mes "That doesn't seem to";
-					mes "be the message I'm supposed to receive from Shurack. I need his exact message or I can't send";
+					mes "be the message I'm supposed to receive from Shurank. I need his exact message or I can't send";
 					mes "a response...";
 					close;
 				}
@@ -2142,7 +2142,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 				switch(select("Why are we...:What are we...")) {
 				case 1:
 					mes "[" + strcharinfo(0) + "]";
-					mes "Why are sitting";
+					mes "Why are we sitting";
 					mes "around, doing nothing?!";
 					next;
 					mes "[Dequ'ee]";
@@ -2156,7 +2156,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 					mes "[Dequ'ee]";
 					mes "Hmm...";
 					mes "That doesn't seem to";
-					mes "be the message I'm supposed to receive from Shurack. I need his exact message or I can't send";
+					mes "be the message I'm supposed to receive from Shurank. I need his exact message or I can't send";
 					mes "a response...";
 					close;
 				case 2:
@@ -2214,7 +2214,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 				switch(select("Why are we...:What are we...")) {
 				case 1:
 					mes "[" + strcharinfo(0) + "]";
-					mes "Why are sitting";
+					mes "Why are we sitting";
 					mes "around, doing nothing?!";
 					next;
 					mes "[Dequ'ee]";
@@ -2227,7 +2227,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 					mes "[Dequ'ee]";
 					mes "Hmm...";
 					mes "That doesn't seem to";
-					mes "be the message I'm supposed to receive from Shurack. I need his exact message or I can't send";
+					mes "be the message I'm supposed to receive from Shurank. I need his exact message or I can't send";
 					mes "a response...";
 					close;
 				case 2:
@@ -2246,7 +2246,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 					mes "[Dequ'ee]";
 					mes "Hmm...";
 					mes "That doesn't seem to";
-					mes "be the message I'm supposed to receive from Shurack. I need his exact message or I can't send";
+					mes "be the message I'm supposed to receive from Shurank. I need his exact message or I can't send";
 					mes "a response...";
 					close;
 				}

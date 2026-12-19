@@ -233,16 +233,16 @@ tra_fild02,101,90,5	script	Jar Cat#npc09	4_CAT_SAILOR5,{
 
 tra_fild02,166,46,3	script	Little One#npc06	4_M_KID2,{
 	mes "[Little One]";
-	mes "Dad told me! The Dummys with staff icons above their heads are strong against magic!";
+	mes "Dad told me! The Dummies with staff icons above their heads are strong against magic!";
 	next;
 	mes "[Little One]";
-	mes "So... if you can defeat those Dummys with magic, you're truly strong, right?!";
+	mes "So... if you can defeat those Dummies with magic, you're truly strong, right?!";
 	close;
 }
 
 tra_fild02,129,93,6	script	Kekekekereurur#npc10	4_GEFFEN_02,{
 	mes "[Kekekekereurur]";
-	mes "They say training with the Dummys with cat icons above them will help you fight Doram in PvP.";
+	mes "They say training with the Dummies with cat icons above them will help you fight Doram in PvP.";
 	next;
 	mes "[Kekekekereurur]";
 	mes "I'm definitely not practicing here after getting beat up by a passing Doram. Remember!";
@@ -260,10 +260,10 @@ tra_fild03,53,140,5	script	Dong#npc15	4_M_CACTUSMAN1,{
 	mes "Aaaah- Stop! Stop! I'm not a monster. Don't attack me.";
 	next;
 	mes "[Dong]";
-	mes "Whew- Thank you. Some people often mistake me for the monster Mukka, but I'm a cactus from a place called RockRidge.";
+	mes "Whew- Thank you. Some people often mistake me for the monster Muka, but I'm a cactus from a place called RockRidge.";
 	next;
 	mes "[Dong]";
-	mes "If you visit RockRidge, you can meet our living, breathing Cacti, the Cactus. Come visit. Hahaha.";
+	mes "If you visit Rock Ridge, you can meet our living, breathing Cacti, the Cactus. Come visit. Hahaha.";
 	close;
 }
 

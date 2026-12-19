@@ -459,3 +459,15 @@ npc/re/merchants/te_merchant.txt
 npc/re/quests/woe_te/te_goditem_alde1.txt
 npc/re/quests/woe_te/te_goditem_prt01.txt
 npc/re/quests/woe_te/te_mission_main.txt
+npc/battleground/tierra/tierra01.txt
+npc/battleground/tierra/tierra02.txt
+npc/battleground/tierra/tierra_enter.txt
+npc/quests/first_class/tu_acolyte.txt
+npc/quests/first_class/tu_archer.txt
+npc/quests/first_class/tu_magician01.txt
+npc/quests/first_class/tu_ma_th01.txt
+npc/quests/first_class/tu_merchant.txt
+npc/quests/first_class/tu_sword.txt
+npc/quests/first_class/tu_thief01.txt
+npc/re/other/TrainingZone123.txt
+npc/re/warps/other/TrainingZone123.txt

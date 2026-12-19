@@ -182,7 +182,7 @@ prt_monk,230,106,3	script	Asthe#tu	1_F_PRIEST,{
 		next;
 		if(select("I came for fun.:Priest Praupin suggested I come here.")==1){
 			mes "[Asthe]";
-			mes "This convent is always quiet and peaceful. Sitting on the benches and feeling the almighty presense all around you is such a relaxing, meditative experience.";
+			mes "This convent is always quiet and peaceful. Sitting on the benches and feeling the almighty presence all around you is such a relaxing, meditative experience.";
 		}
 		else {
 			mes "[Asthe]";
@@ -419,7 +419,7 @@ prt_monk,230,106,3	script	Asthe#tu	1_F_PRIEST,{
 		mes "by visiting Valkyrie in Valhalla. Priests can become ^3131FFHigh Priests^000000 and Monks can become ^3131FFChampions^000000.";
 		next;
 		mes "[Asthe]";
-		mes "Did you undertand all that?";
+		mes "Did you understand all that?";
 		mes "Ho ho ho~ No need to try to remember everything right now. You'll get the hang of it.";
 		tu_acolyte01 = 6;
 		close;
@@ -470,7 +470,7 @@ prt_monk,230,106,3	script	Asthe#tu	1_F_PRIEST,{
 		next;
 		mes "[Asthe]";
 		mes "Oh, yes...!";
-		mes "In the cemetary northwest";
+		mes "In the cemetery northwest";
 		mes "of here, I've been taking care of a lost dog. Right now, it's time to feed him.";
 		next;
 		mes "[Asthe]";
@@ -593,7 +593,7 @@ prt_monk,230,106,3	script	Asthe#tu	1_F_PRIEST,{
 		mes "learn the ^3131FFRuwach^000000 skill.";
 		next;
 		mes "[Asthe]";
-		mes "Ruwach is used to detect ^3131FFhidden enemies^000000. Mages have a similar skill called Sight, but only it can only detect enemies. Ruwach will simultaneously detect and";
+		mes "Ruwach is used to detect ^3131FFhidden enemies^000000. Mages have a similar skill called Sight, but it can only detect enemies. Ruwach will simultaneously detect and";
 		mes "damage hidden enemies.";
 		specialeffect EF_RUWACH;
 		next;
@@ -1084,7 +1084,7 @@ prt_monk,226,257,6	script	Ill Girl#tu	4_F_04,{
 		mes "on her back and perform";
 		mes "a holy spell...^000000";
 		next;
-		switch(select("Heal!:Blessing!:Cure!:Recovery!:Signum Crucis!:B.S Sacramenti!")){
+		switch(select("Heal!:Blessing!:Cure!:Status Recovery!:Signum Crucis!:B.S. Sacramenti!")){
 		case 1:
 			mes "["+strcharinfo(0)+"]";
 			mes "H...";
@@ -1522,7 +1522,7 @@ prt_monk,153,210,3	script	Cleope Verce	4_F_SISTER,{
 					mes "fight with ^3131FFgun shooting ghosts!^000000 Sure, they were scary, but beating them was a piece of cake if you have Pneuma!";
 					break;
 				case 4:
-					mes "beat up those ^3131FFarrow shooting devils^000000 almost everyday in the castle west of Geffen. Boy, was there a lot of them back then.";
+					mes "beat up those ^3131FFarrow shooting devils^000000 almost every day in the castle west of Geffen. Boy, was there a lot of them back then.";
 					break;
 				case 5:
 					mes "battle these really ^3131FFfat pigs^000000. They were pretty strong, so they always gave me a hard time.";
@@ -1668,18 +1668,18 @@ prt_monk,223,123,3	script	Eavesdrop#tu	HIDDEN_NPC,{
 		mes "[Voices from Window]";
 		mes "^A68064Yes...";
 		mes "That may be why his";
-		mes "highness, King Tristam III,";
+		mes "highness, King Tristan III,";
 		mes "and his courtiers have been";
 		mes "acting strangely lately...^000000";
 		next;
 		mes "[Voices from Window]";
 		mes "^A68064You see...";
-		mes "Yormungard is";
+		mes "Jormungand is";
 		mes "said to have cursed";
 		mes "the Gaebolg family when Rune-Midgarts was first established.^000000";
 		next;
 		mes "[Voices from Window]";
-		mes "^CD6600Yormungard?!";
+		mes "^CD6600Jormungand?!";
 		mes "How can we hope";
 		mes "to combat its magic?";
 		mes "Not even the Asgardians";
@@ -1718,10 +1718,10 @@ prt_monk,223,123,3	script	Eavesdrop#tu	HIDDEN_NPC,{
 		next;
 		mes "[Voices from Window]";
 		mes "^A68064 They haven't determined";
-		mes "the exact reason of the death yet. But the court officials want us to see if we can undo Yormungard's curse once and for all.^000000";
+		mes "the exact reason of the death yet. But the court officials want us to see if we can undo Jormungand's curse once and for all.^000000";
 		next;
 		mes "[Voices from Window]";
-		mes "^CD6600Yormungard's curse?";
+		mes "^CD6600Jormungand's curse?";
 		mes "Is it possible to remove it after so many years? Such ancient";
 		mes "magic may be too powerful for";
 		mes "any of us in the Church...^000000";

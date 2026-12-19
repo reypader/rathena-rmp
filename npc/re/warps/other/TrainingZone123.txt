@@ -119,13 +119,13 @@ OnTouch:
 		.@menu$[2] = "¢ºEnter 1/100 Training Ground";
 		break;
 	case 2:
-		.@menu$[0] = "¢ºEnter Basic Training Grounds";
+		.@menu$[0] = "¢ºEnter Basic Training Ground";
 		.@menu$[1] = "";
-		.@menu$[2] = "¢ºEnter 1/100 Training Grounds";
+		.@menu$[2] = "¢ºEnter 1/100 Training Ground";
 		break;
 	case 3:
-		.@menu$[0] = "¢ºEnter Basic Training Grounds";
-		.@menu$[1] = "¢ºEnter 1/10 Training Grounds";
+		.@menu$[0] = "¢ºEnter Basic Training Ground";
+		.@menu$[1] = "¢ºEnter 1/10 Training Ground";
 		.@menu$[2] = "";
 		break;
 	}

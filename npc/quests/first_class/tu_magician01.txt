@@ -103,7 +103,7 @@ geffen,67,180,4	script	New Mage Manager#M	8_F,{
 		mes "elements in battle. These are";
 		mes "^ff0000Fire^000000, ^5C4033Earth^000000, ^93DB70Wind^000000, ^0000FFWater^000000.";
 		mes "We also have access to spells";
-		mes "to spells with the ^CFB53BGhost^000000 property.";
+		mes "with the ^CFB53BGhost^000000 property.";
 		next;
 		mes "[Mana]";
 		mes "Now, when an enemy has";
@@ -280,7 +280,7 @@ geffen,67,180,4	script	New Mage Manager#M	8_F,{
 				mes "Just so you know,";
 				mes "the ^93DB70Wind^000000 property skills";
 				mes "that we Mages can use are";
-				mes "Lighning Bolt and Thunder Storm.";
+				mes "Lightning Bolt and Thunderstorm.";
 				.@eread_3 = 1;
 				break;
 			case 4:
@@ -340,7 +340,7 @@ geffen,67,180,4	script	New Mage Manager#M	8_F,{
 				mes "Now, the Safety Wall spell";
 				mes "is sort of a Ghost property";
 				mes "skill, but it's hard to classify. Casting Safety Wall creates";
-				mes "a barrier than protects against";
+				mes "a barrier that protects against";
 				mes "close range physical attacks.";
 				next;
 				mes "[Mana]";
@@ -439,7 +439,7 @@ geffen,67,180,4	script	New Mage Manager#M	8_F,{
 		mes "[Mana]";
 		mes "If you head west from";
 		mes "here, you'll find a big bridge";
-		mes "bridge where you can encounter";
+		mes "where you can encounter";
 		mes "these monsters called Pupa.";
 		mes "Pupa don't move and can't";
 		mes "attack to save their lives.";
@@ -629,7 +629,7 @@ geffen,67,180,4	script	New Mage Manager#M	8_F,{
 				next;
 				mes "[Mana]";
 				mes "So if you can use";
-				mes "Fire Well strategically";
+				mes "Fire Wall strategically";
 				mes "and effectively, it can";
 				mes "be a very powerful skill~";
 				.@skill_e6 = 1;

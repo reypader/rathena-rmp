@@ -224,7 +224,7 @@ payon_in02,54,13,3	script	Master Kavaruk	1_M_JOBTESTER,{
 			mes "[Master Kavaruk]";
 			mes "...But I don't seem to see";
 			mes "any of them around here right now. They never seem to remain in one";
-			mes "place for very long. Still, I'm sure of them will turn up here";
+			mes "place for very long. Still, I'm sure one of them will turn up here";
 			mes "one of these days.";
 		}
 		else if (BaseJob == Job_Bard){
@@ -246,7 +246,7 @@ payon_in02,54,13,3	script	Master Kavaruk	1_M_JOBTESTER,{
 			if(tu_archer02 == 0){
 				mes "Oh, it's a good thing";
 				mes "you're here, "+strcharinfo(0)+".";
-				mes "I've just received request for support from the Alchemist";
+				mes "I've just received a request for support from the Alchemist";
 				mes "Guild in Al De Baran.";
 				next;
 				mes "[Master Kavaruk]";
@@ -525,7 +525,7 @@ pay_arche,103,165,5	script	Reidin Corse#tu	4_M_REIDIN_KURS,{
 				mes "Now, open your Skill Window (Alt+S). You oughta be able to see two skills: ^FF0000Owl's Eye^000000 and ^FF0000Double Strafe^000000. First, I'll talk about Owl's Eye.";
 				next;
 				mes "[Reidin Corse]";
-				mes "We Archers need to be able to preceive the movements of our targets from far away. Now, even during the night, nothing can escape the eyes of an owl.";
+				mes "We Archers need to be able to perceive the movements of our targets from far away. Now, even during the night, nothing can escape the eyes of an owl.";
 				next;
 				mes "[Reidin Corse]";
 				mes "So we gotta train our vision so that we see the way owls do. Now";
@@ -713,17 +713,17 @@ pay_arche,103,165,5	script	Reidin Corse#tu	4_M_REIDIN_KURS,{
 			mes "[Reidin Corse]";
 			mes "Now for your";
 			mes "second assignment!";
-			mes "Go hunt Mandagora!";
-			mes "Mandagora don't move,";
+			mes "Go hunt Mandragora!";
+			mes "Mandragora don't move,";
 			mes "so they're perfect for target";
 			mes "practice from a distance!";
 			next;
 			.@eagle = getskilllv("AC_VULTURE");
 			if(.@eagle < 3){
 				if (checkre(0))
-					mes "Alright, Mandagora usually live around Geffen. I can send you to Geffen, so just travel north from there to find";
+					mes "Alright, Mandragora usually live around Geffen. I can send you to Geffen, so just travel north from there to find";
 				else
-					mes "Alright, Mandagora usually live around Mt. Mjolnir. I can send you to Prontera, so just travel north, then east from there to find";
+					mes "Alright, Mandragora usually live around Mt. Mjolnir. I can send you to Prontera, so just travel north, then east from there to find";
 				mes "some of them.";
 				next;
 				mes "[Reidin Corse]";
@@ -736,7 +736,7 @@ pay_arche,103,165,5	script	Reidin Corse#tu	4_M_REIDIN_KURS,{
 				} else {
 					next;
 					mes "[Reidin Corse]";
-					mes "Here's a little something to encourage you. Since Mandagora are Earth property monsters, these Fire Arrows will work really well.";
+					mes "Here's a little something to encourage you. Since Mandragora are Earth property monsters, these Fire Arrows will work really well.";
 					tu_archer01 = 8;
 					getitem 1752,300; //Fire_Arrow
 				}
@@ -780,9 +780,9 @@ pay_arche,103,165,5	script	Reidin Corse#tu	4_M_REIDIN_KURS,{
 			.@eagle = getskilllv("AC_VULTURE");
 			if(.@eagle < 3){
 				if (checkre(0))
-					mes "Mandagora lives in the area north of Geffen. Learn up to Level 3 Vulture's Eye and get acquainted with your attack range.";
+					mes "Mandragora lives in the area north of Geffen. Learn up to Level 3 Vulture's Eye and get acquainted with your attack range.";
 				else
-					mes "Mandagora lives in the area north and east of Prontera. Learn up to Level 3 Vulture's Eye and get acquainted with your attack range.";
+					mes "Mandragora lives in the area north and east of Prontera. Learn up to Level 3 Vulture's Eye and get acquainted with your attack range.";
 				next;
 				mes "[Reidin Corse]";
 				mes "Okay...";
@@ -1057,7 +1057,7 @@ pay_arche,103,165,5	script	Reidin Corse#tu	4_M_REIDIN_KURS,{
 					mes "Um, sure. But";
 					mes "there's no reason to";
 					mes "get so nervous, even if";
-					mes "this my final exam for you.";
+					mes "this is my final exam for you.";
 					close;
 				}
 			}
@@ -1089,7 +1089,7 @@ pay_arche,103,165,5	script	Reidin Corse#tu	4_M_REIDIN_KURS,{
 			emotion ET_SMILE;
 			next;
 			mes "[Reidin Corse]";
-			mes "Well, if you talk to him, Master Kavaruk might have something for you to do. He happens to have me running around to doing errands";
+			mes "Well, if you talk to him, Master Kavaruk might have something for you to do. He happens to have me running around doing errands";
 			mes "for him too. That creep!";
 			emotion ET_HNG;
 			next;
@@ -1148,7 +1148,7 @@ pay_arche,103,165,5	script	Reidin Corse#tu	4_M_REIDIN_KURS,{
 	emotion ET_MONEY;
 	mes "[Reidin Corse]";
 	mes "Join right now";
-	mes "for a one time fee of only ^3131FF1,000,000, zeny^000000! Hurry and join the Icarus Guild while";
+	mes "for a one time fee of only ^3131FF1,000,000 zeny^000000! Hurry and join the Icarus Guild while";
 	mes "this offer still lasts!";
 	next;
 	emotion ET_HNG, getnpcid(0, "Arpesto");
@@ -1414,7 +1414,7 @@ pay_arche,76,135,3	script	#Target	HIDDEN_NPC,{ end; }
 				mes "[Acolyte]";
 				mes "Wow!";
 				mes "Thank you, thank you!";
-				mes "I''ll try my very best!";
+				mes "I'll try my very best!";
 				tu_archer01 = 15;
 				close;
 			case 2:
@@ -1493,7 +1493,7 @@ pay_arche,76,135,3	script	#Target	HIDDEN_NPC,{ end; }
 			mes "[Acolyte]";
 			mes "Reidin Corse?";
 			mes "I can't believe";
-			mes "I feel asleep fo--";
+			mes "I fell asleep fo--";
 			mes "^666666Zzzzzzz...^000000";
 			next;
 			mes "[Acolyte]";
@@ -1650,7 +1650,7 @@ prontera,126,335,5	script	Arthail	1_M_BARD,{
 			mes "Rune-Midgarts Kingdom, there's supposed to be a fountain in the central plaza. Everyone seems to stop and chat over there.";
 			next;
 			mes "[Arthail]";
-			mes "However, I have a fear of other people and I can't bring myself to go near the crowds of people there. It's embarassing for me to admit this as a Bard...";
+			mes "However, I have a fear of other people and I can't bring myself to go near the crowds of people there. It's embarrassing for me to admit this as a Bard...";
 			next;
 			mes "[Arthail]";
 			mes "Would you please go and see if there's any news being spread around in that area for me?";
@@ -1659,7 +1659,7 @@ prontera,126,335,5	script	Arthail	1_M_BARD,{
 	}
 	else if(tu_archer02 == 3){
 		mes "I'm ashamed to ask,";
-		mes "but would you go the fountain in Prontera's central plaza and see";
+		mes "but would you go to the fountain in Prontera's central plaza and see";
 		mes "if there's any news?";
 	}
 	else if(tu_archer02 == 4){

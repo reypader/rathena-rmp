@@ -86,7 +86,7 @@ moc_ruins,66,164,4	script	Thief Trainer#T	4_M_02,{
 				mes "You musta skipped the Novice Training Grounds altogether! Not that I blame you though. Anyway, it's ^2F4F2FSTR^000000 that increases your attack damage, got it?";
 				next;
 				mes "[Yierhan]";
-				mes "So if you're feeling like the damage you're making is pretty weak, you might want more stat points in ^2F4F2FSTR^000000. How high your raise your own STR is really up to you.";
+				mes "So if you're feeling like the damage you're making is pretty weak, you might want more stat points in ^2F4F2FSTR^000000. How high you raise your own STR is really up to you.";
 				getexp 200,100;
 				break;
 			case 2:
@@ -96,7 +96,7 @@ moc_ruins,66,164,4	script	Thief Trainer#T	4_M_02,{
 				mes "your Max Weight Limit too.";
 				next;
 				mes "[Yierhan]";
-				mes "So if you're feeling like the damage you're making is pretty weak, you might want more stat points in ^2F4F2FSTR^000000. How high your raise your own STR is really up to you.";
+				mes "So if you're feeling like the damage you're making is pretty weak, you might want more stat points in ^2F4F2FSTR^000000. How high you raise your own STR is really up to you.";
 				next;
 				mes "[Yierhan]";
 				mes "Sure, ^23238EDEX^000000 and LUK can";
@@ -113,7 +113,7 @@ moc_ruins,66,164,4	script	Thief Trainer#T	4_M_02,{
 				mes "You musta skipped the Novice Training Grounds altogether! Not that I blame you though. Anyway, it's ^2F4F2FSTR^000000 that increases your attack damage, got it?";
 				next;
 				mes "[Yierhan]";
-				mes "So if you're feeling like the damage you're making is pretty weak, you might want more stat points in ^2F4F2FSTR^000000. How high your raise your own STR is really up to you.";
+				mes "So if you're feeling like the damage you're making is pretty weak, you might want more stat points in ^2F4F2FSTR^000000. How high you raise your own STR is really up to you.";
 				getexp 200,100;
 			}
 			tu_thief01 = 1;
@@ -159,11 +159,11 @@ moc_ruins,66,164,4	script	Thief Trainer#T	4_M_02,{
 			if(.@chk_th_skill2 > 0){
 				mes "[Yierhan]";
 				mes "Let's see...";
-				mes "Level "+.@chk_th_skill2+" Increase Dodge?";
+				mes "Level "+.@chk_th_skill2+" Improve Dodge?";
 				mes "That increases your Flee Rate, meaning you've got a better chance of dodging attacks from your enemies.";
 				next;
 				mes "[Yierhan]";
-				mes "Just like the Double Attack skill, Increase Dodge is a Passive skill. It won't use SP and it's always in";
+				mes "Just like the Double Attack skill, Improve Dodge is a Passive skill. It won't use SP and it's always in";
 				mes "effect. If you don't like to bruise, this is your skill.";
 				next;
 			}
@@ -239,7 +239,7 @@ moc_ruins,66,164,4	script	Thief Trainer#T	4_M_02,{
 			mes "already know?";
 			while(1){
 				next;
-				switch(select("Double Attack:Increase Dodge:Steal:Hiding:Envenom:Detoxify:I know enough.")) {
+				switch(select("Double Attack:Improve Dodge:Steal:Hiding:Envenom:Detoxify:I know enough.")) {
 				case 1:
 					mes "[Yierhan]";
 					mes "Just like its name,";
@@ -251,7 +251,7 @@ moc_ruins,66,164,4	script	Thief Trainer#T	4_M_02,{
 					break;
 				case 2:
 					mes "[Yierhan]";
-					mes "Increase Dodge";
+					mes "Improve Dodge";
 					mes "gives a nice boost";
 					mes "to your Flee Rate that";
 					mes "the other jobs don't offer.";
@@ -259,7 +259,7 @@ moc_ruins,66,164,4	script	Thief Trainer#T	4_M_02,{
 					mes "can avoid them altogether?";
 					next;
 					mes "[Yierhan]";
-					mes "Just like the Double Attack skill, Increase Dodge is a Passive skill. It won't use SP and it's always in";
+					mes "Just like the Double Attack skill, Improve Dodge is a Passive skill. It won't use SP and it's always in";
 					mes "effect. If you don't like to bruise, this is your skill.";
 					.@read_f = 1;
 					break;
@@ -374,7 +374,7 @@ moc_ruins,66,164,4	script	Thief Trainer#T	4_M_02,{
 						mes "Well, I didn't really";
 						mes "wanna tell you this, on";
 						mes "account of you bein' a brand";
-						mes "brand new Thief and all, but...";
+						mes "new Thief and all, but...";
 						next;
 						mes "[Yierhan]";
 						mes "There was this";
@@ -481,7 +481,7 @@ moc_ruins,66,164,4	script	Thief Trainer#T	4_M_02,{
 			mes "Hey, if you do";
 			mes "decide to check it";
 			mes "out, be real careful";
-			mes "other there, okay?";
+			mes "out there, okay?";
 			tu_thief01 = 8;
 			getexp 200,100;
 			specialeffect2 EF_HIT5;

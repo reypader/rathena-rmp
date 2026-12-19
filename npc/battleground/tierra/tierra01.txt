@@ -474,7 +474,7 @@ bat_a01,170,121,5	script	Croix Blacksmith#bat_a01	851,{
 				mes "You don't have enough Stones!";
 				next;
 				mes "[Croix Blacksmith]";
-				mes "^3131FFWe need 50 Stone.^000000";
+				mes "^3131FFWe need 50 Stones.^000000";
 				mes "We are busy, so please hurry.";
 				close;
 			}
