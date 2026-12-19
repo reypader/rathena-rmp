@@ -25,7 +25,7 @@ xmas,162,209,5	script	Aspiring Wanderer, Soy	714,{
 		mes "My heart is beating so fast. Ahhh~";
 		next;
 		mes "[Mimi]";
-		mes "Why is you face so flushed? Ha ha ha.";
+		mes "Why is your face so flushed? Ha ha ha.";
 		next;
 		mes "[Soy]";
 		mes "Don't make fun of me Mimi~";
@@ -104,7 +104,7 @@ xmas,162,209,5	script	Aspiring Wanderer, Soy	714,{
 	} else {
 		if (strnpcinfo(0) == "Aspiring Wanderer, Soy") {
 			mes "[Soy]";
-			mes "I want to become an famous Wanderer too, Mimi.";
+			mes "I want to become a famous Wanderer too, Mimi.";
 		} else {
 			mes "[Mimi]";
 			mes "Not sure if I'm greedy, but I need to learn all Dancer and Gypsy skills before I can become a Wanderer.";
@@ -373,7 +373,7 @@ comodo,140,86,5	script	Cheerless Maestro	479,{
 		mes "[" + strcharinfo(0) + "]";
 		mes "(Would it be possible for me to make him tell me what happened with Nollio?)";
 		next;
-		switch(select("Use Dazzler:Use Lullaby:Use Lucky Luck")) {
+		switch(select("Use Dazzler:Use Lullaby:Use Lady Luck")) {
 		case 1:
 			if (getskilllv("DC_UGLYDANCE") == 5 || rand(100) >= 80) {
 				mes "- You get closer to Song's ear. -";
@@ -455,7 +455,7 @@ comodo,140,86,5	script	Cheerless Maestro	479,{
 			next;
 			emotion ET_BEST, playerattached();
 			mes "[" + strcharinfo(0) + "]";
-			mes "Oh... When I hear Guitar Song's performance for the first time I has a crush on you immediately.";
+			mes "Oh... When I hear Guitar Song's performance for the first time I had a crush on you immediately.";
 			next;
 			mes "[" + strcharinfo(0) + "]";
 			mes "It felt like hearing mommy's lullaby~ It was so beautiful and moving... You are the best artist of our time.";
@@ -505,7 +505,7 @@ comodo,140,86,5	script	Cheerless Maestro	479,{
 		mes "[Guitar Song]";
 		mes "It's all because of Dancer Kim!";
 		mes "One day, she suddenly got mad and told me that she would quit <Nollio>!";
-		mes "I was also tired of here unpredictable feelings, too!";
+		mes "I was also tired of her unpredictable feelings, too!";
 		next;
 		mes "[Guitar Song]";
 		mes "Pshaw.";
@@ -593,7 +593,7 @@ hu_in01,305,251,5	script	Vacant Looking Lady#wnd	879,{
 		next;
 		select("You can tell me everything.");
 		mes "[Vacant Looking Lady]";
-		mes "When Wanderers and Maestro's get together, their abilities become stronger.";
+		mes "When Wanderers and Maestros get together, their abilities become stronger.";
 		next;
 		mes "[Vacant Looking Lady]";
 		mes "So when they travel, they often get together and perform duets.";
@@ -612,7 +612,7 @@ hu_in01,305,251,5	script	Vacant Looking Lady#wnd	879,{
 		next;
 		select("What happened next?");
 		mes "[Vacant Looking Lady]";
-		mes "The following morning, I woke up and washed my fave and was looking for something to eat in my room..";
+		mes "The following morning, I woke up and washed my face and was looking for something to eat in my room..";
 		next;
 		emotion ET_HUK;
 		mes "[Vacant Looking Lady]";
@@ -704,7 +704,7 @@ hu_in01,305,251,5	script	Vacant Looking Lady#wnd	879,{
 		next;
 		mes "[" + strcharinfo(0) + "]";
 		mes "Exercise is the best way!";
-		mes "If you work hard, your bossy will be lighter than before!";
+		mes "If you work hard, your body will be lighter than before!";
 		next;
 		mes "[Dancer Kim]";
 		mes "But I get tired and give up easily.";
@@ -966,7 +966,7 @@ xmas,147,135,5	script	Dancer Kim#xmas	485,{
 		mes "Yayyyy~";
 		next;
 		mes "[Dancer Kim]";
-		mes "In fact, this wonderfull performance would have been cancelled because of my carelessness.";
+		mes "In fact, this wonderful performance would have been cancelled because of my carelessness.";
 		next;
 		mes "[Guitar Song]";
 		mes "I unintentionally made her upset.";

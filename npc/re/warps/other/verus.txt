@@ -131,7 +131,7 @@ OnTouch:
 	if (.@cooldown_status_day[0] == 0 && .@cooldown_status_day[1] == 0 && .@cooldown_status_day[2] == 0 && .@cooldown_status_day[3] == 0 && .@cooldown_status_day[4] == 0) {
 		emotion 24, getnpcid(0, "Mechanician Mugeosi#EP15.2MR");
 		mes "[Mechanician Mugeosi]";
-		mes "Ah! You're the adventurer send to deliver air cleaners. You are at the right place. Come this way.";
+		mes "Ah! You're the adventurer sent to deliver air cleaners. You are at the right place. Come this way.";
 		close;
 	}
 	warp "un_bk_q",21,276;

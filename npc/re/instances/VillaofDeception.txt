@@ -39,7 +39,7 @@ wolfvill,79,260,4	script(CLOAKED)	Aira#con	4_M_BRZ_JACI,{
 		close;
 	}
 	mes "[Aira]";
-	mes "" + strcharinfo(0) + "Thanks to Mr. I arrived safely in the village.";
+	mes "Thanks to " + strcharinfo(0) + ", I arrived safely in the village.";
 	mes "But it seems that something has been revived in the villa. I think I need to get help one more time.";
 	next;
 	.@md_name_normal$ = "Villa of Deception";
@@ -760,7 +760,7 @@ OnMove:
 	'freyja_gid = $@mobid[0];
 	donpcevent instance_npcname("#advs_boss_relieve") + "::OnStart";
 	sleep 3000;
-	mapannounce 'map_advs$, "Tip: Twisted God Freyja is weaken as it get closer to the chandelier.", bc_map, 0xFFCC;
+	mapannounce 'map_advs$, "Tip: Twisted God Freyja is weakened as it gets closer to the chandelier.", bc_map, 0xFFCC;
 	if ('advs_difficult == 1)
 		sleep 8000;
 	else
@@ -867,7 +867,7 @@ OnStop:
 
 // stop the circles from moving
 1@advs,108,358,4	script	#b_sw1	4_ENERGY_YELLOW,2,2,{
-	mes "Ddispel the circle ^ff0000requires your health and mana.^000000 During the process, you ^ff0000becomes immobile and defenseless.^000000 Are you sure you want to start dispelling?";
+	mes "Dispel the circle ^ff0000requires your health and mana.^000000 During the process, you ^ff0000becomes immobile and defenseless.^000000 Are you sure you want to start dispelling?";
 	next;
 	if (select( "Cancel", "Proceed" ) == 1)
 		end;
@@ -930,11 +930,11 @@ OnTouch:	// effect ?
 	.@is_hard = (instance_live_info(ILI_NAME) == "Villa of Deception Advanced");
 	if (isbegin_quest(12520) == 1 && !.@is_hard || isbegin_quest(12521) == 1 && .@is_hard) {
 		if (checkweight(1000405,10, 1000471,1) == 0) {
-			mes "- Wait a minute !! -";
+			mes "- Wait a minute!! -";
 			mes "- Currently you're carrying -";
 			mes "- too many items with you. -";
 			mes "- Please try again -";
-			mes "- after you loose some weight. -";
+			mes "- after you lose some weight. -";
 			close;
 		}
 		mes "^0000ffFound something in a bright glowing halo.^000000";

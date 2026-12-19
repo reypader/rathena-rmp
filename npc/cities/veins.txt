@@ -174,14 +174,14 @@ veins,333,318,3	script	Towner#ve7	940,{
 	mes "isolated, dreary town?";
 	mes "Shouldn't you be looking";
 	mes "for adventures? Take it from";
-	mes "me, this place if bo-ring.";
+	mes "me, this place is bo-ring.";
 	close;
 }
 
 veins,218,323,1	script	Towner#ve8	945,{
 	mes "[Towner]";
 	mes "Whoa, it's been a while";
-	mes "seen I've seen tourists";
+	mes "since I've seen tourists";
 	mes "in town. You might think";
 	mes "there's nothing here, but";
 	mes "take a closer look. You";
@@ -194,7 +194,7 @@ veins,218,323,1	script	Towner#ve8	945,{
 	mes "If you give it a chance, I'm";
 	mes "sure you'll find something";
 	mes "to like about this town.";
-	mes "and try to find things that mind interest you?";
+	mes "and try to find things that might interest you?";
 	next;
 	mes "[Towner]";
 	mes "What do I mean by ''a";
@@ -681,7 +681,7 @@ ve_in,190,215,3	script	Towner#ve22	946,{
 	mes "have here are all buff and";
 	mes "tough to protect us.";
 	next;
-	mes "[Town]";
+	mes "[Towner]";
 	mes "They may not be beautiful,";
 	mes "but they have kind and";
 	mes "gentle hearts. It's a pity";

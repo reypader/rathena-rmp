@@ -193,18 +193,18 @@ OnTouch:
 	if ('water_garden == 1) {
 		mes "[Hetilla]";
 		mes " Guests, welcome to the water garden,";
-		mes "Are you going to see Papilla? Papilla's been very sensitive about the intruders lately...";
-		npctalk "Guests, welcome to the water garden. Are you going to see Papilla? Papilla's been very sensitive about the intruders lately...";
+		mes "Are you going to see Papila? Papila's been very sensitive about the intruders lately...";
+		npctalk "Guests, welcome to the water garden. Are you going to see Papila? Papila's been very sensitive about the intruders lately...";
 		next;
 		mes "[Hetilla]";
-		mes "Papillas are playing around here and there.";
+		mes "Papilas are playing around here and there.";
 		mes "They use psychedelic materials from their wings to make short distance movements or use a dangerous magic over them.";
-		npctalk "Papillas are playing around here and there. They use psychedelic materials from their wings to make short distance movements or use a dangerous magic over them.";
+		npctalk "Papilas are playing around here and there. They use psychedelic materials from their wings to make short distance movements or use a dangerous magic over them.";
 		next;
 		mes "[Hetilla]";
-		mes "I warned you on advanced, but be careful.";
+		mes "I warned you in advance, but be careful.";
 		mes "Pruning all overgrown plants and animals opens the door to the next area at 3 o'clock.";
-		npctalk "I warned you on advanced, but be careful. Pruning all overgrown plants and animals opens the door to the next area at 3 o'clock.";
+		npctalk "I warned you in advance, but be careful. Pruning all overgrown plants and animals opens the door to the next area at 3 o'clock.";
 		close2;
 		if ('water_garden == 1) {
 			'water_garden = 2;
@@ -319,7 +319,7 @@ OnStart:
 	initnpctimer;
 	end;
 OnTimer2000:
-	mapannounce 'map_ghg$, "The magic of the Papilla's has activated. Be careful!", bc_map, 0xFFFF99;
+	mapannounce 'map_ghg$, "The magic of the Papila's has activated. Be careful!", bc_map, 0xFFFF99;
 	end;
 OnTimer4000:
 	callsub( S_Spawn, 240,73,20676,9 );
@@ -360,12 +360,12 @@ OnMobDead:
 1@ghg,316,69,3	script(DISABLED)	Gardener#ghg_g2	4_EP17_SCISSORE,{
 	if ('water_garden == 3) {
 		mes "[Juventus]";
-		mes "Be careful, Papillas' and other type of Papillas seems to be wandering around.";
-		npctalk "Be careful, Papillas' and other type of Papillas seems to be wandering around.";
+		mes "Be careful, Papilas' and other type of Papilas seems to be wandering around.";
+		npctalk "Be careful, Papilas' and other type of Papilas seems to be wandering around.";
 		next;
 		mes "[Juventus]";
-		mes "The attack range varies depending on the color of the Papilla.";
-		npctalk "The attack range varies depending on the color of the Papilla.";
+		mes "The attack range varies depending on the color of the Papila.";
+		npctalk "The attack range varies depending on the color of the Papila.";
 		next;
 		mes "[Juventus]";
 		mes "Also some of the gardeners were destroyed by the intruders.";
@@ -387,7 +387,7 @@ OnMobDead:
 		mes "If the gardeners ever attack the guest, they're all broken gardeners, so don't hesitate to take it down.";
 		close;
 	}
-	npctalk "The obstructions is now gone, you can not move to the next area.";
+	npctalk "The obstructions is now gone, you can now move to the next area.";
 	end;
 }
 
@@ -462,7 +462,7 @@ OnStart:
 	deletearray 'gid_area_2;
 	deletearray 'type_area_2;
 
-	mapannounce 'map_ghg$, "The Papilla's has returned!", bc_map, 0xFFFF99;
+	mapannounce 'map_ghg$, "The Papila's has returned!", bc_map, 0xFFFF99;
 
 	setarray .@xy[0],
 		320,91,325,91,330,91,335,91,340,91,345,91,
@@ -478,9 +478,9 @@ OnStart:
 	for ( .@i = 0; .@i < 3; ++.@i ) {
 		.@r = rand( .@size ) * 2;
 		if (rand(2))	// (red) Cross Pattern
-			monster 'map_ghg$,.@xy[.@r],.@xy[.@r+1],"Papilla",20673,1, .@event$;
+			monster 'map_ghg$,.@xy[.@r],.@xy[.@r+1],"Papila Ruba",20673,1, .@event$;
 		else	// (blue) Diagonal Pattern
-			monster 'map_ghg$,.@xy[.@r],.@xy[.@r+1],"Papilla",20676,1, .@event$;
+			monster 'map_ghg$,.@xy[.@r],.@xy[.@r+1],"Papila Cae",20676,1, .@event$;
 		'gid_area_2[.@i] = $@mobid[0];
 		deletearray .@xy[.@r],2;
 		.@size -= 2;
@@ -769,7 +769,7 @@ OnTouch_:
 	npctalk "Next garden... portal creation complete... Move into the 12 o'clock direction... to use... Thank you...";
 	next;
 	mes "[Higel]";
-	mes "After the move... Papilla in the maze... Please prune all of them.";
+	mes "After the move... Papila in the maze... Please prune all of them.";
 	close2;
 	if ('water_garden == 6) {
 		// note: mobs from traps are not killed
@@ -876,16 +876,16 @@ OnMobDead:
 1@ghg,186,287,3	script(DISABLED)	Gardener#ghg_gb	4_EP17_SCISSORE,{
 	if ('water_garden == 8) {
 		mes "[Velkina]";
-		mes "If a Papilla shows up during the battle, make it follow you to the pillar of the same color.";
+		mes "If a Papila shows up during the battle, make it follow you to the pillar of the same color.";
 		next;
 		mes "[Velkina]";
-		mes "If the Papilla touches the light, it will take damage and die.";
+		mes "If the Papila touches the light, it will take damage and die.";
 		next;
 		mes "[Velkina]";
-		mes "If you can safely stop Silva Papilla, we will handle the rest!";
+		mes "If you can safely stop Silva Papilia, we will handle the rest!";
 		next;
 		mes "[Velkina]";
-		mes "Then, I'll burn the incense that calls out Silva Papilla...";
+		mes "Then, I'll burn the incense that calls out Silva Papilia...";
 		close2;
 		if ('water_garden == 8) {
 			'water_garden = 9;
@@ -917,8 +917,8 @@ OnSlave:
 	'red = rand(1,3);
 	'blue = rand(1,3);
 	.@event$ = instance_npcname("#172_wg_boss") + "::OnMobDead";
-	monster 'map_ghg$,182,286,"Papilla Ruba",(20671+'mode),1, .@event$;
-	monster 'map_ghg$,182,286,"Papilla Cae",(20674+'mode),1, .@event$;
+	monster 'map_ghg$,182,286,"Papila Ruba",(20671+'mode),1, .@event$;
+	monster 'map_ghg$,182,286,"Papila Cae",(20674+'mode),1, .@event$;
 	enablenpc instance_npcname("#blue" + 'blue + "ghg");
 	enablenpc instance_npcname("#red" + 'red + "ghg");
 	sleep 15000;
@@ -1015,7 +1015,7 @@ OnTouchNPC:
 		mes "You didn't forget your request from Seiyu, and came in here, right?";
 		next;
 		mes "[Velkina]";
-		mes "Don't forget to go out and talk to Seiyu to ^0000CDReceive your rewards^000000 from todays work.";
+		mes "Don't forget to go out and talk to Seiyu to ^0000CDReceive your rewards^000000 from today's work.";
 		next;
 		mes "[Velkina]";
 		mes "Then, I'll show you the way outside again!";

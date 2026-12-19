@@ -477,3 +477,16 @@ npc/other/turbo_track.txt
 npc/quests/quests_umbala.txt
 npc/re/guides/guides_umbala.txt
 npc/re/instances/TwilightGarden.txt
+npc/cities/veins.txt
+npc/jobs/2-1a/WhiteSmith.txt
+npc/merchants/wander_pet_food.txt
+npc/quests/quests_veins.txt
+npc/re/guides/guides_veins.txt
+npc/re/instances/VillaofDeception.txt
+npc/re/instances/VillaofHighPriest.txt
+npc/re/instances/WaterGarden.txt
+npc/re/instances/WeekendDungeon.txt
+npc/re/instances/WernerLaboratoryCentralRoom.txt
+npc/re/jobs/3-1/warlock.txt
+npc/re/jobs/3-2/wanderer.txt
+npc/re/warps/other/verus.txt

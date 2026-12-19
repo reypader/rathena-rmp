@@ -296,7 +296,7 @@ spl_in02,77,107,5	script	Assistant#Warlock1	446,{
 		mes "This combined stone is formed differently according to the raw materials and the way of treating it.";
 		next;
 		mes "[Yoop]";
-		mes "But most of stones are quite similar!";
+		mes "But most of the stones are quite similar!";
 		mes "We can't differentiate them easily.";
 		next;
 		mes "[Yoop]";
@@ -403,7 +403,7 @@ spl_in02,60,231,5	script	Yoop#Warlock	446,{
 			case 2:
 				if ((isequipped(2796) == 0 && countitem(2796) == 0) || (isequipped(2797) == 0 && countitem(2797) == 0)) {
 					if (countitem(732) > 0) {
-						switch(select("Give 3 carat diamond.:Just quit it.")) {
+						switch(select("Give 3carat Diamond.:Just quit it.")) {
 						case 1:
 							mes "[Yoop]";
 							mes "I will overlook your fault.";
@@ -423,7 +423,7 @@ spl_in02,60,231,5	script	Yoop#Warlock	446,{
 					mes "[Yoop]";
 					mes "How can you can say that?";
 					mes "^000077Just apologize^000000!";
-					mes "I guess I could give you more stones if you give me say a 3 carat diamond...";
+					mes "I guess I could give you more stones if you give me say a 3carat Diamond...";
 					close;
 				}
 				mes "[Yoop]";
@@ -453,7 +453,7 @@ spl_in02,60,231,5	script	Yoop#Warlock	446,{
 		mes "I'm studying to better myself.";
 		next;
 		mes "[Yoop]";
-		mes "If am inside of 'the room of time and magic', I will catch up with your power!";
+		mes "If I am inside of 'the room of time and magic', I will catch up with your power!";
 		mes "Hahahaha...";
 		close;
 	}
@@ -473,7 +473,7 @@ spl_in02,84,103,3	script	Assistant#Warlock2	439,{
 		close;
 	} else if (job_wl == 6) {
 		if (checkweight(1201,1) == 0 || MaxWeight - Weight < 3500) {
-			mes "You're carring out too many items.";
+			mes "You're carrying out too many items.";
 			mes "You'd better minimize your weight.";
 			close;
 		}
@@ -499,7 +499,7 @@ spl_in02,84,103,3	script	Assistant#Warlock2	439,{
 		end;
 	} else if (job_wl == 7) {
 		if (checkweight(1201,1) == 0 || MaxWeight - Weight < 3500) {
-			mes "You're carring out too many items.";
+			mes "You're carrying out too many items.";
 			mes "You'd better minimize your weight.";
 			close;
 		}
@@ -528,14 +528,14 @@ spl_in02,84,103,3	script	Assistant#Warlock2	439,{
 		if (countitem(12385)) delitem 12385,countitem(12385); //Rainbow_Ruby_Fire
 		next;
 		mes "[Yoop]";
-		mes "All of the tests are done. Now talk to Master Engoloria.";
+		mes "All of the tests are done. Now talk to Master Egnoloria.";
 		mes "I'm so happy that you have succeeded.";
 		set job_wl,9;
 		changequest 11111,11112;
 		close;
 	} else if (job_wl == 9) {
 		mes "[Yoop]";
-		mes "All of the tests are done. Now talk to Master Engoloria.";
+		mes "All of the tests are done. Now talk to Master Egnoloria.";
 		mes "I'm so happy that you have succeeded.";
 		close;
 	} else {
@@ -719,7 +719,7 @@ spl_in02,80,108,5	script	Guild Master#Warlock	465,{
 		close;
 	} else if (job_wl > 9) {
 		mes "[Master Egnoloria]";
-		mes "How are you adjusting to the power of a Warlocks?";
+		mes "How are you adjusting to the power of a Warlock?";
 		mes "If you get careless, you will be overthrown by your own power.";
 		close;
 	}
@@ -1011,7 +1011,7 @@ OnTimer593000:
 	mapannounce "job3_war02","There's 10 seconds left to crystallize the stone....",bc_map;
 	end;
 OnTimer603000:
-	mapannounce "job3_war02","The Hollow Stone Crystalization has failed.",bc_map;
+	mapannounce "job3_war02","The Hollow Stone Crystallization has failed.",bc_map;
 	donpcevent "Hollow Stone#Warlock::OnReset";
 	end;
 OnTimer605000:
@@ -1095,7 +1095,7 @@ job3_war01,1,2,0	script	Button Girl#wl	66,{
 		donpcevent "The chamber of magic#4::OnDisable";
 		close;
 	case 5:
-		mes "Enabing Hollow Stone.";
+		mes "Enabling Hollow Stone.";
 		donpcevent "Hollow Stone#Warlock::OnEnable";
 		close;
 	case 6:

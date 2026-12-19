@@ -855,9 +855,9 @@ OnMobDead:
 	npctalk "Amal: I will show miracles to the arrogant servants of Odin. Bagot, please continue with the ritual.";
 	next;
 	mes "[Amal]";
-	mes "They will personally witness Freyja's miracles.";
+	mes "They will personally witness Freya's miracles.";
 	mes "Bow down at the feet of God and be reborn as a servant of God!";
-	npctalk "Amal: They will personally witness Freyja's miracles. Bow down and be reborn as a servant of God!";
+	npctalk "Amal: They will personally witness Freya's miracles. Bow down and be reborn as a servant of God!";
 	next;
 	cutin "ep18_bagot_01.png",2;
 	mes "[Bagot]";
@@ -899,11 +899,11 @@ OnMobDead:
 	npctalk "A Being Called God: ....", .@demigod$;
 	next;
 	mes "[Amal]";
-	mes "Oh.. .Oooh...! Beautiful Freyja... ! Are you my God?";
-	npctalk "Amal: Oh.. .Oooh...! Beautiful Freyja... ! Are you my God?";
+	mes "Oh.. .Oooh...! Beautiful Freya... ! Are you my God?";
+	npctalk "Amal: Oh.. .Oooh...! Beautiful Freya... ! Are you my God?";
 	next;
 	mes "^4d4dffThe so-called divine being looks like a grown-up version of the Pope.^000000";
-	mes "^4d4dffA vessel for the goddess Freyja to descend to this world. Its essential purpose.^000000";
+	mes "^4d4dffA vessel for the goddess Freya to descend to this world. Its essential purpose.^000000";
 	next;
 	select( "Could it be the Pope?!" );
 	unittalk getcharid(3), "" + strcharinfo(0) + " : Could it be the Pope?!";
@@ -921,8 +921,8 @@ OnMobDead:
 	next;
 	cutin "",255;
 	mes "[Amal]";
-	mes "Oh.. .Oooh...! My beautiful Goddess Freyja... !";
-	npctalk "Amal: Oh.. .Oooh...! My beautiful Goddess Freyja... !";
+	mes "Oh.. .Oooh...! My beautiful Goddess Freya... !";
+	npctalk "Amal: Oh.. .Oooh...! My beautiful Goddess Freya... !";
 	next;
 	cutin "ep18_bagot_02.png",2;
 	mes "[Bagot]";
@@ -955,7 +955,7 @@ OnMobDead:
 	specialeffect EF_BEGINSPELL_YB, AREA, .@shulang02$;
 	cloakoffnpc .@shulang02$;
 	sleep2 2500;
-	npctalk "Bagot: What? Did you save him? Did you see the priest? What did Baggot say? I said it would be possible.", .@bagot01$;
+	npctalk "Bagot: What? Did you save him? Did you see the priest? What did Bagot say? I said it would be possible.", .@bagot01$;
 	sleep2 1500;
 	setpcblock PCBLOCK_NPC, false;
 
@@ -990,7 +990,7 @@ OnMobDead:
 
 	setpcblock PCBLOCK_NPC, true;
 	disablenpc .@bagot01$;
-	npctalk "Amal: Oh... Frejya! Please punish these heretics!";
+	npctalk "Amal: Oh... Freya! Please punish these heretics!";
 	sleep2 2500;
 	npctalk "A Being Called God: kkigigig kikikig kkigigig", .@demigod$;
 	sleep2 2500;
@@ -1005,7 +1005,7 @@ OnMobDead:
 	enablenpc .@miriam04$;
 	specialeffect EF_GUARD, AREA, .@miriam04$;
 	sleep2 1000;
-	npctalk "Amal: How can God punish me, a loyal servant of Freyja?";
+	npctalk "Amal: How can God punish me, a loyal servant of Freya?";
 	sleep2 2500;
 	npctalk "Miriam: This is not the time. You must leave it! That's not God!", .@miriam04$;
 	sleep2 2500;

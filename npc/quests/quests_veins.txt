@@ -77,7 +77,7 @@
 			mes "Oh, it hurts so much, it's";
 			mes "almost crippling. But I don't";
 			mes "have any choice. I need to";
-			mes "get enough stops to fill";
+			mes "get enough stones to fill";
 			mes "this gap if I want to get";
 			mes "paid. Arrrrgh, damn it!";
 			next;
@@ -269,7 +269,7 @@
 		mes "thing again? A Tactile...";
 		mes "Extendable... Damn it...";
 		mes "Why's the name so long?";
-		mes "Anyway, it's usefull~";
+		mes "Anyway, it's useful~";
 		close;
 	}
 	else if (veins_stone == 7) {
@@ -403,7 +403,7 @@ ve_in,169,310,6	script	Strange Old Man#ve	121,{
 		if (countitem(999) > 4 && countitem(1033) > 4 && countitem(7561) > 1) {
 			mes "[Absar]";
 			mes "Good, you finally";
-			mes "brought everthing.";
+			mes "brought everything.";
 			mes "I was just about to";
 			mes "give up on you, so";
 			mes "consider yourself lucky!";
@@ -449,7 +449,7 @@ ve_in,169,310,6	script	Strange Old Man#ve	121,{
 		next;
 		mes "[Absar]";
 		mes "Anyway, when you get back";
-		mes "to Zabaroo, let me him know";
+		mes "to Zabaroo, let him know";
 		mes "that he doesn't owe me";
 		mes "anything anymore. He'll...";
 		mes "He'll know what I mean...";
@@ -470,7 +470,7 @@ ve_in02,37,28,4	script	Factory Manager	898,{
 	if (veins_stone && veins_stone < 5) {
 		mes "[Mirhen]";
 		mes "Hey, employees only beyond this point!";
-		mes "Geez, don't we have a sigh that says that?";
+		mes "Geez, don't we have a sign that says that?";
 		mes "We should get one...";
 		mes "Anyway, get out of here.";
 		close2;
@@ -623,7 +623,7 @@ ve_in02,54,49,2	script	Factory Worker#ve1	943,{
 		close;
 	}
 	mes "[Bahed]";
-	mes "Everyday I feel";
+	mes "Every day I feel";
 	mes "weaker and weaker...";
 	mes "Could this be chronic";
 	mes "fatigue syndrome? Ugh...";
@@ -778,14 +778,14 @@ prt_church,89,108,6	script	Bard#sch	741,{
 		mes "Oh? Don't stare at me";
 		mes "like that, you're making";
 		mes "me blush. Did you need to";
-		mes "talk to me or something?.";
+		mes "talk to me or something?";
 		next;
 		if(select("I'm sorry.:Are you ^ff0000Lasda Midar^000000?") == 1) {
 			mes "[Lasda]";
 			mes "Oh, that's alright.";
 			mes "...............................";
 			mes "Girl, I'll laugh at all your";
-			mes "jokes, and agree with yourv";
+			mes "jokes, and agree with your";
 			mes "politics~ You're hot! But";
 			mes "baby, you're dumb as bricks~";
 			close;
@@ -899,7 +899,7 @@ prt_church,89,108,6	script	Bard#sch	741,{
 		mes "Krieg? Do you mean Krieg";
 		mes "Laje Mandi? I know him quite";
 		mes "well, actually. Let me write";
-		mes "you a letter or recommendation.";
+		mes "you a letter of recommendation.";
 		mes "Hopefully, it'll be enough to";
 		mes "let you enter the prison.";
 		set que_sch,9;
@@ -1206,7 +1206,7 @@ ra_in01,50,387,4	script	Upset Looking Bard#sch	51,{
 		next;
 		select("Excuse me...");
 		mes "[Vitre]";
-		mes "Hm? I'm Vitre Bizlita.";
+		mes "Hm? I'm Vitre Bizlleta.";
 		mes "As you can see, I'm not in";
 		mes "any real position to help";
 		mes "you. Still, did you want";
@@ -1528,7 +1528,7 @@ job_duncer,93,106,6	script	Dance Instructor#sch	892,{
 				mes "[Hianna]";
 				mes "I'm glad you agree~";
 				mes "Okay, the Dancers are";
-				mes "waiting are the entrance,";
+				mes "waiting at the entrance,";
 				mes "so bring them over to the";
 				mes "Schwarzwald Republic as";
 				mes "soon as you're ready.";
@@ -1552,7 +1552,7 @@ job_duncer,93,106,6	script	Dance Instructor#sch	892,{
 		mes "What are you still doing";
 		mes "here? Shouldn't you be";
 		mes "escorting the Dancers to";
-		mes "the Schwaltvalt Republic";
+		mes "the Schwarzwald Republic";
 		mes "already? Get a move on~";
 		close;
 	}
@@ -1797,7 +1797,7 @@ airplane,75,53,0	script	Cheerful Dancer#sch2	724,{
 		mes "[Dancer]";
 		mes "I've performed at many";
 		mes "venues, but this is the";
-		mes "frist time I'll be dancing";
+		mes "first time I'll be dancing";
 		mes "in the Schwarzwald Republic.";
 		mes "This is also my first time on";
 		mes "an airship. How exciting!";
@@ -1990,7 +1990,7 @@ ein_in01,166,282,4	script	Employee#sch	904,{
 		if (rand(1,3) == 2) {
 			mes "[Employee]";
 			mes "Hi, how may I help you?";
-			mes "Tonight, most of customers";
+			mes "Tonight, most of the customers";
 			mes "are high ranking government";
 			mes "officials or public figures.";
 			mes "That man over there is the";
@@ -2492,7 +2492,7 @@ geffen,196,167,4	script	Young Woman#sch	101,{
 	}
 	else if (que_sch == 21) {
 		mes "[Ghez]";
-		mes "Oh, Vitre send you?";
+		mes "Oh, Vitre sent you?";
 		mes "Great, I've been waiting";
 		mes "for you. Check out this";
 		mes "new song I wrote. It's great.";
@@ -2891,7 +2891,7 @@ veins,327,185,3	script	Kid#camelcamel	944,{
 			mes "["+strcharinfo(0)+"]";
 			mes "Let's see...";
 			mes "I need to bring";
-			mes "Mr. Saruman all the";
+			mes "Mr. Saraman all the";
 			mes "things he needs to";
 			mes "stimulate a camel's ";
 			mes "appetite. I need to get...";
@@ -2974,7 +2974,7 @@ veins,327,185,3	script	Kid#camelcamel	944,{
 		else if (rachel_camel == 21) {
 			mes "["+strcharinfo(0)+"]";
 			mes "Making the key is more";
-			mes "important that telling Karyn";
+			mes "important than telling Karyn";
 			mes "about what's happened.";
 			close;
 		}
@@ -3076,14 +3076,14 @@ veins,327,185,3	script	Kid#camelcamel	944,{
 			else if (aru_monas == 15) {
 				mes "[Kid Karyn]";
 				mes "Hi! It's good to see";
-				mes "you again! Kurdi just came";
+				mes "you again! Curdie just came";
 				mes "back home from the hospital,";
-				mes "and is getting better everyday!";
+				mes "and is getting better every day!";
 				mes "Ah, and I've been taking care";
 				mes "of her, just like I promised~";
 				next;
 				mes "["+strcharinfo(0)+"]";
-				mes "Really? That's good";
+				mes "Really? That's good.";
 				mes "You should be proud~";
 				next;
 				mes "[Kid Karyn]";
@@ -3125,7 +3125,7 @@ veins,327,185,3	script	Kid#camelcamel	944,{
 				mes "Anyway, his boat is the";
 				mes "only one on the south beach";
 				mes "since all the other fishermen";
-				mes "dock theirs boats in other";
+				mes "dock their boats in other";
 				mes "places. Also, my dad's boat";
 				mes "will rust if no one uses it.";
 				next;
@@ -3149,7 +3149,7 @@ veins,327,185,3	script	Kid#camelcamel	944,{
 				mes "[Kid Karyn]";
 				mes "Hi! How do you like";
 				mes "fishing on my dad's boat?";
-				mes "Oh, and Kurdi says hi!";
+				mes "Oh, and Curdie says hi!";
 				close;
 			}
 			else {
@@ -3394,7 +3394,7 @@ que_thor,36,66,5	script	Little Curdie	941,{
 		mes "food says that they won't";
 		mes "let me go because of what";
 		mes "I saw inside there. They...";
-		mes "They won't let be go home...";
+		mes "They won't let me go home...";
 		next;
 		mes "^3355FFCurdie's eyes are";
 		mes "disfocused and are";
@@ -3638,7 +3638,7 @@ veins,181,166,3	script	Lockenlock	900,{
 			mes "nothing else will do.";
 			next;
 			mes "["+strcharinfo(0)+"]";
-			mes "Chamelpu Soap?";
+			mes "Chamelepu Soap?";
 			mes "What is th--";
 			next;
 			mes "[Locksmith Lockenlock]";
@@ -3676,7 +3676,7 @@ veins,181,166,3	script	Lockenlock	900,{
 		mes "nothing else will do.";
 		next;
 		mes "["+strcharinfo(0)+"]";
-		mes "Chamelpu Soap?";
+		mes "Chamelepu Soap?";
 		mes "What is th--";
 		next;
 		mes "[Locksmith Lockenlock]";
@@ -3714,7 +3714,7 @@ veins,181,166,3	script	Lockenlock	900,{
 		mes "["+strcharinfo(0)+"]";
 		mes "Let's see...";
 		mes "I need to bring";
-		mes "Mr. Saruman all the";
+		mes "Mr. Saraman all the";
 		mes "things he needs to";
 		mes "stimulate a camel's ";
 		mes "appetite. I need to get...";
@@ -3790,7 +3790,7 @@ veins,181,166,3	script	Lockenlock	900,{
 	else if (rachel_camel == 19) {
 		mes "[Locksmith Lockenlock]";
 		mes "Oh, so you're finally";
-		mes "back with the Chamelpu";
+		mes "back with the Chamelepu";
 		mes "Soap. What took so long?";
 		mes "All you had to do was go";
 		mes "to the market and buy it.";
@@ -3873,7 +3873,7 @@ veins,181,166,3	script	Lockenlock	900,{
 		mes "town, so no one's really had";
 		mes "to send in any orders lately.";
 		mes "That's why I didn't have any";
-		mes "materials onhand. Sorry.";
+		mes "materials on hand. Sorry.";
 		next;
 		mes "[Locksmith Lockenlock]";
 		mes "All I need is ^4D4DFF1 Steel^000000.";
@@ -4236,7 +4236,7 @@ veins,227,127,5	script	Ivory	940,{
 		mes "["+strcharinfo(0)+"]";
 		mes "Let's see...";
 		mes "I need to bring";
-		mes "Mr. Saruman all the";
+		mes "Mr. Saraman all the";
 		mes "things he needs to";
 		mes "stimulate a camel's ";
 		mes "appetite. I need to get...";
@@ -4724,7 +4724,7 @@ veins,115,59,5	script	Saraman	847,{
 		mes "Thank you for finding my";
 		mes "precious Silk Sand Camel";
 		mes "Soony. Come again sometime,";
-		mes "and maybe we can special my";
+		mes "and maybe we can make my";
 		mes "special camel yogurt together.";
 		close;
 	}
@@ -4948,7 +4948,7 @@ ve_fild07,235,42,3	script	Silk Sand Camel	938,{
 			mes "^4D4DFF2 Milk^000000,";
 			mes "^4D4DFF20 Green Herbs^000000,";
 			mes "^4D4DFF10 Jellopies^000000, and";
-			mes "^4D4DFF1 Empty Bottles^000000.";
+			mes "^4D4DFF1 Empty Bottle^000000.";
 			next;
 			mes "[Silk Sand Camel]";
 			mes "*Chew Chew*";
@@ -5146,7 +5146,7 @@ ra_temin,87,133,1	script	Rachel Guard#vol1	934,5,2,{
 		mes "more, but she just kept";
 		mes "blushing and turning away.";
 		mes "Is there something going";
-		mes "on between you too?";
+		mes "on between you two?";
 		next;
 		mes "[Guard Karlum]";
 		mes "...I don't believe it.";
@@ -5450,7 +5450,7 @@ ra_temin,85,118,3	script	Drawer#vol3	111,{
 		next;
 		if (select("Check the Reports:Cancel") == 1) {
 			mes "["+strcharinfo(0)+"]";
-			mes "Well, it might not to";
+			mes "Well, it might not be";
 			mes "the most moral thing,";
 			mes "but I get the feeling";
 			mes "that I should at least";
@@ -5785,7 +5785,7 @@ ve_in,233,116,3	script	Drunken Man#vol	901,{
 		next;
 		mes "[Geologist Gio]";
 		mes "When you get to Thor Volcano,";
-		mes "use the pryometer to check the";
+		mes "use the pyrometer to check the";
 		mes "volcano's temperature, and";
 		mes "fill out the report form.";
 		next;
@@ -5820,7 +5820,7 @@ ve_in,233,116,3	script	Drunken Man#vol	901,{
 		next;
 		mes "[Geologist Gio]";
 		mes "Words like ''explosion,''";
-		mes "''disaster,'' and ''collatoral";
+		mes "''disaster,'' and ''collateral";
 		mes "damage'' would be perfect.";
 		mes "Just do your part, and I'll";
 		mes "take care of the rest. Okay~";
@@ -5888,7 +5888,7 @@ ve_in,233,116,3	script	Drunken Man#vol	901,{
 		mes "["+strcharinfo(0)+"]";
 		mes "What are you...?";
 		mes "Actually, I thought that";
-		mes "maybe the pryometer";
+		mes "maybe the pyrometer";
 		mes "might be broken.";
 		next;
 		mes "[Geologist Gio]";
@@ -5993,7 +5993,7 @@ ve_in,233,116,3	script	Drunken Man#vol	901,{
 
 ve_in,232,117,5	script	Drunken Lady#1	940,{
 	mes "[Drunken Lady]";
-	mes "This guys' actually";
+	mes "This guy's actually";
 	mes "pretty boring, but...";
 	mes "I get free drinks if";
 	mes "I can put up with him~";
@@ -6078,7 +6078,7 @@ ve_in,281,214,3	script	Bookshelf#vol	111,{
 		mes "^3355FFAfter a quick look,";
 		mes "you notice the grayish";
 		mes "purple box that Gio was";
-		mes "talking about it. You close";
+		mes "talking about. You close";
 		mes "your eyes, and reach inside";
 		mes "Gio's purple box of goodies.^000000";
 		next;
@@ -6409,7 +6409,7 @@ thor_camp,250,104,3	script	Sahedi#vol	934,{
 				mes "advantage of this situation.";
 				mes "This could be your chance to";
 				mes "intervene in the conflict";
-				mes "between two contries!^000000";
+				mes "between two countries!^000000";
 				next;
 				mes "^3355FFYou might not be able";
 				mes "to stop their war, but";
@@ -6900,7 +6900,7 @@ thor_camp,159,74,3	script	Colonel Vito#3	946,{
 		mes "the stronger you become.";
 		mes "As you grow stronger, so";
 		mes "does Freya's holy troops.";
-		mes "Train everyday, and don't";
+		mes "Train every day, and don't";
 		mes "you ever slack off!";
 		next;
 		mes "["+strcharinfo(0)+"]";

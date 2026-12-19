@@ -93,7 +93,7 @@ slabw01,236,91,3	script	Rookie#ep162_04	4_M_ROOKIE,{
 	switch( checkquest(7742,HUNTING) ) {
 	case -1:
 		mes "[Rookie]";
-		mes "We have found a strange phenomenon in the central room. We are not investigating it.";
+		mes "We have found a strange phenomenon in the central room. We are now investigating it.";
 		mes "Perhaps there was a strong experimental subject left inside.";
 		next;
 		mes "[Rookie]";
