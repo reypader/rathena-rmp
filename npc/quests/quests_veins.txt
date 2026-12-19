@@ -1089,7 +1089,7 @@ morocc,53,87,7	script	Prison Ward#sch	707,{
 		mes "to the prisoner.";
 		close;
 	}
-	else if (que_sch < 19) {
+	else if (que_sch < 26) {
 		mes "[Jesse]";
 		mes "Argh, I'm in trouble.";
 		mes "The prisoner escaped.";
@@ -6585,7 +6585,7 @@ OnTouch:
 		end;
 	}
 	else if (aru_vol == 14) {
-		enablenpc "Colonel Vito#1";
+		enablenpc "Colonel Vito#2";
 		mes "[Colonel Vito]";
 		mes "What are you still";
 		mes "doing standing there?";

@@ -411,7 +411,7 @@ turbo_e_8,167,3,0	duplicate(Master#tt_main)	Master#e8	-1
 turbo_e_16,167,3,0	duplicate(Master#tt_main)	Master#e16	-1
 turbo_n_4,167,3,0	duplicate(Master#tt_main)	Master#n4	-1
 turbo_n_8,167,3,0	duplicate(Master#tt_main)	Master#n8	-1
-turbo_n_8,167,3,0	duplicate(Master#tt_main)	Master#n16	-1
+turbo_n_16,167,3,0	duplicate(Master#tt_main)	Master#n16	-1
 turbo_n_1,167,3,0	duplicate(Master#tt_main)	Master#n1	-1
 
 -	script	NoUnfair#tt_main	-1,{
@@ -2415,6 +2415,7 @@ OnTimer28000:
 OnTimer30000:
 	set .@w$,callfunc("F_tt");
 	if (!compare(.@w$,"4")) mapannounce strnpcinfo(4),"Thank you for visiting Al De Baran Turbo Track.",bc_map,"0x33FF66";
+	end;
 
 OnTimer32000:
 	set .@w$,callfunc("F_tt");
@@ -2555,7 +2556,7 @@ turbo_n_1,384,167,1	script	Guide#TBT_n1	47,{
 	set .@hour_end,$@end_time / 10000;
 	set .@min_end,(($@end_time % 10000) / 100);
 	set .@sec_end,$@end_time % 100;
-	if (hour_start == 23 && hour_end == 0) set .@hour_end,24;
+	if (.@hour_start == 23 && .@hour_end == 0) set .@hour_end,24;
 	set .@st_to_sec,((.@hour_start * 3600) + (.@min_start * 60) + (.@sec_start));
 	set .@et_to_sec,((.@hour_end * 3600) + (.@min_end * 60) + (.@sec_end));
 	set .@record_time,(.@et_to_sec - .@st_to_sec);
@@ -4483,7 +4484,7 @@ turbo_room,106,117,3	script	Point Manager#tt	833,{
 		case 2:
 			callsub S_ExchangePoints,28998,4,2;
 		case 3:
-			callsub S_ExchangePoints,28997,6,2;
+			callsub S_ExchangePoints,28997,6,3;
 		case 4:
 			callsub S_ExchangePoints,28996,8,4;
 		case 5:
@@ -4570,9 +4571,9 @@ S_ExchangePoints:
 	if (arena_point >= getarg(1)) {
 		mes "[Turbo Track Point Manager]";
 		mes "As requested,";
-		mes "2 Arena Points";
+		mes getarg(1)+" Arena Points";
 		mes "have been converted";
-		mes "into 1 Turbo Track Point.";
+		mes "into "+getarg(2)+" Turbo Track Point"+(getarg(2) > 1 ? "s" : "")+".";
 		set arena_point,arena_point-getarg(1);
 		set tt_point,tt_point+getarg(2);
 		next;
@@ -4587,7 +4588,7 @@ S_ExchangePoints:
 	else {
 		mes "[Turbo Track Point Manager]";
 		mes "I'm sorry, but you do not have enough Arena Points. You need";
-		mes "at least 2 Arena Points in order";
+		mes "at least "+getarg(1)+" Arena Points in order";
 		mes "to use this service.";
 		close;
 	}

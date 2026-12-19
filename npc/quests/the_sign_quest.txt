@@ -4735,13 +4735,13 @@ cmd_in02,88,51,4	script	Strange Guy#sign	806,{
 			if (checkre(3)) {
 				if (BaseLevel < 60) getexp 300,0;
 				else if (BaseLevel < 70) getexp 700,0;
-				else if (BaseLevel < 80) getexp 1900,0;
+				else if (BaseLevel < 80) getexp 1000,0; // metaling: upstream has 1900, more than the higher levels get
 				else if (BaseLevel < 90) getexp 1200,0;
 				else getexp 1700,0;
 			} else {
 				if (BaseLevel < 60) getexp 3000,0;
 				else if (BaseLevel < 70) getexp 7000,0;
-				else if (BaseLevel < 80) getexp 19000,0;
+				else if (BaseLevel < 80) getexp 10000,0; // metaling: upstream has 19000
 				else if (BaseLevel < 90) getexp 12000,0;
 				else getexp 17000,0;
 			}
@@ -9759,7 +9759,7 @@ que_sign01,122,141,4	script	Witch#s	792,{
 		close;
 	}
 	mes "[Kirkena]";
-	if ((countitem(7313) == 1) && ((sign_q != 124) || (sign_q != 125) || (sign_q != 126))) {
+	if ((countitem(7313) == 1) && ((sign_q != 124) && (sign_q != 125) && (sign_q != 126))) {
 		mes "That Witch's Medal...";
 		mes "You must be here to";
 		mes "help your friend take";
@@ -12447,7 +12447,7 @@ que_sign02,0,0	monster	Wraith Dead	1566,8
 que_sign02,378,235,0	script	sign_w6	45,1,1,{
 OnTouch_:
 	callfunc "F_UpdateSignVars";
-	if ((countitem(7313) == 1) && ((sign_q != 124) || (sign_q != 125) || (sign_q != 126))) {
+	if ((countitem(7313) == 1) && ((sign_q != 124) && (sign_q != 125) && (sign_q != 126))) {
 		warp "que_sign01",197,190;
 		end;
 	}

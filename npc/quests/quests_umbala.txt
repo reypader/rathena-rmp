@@ -784,15 +784,15 @@ um_in,44,71,2	script	Wootan Shaman	782,{
 				switch(.@divide) {
 				case 994:
 					mes "fire stones? Then I will need";
-					mes "you to bring "+input_want+" pure fire stone.";
+					mes "you to bring "+.@input+" pure fire stone.";
 					break;
 				case 995:
 					mes "water stones? Then I'll need";
-					mes "you to bring "+input_want+" pure water stone.";
+					mes "you to bring "+.@input+" pure water stone.";
 					break;
 				case 996:
 					mes "wind stones? Then I will need";
-					mes "you to bring "+input_want+" pure wind stone.";
+					mes "you to bring "+.@input+" pure wind stone.";
 					break;
 				case 997: 
 					mes "earth stones? Then I'll need";

@@ -166,11 +166,11 @@ yuno,165,111,4	script	Juno Sage#juno	123,,{
 			mes "[Le Morpheus]";
 			mes "Whichever one you choose, you must spend ^3355FF5,000 zeny^000000. Now, please select one.";
 			next;
-			if (select("Choose ^FF3355Red Herb^000000:Choose ^3355FFBlue Herb^000000.") == 1) {
+			if (select("Choose ^FF3355Red Herb^000000:Choose ^3355FFBlue Herb^000000.") == 2) {
 				mes "[Le Morpheus]";
 				mes "As you have chosen, you will forget everything, and remain in this virtual reality.";
 				set Zeny, Zeny-5000;
-				getitem 507,1; //Red_Herb
+				getitem 510,1; //Blue_Herb
 				close2;
 				warp "prontera",182,206;
 				end;
@@ -178,7 +178,7 @@ yuno,165,111,4	script	Juno Sage#juno	123,,{
 			mes "[Le Morpheus]";
 			mes "You will see the truth.";
 			set Zeny, Zeny-5000;
-			getitem 510,1; //Blue_Herb
+			getitem 507,1; //Red_Herb
 			close2;
 			warp "pay_dun03",200,222;
 			end;

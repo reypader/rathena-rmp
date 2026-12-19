@@ -659,7 +659,7 @@ airplane,33,47,5	script	Nudor#sp2	729,{
 		if (.@i < 5) set EXSUPNOV_Q_, .@i;
 		else {
 			if (.@n > 1000000) set EXSUPNOV_Q_,4;
-			else if (.@n > 300000) set EX_SUPNOV_Q_,3;
+			else if (.@n > 300000) set EXSUPNOV_Q_,3;
 			else set EXSUPNOV_Q_,2;
 		}
 		next;

@@ -375,7 +375,7 @@ comodo,140,86,5	script	Cheerless Maestro	479,{
 		next;
 		switch(select("Use Dazzler:Use Lullaby:Use Lady Luck")) {
 		case 1:
-			if (getskilllv("DC_UGLYDANCE") == 5 || rand(100) >= 80) {
+			if (getskilllv("DC_SCREAM") == 5 || rand(100) >= 80) {
 				mes "- You get closer to Song's ear. -";
 				next;
 				mes "[" + strcharinfo(0) + "]";
@@ -895,7 +895,7 @@ OnTouch:
 
 xmas,147,135,5	script	Dancer Kim#xmas	485,{
 	if (job_wan == 9) {
-		if (BaseJob != Job_Dancer && BaseLevel < 99 && JobLevel < 50) {
+		if (BaseJob != Job_Dancer || BaseLevel < 99 || JobLevel < 50) {
 			mes "- You can't continue the quest because the condition for the quest is not appropriate. -";
 			close;
 		}

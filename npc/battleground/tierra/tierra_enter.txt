@@ -252,7 +252,7 @@ bat_room,125,121,1	script	Tierra Gorge Officer#01b	414,{
 				else {
 					if (.@chk_urtime == 2)
 						erasequest 2069;
-					set .@mapcount,getmapusers("bat_a02");
+					set .@mapcount,getmapusers("bat_a01");
 					if (.@mapcount > 0) {
 						mes "[Croix Army Officer]";
 						mes "I've received a report informing me that an elite corps has been dispatched to the battlefield fighting the Guillaume already.";

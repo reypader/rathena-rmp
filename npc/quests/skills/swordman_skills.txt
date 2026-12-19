@@ -228,6 +228,7 @@ prt_in,75,88,5	script	Leon Von Frich	85,3,3,{
 			mes "[Leon]";
 			mes "Haha nothing special, but a skill to attack the vital point!";
 			next;
+			break;
 		case 2:
 			mes "[Leon]";
 			mes "...Haha nothing special, just a skill that aims at the vital spot!";

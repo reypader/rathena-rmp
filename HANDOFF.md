@@ -17,9 +17,6 @@ is settled, remove it here and record the outcome with the details below.
   "Tomei-Tomas" / "Tomatomas" / "Thomas", "Eden Sabre I/II" / "Eden Saber III" (item DB).
 - **Quest text against quest data:** quest 7538 names other monsters than `quest_db` wants (`mission_main.txt` 374);
   `quests_louyang.txt` 3166 needs 2 Poison Bottles but takes 1.
-- **Script bugs from wave 11:** fix them? See "Content bugs from wave 11" in step 2.
-- **Item 516 "Potato":** the AegisName is Sweet_Potato, and most dialog (`books.txt`, Bard, Veins) says "Sweet Potato"; only
-  `aldebaran.txt` says Potato. Rename the item (client rebuild)?
 - **"Sara" / "Sarah" Irene:** `SaraMemory.txt` (headers included) says Sara, `SarahAndFenrir.txt` and the DB say Sarah.
 
 The "Parked in wave N" lists in step 2 have the line numbers and the smaller items.
@@ -28,7 +25,7 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
 
 ## State as of 2026-12-19 (proofreading complete, all 11 waves done)
 - **All 499 loaded dialog files are proofread.** `plan.py` shows 0 files left. What remains of step 2 is for the user: the
-  "Parked decisions" at the top of this file, the script bugs from wave 11, and the in-game checks below.
+  "Parked decisions" at the top of this file and the in-game checks below.
 - **Next: milestone step 3, easier dialog navigation** (see `CLAUDE.md`).
 - **After pulling from upstream:** new or changed dialog is not proofread. Remove changed files from `done.txt`, rerun
   `mkref.py` and `plan.py`, and follow "One wave" in the proofread README. Lessons for running agents:
@@ -366,8 +363,12 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
     always says "Even"; `guides_payon.txt` 251 has a stray comma in the navigation target.
   - Claimed by an agent, but fine: `OnTouch_` in `warps/cities/prontera.txt` is a valid label; Rock Ridge's two shops share
     one door.
-- **Content bugs from wave 11: NOT fixed yet, waiting for the user's approval.** All were checked against the code. Line
-  numbers are from commit 3fbd565.
+- **Item 516 is "Sweet Potato"** (was "Potato"; user's decision, 2026-12-19), fixed in the item DB and in `aldebaran.txt`.
+  Client item names were rebuilt and installed (backup `translation_kit/out/itemInfo_true.before_516.lub`). The shop NPC
+  "Potato Merchant" keeps its name.
+- **Content bugs from wave 11: fixed 2026-12-19** (approved by the user). Checked by a clean map server load only. Line
+  numbers are from commit 3fbd565. The Sign's EXP is 1000 (pre-renewal 10000), as the user agreed. Wolfchev's pressure
+  warning now opens one valve: closing any valve stops the shared timer, so several open at once made no sense.
   - `supernovice_ex.txt` 662: `EX_SUPNOV_Q_` should be `EXSUPNOV_Q_`. Giving Nudor all your money with 300,001 to 1,000,000
     zeny sets no reward tier.
   - `wanderer.txt`: 898 `&&` should be `||`, so the job, Base Level 99 and Job Level 50 check never stops anyone. 378 "Use
@@ -385,11 +386,11 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
     90+ (1700); the sister branch gives 1000, so 1000 is the likely value, but a guess.
   - `turbo_track.txt`: 414 Master#n16 is on `turbo_n_8`, not `turbo_n_16`. 4486 "6 AP -> 3 TTP" pays 2, and 4573-4575 always say
     2 points for 1. 2558 `hour_start`/`hour_end` lack `.@` (races over midnight). 2415 `OnTimer30000` lacks `end;`. 2565
-    can never be true, so the "no new record" text is never shown.
+    looked like dead code, but it catches a negative race time, so it was left.
   - `quests_umbala.txt` 787, 791 and 795: `input_want` should be `.@input` (the amount shows as 0).
   - Display only: `swordman_skills.txt` 227 lacks a `break` (Leon says the line twice); `guides_umbala.txt` 74 marks 221,176, the
     Bungee Jump is at 140,197; `TempleOfDemonGod.txt` 392 always says Shnaim's soul (also for Ahat) and 64-66 use unset variables.
-  - Maybe deliberate: `tu_thief01.txt` 350 asks for 10 Feather of Birds but never takes them.
+  - Not changed, maybe deliberate: `tu_thief01.txt` 350 asks for 10 Feather of Birds but never takes them.
 - **Parked in wave 11:**
   - Garbled or cut off: `the_sign_quest.txt` 291-292 "Once / know right away", 6758 "waiting for my order and they" and
     8486-8488; `TempleOfDemonGod.txt` 153-155. Raw Korean bytes at `ThorGunsuBase.txt` 295.
