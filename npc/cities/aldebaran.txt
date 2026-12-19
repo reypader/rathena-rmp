@@ -1099,8 +1099,8 @@ aldeba_in,79,161,7	script	Kafra Employee#reserve1	4_F_KAFRA3,{
 	mes "to exchange them for?";
 	next;
 	setarray .@select_price[0], 516, 100,7, 200,15, 300,25, 400,35, 500,50, 600,60, 700,75, 800,85, 900,100, 1000;// <item_id>,<points required>,<item quantity>
-	.@s = select( "100 = Potato 7 ea", "200 = Potato 15 ea", "300 = Potato 25 ea", "400 = Potato 35 ea", "500 = Potato 50 ea", "600 = Potato 60 ea", "700 = Potato 75 ea",
-		"800 = Potato 85 ea", "900 = Potato 100 ea", "1000 = 1st Lottery Chance!", "Next Articles", "Cancel" );
+	.@s = select( "100 = Sweet Potato 7 ea", "200 = Sweet Potato 15 ea", "300 = Sweet Potato 25 ea", "400 = Sweet Potato 35 ea", "500 = Sweet Potato 50 ea", "600 = Sweet Potato 60 ea", "700 = Sweet Potato 75 ea",
+		"800 = Sweet Potato 85 ea", "900 = Sweet Potato 100 ea", "1000 = 1st Lottery Chance!", "Next Articles", "Cancel" );
 	if (.@s == 11) {
 		setarray .@select_price[0], 501, 1100,7, 1300,15, 1500,25, 1700,35, 1900,50, 2100,60, 2300,75, 2500,85, 2800,100, 3000;
 		.@s = select( "1100 = Red Potion 7 ea:1300 = Red Potion 15 ea:1500 = Red Potion 25 ea:1700 = Red Potion 35 ea:1900 = Red Potion 50 ea:2100 = Red Potion 60 ea:" +
@@ -1191,7 +1191,7 @@ aldeba_in,79,161,7	script	Kafra Employee#reserve1	4_F_KAFRA3,{
 						mes "Hm? F-fourth prize?";
 						mes "You got the 4th prize!!";
 						mes "Well, that's not too bad.";
-						mes "That's 100 Potatoes!";
+						mes "That's 100 Sweet Potatoes!";
 						mes "When they're sliced, then fried, they make a great snack when";
 						mes "drinking with your friends~";
 					}

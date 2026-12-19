@@ -242,7 +242,7 @@ Body:
       itemheal rand(18,20),0;
   - Id: 516
     AegisName: Sweet_Potato
-    Name: Potato
+    Name: Sweet Potato    # metaling: upstream has "Potato"
     Type: Healing
     Buy: 15
     Weight: 20
