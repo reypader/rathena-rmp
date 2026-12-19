@@ -440,3 +440,11 @@ npc/re/jobs/doram/spirit_handler.txt
 npc/re/merchants/shadow_refiner.txt
 npc/re/merchants/Slot_Move_Card_Sales.txt
 npc/re/quests/skills/merchant_skills.txt
+npc/jobs/2-1e/StarGladiator.txt
+npc/jobs/2-2a/Stalker.txt
+npc/jobs/novice/supernovice.txt
+npc/quests/skills/swordman_skills.txt
+npc/re/jobs/1-1/swordman.txt
+npc/re/jobs/3-2/sura.txt
+npc/re/jobs/novice/supernovice_ex.txt
+npc/re/other/stone_change.txt

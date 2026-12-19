@@ -53,7 +53,7 @@ aldeba_in,223,167,3	script	Tzerero#sn	709,{
 		next;
 		select("Huh?:What is that?");
 		mes "^3355FFYou look behind you, but...";
-		mes "There's nothing's there.";
+		mes "There's nothing there.";
 		mes "Something fishy is going on here!^000000";
 		next;
 		completequest 6010;
@@ -89,7 +89,7 @@ aldeba_in,223,167,3	script	Tzerero#sn	709,{
 		mes "Go out, and enjoy your new life";
 		mes "as a Super Novice! Venture";
 		mes "forth and help the common";
-		mes "man, while being one at at";
+		mes "man, while being one at";
 		mes "the same time!";
 		close;
 	}
@@ -133,7 +133,7 @@ aldeba_in,223,167,3	script	Tzerero#sn	709,{
 		next;
 		mes "[Tzerero]";
 		mes "Accept my offer...";
-		mes "Cast off your those";
+		mes "Cast off those";
 		mes "brown, dusty garments";
 		mes "and bloom into...";
 		next;
@@ -221,7 +221,7 @@ aldeba_in,223,167,3	script	Tzerero#sn	709,{
 			mes "Well, well...I suppose the";
 			mes "value of the simple life";
 			mes "is difficult for you to";
-			mes "to grasp. It's...okay...";
+			mes "grasp. It's...okay...";
 			mes "Your life is your own.";
 			next;
 			mes "[Tzerero]";
@@ -262,7 +262,7 @@ aldeba_in,223,167,3	script	Tzerero#sn	709,{
 			mes "[Tzerero]";
 			mes "In sharing the pain of";
 			mes "the common man, he became";
-			mes "became one himself...";
+			mes "one himself...";
 			mes "the greatest ordinary";
 			mes "man ever.";
 			next;
@@ -344,7 +344,7 @@ aldeba_in,216,169,5	script	Esseray#sn	86,{
 		mes "aren't you? Isn't this the";
 		mes "best club ever?!";
 		next;
-		mes "[Essaray]";
+		mes "[Esseray]";
 		mes "Living life mundanely,";
 		mes "according to the principles";
 		mes "of Mister Kimu-Shaun...";
@@ -392,7 +392,7 @@ aldebaran,54,238,5	script	Kafra Employee#sn	117,{
 		else
 			mes "Hello, Super Novice, Ma'am.";
 		mes "You must have been really";
-		mes "dissapointed that the other";
+		mes "disappointed that the other";
 		mes "Kafra Employees wouldn't let";
 		mes "you rent a cart from them.";
 		mes "But don't you worry now...";

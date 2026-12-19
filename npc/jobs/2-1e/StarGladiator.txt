@@ -116,7 +116,7 @@ payon,215,102,3	script	Moohyun#job_star	828,3,3,{
 					}
 					mes "[Moohyun]";
 					mes "Great, great~";
-					mes "But first,you";
+					mes "But first, you";
 					mes "gotta be at least Job Level 40";
 					mes "before you can begin Taekwon";
 					mes "Master training. Otherwise, ";
@@ -403,7 +403,7 @@ comodo,172,230,3	script	Wandering Master#job_sta	730,{
 				next;
 				mes "[Moogang]";
 				mes "Nature's laws cannot be broken,";
-				mes "but as your undestanding of nature grows, you'll be able to grasp the";
+				mes "but as your understanding of nature grows, you'll be able to grasp the";
 				mes "sunlight, hold the moonlight, and mold the starlight. This test will";
 				mes "help you attune yourself...";
 				next;
@@ -749,7 +749,7 @@ comodo,172,230,3	script	Wandering Master#job_sta	730,{
 		mes "my advice in mind and ";
 		mes "always be careful when";
 		mes "you make decisions. I don't";
-		mes "want to see you regreting your decision later on in your life...";
+		mes "want to see you regretting your decision later on in your life...";
 		next;
 		mes "[Moogang]";
 		mes "Ah, if you miss the";
@@ -805,7 +805,7 @@ comodo,172,230,3	script	Wandering Master#job_sta	730,{
 	mes "Do you enjoy hiking?";
 	mes "The fresh air, the liberation";
 	mes "found in wandering, and the";
-	mes "beauty of natural are all";
+	mes "beauty of nature are all";
 	mes "welcome benefits.";
 	next;
 	mes "[Wandering Martial Artist]";
@@ -879,7 +879,7 @@ job_star,29,33,0	script	Daru#job_star	59,{
 				mes "That is right.";
 				mes "Without the warmth";
 				mes "of the sun, our world";
-				mes "not only be cold, but it";
+				mes "would not only be cold, but it";
 				mes "would be completely lifeless.";
 				set .@sun_point,.@sun_point+10;
 				break;
@@ -960,7 +960,7 @@ job_star,29,33,0	script	Daru#job_star	59,{
 				mes "Although your understanding";
 				mes "of the Sun is not perfect, you";
 				mes "seem to understand the idea";
-				mes "that it is the source of warm";
+				mes "that it is the source of warmth";
 				mes "and life in our world.";
 				next;
 				mes "[Daru]";
@@ -1071,7 +1071,7 @@ job_star,29,33,0	script	Daru#job_star	59,{
 		mes "Hm. I cannot blame";
 		mes "you if you enjoy the";
 		mes "Room of the Sun this";
-		mes "much, but you have very";
+		mes "much, but you have a very";
 		mes "important task to complete";
 		mes "now. Let me send you to town.";
 		close2;
@@ -1190,7 +1190,7 @@ job_star,95,33,0	script	Beeryu#job_star	106,{
 			case 3:
 				mes "[Beeryu]";
 				mes "The preservation of";
-				mes "nature is the responsiblity";
+				mes "nature is the responsibility";
 				mes "of every living human. However,";
 				mes "I was expecting a different";
 				mes "answer in terms of Taekwon";
@@ -1199,7 +1199,7 @@ job_star,95,33,0	script	Beeryu#job_star	106,{
 			case 4:
 				mes "[Beeryu]";
 				mes "Sometimes, revenge may";
-				mes "seem to be best course of";
+				mes "seem to be the best course of";
 				mes "action, especially if it is";
 				mes "carried out in the interest";
 				mes "of justice. However, revenge";
@@ -1219,7 +1219,7 @@ job_star,95,33,0	script	Beeryu#job_star	106,{
 			mes "Now, listen carefully";
 			mes "to the lyrics of this";
 			mes "song. I'm sure Daru has";
-			mes "sang this to you already...";
+			mes "sung this to you already...";
 			next;
 			mes "[Beeryu]";
 			mes "''^4D4DFFThe Sun shines on even days.";
@@ -1519,7 +1519,7 @@ job_star,161,33,0	script	Cheehee#job_star	77,{
 				mes "If you can understand";
 				mes "the lyrics of this song,";
 				mes "you should understand the";
-				mes "essense of being a Taekwon";
+				mes "essence of being a Taekwon";
 				mes "Master. Remember that light";
 				mes "comes in different shades...";
 				next;
@@ -1552,7 +1552,7 @@ job_star,161,33,0	script	Cheehee#job_star	77,{
 			mes "If you can understand";
 			mes "the lyrics of this song,";
 			mes "you should understand the";
-			mes "essense of being a Taekwon";
+			mes "essence of being a Taekwon";
 			mes "Master. Remember that light";
 			mes "comes in different shades...";
 			next;
