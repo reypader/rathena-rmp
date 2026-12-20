@@ -21923,7 +21923,7 @@ Body:
     Buy: 20
   - Id: 6757
     AegisName: Memory_Record
-    Name: The Memory Recorder
+    Name: Memory Record # metaling: upstream has "The Memory Recorder"
     Type: Etc
     Buy: 20
   - Id: 6762
@@ -22346,7 +22346,7 @@ Body:
       NoAuction: true
   - Id: 6824
     AegisName: Lab_Memory_Record
-    Name: Experimental Dong Memory Record
+    Name: Laboratory Memory Record # metaling: upstream has "Experimental Dong Memory Record"
     Type: Etc
     Buy: 10
     Weight: 10
