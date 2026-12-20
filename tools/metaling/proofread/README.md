@@ -184,7 +184,9 @@ repo root. Generated files go in `work/` (gitignored).
   A character spelled differently per episode takes the name in the item DB (cards, costumes), else the most common
   one (user decision): "Nihil", "Kaya Toss", "Shalosh", "Sarah Irene", "Bazett Teablack", "Maggi", "Mark Esha", "Alp Ocart".
   By user decision: "Philopontess" ("Tess" for short), "Jarute HesLanta", "Jarute Vyhannus" ("Jarute" is a title).
-  The castle is "Vidblainn".
+  The castles are "Vidblainn" and "Kafragarten". The priest in episode 18 is "Yus" (Yus Amal).
+- **Quest titles** in `db/re/quest_db.yml` use the names from the dialog and DBs, fixed in place with `# metaling: upstream
+  has "..."` (user's go-ahead, 2026-12-20). The server never shows them; the client's quest text is separate.
 - **Garbled translation leftovers** ("rethe arrangements = but", "MalangdoX Records on
   refinementO") are left alone and listed in `HANDOFF.md` for a later pass.
 

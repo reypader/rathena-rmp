@@ -10,10 +10,8 @@ is settled, remove it here and record the outcome with the details below.
 - **Academy quiz:** `academy.txt` 6880/6885 "Happening" gives Thief two points and Archer none. Give one to Archer?
 - **"Memory Record":** change the two DB names (6757, 6824) or about 107 lines of dialog? See "Memory Record, parked".
 - **NPC names that are unclear or cut off** (the client shows 23 characters): "Giantaurus Butter", "Supreme Elec rope",
-  "The sensitive-minded ela" (Lasagna), "Vending Machine for Nov" ("Novice Vending Machine" would fit).
-- **`quest_db` titles with old names:** update them? Swordman, Utans, Lost Imir Heart, Cast-Iron Caldron, Furious ...,
-  Hard Icicles, Sapha Certifications.
-- **Names with no clear winner:** "Kafragaten" / "Kafragarten", "Yus" / "Yuseh" / "Yuse", "Gyver" / "Guyver",
+  "The sensitive-minded ela" (Lasagna).
+- **Names with no clear winner:** "Gyver" / "Guyver",
   "Tomei-Tomas" / "Tomatomas" / "Thomas", "Eden Sabre I/II" / "Eden Saber III" (item DB).
 - **Quest text against quest data:** quest 7538 names other monsters than `quest_db` wants (`mission_main.txt` 374);
   `quests_louyang.txt` 3166 needs 2 Poison Bottles but takes 1.
@@ -184,19 +182,26 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
   changed); mobs 2088/2089 are both "Scaraba Egg" in the DB, so the board keeps "Uni-horn"/"Horn
   Scaraba Egg" as its keys. WoE spawns of mob 1270 keep the label "Tower Keeper" (deliberate). The
   `2012_headgears.txt` reward list at 497–525 is unreachable and was not edited.
-- **Names parked in wave 2 (no header to settle them):** `quests_18` priest "Yus" / "Yuseh" / "Yuse"
-  (5323–5770; "Youth" at 5414, 5430 and 5794 may be the same person). `quests_16_1` 9179/9221: the
+- **Names parked in wave 2 (no header to settle them):** `quests_16_1` 9179/9221: the
   Bodyguard Jerad and Martin speaker tags look swapped between `Bodyguard#ep16_1_m` and `_g`.
   `quests_16_1` 18168 "Noyel! ... Noel." was left as written. Philofontes is called "[Tess]" about 104
   times, and Rookie "Lucky" about 17 times; both look like deliberate aliases. The Schwarzwald spellings
   ("Schwaltzvalt", "Schwartz") in `quests_16_2` were left as written; only `quests_17_1` 3086 "Schwartz
-  Republic" was changed. The `quest_db` title of 7701 still says "Lost Imir Heart", but the dialog now
-  says Ymir.
+  Republic" was changed. The `quest_db` title of 7701 now says Ymir like the dialog.
 - **Memory Record, parked (wave 1):** `quests_15_1`/`15_2` say "Memory Record(s)" about 107 times,
   including item requests. The DB names, 6757 "The Memory Recorder" and 6824 "Experimental Dong
   Memory Record", look like translation errors themselves, and quest titles in `quest_db` say "Memory
   Record". Left as written. Decide with the user whether to fix the two DB names in place (step 1
   rule: real errors only) or apply them to the dialog.
+- **Quest titles and last names, settled 2026-12-20 (user's go-ahead):** 92 titles in `db/re/quest_db.yml` now use the names
+  from the dialog and DBs, each with `# metaling: upstream has`. Besides the parked ones: "Lope & Euridi" (was Ropewa &
+  Yuridi; "wa" is Korean for "and"), the Mora missing persons (as on their remains NPCs), Daora, Atnad, Verkhasel, Karacas
+  and others. The server only loads these titles and never shows them: what players read is the client's quest text, which
+  needs the same names in the client scan. Left: plain typos in titles ("Reseacher", "disounts", "Filty"), "Sweepy's
+  request" (NPC "Sweep") and names that no loaded script settles (Doomk, Lyoda, Lared, Balaur, Ferrus).
+  - "Kafragarten" (5 titles; the scripts already had it). "Novice Vending Machine" (was "Vending Machine for Nov").
+  - Priest "Yus" (Yus Amal) in `quests_18.txt`: was also Yuseh, Yuse, and "Youth" on 6 lines. The villagers called "Angry
+    Youth" and so on are other people.
 - **NPC headers: misspellings fixed 2026-12-20.** All 6,101 display names in the loaded scripts were spellchecked and
   compared with their own speaker tags, with each other and (monster museum) with the mob DB. Headers, speaker tags and
   script references were changed together. Checked by a clean map server load only, not in game.
@@ -301,8 +306,7 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
   including NPC headers ("Wootan Chief", "Swordsman Trainer", "Magic Swordsman#tnm01") and the script references
   to them, and 11 item names in `db/re/item_db_*.yml`. Client item names were rebuilt and installed (backup
   `translation_kit/out/itemInfo_true.before_swordsman.lub`); 7 of the 11 exist in the client. The map server load
-  was clean. Left alone: `quest_db` titles ("Job Change to Swordman", "Cursed Swordman", "Evidence of Fighting the
-  Utans").
+  was clean. The `quest_db` titles followed on 2026-12-20.
   - **Client text: done the same day.** Job name, messages, map names, quest text, item descriptions, tips and
     books, in `System/` and `new.grf`. Details and backups: the client's `SystemEN/HANDOFF.md`. Not yet checked in
     game.
@@ -430,8 +434,7 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
     `OsOccupation.txt` 111 and 170; `nightmare_biolab.txt` 1030.
   - Names: "Diamond of Destruction" stays in the story, but the hand-in menu says "Diamond of Ruin" (item 7723).
     "Koshei, the Immortal" vs mob 1890 "The Immortal Koshei": left, the whole quest uses the first form.
-    "Fuuma" stays as the Ninja clan's name; the shurikens are "Huuma" like the items. `quest_db` titles say "Kunmune"
-    and "Tuale" where the NPCs are "Kunmun" and "Tuar".
+    "Fuuma" stays as the Ninja clan's name; the shurikens are "Huuma" like the items.
   - Unclear script lines, not in the bug list: `niflheim.txt` 247-248 checks `morison_meat` but sets `morrison_meat`;
     `quests_mora.txt` 4931-4934 gives a level 99 character no EXP; `quests_mora.txt` 2304 takes 5 clues without an effect.
 - **Parked in wave 8:**
@@ -439,10 +442,10 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
     "physical development."); `lvl4_weapon_quest.txt` 1964-1965. Raw CP949 bytes at `quests_malangdo.txt` 813 and
     the "Tip !!" lines near 9645 and 9691.
   - `mission_main.txt` 374: quest 7538's text names "Heavy Metaling and Cobalt Mineral", but `quest_db` wants
-    Skeleton General and Am Mut. "Kafragaten" (7 uses) vs "Kafragarten" (50) is not settled.
+    Skeleton General and Am Mut.
   - "Meoneonuncle" (`cities/malaya.txt`) may be the Manananggal. "Dragon Teeth" (`magic_books.txt` 677) is item
     7266 "Denture from Dragon Mask". Both left.
-  - `quest_db` titles still say "Cast-Iron Caldron", and Bakonawa Lake spawns mob 2328 (DB "Drum") as "Caldron".
+  - Bakonawa Lake spawns mob 2328 (DB "Drum") as "Caldron".
   - `quests_louyang.txt` 3166 needs 2 Poison Bottles but takes 1. Possibly deliberate.
 - **Parked in wave 7:**
   - Garbled or cut off: `quests_lighthalzen.txt` 486-488 (the start of Fishbone's sentence is missing),
@@ -463,8 +466,6 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
     448; `garden_of_time.txt` "[Access information information]".
   - "Professor Serena" (`gunslinger_quests.txt` 482, 488) may be Lady Celena. Left as written.
   - "Neon Mushroom" (`quests_illusion_dungeons.txt`) is mob 3755, plain "Black Mushroom" in the DB. Left.
-  - `quest_db` titles 15111-15119 still say "Furious ..." and "Hard Icicles"; the dialog now has the DB names
-    ("Angry ...", "Solid Icicles").
   - "Commemorative Coins" (`gld_mission_exchange.txt`) is item 6615 "Siege Guild Coin". Kept as a story term.
   - `fortune.txt` future card 67 shows the Hode picture, but its text is about the bull (Minorous).
   - The Dimension Prison NPCs in `garden_of_time.txt` are unfinished upstream: they do nothing when clicked.
@@ -477,7 +478,6 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
     "Two-Horned", "Rake" (2083-2086). Left as written, as on the signposts.
   - `quests_dicastes.txt` 1048 on: the document list uses its own story names ("Frog Eggs" for Spawn).
   - "Freyja" is still used in `AirshipAssault.txt` and `VillaofHighPriest.txt` (precedent: Freya).
-  - `quest_db` title at line 3785 still says "Sapha Certifications?"; the client's quest text was not checked.
   - Item DB inconsistency: "Eden Sabre I/II" (13423, 13424) but "Eden Saber III" (13434).
 - **Parked in wave 4:**
   - "Gefenia" is still used in files not proofread yet ("Geffenia" is the majority, 52 vs 12).
