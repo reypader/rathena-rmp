@@ -2,6 +2,26 @@
 
 Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the client folder.
 
+# Where things stand (2026-12-20)
+- **Step 2 (proofreading and names) is finished** except for the user's in-game checks and the client scan, both listed
+  under step 2. NPC names, quest titles, the last item names and two quest data errors were settled on 2026-12-20; the
+  outcomes are under "Open" in step 2.
+- **Next: milestone step 3, easier dialog navigation.** Not started. Proposed to the user, not yet approved: first survey how
+  the scripts handle menus, `next` and `close` now, then agree on rules, then try them on one small file before any wide change.
+  The rule in `CLAUDE.md` comes first: an early close must never skip a variable or item change that a later step needs.
+- **Pushed:** everything up to this handoff went to `origin/metaling` on 2026-12-20 at the user's request. Later commits
+  stay local until the user asks again.
+- **Nothing from 2026-12-20 was tested in game.** The map server loads cleanly (24,169 NPCs, no script errors).
+- **Lessons from the name work:**
+  - Renaming an NPC means its header, speaker tags and every quoted reference. `stringdiff.py` reports the header lines as
+    "code changed"; that is expected.
+  - `\b` misses a name right after a color code (`^0000cdThomas`). Search again without it afterwards.
+  - Do a dry run with expected counts. "Youth" was both a wrong spelling of Yus and part of real villagers' names.
+  - `changequest` fails without a visible sign if the player doesn't hold the first quest; the map log shows "doesn't have quest".
+  - The server never shows `quest_db` titles. Players read the client's quest text.
+  - Client item names: `gen_rathena_names.py`, `rebuild.sh`, `regress.lua OLD NEW`, then `hangul.lua FILE` on both builds (it
+    waits for input forever without a file name). Back up and install only while the client is closed.
+
 # Parked decisions (need the user)
 
 Rule, by the user (2026-12-19): every parked decision is kept in this file. Add it here when it is parked; when it
@@ -16,7 +36,6 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
 ## State as of 2026-12-19 (proofreading complete, all 11 waves done)
 - **All 499 loaded dialog files are proofread.** `plan.py` shows 0 files left. What remains of step 2 is for the user: the
   "Parked decisions" at the top of this file and the in-game checks below.
-- **Next: milestone step 3, easier dialog navigation** (see `CLAUDE.md`).
 - **After pulling from upstream:** new or changed dialog is not proofread. Remove changed files from `done.txt`, rerun
   `mkref.py` and `plan.py`, and follow "One wave" in the proofread README. Lessons for running agents:
   - Give each agent an assignment file (`work/assign/wave10/` and `wave11/` have examples).
@@ -28,11 +47,12 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
     up -d db login char map` in `tools/docker/`).
   - To wait for a restart, give `--since` a time zone: `T=$(date +%Y-%m-%dT%H:%M:%S%:z)` before it, then `docker logs
     --since $T rathena-map`.
-- **Not pushed:** `metaling` is ahead of `origin`. Push only when the user asks.
 - **Waiting for an in-game check by the user:** a failed refine with normal and HD ore, card separation, a failed
   enchant (Mora), the Sous Chef's Bun errand in Lasagna, and the "Swordsman" job name in the client. From wave 8:
-  quitting the Monk mushroom test, Imelda's extra errand (Malaya), the Poison King quest (Louyang; characters
-  already past Lord Bai Long may have a broken quest log), and Lumin's second answer at the Arena board.
+  quitting the Monk mushroom test, Imelda's extra errand (Malaya), the Poison King quest (Louyang; no character
+  had started it on 2026-12-20), and Lumin's second answer at the Arena board. From 2026-12-20: telling Nagash Arses about the
+  plot in Poison King (one bottle, quest log moves on), the kill counts of Nidabehl Challenge 2, and the renamed NPCs and items
+  (`@item 6757`, `6824`, `13423`, `13424`; `@warp lasagna 140 245`, `@warp ecl_in04 108 215`).
 - **Later, by the user (2026-12-18): a full scan of the client** for text that is still Korean or does not match the
   server. Not part of wave 8. Known so far: navigation names (`data.grf` `navi_*_krpri.lub`) are Korean,
   monster names were never audited, and the refine window may still warn that gear can be destroyed.

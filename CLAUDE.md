@@ -75,7 +75,7 @@ Work through these in order:
    real errors (e.g. names cut off at the 49-character limit), and rebase conflicts are dealt with
    when they happen. Item and skill names: done on the client side (see `HANDOFF.md`).
 2. **Proofread NPC dialog.** Fix typos and inconsistent names of items, monsters, maps and other
-   NPCs in `npc/`. Done 2026-12-19 (all 499 files); parked decisions are in `HANDOFF.md`. Workflow, tooling and the
+   NPCs in `npc/`. Done 2026-12-20 (all 499 files, NPC names included); outcomes are in `HANDOFF.md`. Workflow, tooling and the
    user's precedents: `tools/metaling/proofread/README.md`. State: `HANDOFF.md`.
 3. **Easier dialog navigation.** Add back options alongside next where possible, and allow
    closing a dialog early, but only where that cannot break quest state. Never let an early close
