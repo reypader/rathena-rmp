@@ -175,8 +175,12 @@ repo root. Generated files go in `work/` (gitignored).
 - **Raw CP949 bytes** in a script (untranslated Korean, Ω, °) display correctly in the Korean client.
   Never touch them; list untranslated text in `HANDOFF.md`. `apply.py` keeps them byte for byte.
 - **Monster spawn names** in a `monster` command are shown over the monster and may be fixed
-  ("Escaped Hillslion"). NPC header display names may not, since events reference them
-  (`Hillsrion#alba01` keeps its name).
+  ("Escaped Hillslion"). Agents leave NPC header display names alone, since events reference them. The
+  orchestrator fixes misspelled ones together with every reference and speaker tag (user's go-ahead,
+  2026-12-20). `spell.sh` can't find them: `names.dic` whitelists every header. The client shows only the
+  first 23 characters of a name.
+- **NPC names settled 2026-12-20:** "Nidhogg" (not Nydhog or Nydhogg), "Elena Volkova" (not Bolkova), "Hibba Agip"
+  (not Hiba Ajif), "Abidal" (not Avidal), "Serious Venknick", "Truly Suspicious Dealer" (was Awfully, too long).
 - **Garbled translation leftovers** ("rethe arrangements = but", "MalangdoX Records on
   refinementO") are left alone and listed in `HANDOFF.md` for a later pass.
 

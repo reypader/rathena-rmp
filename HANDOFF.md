@@ -9,8 +9,15 @@ is settled, remove it here and record the outcome with the details below.
 
 - **Academy quiz:** `academy.txt` 6880/6885 "Happening" gives Thief two points and Archer none. Give one to Archer?
 - **"Memory Record":** change the two DB names (6757, 6824) or about 107 lines of dialog? See "Memory Record, parked".
-- **Misspelled NPC headers:** rename them, with the script references? Hillsrion, "Suspious Dealer", "Bizzare
-  Sculpture", "Spledide Soldier", "Serious Venknicka", "Britoria Training Instructor", "Nydhog", "Monsterous Man".
+- **Characters spelled differently per episode** (counts from 2026-12-20; proposed spelling first):
+  - Settled by an item DB name: "Philopontes" (5; "Philopontess" 31, "Philofontes" 16), "Nihil" (107; "Nyhill" 163, also
+    in `quest_db` titles), "Kaya Toss" (47; "Kaya Tos" 57), "Shalosh" (24; "Shaloshi" 221).
+  - Settled by majority: "Maggi" (83; "Magi" 59, mostly `quests_17_2.txt`), "Mark Esha" (36; "Mark Ishar" 3, and "Alice
+    Ishar" with him), "Alp Ocart" (25; "Alf Ocat" 2), "Barget Tiblack" (54; "Bazett Teablack" 39, "Bagette Teeblack" 3).
+  - "Vidblainn" (17, and the client's map name) or "Viblainn" (`castle_db.yml`, `guild_flags.txt`)?
+  - No proposal: "Jarute HesLanta" (Dicastes) / "Jeruth Hesranta" (14.3), "Marry Jae" / "Marry Jay" (weekend dungeons).
+- **NPC names that are unclear or cut off** (the client shows 23 characters): "Giantaurus Butter", "Supreme Elec rope",
+  "The sensitive-minded ela" (Lasagna), "Vending Machine for Nov" ("Novice Vending Machine" would fit).
 - **`quest_db` titles with old names:** update them? Swordman, Utans, Lost Imir Heart, Cast-Iron Caldron, Furious ...,
   Hard Icicles, Sapha Certifications.
 - **Names with no clear winner:** "Kafragaten" / "Kafragarten", "Yus" / "Yuseh" / "Yuse", "Gyver" / "Guyver",
@@ -198,11 +205,17 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
   Memory Record", look like translation errors themselves, and quest titles in `quest_db` say "Memory
   Record". Left as written. Decide with the user whether to fix the two DB names in place (step 1
   rule: real errors only) or apply them to the dialog.
-- **Hillsrion NPC header:** `quests_13_1.txt` 7454 `Hillsrion#alba01` still shows "Hillsrion" over
-  the NPC. The header is referenced by `donpcevent`/`enablenpc`, so renaming it needs the code
-  references changed too.
-- **Pilot rows left as written, for a later look:** "Moroq's" (`quests_eclage.txt` 9530) and
-  "[Guardian Nydhog]" (`EclageInterior.txt` 356, NPC display name "Nydhog").
+- **NPC headers: misspellings fixed 2026-12-20.** All 6,101 display names in the loaded scripts were spellchecked and
+  compared with their own speaker tags, with each other and (monster museum) with the mob DB. Headers, speaker tags and
+  script references were changed together. Checked by a clean map server load only, not in game.
+  - Misspelled: Hillslion (`#alba01`), Suspicious Dealer, Bizarre Sculpture, Splendide Soldier, Serious Venknick, Britoniah
+    Training Instructor, Monstrous Man, Gaunt Prisoner, Food Distributor, Restaurateur, Concave Rock, Dark Machine TX100,
+    Laphines' Conversation, and six monster museum exhibits (now the DB names).
+  - "Awfully Suspious Dealer" is now "Truly Suspicious Dealer": with "Awfully" the corrected name is over 23 characters.
+  - Same character, clear majority: "Nidhogg" (Hazy Forest, Eclage), "Elena Volkova" (17.2, and mob 3630 in the DB), "Hibba
+    Agip" and "Abidal the Advisor" (16.1).
+  - The client's `OngoingQuestInfoList_True.lub` still says "Britoria"; leave it for the client scan.
+- **Pilot row left as written, for a later look:** "Moroq's" (`quests_eclage.txt` 9530).
 - **Content bugs: fixed 2026-12-17** (commits 671d286 and the one after it). `quests_18` 7869 quest
   1655 → 16555 (the Dinar route of the daily could not finish); `quests_14_3_bis` count checks 39/29 →
   40/30 to match `delitem`; `npctalk` targets in `quests_16_1` 5788/5790 (`#ep16_0` → `#ep16_01`, the
@@ -416,7 +429,6 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
     "Koshei, the Immortal" vs mob 1890 "The Immortal Koshei": left, the whole quest uses the first form.
     "Fuuma" stays as the Ninja clan's name; the shurikens are "Huuma" like the items. `quest_db` titles say "Kunmune"
     and "Tuale" where the NPCs are "Kunmun" and "Tuar".
-  - Misspelled NPC header, not changed: "Monsterous Man" (`quests_morocc.txt` 4056).
   - Unclear script lines, not in the bug list: `niflheim.txt` 247-248 checks `morison_meat` but sets `morrison_meat`;
     `quests_mora.txt` 4931-4934 gives a level 99 character no EXP; `quests_mora.txt` 2304 takes 5 clues without an effect.
 - **Parked in wave 8:**
@@ -424,9 +436,7 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
     "physical development."); `lvl4_weapon_quest.txt` 1964-1965. Raw CP949 bytes at `quests_malangdo.txt` 813 and
     the "Tip !!" lines near 9645 and 9691.
   - `mission_main.txt` 374: quest 7538's text names "Heavy Metaling and Cobalt Mineral", but `quest_db` wants
-    Skeleton General and Am Mut. The header "Britoria Training Instructor" (`mission_npc.txt`) is unchanged; the
-    dialog now says Britoniah. "Kafragaten" (7 uses) vs "Kafragarten" (50) is not settled.
-  - Misspelled NPC headers, not changed: the "Suspious Dealer"s in `quests_malangdo.txt`.
+    Skeleton General and Am Mut. "Kafragaten" (7 uses) vs "Kafragarten" (50) is not settled.
   - "Meoneonuncle" (`cities/malaya.txt`) may be the Manananggal. "Dragon Teeth" (`magic_books.txt` 677) is item
     7266 "Denture from Dragon Mask". Both left.
   - `quest_db` titles still say "Cast-Iron Caldron", and Bakonawa Lake spawns mob 2328 (DB "Drum") as "Caldron".
@@ -453,7 +463,6 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
   - `quest_db` titles 15111-15119 still say "Furious ..." and "Hard Icicles"; the dialog now has the DB names
     ("Angry ...", "Solid Icicles").
   - "Commemorative Coins" (`gld_mission_exchange.txt`) is item 6615 "Siege Guild Coin". Kept as a story term.
-  - Misspelled NPC header "Bizzare Sculpture" (`FridayDungeon.txt` 245), not changed.
   - `fortune.txt` future card 67 shows the Hode picture, but its text is about the bull (Minorous).
   - The Dimension Prison NPCs in `garden_of_time.txt` are unfinished upstream: they do nothing when clicked.
 - **Parked in wave 5:**
@@ -464,8 +473,6 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
   - Scaraba names in `eden_131_140.txt` ("Uni-Horn", "Horn", "Rake Horn") vs DB "One-Horned",
     "Two-Horned", "Rake" (2083-2086). Left as written, as on the signposts.
   - `quests_dicastes.txt` 1048 on: the document list uses its own story names ("Frog Eggs" for Spawn).
-  - Misspelled NPC headers, not changed: "Spledide Soldier" (`dimensional_gap.txt` 68) and "Serious
-    Venknicka" (`cities/dicastes.txt` 405).
   - "Freyja" is still used in `AirshipAssault.txt` and `VillaofHighPriest.txt` (precedent: Freya).
   - `quest_db` title at line 3785 still says "Sapha Certifications?"; the client's quest text was not checked.
   - Item DB inconsistency: "Eden Sabre I/II" (13423, 13424) but "Eden Saber III" (13434).
