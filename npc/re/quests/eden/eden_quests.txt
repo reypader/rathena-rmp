@@ -1840,7 +1840,7 @@ moc_para01,112,96,5	script	Administrator Michael	4_M_RUSMAN1,{
 			if (Class == Job_Swordman || Class == Job_Swordman_High || Class == Job_Knight || Class == Job_Crusader) {
 				callsub S_Select,"We have one and Two-handed swords",
 					1192,"Eden Slayer I","Two-handed sword","Attack 162","",//P_Slayer1
-					13423,"Eden Sabre I","One-handed sword","Attack 147","This is what we strive for.";//P_Sabre1
+					13423,"Eden Saber I","One-handed sword","Attack 147","This is what we strive for.";//P_Sabre1
 			}
 			if (Class == Job_Thief || Class == Job_Thief_High || Class == Job_Assassin || Class == Job_Rogue || Class == Job_Ninja || Class == Job_Novice || Class == Job_Novice_High) {
 				callsub S_Select,"",
@@ -1848,7 +1848,7 @@ moc_para01,112,96,5	script	Administrator Michael	4_M_RUSMAN1,{
 			}
 			if (Class == Job_Merchant || Class == Job_Merchant_High || Class == Job_Blacksmith || Class == Job_Alchemist) {
 				callsub S_Select,"We have a mace and a One-handed sword",
-					13423,"Eden Sabre I","One-handed sword","Attack 147","This is what we strive for.",// P_Sabre1
+					13423,"Eden Saber I","One-handed sword","Attack 147","This is what we strive for.",// P_Sabre1
 					16004,"Eden Mace I","Mace","Attack 142","";// P_Mace1
 			}
 			if (Class == Job_Archer || Class == Job_Archer_High || Class == Job_Hunter || Class == Job_Dancer || Class == Job_Bard) {
@@ -1920,7 +1920,7 @@ moc_para01,112,96,5	script	Administrator Michael	4_M_RUSMAN1,{
 			mes "[Michael]";
 			if (Class == Job_Swordman || Class == Job_Swordman_High || Class == Job_Knight || Class == Job_Crusader) {
 				callsub S_Select,"We have one and Two-handed swords",
-					13424,"Eden Sabre II","One-handed sword","Attack 170","",///P_Sabre2
+					13424,"Eden Saber II","One-handed sword","Attack 170","",///P_Sabre2
 					1193,"Eden Slayer II","Two-handed sword","Attack 185","";//P_Slayer2
 			}
 			if (Class == Job_Thief || Class == Job_Thief_High || Class == Job_Assassin || Class == Job_Rogue || Class == Job_Novice || Class == Job_Novice_High || Class == Job_Super_Novice || Class == Job_Soul_Linker || Class == Job_Ninja) {
@@ -1942,7 +1942,7 @@ moc_para01,112,96,5	script	Administrator Michael	4_M_RUSMAN1,{
 			}
 			if (Class == Job_Merchant || Class == Job_Merchant_High || Class == Job_Blacksmith || Class == Job_Alchemist) {
 				callsub S_Select,"We have a mace and a One-handed sword",
-					13424,"Eden Sabre II","One-handed sword","Attack 170","",//P_Sabre2
+					13424,"Eden Saber II","One-handed sword","Attack 170","",//P_Sabre2
 					16005,"Eden Mace II","Mace","Attack 163","";// P_Mace2
 			}
 			if (Class == Job_Gunslinger) {

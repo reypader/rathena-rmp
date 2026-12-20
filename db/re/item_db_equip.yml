@@ -66547,7 +66547,7 @@ Body:
       }
   - Id: 13423
     AegisName: P_Sabre1
-    Name: Eden Sabre I
+    Name: Eden Saber I # metaling: upstream has "Sabre"
     Type: Weapon
     SubType: 1hSword
     Attack: 147
@@ -66576,7 +66576,7 @@ Body:
       NoAuction: true
   - Id: 13424
     AegisName: P_Sabre2
-    Name: Eden Sabre II
+    Name: Eden Saber II # metaling: upstream has "Sabre"
     Type: Weapon
     SubType: 1hSword
     Attack: 170
