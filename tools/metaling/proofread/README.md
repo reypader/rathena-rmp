@@ -181,6 +181,9 @@ repo root. Generated files go in `work/` (gitignored).
   first 23 characters of a name.
 - **NPC names settled 2026-12-20:** "Nidhogg" (not Nydhog or Nydhogg), "Elena Volkova" (not Bolkova), "Hibba Agip"
   (not Hiba Ajif), "Abidal" (not Avidal), "Serious Venknick", "Truly Suspicious Dealer" (was Awfully, too long).
+  A character spelled differently per episode takes the name in the item DB (cards, costumes), else the most common
+  one (user decision): "Philopontes", "Nihil", "Kaya Toss", "Shalosh", "Sarah Irene", "Maggi", "Mark Esha", "Alp Ocart".
+  The castle is "Vidblainn".
 - **Garbled translation leftovers** ("rethe arrangements = but", "MalangdoX Records on
   refinementO") are left alone and listed in `HANDOFF.md` for a later pass.
 

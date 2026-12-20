@@ -9,13 +9,15 @@ is settled, remove it here and record the outcome with the details below.
 
 - **Academy quiz:** `academy.txt` 6880/6885 "Happening" gives Thief two points and Archer none. Give one to Archer?
 - **"Memory Record":** change the two DB names (6757, 6824) or about 107 lines of dialog? See "Memory Record, parked".
-- **Characters spelled differently per episode** (counts from 2026-12-20; proposed spelling first):
-  - Settled by an item DB name: "Philopontes" (5; "Philopontess" 31, "Philofontes" 16), "Nihil" (107; "Nyhill" 163, also
-    in `quest_db` titles), "Kaya Toss" (47; "Kaya Tos" 57), "Shalosh" (24; "Shaloshi" 221).
-  - Settled by majority: "Maggi" (83; "Magi" 59, mostly `quests_17_2.txt`), "Mark Esha" (36; "Mark Ishar" 3, and "Alice
-    Ishar" with him), "Alp Ocart" (25; "Alf Ocat" 2), "Barget Tiblack" (54; "Bazett Teablack" 39, "Bagette Teeblack" 3).
-  - "Vidblainn" (17, and the client's map name) or "Viblainn" (`castle_db.yml`, `guild_flags.txt`)?
-  - No proposal: "Jarute HesLanta" (Dicastes) / "Jeruth Hesranta" (14.3), "Marry Jae" / "Marry Jay" (weekend dungeons).
+- **Characters spelled differently per episode, still open** (the user is checking the first two):
+  - "Jarute HesLanta" (`quests_dicastes.txt` 1815) / "Jeruth Hesranta" (`quests_14_3_bis.txt` 783): the same Sapha
+    ("We had an important discussion together back in Diel", cutin `ep13_heslanta.bmp`). "Jarute" / "Jeruth" is his title,
+    minister. "Jarute Vyhannus" (Dicastes) / "Jeruth Vehanus" (14.3, line 1823) is the same kind of pair.
+  - "Marry Jae" (`WeekendDungeon.txt`) / "Marry Jay" (`FridayDungeon.txt`): same sprite and role, one per dungeon. Maybe
+    sisters. A third one, "Mary Juj#0_2" (`FridayDungeon.txt` 195), is disabled.
+  - "Barget Tiblack" (14.3, 54 uses) / "Bazett Teablack" (13.2, 39) / "Bagette Teeblack" (16.1, 3): the user approved Barget
+    before we noticed that item 6074 is "Bazett's Order". By the DB rule it should be Bazett Teablack. Ask again.
+  - Philopontes's short name: "Tess" (16.2, 17.2) / "Tes" (17.1).
 - **NPC names that are unclear or cut off** (the client shows 23 characters): "Giantaurus Butter", "Supreme Elec rope",
   "The sensitive-minded ela" (Lasagna), "Vending Machine for Nov" ("Novice Vending Machine" would fit).
 - **`quest_db` titles with old names:** update them? Swordman, Utans, Lost Imir Heart, Cast-Iron Caldron, Furious ...,
@@ -24,7 +26,6 @@ is settled, remove it here and record the outcome with the details below.
   "Tomei-Tomas" / "Tomatomas" / "Thomas", "Eden Sabre I/II" / "Eden Saber III" (item DB).
 - **Quest text against quest data:** quest 7538 names other monsters than `quest_db` wants (`mission_main.txt` 374);
   `quests_louyang.txt` 3166 needs 2 Poison Bottles but takes 1.
-- **"Sara" / "Sarah" Irene:** `SaraMemory.txt` (headers included) says Sara, `SarahAndFenrir.txt` and the DB say Sarah.
 
 The "Parked in wave N" lists in step 2 have the line numbers and the smaller items.
 
@@ -214,7 +215,12 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
   - "Awfully Suspious Dealer" is now "Truly Suspicious Dealer": with "Awfully" the corrected name is over 23 characters.
   - Same character, clear majority: "Nidhogg" (Hazy Forest, Eclage), "Elena Volkova" (17.2, and mob 3630 in the DB), "Hibba
     Agip" and "Abidal the Advisor" (16.1).
-  - The client's `OngoingQuestInfoList_True.lub` still says "Britoria"; leave it for the client scan.
+  - Recurring characters, approved by the user the same day. The item DB name wins: "Philopontes", "Nihil", "Kaya Toss",
+    "Shalosh", "Sarah Irene". Otherwise the most common one: "Maggi", "Mark Esha" and "Alice Esha", "Alp Ocart". The castle
+    is "Vidblainn" (`castle_db.yml`, flag, warper). Also changed: four `quest_db` titles, and the instance "Sarah's Memories"
+    (`instance_db.yml` and `SaraMemory.txt` must match). Every quoted NPC reference in the changed files still resolves.
+  - For the client scan: `OngoingQuestInfoList_True.lub`, `tipbox.lub` and `mapInfo_true.lub` still have Britoria, Elena
+    Bolkova, Nyhill, Kaya Tos, Philofontes and Sara's Memory.
 - **Pilot row left as written, for a later look:** "Moroq's" (`quests_eclage.txt` 9530).
 - **Content bugs: fixed 2026-12-17** (commits 671d286 and the one after it). `quests_18` 7869 quest
   1655 → 16555 (the Dinar route of the daily could not finish); `quests_14_3_bis` count checks 39/29 →
