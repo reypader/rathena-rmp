@@ -9,10 +9,6 @@ is settled, remove it here and record the outcome with the details below.
 
 - **Academy quiz:** `academy.txt` 6880/6885 "Happening" gives Thief two points and Archer none. Give one to Archer?
 - **"Memory Record":** change the two DB names (6757, 6824) or about 107 lines of dialog? See "Memory Record, parked".
-- **NPC names that are unclear or cut off** (the client shows 23 characters): "Giantaurus Butter", "Supreme Elec rope",
-  "The sensitive-minded ela" (Lasagna).
-- **Names with no clear winner:** "Gyver" / "Guyver",
-  "Tomei-Tomas" / "Tomatomas" / "Thomas".
 - **Quest text against quest data:** quest 7538 names other monsters than `quest_db` wants (`mission_main.txt` 374);
   `quests_louyang.txt` 3166 needs 2 Poison Bottles but takes 1.
 
@@ -201,6 +197,10 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
   request" (NPC "Sweep") and names that no loaded script settles (Doomk, Lyoda, Lared, Balaur, Ferrus).
   - "Eden Saber I/II" (13423, 13424, were Sabre; user's decision), like "Eden Saber III". Item DB, Eden shop text and client
     item names (installed, backup `translation_kit/out/itemInfo_true.before_eden_saber.lub`).
+  - "Gyver" (Airship, was also Guyver). Lasagna's Captain Tomas is Malangdo's Village Chief "Tomas#mal": "Tomas", full name
+    "Tomei Tomas" (was Thomas, Tomatomas, Tomei-Tomas). His ship is "Navi" like in Malangdo (was Butterfly; "navi" is Korean
+    for butterfly). "The sensitive eldest" (was cut off at "ela") and "Supreme Electric Rope" (was Elec rope).
+    "Giantaurus Butter" stays: no source settles it. All by user decision. The client's quest text was not checked for these.
   - "Kafragarten" (5 titles; the scripts already had it). "Novice Vending Machine" (was "Vending Machine for Nov").
   - Priest "Yus" (Yus Amal) in `quests_18.txt`: was also Yuseh, Yuse, and "Youth" on 6 lines. The villagers called "Angry
     Youth" and so on are other people.

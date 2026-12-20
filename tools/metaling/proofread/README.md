@@ -185,6 +185,7 @@ repo root. Generated files go in `work/` (gitignored).
   one (user decision): "Nihil", "Kaya Toss", "Shalosh", "Sarah Irene", "Bazett Teablack", "Maggi", "Mark Esha", "Alp Ocart".
   By user decision: "Philopontess" ("Tess" for short), "Jarute HesLanta", "Jarute Vyhannus" ("Jarute" is a title).
   The castles are "Vidblainn" and "Kafragarten". The priest in episode 18 is "Yus" (Yus Amal).
+  Lasagna's captain is "Tomas" ("Tomei Tomas" in full) and his ship is "Navi", as in Malangdo.
 - **Quest titles** in `db/re/quest_db.yml` use the names from the dialog and DBs, fixed in place with `# metaling: upstream
   has "..."` (user's go-ahead, 2026-12-20). The server never shows them; the client's quest text is separate.
 - **Garbled translation leftovers** ("rethe arrangements = but", "MalangdoX Records on
