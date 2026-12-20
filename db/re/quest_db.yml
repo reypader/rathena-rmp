@@ -4641,9 +4641,9 @@ Body:
   - Id: 7538
     Title: Nidabehl Challenge 2
     Targets:
-      - Mob: SKELETON_GENERAL
+      - Mob: HEAVY_METALING # metaling: upstream has SKELETON_GENERAL
         Count: 35
-      - Mob: AM_MUT
+      - Mob: COBALT_MINERAL # metaling: upstream has AM_MUT
         Count: 35
   - Id: 7539
     Title: Valfreyja Challenge 1
