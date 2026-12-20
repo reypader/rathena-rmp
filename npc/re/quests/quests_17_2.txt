@@ -3400,7 +3400,7 @@ ba_maison,131,197,3	duplicate(dummy_cloaked_npc)	#ep172_beta-7	4_EP17_BROKENBETA
 ba_maison,64,187,3	duplicate(dummy_cloaked_npc)	#ep172_beta-8	4_EP17_BROKENBETA
 ba_maison,70,256,3	duplicate(dummy_cloaked_npc)	#ep172_beta-9	4_EP17_BROKENBETA
 
-ba_maison,303,141,3	script	Elena Bolkova#ep172_eln	4_F_ELENA,{
+ba_maison,303,141,3	script	Elena Volkova#ep172_eln	4_F_ELENA,{
 	if (checkweight(1000103,10) == 0) {
 		mes "You cannot proceed with the quest because you have too many items in your possession.";
 		mes "Please clean up your inventory and try again.";
@@ -3408,23 +3408,23 @@ ba_maison,303,141,3	script	Elena Bolkova#ep172_eln	4_F_ELENA,{
 	}
 	if (ep17_2_main == 27) {
 		cutin "162elena_01",2;
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "Hey, adventurer, this way. Did you get any results?";
 		next;
 		select( "Why, Elena?" );
 		cutin "162elena_02",2;
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "Lucky asked me a favor.";
 		mes "Elyumina seems to have been attacked again.";
 		mes "I just happen to be nearby at the time and somehow pull her out from that predicament.";
 		next;
 		select( "Show her the cores." );
 		cutin "162elena_01",2;
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "Did you found anything unusual?";
 		mes "I've already searched a lot of places in the mansion, and all of it were empty.";
 		next;
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "What, so did you?";
 		mes "How do these guys avoid our eyes and keep making trouble?";
 		mes "It's very annoying.";
@@ -3448,12 +3448,12 @@ ba_maison,303,141,3	script	Elena Bolkova#ep172_eln	4_F_ELENA,{
 		mes "What is this!!!!";
 		next;
 		cutin "162elena_01",2;
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "Hey, suspicious guy, you're that guy, right?";
 		mes "You look exactly like guy that I missed at the lab last time.";
 		specialeffect EF_TRACKCASTING, AREA, "Eisen Werner#ep172_eiz";
 		next;
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "I'm very lucky. How did a big fish like you ended up here?";
 		next;
 		cutin "ep16_eisen01",0;
@@ -3465,7 +3465,7 @@ ba_maison,303,141,3	script	Elena Bolkova#ep172_eln	4_F_ELENA,{
 		mes "I don't have anything to say to you, so just let me go.";
 		next;
 		cutin "162elena_01",2;
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "Stop opening your filthy mouth.";
 		mes "Ha, My personality has already died a long time ago.";
 		mes "Uh, take this guy as prisoner, uh and keep him alive.";
@@ -3486,7 +3486,7 @@ ba_maison,303,141,3	script	Elena Bolkova#ep172_eln	4_F_ELENA,{
 		mes "If you answer me, I am willing to cooperate with you in response.";
 		next;
 		cutin "162elena_01",2;
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "You're not in the position to negotiate, are you?";
 		specialeffect EF_MAGICALBULLET, AREA, "Eisen Werner#ep172_eiz";
 		npctalk "Damn it!", "Eisen Werner#ep172_eiz", bc_self;
@@ -3497,7 +3497,7 @@ ba_maison,303,141,3	script	Elena Bolkova#ep172_eln	4_F_ELENA,{
 		mes "Where did the guys from Cor go?";
 		next;
 		cutin "162elena_01",2;
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "(This guy, why would he be curious about that? It looks like he came here to join his colleagues late... Wouldn't we know where the others are if we successfully talk it out?)";
 		next;
 		cutin "ep16_eisen01",0;
@@ -3511,20 +3511,20 @@ ba_maison,303,141,3	script	Elena Bolkova#ep172_eln	4_F_ELENA,{
 		npctalk "(Hehehe. I will take care of you all the moment I join my colleagues.)";
 		next;
 		cutin "162elena_01",2;
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "You look so arrogant, don't you?";
-		mes "I don't know what you're planning, but I Elena Bolkova will take you.";
+		mes "I don't know what you're planning, but I Elena Volkova will take you.";
 		next;
 		cutin "ep16_eisen02",0;
 		mes "[Eisen]";
 		mes "I'm willing to come with you.";
 		next;
 		cutin "162elena_01",2;
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "What a weird guy. I'll take this guy with me. Rookie is probably there too.";
 		next;
 		cutin "162elena_02",2;
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "Huh? Where will I bring this guy?";
 		mes "Ah, the guesthouse. We are currently using it as a prison.";
 		mes "Follow me. Also, I'll take all the cores with me.";
@@ -3542,7 +3542,7 @@ ba_maison,303,141,3	script	Elena Bolkova#ep172_eln	4_F_ELENA,{
 	}
 	if (ep17_2_main == 28) {
 		cutin "162elena_01",2;
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "I'll see you at the guesthouse.";
 		close2;
 		cutin "",255;
@@ -3550,7 +3550,7 @@ ba_maison,303,141,3	script	Elena Bolkova#ep172_eln	4_F_ELENA,{
 		end;
 	}
 	cutin "162elena_01",2;
-	mes "[Elena Bolkova]";
+	mes "[Elena Volkova]";
 	mes "I'm watching the area to see if there are hidden enemies lurking around.";
 	mes "There are a lot of blind spots in this place.";
 	close3;
@@ -3583,10 +3583,10 @@ ba_in01,35,142,5	script	Rebellion#ep172_rb02	4_M_REBELLION3,{
 	end;
 }
 
-ba_in01,20,145,3	script	Elena Bolkova#ep172_eln_	4_F_ELENA,{
+ba_in01,20,145,3	script	Elena Volkova#ep172_eln_	4_F_ELENA,{
 	if (ep17_2_main == 28) {
 		cutin "162elena_02",2;
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "Oh, here you are, this way, is Lucky not here yet?";
 		next;
 		cloakoffnpcself( "Rookie#ep172_rk02" );
@@ -3599,7 +3599,7 @@ ba_in01,20,145,3	script	Elena Bolkova#ep172_eln_	4_F_ELENA,{
 		mes "Who is that?";
 		next;
 		cutin "162elena_01",2;
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "A big catch?";
 		mes "Just watch. It's a sight for these two to play.";
 		next;
@@ -3645,7 +3645,7 @@ ba_in01,20,145,3	script	Elena Bolkova#ep172_eln_	4_F_ELENA,{
 		mes "Hey, I've been telling you that I'm a member of the Illusion for a while now. Do you even know how many years I've been doing this for?";
 		next;
 		cutin "162elena_01",2;
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "(See, isn't it funny? Watching them fight like that.)";
 		next;
 		cutin "16loo_01",1;
@@ -3702,7 +3702,7 @@ ba_in01,20,145,3	script	Elena Bolkova#ep172_eln_	4_F_ELENA,{
 		mes "How dare you ignore the Great Elyumina, the line is very short, isn't it?";
 		next;
 		cutin "162elena_02",2;
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "Fuahahahahaha!!!!";
 		mes "No, what am I seeing?!!!";
 		mes "I thought our teamwork was good, but we're not as good as our enemies?";
@@ -3743,7 +3743,7 @@ ba_in01,20,145,3	script	Elena Bolkova#ep172_eln_	4_F_ELENA,{
 		mes "I think I've seen a fluorescent liquid in the sewage treatment plant, you can get it if you catch a black colored heart hunter scout.";
 		next;
 		cutin "162elena_01",2;
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "Then I'll stay here and protect this place, and when he wakes up, shouldn't someone stay here and knock him out again?";
 		mes "You two, can leave it to me. Don't worry about this place.";
 		ep17_2_main = 29;
@@ -3759,7 +3759,7 @@ ba_in01,20,145,3	script	Elena Bolkova#ep172_eln_	4_F_ELENA,{
 	}
 	if (ep17_2_main == 30) {
 		cutin "162elena_01",2;
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "Est is probably right in the front lounge.";
 		mes "Go ahead and meet with Est first, and I'll join later.";
 		close3;
@@ -3779,7 +3779,7 @@ ba_in01,20,145,3	script	Elena Bolkova#ep172_eln_	4_F_ELENA,{
 		close3;
 	}
 	cutin "162elena_01",2;
-	mes "[Elena Bolkova]";
+	mes "[Elena Volkova]";
 	mes "Don't worry about this place. I'm guarding it properly.";
 	close3;
 
@@ -3841,18 +3841,18 @@ ba_in01,15,147,3	script	Elyumina#ep172_elmn02	4_EP17_ELYUMINA,{
 		mes "It's a disgrace to me, the great Elyumina.";
 		next;
 		cutin "162elena_01",0;
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "Huh, how about me if there's no one else to go with?";
 		mes "or Est.";
 		mes "Didn't you join Est in the last operation?";
 		next;
 		select( "Where is Est?" );
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "She is probably right in the front lounge.";
 		mes "Didn't you see her when you came?";
 		mes "I'll also take the opportunity to turn them over and join you later.";
 		next;
-		mes "[Elena Bolkova]";
+		mes "[Elena Volkova]";
 		mes "Est, is good with brainstorm things. Hahahaha.";
 		mes "Go ahead and meet with Est.";
 		delitem 7110,10;

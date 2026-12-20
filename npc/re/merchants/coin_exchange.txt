@@ -224,7 +224,7 @@ malangdo,236,179,5	script	Dark Merchant K	554,{
 	}
 }
 
-malangdo,233,180,3	script	Dark MachineTX100	564,{
+malangdo,233,180,3	script	Dark Machine TX100	564,{
 	if (checkweight(1201,1) == 0) {
 		mes "It seems you have too much in your inventory. Let's try again after getting rid of some of your belongings.";
 		close;

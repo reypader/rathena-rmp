@@ -3131,20 +3131,20 @@ malangdo,183,202,3	script	Godoree#ml3	547,{
 	close;
 }
 
-malangdo,203,116,5	script	Suspious Dealer#ml	543,{
+malangdo,203,116,5	script	Suspicious Dealer#ml	543,{
 	mes "He appears to be listening intently.";
 	mes "Upon hearing you approach, he pretends to be completely oblivious.";
 	next;
-	mes "[Suspious Dealer]";
+	mes "[Suspicious Dealer]";
 	mes "Oh the pain, oh the pain of it all...";
 	close;
 }
 
-malangdo,205,116,3	script	Very Suspious Dealer#ml1	543,{
+malangdo,205,116,3	script	Very Suspicious Dealer#ml1	543,{
 	mes "On listening to the story for";
 	mes "a while, he pretends to be indifferent once hearing someone's noise.";
 	next;
-	mes "[Suspious Dealer]";
+	mes "[Suspicious Dealer]";
 	mes "Could it BE any smoggier today?";
 	close;
 }
@@ -3162,13 +3162,13 @@ malangdo,197,120,5	script	A Foolish Cat#ml	546,{
 malangdo,196,120,0	script	#ml1	-1,2,2,{
 OnTouch:
 	if (malang_bad_guys == 1 || malang_bad_guys == 2) {
-		mes "You hear a conversation between the Suspious Dealers.";
+		mes "You hear a conversation between the Suspicious Dealers.";
 		next;
-		mes "[Suspious Dealer]";
+		mes "[Suspicious Dealer]";
 		mes "Because unexpected robbery at that moment...";
 		mes "our great work has delayed.";
 		next;
-		mes "[Very Suspious Dealer]";
+		mes "[Very Suspicious Dealer]";
 		mes "Do not worry about the thing, I placed it near balloon bag where";
 		mes "Ship Navi is in the north, and I hid it perfectly.";
 		next;
@@ -3182,16 +3182,16 @@ OnTouch:
 	} else if (malang_bad_guys > 2 && malang_bad_guys < 8) {
 		mes "You still hear a suspicious conversation.";
 		next;
-		mes "[Suspious Dealer]";
+		mes "[Suspicious Dealer]";
 		mes "But near the balloon bag is still";
 		mes "worrying so much!";
 		next;
-		mes "[Very Suspious Dealer]";
+		mes "[Very Suspicious Dealer]";
 		mes "Oh how cowardly you are!";
 		mes "I hid it in ship Navi perfectly.";
 		mes "Relax!";
 		next;
-		mes "[Suspious Dealer]";
+		mes "[Suspicious Dealer]";
 		mes "The rest of part is in staffs.";
 		mes "We should believe.";
 		next;
@@ -3206,11 +3206,11 @@ OnTouch:
 	} else if (malang_bad_guys > 7) {
 		mes "You still hear a suspicious conversation.";
 		next;
-		mes "[Suspious Dealer]";
+		mes "[Suspicious Dealer]";
 		mes "Star candy is still healthy,";
 		mes "what happens?";
 		next;
-		mes "[Very Suspious Dealer]";
+		mes "[Very Suspicious Dealer]";
 		mes "No way...";
 		mes "We should get more bad cans.";
 		close;
@@ -3237,29 +3237,29 @@ OnTouch:
 	end;
 }
 
-malangdo,171,163,3	script	Awfully Suspious Dealer	543,{
+malangdo,171,163,3	script	Truly Suspicious Dealer	543,{
 	if (malang_bad_guys < 4) {
-		mes "[Awfully Suspious Dealer]";
+		mes "[Truly Suspicious Dealer]";
 		mes "We quit selling them, find another merchant!";
 		close;
 	} else if (malang_bad_guys == 4) {
-		mes "[Awfully Suspious Dealer]";
+		mes "[Truly Suspicious Dealer]";
 		mes "Bad cans?";
 		mes "Due to lots of work in here";
 		mes "can't have a short time to talk?";
 		next;
 		switch(select("Look suspicious?:I knew all things here!")) {
 		case 1:
-			mes "[Awfully Suspious Dealer]";
+			mes "[Truly Suspicious Dealer]";
 			mes "I have a same boat with you!";
 			close;
 		case 2:
-			mes "[Awfully Suspious Dealer]";
+			mes "[Truly Suspicious Dealer]";
 			mes "...";
 			mes "You searched the lounge of ship Navi?";
 			mes "...";
 			next;
-			mes "[Awfully Suspious Dealer]";
+			mes "[Truly Suspicious Dealer]";
 			mes "It looks wrong place~";
 			mes "Go and do other things~!";
 			next;
@@ -3270,7 +3270,7 @@ malangdo,171,163,3	script	Awfully Suspious Dealer	543,{
 			close;
 		}
 	} else if (malang_bad_guys == 5) {
-		mes "[Awfully Suspious Dealer]";
+		mes "[Truly Suspicious Dealer]";
 		mes "A thought to search Gozangee around ship Navi";
 		mes "is like to ride a skill";
 		mes "with frying pan, it is idiot things.";
@@ -3278,33 +3278,33 @@ malangdo,171,163,3	script	Awfully Suspious Dealer	543,{
 		close;
 	} else if (malang_bad_guys == 6) {
 		if (countitem(6427) == 0) {
-			mes "[Awfully Suspious Dealer]";
+			mes "[Truly Suspicious Dealer]";
 			mes "You searched the lounge of ship Navi?";
 			mes "But still nothing in hand.";
 			mes "I told you there's nothing.";
 			mes "...";
 			next;
-			mes "[Awfully Suspious Dealer]";
+			mes "[Truly Suspicious Dealer]";
 			mes "...there must be something...";
 			close;
 		}
-		mes "[Awfully Suspious Dealer]";
+		mes "[Truly Suspicious Dealer]";
 		mes "Oh! That's ^0000FFa Bad Canned Food Sack^000000, isn't it?";
 		mes "Where did you get it? Amazing!";
 		next;
 		switch(select("Do not pretend not to know!:Need to show them our general!")) {
 		case 1:
-			mes "[Awfully Suspious Dealer]";
+			mes "[Truly Suspicious Dealer]";
 			mes "It just looks wonderful.";
 			mes "There's nothing more to have?";
 			emotion ET_DELIGHT;
 			close;
 		case 2:
-			mes "[Awfully Suspious Dealer]";
+			mes "[Truly Suspicious Dealer]";
 			mes "Relax!";
 			mes "Let's have smile and fun with only ours.";
 			next;
-			mes "[Awfully Suspious Dealer]";
+			mes "[Truly Suspicious Dealer]";
 			mes "To be honest, I am a member of raccoon hurray team.";
 			mes "A homeless community of raccoons";
 			mes "became a black market group.";
@@ -3313,26 +3313,26 @@ malangdo,171,163,3	script	Awfully Suspious Dealer	543,{
 			next;
 			switch(select("Are you the leader?:Let me clear the usage of bad can.:Can it be worked as you want?")) {
 			case 1:
-				mes "[Awfully Suspious Dealer]";
+				mes "[Truly Suspicious Dealer]";
 				mes "This is thankful misunderstanding,";
 				mes "I am just little staff.";
 				mes "I don't know who the leader is.";
 				close;
 			case 2:
-				mes "[Awfully Suspious Dealer]";
+				mes "[Truly Suspicious Dealer]";
 				mes "That is...";
 				mes "for food...";
 				mes "Don't ask me more, please!";
 				close;
 			case 3:
-				mes "[Awfully Suspious Dealer]";
+				mes "[Truly Suspicious Dealer]";
 				mes "You look down out raccoon hurray team?";
 				mes "Look more! To my star candy who stands island";
 				mes "I will make them have stomachache";
 				mes "with lots of bad cans.";
 				mes "Aren't you expecting?";
 				next;
-				mes "[Awfully Suspious Dealer]";
+				mes "[Truly Suspicious Dealer]";
 				mes "I can't make him eat with my hand,";
 				mes "to creature in shining coral area that is basic food of star candy";
 				mes "I am still feeding them with bad cans.";
@@ -3350,7 +3350,7 @@ malangdo,171,163,3	script	Awfully Suspious Dealer	543,{
 			}
 		}
 	} else if (malang_bad_guys == 7) {
-		mes "[Awfully Suspious Dealer]";
+		mes "[Truly Suspicious Dealer]";
 		mes "Please forget what I have told you.";
 		mes "Please...";
 		mes "After you got 30 pcs of Bad Canned Food";
@@ -3359,7 +3359,7 @@ malangdo,171,163,3	script	Awfully Suspious Dealer	543,{
 		mes "or report this fact!";
 		close;
 	}
-	mes "[Awfully Suspious Dealer]";
+	mes "[Truly Suspicious Dealer]";
 	mes "So you reported all things?";
 	mes "...";
 	mes "Now it's time to live a new life";
@@ -3394,7 +3394,7 @@ OnTouch:
 		mes "A sack that carrying bad cans.";
 		next;
 		mes "Let's bring this to a guy who";
-		mes "is in Awfully Suspious Dealer in deck.";
+		mes "is in Truly Suspicious Dealer in deck.";
 		erasequest 1149;
 		setquest 1150;
 		set malang_bad_guys,6;
@@ -3404,7 +3404,7 @@ OnTouch:
 		mes "I saw a sack of bad cans.";
 		mes "located on the deck.";
 		mes "Let's bring this to a guy who";
-		mes "is in Awfully Suspious Dealer in deck.";
+		mes "is in Truly Suspicious Dealer in deck.";
 		close;
 	}
 	end;

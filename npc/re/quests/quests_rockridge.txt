@@ -1812,7 +1812,7 @@ OnMyMobDead:
 }
 
 
-rockrdg2,279,313,3	script	Concaved Rock#revt09	4_ENERGY_RED,{
+rockrdg2,279,313,3	script	Concave Rock#revt09	4_ENERGY_RED,{
 	if (rock_main_quest == 13) {
 		mes "This must be the signaling rock Johnny James told me about.";
 		next;
@@ -3229,7 +3229,7 @@ harboro1,231,254,3	script	Exotic Merchant	1_M_MERCHANT,{
 	close;
 }
 
-harboro1,357,163,3	script	Food Distributer	4_COOK,{
+harboro1,357,163,3	script	Food Distributor	4_COOK,{
 	disable_items;
 	if (checkweight(1201,1) == 0) {
 		mes "I'm carrying too many types of items. I should lighten my bag first.";
@@ -3240,69 +3240,69 @@ harboro1,357,163,3	script	Food Distributer	4_COOK,{
 		close;
 	}
 	if (BaseLevel < 100) {
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "What? I don't have enough food for you!";
 		close;
 	}
 	if (isbegin_quest(12381) == 0) {// first time
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "Hey, don't you see the line over there? I don't care who you are? go stand in line if you want to eat.";
 		next;
 		if (select( "I'm not here to eat.", "I'll stand in line." ) == 2) {
-			mes "[Food Distributer]";
+			mes "[Food Distributor]";
 			mes "*Snort* You'd better.";
 			close;
 		}
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "You're not here to eat. Err, is that...? Ah, my apologies.";
 		next;
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "Wait, then why are you bothering me? Can't you see I'm upset because of the missing shipment?";
 		next;
 		if (select( "What missing shipment?", "That's your business." ) == 2) {
-			mes "[Food Distributer]";
+			mes "[Food Distributor]";
 			mes "Grr, you're a jerk. I don't have time for this. Get out of here!";
 			close;
 		}
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "Look at that. Those people have been waiting for their food for hours. How can I tell them that I don't have enough ingredients to cook for them?";
 		next;
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "The food ingredients that were supposed to come from Midgard didn't arrive, and I can't keep these people waiting.";
 		next;
 		if (select( "Why don't you procure some ingredients from the outside?", "I'm sorry to hear that. Good luck." ) == 2) {
-			mes "[Food Distributer]";
+			mes "[Food Distributor]";
 			mes "Grr, you're a jerk. I don't have time for this. Get out of here!";
 			close;
 		}
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "I thought about it. I was desperate enough to try anything.";
 		next;
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "But there are only sand and rocks out there, and nothing edible. I can't believe I thought I could run a kitchen in a place like this.";
 		next;
 		mes "[Hungry Laborer]";
 		mes "^990000Wait, did you just say you have no ingredients? You ran out of them?^000000";
 		npctalk "Hungry Laborer: Wait, did you just say you have no ingredients? You ran out of food?", "Hungry Laborer#12";
 		next;
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "^990000No, I didn't say that! It's just taking a little longer to cook today. Stop panicking!^000000";
-		npctalk "Food Distributer: No, I didn't say that! It's just taking a little longer to cook today. Stop panicking!";
+		npctalk "Food Distributor: No, I didn't say that! It's just taking a little longer to cook today. Stop panicking!";
 		next;
 		if (select( "I can help.", "Good luck." ) == 2) {
-			mes "[Food Distributer]";
+			mes "[Food Distributor]";
 			mes "Grr, you're a jerk. I don't have time for this. Get out of here!";
 			close;
 		}
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "You can help. How?";
 		next;
 		select( "You need food ingredients, don't you?", "That depends on you." );
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "Alright, then let's do this. I'll jot down everything I need. Can you bring them from Midgard?";
 		next;
 		select( "Sure thing.", "It'd be a waste of my time if I say no now." );
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "Good! We've made a deal. I need some time to take inventory. Talk to me again later.";
 		setquest 12381;// New Continent's Food Supplier
 		completequest 12381;
@@ -3313,7 +3313,7 @@ harboro1,357,163,3	script	Food Distributer	4_COOK,{
 		break;
 	case 0:
 	case 1:
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "This should be enough for the day today.";
 		close;
 	case 2:
@@ -3332,67 +3332,67 @@ harboro1,357,163,3	script	Food Distributer	4_COOK,{
 	default:
 		break;
 	}
-	mes "[Food Distributer]";
+	mes "[Food Distributor]";
 	mes "Aww, here's the list of ingredients I need. Bring them quickly, will you?";
 	next;
 	if (select( "Sure thing.", "Sorry, I'm busy." ) == 2) {
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "Oh, come on. Help me out here. People are starving.";
 		close;
 	}
 	switch( rand(12383,12388) ) {
 	case 12383:
 		setquest 12383;// Sweet Potato Delivery
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "Sweet potato croquettes are on the menu today, and I can't make them because I didn't get the regular shipment from the mainland.";
 		next;
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "Bring me 160 " + mesitemlink( 516, false, "Sweet Potatoes" ) + " from Midgard. You can buy them from merchants in big cities.";
 		close;
 	case 12384:
 		setquest 12384;// Meat Delivery
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "There are so many mouths to feed, and yet I've got no meat? This is disaster!";
 		next;
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "What? I could always feed them veggies, you say? Sure, but all they want is meat.";
 		next;
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "Bring me 50 " + mesitemlink( 517, false, "Meats" ) + " from Midgard. You can buy them from merchants in big cities.";
 		close;
 	case 12385:
 		setquest 12385;// Carrot Delivery
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "Have you seen the carrots growing in the garden in the back?";
 		next;
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "They're as thin as fingers, and once I almost put my fingers into a stew instead of them.";
 		next;
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "Bring me 160 " + mesitemlink( 515, false, "Carrots" ) + " from Midgard. You can buy them from merchants in big cities.";
 		close;
 	case 12386:
 		setquest 12386;// Banana Delivery
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "I shouldn't have put that banana bread on the menu. Who knew they wouldn't arrive in time?";
 		next;
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "Bring me 160 " + mesitemlink( 513, false, "Bananas" ) + " from Midgard. You can buy them from merchants in big cities.";
 		close;
 	case 12387:
 		setquest 12387;// Pumpkin Delivery
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "I have to cook a pumpkin stew, but I don't have pumpkins. This is the equivalent of making toast without bread.";
 		next;
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "Bring me 160 " + mesitemlink( 535, false, "Pumpkins" ) + " from Midgard. You can buy them from merchants in big cities.";
 		close;
 	case 12388:
 		setquest 12388;// Mushroom Delivery
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "The only thing I can cook with the ingredients I have is mushroom soup, but I don't have the main ingredient: mushrooms.";
 		next;
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "Bring me 60 " + mesitemlink( 581, false, "Mushrooms" ) + " from Midgard. You can buy them from merchants in big cities.";
 		close;
 	}
@@ -3402,7 +3402,7 @@ S_Food:
 	.@item_id = getarg(1);
 	.@amount = getarg(2);
 	if (countitem(.@item_id) < .@amount) {
-		mes "[Food Distributer]";
+		mes "[Food Distributor]";
 		mes "Bring me " + .@amount + " " + mesitemlink( .@item_id, false ) + " from Midgard. You can buy them from merchants in big cities.";
 		close;
 	}
@@ -3411,7 +3411,7 @@ S_Food:
 	getexp 16000,12800;
 	erasequest getarg(0);
 	setquest 12382;// Distributing Food
-	mes "[Food Distributer]";
+	mes "[Food Distributor]";
 	mes "Whew, thank you. This should be enough for the day today.";
 	close;
 }

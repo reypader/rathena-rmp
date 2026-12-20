@@ -235,13 +235,13 @@ dewata,159,81,4	script	Tourist#dew-1	881,{
 	close;
 }
 
-dewata,146,109,5	script	Restauranteur#dew	886,{
+dewata,146,109,5	script	Restaurateur#dew	886,{
 	if (checkweight(11532,1) == 0 || checkweight(11533,1) == 0 || MaxWeight - Weight < 500) {
-		mes "[Restauranteur]";
+		mes "[Restaurateur]";
 		mes "You came to taste my dish? It is always good to eat with an empty stomach.";
 		close;
 	}
-	mes "[Restauranteur]";
+	mes "[Restaurateur]";
 	mes "Welcome to the island of Dewata.";
 	mes "I hope you behave like a noble";
 	mes "traveler, unlike some of these";
@@ -249,48 +249,48 @@ dewata,146,109,5	script	Restauranteur#dew	886,{
 	next;
 	switch(select("About Dewata dishes:Today's menu?:I'm okay.")) {
 	case 1:
-		mes "[Restauranteur]";
+		mes "[Restaurateur]";
 		mes "Need info about our foods? Well... I don't have much to talk about, but feel free to listen if you want.";
 		next;
-		mes "[Restauranteur]";
+		mes "[Restaurateur]";
 		mes "So much to cover, let me begin.";
 		next;
-		mes "[Restauranteur]";
+		mes "[Restaurateur]";
 		mes "First, Dewata dishes have special names based on each cooking recipe,";
 		next;
-		mes "[Restauranteur]";
+		mes "[Restaurateur]";
 		mes "If dish name has 'Goreng' in it, then it is either stir or deep fried food.";
 		next;
-		mes "[Restauranteur]";
+		mes "[Restaurateur]";
 		mes "If it is a type of 'Bakar', then it is a grilled food.";
 		next;
-		mes "[Restauranteur]";
+		mes "[Restaurateur]";
 		mes "And if it's 'Satay', then you are eating a skewered dish.";
 		next;
-		mes "[Restauranteur]";
+		mes "[Restaurateur]";
 		mes "Second, we have dishes named after basic ingredients,";
 		next;
-		mes "[Restauranteur]";
+		mes "[Restaurateur]";
 		mes "In Dewata island, we call rice as Nasi, noodle as Mie, bread as Roti, chicken as Ayam, fish as Ikan, and corn as Jagung.";
 		next;
-		mes "[Restauranteur]";
+		mes "[Restaurateur]";
 		mes "So, if rice is fried we call it 'Nasi Goreng', and fried noodle is 'Mie Goreng'.";
 		next;
-		mes "[Restauranteur]";
+		mes "[Restaurateur]";
 		mes "Well... This is enough to enjoy our foods in Dewata!! If you are hungry, we have our special set menu for only ^0000FF5000^000000 Zeny.";
 		close;
 	case 2:
-		mes "[Restauranteur]";
+		mes "[Restaurateur]";
 		mes "We have 2 items 'Nasi Goreng' and 'Satay'. Which one do you want?";
 		next;
 		switch(select("Nasi Goreng:Satay")) {
 		case 1:
-			mes "[Restauranteur]";
+			mes "[Restaurateur]";
 			mes "This is Nasi Goreng fried with my special sauce plus egg fry on the top. It only costs ^0000FF5000^000000 Zeny.";
 			set .@food,11532;
 			break;
 		case 2:
-			mes "[Restauranteur]";
+			mes "[Restaurateur]";
 			mes "This is the Satay, a slice of meat skewered and grilled over Palm fruit charcoal. It costs only ^0000FF5000^000000 Zeny.";
 			set .@food,11533;
 			break;
@@ -299,22 +299,22 @@ dewata,146,109,5	script	Restauranteur#dew	886,{
 		switch(select("Taste:Walk away")) {
 		case 1:
 			if (Zeny < 5000) {
-				mes "[Restauranteur]";
+				mes "[Restaurateur]";
 				mes "Where's the money kid? Sheesh! No free food here! Ok?";
 				close;
 			}
-			mes "[Restauranteur]";
+			mes "[Restaurateur]";
 			mes "Here's your "+getitemname(.@food)+", you won't regret it!";
 			set Zeny, Zeny - 5000;
 			getitem .@food,1;
 			close;
 		case 2:
-			mes "[Restauranteur]";
+			mes "[Restaurateur]";
 			mes "It's a shame you won't taste this great dish...";
 			close;
 		}
 	case 3:
-		mes "[Restauranteur]";
+		mes "[Restaurateur]";
 		mes "Are you serious? This is not even funny.";
 		close;
 	}
@@ -329,7 +329,7 @@ dewata,147,107,6	script	Gourmet#dew	85,{
 	mes "[Gourmet]";
 	mes "Master~ One more please~";
 	emotion ET_BEST;
-	emotion ET_OK, getnpcid(0, "Restauranteur#dew");
+	emotion ET_OK, getnpcid(0, "Restaurateur#dew");
 	next;
 	mes "[Gourmet]";
 	mes "You must try this! The Food here is succulent~";

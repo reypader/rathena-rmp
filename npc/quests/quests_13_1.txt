@@ -7451,13 +7451,13 @@ mid_camp,143,306,5	script	Breeder Taab#ep13_alba	946,{
 	}
 }
 
-mid_camp,152,316,3	script	Hillsrion#alba01	1989,3,3,{
+mid_camp,152,316,3	script	Hillslion#alba01	1989,3,3,{
 OnEnable:
-	enablenpc "Hillsrion#alba01";
+	enablenpc "Hillslion#alba01";
 	end;
 
 OnDisable:
-	disablenpc "Hillsrion#alba01";
+	disablenpc "Hillslion#alba01";
 	end;
 
 OnTouch:
@@ -7525,7 +7525,7 @@ OnTimer3600000:
 	else if (.@monster == 2) {
 		monster "mid_camp",154,273,"Escaped Hillslion",1989,1,"#monster_master::OnMyMobDead";
 		mapannounce "mid_camp", "Breeder Taab: Argh! My Hillslion ran away!",bc_map,"0x00ff00";
-		donpcevent "Hillsrion#alba01::OnDisable";
+		donpcevent "Hillslion#alba01::OnDisable";
 	}
 	else {
 		monster "mid_camp",184,246,"Escaped Cornus",1992,1,"#monster_master::OnMyMobDead";
@@ -7537,7 +7537,7 @@ OnTimer3600000:
 OnTimer3960000:
 	killmonster "mid_camp","#monster_master::OnMyMobDead";
 	mapannounce "mid_camp", "Breeder Taab: I've captured an escaped creature safely. Sorry for yelling so loud.",bc_map,"0x00ff00";
-	donpcevent "Hillsrion#alba01::OnEnable";
+	donpcevent "Hillslion#alba01::OnEnable";
 	donpcevent "Tatacho#alba02::OnEnable";
 	donpcevent "Cornus#alba03::OnEnable";
 	stopnpctimer;
@@ -7545,7 +7545,7 @@ OnTimer3960000:
 
 OnMyMobDead:
 	mapannounce "mid_camp", "Breeder Taab: I've captured an escaped creature safely. Sorry for yelling so loud.",bc_map,"0x00ff00";
-	donpcevent "Hillsrion#alba01::OnEnable";
+	donpcevent "Hillslion#alba01::OnEnable";
 	donpcevent "Tatacho#alba02::OnEnable";
 	donpcevent "Cornus#alba03::OnEnable";
 	killmonster "mid_camp","#monster_master::OnMyMobDead";

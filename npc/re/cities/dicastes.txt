@@ -402,7 +402,7 @@ dic_in01,372,116,3	script	Thrilled Piom#a	490,{
 	close;
 }
 
-dic_in01,360,125,5	script	Serious Venknicka	449,{
+dic_in01,360,125,5	script	Serious Venknick	449,{
 	mes "[Serious Venknick]";
 	if (isequipped(2782)) {
 		mes "A sudden increase in Bradium production.";

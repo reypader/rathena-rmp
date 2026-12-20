@@ -15270,7 +15270,7 @@ ecl_in03,41,90,3	script	Mayor Jun Kardui#tl01	4_M_FARIYKING,{
 		cutin "kardui04",2;
 		mes "[Kardui]";
 		mes "Let's think about that later. ";
-		mes "Anyway...I heard from Nydhog.";
+		mes "Anyway...I heard from Nidhogg.";
 		mes "The Chief of Staff seemed to be manipulated by a subordinate of Morocc.";
 		next;
 		cutin "kardui02",2;
@@ -15320,11 +15320,11 @@ ecl_in03,41,90,3	script	Mayor Jun Kardui#tl01	4_M_FARIYKING,{
 		mes "Didn't I tell you, that's their trick.";
 		mes "You Laphines are not the only one to be tricked.";
 		next;
-		mes "[Nydhog]";
+		mes "[Nidhogg]";
 		mes "He's right. I...may be the first one actually.";
 		mes "I'm really sorry and I want to appologize to the preceding Mayor.";
 		next;
-		mes "[Nydhog]";
+		mes "[Nidhogg]";
 		mes "I fell for the evil one's trick, failed in my duty as the protector,";
 		mes "made Yggdrasil sick, and eventually, let the preceding Mayor become obsolete.";
 		next;
@@ -15377,11 +15377,11 @@ ecl_in03,41,90,3	script	Mayor Jun Kardui#tl01	4_M_FARIYKING,{
 		mes "We have protectors here. It will all work out.";
 		next;
 /*
-		mes "[Nydhog]";
+		mes "[Nidhogg]";
 		mes "That's right. Mayor Jun, the protector of Yggdrasil.";
-		mes "I, Nydhog, will help you as a protector just like you.";
+		mes "I, Nidhogg, will help you as a protector just like you.";
 		next;
-		mes "[Nydhog]";
+		mes "[Nidhogg]";
 		mes "I'll help replacing the Orb's magical powers. ";
 		mes "This is an opportunity to make atonement.";
 		mes "I'll use all of my magical powers for both of you.";
@@ -16108,7 +16108,7 @@ splendide,267,368,3	script	Contact Officer#tl	4_M_FAIRYKID5,{
 	close;
 }
 
-eclage,274,294,5	script	Laphines Conversation#tl	4_F_FAIRYKID,3,3,{
+eclage,274,294,5	script	Laphines' Conversation#tl	4_F_FAIRYKID,3,3,{
 	if (ep14_2_mylord < 11) {
 		mes "A female Laphine and a male Laphine are talking about something.";
 		mes "But they stopped talking as soon as they saw me. ";

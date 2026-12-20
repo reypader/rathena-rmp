@@ -4053,7 +4053,7 @@ cave,97,21,0	warp	case_out1	1,1,ein_fild01,28,255
 cave,86,167,0	warp	zid_in	1,1,cave,77,185
 cave,79,180,0	warp	zid_out	3,3,cave,90,162
 
-cave,22,186,3	script	Monsterous Man#zid	999,{
+cave,22,186,3	script	Monstrous Man#zid	999,{
 	if (barmunt_crow == 9) {
 		mes "^660000You are looking at a man who appears as hideous as a monster.";
 		mes "He was the man with Eva that you saw in your dream. Of course, he's older now, and his age is showing in his face and skin.^000000";
@@ -4070,10 +4070,10 @@ cave,22,186,3	script	Monsterous Man#zid	999,{
 		next;
 		mes "^660000Thankfully, he speaks to you first.^000000";
 		next;
-		mes "[Monsterous Man]";
+		mes "[Monstrous Man]";
 		mes "Does my appearance bother you?";
 		next;
-		mes "[Monsterous Man]";
+		mes "[Monstrous Man]";
 		mes "So, you know Eva... Huh?";
 		next;
 		mes "^660000He sounded weak, as if he did not have enough energy to talk.^000000";
@@ -4085,7 +4085,7 @@ cave,22,186,3	script	Monsterous Man#zid	999,{
 		mes "["+ strcharinfo(0) +"]";
 		mes "Do you know a man by the name of Oliver Hilpert?";
 		next;
-		mes "[Monsterous Man]";
+		mes "[Monstrous Man]";
 		mes "Oliver? Well, I don't think so.";
 		mes "What does he have to do with anything?";
 		next;
@@ -4102,7 +4102,7 @@ cave,22,186,3	script	Monsterous Man#zid	999,{
 		next;
 		mes "^660000He squinted his eyes in curiosity and looked through a few pages of the book quietly. Then he opened his mouth as he handed the book back to you.^000000";
 		next;
-		mes "[Monsterous Man]";
+		mes "[Monstrous Man]";
 		mes "I'm surprised that the story in this book is... It's similar to my life story. Very similar.";
 		next;
 		while(1) {
@@ -4232,7 +4232,7 @@ cave,22,186,3	script	Monsterous Man#zid	999,{
 		close;
 	}
 	else {
-		mes "[Monsterous Man]";
+		mes "[Monstrous Man]";
 		mes "Don't look at my face...";
 		close;
 	}

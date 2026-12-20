@@ -143,7 +143,7 @@ gef_tower,57,170,3	script	Marry Jay	4_F_JOB_BLACKSMITH,{
 		donpcevent instance_npcname("md_gef_mobs_spawn") + "::OnStart";
 		disablenpc();
 		enablenpc instance_npcname("The Stranger#cadaver");
-		enablenpc instance_npcname("Bizzare Sculpture#boss");
+		enablenpc instance_npcname("Bizarre Sculpture#boss");
 	}
 	end;
 }
@@ -242,7 +242,7 @@ OnInstanceInit:
 	end;
 }
 
-1@md_gef,199,73,0	script(DISABLED)	Bizzare Sculpture#boss	CLEAR_NPC,{
+1@md_gef,199,73,0	script(DISABLED)	Bizarre Sculpture#boss	CLEAR_NPC,{
 	if ('count < 100) {
 		mes "It is a strange sculpture with a lot of dust piled up. I don't see anything suspicious.";
 		close;

@@ -65,7 +65,7 @@ dali,122,60,4	script	Morocc Soldier	4_M_MOC_SOLDIER,{
 	close;
 }
 
-dali,51,104,6	script	Spledide Soldier	4_M_FAIRYSOLDIER2,{
+dali,51,104,6	script	Splendide Soldier	4_M_FAIRYSOLDIER2,{
 	mes "[Splendide Soldier]";
 	mes "This dimensional rift is connected to the south of ^0000FFBifrost^000000.  It enables quick travel to the Splendide frontline.";
 	next;

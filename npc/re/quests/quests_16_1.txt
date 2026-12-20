@@ -13454,24 +13454,24 @@ prt_cas,98,248,5	script	Cat#ep16bgm	4_CAT,{
 	close;
 }
 
-prt_cas,98,231,5	script	Hiba Ajif#ep16	4_M_REDSWORD,{
-	mes "[Hiba Ajif]";
-	mes "Since Ashbacuum has been taken care of, I want to go home and take a nap. However, they are holding me here.";
+prt_cas,98,231,5	script	Hibba Agip#ep16	4_M_REDSWORD,{
+	mes "[Hibba Agip]";
+	mes "Since Ash-Vacuum has been taken care of, I want to go home and take a nap. However, they are holding me here.";
 	next;
-	mes "[Avidal the Advisor]";
+	mes "[Abidal the Advisor]";
 	mes "It is the event to praise our contributions. Try to smile a little.";
 	next;
 	mes "[Instructor Igrid]";
 	mes "Brother, these shoes hurt my feet. May I go back to the guest room and sleep?";
 	next;
-	mes "[Hiba Ajif]";
+	mes "[Hibba Agip]";
 	mes "If you can't avoid it, enjoy it...";
 	mes "I shall get drunk fast.";
 	close;
 }
 
-prt_cas,100,231,3	script	Avidal the Advisor#ep16	4_M_SAGE_C,{
-	mes "[Avidal the Advisor]";
+prt_cas,100,231,3	script	Abidal the Advisor#ep16	4_M_SAGE_C,{
+	mes "[Abidal the Advisor]";
 	mes "I have spent too much time in the tension between the two races. It just feels like I am dreaming to be in a happy and relaxing place like this. This must be what they call peace, right?";
 	close;
 }

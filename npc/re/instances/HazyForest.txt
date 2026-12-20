@@ -705,7 +705,7 @@ OnDisable:
 		mes "A scent strong enough to burn your nose.";
 		next;
 		mes "[Loki]";
-		mes "This is Nydhogg, the Guardian of Yggdrasil,";
+		mes "This is Nidhogg, the Guardian of Yggdrasil,";
 		mes "whom I was looking for.";
 		mes "Now she won't wander around crazy any more.";
 		next;
@@ -762,19 +762,19 @@ mora,46,152,5	script	Flower Smelling Lady	510,{
 		mes "I'm sorry.";
 		close;
 	} else if (ep14_1_mistwoods == 3) {
-		mes "[Nydhogg the Guardian]";
+		mes "[Nidhogg the Guardian]";
 		mes "I've been waiting for you.";
 		mes "I'm still confused, but I know what I did wrong.";
 		next;
-		mes "[Nydhogg the Guardian]";
+		mes "[Nidhogg the Guardian]";
 		mes "If it weren't for you, I would still be wandering in the abyssal darkness.";
 		mes "I thank you, from the bottom of my heart.";
 		next;
-		mes "[Nydhogg the Guardian]";
+		mes "[Nidhogg the Guardian]";
 		mes "I'm ashamed of myself, falling for the sweet but empty words that came to me in my loneliness.";
 		mes "....";
 		next;
-		mes "[Nydhogg the Guardian]";
+		mes "[Nidhogg the Guardian]";
 		mes "I don't deserve to be a guardian any more.";
 		mes "A dragon gone crazy is not a guardian any more.";
 		next;
@@ -782,7 +782,7 @@ mora,46,152,5	script	Flower Smelling Lady	510,{
 		mes "Yggdrasil doesn't think so.";
 		mes "Nidi, don't forget your duties.";
 		next;
-		mes "[Nydhogg the Guardian]";
+		mes "[Nidhogg the Guardian]";
 		mes "Are you...?";
 		mes "I see...";
 		mes "I thought I was forsaken...";
@@ -794,16 +794,16 @@ mora,46,152,5	script	Flower Smelling Lady	510,{
 		mes "- He seems to be deep in thought. -";
 		close;
 	} else {
-		mes "[Nydhogg the Guardian]";
+		mes "[Nidhogg the Guardian]";
 		mes "I haven't gotten all of my powers back.";
 		mes "I'm sorry I can't protect you.";
 		next;
-		mes "[Nydhogg the Guardian]";
+		mes "[Nidhogg the Guardian]";
 		mes "Loki said...";
 		mes "that I won't cry from loneliness again,";
 		mes "that I will always have new friends like you...";
 		next;
-		mes "[Nydhogg the Guardian]";
+		mes "[Nidhogg the Guardian]";
 		mes "...I've lost everything, but I'm happy now.";
 		close;
 	}
@@ -824,7 +824,7 @@ mora,48,152,3	script	Sharp Eyed Man	512,{
 		close;
 	} else if (ep14_1_mistwoods == 4) {
 		mes "[Loki]";
-		mes "Nydhogg was one of the guardians of the World Tree.";
+		mes "Nidhogg was one of the guardians of the World Tree.";
 		mes "But he abandoned his duties as a guardian when he gave in to Morocc's temptation.";
 		next;
 		mes "[Loki]";
@@ -835,11 +835,11 @@ mora,48,152,3	script	Sharp Eyed Man	512,{
 		mes "But the seal is so weak that it can break open any time.";
 		mes "It's Yggdrasil the World Tree's will that has kept the seal from breaking.";
 		next;
-		mes "[Nydhogg the Guardian]";
+		mes "[Nidhogg the Guardian]";
 		mes "That's right. The power of the World Tree is linked to the whole world.";
 		mes "When the bond between the guardians and Yggdrasil broke, Yggdrasil became unstable.";
 		next;
-		mes "[Nydhogg the Guardian]";
+		mes "[Nidhogg the Guardian]";
 		mes "That's why all those disasters happened to Yggdrasil.";
 		mes "As the World Tree became unstable, the influence it had on the seal grew weak.";
 		next;
@@ -847,29 +847,29 @@ mora,48,152,3	script	Sharp Eyed Man	512,{
 		mes "And Morocc broke himself free from the seal.";
 		mes "Although it seems like he used most of his powers just to break the seal...";
 		next;
-		mes "[Nydhogg the Guardian]";
+		mes "[Nidhogg the Guardian]";
 		mes "It's all my fault.";
 		mes "I couldn't break free from Morocc's temptation.";
 		mes "For too... too long...";
 		next;
-		mes "[Nydhogg the Guardian]";
+		mes "[Nidhogg the Guardian]";
 		mes "...I wanted to be relieved of my thousands of years of loneliness.";
 		mes "I wasn't in my right mind then.";
 		mes "It was none other than I that broke my bond with Yggdrasil.";
 		next;
-		mes "[Nydhogg the Guardian]";
+		mes "[Nidhogg the Guardian]";
 		mes "I lost control of myself, and did what I shouldn't have done.";
 		mes "The other side of me became a shadow and a reckless tyrant.";
 		next;
-		mes "[Nydhogg the Guardian]";
+		mes "[Nidhogg the Guardian]";
 		mes "Facing the world, I realized...";
 		mes "I felt too great a sense of loss... it was much more painful than the loneliness I had endured for thousands of years.";
 		next;
-		mes "[Nydhogg the Guardian]";
+		mes "[Nidhogg the Guardian]";
 		mes "That's how I was left alone.";
 		mes "I felt too great a sense of loss... it was much more painful than the loneliness I had endured for thousands of years.";
 		next;
-		mes "[Nydhogg the Guardian]";
+		mes "[Nidhogg the Guardian]";
 		mes "So I became a sinner, forgotten to the world.";
 		next;
 		mes "[Loki]";
@@ -877,39 +877,39 @@ mora,48,152,3	script	Sharp Eyed Man	512,{
 		mes "You're still a guardian.";
 		mes "You still have things to do.";
 		next;
-		mes "[Nydhogg the Guardian]";
+		mes "[Nidhogg the Guardian]";
 		mes "...Oh, yes. It's late, but I have to fulfill my duties as a guardian.";
 		mes "Now I know. I'll destroy Morocc with my own hands.";
 		mes "I will fulfill my duties as a guardian.";
 		next;
 		switch(select("You're not alone.:Those are very important duties.")) {
 		case 1:
-			mes "[Nydhogg the Guardian]";
+			mes "[Nidhogg the Guardian]";
 			mes "You're right.";
 			mes "It may be why I haven't been forsaken - to realize that I'm not alone.";
 			mes "You are a kind soul.";
 			next;
 			break;
 		case 2:
-			mes "[Nydhogg the Guardian]";
+			mes "[Nidhogg the Guardian]";
 			mes "But this is my atonement.";
 			mes "I'm happy, though.";
 			mes "I don't have to fight the loneliness any more.";
 			next;
 			break;
 		}
-		mes "[Nydhogg the Guardian]";
+		mes "[Nidhogg the Guardian]";
 		mes strcharinfo(0)+"...";
 		mes "Thanks for listening to my long story.";
 		next;
-		mes "[Nydhogg the Guardian]";
+		mes "[Nidhogg the Guardian]";
 		mes "It's what I always have with me.";
 		mes "I'm sure it will protect you someday.";
 		next;
 		mes "[Loki]";
 		mes "(Removes his scarf from around his neck and hands it to you.)";
 		next;
-		mes "[Nydhogg the Guardian]";
+		mes "[Nidhogg the Guardian]";
 		mes "May the blessing of Mother Yggdrasil be with you...";
 		set ep14_1_mistwoods,10;
 		completequest 7213;

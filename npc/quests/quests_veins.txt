@@ -1373,7 +1373,7 @@ OnInit:
 	end;
 }
 
-ra_in01,58,389,0	script	Guant Prisoner#sch	929,{
+ra_in01,58,389,0	script	Gaunt Prisoner#sch	929,{
 	if (que_sch < 11) {
 		mes "[Ruan]";
 		mes "This stinks. Why am";

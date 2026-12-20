@@ -262,7 +262,7 @@ yuno_in03,12,39,1	script	#ALICE	111,{
 	close;
 }
 	
-yuno_in03,10,45,5	script	Assulter#yuno	1315,{
+yuno_in03,10,45,5	script	Assaulter#yuno	1315,{
 	end;
 }
 yuno_in03,12,45,1	script	#ASSULTER	111,{
@@ -287,7 +287,7 @@ yuno_in03,12,45,1	script	#ASSULTER	111,{
 	close;
 }
 	
-yuno_in03,38,50,3	script	PecoPeco Egg#yuno	1047,{
+yuno_in03,38,50,3	script	Peco Peco Egg#yuno	1047,{
 	end;
 }
 yuno_in03,34,54,3	script	Thief Bug Egg#yuno	1048,{
@@ -341,7 +341,7 @@ yuno_in03,18,100,1	script	#CATERPILLAR	111,{
 	close;
 }
 	
-yuno_in03,16,104,5	script	Male Thiefbug#yuno	1054,{
+yuno_in03,16,104,5	script	Thief Bug Male#yuno	1054,{
 	end;
 }
 yuno_in03,18,104,1	script	#THIEF_BUG__	111,{
@@ -379,7 +379,7 @@ yuno_in03,18,108,1	script	#TRI_JOINT	111,{
 	close;
 }
 	
-yuno_in03,16,111,5	script	Arclouz#yuno	1194,{
+yuno_in03,16,111,5	script	Arclouze#yuno	1194,{
 	end;
 }
 yuno_in03,18,111,1	script	#ARCLOUSE	111,{
@@ -579,7 +579,7 @@ yuno_in03,45,116,1	script	#STEM_WORM	111,{
 	close;
 }
 
-yuno_in03,24,124,3	script	Blazzer#yuno	1367,{
+yuno_in03,24,124,3	script	Blazer#yuno	1367,{
 	end;
 }
 yuno_in03,24,122,1	script	#BLAZZER	111,{
@@ -604,7 +604,7 @@ yuno_in03,24,122,1	script	#BLAZZER	111,{
 	close;
 }
 	
-yuno_in03,28,124,5	script	Ride Word#yuno	1195,{
+yuno_in03,28,124,5	script	Rideword#yuno	1195,{
 	end;
 }
 yuno_in03,28,122,1	script	#RIDEWORD	111,{

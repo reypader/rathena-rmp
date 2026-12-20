@@ -352,8 +352,8 @@ OnMyMobDead:
 	close;
 }	
 	
-1@ecl,147,30,3	script	Nydhog#ecl01	510,{
-	mes "[Guardian Nydhog]";
+1@ecl,147,30,3	script	Nidhogg#ecl01	510,{
+	mes "[Guardian Nidhogg]";
 	mes "I think you should talk to Hisie first.";
 	close;
 }
@@ -395,7 +395,7 @@ OnMyMobDead:
 	mes "Right before coming here, Shenime reached his hand out to me and I felt a spark when I held his hand.";
 	mes "I thought it was just my imagination and ignored it...maybe that's when he...";
 	next;
-	mes "[Nydhog]";
+	mes "[Nidhogg]";
 	mes "You're probably right.";
 	mes "They use wicked tricks.";
 	mes "This thorn here probably has clouded your judgement.";
@@ -412,7 +412,7 @@ OnMyMobDead:
 	mes "Anyway, this guy is not guilty.";
 	mes "I can prove it.";
 	next;
-	mes "[Nydhog]";
+	mes "[Nidhogg]";
 	mes "I swear by the name of the guardian of Yggdrasil, too.";
 	mes "" + strcharinfo(0) + " - will by no means do such a thing.";
 	next;

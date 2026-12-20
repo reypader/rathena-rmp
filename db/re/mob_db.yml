@@ -94828,7 +94828,7 @@ Body:
     Ai: 05
   - Id: 3630
     AegisName: EP16_2_E_BOLKOBA
-    Name: Elena Bolkova
+    Name: Elena Volkova # metaling: upstream has "Elena Bolkova"
     Level: 115
     Hp: 2000000
     BaseExp: 300000
