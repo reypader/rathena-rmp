@@ -79,7 +79,7 @@ Body:
   - Id: 1013
     Title: Job Change to Thief
   - Id: 1014
-    Title: Job Change to Swordman
+    Title: Job Change to Swordsman # metaling: upstream has "Swordman"
   - Id: 1015
     Title: Your first quest
   - Id: 1016
@@ -130,23 +130,23 @@ Body:
       - Mob: CHUNG_E_
         Count: 20
   - Id: 1109
-    Title: Ropewa & Yuridi - Survivors of the Labyrinth
+    Title: Lope & Euridi - Survivors of the Labyrinth # metaling: upstream has "Ropewa & Yuridi"
   - Id: 1110
-    Title: Ropewa & Yuridi - Victims of the Labyrinth
+    Title: Lope & Euridi - Victims of the Labyrinth # metaling: upstream has "Ropewa & Yuridi"
   - Id: 1111
-    Title: Ropewa & Yuridi - Maze in the Labyrinth
+    Title: Lope & Euridi - Maze in the Labyrinth # metaling: upstream has "Ropewa & Yuridi"
   - Id: 1112
-    Title: Ropewa & Yuridi - Lost in the Labyrinth
+    Title: Lope & Euridi - Lost in the Labyrinth # metaling: upstream has "Ropewa & Yuridi"
   - Id: 1113
-    Title: Ropewa & Yuridi - Torn Apart
+    Title: Lope & Euridi - Torn Apart # metaling: upstream has "Ropewa & Yuridi"
   - Id: 1114
-    Title: Ropewa & Yuridi - The Cost of Restoration
+    Title: Lope & Euridi - The Cost of Restoration # metaling: upstream has "Ropewa & Yuridi"
   - Id: 1115
-    Title: Ropewa & Yuridi - Song of the Abyss
+    Title: Lope & Euridi - Song of the Abyss # metaling: upstream has "Ropewa & Yuridi"
   - Id: 1116
-    Title: Ropewa & Yuridi - Dead Man's Song
+    Title: Lope & Euridi - Dead Man's Song # metaling: upstream has "Ropewa & Yuridi"
   - Id: 1117
-    Title: Ropewa & Yuridi - Eternal Promise, Broken Ring
+    Title: Lope & Euridi - Eternal Promise, Broken Ring # metaling: upstream has "Ropewa & Yuridi"
   - Id: 1118
     Title: Neighborhood Knight - I Need Clues
   - Id: 1119
@@ -339,10 +339,10 @@ Body:
   - Id: 1240
     Title: Shop guide
   - Id: 1261
-    Title: Cursed Swordman
+    Title: Cursed Swordsman # metaling: upstream has "Swordman"
     TimeLimit: 4h
   - Id: 1263
-    Title: Cursed Swordman
+    Title: Cursed Swordsman # metaling: upstream has "Swordman"
   - Id: 1264
     Title: Flaming Basin and Doom Prayers
   - Id: 1265
@@ -1021,7 +1021,7 @@ Body:
   - Id: 3077
     Title: Kids in Veins - Go to Ms. Ivory
   - Id: 3078
-    Title: Kids in Veins - Chamalepu Soap is completed!
+    Title: Kids in Veins - Chamelepu Soap is completed! # metaling: upstream has "Chamalepu"
   - Id: 3079
     Title: Kids in Veins - Making the key mold
   - Id: 3080
@@ -1299,7 +1299,7 @@ Body:
   - Id: 3409
     Title: Vortex leading to the Deep Sea
   - Id: 3410
-    Title: Sirud to the Surface
+    Title: Sirood to the Surface # metaling: upstream has "Sirud"
   - Id: 3411
     Title: Defeating Deep Sea Creatures
     Targets:
@@ -1351,7 +1351,7 @@ Body:
     Title: Defeat Deep Sea fishmen in the Lower Layers - Standby
     TimeLimit: 4h
   - Id: 3446
-    Title: Illusion Investigation Team - Jiroker
+    Title: Illusion Investigation Team - Girocker # metaling: upstream has "Jiroker"
   - Id: 3447
     Title: Illusion of Moonlight 100 Kills
     Targets:
@@ -1578,7 +1578,7 @@ Body:
   - Id: 3495
     Title: Conversation with Jeojin
   - Id: 3496
-    Title: Conversation with Skuain
+    Title: Conversation with Squain # metaling: upstream has "Skuain"
   - Id: 3497
     Title: Conversation with Senado
   - Id: 3498
@@ -1586,7 +1586,7 @@ Body:
   - Id: 3499
     Title: Conversation with Shiroan
   - Id: 3500
-    Title: Conversation with Isira
+    Title: Conversation with Ishira # metaling: upstream has "Isira"
   - Id: 3501
     Title: Conversation with Dina
   - Id: 3502
@@ -2234,10 +2234,10 @@ Body:
     Title: Rock Paper Scissors
     TimeLimit: 4h
   - Id: 5071
-    Title: Chamchamcham
+    Title: ChamChamCham # metaling: upstream has "Chamchamcham"
     TimeLimit: 4h
   - Id: 5072
-    Title: Kkongnyangkkong
+    Title: KongNyangKong # metaling: upstream has "Kkongnyangkkong"
     TimeLimit: 4h
   - Id: 5073
     Title: Challenging of flag wave
@@ -3027,9 +3027,9 @@ Body:
     Title: "[Waiting] Evidence to Fight Megaliths"
     TimeLimit: 4h
   - Id: 5850
-    Title: Evidence of Fighting the Utans
+    Title: Evidence of Fighting the Wootans # metaling: upstream has "Utan"
   - Id: 5851
-    Title: "[Waiting] Evidence of Fighting the Utans"
+    Title: "[Waiting] Evidence of Fighting the Wootans" # metaling: upstream has "Utan"
     TimeLimit: 4h
   - Id: 5852
     Title: Operation of Geosokki
@@ -3044,7 +3044,7 @@ Body:
     Title: "[Waiting] Operation to Fight Megalithic"
     TimeLimit: 4h
   - Id: 5854
-    Title: Operation of Utans
+    Title: Operation of Wootans # metaling: upstream has "Utan"
     Targets:
       - Mob: ILL_STONE_SHOOTER
         Count: 5
@@ -3053,7 +3053,7 @@ Body:
       - Mob: ILL_WOOTAN_FIGHTER
         Count: 5
   - Id: 5855
-    Title: "[Wait] Utan Fighting Operation"
+    Title: "[Wait] Wootan Fighting Operation" # metaling: upstream has "Utan"
     TimeLimit: 4h
   - Id: 5856
     Title: My Name is Morning
@@ -3388,9 +3388,9 @@ Body:
   - Id: 7043
     Title: Part-time Job - Cornus's feed
   - Id: 7044
-    Title: Part-time Job - Hillthrion's feed1
+    Title: Part-time Job - Hillslion's feed1 # metaling: upstream has "Hillthrion"
   - Id: 7045
-    Title: Part-time Job - Hillthrion's feed2
+    Title: Part-time Job - Hillslion's feed2 # metaling: upstream has "Hillthrion"
   - Id: 7046
     Title: Part-time Job - warm rugs
   - Id: 7047
@@ -3490,15 +3490,15 @@ Body:
     Title: Rice delivery-next time again
     TimeLimit: 4h
   - Id: 7091
-    Title: An advice of Diora 01
+    Title: An advice of Daora 01 # metaling: upstream has "Diora"
   - Id: 7092
-    Title: An advice of Diora 02
+    Title: An advice of Daora 02 # metaling: upstream has "Diora"
   - Id: 7093
-    Title: An advice of Diora 03
+    Title: An advice of Daora 03 # metaling: upstream has "Diora"
   - Id: 7094
-    Title: An advice of Diora 04
+    Title: An advice of Daora 04 # metaling: upstream has "Diora"
   - Id: 7095
-    Title: An advice of Diora 05
+    Title: An advice of Daora 05 # metaling: upstream has "Diora"
   - Id: 7096
     Title: A proof of new requirement
   - Id: 7097
@@ -3508,7 +3508,7 @@ Body:
   - Id: 7099
     Title: A proof of new requirement
   - Id: 7100
-    Title: A message of Bercascell
+    Title: A message of Bercasell # metaling: upstream has "Bercascell"
   - Id: 7101
     Title: Special task of an assassin guild  1
   - Id: 7102
@@ -3564,7 +3564,7 @@ Body:
       - Mob: PORING
         Count: 1
   - Id: 7123
-    Title: Battle Basics -Swordman
+    Title: Battle Basics -Swordsman # metaling: upstream has "Swordman"
     Targets:
       - Mob: PICKY
         Count: 2
@@ -3731,7 +3731,7 @@ Body:
   - Id: 7172
     Title: Key of delusion
   - Id: 7173
-    Title: Message to Halled from Paul
+    Title: Message to Haled from Paul # metaling: upstream has "Halled"
   - Id: 7174
     Title: Mysterious Cryptogram - 4th
   - Id: 7175
@@ -3750,7 +3750,7 @@ Body:
   - Id: 7180
     Title: Message from Doomk
   - Id: 7181
-    Title: Karakas's ring
+    Title: Karacas's ring # metaling: upstream has "Karakas"
   - Id: 7182
     Title: Sapha's Visit
   - Id: 7183
@@ -3782,7 +3782,7 @@ Body:
   - Id: 7196
     Title: What's this suspicious magic power?
   - Id: 7197
-    Title: Sapha Certifications?
+    Title: Proofs Of Sapha's Honor? # metaling: upstream has "Sapha Certifications?"
   - Id: 7198
     Title: Audience with Ahat
   - Id: 7199
@@ -4171,11 +4171,11 @@ Body:
     Title: Love and Spiritual Protection Continues
     TimeLimit: 4h
   - Id: 7376
-    Title: Old Man and Cast-Iron Caldron-1
+    Title: Old Man and Cast Iron Cauldron-1 # metaling: upstream has "Cast-Iron Caldron"
   - Id: 7377
-    Title: Old Man and Cast-Iron Caldron-2
+    Title: Old Man and Cast Iron Cauldron-2 # metaling: upstream has "Cast-Iron Caldron"
   - Id: 7378
-    Title: Old Man and Cast-Iron Caldron-Regular Trades
+    Title: Old Man and Cast Iron Cauldron-Regular Trades # metaling: upstream has "Cast-Iron Caldron"
     TimeLimit: 4h
   - Id: 7379
     Title: Peace Preacher
@@ -4410,7 +4410,7 @@ Body:
   - Id: 7481
     Title: Vicente's class
   - Id: 7482
-    Title: Vercassel's class
+    Title: Verkhasel's class # metaling: upstream has "Vercassel"
   - Id: 7483
     Title: Use the Thief Manual
   - Id: 7484
@@ -4539,7 +4539,7 @@ Body:
     Title: Occupy Gloria
     TimeLimit: +1h
   - Id: 7524
-    Title: Occupy Kafragaten
+    Title: Occupy Kafragarten # metaling: upstream has "Kafragaten"
     TimeLimit: +1h
   - Id: 7525
     Title: Valkyrie Realm Challenge 1
@@ -4732,7 +4732,7 @@ Body:
     Title: Standby for Gloria Challenge 2
     TimeLimit: 4h
   - Id: 7561
-    Title: Kafragaten Challenge 1
+    Title: Kafragarten Challenge 1 # metaling: upstream has "Kafragaten"
     Targets:
       - Mob: L_YGNIZEM
         Count: 30
@@ -4741,7 +4741,7 @@ Body:
       - Mob: L_ARMAIA
         Count: 30
   - Id: 7562
-    Title: Kafragaten Challenge 2
+    Title: Kafragarten Challenge 2 # metaling: upstream has "Kafragaten"
     Targets:
       - Mob: L_RAWREL
         Count: 30
@@ -4750,10 +4750,10 @@ Body:
       - Mob: L_KAVAC
         Count: 30
   - Id: 7563
-    Title: Standby for Kafragaten Challenge 1
+    Title: Standby for Kafragarten Challenge 1 # metaling: upstream has "Kafragaten"
     TimeLimit: 4h
   - Id: 7564
-    Title: Standby for Kafragaten Challenge 2
+    Title: Standby for Kafragarten Challenge 2 # metaling: upstream has "Kafragaten"
     TimeLimit: 4h
   - Id: 7568
     Title: Explore the tower
@@ -4774,7 +4774,7 @@ Body:
   - Id: 7572
     Title: Lucile...?
   - Id: 7573
-    Title: Magic Swordman Thanatos
+    Title: Magic Swordsman Thanatos # metaling: upstream has "Swordman"
   - Id: 7574
     Title: Thanatos Tower
   - Id: 7576
@@ -4899,9 +4899,9 @@ Body:
   - Id: 7607
     Title: Eden Group Leader
   - Id: 7608
-    Title: Artnard Excavation Team 1
+    Title: Atnad Excavation Team 1 # metaling: upstream has "Artnard"
   - Id: 7609
-    Title: Artnard Excavation Team 2
+    Title: Atnad Excavation Team 2 # metaling: upstream has "Artnard"
   - Id: 7610
     Title: Registered Excavator
   - Id: 7611
@@ -4951,7 +4951,7 @@ Body:
   - Id: 7622
     Title: Good News!
   - Id: 7623
-    Title: Artnard's Summon
+    Title: Atnad's Summon # metaling: upstream has "Artnard"
   - Id: 7624
     Title: In Search of a Delicacy
   - Id: 7625
@@ -5052,7 +5052,7 @@ Body:
   - Id: 7700
     Title: Once More!
   - Id: 7701
-    Title: Lost Imir Heart
+    Title: Lost Ymir Heart # metaling: upstream has "Imir"
   - Id: 7702
     Title: Prontera at the Time
   - Id: 7703
@@ -6200,7 +6200,7 @@ Body:
   - Id: 8659
     Title: Sorry for being sleepy (2)
   - Id: 8661
-    Title: "[Standby] Subjugation-Audumra Chowon-3"
+    Title: "[Standby] Subjugation-Audumla Chowon-3" # metaling: upstream has "Audumra"
     TimeLimit: 4h
   - Id: 8662
     Title: "Subjugation-Audumla Meadow-3"
@@ -6227,7 +6227,7 @@ Body:
           HILL_WIND_1: true
           ROWEEN: true
   - Id: 8667
-    Title: "[Standby] Subjugation-Audumra Chowon-1"
+    Title: "[Standby] Subjugation-Audumla Chowon-1" # metaling: upstream has "Audumra"
     TimeLimit: 4h
   - Id: 8668
     Title: "Subjugation-Audumla Meadow-1"
@@ -6241,7 +6241,7 @@ Body:
           HILL_WIND_1: true
           DESERT_WOLF: true
   - Id: 8670
-    Title: "[Standby] Subjugation-Audumra Chowon-2"
+    Title: "[Standby] Subjugation-Audumla Chowon-2" # metaling: upstream has "Audumra"
     TimeLimit: 4h
   - Id: 8671
     Title: "Subjugation-Audumla Meadow-2"
@@ -6908,9 +6908,9 @@ Body:
   - Id: 10054
     Title: On the Verge of the Escape-Clint Kana
   - Id: 10055
-    Title: Understanding the culture of Utan
+    Title: Understanding the culture of Wootan # metaling: upstream has "Utan"
   - Id: 10056
-    Title: Learning Utan Language
+    Title: Learning Wootan Language # metaling: upstream has "Utan"
   - Id: 10057
     Title: Onward to the Other World
   - Id: 10058
@@ -7265,16 +7265,16 @@ Body:
   - Id: 11100
     Title: To My Friend
   - Id: 11101
-    Title: Secret note of Bazet
+    Title: Secret note of Bazett # metaling: upstream has "Bazet"
   - Id: 11102
-    Title: Secret note of Bazet
+    Title: Secret note of Bazett # metaling: upstream has "Bazet"
   - Id: 11103
-    Title: Secret note of Bazet
+    Title: Secret note of Bazett # metaling: upstream has "Bazet"
   - Id: 11104
     Title: Resting time
     TimeLimit: 4h
   - Id: 11105
-    Title: Tendrilrion skin
+    Title: Tendrilion skin # metaling: upstream has "Tendrilrion"
   - Id: 11106
     Title: Job changing to Warlock
   - Id: 11107
@@ -7293,7 +7293,7 @@ Body:
     Title: Until radering is functioning
     TimeLimit: 4h
   - Id: 11114
-    Title: "Request : Hunt Honet"
+    Title: "Request : Hunt Hornet" # metaling: upstream has "Honet"
     Targets:
       - Mob: HORNET
         Count: 10
@@ -7328,7 +7328,7 @@ Body:
       - Mob: MUKA
         Count: 20
   - Id: 11121
-    Title: "Request : Hunt Farmiliar"
+    Title: "Request : Hunt Familiar" # metaling: upstream has "Farmiliar"
     Targets:
       - Mob: FARMILIAR
         Count: 20
@@ -7343,7 +7343,7 @@ Body:
       - Mob: POISON_SPORE
         Count: 30
   - Id: 11124
-    Title: "Request : Hunt Honet - Complete"
+    Title: "Request : Hunt Hornet - Complete" # metaling: upstream has "Honet"
     TimeLimit: +1d
   - Id: 11125
     Title: "Request : Hunt Condor - Complete"
@@ -7364,7 +7364,7 @@ Body:
     Title: "Request : Hunt Muka - Complete"
     TimeLimit: 4h
   - Id: 11131
-    Title: "Request : Hunt Farmiliar - Complete"
+    Title: "Request : Hunt Familiar - Complete" # metaling: upstream has "Farmiliar"
     TimeLimit: 4h
   - Id: 11132
     Title: "Request : Collect Feather - Complete"
@@ -7519,7 +7519,7 @@ Body:
   - Id: 11208
     Title: Daphne
   - Id: 11209
-    Title: Hardships of Thomas
+    Title: Hardships of Tomas # metaling: upstream has "Hardships of Thomas"
   - Id: 11210
     Title: Malangdo Reunion
   - Id: 11211
@@ -8014,7 +8014,7 @@ Body:
     Title: Ridsh's Old Letter
     TimeLimit: 4h
   - Id: 11469
-    Title: Cotness's Shiny Ring
+    Title: Cotnes's Shiny Ring # metaling: upstream has "Cotness"
     Targets:
       - Mob: EP16_2_H_HUNTER_MD
         Count: 5
@@ -8023,7 +8023,7 @@ Body:
         Item: Very_Shining_Ring
         Rate: 5000
   - Id: 11470
-    Title: Cotness's Shiny Ring
+    Title: Cotnes's Shiny Ring # metaling: upstream has "Cotness"
     TimeLimit: 4h
   - Id: 11497
     Title: You and my lost memory
@@ -8055,7 +8055,7 @@ Body:
   - Id: 11562
     Title: Missing Steven
   - Id: 11563
-    Title: Nasarian Conspiracy
+    Title: Nazarian Conspiracy # metaling: upstream has "Nasarian"
     Targets:
       - Mob: ILL_TEDDY_BEAR_R
         Count: 10
@@ -8064,7 +8064,7 @@ Body:
       - Mob: ILL_TEDDY_BEAR_G
         Count: 10
   - Id: 11564
-    Title: Nasarian Conspiracy
+    Title: Nazarian Conspiracy # metaling: upstream has "Nasarian"
     Targets:
       - Mob: ILL_TEDDY_BEAR_B
         Count: 10
@@ -8555,7 +8555,7 @@ Body:
   - Id: 12094
     Title: The damaged shield letter
   - Id: 12096
-    Title: Towards Karakas
+    Title: Towards Karacas # metaling: upstream has "Karakas"
   - Id: 12097
     Title: Basic preparation
   - Id: 12098
@@ -8690,7 +8690,7 @@ Body:
   - Id: 12148
     Title: Bait for Tatacho Hunting
   - Id: 12149
-    Title: Swordmanship Practice
+    Title: Swordsmanship Practice # metaling: upstream has "Swordmanship"
   - Id: 12150
     Title: Pretty reddish vegetable
   - Id: 12151
@@ -8861,7 +8861,7 @@ Body:
       - Mob: PARUS
         Count: 5
   - Id: 12228
-    Title: Little Fatam Hunting
+    Title: Little Fatum Hunting # metaling: upstream has "Little Fatam"
     Targets:
       - Mob: LITTLE_FATUM
         Count: 6
@@ -8900,25 +8900,25 @@ Body:
     Title: Mora Item Request 2
     TimeLimit: 4h
   - Id: 12243
-    Title: Missing Information on Tajareu
+    Title: Missing Information on Tazaar # metaling: upstream has "Information on Tajareu"
   - Id: 12244
-    Title: Missing Information on Tokenizer
+    Title: Missing Information on Naizar # metaling: upstream has "Information on Tokenizer"
   - Id: 12245
-    Title: Missing Information on Mesile
+    Title: Missing Information on Meshir # metaling: upstream has "Mesile"
   - Id: 12246
-    Title: Missing Information on Noir
+    Title: Missing Information on Noirit # metaling: upstream has "Information on Noir"
   - Id: 12247
     Title: Missing Information on Pajama God
   - Id: 12248
     Title: Missing Information on Mendel
   - Id: 12249
-    Title: Missing Information on Miles
+    Title: Missing Information on Milebit # metaling: upstream has "Information on Miles"
   - Id: 12250
-    Title: Missing Information on Kunmune
+    Title: Missing Information on Kunmun # metaling: upstream has "Kunmune"
   - Id: 12251
-    Title: Missing Information on Chayihokin
+    Title: Missing Information on Tsaihokin # metaling: upstream has "Chayihokin"
   - Id: 12252
-    Title: Missing Information on Tuale
+    Title: Missing Information on Tuar # metaling: upstream has "Tuale"
   - Id: 12253
     Title: Missing Person Search Time Limit
     TimeLimit: 4h
@@ -9455,28 +9455,28 @@ Body:
   - Id: 12620
     Title: Meeting with the Spirit
   - Id: 12621
-    Title: Teremotus's Request 1
+    Title: Terremotus's Request 1 # metaling: upstream has "Teremotus"
     Targets:
       - Mob: SPIRIT_G_LAND_S
         Count: 50
       - Mob: SPIRIT_G_LAND_SL
         Count: 50
   - Id: 12622
-    Title: Teremotus's Request 2
+    Title: Terremotus's Request 2 # metaling: upstream has "Teremotus"
     Targets:
       - Mob: SPIRIT_G_LAND_M
         Count: 50
       - Mob: SPIRIT_G_LAND_L
         Count: 50
   - Id: 12623
-    Title: Teremotus's Request 3
+    Title: Terremotus's Request 3 # metaling: upstream has "Teremotus"
     Targets:
       - Mob: SPIRIT_F_LAND_S
         Count: 50
       - Mob: SPIRIT_F_LAND_SL
         Count: 50
   - Id: 12624
-    Title: Teremotus's Request 4
+    Title: Terremotus's Request 4 # metaling: upstream has "Teremotus"
     Targets:
       - Mob: SPIRIT_F_LAND_M
         Count: 50
@@ -9803,7 +9803,7 @@ Body:
   - Id: 13055
     Title: See if all the adventurers are safe
   - Id: 13056
-    Title: Reporter Rossi
+    Title: Reporter Rosi # metaling: upstream has "Rossi"
   - Id: 13057
     Title: Adventurer Euncheong
   - Id: 13058
@@ -10128,12 +10128,12 @@ Body:
     Title: Armeyer Story - Wait
     TimeLimit: 4h
   - Id: 13147
-    Title: Whikebain Story
+    Title: Wickebine Story # metaling: upstream has "Whikebain"
     Targets:
       - Mob: WHIKEBAIN
         Count: 30
   - Id: 13148
-    Title: Whikebain Story - Wait
+    Title: Wickebine Story - Wait # metaling: upstream has "Whikebain"
     TimeLimit: 4h
   - Id: 13149
     Title: Kavach Story
@@ -10283,7 +10283,7 @@ Body:
   - Id: 14122
     Title: Time for two
   - Id: 14123
-    Title: Wuharu's favor
+    Title: Wuhuru's favor # metaling: upstream has "Wuharu"
   - Id: 14125
     Title: Surveying the area
   - Id: 14126
@@ -11081,7 +11081,7 @@ Body:
   - Id: 15110
     Title: Fighting Ice with Fire
   - Id: 15111
-    Title: Hunt Furious Ice Titans
+    Title: Hunt Angry Ice Titans # metaling: upstream has "Furious Ice"
     Targets:
       - Mob: ILL_ICE_TITAN
         Count: 10
@@ -11106,17 +11106,17 @@ Body:
   - Id: 15116
     Title: Clear the Illusion of the Frozen
   - Id: 15117
-    Title: Hunt Furious Gazetis
+    Title: Hunt Angry Gazetis # metaling: upstream has "Furious Gaz"
     Targets:
       - Mob: ILL_GAZETI
         Count: 10
   - Id: 15118
-    Title: Hunt Furious Snowiers
+    Title: Hunt Angry Snowiers # metaling: upstream has "Furious Snow"
     Targets:
       - Mob: ILL_SNOWIER
         Count: 10
   - Id: 15119
-    Title: Hunt Hard Icicles
+    Title: Hunt Solid Icicles # metaling: upstream has "Hard Icicles"
     Targets:
       - Mob: ILL_ICEICLE
         Count: 10
@@ -11290,7 +11290,7 @@ Body:
   - Id: 16072
     Title: Finding the Soul Pieces
   - Id: 16073
-    Title: Agrboda's Soul
+    Title: Angrboda's Soul # metaling: upstream has "Agrboda"
   - Id: 16074
     Title: Symbol of the Nine Realms
   - Id: 16075
@@ -12625,7 +12625,7 @@ Body:
     Title: Ghoul and Jack Hunt (Standby)
     TimeLimit: 4h
   - Id: 21108
-    Title: Marionette and Debirucci hunting (Standby)
+    Title: Marionette and Deviruchi hunting (Standby) # metaling: upstream has "Debirucci"
     TimeLimit: 4h
   - Id: 21111
     Title: The Horse Running the Nightmare (Standby)
