@@ -12,7 +12,7 @@ is settled, remove it here and record the outcome with the details below.
 - **NPC names that are unclear or cut off** (the client shows 23 characters): "Giantaurus Butter", "Supreme Elec rope",
   "The sensitive-minded ela" (Lasagna).
 - **Names with no clear winner:** "Gyver" / "Guyver",
-  "Tomei-Tomas" / "Tomatomas" / "Thomas", "Eden Sabre I/II" / "Eden Saber III" (item DB).
+  "Tomei-Tomas" / "Tomatomas" / "Thomas".
 - **Quest text against quest data:** quest 7538 names other monsters than `quest_db` wants (`mission_main.txt` 374);
   `quests_louyang.txt` 3166 needs 2 Poison Bottles but takes 1.
 
@@ -199,6 +199,8 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
   and others. The server only loads these titles and never shows them: what players read is the client's quest text, which
   needs the same names in the client scan. Left: plain typos in titles ("Reseacher", "disounts", "Filty"), "Sweepy's
   request" (NPC "Sweep") and names that no loaded script settles (Doomk, Lyoda, Lared, Balaur, Ferrus).
+  - "Eden Saber I/II" (13423, 13424, were Sabre; user's decision), like "Eden Saber III". Item DB, Eden shop text and client
+    item names (installed, backup `translation_kit/out/itemInfo_true.before_eden_saber.lub`).
   - "Kafragarten" (5 titles; the scripts already had it). "Novice Vending Machine" (was "Vending Machine for Nov").
   - Priest "Yus" (Yus Amal) in `quests_18.txt`: was also Yuseh, Yuse, and "Youth" on 6 lines. The villagers called "Angry
     Youth" and so on are other people.
@@ -478,7 +480,6 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
     "Two-Horned", "Rake" (2083-2086). Left as written, as on the signposts.
   - `quests_dicastes.txt` 1048 on: the document list uses its own story names ("Frog Eggs" for Spawn).
   - "Freyja" is still used in `AirshipAssault.txt` and `VillaofHighPriest.txt` (precedent: Freya).
-  - Item DB inconsistency: "Eden Sabre I/II" (13423, 13424) but "Eden Saber III" (13434).
 - **Parked in wave 4:**
   - "Gefenia" is still used in files not proofread yet ("Geffenia" is the majority, 52 vs 12).
   - `books.txt` "Baby Thief Bug" / "Thief Bug Baby" (mob 1051 is just "Thief Bug"): kept, because the
