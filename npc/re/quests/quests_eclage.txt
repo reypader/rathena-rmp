@@ -10418,7 +10418,7 @@ eclage,155,91,4	script	#pa0829Hiel's Door10	2_BOARD2,3,3,{
 	close;
 }
 
-ecl_in04,108,215,4	script	Supreme Elec rope#pa0829	HIDDEN_NPC,{
+ecl_in04,108,215,4	script	Supreme Electric Rope#pa0829	HIDDEN_NPC,{
 	mes "If you would like to go down, please press the bell~";
 	next;
 	if (select("Forget it.:Go down.") == 2) {

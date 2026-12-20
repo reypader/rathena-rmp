@@ -1430,7 +1430,7 @@ izlude,138,183,3	script	Vigilante Penne#doect01	4_DR_SOLDIER,{
 	case 3:
 		mes "[Vigilante Penne]";
 		mes "No, That's not it!!";
-		mes "The Cat Paw Commerce Group is led by Captain Tomei-Tomas!";
+		mes "The Cat Paw Commerce Group is led by Captain Tomei Tomas!";
 		next;
 		mes "[Vigilante Penne]";
 		mes "I'm with the Farfalle Vigilante commanded by Leader Peperoncino!";
@@ -1479,7 +1479,7 @@ lasagna,227,187,1	script	Vongolo#dorcon01	4_CAT_SAILOR1,{
 	mes "Did you decide what you'll have?";
 	next;
 	mes "[Vongolo]";
-	mes "Everyone orders kaluna milk here because of the oven resolution by Peperoncino, Gamberi, and Thomas. But Pub-Oven's real specialty menu is the fish cake.";
+	mes "Everyone orders kaluna milk here because of the oven resolution by Peperoncino, Gamberi, and Tomas. But Pub-Oven's real specialty menu is the fish cake.";
 	next;
 	mes "[Vongolo]";
 	mes "Fish cake is a white fish fillet mashed with boiled beans that is shaped and fried. It's really delicious but no one asks for it.";
@@ -1822,7 +1822,7 @@ lasagna,226,196,5	script	Aram#dorcon01	4_DR_F_02,{
 	sleep2 2000;
 	npctalk "Since we're here, Let's make an oven resolution!", "Tos#dorcon01", bc_self;
 	sleep2 2000;
-	npctalk "That's why we went through the trouble to come here! Just like Peperoncino, Thomas, and Gamberi, we'll unite and become successful!", "Porto#dorcon01", bc_self;
+	npctalk "That's why we went through the trouble to come here! Just like Peperoncino, Tomas, and Gamberi, we'll unite and become successful!", "Porto#dorcon01", bc_self;
 	sleep2 2000;
 	npctalk "Boss! Three glasses of kaluna milk shaken hard, please! And egg yolk on top!", "Tos#dorcon01", bc_self;
 	sleep2 2000;
@@ -2050,7 +2050,7 @@ lasagna,131,245,5	script	The diligent second son	4_CAT_3COLOR,{
 		mes "~Keeps crying uncontrollably~ No way!! Mom!! Dad!!";
 		next;
 		mes "[Goma Chara]";
-		emotion ET_FRET, getnpcid(0, "The sensitive-minded ela");
+		emotion ET_FRET, getnpcid(0, "The sensitive eldest");
 		emotion ET_PROFUSELY_SWEAT;
 		mes "Both will be totally fine and return to us soon. So quit it! Did you really have to make him cry, huh?!";
 		next;
@@ -2319,7 +2319,7 @@ lasagna,140,250,3	script	The skittish fourth#wea	4_DR_F_01,{
 	close;
 }
 
-lasagna,140,245,3	script	The sensitive-minded ela	4_CAT_SAILOR3,{
+lasagna,140,245,3	script	The sensitive eldest	4_CAT_SAILOR3,{
 	if (checkweight(1001,1) == 0) {
 		mes "- Hold on a second here!! -";
 		mes "- You have too many items. -";
@@ -3899,7 +3899,7 @@ lasagna,174,160,3	script	Vigilante Guide#lasa	4_DR_SOLDIER,5,5,{
 	case 3:
 		mes "[Vigilante Guide]";
 		mes "Lasagna is a port town located at the end of the Far-Star continent.";
-		mes "it's a small but a thriving town thanks to the efforts of Chief Peperoncino, Captain Gamberi, and Captain Tomatomas!";
+		mes "it's a small but a thriving town thanks to the efforts of Chief Peperoncino, Captain Gamberi, and Captain Tomas!";
 		close;
 	case 4:
 		mes "[Vigilante Guide]";
@@ -3968,7 +3968,7 @@ lasagna,233,197,5	script	Vigilante Olio#lasa	4_DR_OLIO,{
 		mes "Anyway! Enough of the depressing stuff!";
 		next;
 		mes "[Vigilante Olio]";
-		mes "The future looked bleak for Lasagna, but they discussed and decided that Chief Peperoncino would take charge of the Vigilante to protect the town, while the captains Gamberi and Tomatomas lead the merchant band.";
+		mes "The future looked bleak for Lasagna, but they discussed and decided that Chief Peperoncino would take charge of the Vigilante to protect the town, while the captains Gamberi and Tomas lead the merchant band.";
 		next;
 		select("Ask about merchant band.");
 		mes "[Vigilante Olio]";
@@ -3982,16 +3982,16 @@ lasagna,233,197,5	script	Vigilante Olio#lasa	4_DR_OLIO,{
 		mes "But now, they have a massive fleet!";
 		next;
 		mes "[Vigilante Olio]";
-		mes "A few years ago, Captain Tomatomas embarked on a journey to discover a new trading route, but he went missing when his ship was caught up in a storm.";
+		mes "A few years ago, Captain Tomas embarked on a journey to discover a new trading route, but he went missing when his ship was caught up in a storm.";
 		next;
 		mes "[Vigilante Olio]";
 		mes "It was terrible back then!";
 		mes "Even our chief and Captain Gamberi had lost their calm.";
-		mes "They dropped everything and put all their efforts into finding Captain Tomatomas.";
+		mes "They dropped everything and put all their efforts into finding Captain Tomas.";
 		next;
 		mes "[Vigilante Olio]";
 		mes "And...";
-		mes "Their efforts finally paid off, as Captain Tomatomas was recently found on an island called Malangdo off the coast of Midgard.";
+		mes "Their efforts finally paid off, as Captain Tomas was recently found on an island called Malangdo off the coast of Midgard.";
 		next;
 		mes "[Vigilante Olio]";
 		mes "On top of that, they also discovered a new sea route to the continent of Midgard!";
@@ -5697,7 +5697,7 @@ conch_in,26,64,5	script	Captain Gamberi#dorcon0	4_DR_GAMBERI,{
 		mes "It was my duty to ^0000cdlead those bad Dorams into the right path^000000.";
 		next;
 		mes "[Gamberi]";
-		mes "It was 10 years ago when peace was brought to this town as Peperoncino and Thomas worked together in accord...";
+		mes "It was 10 years ago when peace was brought to this town as Peperoncino and Tomas worked together in accord...";
 		next;
 		mes "[Stello]";
 		mes "You needed some manpower...";
@@ -5712,7 +5712,7 @@ conch_in,26,64,5	script	Captain Gamberi#dorcon0	4_DR_GAMBERI,{
 		npctalk "What are you talking about to the guest?", "", bc_self;
 		next;
 		mes "[Gamberi]";
-		mes "I, Peperoncino and Thomas wanted to pull off a major gig. A really big one. Nothing like what we had done by then. A business. I mean.";
+		mes "I, Peperoncino and Tomas wanted to pull off a major gig. A really big one. Nothing like what we had done by then. A business. I mean.";
 		next;
 		mes "[Gamberi]";
 		mes "The business we started was to ^0000cdsell the specialty products of Lasagna in other cities^000000. It went well, and we hired more people to expand the size of the business.";
@@ -5744,10 +5744,10 @@ conch_in,26,64,5	script	Captain Gamberi#dorcon0	4_DR_GAMBERI,{
 		npctalk "Well, he may have had some influence...", "Stello#dorcon", bc_self;
 		next;
 		mes "[Gamberi]";
-		mes "And we were caught in a storm and parted with ^0000cdThomas' ship, Navi^000000. We kept on looking for Navi.";
+		mes "And we were caught in a storm and parted with ^0000cdTomas' ship, Navi^000000. We kept on looking for Navi.";
 		next;
 		mes "[Gamberi]";
-		mes "Then I pioneered the seaway to Malangdo with ^0000cdStello^000000 whom I had straightened, and reunited with Thomas. Eventually, we decided to advance into the new continent.";
+		mes "Then I pioneered the seaway to Malangdo with ^0000cdStello^000000 whom I had straightened, and reunited with Tomas. Eventually, we decided to advance into the new continent.";
 		npctalk "Ahem, please tell that part in detail!", "", bc_self;
 		next;
 		mes "[Gamberi]";
@@ -5985,7 +5985,7 @@ conch_in,96,29,5	script	Recorder#dorcon	4_CAT_MERMASTER,{
 		mes "Why?";
 		next;
 		mes "[Recorder]";
-		mes "It is because of the characteristic of Lasagna population. It is mostly consisted of the people from other regions. Captain Gamberi and Captain Thomas of Navi are pretty much the only people from Lasagna.";
+		mes "It is because of the characteristic of Lasagna population. It is mostly consisted of the people from other regions. Captain Gamberi and Captain Tomas of Navi are pretty much the only people from Lasagna.";
 		next;
 		mes "[Recorder]";
 		mes "Most of the people who knew the past of Captain Gamberi have left Lasagna. There is almost no one who knows the past here now.";
@@ -6113,11 +6113,11 @@ conch_in,96,29,5	script	Recorder#dorcon	4_CAT_MERMASTER,{
 		mes "However, I cannot let the records be lost like this. What should I do...";
 		next;
 		mes "[" + strcharinfo(0) + "]";
-		mes "How about asking Captain Thomas of Navi?";
-		npctalk "Captain Thomas?", "", bc_self;
+		mes "How about asking Captain Tomas of Navi?";
+		npctalk "Captain Tomas?", "", bc_self;
 		next;
 		mes "[Recorder]";
-		mes "As you can see, Captain Gamberi and Peperoncino only tell the stories they like to tell. We cannot trust the story of Captain Thomas either.";
+		mes "As you can see, Captain Gamberi and Peperoncino only tell the stories they like to tell. We cannot trust the story of Captain Tomas either.";
 		next;
 		mes "[" + strcharinfo(0) + "]";
 		mes "How about the story told by the oldest person in Lasagna?";
@@ -6259,7 +6259,7 @@ conch_in,98,33,5	script	Con-Chliina Ship's Log#	HIDDEN_NPC,{
 			close;
 		case 2:
 			mes "Month X Day X";
-			mes "Captain Gamberi and Captain Thomas are weird. They try to keep the lead in a straight line and sail on same speed. It's like having kids walk in steps.";
+			mes "Captain Gamberi and Captain Tomas are weird. They try to keep the lead in a straight line and sail on same speed. It's like having kids walk in steps.";
 			next;
 			mes "Month X Day X";
 			mes "We run into storms so often that I'm wondering if we should change our course. Thank god we avoided the storm in Port Richoli.";
@@ -6268,7 +6268,7 @@ conch_in,98,33,5	script	Con-Chliina Ship's Log#	HIDDEN_NPC,{
 			mes "The sous chef we recruited from Port Richoli is just fantastic.";
 			next;
 			mes "Month X Day X";
-			mes "We lost Butterfly to the storm we met on the second day we left Port Richoli. We were so devastated that no one was able to say anything when we returned to Lasagna.";
+			mes "We lost Navi to the storm we met on the second day we left Port Richoli. We were so devastated that no one was able to say anything when we returned to Lasagna.";
 			next;
 			mes "Month X Day X";
 			mes "No sailing for a while.";
@@ -6281,10 +6281,10 @@ conch_in,98,33,5	script	Con-Chliina Ship's Log#	HIDDEN_NPC,{
 			close;
 		case 3:
 			mes "Month X Day X";
-			mes "A search for Butterfly, second time. Nothing. We couldn't find any remnants of Butterfly. So they must be safe.";
+			mes "A search for Navi, second time. Nothing. We couldn't find any remnants of Navi. So they must be safe.";
 			next;
 			mes "Month X Day X";
-			mes "Still no news on Butterfly.";
+			mes "Still no news on Navi.";
 			next;
 			mes "Month X Day X";
 			mes "Helmsman caught tuna by fishing. Chef tried to steam the whole fish but the sous chef barely stopped him and cut into pieces for everyone. I wish I can have some more.";
@@ -6302,7 +6302,7 @@ conch_in,98,33,5	script	Con-Chliina Ship's Log#	HIDDEN_NPC,{
 			mes "Boatswain is acting strangely. We barely stopped him from trying to jump into water in the middle of a night. He seems to have lost it when I see him shivering all over, but then he's fine the next morning. He's bewitched or something.";
 			next;
 			mes "Month X Day X";
-			mes "Still searching. No news on Butterfly.";
+			mes "Still searching. No news on Navi.";
 			close;
 		case 4:
 			mes "Month X Day X";
@@ -6324,16 +6324,16 @@ conch_in,98,33,5	script	Con-Chliina Ship's Log#	HIDDEN_NPC,{
 			mes "I had a strange dream.";
 			next;
 			mes "Month X Day X";
-			mes "When we went through the dense fog that appeared suddenly, there was an island we had never seen before. There were the Butterfly crewmen, their presence natural like the natives.";
+			mes "When we went through the dense fog that appeared suddenly, there was an island we had never seen before. There were the Navi crewmen, their presence natural like the natives.";
 			next;
 			mes "Month X Day X";
 			mes "Where we had landed softly after being hit by huge waves is called the Soft Island. This is a mysterious place inhabited by people with different appearances. It's a discovery of a new world.";
 			next;
 			mes "Month X Day X";
-			mes "Using Soft Island as the base, Butterfly already had a footing in the new world and was making profits. They are just born to be merchants.";
+			mes "Using Soft Island as the base, Navi already had a footing in the new world and was making profits. They are just born to be merchants.";
 			next;
 			mes "Month X Day X";
-			mes "We are on our way to Lasagna. Captain Gamberi and Captain Thomas had a long conversation.";
+			mes "We are on our way to Lasagna. Captain Gamberi and Captain Tomas had a long conversation.";
 			next;
 			mes "Month X Day X";
 			mes "Arrived in Lasagna. Drank five glasses of kaluna milk.";
@@ -6350,8 +6350,8 @@ conch_in,98,33,5	script	Con-Chliina Ship's Log#	HIDDEN_NPC,{
 			mes "Arrived in Soft Island. I don't know how we found the way in the vast open sea, but It's still amazing.";
 			next;
 			mes "Month X Day X";
-			mes "Captain Gamberi and Captain Thomas officially announced their expansion plan to the new world. Con-Chliina will be in charge of recruiting and sending adventurers to the new world";
-			mes "And Farfalle Vigilantes will be in charge of training them. With Soft Island as its base, Butterfly agreed to support adventurers. Preparation time is three years.";
+			mes "Captain Gamberi and Captain Tomas officially announced their expansion plan to the new world. Con-Chliina will be in charge of recruiting and sending adventurers to the new world";
+			mes "And Farfalle Vigilantes will be in charge of training them. With Soft Island as its base, Navi agreed to support adventurers. Preparation time is three years.";
 			next;
 			mes "Month X Day X";
 			mes "I came up with items that can be sold between the new world and Far-Star. I'm surprised at how different their tastes are. Really surprised to hear the price of Yggdrasil fruit.";
@@ -6365,7 +6365,7 @@ conch_in,98,33,5	script	Con-Chliina Ship's Log#	HIDDEN_NPC,{
 			close;
 		}
 	case 2:
-		switch( select( "Gamberi", "Peperoncino", "Tomei Thomas", "You close the book." ) ) {
+		switch( select( "Gamberi", "Peperoncino", "Tomei Tomas", "You close the book." ) ) {
 		case 1:
 			mes "- Gamberi -";
 			mes "Captain of Con-Chliina.";
@@ -6385,13 +6385,13 @@ conch_in,98,33,5	script	Con-Chliina Ship's Log#	HIDDEN_NPC,{
 			mes "He ended up working at the anchovy workshop with Peperoncino due to the debt he incurred at this time. Gamberi was recognized for his skills and became the workshop manager.";
 			next;
 			mes "- Gamberi -";
-			mes "They organized a merchant business with Thomas (current captain of Butterfly) who joined later.";
+			mes "They organized a merchant business with Tomas (current captain of Navi) who joined later.";
 			next;
 			mes "- Gamberi -";
-			mes "Having decided to expand their domain to the sea, Gamberi and Thomas gathered a fleet and sailed out, but Captain Thomas went missing in a storm.";
+			mes "Having decided to expand their domain to the sea, Gamberi and Tomas gathered a fleet and sailed out, but Captain Tomas went missing in a storm.";
 			next;
 			mes "- Gamberi -";
-			mes "Stello, Con-Chliina's first officer, discovered the sea route and finally found Butterfly that had safely reached Soft Island in the new world.";
+			mes "Stello, Con-Chliina's first officer, discovered the sea route and finally found Navi that had safely reached Soft Island in the new world.";
 			next;
 			mes "- Gamberi -";
 			mes "Currently sails on the liner that connects Lasagna to the new world.";
@@ -6418,36 +6418,36 @@ conch_in,98,33,5	script	Con-Chliina Ship's Log#	HIDDEN_NPC,{
 			mes "He ended up working at the anchovy workshop with Gamberi due to the debt he incurred at this time.";
 			next;
 			mes "- Peperoncino -";
-			mes "They organized a merchant business with Thomas (current captain of Butterfly) who joined later.";
+			mes "They organized a merchant business with Tomas (current captain of Navi) who joined later.";
 			next;
 			mes "- Peperoncino -";
-			mes "When Gamberi and Thomas gathered a fleet and set out, Peperoncino organized and manages to this day Farfalle Vigilantes to maintain public order of Lasagna.";
+			mes "When Gamberi and Tomas gathered a fleet and set out, Peperoncino organized and manages to this day Farfalle Vigilantes to maintain public order of Lasagna.";
 			close;
 		case 3:
-			mes "- Tomei Thomas -";
-			mes "Captain of Butterfly.";
+			mes "- Tomei Tomas -";
+			mes "Captain of Navi.";
 			mes "Nickname is Toto.";
 			mes "Kaluna milk should be shaken.";
 			next;
-			mes "- Tomei Thomas -";
-			mes "Born as Tomei Thomas but shortened to Thomas.";
+			mes "- Tomei Tomas -";
+			mes "Born as Tomei Tomas but shortened to Tomas.";
 			next;
-			mes "- Tomei Thomas -";
+			mes "- Tomei Tomas -";
 			mes "Native of Lasagna, brought up affluently thanks to his wealthy parents.";
 			next;
-			mes "- Tomei Thomas -";
+			mes "- Tomei Tomas -";
 			mes "Grew up with Gamberi (current captain of Con-Chliina) as childhood friends.";
 			next;
-			mes "- Tomei Thomas -";
+			mes "- Tomei Tomas -";
 			mes "Worked with Gamberi and Peperoncino (current chief of Farfalle Vigilantes) at the anchovy workshop as a hobby.";
 			next;
-			mes "- Tomei Thomas -";
-			mes "While the two spent all the money to pay off their debts, Thomas was able to save his wages. This became the initial fund for the merchant business.";
+			mes "- Tomei Tomas -";
+			mes "While the two spent all the money to pay off their debts, Tomas was able to save his wages. This became the initial fund for the merchant business.";
 			next;
-			mes "- Tomei Thomas -";
-			mes "Having decided to expand their domain to the sea, Gamberi and Thomas gathered a fleet and sailed out, but Captain Thomas went missing in a storm.";
+			mes "- Tomei Tomas -";
+			mes "Having decided to expand their domain to the sea, Gamberi and Tomas gathered a fleet and sailed out, but Captain Tomas went missing in a storm.";
 			next;
-			mes "- Tomei Thomas -";
+			mes "- Tomei Tomas -";
 			mes "Later, he safely arrived and settled in Soft Island of the new world. He's steadily expanding his domain.";
 			close;
 		case 4:
@@ -6457,7 +6457,7 @@ conch_in,98,33,5	script	Con-Chliina Ship's Log#	HIDDEN_NPC,{
 		}
 	case 3:
 		mes "^0000cd[Pub-Oven]^000000";
-		mes "The place where Thomas, Peperoncino, and Gamberi met up to make agreements.";
+		mes "The place where Tomas, Peperoncino, and Gamberi met up to make agreements.";
 		next;
 		mes "^0000cd[Pub-Oven]^000000";
 		mes "Today, it is an adventurers' club and a memorial, a must-see place for dorams going on an adventure.";
@@ -6472,13 +6472,13 @@ conch_in,98,33,5	script	Con-Chliina Ship's Log#	HIDDEN_NPC,{
 		mes "Depending on preference, one to three gooseberries can be added.";
 		next;
 		mes "^0000cd[Oven Resolution]^000000";
-		mes "Refers to the brotherhood formed in agreement by Thomas, Peperoncino, and Gamberi.";
+		mes "Refers to the brotherhood formed in agreement by Tomas, Peperoncino, and Gamberi.";
 		next;
-		mes "^0000cd[Butterfly]^000000";
-		mes "Known to have gone missing in a storm but later found to have safely arrived and established in the new world. After the news spread, Butterfly became widely known as the icon of adventure and heroes.";
+		mes "^0000cd[Navi]^000000";
+		mes "Known to have gone missing in a storm but later found to have safely arrived and established in the new world. After the news spread, Navi became widely known as the icon of adventure and heroes.";
 		next;
 		mes "^0000cd[L-Day]^000000";
-		mes "Abbreviation of Lasagna Day. It is the day when Butterfly, safely arrived in the new world, was found through the discovery of a new sea route after 32 search attempts.";
+		mes "Abbreviation of Lasagna Day. It is the day when Navi, safely arrived in the new world, was found through the discovery of a new sea route after 32 search attempts.";
 		next;
 		mes "^0000cd[L-Day]^000000";
 		mes "Lasagna celebrates this day annually with magnificent fireworks and festivals.";
@@ -8438,7 +8438,7 @@ lasa_in01,179,60,5	script	Chief Peperoncino#dorco	4_DR_PEPE,{
 		mes "Of course there were small disputes, but Gamberi was moved by my leadership and became influenced. After we gained enough experience and know-hows from anchovy manufacturing, we decided to draw a bigger picture.";
 		next;
 		mes "[Peperoncino]";
-		mes "It was ^0000cdselling specialty products^000000. Gamberi's friend ^0000cdThomas^000000 joined the venture and we decided to start the business in Lasagna. But the problem was ^0000cdlousy dorams^000000.";
+		mes "It was ^0000cdselling specialty products^000000. Gamberi's friend ^0000cdTomas^000000 joined the venture and we decided to start the business in Lasagna. But the problem was ^0000cdlousy dorams^000000.";
 		next;
 		mes "[Peperoncino]";
 		mes "They would pick on every single thing so I decided to catch them and make them work.";
@@ -8485,7 +8485,7 @@ lasa_in01,179,60,5	script	Chief Peperoncino#dorco	4_DR_PEPE,{
 		mes "How are the vigilance corps and merchants?";
 		next;
 		mes "[Peperoncino]";
-		mes "The ^0000cdvigilance corps and merchants^000000 are... um... Among several organizations that run Lasagna, you can say that the two created today's Lasagna. And Gamberi, Thomas, and I were at the heart of it.";
+		mes "The ^0000cdvigilance corps and merchants^000000 are... um... Among several organizations that run Lasagna, you can say that the two created today's Lasagna. And Gamberi, Tomas, and I were at the heart of it.";
 		next;
 		mes "[Peperoncino]";
 		mes "When we jumped into the specialty product business, many dorams who were moved by us wanted to help.";
@@ -8499,10 +8499,10 @@ lasa_in01,179,60,5	script	Chief Peperoncino#dorco	4_DR_PEPE,{
 		mes "We gathered those lousy dorams and sent them to the vigilance corps and merchants. Lasagna's ^0000cdmaintenance of order was handled by the vigilantes^000000, and ^0000cdeverything related to the products was handled by the merchants^000000.";
 		next;
 		mes "[Peperoncino]";
-		mes "To expand our flourishing business, we ^0000cdbegan sea trade^000000. But during this time, ^0000cdThomas's ship Butterfly went missing in a typhoon^000000.";
+		mes "To expand our flourishing business, we ^0000cdbegan sea trade^000000. But during this time, ^0000cdTomas's ship Navi went missing in a typhoon^000000.";
 		next;
 		mes "[Peperoncino]";
-		mes "I ^0000cdpersistently persuaded the captain and crewmen of Con-Chliina to find Butterfly^000000. My efforts finally paid off and we found them on a ^0000cdremote island in the new world^000000.";
+		mes "I ^0000cdpersistently persuaded the captain and crewmen of Con-Chliina to find Navi^000000. My efforts finally paid off and we found them on a ^0000cdremote island in the new world^000000.";
 		next;
 		mes "Vigilante Chef";
 		mes "Well, that was Stello of Con-Chliina...";
@@ -8561,7 +8561,7 @@ lasagna,263,156,5	script	Grandma#dorcon01	4_CAT_REST,{
 		mes "Pepe?";
 		next;
 		mes "[Grandma]";
-		mes "^0000cdPepe. Peperoncino. Gamberi is Berry, and Tomei Thomas is Toto^000000. I guess young people don't know. Anyway, they were like wild basilisks.";
+		mes "^0000cdPepe. Peperoncino. Gamberi is Berry, and Tomei Tomas is Toto^000000. I guess young people don't know. Anyway, they were like wild basilisks.";
 		next;
 		mes "[Grandma]";
 		mes "Are the basilisks still in the cave? When we were young, we didn't even go near the cave.";

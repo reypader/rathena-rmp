@@ -2695,7 +2695,7 @@ airplane,236,63,4	script	Hallen	4_M_KID1,{
 		mes "a hero or role model to me.";
 		next;
 		mes "[Hallen]";
-		mes "Guyver is so brilliant,";
+		mes "Gyver is so brilliant,";
 		mes "he can pretty much make";
 		mes "anything he wants. Someday,";
 		mes "I want to reach his level, and";
