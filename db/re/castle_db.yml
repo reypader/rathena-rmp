@@ -285,7 +285,7 @@ Body:
     WarpY: 372
   - Id: 26
     Map: schg_cas03
-    Name: Viblainn
+    Name: Vidblainn # metaling: upstream has "Viblainn"
     Npc: Manager#schg_cas03
     Type: Second_Edition
     ClientId: 28

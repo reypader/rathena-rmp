@@ -1019,12 +1019,12 @@ function	script	F_banquet_main_4_spica	{
 	next;
 	cutin "ep16_skia_nerius01",0;
 	mes "[Skia]";
-	mes "Oh, you are right? Nyhill! This way!";
-	npctalk "Nyhill?", "Spica Nerius#ep16_02", bc_self;
+	mes "Oh, you are right? Nihil! This way!";
+	npctalk "Nihil?", "Spica Nerius#ep16_02", bc_self;
 	next;
-	cloakoffnpcself( "Nyhill M. Heine#ep16_02" );
+	cloakoffnpcself( "Nihil M. Heine#ep16_02" );
 	cutin "ep16_nihi_miseria_heine01",2;
-	mes "[Nyhill]";
+	mes "[Nihil]";
 	mes "You don't have to scream like that, Skia.";
 	mes "" + .@char_name$ + " is here too.";
 	mes "Indeed, you won't be mistaken when you hang out with the people of the Nerius family.";
@@ -1045,17 +1045,17 @@ function	script	F_banquet_main_4_spica	{
 	mes "The Heine residence is next to that of the Nerius family.";
 	next;
 	cutin "ep16_nihi_miseria_heine02",2;
-	mes "[Nyhill]";
+	mes "[Nihil]";
 	mes "It was refreshing, and I am grateful to you.";
 	mes "And...";
 	next;
 	cutin "ep16_nihi_miseria_heine01",2;
-	mes "[Nyhill]";
+	mes "[Nihil]";
 	mes "" + .@char_name$ + ", I visited your room to give you my apology, but you had already left for the Banquet Hall.";
 	unittalk getcharid(3), "" + .@char_name$ + " : Apology?", bc_self;
 	next;
 	cutin "ep16_nihi_miseria_heine04",2;
-	mes "[Nyhill]";
+	mes "[Nihil]";
 	mes "Earlier...";
 	mes "I was rude to you out of impulse.";
 	mes "Please forgive me.";
@@ -1066,21 +1066,21 @@ function	script	F_banquet_main_4_spica	{
 	npctalk "I am not surprised since it was Mijeria who had nothing!", "Violeta#ep16_02", bc_self;
 	cutin "",255;
 	mes "[Drunk Woman]";
-	mes "Haha... Hahaha... Poor Lord Nyhill, what a pity.";
+	mes "Haha... Hahaha... Poor Lord Nihil, what a pity.";
 	mes "He has not been selected as the heir to the throne...";
 	next;
 	mes "[Drunk Woman]";
 	mes "Oh, well! Who are these?";
 	mes "Aren't they the Nerius sisters who are from that famous family led by a woman?";
 	mes "Lord, are you even going to ditch your own household for the Nerius family?";
-	npctalk "Violeta, watch your manners!", "Nyhill M. Heine#ep16_02", bc_self;
+	npctalk "Violeta, watch your manners!", "Nihil M. Heine#ep16_02", bc_self;
 	next;
 	mes "[Violeta]";
 	mes "I am not telling a lie. Am I?";
 	mes "You are not welcome in your own family anyway. Why don't you flirt with a lady here to change your life?";
 	mes "Hahahahaha!";
 	npctalk "It was harsh.", "Spica Nerius#ep16_02", bc_self;
-	npctalk "Violeta! I told you to stop.", "Nyhill M. Heine#ep16_02", bc_self;
+	npctalk "Violeta! I told you to stop.", "Nihil M. Heine#ep16_02", bc_self;
 	next;
 	mes "[Violeta]";
 	mes "Oh, my! My lord, I didn't know you could get angry.";
@@ -1103,14 +1103,14 @@ function	script	F_banquet_main_4_spica	{
 	mes "I understand your feelings for the lord, but your behavior will just bring disgrace to your family.";
 	unittalk getcharid(3), "" + .@char_name$ + " : Heine...?", bc_self;
 	next;
-	npctalk "...Phew... She is a collateral relative of mine...", "Nyhill M. Heine#ep16_02", bc_self;
+	npctalk "...Phew... She is a collateral relative of mine...", "Nihil M. Heine#ep16_02", bc_self;
 	mes "[Spica]";
 	mes "You do what you please if you want to damage his reputation.";
 	mes "However, you should keep us, the Nerius family, out of the mess.";
 	cutin "ep16_spica_nerius02",2;
 	next;
 	cutin "ep16_nihi_miseria_heine03",2;
-	mes "[Nyhill]";
+	mes "[Nihil]";
 	mes "That is true.";
 	mes "Violeta. I will let it slide this time. You should get back now.";
 	mes "Or, I'll have to punish you in the name of the family.";
@@ -1126,14 +1126,14 @@ function	script	F_banquet_main_4_spica	{
 	mes "How does the story go that way?";
 	next;
 	cutin "ep16_nihi_miseria_heine01",2;
-	mes "[Nyhill]";
+	mes "[Nihil]";
 	mes "I am sorry, I apologize for her bad manners.";
 	mes ".....";
 	next;
 	cutin "ep16_skia_nerius02",0;
 	mes "[Skia]";
 	mes "You keep saying sorry.";
-	mes "But you didn't do anything wrong, Nyhill.";
+	mes "But you didn't do anything wrong, Nihil.";
 	next;
 	cutin "ep16_spica_nerius01",1;
 	mes "[Spica]";
@@ -1141,26 +1141,26 @@ function	script	F_banquet_main_4_spica	{
 	mes "Whether willing or not, as the head of the family, every fault of the family becomes his burden.";
 	next;
 	cutin "ep16_nihi_miseria_heine01",2;
-	mes "[Nyhill]";
+	mes "[Nihil]";
 	mes "She is right. I bear the name of Heine, and I am in the position to take care of every matter which comes with the family.";
 	mes "Whether willing or not...";
 	next;
 	cutin "",255;
-	mes "[Nyhill]";
+	mes "[Nihil]";
 	mes "Skia, it is the same for you. You sometimes have to become a shadow yourself.";
 	cloakoffnpcself( "Royal Chamberlain#ep16_02" );
 	npctalk "Light champagne. Would you like some?", "Royal Chamberlain#ep16_02", bc_self;
 	next;
-	npctalk "Thanks.", "Nyhill M. Heine#ep16_02", bc_self;
+	npctalk "Thanks.", "Nihil M. Heine#ep16_02", bc_self;
 	npctalk "May I have a glass too?", "Skia Nerius#ep16_02", bc_self;
 	sleep2 1000;
 	mes "[Spica]";
 	mes "However, I didn't know you have been treated like that by the members of your own family.";
 	next;
 	cloakonnpcself( "Royal Chamberlain#ep16_02" );
-	npctalk ".....", "Nyhill M. Heine#ep16_02", bc_self;
+	npctalk ".....", "Nihil M. Heine#ep16_02", bc_self;
 	cutin "ep16_nihi_miseria_heine04",2;
-	mes "[Nyhill]";
+	mes "[Nihil]";
 	mes "I must have interrupted the joy of the banquet. I should get going.";
 	mes "I hope we get to share more stories sometime.";
 	next;
@@ -1170,13 +1170,13 @@ function	script	F_banquet_main_4_spica	{
 	mes "Please don't turn down then.";
 	next;
 	cutin "ep16_nihi_miseria_heine02",2;
-	mes "[Nyhill]";
+	mes "[Nihil]";
 	mes "How can I turn down the invitation from the next head of the Nerius family?";
 	mes "Now... then.";
 	npctalk "It was fun!", "Skia Nerius#ep16_02", bc_self;
 	npctalk "...Which part of it was fun...?", "Crux Findel#ep16_02", bc_self;
 	next;
-	cloakonnpcself( "Nyhill M. Heine#ep16_02" );
+	cloakonnpcself( "Nihil M. Heine#ep16_02" );
 	cutin "ep16_spica_nerius01",2;
 	mes "[Spica]";
 	mes "...Hum...";
@@ -1206,7 +1206,7 @@ function	script	F_banquet_main_4_spica	{
 	cutin "ep16_skia_nerius01",0;
 	mes "[Skia]";
 	mes "Oh, shaking. He is shaking!";
-	mes "Crux, did you see? Nyhill's steps shook.";
+	mes "Crux, did you see? Nihil's steps shook.";
 	npctalk "I see why you have given me such an order.", "Crux Findel#ep16_02", bc_self;
 	next;
 	cutin "ep16_spica_nerius06",2;
@@ -1251,15 +1251,15 @@ function	script	F_banquet_main_4_spica	{
 	next;
 	select("I guess I have no choice.");
 	mes "[Skia]";
-	mes "Nyhill must have left the Banquet Hall.";
+	mes "Nihil must have left the Banquet Hall.";
 	mes "He must have headed to the Royal Villa. Let's go that way.";
 	erasequest 7688;// Suspicious Movement
-	setquest 7689;// Find Nyhill
+	setquest 7689;// Find Nihil
 	ep16_royal = 5;
 	close3;
 }
 
-prt_cas,107,237,2	script	Nyhill M. Heine#ep16_02	4_EP16_NIHIL,{ end; }
+prt_cas,107,237,2	script	Nihil M. Heine#ep16_02	4_EP16_NIHIL,{ end; }
 prt_cas,103,235,7	script	Violeta#ep16_02	4_F_RUSWOMAN1,{ end; }
 prt_cas,108,235,2	script	Royal Chamberlain#ep16_02	1_F_PUBGIRL,{ end; }
 
@@ -1296,7 +1296,7 @@ prt_cas,104,240,5	script	Skia Nerius#ep16_02	4_EP16_SKIA,{
 	if (ep16_royal == 5) {
 		cutin "ep16_skia_nerius01",0;
 		mes "[Skia]";
-		mes "Nyhill must have left the Banquet Hall.";
+		mes "Nihil must have left the Banquet Hall.";
 		mes "He must have headed to the Royal Villa. Let's go that way.";
 		close3;
 	}
@@ -1418,7 +1418,7 @@ prt_cas,108,240,3	script	Crux Findel#ep16_02	4_EP16_CRUX,{
 	}
 	end;
 OnInit:
-	cloakonnpc "Nyhill M. Heine#ep16_02";
+	cloakonnpc "Nihil M. Heine#ep16_02";
 	cloakonnpc "Violeta#ep16_02";
 	cloakonnpc "Royal Chamberlain#ep16_02";
 	end;
@@ -1456,20 +1456,20 @@ OnTouch:
 		cloakonnpcself( "#ep16_7689_01" );
 		cloakonnpcself( "#ep16_7689_02" );
 		cloakoffnpcself( "Skia Nerius#ep16_7689" );
-		npctalk "Did you find Nyhill?", "Skia Nerius#ep16_7689", bc_self;
+		npctalk "Did you find Nihil?", "Skia Nerius#ep16_7689", bc_self;
 		sleep2 1000;
 		unittalk getcharid(3), "" + .@name$ + " : What the!", bc_self;
 		sleep2 2000;
 		npctalk "Why are you so surprised? What are you looking at?", "Skia Nerius#ep16_7689", bc_self;
 		sleep2 3000;
-		npctalk "By the way, it is about to start. Where has Nyhill gone?", "Skia Nerius#ep16_7689", bc_self;
+		npctalk "By the way, it is about to start. Where has Nihil gone?", "Skia Nerius#ep16_7689", bc_self;
 		sleep2 3000;
-		npctalk "Would Nyhill be in that room? He told me that he didn't like to stay in the Royal Villa because of grandpa archduke.", "Skia Nerius#ep16_7689", bc_self;
+		npctalk "Would Nihil be in that room? He told me that he didn't like to stay in the Royal Villa because of grandpa archduke.", "Skia Nerius#ep16_7689", bc_self;
 		sleep2 3000;
 		npctalk "Let's get into that room!", "Skia Nerius#ep16_7689", bc_self;
 		if (ep16_royal == 5) {
-			setquest 7690;// Where Is Nyhill?
-			erasequest 7689;// Find Nyhill
+			setquest 7690;// Where Is Nihil?
+			erasequest 7689;// Find Nihil
 			ep16_royal = 6;
 		}
 		sleep2 3000;
@@ -1492,14 +1492,14 @@ prt_cas,179,158,4	script	#ep16_7689_01	4_LGTSCIENCE,{ end; }
 prt_cas,25,35,5	script	Skia Nerius#ep16_7690	4_EP16_SKIA,{
 	if (ep16_royal == 6) {
 		cutin "ep16_nihi_miseria_heine01",2;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "...Who's there?";
 		mes "" + strcharinfo(0) + "...?";
 		mes "What are you doing here?";
 		next;
-		npctalk "...Ha...", "Unstable Nyhill#ep16_7690", bc_self;
+		npctalk "...Ha...", "Unstable Nihil#ep16_7690", bc_self;
 		cutin "ep16_nihi_miseria_heine04",2;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "...Am I drunk?";
 		mes "My head hurts.";
 		mes "...I feel dizzy...";
@@ -1509,18 +1509,18 @@ prt_cas,25,35,5	script	Skia Nerius#ep16_7690	4_EP16_SKIA,{
 		mes "Why are you here?";
 		next;
 		cutin "ep16_nihi_miseria_heine01",2;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "...Oh... I felt tipsy and asked a chamberlain to guide me to somewhere I can take a rest.";
 		mes "......Umm...";
 		next;
 		cutin "ep16_nihi_miseria_heine04",2;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "He told me it was light champagne...";
 		mes ".....";
 		next;
 		select("Has anything happened to you?");
 		cutin "ep16_nihi_miseria_heine01",2;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "I don't remember.";
 		mes "I believe there was a guest here...";
 		mes "By the way, what brought you here?";
@@ -1531,18 +1531,18 @@ prt_cas,25,35,5	script	Skia Nerius#ep16_7690	4_EP16_SKIA,{
 		unittalk getcharid(3), "" + strcharinfo(0) + " : Time?", bc_self;
 		next;
 		cutin "ep16_nihi_miseria_heine01",2;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "I see. I guess all the preparation must have been made by now.";
 		mes "I will be damned if I waste more time here.";
 		next;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "I should get back now.";
 		mes "Phew... Fortunately, my head is clearing up.";
 		next;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "Well, then. Please excuse me.";
 		next;
-		cloakonnpcself( "Unstable Nyhill#ep16_7690" );
+		cloakonnpcself( "Unstable Nihil#ep16_7690" );
 		cutin "ep16_skia_nerius03",0;
 		mes "[Skia]";
 		mes "Whoa! He is fast.";
@@ -1553,7 +1553,7 @@ prt_cas,25,35,5	script	Skia Nerius#ep16_7690	4_EP16_SKIA,{
 		mes "[Skia]";
 		mes "The Court Mage must have arrived by now.";
 		mes "You should go back to your room.";
-		erasequest 7690;// Where Is Nyhill?
+		erasequest 7690;// Where Is Nihil?
 		setquest 7691;// Waiting for the Ritual
 		ep16_royal = 7;
 		close3;
@@ -1564,13 +1564,13 @@ prt_cas,25,35,5	script	Skia Nerius#ep16_7690	4_EP16_SKIA,{
 		end;
 	}
 }
-prt_cas,27,34,3	duplicate(Skia Nerius#ep16_7690)	Unstable Nyhill#ep16_7690	4_EP16_NIHIL
+prt_cas,27,34,3	duplicate(Skia Nerius#ep16_7690)	Unstable Nihil#ep16_7690	4_EP16_NIHIL
 
 prt_cas,27,43,0	script	#ep16_evt_7690	HIDDEN_WARP_NPC,1,1,{
 	end;
 OnTouch:
 	if (ep16_royal == 6) {
-		cloakoffnpcself( "Unstable Nyhill#ep16_7690" );
+		cloakoffnpcself( "Unstable Nihil#ep16_7690" );
 		cloakoffnpcself( "Skia Nerius#ep16_7690" );
 		setpcblock PCBLOCK_NPC, true;
 		sleep2 1000;
@@ -1580,7 +1580,7 @@ OnTouch:
 	end;
 OnInit:
 	cloakonnpc "Skia Nerius#ep16_7690";
-	cloakonnpc "Unstable Nyhill#ep16_7690";
+	cloakonnpc "Unstable Nihil#ep16_7690";
 	end;
 }
 
@@ -1905,7 +1905,7 @@ OnTouch:
 		cloakoffnpcself( "Levuiere Wigner#ep16_lib01" );
 		cloakoffnpcself( "Maximilian Roegenburg#ep16_lib01" );
 		cloakoffnpcself( "Kronecker G. Heine#ep16_01_lib01" );
-		cloakoffnpcself( "Nyhill M. Heine#ep16_lib01" );
+		cloakoffnpcself( "Nihil M. Heine#ep16_lib01" );
 		setpcblock PCBLOCK_NPC, true;
 		sleep2 2000;
 		npctalk "You are here at last.", "Ian Walther#ep16_lib01", bc_self;
@@ -1921,7 +1921,7 @@ OnInit:
 	cloakonnpc "Levuiere Wigner#ep16_lib01";
 	cloakonnpc "Maximilian Roegenburg#ep16_lib01";
 	cloakonnpc "Kronecker G. Heine#ep16_01_lib01";
-	cloakonnpc "Nyhill M. Heine#ep16_lib01";
+	cloakonnpc "Nihil M. Heine#ep16_lib01";
 	end;
 }
 
@@ -2065,12 +2065,12 @@ prt_lib,80,79,3	script	Kronecker G. Heine#ep16_01_lib01	4_EP16_GRANZ,{
 OnInit:
 	cloakonnpc();
 	cloakonnpc "Kronecker G. Heine#ep16_01_lib02";
-	cloakonnpc "Nyhill M. Heine#ep16_lib01";
+	cloakonnpc "Nihil M. Heine#ep16_lib01";
 	end;
 }
 
 prt_lib,81,79,5	script	Kronecker G. Heine#ep16_01_lib02	4_EP16_GRANZ,{ end; }
-prt_lib,83,80,5	script	Nyhill M. Heine#ep16_lib01	4_EP16_NIHIL,{ end; }
+prt_lib,83,80,5	script	Nihil M. Heine#ep16_lib01	4_EP16_NIHIL,{ end; }
 
 prt_lib,85,82,5	script	Ian Walther#ep16_lib01	1_M_JOBTESTER,{
 	if (ep16_royal < 9) {
@@ -2108,22 +2108,22 @@ prt_lib,85,82,5	script	Ian Walther#ep16_lib01	1_M_JOBTESTER,{
 		mes "Ah, it is....";
 		mes "That you are the only outsider who know about it, and there has been no precedent...";
 		npctalk "It is just circumstantial... Hum...", "Maximilian Roegenburg#ep16_lib01", bc_self;
-		npctalk ".....", "Nyhill M. Heine#ep16_lib01", bc_self;
+		npctalk ".....", "Nihil M. Heine#ep16_lib01", bc_self;
 		next;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "I don't believe so.";
 		mes "The hero doesn't even know the existence of the Past Memories of the Royal Family and where it is.";
 		next;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "We only have told to observe the ritual after the Royal Assembly is completed.";
 		mes "Never mentioned about where it would be held or how.";
 		next;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "I understand how upset you all are due to this sudden incident.";
 		mes "But, please don't suspect an innocent person.";
 		next;
 		npctalk "Ha... What on earth!", "Kronecker G. Heine#ep16_01_lib01", bc_self;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "That must be...";
 		next;
 		cloakonnpcself( "Kronecker G. Heine#ep16_01_lib01" );
@@ -2157,19 +2157,19 @@ prt_lib,85,82,5	script	Ian Walther#ep16_lib01	1_M_JOBTESTER,{
 		mes "[Kronecker]";
 		mes "It must refer to the piece of Ymir Heart.";
 		next;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "I am sorry to interrupt but I have something to tell you.";
 		next;
 		npctalk "What are you doing? Watch your manners.", "Kronecker G. Heine#ep16_01_lib02", bc_self;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "...It is important. I was about to tell you about the cause of all these.";
 		next;
 		mes "[Ian Walther]";
 		mes "The cause of the incident?";
 		mes "You mean you know who have told the secret?";
 		next;
-		npctalk ".....", "Nyhill M. Heine#ep16_lib01", bc_self;
-		mes "[Nyhill]";
+		npctalk ".....", "Nihil M. Heine#ep16_lib01", bc_self;
+		mes "[Nihil]";
 		mes "The one who told about the ritual...";
 		sleep2 1000;
 		mes "Was me.";
@@ -2179,19 +2179,19 @@ prt_lib,85,82,5	script	Ian Walther#ep16_lib01	1_M_JOBTESTER,{
 		npctalk "Ha!", "Maximilian Roegenburg#ep16_lib01", bc_self;
 		mes "...So...";
 		next;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "Please punish me for my fault.";
 		next;
 		mes "[Kronecker]";
-		mes "What are you talking about? Nyhill!";
+		mes "What are you talking about? Nihil!";
 		mes "Why did you...!";
 		next;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "I believe it was me.";
 		mes "I have this piece of memory talking to someone while I was drunk.";
 		next;
 		unittalk .@account_id, "" + .@name$ + " : (Does it mean...)", bc_self;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "I believe it is how the story got out.";
 		mes "I am deeply ashamed.";
 		next;
@@ -2209,7 +2209,7 @@ prt_lib,85,82,5	script	Ian Walther#ep16_lib01	1_M_JOBTESTER,{
 		mes "Peter is a member of your own family!";
 		next;
 		unittalk .@account_id, "" + .@name$ + " : (They were looking for a target...)", bc_self;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "........Phew...";
 		mes "It is not that...";
 		next;
@@ -2217,19 +2217,19 @@ prt_lib,85,82,5	script	Ian Walther#ep16_lib01	1_M_JOBTESTER,{
 		mes "Speak for yourself.";
 		mes "I need to know how useless you are.";
 		next;
-		unittalk .@account_id, "" + .@name$ + " : (It was just a misfortune that Nyhill was marked as the target...)", bc_self;
-		mes "[Nyhill]";
+		unittalk .@account_id, "" + .@name$ + " : (It was just a misfortune that Nihil was marked as the target...)", bc_self;
+		mes "[Nihil]";
 		mes "I have nothing to say about it.";
 		mes "However...";
 		next;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "I am a Heine, one of the seven royal families of Rune-Midgarts.";
 		mes "I didn't do such a thing on purpose.";
 		next;
 		mes "[Maximilian]";
 		mes "Are you sure that you didn't do it to avenge for losing your position as a candidate for the throne?";
 		next;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "I have told you that it isn't true!";
 		mes "..........";
 		unittalk .@account_id, "" + .@name$ + " : ...Oh, my...", bc_self;
@@ -2273,7 +2273,7 @@ prt_lib,85,82,5	script	Ian Walther#ep16_lib01	1_M_JOBTESTER,{
 		mes "This has brought disgrace to the name of Heine.";
 		next;
 		mes "[Kronecker]";
-		mes "Nyhill, I sentence you to disciplinary confinement for a while.";
+		mes "Nihil, I sentence you to disciplinary confinement for a while.";
 		mes "You shouldn't contact with anyone other than the ones you must see.";
 		next;
 		mes "[Kronecker]";
@@ -2301,11 +2301,11 @@ prt_lib,85,82,5	script	Ian Walther#ep16_lib01	1_M_JOBTESTER,{
 		cloakonnpcself( "Levuiere Wigner#ep16_lib01" );
 		cloakonnpcself( "Maximilian Roegenburg#ep16_lib01" );
 		sleep2 500;
-		npctalk "Nyhill, come with me.", "Kronecker G. Heine#ep16_01_lib02", bc_self;
+		npctalk "Nihil, come with me.", "Kronecker G. Heine#ep16_01_lib02", bc_self;
 		sleep2 3000;
 		setpcblock PCBLOCK_NPC, false;
 		cloakonnpcself( "Kronecker G. Heine#ep16_01_lib02" );
-		cloakonnpcself( "Nyhill M. Heine#ep16_lib01" );
+		cloakonnpcself( "Nihil M. Heine#ep16_lib01" );
 		end;
 	}
 	mes "[Ian Walther]";
@@ -2323,11 +2323,11 @@ prt_lib,85,82,5	script	Ian Walther#ep16_lib01	1_M_JOBTESTER,{
 	cloakonnpcself( "Levuiere Wigner#ep16_lib01" );
 	cloakonnpcself( "Maximilian Roegenburg#ep16_lib01" );
 	sleep2 500;
-	npctalk "Nyhill, come with me.", "Kronecker G. Heine#ep16_01_lib02", bc_self;
+	npctalk "Nihil, come with me.", "Kronecker G. Heine#ep16_01_lib02", bc_self;
 	sleep2 3000;
 	setpcblock PCBLOCK_NPC, false;
 	cloakonnpcself( "Kronecker G. Heine#ep16_01_lib02" );
-	cloakonnpcself( "Nyhill M. Heine#ep16_lib01" );
+	cloakonnpcself( "Nihil M. Heine#ep16_lib01" );
 	end;
 }
 prt_lib,88,83,4	duplicate(Ian Walther#ep16_lib01)	Levuiere Wigner#ep16_lib01	4_EP16_LOUVIERE
@@ -3507,13 +3507,13 @@ prt_cas,313,194,3	script	Chef#ep16_6	4_COOK,{
 }
 
 // Hall
-prt_cas,82,268,5	script	Mark Ishar#ep16_1	4_EP16_MARK,{
+prt_cas,82,268,5	script	Mark Esha#ep16_1	4_EP16_MARK,{
 	if (ep16_cookbs == 18) {
 		mes "[Mark]";
 		mes "Hello. " + strcharinfo(0) + ".";
 		mes "Are you having a good time?";
 		mes "May I help you?";
-		npctalk "Hello.", "Mark Ishar#ep16_1", bc_self;
+		npctalk "Hello.", "Mark Esha#ep16_1", bc_self;
 		emotion ET_DELIGHT;
 		cutin "mark_wt_4",0;
 		next;
@@ -3566,13 +3566,13 @@ prt_cas,82,268,5	script	Mark Ishar#ep16_1	4_EP16_MARK,{
 	mes "Hello. " + strcharinfo(0) + ".";
 	mes "Are you having a good time?";
 	mes "May I help you?";
-	npctalk "Hello.", "Mark Ishar#ep16_1", bc_self;
+	npctalk "Hello.", "Mark Esha#ep16_1", bc_self;
 	emotion ET_DELIGHT;
 	cutin "mark_wt_4",0;
 	close3;
 }
 
-prt_cas,83,270,3	script	Alice Ishar#ep16_1	4_F_ACOLYTE,{
+prt_cas,83,270,3	script	Alice Esha#ep16_1	4_F_ACOLYTE,{
 	if (ep16_cookbs < 19) {
 		mes "[Alice]";
 		mes "Mark! You shouldn't put it there. Put it here...";
@@ -3609,25 +3609,25 @@ prt_cas,83,270,3	script	Alice Ishar#ep16_1	4_F_ACOLYTE,{
 	close3;
 }
 
-prt_cas,111,234,3	script	Magi Steen#ep16_1	4_F_PINKWOMAN,{
+prt_cas,111,234,3	script	Maggi Steen#ep16_1	4_F_PINKWOMAN,{
 	if (ep16_cookbs < 17) {
-		mes "[Magi]";
+		mes "[Maggi]";
 		mes "He... Hello...";
 		cutin "bu_maggi2",2;
 		close3;
 	}
 	if (ep16_cookbs == 17) {
-		mes "[Magi]";
+		mes "[Maggi]";
 		mes "Ah...";
 		mes "Mark must be...";
 		cutin "bu_maggi1",2;
 		next;
-		mes "[Magi]";
+		mes "[Maggi]";
 		mes "I met him on the stairs over there.";
 		mes "He... He was busy that I couldn't talk to him much...";
 		cutin "bu_maggi3",2;
 		next;
-		mes "[Magi]";
+		mes "[Maggi]";
 		mes "It... It was great!";
 		mes "Whoa...";
 		emotion ET_COOL;
@@ -3638,18 +3638,18 @@ prt_cas,111,234,3	script	Magi Steen#ep16_1	4_F_PINKWOMAN,{
 		close3;
 	}
 	if (ep16_cookbs == 18) {
-		mes "[Magi]";
+		mes "[Maggi]";
 		mes "Ah...";
 		mes "Mark must be...";
 		cutin "bu_maggi1",2;
 		next;
-		mes "[Magi]";
+		mes "[Maggi]";
 		mes "I met him on the stairs over there.";
 		mes "He... He was busy that I couldn't talk to him much...";
 		cutin "bu_maggi3",2;
 		close3;
 	}
-	mes "[Magi]";
+	mes "[Maggi]";
 	mes "...I guess it was no accident; it was inevitable...";
 	cutin "bu_maggi2",2;
 	close3;
@@ -3710,7 +3710,7 @@ prt_cas,111,235,3	script	Dyu Rianne#ep16_1	4_M_REDMAN,{
 		cutin "bu_du3",2;
 		next;
 		mes "[Dyu]";
-		mes "Magi, where did we see Mark?";
+		mes "Maggi, where did we see Mark?";
 		erasequest 11414;// Why Should I Prepare for the Banquets?
 		setquest 11415;// Why Should I Prepare for the Banquets?
 		ep16_cookbs = 17;
@@ -3732,7 +3732,7 @@ prt_cas,111,235,3	script	Dyu Rianne#ep16_1	4_M_REDMAN,{
 		cutin "bu_du3",2;
 		next;
 		mes "[Dyu]";
-		mes "Magi, where did we see Mark?";
+		mes "Maggi, where did we see Mark?";
 		close3;
 	}
 	if (ep16_cookbs == 18) {
@@ -4091,7 +4091,7 @@ prt_cas_q,20,139,3	script	Spica Nerius#ep16_room01	4_EP16_SPICA,{
 	if (ep16_royal == 7) {
 		mes "[Spica]";
 		mes "I have heard the story briefly from Skia.";
-		mes "Lord Nyhill must have a constitutional weakness for alcohol.";
+		mes "Lord Nihil must have a constitutional weakness for alcohol.";
 		cutin "ep16_spica_nerius01",1;
 		next;
 		mes "[Spica]";
@@ -4137,7 +4137,7 @@ prt_cas_q,20,139,3	script	Spica Nerius#ep16_room01	4_EP16_SPICA,{
 	next;
 	select("Where is Skia?");
 	mes "[Spica]";
-	mes "She went to hang out with Lord Nyhill!";
+	mes "She went to hang out with Lord Nihil!";
 	mes "I don't know what she sees in the pretty boy with no substance.";
 	cutin "ep16_spica_nerius03",1;
 	next;
@@ -4152,10 +4152,10 @@ prt_cas_q,20,139,3	script	Spica Nerius#ep16_room01	4_EP16_SPICA,{
 	mes "[Crux]";
 	mes "Wha... What? Well...";
 	mes "It sounds plausible...";
-	mes "By the way, Lord Nyhill is under probation so he is not supposed to leave his room.";
+	mes "By the way, Lord Nihil is under probation so he is not supposed to leave his room.";
 	next;
 	mes "[Spica]";
-	mes "Well, I stand corrected. She went to visit Nyhill in his room.";
+	mes "Well, I stand corrected. She went to visit Nihil in his room.";
 	mes "...Isn't it the same thing?";
 	cutin "ep16_spica_nerius06",1;
 	next;
@@ -4193,10 +4193,10 @@ prt_cas_q,21,140,3	script	Bodyguard Crux#ep16_room01	4_EP16_CRUX,{
 	close3;
 }
 
-prt_cas_q,23,133,2	script	Nyhill M. Heine#ep16_nroom01	4_EP16_NIHIL,{
+prt_cas_q,23,133,2	script	Nihil M. Heine#ep16_nroom01	4_EP16_NIHIL,{
 	if (ep16_royal == 16) {
 		cutin "ep16_nihi_miseria_heine01",2;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "We'd better move now since the situation doesn't look good.";
 		close3;
 	}
@@ -4213,18 +4213,18 @@ prt_cas_q,18,136,3	script	Spica Nerius#ep16_room02	4_EP16_SPICA,{
 		mes "I invited you for no special reason.";
 		mes "Since they keep calling for meetings to discuss what has happened during the ritual.";
 		next;
-		cloakoffnpcself( "Nyhill M. Heine#ep16_nroom01" );
+		cloakoffnpcself( "Nihil M. Heine#ep16_nroom01" );
 		mes "[Spica]";
 		mes "There comes lord of the Heine family.";
 		mes "You seem to move around rather freely considering that you are under confinement.";
 		next;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "...?";
 		mes "" + strcharinfo(0) + ", I have something to tell you.";
 		mes "And about the confinement, it is OK as long as I stay in the western wing of the royal villa...";
 		cutin "ep16_nihi_miseria_heine01",2;
 		next;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "By the way, Skia? What are you doing?";
 		mes ".......";
 		next;
@@ -4233,7 +4233,7 @@ prt_cas_q,18,136,3	script	Spica Nerius#ep16_room02	4_EP16_SPICA,{
 		mes "She is not here now.";
 		cutin "ep16_skia_shadow03",0;
 		next;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "Oh, this must be it.";
 		mes "The shadow duty.";
 		mes "What is going on?";
@@ -4245,7 +4245,7 @@ prt_cas_q,18,136,3	script	Spica Nerius#ep16_room02	4_EP16_SPICA,{
 		mes "Am I a bad actress?";
 		cutin "ep16_skia_shadow04",0;
 		next;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "Even if you are twins, you don't look exactly the same.";
 		mes "I just noticed certain differences.";
 		cutin "ep16_nihi_miseria_heine02",2;
@@ -4275,22 +4275,22 @@ prt_cas_q,18,136,3	script	Spica Nerius#ep16_room02	4_EP16_SPICA,{
 		mes "I need to show how she is attending the royal banquet with grace.";
 		cutin "ep16_skia_shadow04",0;
 		next;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "Thanks to Lady Spica, I get to move around as much as I can now...";
 		cutin "ep16_nihi_miseria_heine01",2;
 		next;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "When will she come back?";
 		mes "The meeting of the representatives has been over...";
 		next;
 		select("What brought you here?");
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "I have come to deliver you the message that there is a mission for you.";
 		next;
 		cutin "ep16_nihi_miseria_heine04",2;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "To be exact, I volunteered since I heard that you were visiting the Nerius family.";
-		npctalk "...The room was stuffy.", "Nyhill M. Heine#ep16_nroom01";
+		npctalk "...The room was stuffy.", "Nihil M. Heine#ep16_nroom01";
 		next;
 		cutin "ep16_skia_shadow03",0;
 		mes "[Skia]";
@@ -4298,15 +4298,15 @@ prt_cas_q,18,136,3	script	Spica Nerius#ep16_room02	4_EP16_SPICA,{
 		mes "What does the hero have to do with the royal family's business?";
 		next;
 		cutin "ep16_nihi_miseria_heine01",2;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "Well, you can ask Spica later.";
 		mes "She was there in the meeting, you know.";
 		next;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "This conversation is getting too long.";
 		mes "Please go meet my grandfather and father first.";
 		next;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "They must be waiting for you.";
 		next;
 		cutin "ep16_skia_shadow04",0;
@@ -4314,7 +4314,7 @@ prt_cas_q,18,136,3	script	Spica Nerius#ep16_room02	4_EP16_SPICA,{
 		mes "Hum... I see. I shall ask Spica to fill me in with the details when she comes back.";
 		next;
 		cutin "ep16_nihi_miseria_heine01",2;
-		mes "[Nyhill]";
+		mes "[Nihil]";
 		mes "Then, let's go.";
 		next;
 		cutin "ep16_skia_shadow04",0;
@@ -4339,7 +4339,7 @@ prt_cas_q,18,136,3	script	Spica Nerius#ep16_room02	4_EP16_SPICA,{
 	end;
 OnInit:
 	cloakonnpc();
-	cloakonnpc "Nyhill M. Heine#ep16_nroom01";
+	cloakonnpc "Nihil M. Heine#ep16_nroom01";
 	end;
 }
 
@@ -5248,7 +5248,7 @@ prt_cas_q,30,78,0	script	#ep16_heine_evt01	HIDDEN_WARP_NPC,1,1,{
 	end;
 OnTouch:
 	if (ep16_royal == 2 && isbegin_quest(7683) == 0) {
-		cloakoffnpcself( "Nyhill M. Heine#ep16_01" );
+		cloakoffnpcself( "Nihil M. Heine#ep16_01" );
 		cloakoffnpcself( "Peter Heine#ep16_01" );
 		cloakonnpcself( "Peter Heine#ep16_02" );
 	}
@@ -5289,7 +5289,7 @@ prt_cas_q,21,83,3	script	Friedrich S. Heine#ep16_01	4_EP16_STOLZ,{
 		cutin "ep16_friedrich_stolz_heine",1;
 		mes "[Friedrich]";
 		mes "Why don't you enjoy the banquet?";
-		mes "Nyhill went to the Banquet Hall too.";
+		mes "Nihil went to the Banquet Hall too.";
 		next;
 		mes "[Friedrich]";
 		mes "He didn't make a good first impression, but he is not a bad kid...";
@@ -5360,7 +5360,7 @@ prt_cas_q,21,83,3	script	Friedrich S. Heine#ep16_01	4_EP16_STOLZ,{
 		if (select( "Yes.", "No." ) == 2) {
 			mes "[Friedrich]";
 			mes "I see.";
-			mes "...Oh, do you know what Nyhill is doing?";
+			mes "...Oh, do you know what Nihil is doing?";
 			next;
 			mes "[Friedrich]";
 			mes ".....Never mind.";
@@ -5507,7 +5507,7 @@ prt_cas_q,19,85,4	script	Kronecker G. Heine#ep16_01	4_EP16_GRANZ,{
 				next;
 				cutin "ep16_friedrich_stolz_heine",1;
 				mes "[Friedrich]";
-				mes "The one who has left the room, making a fool of himself, is my son, Nyhill.";
+				mes "The one who has left the room, making a fool of himself, is my son, Nihil.";
 				next;
 				mes "[Friedrich]";
 				mes "He is a lineal family member of the Heine family.";
@@ -5521,8 +5521,8 @@ prt_cas_q,19,85,4	script	Kronecker G. Heine#ep16_01	4_EP16_GRANZ,{
 				next;
 				cutin "ep16_petter_heine01",0;
 				mes "[Peter]";
-				mes "...Archduke, please don't be too harsh on Nyhill.";
-				mes "In fact, Nyhill was supposed to be the candidate to the throne.";
+				mes "...Archduke, please don't be too harsh on Nihil.";
+				mes "In fact, Nihil was supposed to be the candidate to the throne.";
 				next;
 				mes "[Peter]";
 				mes "I am just a collateral member of the family after all...";
@@ -5530,7 +5530,7 @@ prt_cas_q,19,85,4	script	Kronecker G. Heine#ep16_01	4_EP16_GRANZ,{
 				cutin "ep16_kronecker_granz_heine",2;
 				mes "[Kronecker]";
 				mes "Stop it there. There is no need for more words.";
-				mes "Nyhill doesn't have what it takes to be the king.";
+				mes "Nihil doesn't have what it takes to be the king.";
 				next;
 				mes "[Kronecker]";
 				mes "He doesn't have any elements to meet the legitimacy of the family. He cannot be chosen as the candidate.";
@@ -5544,7 +5544,7 @@ prt_cas_q,19,85,4	script	Kronecker G. Heine#ep16_01	4_EP16_GRANZ,{
 				cutin "ep16_kronecker_granz_heine",2;
 				mes "[Kronecker]";
 				mes "The right of the Heine family is everything which comes with the name of Heine.";
-				mes "Nyhill has everything.";
+				mes "Nihil has everything.";
 				next;
 				mes "[Kronecker]";
 				mes "Why doesn't that child realize it?";
@@ -5578,7 +5578,7 @@ prt_cas_q,19,85,4	script	Kronecker G. Heine#ep16_01	4_EP16_GRANZ,{
 				npctalk "I never meant to, but I'll do my best.", "Peter Heine#ep16_01", bc_self;
 				cutin "ep16_kronecker_granz_heine",2;
 				mes "[Kronecker]";
-				mes "And that Nyhill is so jealous of him now.";
+				mes "And that Nihil is so jealous of him now.";
 				mes "How low can he be?";
 				next;
 				mes "[Friedrich]";
@@ -5588,7 +5588,7 @@ prt_cas_q,19,85,4	script	Kronecker G. Heine#ep16_01	4_EP16_GRANZ,{
 				next;
 				mes "[Friedrich]";
 				mes "I am not trying to defend him because he is my son.";
-				mes "Nyhill, he is just...";
+				mes "Nihil, he is just...";
 				next;
 				mes "[Kronecker]";
 				cutin "ep16_kronecker_granz_heine",2;
@@ -5760,7 +5760,7 @@ prt_cas_q,19,85,4	script	Kronecker G. Heine#ep16_01	4_EP16_GRANZ,{
 	close3;
 }
 
-prt_cas_q,22,80,3	script	Nyhill M. Heine#ep16_01	4_EP16_NIHIL,{ end; }
+prt_cas_q,22,80,3	script	Nihil M. Heine#ep16_01	4_EP16_NIHIL,{ end; }
 
 prt_cas_q,22,77,0	script	#ep16_heine_evt02	HIDDEN_WARP_NPC,2,2,{
 	end;
@@ -5769,27 +5769,27 @@ OnTouch:
 		npctalk "You are in no place to say such a thing!", "Kronecker G. Heine#ep16_01", bc_self;
 		setpcblock PCBLOCK_NPC, true;
 		sleep2 3000;
-		npctalk "I'll go back to the head house. Please give me your permission.", "Nyhill M. Heine#ep16_01", bc_self;
+		npctalk "I'll go back to the head house. Please give me your permission.", "Nihil M. Heine#ep16_01", bc_self;
 		sleep2 3000;
 		npctalk "Watch your manners. You are not a child anymore.", "Friedrich S. Heine#ep16_01", bc_self;
 		sleep2 3000;
-		npctalk "I have no reason to be here, you know.", "Nyhill M. Heine#ep16_01", bc_self;
+		npctalk "I have no reason to be here, you know.", "Nihil M. Heine#ep16_01", bc_self;
 		sleep2 3000;
 		npctalk "It is your duty to stay here as a member of the family!", "Kronecker G. Heine#ep16_01", bc_self;
 		sleep2 3000;
-		npctalk "Member of the family? Since when have I been deemed as a member of the family?", "Nyhill M. Heine#ep16_01", bc_self;
+		npctalk "Member of the family? Since when have I been deemed as a member of the family?", "Nihil M. Heine#ep16_01", bc_self;
 		sleep2 3000;
-		npctalk "Did you forget the name I received from the family?", "Nyhill M. Heine#ep16_01", bc_self;
+		npctalk "Did you forget the name I received from the family?", "Nihil M. Heine#ep16_01", bc_self;
 		sleep2 3000;
-		npctalk "Nyhill Mijeria, I am a miserable Heine who has nothing! You have given me such a name because I am useless!", "Nyhill M. Heine#ep16_01", bc_self;
+		npctalk "Nihil Mijeria, I am a miserable Heine who has nothing! You have given me such a name because I am useless!", "Nihil M. Heine#ep16_01", bc_self;
 		sleep2 3000;
-		npctalk "Watch your words, Nyhill.", "Friedrich S. Heine#ep16_01", bc_self;
+		npctalk "Watch your words, Nihil.", "Friedrich S. Heine#ep16_01", bc_self;
 		sleep2 3000;
-		npctalk "You have never considered me as a member of the family.", "Nyhill M. Heine#ep16_01", bc_self;	// metaling: NPC name was cut off (#ep16_0)
+		npctalk "You have never considered me as a member of the family.", "Nihil M. Heine#ep16_01", bc_self;	// metaling: NPC name was cut off (#ep16_0)
 		sleep2 3000;
-		npctalk "However, I have to bear all the responsibilities. I can't take it anymore.", "Nyhill M. Heine#ep16_01", bc_self;
+		npctalk "However, I have to bear all the responsibilities. I can't take it anymore.", "Nihil M. Heine#ep16_01", bc_self;
 		sleep2 1000;
-		cloakonnpcself( "Nyhill M. Heine#ep16_01" );
+		cloakonnpcself( "Nihil M. Heine#ep16_01" );
 		sleep2 500;
 		unittalk getcharid(3), "" + strcharinfo(0) + " : Oh, he left.", bc_self;
 		sleep2 1000;
@@ -5799,12 +5799,12 @@ OnTouch:
 	}
 	end;
 OnInit:
-	cloakonnpc "Nyhill M. Heine#ep16_01";
+	cloakonnpc "Nihil M. Heine#ep16_01";
 	cloakonnpc "Peter Heine#ep16_01";
 	end;
 }
 
-prt_cas_q,144,38,3	script	Nyhill#ep16_7686	4_EP16_NIHIL,{ end; }
+prt_cas_q,144,38,3	script	Nihil#ep16_7686	4_EP16_NIHIL,{ end; }
 prt_cas_q,141,39,5	script	Skia#ep16_7686	4_EP16_SKIA,{ end; }
 
 prt_cas_q,141,36,0	script	#ep16_evt_7686	HIDDEN_WARP_NPC,3,1,{
@@ -5812,12 +5812,12 @@ prt_cas_q,141,36,0	script	#ep16_evt_7686	HIDDEN_WARP_NPC,3,1,{
 OnTouch:
 	if (isbegin_quest(7683) == 2 && isbegin_quest(7686) == 0) {
 		cloakoffnpcself( "Skia#ep16_7686" );
-		cloakoffnpcself( "Nyhill#ep16_7686" );
+		cloakoffnpcself( "Nihil#ep16_7686" );
 		setpcblock PCBLOCK_NPC, true;
 		sleep2 2000;
-		npctalk "Are you the shadow princess whom people talk about?", "Nyhill#ep16_7686", bc_self;
+		npctalk "Are you the shadow princess whom people talk about?", "Nihil#ep16_7686", bc_self;
 		sleep2 3000;
-		npctalk "It must be difficult for you too. Is it your first time attending the official event?", "Nyhill#ep16_7686", bc_self;
+		npctalk "It must be difficult for you too. Is it your first time attending the official event?", "Nihil#ep16_7686", bc_self;
 		sleep2 3000;
 		npctalk "Oh, you must be the lord of the Heine family.", "Skia#ep16_7686", bc_self;
 		sleep2 3000;
@@ -5825,7 +5825,7 @@ OnTouch:
 		sleep2 3000;
 		npctalk "I do what I can do.", "Skia#ep16_7686", bc_self;
 		sleep2 3000;
-		npctalk "You are not born in that way at your own will though, aren't you?", "Nyhill#ep16_7686", bc_self;
+		npctalk "You are not born in that way at your own will though, aren't you?", "Nihil#ep16_7686", bc_self;
 		sleep2 3000;
 		npctalk "I have been raised as the shadow, but it has never made me sad.", "Skia#ep16_7686", bc_self;
 		sleep2 3000;
@@ -5833,27 +5833,27 @@ OnTouch:
 		sleep2 3000;
 		npctalk "But I have chosen to be what I am. This is my way.", "Skia#ep16_7686", bc_self;
 		sleep2 3000;
-		npctalk "Really. I am envious that you can think it that way.", "Nyhill#ep16_7686", bc_self;
+		npctalk "Really. I am envious that you can think it that way.", "Nihil#ep16_7686", bc_self;
 		sleep2 3000;
-		npctalk "I have always wanted to be free of the name, Mijeria.", "Nyhill#ep16_7686", bc_self;
+		npctalk "I have always wanted to be free of the name, Mijeria.", "Nihil#ep16_7686", bc_self;
 		sleep2 3000;
-		npctalk "Do you know what happens when one keeps on hearing that he has nothing from his birth?", "Nyhill#ep16_7686", bc_self;
+		npctalk "Do you know what happens when one keeps on hearing that he has nothing from his birth?", "Nihil#ep16_7686", bc_self;
 		sleep2 3000;
-		npctalk "He loses himself, as if he is empty inside.", "Nyhill#ep16_7686", bc_self;
+		npctalk "He loses himself, as if he is empty inside.", "Nihil#ep16_7686", bc_self;
 		sleep2 3000;
-		npctalk ".......", "Nyhill#ep16_7686", bc_self;
+		npctalk ".......", "Nihil#ep16_7686", bc_self;
 		sleep2 3000;
-		npctalk "What am I talking about... Please excuse me.", "Nyhill#ep16_7686", bc_self;
+		npctalk "What am I talking about... Please excuse me.", "Nihil#ep16_7686", bc_self;
 		sleep2 2000;
 		npctalk "You know, when you have nothing...", "Skia#ep16_7686", bc_self;
 		sleep2 2000;
-		npctalk ".......", "Nyhill#ep16_7686", bc_self;
+		npctalk ".......", "Nihil#ep16_7686", bc_self;
 		sleep2 2000;
 		npctalk "You can fill it up with anything. There is no future destined for a person.", "Skia#ep16_7686", bc_self;
 		sleep2 6000;
-		npctalk "...Is that so.", "Nyhill#ep16_7686", bc_self;
+		npctalk "...Is that so.", "Nihil#ep16_7686", bc_self;
 		sleep2 3000;
-		npctalk "Well, I have not introduced myself to you yet. My name is Nyhill Mijeria Heine.", "Nyhill#ep16_7686", bc_self;
+		npctalk "Well, I have not introduced myself to you yet. My name is Nihil Mijeria Heine.", "Nihil#ep16_7686", bc_self;
 		sleep2 3000;
 		npctalk "I am Skia Nerius. You can call me Skia.", "Skia#ep16_7686", bc_self;
 		sleep2 3000;
@@ -5863,19 +5863,19 @@ OnTouch:
 		sleep2 1000;
 		cloakonnpcself( "Skia#ep16_7686" );
 		sleep2 3000;
-		npctalk "...Skia... There is an interesting lady in the Nerius family.", "Nyhill#ep16_7686", bc_self;
+		npctalk "...Skia... There is an interesting lady in the Nerius family.", "Nihil#ep16_7686", bc_self;
 		sleep2 3000;
 		setpcblock PCBLOCK_NPC, false;
-		cloakonnpcself( "Nyhill#ep16_7686" );
+		cloakonnpcself( "Nihil#ep16_7686" );
 		if (isbegin_quest(7686) == 0) {
-			setquest 7686;// Nyhill and Skia
-			completequest 7686;// Nyhill and Skia
+			setquest 7686;// Nihil and Skia
+			completequest 7686;// Nihil and Skia
 		}
 	}
 	end;
 OnInit:
 	cloakonnpc "Skia#ep16_7686";
-	cloakonnpc "Nyhill#ep16_7686";
+	cloakonnpc "Nihil#ep16_7686";
 	end;
 }
 
@@ -13875,13 +13875,13 @@ prt_cas,373,57,8	script	Oliver#ep16_1	4_M_OLIVER,{
 	mes "How great to be in the palace! There is everything!";
 	close3;
 }
-prt_cas,341,79,2	script	Alf Ocat#ep16_1	4_M_BLACKMAN,{
-	mes "[Alf]";
+prt_cas,341,79,2	script	Alp Ocart#ep16_1	4_M_BLACKMAN,{
+	mes "[Alp]";
 	mes "Oh! This book must be the one from the legend...";
 	cutin "bu_alp4",2;
-	npctalk "Oh! This is marvelous!", "Alf Ocat#ep16_1", bc_self;
+	npctalk "Oh! This is marvelous!", "Alp Ocart#ep16_1", bc_self;
 	next;
-	mes "[Alf]";
+	mes "[Alp]";
 	mes "I wasn't interested in attending the royal banquet...";
 	mes "However, I am glad to be here!";
 	close3;

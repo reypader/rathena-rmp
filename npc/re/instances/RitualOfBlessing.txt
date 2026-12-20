@@ -12,17 +12,17 @@
 	mes "Welcome!";
 	mes "I've been wondering when you would arrive.";
 	next;
-	mes "[Nyhill]";
+	mes "[Nihil]";
 	mes "You are here!";
 	mes "The people from other families all have taken their seats.";
 	next;
-	mes "[Nyhill]";
+	mes "[Nihil]";
 	mes "By the way.........";
 	mes "After I left the Banquet Hall";
 	mes "....No, never mind.";
 	npctalk "...?", instance_npcname("Skia#skia01");
 	next;
-	mes "[Nyhill]";
+	mes "[Nihil]";
 	mes "Nothing good can be heard if we keep them waiting for any longer. Let's get going.";
 	next;
 	mes "[Skia]";
@@ -32,12 +32,12 @@
 	mes "Well, let's go.";
 	close2;
 	enablenpc instance_npcname("Skia Nerius#skia02");
-	enablenpc instance_npcname("Nyhill M. Heine#nihil02");
+	enablenpc instance_npcname("Nihil M. Heine#nihil02");
 	disablenpc instance_npcname("Skia#skia01");
-	disablenpc instance_npcname("Nyhill#nihil01");
+	disablenpc instance_npcname("Nihil#nihil01");
 	end;
 }
-2@mir,103,17,3	duplicate(Skia#skia01)	Nyhill#nihil01	4_EP16_NIHIL
+2@mir,103,17,3	duplicate(Skia#skia01)	Nihil#nihil01	4_EP16_NIHIL
 
 2@mir,107,77,0	script	#royal_evt02	HIDDEN_WARP_NPC,2,2,{
 	end;
@@ -47,16 +47,16 @@ OnTouch_:
 	end;
 OnEvent:
 	disablenpc instance_npcname("Skia#skia01");	// extra
-	disablenpc instance_npcname("Nyhill#nihil01");
+	disablenpc instance_npcname("Nihil#nihil01");
 	enablenpc instance_npcname("Skia Nerius#skia02");
-	enablenpc instance_npcname("Nyhill M. Heine#nihil02");
+	enablenpc instance_npcname("Nihil M. Heine#nihil02");
 
 	mapannounce 'map_2mir$, "Kronecker: Although there has been a slight delay, let me proceed.", bc_map,0xFF99;
 	sleep 3000;
 	mapannounce 'map_2mir$, "Kronecker: According to the Royal Assembly which has passed down in the palace,", bc_map,0xFF99;
 	sleep 3000;
 	npctalk "Heine", instance_npcname("Friedrich S. Heine#stol_1");
-	npctalk "Heine", instance_npcname("Nyhill M. Heine#nihil02");
+	npctalk "Heine", instance_npcname("Nihil M. Heine#nihil02");
 	sleep 3000;
 	npctalk "Nerius", instance_npcname("Skia Nerius#skia02");
 	npctalk "Nerius", instance_npcname("Spica Nerius#spica01");
@@ -86,7 +86,7 @@ OnEvent:
 	mapannounce 'map_2mir$, "Kronecker: The blessing star light may reach the glory of the earth...", bc_map,0xFF99;
 	sleep 3000;
 	npctalk "Please allow the power from the source granted for all beings,", instance_npcname("Friedrich S. Heine#stol_1");
-	npctalk "Please allow the power from the source granted for all beings,", instance_npcname("Nyhill M. Heine#nihil02");
+	npctalk "Please allow the power from the source granted for all beings,", instance_npcname("Nihil M. Heine#nihil02");
 	sleep 3000;
 	npctalk "The courage to take a step forward without turning back, and stab the enemy with a dagger,", instance_npcname("Catherine D. Geoborg#ca1");
 	npctalk "The courage to take a step forward without turning back, and stab the enemy with a dagger,", instance_npcname("Ernst Geoborg#ernst01");
@@ -220,10 +220,10 @@ OnEvent:
 	disablenpc instance_npcname("Friedrich S. Heine#stol_1");
 	disablenpc instance_npcname("Helmut Roegenburg#helmu");
 	disablenpc instance_npcname("Skia Nerius#skia02");
-	disablenpc instance_npcname("Nyhill M. Heine#nihil02");
+	disablenpc instance_npcname("Nihil M. Heine#nihil02");
 
 	enablenpc instance_npcname("Skia Nerius#skia03");
-	enablenpc instance_npcname("Nyhill M. Heine#nihil03");
+	enablenpc instance_npcname("Nihil M. Heine#nihil03");
 	enablenpc instance_npcname("Spica Nerius#spica02");
 	enablenpc instance_npcname("Po Richard#po02");
 	enablenpc instance_npcname("Isenhonor Walther#eisen2");
@@ -531,7 +531,7 @@ OnTimer12000:
 	mes "[Skia]";
 	mes "Phew, let's get out of here.";
 	mes "Sis, let's get out!";
-	mes "Nyhill, you should come with us!";
+	mes "Nihil, you should come with us!";
 	next;
 	mes "[Skia]";
 	mes "Other people will get out on their own!";
@@ -619,7 +619,7 @@ OnDisable:
 		mes "Whoever left here, clear out with the wounded near you!";
 		mes "The Room of Consciousness will be closed for a while!";
 		donpcevent instance_npcname("Friedrich S. Heine#stol_2") + "::OnDisable";
-		disablenpc instance_npcname("Nyhill M. Heine#nihil03");
+		disablenpc instance_npcname("Nihil M. Heine#nihil03");
 		close;
 	}
 	mes "[Kronecker]";
@@ -633,12 +633,12 @@ OnDisable:
 	close;
 }
 
-2@mir,93,80,2	script	Nyhill M. Heine#nihil03	4_EP16_NIHIL,4,4,{
+2@mir,93,80,2	script	Nihil M. Heine#nihil03	4_EP16_NIHIL,4,4,{
 	if ('intruder_count < 3) {
 		npctalk "...Oh... My...";
 		end;
 	}
-	mes "[Nyhill]";
+	mes "[Nihil]";
 	mes "...This... Is all... My fault...";
 	close;
 OnTouch_:
@@ -675,7 +675,7 @@ OnTouch_:
 	if ('intruder_count < 3)
 		npctalk "...S... ki... a...";
 	else
-		npctalk "Skia, why did this guy save Lord Nyhill, not me?";
+		npctalk "Skia, why did this guy save Lord Nihil, not me?";
 	end;
 }
 
@@ -705,7 +705,7 @@ OnInstanceInit:
 	disablenpc instance_npcname("Intruder#hunter06");
 
 	disablenpc instance_npcname("Skia Nerius#skia03");
-	disablenpc instance_npcname("Nyhill M. Heine#nihil03");
+	disablenpc instance_npcname("Nihil M. Heine#nihil03");
 	end;
 }
 
@@ -721,7 +721,7 @@ OnInstanceInit:
 2@mir,112,66,3	duplicate(dummy_npc_rituel_disabled)	Ernst Geoborg#ernst02	4_M_2NDPRIN1
 2@mir,91,69,7	duplicate(dummy_npc_rituel_disabled)	Maximilian Roegenburg#m2	4_EP16_MAX
 2@mir,94,66,3	duplicate(dummy_npc_rituel_disabled)	Wolf Roegenburg#wolf02	4_EP16_WOLF
-2@mir,100,80,7	duplicate(dummy_npc_rituel_disabled)	Nyhill M. Heine#nihil02	4_EP16_NIHIL
+2@mir,100,80,7	duplicate(dummy_npc_rituel_disabled)	Nihil M. Heine#nihil02	4_EP16_NIHIL
 2@mir,101,95,3	duplicate(dummy_npc_rituel_disabled)	Fallen Peter#peter02	4_EP16_PETER
 2@mir,97,77,7	duplicate(dummy_npc_rituel_disabled)	Skia Nerius#skia02	4_EP16_SKIA
 

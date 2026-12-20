@@ -31,7 +31,7 @@ OnRecvCastlesc02:
 	end;
 }
 
-yuno,111,175,5	script	Viblainn	722,{
+yuno,111,175,5	script	Vidblainn	722,{
 	end;
 
 OnAgitInit2:

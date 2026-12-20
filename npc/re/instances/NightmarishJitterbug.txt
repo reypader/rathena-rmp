@@ -71,10 +71,10 @@ moc_para01,26,95,5	script	Roel#sara	4_M_ROEL,{
 		switch( isbegin_quest(13181) ) {
 		case 0:
 			mes "[Roel]";
-			mes "Where do you think Shaloshi is by now? The space where we met Shaloshi is caught in a time loop, repeating the same events again and again.";
+			mes "Where do you think Shalosh is by now? The space where we met Shalosh is caught in a time loop, repeating the same events again and again.";
 			next;
 			mes "[Roel]";
-			mes "Mingmin thinks the phenomenon has something to do with the Dimensional Crack and Shaloshi's ability.";
+			mes "Mingmin thinks the phenomenon has something to do with the Dimensional Crack and Shalosh's ability.";
 			next;
 			mes "[Roel]";
 			mes "I didn't quite understand her, but Runane said the portal to the place she Memorized is based on time instead of space.";
@@ -87,7 +87,7 @@ moc_para01,26,95,5	script	Roel#sara	4_M_ROEL,{
 				mes "You might have a different experience this time in this place full of unfathomable mysteries. Please ask Runane to open the portal for you.";
 				next;
 				mes "[Roel]";
-				mes "This time, maybe you don't have to leave Shaloshi.";
+				mes "This time, maybe you don't have to leave Shalosh.";
 				setquest 13181;// Nightmarish Jitterbug
 			}
 			close3;
@@ -1001,7 +1001,7 @@ OnTouch_:
 	else {
 		.@aigu$ = instance_npcname("Aigu#06");
 		.@arang$ = instance_npcname("Arang#06");
-		.@shaloshi$ = instance_npcname("Shaloshi#06");
+		.@shaloshi$ = instance_npcname("Shalosh#06");
 
 		cutin "igu05",2;
 		mes "[Aigu]";
@@ -1035,9 +1035,9 @@ OnTouch_:
 		npctalk "Newoz: Oh, hello. May I ask who you are, little lady?";
 		next;
 		cutin "shaloshi01",2;
-		mes "[Shaloshi]";
-		mes "I'm Shaloshi. Sing for me.";
-		npctalk "Shaloshi: I'm Shaloshi. Sing for me.", .@shaloshi$;
+		mes "[Shalosh]";
+		mes "I'm Shalosh. Sing for me.";
+		npctalk "Shalosh: I'm Shalosh. Sing for me.", .@shaloshi$;
 		next;
 		cutin "nines03",0;
 		mes "[Newoz]";
@@ -1045,9 +1045,9 @@ OnTouch_:
 		npctalk "Newoz: Hah hah, you're cute. I'll sing for you later.";
 		next;
 		cutin "shaloshi01",2;
-		mes "[Shaloshi]";
+		mes "[Shalosh]";
 		mes "You promised. You're kind.";
-		npctalk "Shaloshi: You promised. You're kind.", .@shaloshi$;
+		npctalk "Shalosh: You promised. You're kind.", .@shaloshi$;
 		next;
 		cutin "igu03",2;
 		mes "[Aigu]";
@@ -1070,9 +1070,9 @@ OnTouch_:
 		npctalk "Arang: Newoz, I love you!", .@arang$;
 		next;
 		cutin "shaloshi01",2;
-		mes "[Shaloshi]";
+		mes "[Shalosh]";
 		mes "You protect me. You're kind.";
-		npctalk "Shaloshi: You protect me. You're kind.", .@shaloshi$;
+		npctalk "Shalosh: You protect me. You're kind.", .@shaloshi$;
 		next;
 		cutin "igu05",2;
 		mes "[Aigu]";
@@ -1091,9 +1091,9 @@ OnTouch_:
 	close3;
 }
 
-1@jtb,27,108,4	script	Shaloshi#06	4_F_SHALOSH,{
+1@jtb,27,108,4	script	Shalosh#06	4_F_SHALOSH,{
 	cutin "shaloshi01",2;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "...";
 	close3;
 }
@@ -1132,13 +1132,13 @@ OnTouch_:
 		next;
 		cutin "igu05",2;
 		mes "[Aigu]";
-		mes "One moment, I had Shaloshi's hand in my hand, and the next, she's gone.";
-		npctalk "Aigu: One moment, I had Shaloshi's hand in my hand, and the next, she's gone.", .@aigu$;
+		mes "One moment, I had Shalosh's hand in my hand, and the next, she's gone.";
+		npctalk "Aigu: One moment, I had Shalosh's hand in my hand, and the next, she's gone.", .@aigu$;
 		next;
 		cutin "lunain01",2;
 		mes "[Runane]";
-		mes "Her name is Shaloshi? I asked her several times, and she didn't tell me.";
-		npctalk "Runane: Her name is Shaloshi? I asked her several times, and she didn't tell me.", .@runane$;
+		mes "Her name is Shalosh? I asked her several times, and she didn't tell me.";
+		npctalk "Runane: Her name is Shalosh? I asked her several times, and she didn't tell me.", .@runane$;
 		next;
 		cutin "igu01",2;
 		mes "[Aigu]";
@@ -1207,14 +1207,14 @@ OnTouch_:
 		if ('room == 8 && is_party_leader() == true) {
 			if ('additionnal_option) {
 				disablenpc instance_npcname("Newoz#08");
-				disablenpc instance_npcname("Shaloshi#08");
+				disablenpc instance_npcname("Shalosh#08");
 				disablenpc instance_npcname("Mingmin#08");
 			}
 			donpcevent 'jitterbug_main$ + "::OnNextIs9";
 		}
 		end;
 	}
-	.@shaloshi$ = instance_npcname("Shaloshi#08");
+	.@shaloshi$ = instance_npcname("Shalosh#08");
 	.@newoz$ = instance_npcname("Newoz#08");
 
 	cutin "min02",2;
@@ -1247,9 +1247,9 @@ OnTouch_:
 	npctalk "Mingmin: A little girl in this strange place, by herself? Hm, doesn't it sound strange to you?";
 	next;
 	cutin "shaloshi01",0;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "You're strange.";
-	npctalk "Shaloshi: You're strange.", .@shaloshi$;
+	npctalk "Shalosh: You're strange.", .@shaloshi$;
 	next;
 	emotion ET_STARE;
 	cutin "min01",2;
@@ -1260,9 +1260,9 @@ OnTouch_:
 	next;
 	emotion ET_THINK, getnpcid(0,.@shaloshi$);
 	cutin "shaloshi01",0;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "Here they come...";
-	npctalk "Shaloshi: Here they come...", .@shaloshi$;
+	npctalk "Shalosh: Here they come...", .@shaloshi$;
 	next;
 	cutin "nines04",0;
 	mes "[Newoz]";
@@ -1275,9 +1275,9 @@ OnTouch_:
 	npctalk "Mingmin: I'll have to study you later, girl.";
 	next;
 	cutin "shaloshi01",0;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "...";
-	npctalk "Shaloshi: ...", .@shaloshi$;
+	npctalk "Shalosh: ...", .@shaloshi$;
 	close2;
 	cutin "",255;
 	disablenpc .@newoz$;
@@ -1286,9 +1286,9 @@ OnTouch_:
 	end;
 }
 
-1@jtb,206,114,5	script	Shaloshi#08	4_F_SHALOSH,{
+1@jtb,206,114,5	script	Shalosh#08	4_F_SHALOSH,{
 	cutin "shaloshi01",0;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "Newoz's hand... hot.";
 	close3;
 }
@@ -1316,12 +1316,12 @@ OnTouch_:
 			if (jitterbug_options & 1)
 				areamonster 'map_jtb$,351,131,389,96, "--ja--", 3108,1;	// no label
 			disablenpc instance_npcname("Newoz#09");
-			disablenpc instance_npcname("Shaloshi#09");
+			disablenpc instance_npcname("Shalosh#09");
 			disablenpc instance_npcname("Lagi#09");
 		}
 		close3;
 	}
-	.@shaloshi$ = instance_npcname("Shaloshi#09");
+	.@shaloshi$ = instance_npcname("Shalosh#09");
 	.@lagi$ = instance_npcname("Lagi#09");
 
 	cutin "nines01",0;
@@ -1370,23 +1370,23 @@ OnTouch_:
 	npctalk "Newoz: I guess jobs don't matter so long as you can sing and play, huh?";
 	next;
 	cutin "shaloshi01",0;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "Love your song.";
-	npctalk "Shaloshi: Love your song.", .@shaloshi$;
+	npctalk "Shalosh: Love your song.", .@shaloshi$;
 	next;
 	cutin "nines02",0;
 	mes "[Newoz]";
-	mes "Shaloshi, do you have a favorite song?";
-	npctalk "Newoz: Shaloshi, do you have a favorite song?";
+	mes "Shalosh, do you have a favorite song?";
+	npctalk "Newoz: Shalosh, do you have a favorite song?";
 	next;
 	cutin "shaloshi01",0;
 	emotion ET_DELIGHT, getnpcid(0,.@shaloshi$);
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "Runane sings even whistles good, too.";
-	npctalk "Shaloshi: Runane sings even whistles good, too.", .@shaloshi$;
+	npctalk "Shalosh: Runane sings even whistles good, too.", .@shaloshi$;
 	next;
 	cutin "",255;
-	mes "- Shaloshi puckers her lips to whistle, but fails. -";
+	mes "- Shalosh puckers her lips to whistle, but fails. -";
 	next;
 	cutin "ragi01",0;
 	mes "[Lagi]";
@@ -1395,8 +1395,8 @@ OnTouch_:
 	next;
 	cutin "nines01",0;
 	mes "[Newoz]";
-	mes "Hah hah, I'll teach you how to do it later, Shaloshi.";
-	npctalk "Newoz: Hah hah, I'll teach you how to do it later, Shaloshi.";
+	mes "Hah hah, I'll teach you how to do it later, Shalosh.";
+	npctalk "Newoz: Hah hah, I'll teach you how to do it later, Shalosh.";
 	next;
 	mes "[Newoz]";
 	mes "" + strcharinfo(0) + ", do you have a favorite song?";
@@ -1447,13 +1447,13 @@ OnTouch_:
 	next;
 	cutin "nines04",0;
 	mes "[Newoz]";
-	mes "Ah, I'm getting hungry. The monsters can screw themselves. Shaloshi, let's go!";
-	npctalk "Newoz: Ah, I'm getting hungry. The monsters can screw themselves. Shaloshi, let's go!";
+	mes "Ah, I'm getting hungry. The monsters can screw themselves. Shalosh, let's go!";
+	npctalk "Newoz: Ah, I'm getting hungry. The monsters can screw themselves. Shalosh, let's go!";
 	next;
 	cutin "shaloshi01",0;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "Okay.";
-	npctalk "Shaloshi: Okay.", .@shaloshi$;
+	npctalk "Shalosh: Okay.", .@shaloshi$;
 	next;
 	cutin "ragi01",0;
 	mes "[Lagi]";
@@ -1473,9 +1473,9 @@ OnTouch_:
 	close3;
 }
 
-1@jtb,286,117,5	script	Shaloshi#09	4_F_SHALOSH,{
+1@jtb,286,117,5	script	Shalosh#09	4_F_SHALOSH,{
 	cutin "shaloshi01",0;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "(Trying to whistle) I can't.";
 	close3;
 }
@@ -1492,7 +1492,7 @@ OnTouch_:
 		mes "Try to jog your memory while hurrying.";
 	else {
 		.@runane$ = instance_npcname("Runane#10");
-		.@shaloshi$ = instance_npcname("Shaloshi#10");
+		.@shaloshi$ = instance_npcname("Shalosh#10");
 		.@roel$ = instance_npcname("Roel#10");
 
 		emotion ET_DELIGHT;
@@ -1507,9 +1507,9 @@ OnTouch_:
 		npctalk "Roel: They look cute, but they're ferocious.", .@roel$;
 		next;
 		cutin "shaloshi01",2;
-		mes "[Shaloshi]";
+		mes "[Shalosh]";
 		mes "Small friends follow us. Not cute.";
-		npctalk "Shaloshi: Small friends follow us. Not cute.", .@shaloshi$;
+		npctalk "Shalosh: Small friends follow us. Not cute.", .@shaloshi$;
 		next;
 		cutin "lunain01",0;
 		mes "[Runane]";
@@ -1517,9 +1517,9 @@ OnTouch_:
 		npctalk "Runane: They're monsters, not your friends. Be careful.", .@runane$;
 		next;
 		cutin "shaloshi01",2;
-		mes "[Shaloshi]";
+		mes "[Shalosh]";
 		mes "Monsters...";
-		npctalk "Shaloshi: Monsters...", .@shaloshi$;
+		npctalk "Shalosh: Monsters...", .@shaloshi$;
 		next;
 		cutin "roel01",0;
 		mes "[Roel]";
@@ -1527,9 +1527,9 @@ OnTouch_:
 		npctalk "Roel: Could she have lost her memory? It seems she doesn't understand danger, it seems.", .@roel$;
 		next;
 		cutin "shaloshi01",2;
-		mes "[Shaloshi]";
+		mes "[Shalosh]";
 		mes "Danger, no.";
-		npctalk "Shaloshi: Danger, no.", .@shaloshi$;
+		npctalk "Shalosh: Danger, no.", .@shaloshi$;
 		next;
 		cutin "lunain02",0;
 		mes "[Runane]";
@@ -1537,18 +1537,18 @@ OnTouch_:
 		npctalk "Runane: I think she has.", .@runane$;
 		next;
 		cutin "shaloshi01",2;
-		mes "[Shaloshi]";
+		mes "[Shalosh]";
 		mes "...";
-		npctalk "Shaloshi: ...", .@shaloshi$;
+		npctalk "Shalosh: ...", .@shaloshi$;
 	}
 	if ('room == 10 && is_party_leader() == true)
 		donpcevent 'jitterbug_main$ + "::OnNextIs11";
 	close3;
 }
 
-1@jtb,374,110,4	script	Shaloshi#10	4_F_SHALOSH,{
+1@jtb,374,110,4	script	Shalosh#10	4_F_SHALOSH,{
 	cutin "shaloshi01",2;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "It's not dangerous. Don't worry.";
 	close3;
 }
@@ -1977,14 +1977,14 @@ OnTouch_:
 	}
 	.@lagi$ = instance_npcname("Lagi#14");
 	.@aigu$ = instance_npcname("Aigu#14");
-	.@shaloshi$ = instance_npcname("Shaloshi#14");
+	.@shaloshi$ = instance_npcname("Shalosh#14");
 	.@mingmin$ = instance_npcname("Mingmin#14");
 	.@roel$ = instance_npcname("Roel#14");
 
 	cutin "shaloshi01",0;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "I remembered a few things.";
-	npctalk "Shaloshi: I remembered a few things.", .@shaloshi$;
+	npctalk "Shalosh: I remembered a few things.", .@shaloshi$;
 	next;
 	cutin "igu04",2;
 	mes "[Aigu]";
@@ -2030,17 +2030,17 @@ OnTouch_:
 	next;
 	cutin "igu03",2;
 	mes "[Aigu]";
-	mes "Stop goofing around. Shaloshi, talk to us.";
-	npctalk "Aigu: Stop goofing around. Shaloshi, talk to us.", .@aigu$;
+	mes "Stop goofing around. Shalosh, talk to us.";
+	npctalk "Aigu: Stop goofing around. Shalosh, talk to us.", .@aigu$;
 	next;
 	cutin "shaloshi01",0;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "In the pitch darkness, I heard a voice. It was low, but it was ringing for a while.";
-	npctalk "Shaloshi: In the pitch darkness, I heard a voice. It was low, but it was ringing for a while.", .@shaloshi$;
+	npctalk "Shalosh: In the pitch darkness, I heard a voice. It was low, but it was ringing for a while.", .@shaloshi$;
 	next;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "Later I heard Newoz singing while waiting for his friends. His voice warmed me.";
-	npctalk "Shaloshi: Later I heard Newoz singing while waiting for his friends. His voice warmed me.", .@shaloshi$;
+	npctalk "Shalosh: Later I heard Newoz singing while waiting for his friends. His voice warmed me.", .@shaloshi$;
 	next;
 	cutin "min02",0;
 	mes "[Mingmin]";
@@ -2053,17 +2053,17 @@ OnTouch_:
 	npctalk "Roel: She could have been terrified.", .@roel$;
 	next;
 	cutin "shaloshi01",0;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "I didn't know what friends meant, but it sounded good. I wanted it.";
-	npctalk "Shaloshi: I didn't know what friends meant, but it sounded good. I wanted it.", .@shaloshi$;
+	npctalk "Shalosh: I didn't know what friends meant, but it sounded good. I wanted it.", .@shaloshi$;
 	next;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "Aigu and Runane showed up.";
-	npctalk "Shaloshi: Aigu and Runane showed up.", .@shaloshi$;
+	npctalk "Shalosh: Aigu and Runane showed up.", .@shaloshi$;
 	next;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "I thought someone made my wish come true.";
-	npctalk "Shaloshi: I thought someone made my wish come true.", .@shaloshi$;
+	npctalk "Shalosh: I thought someone made my wish come true.", .@shaloshi$;
 	next;
 	cutin "nines01",0;
 	emotion ET_QUESTION;
@@ -2072,9 +2072,9 @@ OnTouch_:
 	npctalk "Newoz: The pitch darkness... Don't you remember anything else?";
 	next;
 	cutin "shaloshi01",0;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "No.";
-	npctalk "Shaloshi: No.", .@shaloshi$;
+	npctalk "Shalosh: No.", .@shaloshi$;
 	next;
 	cutin "roel01",2;
 	mes "[Roel]";
@@ -2103,9 +2103,9 @@ OnTouch_:
 		unittalk getcharid(3), "" + strcharinfo(0) + " : Maybe she was talking with someone.";
 	}
 	cutin "shaloshi01",0;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "...";
-	npctalk "Shaloshi: ... ", .@shaloshi$;
+	npctalk "Shalosh: ... ", .@shaloshi$;
 	next;
 	cutin "igu04",0;
 	mes "[Aigu]";
@@ -2124,9 +2124,9 @@ OnTouch_:
 	close3;
 }
 
-1@jtb,285,191,1	script	Shaloshi#14	4_F_SHALOSH,{
+1@jtb,285,191,1	script	Shalosh#14	4_F_SHALOSH,{
 	cutin "shaloshi01",2;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "I think someone made my wish come true.";
 	close3;
 }
@@ -2148,7 +2148,7 @@ OnTouch_:
 1@jtb,289,191,4	script	Roel#14	4_M_ROEL,{
 	cutin "roel01",2;
 	mes "[Roel]";
-	mes "I hope Shaloshi will recover her memory soon.";
+	mes "I hope Shalosh will recover her memory soon.";
 	close3;
 }
 
@@ -2179,7 +2179,7 @@ OnTouch_:
 	else {
 		.@roel$ = instance_npcname("Roel#15");
 		.@runane$ = instance_npcname("Runane#15");
-		.@shaloshi$ = instance_npcname("Shaloshi#15");
+		.@shaloshi$ = instance_npcname("Shalosh#15");
 		.@roter$ = instance_npcname("Roter#15");
 		.@gelka$ = instance_npcname("Gelka#15");
 		.@mingmin$ = instance_npcname("Mingmin#15");
@@ -2187,8 +2187,8 @@ OnTouch_:
 
 		cutin "nines01",0;
 		mes "[Newoz]";
-		mes "Arang! Shaloshi!";
-		npctalk "Newoz: Arang! Shaloshi!";
+		mes "Arang! Shalosh!";
+		npctalk "Newoz: Arang! Shalosh!";
 		next;
 		cutin "arang01",2;
 		mes "[Arang]";
@@ -2226,13 +2226,13 @@ OnTouch_:
 		npctalk "Roter: He's just being lazy. He's not so weak.", .@roter$;
 		next;
 		cutin "shaloshi01",2;
-		mes "[Shaloshi]";
+		mes "[Shalosh]";
 		mes "My instincts just told me Newoz is not strong.";
-		npctalk "Shaloshi: My instincts just told me Newoz is not strong.", .@shaloshi$;
+		npctalk "Shalosh: My instincts just told me Newoz is not strong.", .@shaloshi$;
 		next;
-		mes "[Shaloshi]";
+		mes "[Shalosh]";
 		mes "Newoz, did you just think everyone except Rot is mediocre?";
-		npctalk "Shaloshi: Newoz, did you just think everyone except Rot is mediocre?", .@shaloshi$;
+		npctalk "Shalosh: Newoz, did you just think everyone except Rot is mediocre?", .@shaloshi$;
 		next;
 		cutin "min02",2;
 		mes "[Mingmin]";
@@ -2250,9 +2250,9 @@ OnTouch_:
 		npctalk "Roel: Comrades should not fight with each other.", .@roel$;
 		next;
 		cutin "shaloshi01",2;
-		mes "[Shaloshi]";
+		mes "[Shalosh]";
 		mes "Comrades should not fight with each other. Got it.";
-		npctalk "Shaloshi: Comrades should not fight with each other. Got it.", .@shaloshi$;
+		npctalk "Shalosh: Comrades should not fight with each other. Got it.", .@shaloshi$;
 		next;
 		cutin "lunain03",2;
 		mes "[Runane]";
@@ -2289,9 +2289,9 @@ OnTouch_:
 	close3;
 }
 
-1@jtb,385,214,4	script	Shaloshi#15	4_F_SHALOSH,{
+1@jtb,385,214,4	script	Shalosh#15	4_F_SHALOSH,{
 	cutin "shaloshi02",2;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "Can't you hear what others think?";
 	close3;
 }
@@ -2424,10 +2424,10 @@ OnTouch_:
 
 
 // Room 17 (menu affects the boss encounter in the next room)
-1@jtb,110,281,5	script	Shaloshi#17	4_F_SHALOSH,{
+1@jtb,110,281,5	script	Shalosh#17	4_F_SHALOSH,{
 	if ('room != 17 || is_party_leader() == false) {
 		cutin "shaloshi01",2;
-		mes "[Shaloshi]";
+		mes "[Shalosh]";
 		mes "Friends... Rivalry... Comrades...";
 		close3;
 	}
@@ -2533,9 +2533,9 @@ OnTouch_:
 	npctalk "Runane: Let's make a truce for now. But make no mistake--Newoz is mine the moment I find him vulnerable.", .@runane$;
 	next;
 	cutin "shaloshi03",0;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "(Friends... Rivalry...)";
-	npctalk "Shaloshi: (Friends... Rivalry...)";
+	npctalk "Shalosh: (Friends... Rivalry...)";
 	next;
 	cutin "igu01",0;
 	mes "[Aigu]";
@@ -2560,10 +2560,10 @@ OnTouch_:
 
 
 // Room 18
-1@jtb,198,282,5	script	Shaloshi#18	4_F_SHALOSH,{
+1@jtb,198,282,5	script	Shalosh#18	4_F_SHALOSH,{
 	if ('room != 18 || is_party_leader() == false) {
 		cutin "shaloshi01",0;
-		mes "[Shaloshi]";
+		mes "[Shalosh]";
 		mes "Ferres don't bite me.";
 		close3;
 	}
@@ -2575,9 +2575,9 @@ OnTouch_:
 
 		emotion ET_THINK;
 		cutin "shaloshi01",0;
-		mes "[Shaloshi]";
+		mes "[Shalosh]";
 		mes "Roel and Runane are hurt.";
-		npctalk "Shaloshi: Roel and Runane are hurt.";
+		npctalk "Shalosh: Roel and Runane are hurt.";
 		next;
 		cutin "lunain04",2;
 		mes "[Runane]";
@@ -2591,9 +2591,9 @@ OnTouch_:
 		npctalk "Roel: Sorry. I won't disappoint you again.", .@roel$;
 		next;
 		cutin "shaloshi01",0;
-		mes "[Shaloshi]";
+		mes "[Shalosh]";
 		mes "She's not happy with him, but she still treats him really well.";
-		npctalk "Shaloshi: She's not happy with him, but she still treats him really well.";
+		npctalk "Shalosh: She's not happy with him, but she still treats him really well.";
 		next;
 		emotion ET_THROB, getnpcid(0,.@roel$);
 		cutin "roel03",0;
@@ -2608,9 +2608,9 @@ OnTouch_:
 		next;
 		emotion ET_THINK;
 		cutin "shaloshi01",0;
-		mes "[Shaloshi]";
+		mes "[Shalosh]";
 		mes "She's blushing.";
-		npctalk "Shaloshi: She's blushing.";
+		npctalk "Shalosh: She's blushing.";
 		next;
 		cutin "lunain01",2;
 		mes "[Runane]";
@@ -2618,13 +2618,13 @@ OnTouch_:
 		npctalk "Runane: There's nothing about you I like.", .@runane$;
 		next;
 		cutin "shaloshi01",0;
-		mes "[Shaloshi]";
+		mes "[Shalosh]";
 		mes "Before Aigu and Runane,";
-		npctalk "Shaloshi: Before Aigu and Runane,";
+		npctalk "Shalosh: Before Aigu and Runane,";
 		next;
-		mes "[Shaloshi]";
+		mes "[Shalosh]";
 		mes "The Ferres showed up first.";
-		npctalk "Shaloshi: The Ferres showed up first.";
+		npctalk "Shalosh: The Ferres showed up first.";
 		next;
 		cutin "roel01",0;
 		mes "[Roel]";
@@ -2632,17 +2632,17 @@ OnTouch_:
 		npctalk "Roel: Ferre?", .@roel$;
 		next;
 		cutin "shaloshi01",0;
-		mes "[Shaloshi]";
+		mes "[Shalosh]";
 		mes "They emit 'ferre, ferre,' so I call them Ferres.";
-		npctalk "Shaloshi: They emit 'ferre, ferre,' so I call them Ferres.";
+		npctalk "Shalosh: They emit 'ferre, ferre,' so I call them Ferres.";
 		next;
-		mes "[Shaloshi]";
+		mes "[Shalosh]";
 		mes "They did nothing but croaked.";
-		npctalk "Shaloshi: They did nothing but croaked.";
+		npctalk "Shalosh: They did nothing but croaked.";
 		next;
-		mes "[Shaloshi]";
+		mes "[Shalosh]";
 		mes "They're my friends. They don't bite or hurt me.";
-		npctalk "Shaloshi: They're my friends. They don't bite or hurt me.";
+		npctalk "Shalosh: They're my friends. They don't bite or hurt me.";
 		next;
 		cutin "roel01",0;
 		mes "[Roel]";
@@ -2656,9 +2656,9 @@ OnTouch_:
 		npctalk "Runane: Listen, humans and monsters can't be friends. At least that's what I think.", .@runane$;
 		next;
 		cutin "shaloshi01",0;
-		mes "[Shaloshi]";
+		mes "[Shalosh]";
 		mes "Can't be friends.";
-		npctalk "Shaloshi: Can't be friends.";
+		npctalk "Shalosh: Can't be friends.";
 		next;
 		cutin "lunain03",2;
 		mes "[Runane]";
@@ -2677,9 +2677,9 @@ OnTouch_:
 		npctalk "Runane: Stop making things awkward! We're about the same age, so we're friends already.", .@runane$;
 		next;
 		cutin "shaloshi03",0;
-		mes "[Shaloshi]";
+		mes "[Shalosh]";
 		mes "(Can't be friends.)";
-		npctalk "Shaloshi: (Can't be friends.)";
+		npctalk "Shalosh: (Can't be friends.)";
 	}
 	if ('room == 18 && is_party_leader() == true)
 		donpcevent 'jitterbug_main$ + "::OnNextIs19";
@@ -2696,7 +2696,7 @@ OnTouch_:
 1@jtb,199,278,8	script	Roel#18	4_M_ROEL,{
 	cutin "roel03",0;
 	mes "[Roel]";
-	mes "I'm okay. At least I can protect Shaloshi. Feeling protective of someone is nice.";
+	mes "I'm okay. At least I can protect Shalosh. Feeling protective of someone is nice.";
 	close3;
 }
 
@@ -2803,8 +2803,8 @@ OnTouch_:
 		next;
 		cutin "arang02",0;
 		mes "[Arang]";
-		mes "Have you seen Shaloshi? Where is she?";
-		npctalk "Arang: Have you seen Shaloshi? Where is she?", .@arang$;
+		mes "Have you seen Shalosh? Where is she?";
+		npctalk "Arang: Have you seen Shalosh? Where is she?", .@arang$;
 		next;
 		cutin "igu04",0;
 		mes "[Aigu]";
@@ -3012,13 +3012,13 @@ OnTouch_:
 1@jtb,198,369,5	script	Newoz#21	4_M_NEWOZ,{
 	if ('room != 21 || is_party_leader() == false) {
 		mes "[Newoz]";
-		mes "Shaloshi...";
+		mes "Shalosh...";
 		close;
 	}
 	if (select( "Talk.", "Hurry." ) == 2 && isbegin_quest(13183) == 2) {
 		mes "Try to jog your memory while hurrying.";
 		if ('room == 21 && is_party_leader() == true) {
-			disablenpc instance_npcname("Shaloshi#21");
+			disablenpc instance_npcname("Shalosh#21");
 			disablenpc instance_npcname("Aigu#21");
 			disablenpc instance_npcname("Newoz#21");
 			donpcevent 'jitterbug_main$ + "::OnNextIs22";
@@ -3029,13 +3029,13 @@ OnTouch_:
 	.@mingmin$ = instance_npcname("Mingmin#21");
 	.@roter$ = instance_npcname("Roter#21");
 	.@runane$ = instance_npcname("Runane#21");
-	.@shaloshi$ = instance_npcname("Shaloshi#21");
+	.@shaloshi$ = instance_npcname("Shalosh#21");
 	.@melody$ = instance_npcname("Melody-Jack#21");
 
 	cutin "shaloshi03",0;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "...";
-	npctalk "Shaloshi: ...", .@shaloshi$;
+	npctalk "Shalosh: ...", .@shaloshi$;
 	next;
 	cutin "",255;
 	mes "[Melody-Jack]";
@@ -3043,9 +3043,9 @@ OnTouch_:
 	npctalk "Melody-Jack: I'm afraid this place is falling down around us.", .@melody$;
 	next;
 	cutin "shaloshi03",0;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "The Ferres are angry.";
-	npctalk "Shaloshi: The Ferres are angry.", .@shaloshi$;
+	npctalk "Shalosh: The Ferres are angry.", .@shaloshi$;
 	next;
 	cutin "min02",2;
 	mes "[Mingmin]";
@@ -3055,9 +3055,9 @@ OnTouch_:
 	if ('room == 21 && is_party_leader() == true)
 		donpcevent 'jitterbug_main$ + "::OnNextIs22";
 	cutin "shaloshi03",0;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "They're my friends.";
-	npctalk "Shaloshi: They're my friends.", .@shaloshi$;
+	npctalk "Shalosh: They're my friends.", .@shaloshi$;
 	next;
 	cutin "lunain04",0;
 	mes "[Runane]";
@@ -3065,9 +3065,9 @@ OnTouch_:
 	npctalk "Runane: No, they're not. Friends don't attack each other!", .@runane$;
 	next;
 	cutin "shaloshi01",0;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "They're just trying to protect me.";
-	npctalk "Shaloshi: They're just trying to protect me.", .@shaloshi$;
+	npctalk "Shalosh: They're just trying to protect me.", .@shaloshi$;
 	next;
 	cutin "rote01",2;
 	mes "[Roter]";
@@ -3075,9 +3075,9 @@ OnTouch_:
 	npctalk "Roter: Protect you from what?", .@roter$;
 	next;
 	cutin "shaloshi01",0;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "From what Rot is thinking.";
-	npctalk "Shaloshi: From what Rot is thinking.", .@shaloshi$;
+	npctalk "Shalosh: From what Rot is thinking.", .@shaloshi$;
 	next;
 	cutin "",255;
 	emotion ET_THINK, getnpcid(0,.@melody$);
@@ -3086,9 +3086,9 @@ OnTouch_:
 	npctalk "Melody-Jack: ...", .@melody$;
 	next;
 	cutin "shaloshi01",0;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "Ferre?";
-	npctalk "Shaloshi: Ferre?", .@shaloshi$;
+	npctalk "Shalosh: Ferre?", .@shaloshi$;
 	next;
 	enablenpc instance_npcname("Ferre#21");
 	enablenpc instance_npcname("Ferre#22");
@@ -3120,8 +3120,8 @@ OnTouch_:
 	next;
 	cutin "nines01",0;
 	mes "[Newoz]";
-	mes "We have to find Shaloshi!";
-	npctalk "Newoz: We have to find Shaloshi!";
+	mes "We have to find Shalosh!";
+	npctalk "Newoz: We have to find Shalosh!";
 	next;
 	emotion ET_THINK, getnpcid(0,.@melody$);
 	cutin "",255;
@@ -3183,8 +3183,8 @@ OnTouch_:
 	next;
 	cutin "rote01",2;
 	mes "[Roter]";
-	mes "We'll find Newoz and Shaloshi. And when we do, I'm going to kill both of them.";
-	npctalk "Roter: We'll find Newoz and Shaloshi. And when we do, I'm going to kill both of them.", .@roter$;
+	mes "We'll find Newoz and Shalosh. And when we do, I'm going to kill both of them.";
+	npctalk "Roter: We'll find Newoz and Shalosh. And when we do, I'm going to kill both of them.", .@roter$;
 	next;
 	cutin "roel04",0;
 	mes "[Roel]";
@@ -3248,7 +3248,7 @@ OnTouch_:
 1@jtb,195,365,5	script	Runane#21	4_F_RUNAIN,{
 	cutin "lunain01",0;
 	mes "[Runane]";
-	mes "We should find Newoz and Shaloshi first.";
+	mes "We should find Newoz and Shalosh first.";
 	close3;
 }
 
@@ -3281,7 +3281,7 @@ OnTouch_:
 }
 
 1@jtb,197,363,5	duplicate(???#02)	Ferre#21	4_F_PERE01
-1@jtb,198,363,5	duplicate(???#02)	Shaloshi#21	4_F_SHALOSH
+1@jtb,198,363,5	duplicate(???#02)	Shalosh#21	4_F_SHALOSH
 1@jtb,199,363,5	duplicate(???#02)	Ferre#22	4_F_PERE01
 
 
@@ -3297,18 +3297,18 @@ OnTouch_:
 		mes "*Pant Pant* I'm glad you didn't make it too far.";
 		close3;
 	}
-	.@shaloshi$ = instance_npcname("Shaloshi#23");
+	.@shaloshi$ = instance_npcname("Shalosh#23");
 	.@ferre_23$ = instance_npcname("Ferre#23");
 	.@ferre_24$ = instance_npcname("Ferre#24");
 	cutin "nines04",0;
 	mes "[Newoz]";
-	mes "*Pant Pant* I've found you, Shaloshi.";
-	npctalk "Newoz: *Pant Pant* I've found you, Shaloshi.";
+	mes "*Pant Pant* I've found you, Shalosh.";
+	npctalk "Newoz: *Pant Pant* I've found you, Shalosh.";
 	next;
 	cutin "shaloshi01",2;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "Newoz...";
-	npctalk "Shaloshi: Newoz...", .@shaloshi$;
+	npctalk "Shalosh: Newoz...", .@shaloshi$;
 	next;
 	cutin "nines04",0;
 	mes "[Newoz]";
@@ -3321,9 +3321,9 @@ OnTouch_:
 	npctalk "Ferre: Ferre, ferre, fe-!", .@ferre_23$;
 	next;
 	cutin "shaloshi01",2;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "Ferre is angry.";
-	npctalk "Shaloshi: Ferre is angry.", .@shaloshi$;
+	npctalk "Shalosh: Ferre is angry.", .@shaloshi$;
 	next;
 	cutin "nines01",0;
 	mes "[Newoz]";
@@ -3336,9 +3336,9 @@ OnTouch_:
 	npctalk "Ferre: Ferre, ferre, ferre!", .@ferre_23$;
 	next;
 	cutin "shaloshi01",2;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "Ferre is really angry.";
-	npctalk "Shaloshi: Ferre is really angry.", .@shaloshi$;
+	npctalk "Shalosh: Ferre is really angry.", .@shaloshi$;
 	next;
 	cutin "nines01",0;
 	mes "[Newoz]";
@@ -3346,13 +3346,13 @@ OnTouch_:
 	npctalk "Newoz: Yeah, you don't have to tell me that.";
 	next;
 	cutin "shaloshi01",2;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "This is not good. Ferre...";
-	npctalk "Shaloshi: This is not good. Ferre...", .@shaloshi$;
+	npctalk "Shalosh: This is not good. Ferre...", .@shaloshi$;
 	next;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "No, no!";
-	npctalk "Shaloshi: No, no!", .@shaloshi$;
+	npctalk "Shalosh: No, no!", .@shaloshi$;
 	next;
 	cutin "",255;
 	mes "[Ferre]";
@@ -3379,9 +3379,9 @@ OnTouch_:
 	specialeffect EF_LORD,AREA, .@ferre_24$;
 	specialeffect EF_SUI_EXPLOSION,AREA, .@ferre_24$;
 	cutin "shaloshi01",2;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "Ferre has transformed into its true form!";
-	npctalk "Shaloshi: Ferre has transformed into its true form!", .@shaloshi$;
+	npctalk "Shalosh: Ferre has transformed into its true form!", .@shaloshi$;
 	next;
 	cutin "",255;
 	mes "^FF0000A formidable enemy has appeared!^000000";
@@ -3391,9 +3391,9 @@ OnTouch_:
 	npctalk "Ferre: FERRE- FERRE- FERRE- FERRE-!!", .@ferre_24$;
 	next;
 	cutin "shaloshi01",2;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "Ferre, you don't have to do this!";
-	npctalk "Shaloshi: Ferre, you don't have to do this!", .@shaloshi$;
+	npctalk "Shalosh: Ferre, you don't have to do this!", .@shaloshi$;
 	next;
 	cutin "nines03",0;
 	mes "[Newoz]";
@@ -3426,7 +3426,7 @@ OnTouch_:
 
 1@jtb,324,327,4	duplicate(???#02)	Ferre#23	4_F_PERE01
 1@jtb,324,327,4	duplicate(???#02)	Ferre#24	4_JITTERBUG
-1@jtb,326,329,4	duplicate(???#02)	Shaloshi#23	4_F_SHALOSH
+1@jtb,326,329,4	duplicate(???#02)	Shalosh#23	4_F_SHALOSH
 
 // 1@jtb,323,337,5	script	Boss#23	HIDDEN_WARP_NPC
 
@@ -3478,7 +3478,7 @@ OnStop:
 	if ('room != 24 || is_party_leader() == false) {
 		cutin "nines01",0;
 		mes "[Newoz]";
-		mes "Shaloshi..";
+		mes "Shalosh..";
 		close3;
 	}
 	.@aigu$ = instance_npcname("Aigu#24");
@@ -3489,7 +3489,7 @@ OnStop:
 	.@roter$ = instance_npcname("Roter#24");
 	.@melody$ = instance_npcname("Melody-Jack#24");
 	.@mingmin$ = instance_npcname("Mingmin#24");
-	.@shaloshi$ = instance_npcname("Shaloshi#24");
+	.@shaloshi$ = instance_npcname("Shalosh#24");
 
 	cutin "nines01",0;
 	mes "[Newoz]";
@@ -3549,13 +3549,13 @@ OnStop:
 	npctalk "Melody-Jack: Better get rid of him quickly.", .@melody$;
 	next;
 	cutin "shaloshi01",2;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "NO! He's my friend!";
-	npctalk "Shaloshi: NO! He's my friend!", .@shaloshi$;
+	npctalk "Shalosh: NO! He's my friend!", .@shaloshi$;
 	next;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "Ferre created this space in the Crack for me. If he loses his mind or perishes, this space will disappear with everything in it.";
-	npctalk "Shaloshi: Ferre created this space in the Crack for me. If he loses his mind or perishes, this space will disappear with everything in it.", .@shaloshi$;
+	npctalk "Shalosh: Ferre created this space in the Crack for me. If he loses his mind or perishes, this space will disappear with everything in it.", .@shaloshi$;
 	next;
 	cutin "min02",2;
 	mes "[Mingmin]";
@@ -3565,9 +3565,9 @@ OnStop:
 	emotion ET_DELIGHT, getnpcid(0,instance_npcname("Newoz#24"));
 	npctalk "Newoz: What did the farmer say to the green pumpkin? Why orange you orange?", instance_npcname("Newoz#24");
 	cutin "shaloshi01",2;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "...";
-	npctalk "Shaloshi: ...", .@shaloshi$;
+	npctalk "Shalosh: ...", .@shaloshi$;
 	next;
 	cutin "rote01",2;
 	mes "[Roter]";
@@ -3575,9 +3575,9 @@ OnStop:
 	npctalk "Roter: I should have plenty of time before that to get rid of you. I'll show you why I'm called the Bad Boy of the Exorcist World.", .@roter$;
 	next;
 	cutin "shaloshi01",2;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "If I take Ferre with me to a different space, then a number of exits will appear in the loosened rift in spacetime.";
-	npctalk "Shaloshi: If I take Ferre with me to a different space, then a number of exits will appear in the loosened rift in spacetime.", .@shaloshi$;
+	npctalk "Shalosh: If I take Ferre with me to a different space, then a number of exits will appear in the loosened rift in spacetime.", .@shaloshi$;
 	next;
 	cutin "",255;
 	emotion ET_THINK, getnpcid(0,.@melody$);
@@ -3586,9 +3586,9 @@ OnStop:
 	npctalk "Melody-Jack: You're smart and capable of teleportation. Roter, we can't let her go.", .@melody$;
 	next;
 	cutin "shaloshi01",2;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "I shouldn't have led you here, but I really wanted some friends.";
-	npctalk "Shaloshi: I shouldn't have led you here, but I really wanted some friends.", .@shaloshi$;
+	npctalk "Shalosh: I shouldn't have led you here, but I really wanted some friends.", .@shaloshi$;
 	next;
 	cutin "nines03",0;
 	mes "[Newoz]";
@@ -3596,17 +3596,17 @@ OnStop:
 	npctalk "Newoz: And you have them. Us.";
 	next;
 	cutin "shaloshi01",2;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "...Thank you.";
-	npctalk "Shaloshi: ...Thank you.", .@shaloshi$;
+	npctalk "Shalosh: ...Thank you.", .@shaloshi$;
 	next;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "Now I should be honest with you. I remember everything now. Let me introduce myself again.";
-	npctalk "Shaloshi: Now I should be honest with you. I remember everything now. Let me introduce myself again.", .@shaloshi$;
+	npctalk "Shalosh: Now I should be honest with you. I remember everything now. Let me introduce myself again.", .@shaloshi$;
 	next;
-	mes "[Shaloshi]";
-	mes "I'm Shaloshi, a demon mind reader and the third agent of Morocc's.";
-	npctalk "Shaloshi: I'm Shaloshi, a demon mind reader and the third agent of Morocc's.", .@shaloshi$;
+	mes "[Shalosh]";
+	mes "I'm Shalosh, a demon mind reader and the third agent of Morocc's.";
+	npctalk "Shalosh: I'm Shalosh, a demon mind reader and the third agent of Morocc's.", .@shaloshi$;
 	next;
 	cutin "rote01",2;
 	mes "[Roter]";
@@ -3614,18 +3614,18 @@ OnStop:
 	npctalk "Roter: MOROCC?!", .@roter$;
 	next;
 	cutin "shaloshi01",2;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "...I'm free now, but that doesn't change who I am: a demon.";
-	npctalk "Shaloshi: ...I'm free now, but that doesn't change who I am: a demon.", .@shaloshi$;
+	npctalk "Shalosh: ...I'm free now, but that doesn't change who I am: a demon.", .@shaloshi$;
 	next;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "I enjoyed your company. If we meet again... Will we be enemies?";
-	npctalk "Shaloshi: I enjoyed your company. If we meet again... Will we be enemies?", .@shaloshi$;
+	npctalk "Shalosh: I enjoyed your company. If we meet again... Will we be enemies?", .@shaloshi$;
 	next;
 	cutin "nines03",0;
 	mes "[Newoz]";
-	mes "No, Shaloshi. As of today, you're a new member of Newoz's White Wings Guild.";
-	npctalk "Newoz: No, Shaloshi. As of today, you're a new member of Newoz's White Wings Guild.";
+	mes "No, Shalosh. As of today, you're a new member of Newoz's White Wings Guild.";
+	npctalk "Newoz: No, Shalosh. As of today, you're a new member of Newoz's White Wings Guild.";
 	next;
 	cutin "rote01",2;
 	mes "[Roter]";
@@ -3638,13 +3638,13 @@ OnStop:
 	npctalk "Arang: Guildsmen can bicker with each other, but they're still family.", .@arang$;
 	next;
 	cutin "shaloshi01",2;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "...Thank you, Adventurer Newoz. If I find some interesting place, can I invite you over?";
-	npctalk "Shaloshi: ...Thank you, Adventurer Newoz. If I find some interesting place, can I invite you over?", .@shaloshi$;
+	npctalk "Shalosh: ...Thank you, Adventurer Newoz. If I find some interesting place, can I invite you over?", .@shaloshi$;
 	next;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "I think I have the ability to take people with me, wherever I go. Or you wouldn't have followed me this far.";
-	npctalk "Shaloshi: I think I have the ability to take people with me, wherever I go. Or you wouldn't have followed me this far.", .@shaloshi$;
+	npctalk "Shalosh: I think I have the ability to take people with me, wherever I go. Or you wouldn't have followed me this far.", .@shaloshi$;
 	next;
 	cutin "lunain04",0;
 	mes "[Runane]";
@@ -3652,9 +3652,9 @@ OnStop:
 	npctalk "Runane: Don't you dare take away my Newoz!", .@runane$;
 	next;
 	cutin "shaloshi01",2;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "You just thought, 'take me, too!'";
-	npctalk "Shaloshi: You just thought, 'take me, too!'", .@shaloshi$;
+	npctalk "Shalosh: You just thought, 'take me, too!'", .@shaloshi$;
 	next;
 	cutin "igu03",0;
 	mes "[Aigu]";
@@ -3663,13 +3663,13 @@ OnStop:
 	next;
 	cutin "roel04",2;
 	mes "[Roel]";
-	mes "Shaloshi, I don't care who you are. You're my friend, and I'm yours.";
-	npctalk "Roel: Shaloshi, I don't care who you are. You're my friend, and I'm yours.", .@roel$;
+	mes "Shalosh, I don't care who you are. You're my friend, and I'm yours.";
+	npctalk "Roel: Shalosh, I don't care who you are. You're my friend, and I'm yours.", .@roel$;
 	next;
 	cutin "shaloshi01",2;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "Thank you. If only I knew how to express my feelings...";
-	npctalk "Shaloshi: Thank you. If only I knew how to express my feelings...", .@shaloshi$;
+	npctalk "Shalosh: Thank you. If only I knew how to express my feelings...", .@shaloshi$;
 	next;
 	cutin "igu05",0;
 	mes "[Aigu]";
@@ -3677,9 +3677,9 @@ OnStop:
 	npctalk "Aigu: It's easy. Just smile.", .@aigu$;
 	next;
 	cutin "shaloshi04",2;
-	mes "[Shaloshi]";
+	mes "[Shalosh]";
 	mes "Bye, friends. I hope we'll meet again soon.";
-	npctalk "Shaloshi: Bye, friends. I hope we'll meet again soon.", .@shaloshi$;
+	npctalk "Shalosh: Bye, friends. I hope we'll meet again soon.", .@shaloshi$;
 	next;
 	specialeffect EF_PORTAL2,AREA, .@shaloshi$;
 	specialeffect EF_PORTAL2,AREA, .@ferre$;
@@ -3701,7 +3701,7 @@ OnStop:
 	end;
 }
 
-1@jtb,326,329,4	duplicate(???#02)	Shaloshi#24	4_F_SHALOSH
+1@jtb,326,329,4	duplicate(???#02)	Shalosh#24	4_F_SHALOSH
 1@jtb,324,327,4	duplicate(???#02)	Ferre#25	4_F_PERE01
 
 1@jtb,328,326,4	duplicate(???#02)	Roter#24	4_M_ROTERT
@@ -3913,7 +3913,7 @@ OnStop:
 	}
 	cutin "min02",0;
 	mes "[Mingmin]";
-	mes "I've stolen a few strands of hair from Shaloshi, thinking it'd come in handy someday. I want to analyze them, though I already know the results.";
+	mes "I've stolen a few strands of hair from Shalosh, thinking it'd come in handy someday. I want to analyze them, though I already know the results.";
 	next;
 	switch( select( "Strange Pendant", "Jitterbug's Tooth", "Quit." ) ) {
 	case 1:
@@ -4062,7 +4062,7 @@ OnMobDead6:
 		sleep 1500;
 		enablenpc instance_npcname("Newoz#06");
 		enablenpc instance_npcname("Aigu#06");
-		enablenpc instance_npcname("Shaloshi#06");
+		enablenpc instance_npcname("Shalosh#06");
 		enablenpc instance_npcname("Arang#06");
 	}
 	end;
@@ -4092,7 +4092,7 @@ OnMobDead8:
 	if (mobcount('map_jtb$, 'jitterbug_main$ + "::OnMobDead8") == 0) {
 		sleep 1500;
 		enablenpc instance_npcname("Mingmin#08");
-		enablenpc instance_npcname("Shaloshi#08");
+		enablenpc instance_npcname("Shalosh#08");
 		enablenpc instance_npcname("Newoz#08");
 	}
 	end;
@@ -4108,7 +4108,7 @@ OnMobDead9:
 		sleep 1500;
 		enablenpc instance_npcname("Newoz#09");
 		enablenpc instance_npcname("Lagi#09");
-		enablenpc instance_npcname("Shaloshi#09");
+		enablenpc instance_npcname("Shalosh#09");
 	}
 	end;
 
@@ -4124,7 +4124,7 @@ OnMobDead10:
 	if (mobcount('map_jtb$, 'jitterbug_main$ + "::OnMobDead10") == 0) {
 		sleep 1500;
 		enablenpc instance_npcname("Newoz#10");
-		enablenpc instance_npcname("Shaloshi#10");
+		enablenpc instance_npcname("Shalosh#10");
 		enablenpc instance_npcname("Roel#10");
 		enablenpc instance_npcname("Runane#10");
 	}
@@ -4186,7 +4186,7 @@ OnMobDead14:
 	if (mobcount('map_jtb$, 'jitterbug_main$ + "::OnMobDead14") == 0) {
 		sleep 1500;
 		enablenpc instance_npcname("Newoz#14");
-		enablenpc instance_npcname("Shaloshi#14");
+		enablenpc instance_npcname("Shalosh#14");
 		enablenpc instance_npcname("Lagi#14");
 		enablenpc instance_npcname("Aigu#14");
 		enablenpc instance_npcname("Roel#14");
@@ -4208,7 +4208,7 @@ OnMobDead15:
 		enablenpc instance_npcname("Newoz#15");
 		enablenpc instance_npcname("Mingmin#15");
 		enablenpc instance_npcname("Gelka#15");
-		enablenpc instance_npcname("Shaloshi#15");
+		enablenpc instance_npcname("Shalosh#15");
 		enablenpc instance_npcname("Arang#15");
 		enablenpc instance_npcname("Runane#15");
 		enablenpc instance_npcname("Roter#15");
@@ -4246,7 +4246,7 @@ OnNextIs17:
 OnMobDead17:
 	if (mobcount('map_jtb$, 'jitterbug_main$ + "::OnMobDead17") == 0) {
 		sleep 1500;
-		enablenpc instance_npcname("Shaloshi#17");
+		enablenpc instance_npcname("Shalosh#17");
 		enablenpc instance_npcname("Runane#17");
 		enablenpc instance_npcname("Aigu#17");
 	}
@@ -4275,7 +4275,7 @@ OnNextIs18:
 OnMobDead18:
 	if (mobcount('map_jtb$, 'jitterbug_main$ + "::OnMobDead18") == 0) {
 		sleep 1500;
-		enablenpc instance_npcname("Shaloshi#18");
+		enablenpc instance_npcname("Shalosh#18");
 		enablenpc instance_npcname("Runane#18");
 		enablenpc instance_npcname("Roel#18");
 	}
@@ -4343,7 +4343,7 @@ OnMobDead21:
 		enablenpc instance_npcname("Lagi#21");
 		enablenpc instance_npcname("Aigu#21");
 		enablenpc instance_npcname("Roter#21");
-		enablenpc instance_npcname("Shaloshi#21");
+		enablenpc instance_npcname("Shalosh#21");
 	}
 	end;
 
@@ -4374,7 +4374,7 @@ OnMobDead22:
 			'room = 23;
 			enablenpc instance_npcname("22 Door 1");
 			enablenpc instance_npcname("Ferre#23");
-			enablenpc instance_npcname("Shaloshi#23");
+			enablenpc instance_npcname("Shalosh#23");
 			enablenpc instance_npcname("Newoz#23");
 		}
 	}
@@ -4385,7 +4385,7 @@ OnNextIs23:
 	disablenpc instance_npcname("22 Door 1");	// can't enter in the boss room anymore
 	disablenpc instance_npcname("Ferre#24");
 	disablenpc instance_npcname("Newoz#23");
-	disablenpc instance_npcname("Shaloshi#23");
+	disablenpc instance_npcname("Shalosh#23");
 	donpcevent instance_npcname("Newoz#boss") + "::OnStart";
 
 	.@label$ = 'jitterbug_main$ + "::OnMobDead23";
@@ -4403,7 +4403,7 @@ OnMobDead23:
 		sleep 1500;
 		donpcevent instance_npcname("Newoz#boss") + "::OnStop";
 		enablenpc instance_npcname("Newoz#24");
-		enablenpc instance_npcname("Shaloshi#24");
+		enablenpc instance_npcname("Shalosh#24");
 		enablenpc instance_npcname("Ferre#25");
 		'boss_id = 0;
 	}
@@ -4475,7 +4475,7 @@ OnInstanceInit:
 	// Room 6
 	disablenpc instance_npcname("Newoz#06");
 	disablenpc instance_npcname("Aigu#06");
-	disablenpc instance_npcname("Shaloshi#06");
+	disablenpc instance_npcname("Shalosh#06");
 	disablenpc instance_npcname("Arang#06");
 
 	// Room 7
@@ -4485,17 +4485,17 @@ OnInstanceInit:
 
 	// Room 8
 	disablenpc instance_npcname("Mingmin#08");
-	disablenpc instance_npcname("Shaloshi#08");
+	disablenpc instance_npcname("Shalosh#08");
 	disablenpc instance_npcname("Newoz#08");
 
 	// Room 9 (menu affects the boss encounter in the next room)
 	disablenpc instance_npcname("Newoz#09");
 	disablenpc instance_npcname("Lagi#09");
-	disablenpc instance_npcname("Shaloshi#09");
+	disablenpc instance_npcname("Shalosh#09");
 
 	// Room 10
 	disablenpc instance_npcname("Newoz#10");
-	disablenpc instance_npcname("Shaloshi#10");
+	disablenpc instance_npcname("Shalosh#10");
 	disablenpc instance_npcname("Roel#10");
 	disablenpc instance_npcname("Runane#10");
 
@@ -4515,7 +4515,7 @@ OnInstanceInit:
 
 	// Room 14 (menu affects the boss encounter in the next room)
 	disablenpc instance_npcname("Newoz#14");
-	disablenpc instance_npcname("Shaloshi#14");
+	disablenpc instance_npcname("Shalosh#14");
 	disablenpc instance_npcname("Lagi#14");
 	disablenpc instance_npcname("Aigu#14");
 	disablenpc instance_npcname("Roel#14");
@@ -4525,7 +4525,7 @@ OnInstanceInit:
 	disablenpc instance_npcname("Newoz#15");
 	disablenpc instance_npcname("Mingmin#15");
 	disablenpc instance_npcname("Gelka#15");
-	disablenpc instance_npcname("Shaloshi#15");
+	disablenpc instance_npcname("Shalosh#15");
 	disablenpc instance_npcname("Arang#15");
 	disablenpc instance_npcname("Runane#15");
 	disablenpc instance_npcname("Roter#15");
@@ -4537,12 +4537,12 @@ OnInstanceInit:
 	disablenpc instance_npcname("Roter#16");
 
 	// Room 17 (menu affects the boss encounter in the next room)
-	disablenpc instance_npcname("Shaloshi#17");
+	disablenpc instance_npcname("Shalosh#17");
 	disablenpc instance_npcname("Runane#17");
 	disablenpc instance_npcname("Aigu#17");
 
 	// Room 18
-	disablenpc instance_npcname("Shaloshi#18");
+	disablenpc instance_npcname("Shalosh#18");
 	disablenpc instance_npcname("Runane#18");
 	disablenpc instance_npcname("Roel#18");
 
@@ -4571,20 +4571,20 @@ OnInstanceInit:
 	disablenpc instance_npcname("Lagi#21");
 	disablenpc instance_npcname("Aigu#21");
 	disablenpc instance_npcname("Roter#21");
-	disablenpc instance_npcname("Shaloshi#21");
+	disablenpc instance_npcname("Shalosh#21");
 	disablenpc instance_npcname("Ferre#21");
 	disablenpc instance_npcname("Ferre#22");
 
 	// Boss room entrance
 	disablenpc instance_npcname("Ferre#23");
 	disablenpc instance_npcname("Ferre#24");
-	disablenpc instance_npcname("Shaloshi#23");
+	disablenpc instance_npcname("Shalosh#23");
 	disablenpc instance_npcname("Newoz#23");
 	disablenpc instance_npcname("Newoz#boss");
 
 	// Boss room - boss dead
 	disablenpc instance_npcname("Newoz#24");
-	disablenpc instance_npcname("Shaloshi#24");
+	disablenpc instance_npcname("Shalosh#24");
 	disablenpc instance_npcname("Roter#24");
 	disablenpc instance_npcname("Gelka#24");
 	disablenpc instance_npcname("Mingmin#24");

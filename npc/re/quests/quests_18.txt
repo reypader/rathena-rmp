@@ -2492,7 +2492,7 @@ OnInit:
 	end;
 }
 
-rachel,121,120,5	script	Magi#ep18_rachel	4_4JOB_MAGGI,{
+rachel,121,120,5	script	Maggi#ep18_rachel	4_4JOB_MAGGI,{
 	mes "[Maggi]";
 	mes "Oh... Hello...";
 	cutin "4job_maggi_04.PNG",2;

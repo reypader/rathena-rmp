@@ -516,7 +516,7 @@ C5: setarray @c[2],158,272,83,47,68,155,299,345,292,107;
 	Disp("Mardol:Cyr:Horn:Gefn:Banadis");
 	Pick("","aru_gld","aru_gld","aru_gld","aru_gld","aru_gld");
 C6: setarray @c[2],293,100,288,252,97,196,137,90,71,315;
-	Disp("Himinn:Andlangr:Viblainn:Hljod:Skidbladnir");
+	Disp("Himinn:Andlangr:Vidblainn:Hljod:Skidbladnir");
 	Pick("","sch_gld","sch_gld","sch_gld","sch_gld","sch_gld");
 C7: Restrict("RE");
 	setarray @c[2],48,83,95,249,142,85,239,242,264,90;
@@ -565,7 +565,7 @@ menu	"Bakonawa Lake",I1, "Bangungot Hospital 2F",I2, "Buwaya Cave",I3,
 		"Faceworms Nest",I7, "Geffen Magic Tournament",I8, "Ghost Palace",I9,
 		"Hazy Forest",I10, "Horror Toy Factory",I11, "Malangdo Culvert",I12,
 		"Nidhoggur's Nest",I13, "Octopus Cave",I14, "Old Glast Heim",I15,
-		"Orc's Memory",I16, "Sarah and Fenrir",I17, "Sara Memory",I18,
+		"Orc's Memory",I16, "Sarah and Fenrir",I17, "Sarah Memory",I18,
 		"Sealed Shrine",I19, "Wolfchev's Laboratory",I20;
 
 I1: Restrict("RE");
@@ -1250,7 +1250,7 @@ OnNaviGenerate:
 	naviregisterwarp("Warper > Banadis", "aru_gld", 292, 107);
 	naviregisterwarp("Warper > Himinn", "sch_gld", 293, 100);
 	naviregisterwarp("Warper > Andlangr", "sch_gld", 288, 252);
-	naviregisterwarp("Warper > Viblainn", "sch_gld", 97, 196);
+	naviregisterwarp("Warper > Vidblainn", "sch_gld", 97, 196);
 	naviregisterwarp("Warper > Hljod", "sch_gld", 137, 90);
 	naviregisterwarp("Warper > Skidbladnir", "sch_gld", 71, 315);
 
@@ -1308,7 +1308,7 @@ OnNaviGenerate:
 		naviregisterwarp("Warper > Octopus Cave", "mal_dun01", 152, 230);
 		naviregisterwarp("Warper > Old Glast Heim", "glast_01", 204, 268);
 		naviregisterwarp("Warper > Sarah and Fenrir", "dali02", 92, 141);
-		naviregisterwarp("Warper > Sara Memory", "dali", 133, 108);
+		naviregisterwarp("Warper > Sarah Memory", "dali", 133, 108);
 		naviregisterwarp("Warper > Wolfchev's Laboratory", "lhz_dun04", 148, 269);
 	}
 

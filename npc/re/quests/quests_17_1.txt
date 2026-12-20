@@ -183,7 +183,7 @@ einbroch,51,197,0	script	#171_EINBR_EV	HIDDEN_WARP_NPC,5,5,{
 
 OnTouch:
 	if (isbegin_quest(17003) == 1) {
-		cloakoffnpc "Kaya Tos#171_einbr",getcharid(0);
+		cloakoffnpc "Kaya Toss#171_einbr",getcharid(0);
 		cloakoffnpc "Aas#171_einbr",getcharid(0);
 	}
 	end;
@@ -198,7 +198,7 @@ einbroch,42,208,3	script	Lazy#171_einbr	4_M_LAZY,{
 		close3;
 	}
 	if (isbegin_quest(17003) == 1) {
-		cloakoffnpc "Kaya Tos#171_einbr",getcharid(0);
+		cloakoffnpc "Kaya Toss#171_einbr",getcharid(0);
 		cloakoffnpc "Aas#171_einbr",getcharid(0);
 		cutin "16lei_01",2;
 		mes "[Lazy]";
@@ -228,7 +228,7 @@ einbroch,42,208,3	script	Lazy#171_einbr	4_M_LAZY,{
 		next;
 		mes "[Lazy]";
 		mes "Ahahaha! Courtesy, courtesy! Let's be polite to our VIP!";
-		npctalk "What Daisy is saying... It's true, but strangely unpleasant.","Kaya Tos#171_einbr",bc_self;
+		npctalk "What Daisy is saying... It's true, but strangely unpleasant.","Kaya Toss#171_einbr",bc_self;
 		unittalk getcharid(3),strcharinfo(0) + " : I know right?",bc_self;
 		next;
 		cutin "16lei_01",2;
@@ -271,7 +271,7 @@ einbroch,42,208,3	script	Lazy#171_einbr	4_M_LAZY,{
 		mes "[Lazy]";
 		mes "I've been an agent for a long time, I know these things. There's an official way to handle these, but I can't tell you that information.";
 		unittalk getcharid(3),strcharinfo(0) + " : I'm not surprised anymore.",bc_self;
-		npctalk "Oh... It's possible.","Kaya Tos#171_einbr",bc_self;
+		npctalk "Oh... It's possible.","Kaya Toss#171_einbr",bc_self;
 		next;
 		cutin "16lei_01",2;
 		mes "[Lazy]";
@@ -432,7 +432,7 @@ OnInit:
 	end;
 }
 
-einbroch,41,204,7	script	Kaya Tos#171_einbr	4_EP17_KAYA,{
+einbroch,41,204,7	script	Kaya Toss#171_einbr	4_EP17_KAYA,{
 	cutin "ep171_kaya01",2;
 	mes "[Kaya]";
 	mes "Shouldn't we listen to what Daisy has to say?";
@@ -460,14 +460,14 @@ ein_fild01,91,133,0	script	#171_EV_EINF01	HIDDEN_WARP_NPC,5,5,{
 
 OnTouch:
 	if (isbegin_quest(17013) == 1)
-		cloakoffnpc "Kaya Tos#171_einf",getcharid(0);
+		cloakoffnpc "Kaya Toss#171_einf",getcharid(0);
 	end;
 }
 
 ein_fild01,103,137,0	duplicate(#171_EV_EINF01)	#171_EV_EINF02	HIDDEN_WARP_NPC,5,5
 ein_fild01,107,149,0	duplicate(#171_EV_EINF01)	#171_EV_EINF03	HIDDEN_WARP_NPC,5,5
 
-ein_fild01,95,146,5	script	Kaya Tos#171_einf	4_EP17_KAYA,{
+ein_fild01,95,146,5	script	Kaya Toss#171_einf	4_EP17_KAYA,{
 	if (isbegin_quest(17013) == 1) {
 		cutin "ep171_kaya01",0;
 		mes "[Kaya]";
@@ -952,9 +952,9 @@ lighthalzen,259,215,3	script	Lazy#171_lhz	4_M_LAZY,{
 	if (isbegin_quest(17004) == 1) {
 		cutin "16lei_01",2;
 		mes "[Lazy]";
-		mes "Please gather around~ Let's check the number of people! Kaya Tos! Kaya Tos?";
+		mes "Please gather around~ Let's check the number of people! Kaya Toss! Kaya Toss?";
 		next;
-		cloakoffnpc "Kaya Tos#171_lhz",getcharid(0);
+		cloakoffnpc "Kaya Toss#171_lhz",getcharid(0);
 		cloakoffnpc "Aas#171_lhz",getcharid(0);
 		cutin "ep171_kaya01",0;
 		mes "[Kaya]";
@@ -1039,9 +1039,9 @@ lighthalzen,259,215,3	script	Lazy#171_lhz	4_M_LAZY,{
 		close2;
 		cutin "",255;
 		warp "lighthalzen",316,227;
-		cloakonnpc "Kaya Tos#171_lhz",getcharid(0);
+		cloakonnpc "Kaya Toss#171_lhz",getcharid(0);
 		cloakonnpc "Aas#171_lhz",getcharid(0);
-		cloakoffnpc "Kaya Tos#171_lhz2",getcharid(0);
+		cloakoffnpc "Kaya Toss#171_lhz2",getcharid(0);
 		cloakoffnpc "Aas#171_lhz2",getcharid(0);
 		end;
 	}
@@ -1067,7 +1067,7 @@ lighthalzen,316,227,0	script	#EP171_EVT_LHZ	HIDDEN_WARP_NPC,5,5,{
 
 OnTouch:
 	if (isbegin_quest(17005) == 1) {
-		cloakoffnpc "Kaya Tos#171_lhz2",getcharid(0);
+		cloakoffnpc "Kaya Toss#171_lhz2",getcharid(0);
 		cloakoffnpc "Aas#171_lhz2",getcharid(0);
 	}
 	end;
@@ -1075,7 +1075,7 @@ OnTouch:
 
 lighthalzen,336,266,3	script	Lazy#171_lhz2	4_M_LAZY,{
 	if (isbegin_quest(17005) == 1) {
-		cloakoffnpc "Kaya Tos#171_lhz2",getcharid(0);
+		cloakoffnpc "Kaya Toss#171_lhz2",getcharid(0);
 		cloakoffnpc "Aas#171_lhz2",getcharid(0);
 		cutin "16lei_01",2;
 		mes "[Lazy]";
@@ -1326,7 +1326,7 @@ lighthalzen,108,163,3	script	Lazy#171_lhz3	4_M_LAZY,{
 		mes "[Lazy]";
 		mes "Adventurer! You're here! Who else would it be?";
 		next;
-		cloakoffnpc "Kaya Tos#171_lhz3",getcharid(0);
+		cloakoffnpc "Kaya Toss#171_lhz3",getcharid(0);
 		cloakoffnpc "Aas#171_lhz3",getcharid(0);
 		cutin "16lei_02",2;
 		mes "[Lazy]";
@@ -1596,7 +1596,7 @@ lighthalzen,108,163,3	script	Lazy#171_lhz3	4_M_LAZY,{
 		setquest 17007;
 		close2;
 		cutin "",255;
-		cloakonnpc "Kaya Tos#171_lhz3",getcharid(0);
+		cloakonnpc "Kaya Toss#171_lhz3",getcharid(0);
 		cloakonnpc "Aas#171_lhz3",getcharid(0);
 		end;
 	}
@@ -1621,7 +1621,7 @@ lhz_in01,107,137,5	script	Staff#171_lhzin	4_F_01,{
 		mes "[Staff]";
 		mes "Hello, how may I help you?";
 		next;
-		cloakoffnpc "Kaya Tos#171_lhzin",getcharid(0);
+		cloakoffnpc "Kaya Toss#171_lhzin",getcharid(0);
 		cloakoffnpc "Aas#171_lhzin",getcharid(0);
 		cloakoffnpc "Lazy#171_lhzin",getcharid(0);
 		cutin "16lei_01",2;
@@ -1678,7 +1678,7 @@ lhz_in01,107,137,5	script	Staff#171_lhzin	4_F_01,{
 		setquest 17008;
 		close2;
 		cutin "",255;
-		cloakonnpc "Kaya Tos#171_lhzin",getcharid(0);
+		cloakonnpc "Kaya Toss#171_lhzin",getcharid(0);
 		cloakonnpc "Aas#171_lhzin",getcharid(0);
 		cloakonnpc "Lazy#171_lhzin",getcharid(0);
 		end;
@@ -1724,7 +1724,7 @@ lhz_in01,163,258,5	script	Staff#171_lhzin2	4_M_EINMAN,{
 		sleep2 2000;
 		cloakonnpc "Pat#171_lhzin2",getcharid(0);
 		cloakoffnpc "Lazy#171_lhzin2",getcharid(0);
-		cloakoffnpc "Kaya Tos#171_lhzin2",getcharid(0);
+		cloakoffnpc "Kaya Toss#171_lhzin2",getcharid(0);
 		cloakoffnpc "Aas#171_lhzin2",getcharid(0);
 		setpcblock PCBLOCK_ALL, false;
 		cutin "16lei_01",2;
@@ -1857,7 +1857,7 @@ lhz_in01,163,258,5	script	Staff#171_lhzin2	4_M_EINMAN,{
 		close2;
 		cutin "",255;
 		cloakonnpc "Lazy#171_lhzin2",getcharid(0);
-		cloakonnpc "Kaya Tos#171_lhzin2",getcharid(0);
+		cloakonnpc "Kaya Toss#171_lhzin2",getcharid(0);
 		cloakonnpc "Aas#171_lhzin2",getcharid(0);
 		end;
 	}
@@ -1882,7 +1882,7 @@ lhz_in01,80,210,5	script	Secretary#171_lhzin	4_M_RUSMAN1,{
 		next;
 		select("Are you talking to us?");
 		cloakoffnpc "Lazy#171_lhzin3",getcharid(0);
-		cloakoffnpc "Kaya Tos#171_lhzin3",getcharid(0);
+		cloakoffnpc "Kaya Toss#171_lhzin3",getcharid(0);
 		cloakoffnpc "Aas#171_lhzin3",getcharid(0);
 		cutin "16lei_01",2;
 		mes "[Lazy]";
@@ -1995,7 +1995,7 @@ lhz_in01,80,210,5	script	Secretary#171_lhzin	4_M_RUSMAN1,{
 		close2;
 		cutin "",255;
 		cloakonnpc "Lazy#171_lhzin3",getcharid(0);
-		cloakonnpc "Kaya Tos#171_lhzin3",getcharid(0);
+		cloakonnpc "Kaya Toss#171_lhzin3",getcharid(0);
 		cloakonnpc "Aas#171_lhzin3",getcharid(0);
 		end;
 	}
@@ -2019,7 +2019,7 @@ lhz_in01,32,264,5	script	Staff#171_lhzin4	4_M_HUMAN_02,{
 		mes "Hello, this is the document storage room.";
 		next;
 		cloakoffnpc "Lazy#171_lhzin4",getcharid(0);
-		cloakoffnpc "Kaya Tos#171_lhzin4",getcharid(0);
+		cloakoffnpc "Kaya Toss#171_lhzin4",getcharid(0);
 		cloakoffnpc "Aas#171_lhzin4",getcharid(0);
 		mes "[Staff]";
 		mes "Ah! I see. You're looking for Patrick Kaufmann's transfer logs?";
@@ -2146,7 +2146,7 @@ lhz_in01,32,264,5	script	Staff#171_lhzin4	4_M_HUMAN_02,{
 		cutin "16lei_02",2;
 		mes "[Lazy]";
 		mes "Of course, that's common sense~";
-		npctalk ".....","Kaya Tos#171_lhzin4",bc_self;
+		npctalk ".....","Kaya Toss#171_lhzin4",bc_self;
 		npctalk "Are we really going back to this?","Aas#171_lhzin4",bc_self;
 		unittalk getcharid(3),strcharinfo(0) + " : Don't worry, he will tire himself out after a while.",bc_self;
 		next;
@@ -2207,7 +2207,7 @@ lhz_in01,32,264,5	script	Staff#171_lhzin4	4_M_HUMAN_02,{
 		mes "Please have a look. If you need anything, let me know!";
 		close2;
 		cloakonnpc "Lazy#171_lhzin4",getcharid(0);
-		cloakonnpc "Kaya Tos#171_lhzin4",getcharid(0);
+		cloakonnpc "Kaya Toss#171_lhzin4",getcharid(0);
 		cloakonnpc "Aas#171_lhzin4",getcharid(0);
 		end;
 	}
@@ -2231,7 +2231,7 @@ rgsr_in,161,85,3	script	Laboratory Staff#171_rgsrin	4_LGTSCIENCE,{
 		mes "This place is restricted from outsiders, please leave.";
 		next;
 		cloakoffnpc "Lazy#171_rgsrin",getcharid(0);
-		cloakoffnpc "Kaya Tos#171_rgsrin",getcharid(0);
+		cloakoffnpc "Kaya Toss#171_rgsrin",getcharid(0);
 		cloakoffnpc "Aas#171_rgsrin",getcharid(0);
 		cutin "16lei_01",2;
 		mes "[Lazy]";
@@ -2289,7 +2289,7 @@ rgsr_in,161,85,3	script	Laboratory Staff#171_rgsrin	4_LGTSCIENCE,{
 		close2;
 		cutin "",255;
 		cloakonnpc "Lazy#171_rgsrin",getcharid(0);
-		cloakonnpc "Kaya Tos#171_rgsrin",getcharid(0);
+		cloakonnpc "Kaya Toss#171_rgsrin",getcharid(0);
 		cloakonnpc "Aas#171_rgsrin",getcharid(0);
 		end;
 	}
@@ -2313,7 +2313,7 @@ rgsr_in,12,46,7	script	Staff#171_rgsrin	4_M_04,{
 		mes "What are you doing here? You can't be here unless you have an appointment.";
 		next;
 		cloakoffnpc "Lazy#171_rgsrin2",getcharid(0);
-		cloakoffnpc "Kaya Tos#171_rgsrin2",getcharid(0);
+		cloakoffnpc "Kaya Toss#171_rgsrin2",getcharid(0);
 		cloakoffnpc "Aas#171_rgsrin2",getcharid(0);
 		cutin "ep171_as01",0;
 		mes "[Aas]";
@@ -2341,11 +2341,11 @@ rgsr_in,12,46,7	script	Staff#171_rgsrin	4_M_04,{
 		next;
 		cutin "ep171_as01",0;
 		mes "[Aas]";
-		mes "Yes, this is the Vice President, Kaya Tos.";
+		mes "Yes, this is the Vice President, Kaya Toss.";
 		next;
 		cutin "ep171_kaya01",0;
 		mes "[Kaya]";
-		mes "Nice to meet you, I'm Kaya Tos.";
+		mes "Nice to meet you, I'm Kaya Toss.";
 		next;
 		cutin "",255;
 		mes "[Sammy]";
@@ -2490,7 +2490,7 @@ rgsr_in,12,46,7	script	Staff#171_rgsrin	4_M_04,{
 		close2;
 		cutin "",255;
 		cloakonnpc "Lazy#171_rgsrin2",getcharid(0);
-		cloakonnpc "Kaya Tos#171_rgsrin2",getcharid(0);
+		cloakonnpc "Kaya Toss#171_rgsrin2",getcharid(0);
 		cloakonnpc "Aas#171_rgsrin2",getcharid(0);
 		end;
 	}
@@ -2508,10 +2508,10 @@ OnInit:
 	end;
 }
 
-lighthalzen,256,215,5	duplicate(dummy_cloaked_npc)	Kaya Tos#171_lhz	4_EP17_KAYA
+lighthalzen,256,215,5	duplicate(dummy_cloaked_npc)	Kaya Toss#171_lhz	4_EP17_KAYA
 lighthalzen,255,216,5	duplicate(dummy_cloaked_npc)	Aas#171_lhz	4_EP17_AS
 
-lighthalzen,336,264,5	script	Kaya Tos#171_lhz2	4_EP17_KAYA,{
+lighthalzen,336,264,5	script	Kaya Toss#171_lhz2	4_EP17_KAYA,{
 	cutin "ep171_kaya01",2;
 	mes "[Kaya]";
 	mes "Do you know why we're here?";
@@ -2530,37 +2530,37 @@ lighthalzen,331,262,5	duplicate(dummy_cloaked_npc)	Pat#171_lhz	4_M_REPAIR
 lighthalzen,332,260,1	duplicate(dummy_cloaked_npc)	Recruiter#171_lhz	4_F_HUWOMAN
 lighthalzen,331,263,7	duplicate(dummy_cloaked_npc)	Pat's Father#171_lhz	4_M_MIDDLE1
 lighthalzen,333,264,7	duplicate(dummy_cloaked_npc)	Pat's Mother#171_lhz	4_F_EINWOMAN
-lighthalzen,104,163,5	duplicate(dummy_cloaked_npc)	Kaya Tos#171_lhz3	4_EP17_KAYA
+lighthalzen,104,163,5	duplicate(dummy_cloaked_npc)	Kaya Toss#171_lhz3	4_EP17_KAYA
 lighthalzen,103,165,5	duplicate(dummy_cloaked_npc)	Aas#171_lhz3	4_EP17_AS
 lighthalzen,106,162,1	duplicate(dummy_cloaked_npc)	Pat#171_lhz2	4_M_REPAIR
 lighthalzen,106,162,5	duplicate(dummy_cloaked_npc)	Protester#171_lhz	4_F_ZONDAGIRL
 lhz_in01,105,134,7	duplicate(dummy_cloaked_npc)	Lazy#171_lhzin	4_M_LAZY
 lhz_in01,108,135,1	duplicate(dummy_cloaked_npc)	Pat#171_lhzin	4_M_REPAIR
-lhz_in01,109,134,1	duplicate(dummy_cloaked_npc)	Kaya Tos#171_lhzin	4_EP17_KAYA
+lhz_in01,109,134,1	duplicate(dummy_cloaked_npc)	Kaya Toss#171_lhzin	4_EP17_KAYA
 lhz_in01,109,136,3	duplicate(dummy_cloaked_npc)	Aas#171_lhzin	4_EP17_AS
 lhz_in01,161,255,7	duplicate(dummy_cloaked_npc)	Lazy#171_lhzin2	4_M_LAZY
 lhz_in01,168,257,5	duplicate(dummy_cloaked_npc)	Staff#171_lhzin3	4_F_CHNDOCTOR
 lhz_in01,162,255,1	duplicate(dummy_cloaked_npc)	Pat#171_lhzin2	4_M_REPAIR
-lhz_in01,164,255,1	duplicate(dummy_cloaked_npc)	Kaya Tos#171_lhzin2	4_EP17_KAYA
+lhz_in01,164,255,1	duplicate(dummy_cloaked_npc)	Kaya Toss#171_lhzin2	4_EP17_KAYA
 lhz_in01,164,256,3	duplicate(dummy_cloaked_npc)	Aas#171_lhzin2	4_EP17_AS
 lhz_in01,82,209,3	duplicate(dummy_cloaked_npc)	Lazy#171_lhzin3	4_M_LAZY
-lhz_in01,81,208,1	duplicate(dummy_cloaked_npc)	Kaya Tos#171_lhzin3	4_EP17_KAYA
+lhz_in01,81,208,1	duplicate(dummy_cloaked_npc)	Kaya Toss#171_lhzin3	4_EP17_KAYA
 lhz_in01,82,207,1	duplicate(dummy_cloaked_npc)	Aas#171_lhzin3	4_EP17_AS
 lhz_in01,33,263,3	duplicate(dummy_cloaked_npc)	Lazy#171_lhzin4	4_M_LAZY
-lhz_in01,33,262,1	duplicate(dummy_cloaked_npc)	Kaya Tos#171_lhzin4	4_EP17_KAYA
+lhz_in01,33,262,1	duplicate(dummy_cloaked_npc)	Kaya Toss#171_lhzin4	4_EP17_KAYA
 lhz_in01,34,262,3	duplicate(dummy_cloaked_npc)	Aas#171_lhzin4	4_EP17_AS
 
 rgsr_in,157,84,5	duplicate(dummy_cloaked_npc)	Lazy#171_rgsrin	4_M_LAZY
-rgsr_in,158,87,5	duplicate(dummy_cloaked_npc)	Kaya Tos#171_rgsrin	4_EP17_KAYA
+rgsr_in,158,87,5	duplicate(dummy_cloaked_npc)	Kaya Toss#171_rgsrin	4_EP17_KAYA
 rgsr_in,157,88,5	duplicate(dummy_cloaked_npc)	Aas#171_rgsrin	4_EP17_AS
 rgsr_in,16,49,3	duplicate(dummy_cloaked_npc)	Lazy#171_rgsrin2	4_M_LAZY
-rgsr_in,17,48,3	duplicate(dummy_cloaked_npc)	Kaya Tos#171_rgsrin2	4_EP17_KAYA
+rgsr_in,17,48,3	duplicate(dummy_cloaked_npc)	Kaya Toss#171_rgsrin2	4_EP17_KAYA
 rgsr_in,18,47,3	duplicate(dummy_cloaked_npc)	Aas#171_rgsrin2	4_EP17_AS
 rgsr_in,15,46,1	duplicate(dummy_cloaked_npc)	Pat#171_rgsrin	4_M_REPAIR
 rgsr_in,13,49,5	duplicate(dummy_cloaked_npc)	Laboratory Staff#171_rgsrin2	4_M_SCIENCE
 
 //= PUBCAT MAP
-pub_cat,93,105,3	script	Philofontes#171_cat	4_M_PHILOFONTES,{
+pub_cat,93,105,3	script	Philopontes#171_cat	4_M_PHILOFONTES,{
 	if (terra_gloria_main < 26) {
 		mes "[Tes]";
 		mes "Who knew that there was such a place.";
@@ -2678,7 +2678,7 @@ pub_cat,93,105,3	script	Philofontes#171_cat	4_M_PHILOFONTES,{
 		mes "It seems I've picked up bad customers, but with the adventurer's help it shouldn't be a problem.";
 		completequest 7859;
 		setquest 7860;
-		cloakoffnpc "Philofontes#171_cat2",getcharid(0);
+		cloakoffnpc "Philopontes#171_cat2",getcharid(0);
 		cloakoffnpc "Middle-Aged Man#171_cat",getcharid(0);
 		cloakoffnpc "Rekenber Senior Guard#171_cat",getcharid(0);
 		cloakoffnpc "Commander Est#171_cat",getcharid(0);
@@ -2720,7 +2720,7 @@ pub_cat,93,105,3	script	Philofontes#171_cat	4_M_PHILOFONTES,{
 		getitem 25669,25;
 		getexp 800000,800000;
 		cloakoffnpc "Lazy#171_cat",getcharid(0);
-		cloakoffnpc "Kaya Tos#171_cat",getcharid(0);
+		cloakoffnpc "Kaya Toss#171_cat",getcharid(0);
 		cloakoffnpc "Aas#171_cat",getcharid(0);
 		close3;
 	}
@@ -2747,7 +2747,7 @@ pub_cat,93,105,3	script	Philofontes#171_cat	4_M_PHILOFONTES,{
 		mes "Lazy seems to be up to something.";
 		mes "He's somewhere here in the pub, go and find him.";
 		cloakoffnpc "Lazy#171_cat",getcharid(0);
-		cloakoffnpc "Kaya Tos#171_cat",getcharid(0);
+		cloakoffnpc "Kaya Toss#171_cat",getcharid(0);
 		cloakoffnpc "Aas#171_cat",getcharid(0);
 		close3;
 	}
@@ -2853,7 +2853,7 @@ pub_cat,150,105,0	script	#EP171_EVT_CAT00	HIDDEN_WARP_NPC,1,1,{
 
 OnTouch:
 	if (isbegin_quest(7860) == 1) {
-		cloakoffnpc "Philofontes#171_cat2",getcharid(0);
+		cloakoffnpc "Philopontes#171_cat2",getcharid(0);
 		cloakoffnpc "Middle-Aged Man#171_cat",getcharid(0);
 		cloakoffnpc "Rekenber Senior Guard#171_cat",getcharid(0);
 		cloakoffnpc "Commander Est#171_cat",getcharid(0);
@@ -2861,7 +2861,7 @@ OnTouch:
 		end;
 	}
 	if (isbegin_quest(7860) == 2 && isbegin_quest(7861) == 0) {
-		cloakoffnpc "Philofontes#171_cat2",getcharid(0);
+		cloakoffnpc "Philopontes#171_cat2",getcharid(0);
 		cloakoffnpc "Middle-Aged Man#171_cat",getcharid(0);
 		end;
 	}
@@ -2870,7 +2870,7 @@ OnTouch:
 	end;
 }
 
-pub_cat,160,102,5	script	Philofontes#171_cat2	4_M_PHILOFONTES,{
+pub_cat,160,102,5	script	Philopontes#171_cat2	4_M_PHILOFONTES,{
 	if (isbegin_quest(7860) == 1) {
 		cutin "ep162_est01",2;
 		mes "[Est]";
@@ -3143,7 +3143,7 @@ pub_cat,163,102,3	script	Middle-Aged Man#171_cat	4_EP17_KAYA,{
 		mes "I'll see you outside.";
 		close2;
 		cutin "",255;
-		cloakonnpc "Philofontes#171_cat2",getcharid(0);
+		cloakonnpc "Philopontes#171_cat2",getcharid(0);
 		end;
 	}
 	cutin "ep171_kaya01",0;
@@ -3162,7 +3162,7 @@ pub_cat,165,103,3	script	Rekenber Senior Guard#171_cat	4_EP17_AS,{
 	cutin "ep171_as02",1;
 	mes "[Aas]";
 	mes "Oh, hello there! My name is Aas from the Rekenber Security.";
-	mes "I'm currently here as Kaya Tos's bodyguard";
+	mes "I'm currently here as Kaya Toss's bodyguard";
 	close3;
 
 OnInit:
@@ -3189,13 +3189,13 @@ pub_cat,107,65,5	script	#EP171_EVT_CAT01	HIDDEN_WARP_NPC,5,5,{
 OnTouch:
 	if (isbegin_quest(7864) == 1) {
 		cloakoffnpc "Lazy#171_cat",getcharid(0);
-		cloakoffnpc "Kaya Tos#171_cat",getcharid(0);
+		cloakoffnpc "Kaya Toss#171_cat",getcharid(0);
 		cloakoffnpc "Aas#171_cat",getcharid(0);
 		end;
 	}
 	if (isbegin_quest(17003) == 0) {
 		cloakoffnpc "Lazy#171_cat2",getcharid(0);
-		cloakoffnpc "Kaya Tos#171_cat",getcharid(0);
+		cloakoffnpc "Kaya Toss#171_cat",getcharid(0);
 		cloakoffnpc "Aas#171_cat",getcharid(0);
 		end;
 	}
@@ -3558,7 +3558,7 @@ pub_cat,105,58,3	script	Lazy#171_cat2	4_M_LAZY,{
 		mes "If you asked the enterprise to cooperate with us, but what are you going to do if they refused?";
 		npctalk "I feel better already. Amazing~","",bc_self;
 		next;
-		cloakonnpc "Kaya Tos#171_cat",getcharid(0);
+		cloakonnpc "Kaya Toss#171_cat",getcharid(0);
 		cloakoffnpc "Kaya#171_cat2",getcharid(0);
 		cutin "ep171_kaya01",0;
 		mes "[Kaya]";
@@ -3732,7 +3732,7 @@ OnInit:
 	end;
 }
 
-pub_cat,109,71,3	script	Kaya Tos#171_cat	4_EP17_KAYA,{
+pub_cat,109,71,3	script	Kaya Toss#171_cat	4_EP17_KAYA,{
 	if (isbegin_quest(17001) == 1) {
 		mes "["+ strcharinfo(0) + "]";
 		mes "Hello. I'm back, is everything fine?";
@@ -4822,7 +4822,7 @@ sp_cor,165,79,1	script	Kaya#171_rvs_1	4_EP17_KAYA,{
 		.@man$ = "Worker#171_rvs_1";
 		cutin "ep171_kaya01",2;
 		mes "[Kaya]";
-		mes "Hello everyone, I'm Kaya Tos, Rekenber's Vice President.";
+		mes "Hello everyone, I'm Kaya Toss, Rekenber's Vice President.";
 		next;
 		cutin "",255;
 		mes "[Worker]";
@@ -5037,7 +5037,7 @@ sp_cor,166,81,7	script	Tes#171_rvs_1	4_M_PHILOFONTES,{
 	if (isbegin_quest(17015) == 1) {
 		cutin "ep16_tes01",2;
 		mes "[Tes]";
-		mes "The Vice President, Kaya Tos, is going to persuade them. Let's listen to him.";
+		mes "The Vice President, Kaya Toss, is going to persuade them. Let's listen to him.";
 		close3;
 	}
 	if (isbegin_quest(17016) == 1) {
@@ -5478,7 +5478,7 @@ sp_cor,122,141,5	script	Tes#171_cor_0	4_M_PHILOFONTES,{
 	}
 	if (isbegin_quest(17017) == 1) {
 		cloakonnpc "Aas#171_cor",getcharid(0);
-		cloakonnpc "Kaya Tos#171_cor",getcharid(0);
+		cloakonnpc "Kaya Toss#171_cor",getcharid(0);
 		cutin "ep16_tes01",0;
 		mes "[Tes]";
 		mes "Is everyone alright?";
@@ -5522,7 +5522,7 @@ sp_cor,122,141,5	script	Tes#171_cor_0	4_M_PHILOFONTES,{
 		mes "No that's not it, I just can't believe it. Ugh, I'm so tired...";
 		next;
 		cloakoffnpc "Aas#171_cor2",getcharid(0);
-		cloakoffnpc "Kaya Tos#171_cor2",getcharid(0);
+		cloakoffnpc "Kaya Toss#171_cor2",getcharid(0);
 		cutin "ep171_as02",0;
 		mes "[Aas]";
 		mes "Please stay here, I will check the surroundings.";
@@ -5531,7 +5531,7 @@ sp_cor,122,141,5	script	Tes#171_cor_0	4_M_PHILOFONTES,{
 		cutin "ep171_kaya01",2;
 		mes "[Kaya]";
 		mes "Take a look at the condition of the injured.";
-		npctalk "Take a look at the condition of the injured.","Kaya Tos#171_cor2",bc_self;
+		npctalk "Take a look at the condition of the injured.","Kaya Toss#171_cor2",bc_self;
 		cloakonnpc "Aas#171_cor2",getcharid(0);
 		cloakoffnpc "Aas#171_cor",getcharid(0);
 		sleep2 1000;
@@ -5644,7 +5644,7 @@ OnInit:
 	end;
 }
 
-sp_cor,137,146,3	script	Kaya Tos#171_cor	4_EP17_KAYA,{
+sp_cor,137,146,3	script	Kaya Toss#171_cor	4_EP17_KAYA,{
 	if (isbegin_quest(11603) != 2) {
 		cutin "ep171_kaya01",2;
 		mes "[Kaya]";
@@ -5771,7 +5771,7 @@ OnInit:
 	end;
 }
 
-sp_cor,125,140,5	script	Kaya Tos#171_cor2	4_EP17_KAYA,{
+sp_cor,125,140,5	script	Kaya Toss#171_cor2	4_EP17_KAYA,{
 	if (isbegin_quest(17018) == 1) {
 		cutin "ep171_kaya01",2;
 		mes "[Kaya]";
@@ -5804,9 +5804,9 @@ sp_cor,135,147,3	script	Aas#171_cor	4_EP17_AS,{
 		mes "[Aas]";
 		mes "This way.";
 		next;
-		cloakonnpc "Kaya Tos#171_cor2",getcharid(0);
+		cloakonnpc "Kaya Toss#171_cor2",getcharid(0);
 		sleep2 200;
-		cloakoffnpc "Kaya Tos#171_cor",getcharid(0);
+		cloakoffnpc "Kaya Toss#171_cor",getcharid(0);
 		cutin "ep171_kaya01",2;
 		mes "[Kaya]";
 		mes "What's the status of the wounded people?";
@@ -5814,7 +5814,7 @@ sp_cor,135,147,3	script	Aas#171_cor	4_EP17_AS,{
 		cutin "ep171_as01",0;
 		mes "[Aas]";
 		mes "They're being looked at seriously, but we're also getting some paperwork done about them.";
-		npctalk "Paperwork?","Kaya Tos#171_cor",bc_self;
+		npctalk "Paperwork?","Kaya Toss#171_cor",bc_self;
 		next;
 		mes "[Aas]";
 		mes "As we started treating them, we've found some ^0000FFserious health issues^000000 in addition to their injuries.";

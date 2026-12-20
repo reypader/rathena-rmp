@@ -144,7 +144,7 @@ Body:
       X: 60
       Y: 50
   - Id: 14
-    Name: Sara's Memories
+    Name: Sarah's Memories # metaling: upstream has "Sara's Memories"
     Enter:
       Map: 1@sara
       X: 250

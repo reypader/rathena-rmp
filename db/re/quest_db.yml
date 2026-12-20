@@ -5022,15 +5022,15 @@ Body:
   - Id: 7685
     Title: What Is the Next Thing on the Schedule ?
   - Id: 7686
-    Title: Nyhill and Skia
+    Title: Nihil and Skia # metaling: upstream has "Nyhill"
   - Id: 7687
     Title: Participating in the Banquet
   - Id: 7688
     Title: Suspicious Movement
   - Id: 7689
-    Title: Find Nyhill
+    Title: Find Nihil # metaling: upstream has "Nyhill"
   - Id: 7690
-    Title: Where Is Nyhill?
+    Title: Where Is Nihil? # metaling: upstream has "Nyhill"
   - Id: 7691
     Title: Waiting for the Ritual
   - Id: 7692
@@ -11017,7 +11017,7 @@ Body:
     Title: Hold your breath
     TimeLimit: +20s
   - Id: 15002
-    Title: "Memorial dungeon: Sara's Memory"
+    Title: "Memorial dungeon: Sarah's Memory" # metaling: upstream has "Sara's"
     TimeLimit: 4h
   - Id: 15003
     Title: Adventurer leon
