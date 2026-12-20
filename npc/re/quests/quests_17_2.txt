@@ -1658,7 +1658,7 @@ OnTouch:
 	end;
 }
 
-ba_in01,206,106,3	script	Philopontes#jh5_1	4_M_PHILOFONTES,{
+ba_in01,206,106,3	script	Philopontess#jh5_1	4_M_PHILOFONTES,{
 	if (ep17_2_main < 15) {
 		cutin "ep16_tes01",2;
 		mes "[Tess]";
@@ -1943,7 +1943,7 @@ ba_in01,202,108,5	script	Rookie#jh5	4_M_ROOKIE,{
 		mes "[Tess]";
 		mes "..................";
 		mes "..................";
-		emotion ET_SURPRISE, getnpcid(0,"Philopontes#jh5_1");
+		emotion ET_SURPRISE, getnpcid(0,"Philopontess#jh5_1");
 		next;
 		cutin "ep162_dn01",2;
 		mes "[Dien]";
@@ -1981,7 +1981,7 @@ ba_in01,202,108,5	script	Rookie#jh5	4_M_ROOKIE,{
 			cutin "ep16_tes02",2;
 			mes "[Tess]";
 			mes "Why would someone from the government kill the one they sent?";
-			emotion ET_QUESTION, getnpcid(0,"Philopontes#jh5_1");
+			emotion ET_QUESTION, getnpcid(0,"Philopontess#jh5_1");
 			next;
 			cutin "ep16_tes03",2;
 			mes "[Tess]";
@@ -4351,15 +4351,15 @@ ba_maison,33,220,0	script	#ep172_main_evt02	HIDDEN_WARP_NPC,3,3,{
 	end;
 OnTouch:
 	if (ep17_2_main == 33) {
-		cloakoffnpcself( "Philopontes#ep172_tes02" );
+		cloakoffnpcself( "Philopontess#ep172_tes02" );
 		cloakoffnpcself( "Crux#ep172_clx02" );
 		end;
 	}
 	end;
 }
 
-ba_maison,36,221,3	script(CLOAKED)	Philopontes#ep172_tes02	4_M_PHILOFONTES,{
-	mes "[Philopontes]";
+ba_maison,36,221,3	script(CLOAKED)	Philopontess#ep172_tes02	4_M_PHILOFONTES,{
+	mes "[Philopontess]";
 	mes "Nice to see you again.";
 	mes "Mr. Crux here came from Rune-Midgarts.";
 	mes "I think he's here to deliver some important news.";
@@ -4401,7 +4401,7 @@ ba_maison,38,219,5	script(CLOAKED)	Crux#ep172_clx02	4_EP16_CRUX,{
 			mes "Is there a place where I can wait?";
 			next;
 			cutin "ep16_tes01",0;
-			mes "[Philopontes]";
+			mes "[Philopontess]";
 			mes "There is a guest house in the northern part of the mansion.";
 			mes "The Rebellion are currently using it as a lounge, is it fine if you wait over there?";
 			next;
@@ -4413,12 +4413,12 @@ ba_maison,38,219,5	script(CLOAKED)	Crux#ep172_clx02	4_EP16_CRUX,{
 			npctalk "I'll get going.";
 			close2;
 			cutin "",255;
-			cloakonnpcself( "Philopontes#ep172_tes02" );
+			cloakonnpcself( "Philopontess#ep172_tes02" );
 			cloakonnpcself( "Crux#ep172_clx02" );
 			end;
 		}
 		cutin "ep16_tes01",0;
-		mes "[Philopontes]";
+		mes "[Philopontess]";
 		mes "I will tell the others about it.";
 		mes "See you later.";
 		next;
@@ -4427,7 +4427,7 @@ ba_maison,38,219,5	script(CLOAKED)	Crux#ep172_clx02	4_EP16_CRUX,{
 		mes "Then, let us go.";
 		close2;
 		cutin "",255;
-		cloakonnpcself( "Philopontes#ep172_tes02" );
+		cloakonnpcself( "Philopontess#ep172_tes02" );
 		cloakonnpcself( "Crux#ep172_clx02" );
 		warp "prt_cas",138,342;
 		end;

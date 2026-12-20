@@ -780,16 +780,16 @@ OnInit:
 	end;
 }
 
-moro_vol,136,84,3	script	Jeruth Hesranta#ep143	4_MAN_JERUTOO,{
+moro_vol,136,84,3	script	Jarute HesLanta#ep143	4_MAN_JERUTOO,{
 	if (checkweight(1304,3) == 0) {
 		mes "You are carrying too many items to proceed with the quest.";
 		mes "Please make some room in your inventory.";
 		close;
 	}
 	cutin "ep13_heslanta.bmp",2;
-	mes "[Jeruth Hesranta]";
+	mes "[Jarute HesLanta]";
 	if (ep13_3_secret < 22) {
-		mes "I'm Hesranta, commander of the Sapha army.";
+		mes "I'm HesLanta, commander of the Sapha army.";
 		mes "It's my honor to fight beside you Humans.";
 		close3;
 	}
@@ -797,7 +797,7 @@ moro_vol,136,84,3	script	Jeruth Hesranta#ep143	4_MAN_JERUTOO,{
 		mes "I didn't expect to see you here!";
 		mes "... although a lot of things happened, I'm still waiting for you to complete the first thing I asked!";
 		next;
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "Please come back to help me!";
 		close3;
 	}
@@ -807,37 +807,37 @@ moro_vol,136,84,3	script	Jeruth Hesranta#ep143	4_MAN_JERUTOO,{
 		mes "We had an important discussion together back in Diel.";
 		next;
 		select("Why are you here?");
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "I persuaded the Elders to let me bring an army here.";
 		mes "As you suspected, Ahat isn't a Sapha.";
 		next;
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "Only I'm aware of that knowledge at the moment.";
 		mes "Everyone else has pretty much forgotten he ever existed.";
 		next;
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "My undying suspicion about him kept me safe from Ahat's hypnosis.";
 		mes "He used the unspeakable talent to disappear.";
 		next;
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "After he disappeared, I persuaded the Elders that we must join the subjugation of the Demon God.";
 		mes "Other Saphas were against me, for the safety of our kind,";
 		next;
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "but it's in our nature to help our friends at all costs.";
 		mes "So I've brought our bravest Gartens to the battlefield.";
 		next;
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "Long story short,";
 		mes "you no longer have to work for Ahat.";
 		mes "If you need the Contribution Certificate, do me a favor later and I'll give you one.";
 		next;
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "You know Cheshire, don't you?";
 		mes "When it comes to him,";
 		mes "I can't trust anyone else.";
 		next;
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "I want to collect information about him first before I proceed with my plan.";
 		mes "Please stay safe until I talk to you again.";
 		ep13_3_secret = 25;
@@ -857,7 +857,7 @@ moro_vol,136,84,3	script	Jeruth Hesranta#ep143	4_MAN_JERUTOO,{
 			mes "Do you remember that we talked about Cheshire?";
 			mes "He's a sensitive issue, so I can't talk to other Saphas about him.";
 			next;
-			mes "[Jeruth Hesranta]";
+			mes "[Jarute HesLanta]";
 			mes "But... it does not seem to please you,";
 			mes "go back and train some more.";
 			close3;
@@ -866,33 +866,33 @@ moro_vol,136,84,3	script	Jeruth Hesranta#ep143	4_MAN_JERUTOO,{
 		mes "He's a sensitive issue, so I can't talk to other Saphas about him.";
 		mes "And I was thinking...";
 		next;
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "Maybe you could help me confirm my suspicion.";
 		next;
 		select("What suspicion?");
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "There are some things that don't seem to belong to this Flaming Basin.";
 		mes "They're boxes of some kind.";
 		next;
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "Animated by the Demon God's evil energy, those boxes are running amok about the basin.";
 		mes "Now I'm concerned...";
 		next;
 		select("You're concerned?");
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "They're the spitting images of Bradium Boxes in Dicastes.";
 		mes "Could you exterminate them and help me determine their identity?";
 		next;
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "They really could be the Bradium Boxes that Cheshire stole from Dicastes.";
 		mes "If so, I can use the boxes to replenish my army.";
 		next;
 		select("And retrieve the stolen Bradiums as well.");
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "Correct. My army isn't getting much support, since this expedition has been solely my idea.";
 		mes "It's just wishful thinking; we won't know until we have the boxes.";
 		next;
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "For now please hunt one box and let me know what you find from it.";
 		mes "I'll be waiting.";
 		setquest 7578;// Rampaging Box
@@ -902,7 +902,7 @@ moro_vol,136,84,3	script	Jeruth Hesranta#ep143	4_MAN_JERUTOO,{
 	if (ep13_3_secret == 26) {
 		if (checkquest(7578,HUNTING) != 2) {
 			cutin "ep13_heslanta.bmp",2;
-			mes "[Jeruth Hesranta]";
+			mes "[Jarute HesLanta]";
 			mes "Just hunt 1 ^4d4dffRampaging Box^000000 and bring me what you find inside it.";
 			if (isbegin_quest(7578) == 0)
 				setquest 7578;
@@ -918,21 +918,21 @@ moro_vol,136,84,3	script	Jeruth Hesranta#ep143	4_MAN_JERUTOO,{
 		mes "It's amazing how such an animate object can move on its own.";
 		mes "It must be enchanted, don't you think?";
 		next;
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "This confirms my suspicion:";
 		mes "those boxes in the Flaming Basin are Bradium Boxes from El Dicastes.";
 		next;
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "I don't want to impose on your kindness, but I hope you'll continue to hunt these boxes.";
 		mes "You're the only one I can trust with this, at least for now.";
 		mes "Gartens are brave, but they'll want to understand why Bradium Boxes are found in this place.";
 		next;
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "Then I'll have to tell them everything,";
 		mes "starting with Ahat, and that most Saphas have forgotten about him will make things really complicated.";
 		next;
 		select("When do I start?");
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "How about now?";
 		mes "^4d4dffPlease hunt those Rampaging Boxes and collect 10 Bradium Boxes.^000000";
 		delitem 6392,1;// Bradium_Box
@@ -947,16 +947,16 @@ moro_vol,136,84,3	script	Jeruth Hesranta#ep143	4_MAN_JERUTOO,{
 		switch( checkquest(7579,HUNTING) ) {
 		case 0:
 			cutin "ep13_heslanta.bmp",2;
-			mes "[Jeruth Hesranta]";
+			mes "[Jarute HesLanta]";
 			mes "Welcome back.";
 			mes "Are you ready for the day?";
 			break;
 		case 1:
 			cutin "ep13_heslanta.bmp",2;
-			mes "[Jeruth Hesranta]";
+			mes "[Jarute HesLanta]";
 			mes "Rampaging Boxes themselves aren't threatening, but they're surrounded by dangerous monsters. Please be careful.";
 			next;
-			mes "[Jeruth Hesranta]";
+			mes "[Jarute HesLanta]";
 			mes "Happy hunting!";
 			close3;
 		case 2:
@@ -966,12 +966,12 @@ moro_vol,136,84,3	script	Jeruth Hesranta#ep143	4_MAN_JERUTOO,{
 				close3;
 			}
 			cutin "ep13_heslanta.bmp",2;
-			mes "[Jeruth Hesranta]";
+			mes "[Jarute HesLanta]";
 			mes "Good job.";
 			mes "I can't thank you enough.";
 			mes "Let me take all the Bradium Boxes.";
 			next;
-			mes "[Jeruth Hesranta]";
+			mes "[Jarute HesLanta]";
 			mes "I can feel other people's eyes on us. Hah hah.";
 			mes "See you again.";
 			delitem 6392, countitem(6392);// Bradium_Box
@@ -987,29 +987,29 @@ moro_vol,136,84,3	script	Jeruth Hesranta#ep143	4_MAN_JERUTOO,{
 		mes "Hah hah, we're not in a hurry at the moment.";
 		mes "I wonder if Cheshire knows we're stealing back his Bradium Boxes.";
 		next;
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "What should I feed the poor cat later?";
 		mes "Oh, keep up the good work collecting Bradium Boxes.";
 		break;
 	case 2:
 		cutin "ep13_heslanta.bmp",2;
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "It's time to collect Bradium Boxes.";
 		erasequest 7580;// Collecting Every Day
 		break;
 	}
 	next;
 	if (select( "I'll get on with it.", "I'll come back later." ) == 2) {
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "No problem.";
 		mes "Come back whenever you can.";
 		next;
-		mes "[Jeruth Hesranta]";
+		mes "[Jarute HesLanta]";
 		mes "I'm sorry that";
 		mes "I can't stop asking you for favors.";
 		close3;
 	}
-	mes "[Jeruth Hesranta]";
+	mes "[Jarute HesLanta]";
 	mes "That's the spirit!";
 	mes "hunt Rampaging Boxes and collect Bradiums.";
 	setquest 7579;// Collecting Bradiums
@@ -1820,27 +1820,27 @@ moro_vol,138,108,7	script	Midgard Alliance Soldier#line38	4_DST_SOLDIER,{
 	end;
 }
 
-moro_vol,134,83,5	script	Jeruth Vehanus#ep143	4_MAN_JERUTOO,{
-	mes "[Vehanus]";
+moro_vol,134,83,5	script	Jarute Vyhannus#ep143	4_MAN_JERUTOO,{
+	mes "[Vyhannus]";
 	mes "You came here, too.";
 	mes "You can communicate with me without the ring, I see.";
 	next;
-	mes "[Vehanus]";
+	mes "[Vyhannus]";
 	mes "Now I wonder how far Bifrost's grace reaches.";
 	mes "Maybe I should use this opportunity to get to know the Laphines.";
 	next;
-	mes "[Vehanus]";
-	mes "I admire Hesranta's bravery.";
+	mes "[Vyhannus]";
+	mes "I admire HesLanta's bravery.";
 	mes "He's come to the battlefield, willing to ally with our enemy Laphines.";
 	next;
-	mes "[Vehanus]";
+	mes "[Vyhannus]";
 	mes "I really hope we won't have to fight Laphines in here.";
 	close;
 }
 
 moro_vol,138,84,3	script	Adjutant Tiera#ep143	4_MAN_NITT,{
 	mes "[Tiera]";
-	mes "The Jeruths and Nits in Dicastes Diel may have acquiesced Hesranta's plea,";
+	mes "The Jarutes and Nits in Dicastes Diel may have acquiesced HesLanta's plea,";
 	next;
 	mes "[Tiera]";
 	mes "but I'm completely with him on this.";
@@ -1880,7 +1880,7 @@ moro_vol,131,86,1	script	Dicastes Garten#gal01	4_MAN_GALTUN1,{
 
 moro_vol,138,87,7	script	Dicastes Garten#gal02	4_MAN_GALTUN1,{
 	mes "[Dicastes Garten]";
-	mes "My duty is to protect Jeruth Hesranta.";
+	mes "My duty is to protect Jarute HesLanta.";
 	mes "You'd better step back,";
 	mes "or I'll consider you my enemy.";
 	close;
@@ -2573,7 +2573,7 @@ moro_vol,132,140,4	script	Tamarin#ep14bs_ju	4_M_TAMARIN,{
 		mes "Grrr-!";
 		cutin "ep143_tahuk.bmp",2;
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "HEY!";
 		mes "What the hell do you think you're doing?!";
 		cutin "",255;
@@ -2588,7 +2588,7 @@ moro_vol,132,140,4	script	Tamarin#ep14bs_ju	4_M_TAMARIN,{
 		mes "Grrr-!";
 		cutin "ep143_tahuk.bmp",2;
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "HEY!";
 		mes "What the hell do you think you're doing?!";
 		cutin "",255;
@@ -2620,12 +2620,12 @@ moro_vol,132,140,4	script	Tamarin#ep14bs_ju	4_M_TAMARIN,{
 			mes "[Tamarin]";
 			mes "Ooh! (Wincing)";
 			mes "You don't have enough stems.";
-			mes "Get more and take them to Barget.";
+			mes "Get more and take them to Bazett.";
 			cutin "ep143_tahuk.bmp",2;
 			close3;
 		}
 		mes "[Tamarin]";
-		mes "Let's report to Barget first.";
+		mes "Let's report to Bazett first.";
 		cutin "ep143_tahuk.bmp",2;
 		close3;
 	}
@@ -2639,7 +2639,7 @@ moro_vol,132,140,4	script	Tamarin#ep14bs_ju	4_M_TAMARIN,{
 	if (ep14_3_newerabs == 23) {
 		mes "[Tamarin]";
 		mes "Thank the gods, who knew that thing I ate out of hunger would save me?";
-		mes "Let's report to Barget.";
+		mes "Let's report to Bazett.";
 		cutin "ep143_tahuk.bmp",2;
 		close3;
 	}
@@ -2657,53 +2657,53 @@ moro_vol,132,140,4	script	Tamarin#ep14bs_ju	4_M_TAMARIN,{
 	close3;
 }
 
-moro_vol,142,131,5	script	Barget Tiblack#ep14bs	4_M_ALCHE_D,{
+moro_vol,142,131,5	script	Bazett Teablack#ep14bs	4_M_ALCHE_D,{
 	if (checkweight(1119,3) == 0) {
 		mes "- You are carrying too many items to proceed with the quest. -";
 		close;
 	}
 	if (ep14_3_newerabs < 15) {
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "Ugh, I'm exhausted.";
 		mes "I understand the urgency, but that doesn't mean I like being bossed around.";
 		close;
 	}
 	if (ep14_3_newerabs == 15) {
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "You've ruined my precious samples!";
 		mes "I've asked people of your ilk to steer clear of my work zone. Didn't your superiors tell you that?";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "I haven't even finished the research at the camp, and they dragged me away for yet another burdening project.";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "I demand an assistant!";
 		mes "Enough with that budget problem!";
 		mes "Argh!";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "...";
 		mes "...";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "All right.";
 		mes "You two over there!";
 		mes "You must have too much time on your hands, loitering about aimlessly. Make yourself useful and help me collect samples.";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "You've ruined my existing samples, after all.";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "First, I want to collect animal specimens.";
 		mes "It's not uncommon to see mutant animals around here. Recently, one of them was confirmed as a ^0000FFcompletely new species^000000.";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "^0000FFThis new species of insect is called the Firebugs because they're surrounded by flames and live in fire pits like that over there^000000.";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "Firebugs that crawl out of their pits die soon after.";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "Please investigate ^0000FF20 fire pits and collect 50 Burning Bug Skins from Firebugs^000000.";
 		mes "Be careful not to burn yourself in the process.";
 		erasequest 11354;// Specimen Collection
@@ -2714,22 +2714,22 @@ moro_vol,142,131,5	script	Barget Tiblack#ep14bs	4_M_ALCHE_D,{
 	if (ep14_3_newerabs < 19) {
 		if (ep14_3_newerabs == 16) {
 			if (countitem(6689) < 50 || checkquest(11355,HUNTING) != 2) {
-				mes "[Barget Tiblack]";
+				mes "[Bazett Teablack]";
 				mes "First, I want to collect animal specimens.";
 				mes "It's not uncommon to see mutant animals around here. Recently, one of them was confirmed as a ^0000FFcompletely new species^000000.";
 				next;
-				mes "[Barget Tiblack]";
+				mes "[Bazett Teablack]";
 				mes "^0000FFThis new species of insect is called the Firebugs because they're surrounded by flames and live in fire pits like that over there^000000.";
 				next;
-				mes "[Barget Tiblack]";
+				mes "[Bazett Teablack]";
 				mes "Firebugs that crawl out of their pits die soon after.";
 				next;
-				mes "[Barget Tiblack]";
+				mes "[Bazett Teablack]";
 				mes "Please investigate ^0000FF20 fire pits and collect 50 Burning Bug Skins from Firebugs^000000.";
 				mes "Be careful not to burn yourself in the process.";
 				close;
 			}
-			mes "[Barget Tiblack]";
+			mes "[Bazett Teablack]";
 			mes "Oh,";
 			mes "well done!";
 			mes "You finished your task more quickly than I anticipated.";
@@ -2738,26 +2738,26 @@ moro_vol,142,131,5	script	Barget Tiblack#ep14bs	4_M_ALCHE_D,{
 			setquest 11356;// Specimen Collection
 			ep14_3_newerabs = 17;
 			next;
-			mes "[Barget Tiblack]";
+			mes "[Bazett Teablack]";
 			mes "Ouch, HOT!";
 			mes "*Huffing Puffing*";
 			mes "Let me bottle them before they get cold, and send them to the lab.";
 			next;
 		}
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "Now, it's time for plant specimens.";
 		mes "Our target plant is called Sonia, a very primitive type of plant.";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "At a glance, Sonias look like plastic tubes, but their structure is very minimal.";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "They're not difficult to gather. Please ^0000FFpick 50 Sonias and bring me 50 stems^000000.";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "Sonia specimens are the last of my specimen collection. If you happen to ^0000FFsee peculiar Sonias^000000, please don't hesitate to let me know.";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "Try not to stray too far away from the base. It's too dangerous out there.";
 		mes "Come back safely.";
 		next;
@@ -2769,56 +2769,56 @@ moro_vol,142,131,5	script	Barget Tiblack#ep14bs	4_M_ALCHE_D,{
 	}
 	if (ep14_3_newerabs == 19) {
 		if (countitem(6690) < 25) {
-			mes "[Barget Tiblack]";
+			mes "[Bazett Teablack]";
 			mes "How are you doing with collecting Sonias?";
 			close;
 		}
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "Ah,";
 		mes "welcome back!";
 		mes "I forgot to tell you ^0000FFnot to go near the rock in the center of this place^000000.";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "When I realized my mistake, I called a rescue party, so worried for your safety. I'm glad you're back unscathed.";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "I apologize for being a total jerk.";
 		mes "I was stressed out about my heavy workload.";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "I still have so many things to do... Sigh...";
 		next;
 		select("Tell her about the central rock.");
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "Say WHAT?!";
 		mes "You went there?!";
 		mes "And you came back unscathed? How?";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "Everyone else who went there ^0000FFfell into a coma due to the noxious gas released from the rock^000000.";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "What did you do?";
 		mes "This is a great discovery!";
 		next;
 		select("Relay what happened.");
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "You ate a Sonia stem.";
 		mes "Okay, I've known the stem is nontoxic, but I haven't finished its substance research yet. Did you experience any side effect?";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "Wow!";
 		mes "This really is a great discovery!";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "I'd better get back to the research...";
 		mes "No, we first must ^0000FFtreat those patients who need Yummy Stems. Please bring them to me.^000000";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "^0000FFInstructor Rugen manages them^000000, so you can bring them to him.";
 		mes "Please hand me the document. I'll sign it for you.";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "I'd better get back to my stem research. I'll ask someone else for assistance.";
 		mes "You lucked out this time. Better not make a habit of eating things off the ground.";
 		erasequest 11358;// Specimen Collection
@@ -2827,47 +2827,47 @@ moro_vol,142,131,5	script	Barget Tiblack#ep14bs	4_M_ALCHE_D,{
 		close;
 	}
 	if (ep14_3_newerabs == 20) {
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "I'd better get back to the research...";
 		mes "No, we first must ^0000FFtreat those patients who need Yummy Stems. Please bring them to me.^000000";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "^0000FFInstructor Rugen manages them^000000, so you can bring them to him.";
 		mes "Please hand me the document. I'll sign it for you.";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "I'd better get back to my stem research. I'll ask someone else for assistance.";
 		mes "You lucked out this time. Better not make a habit of eating things off the ground.";
 		close;
 	}
 	if (ep14_3_newerabs < 23) {
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "Did you see Instructor Rugen?";
 		close;
 	}
 	if (ep14_3_newerabs == 23) {
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "Hah hah hah!";
 		mes "How did it go?";
 		mes "They worked, didn't they?";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "I have high hopes for my research.";
 		mes "Your seemingly reckless decision has saved many lives.";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "With this, we'll soon be able to investigate that ^0000FFsuspicious cave^000000 from the inside out!";
 		next;
 		select("What cave?");
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "Oh, the cave that releases the noxious gas.";
 		mes "The gas is ^0000FFso thick in the air, you can't see the cave entrance clearly^000000.";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "Those who we gave the first batch of the vaccine already left to the cave.";
 		mes "We haven't heard from them yet. I'd like to believe it's a good sign.";
 		next;
-		mes "[Barget Tiblack]";
+		mes "[Bazett Teablack]";
 		mes "If it weren't two of you, I could have pulled all my hair out in frustration.";
 		mes "Good job, you guys!";
 		getexp 0,1500000;
@@ -2875,11 +2875,11 @@ moro_vol,142,131,5	script	Barget Tiblack#ep14bs	4_M_ALCHE_D,{
 		ep14_3_newerabs = 24;
 		close;
 	}
-	mes "[Barget Tiblack]";
+	mes "[Bazett Teablack]";
 	mes "Those who we gave the first batch of the vaccine already left to the cave.";
 	mes "We haven't heard from them yet. I'd like to believe it's a good sign.";
 	next;
-	mes "[Barget Tiblack]";
+	mes "[Bazett Teablack]";
 	mes "If it weren't two of you, I could have pulled all my hair out in frustration.";
 	mes "Good job, you guys!";
 	close;
@@ -2954,7 +2954,7 @@ moro_vol,198,179,4	script	Tamarin#ep14bs_st	4_M_TAMARIN,{
 	if (ep14_3_newerabs == 23) {
 		mes "[Tamarin]";
 		mes "Thank the gods, who knew that thing I ate out of hunger would save me?";
-		mes "Let's report to Barget.";
+		mes "Let's report to Bazett.";
 		cutin "ep143_tahuk.bmp",2;
 		close3;
 	}
@@ -3015,7 +3015,7 @@ moro_vol,105,71,5	script	Instructor Rugen#ep14bs	4_M_YOUNGKNIGHT,{
 		}
 		mes "[Instructor Rugen]";
 		mes "Are you serious?";
-		mes "Dr. Tiblack sent you, so I should believe you.";
+		mes "Dr. Teablack sent you, so I should believe you.";
 		mes "I'll feed these to the patients.";
 		delitem 6690,25;// YummyStem
 		erasequest 11359;// Antidote
@@ -3026,7 +3026,7 @@ moro_vol,105,71,5	script	Instructor Rugen#ep14bs	4_M_YOUNGKNIGHT,{
 	if (ep14_3_newerabs == 21) {
 		mes "[Instructor Rugen]";
 		mes "Are you serious?";
-		mes "Dr. Tiblack sent you, so I should believe you.";
+		mes "Dr. Teablack sent you, so I should believe you.";
 		mes "I'll feed these to the patients.";
 		close;
 	}
@@ -3045,10 +3045,10 @@ moro_vol,105,71,5	script	Instructor Rugen#ep14bs	4_M_YOUNGKNIGHT,{
 		next;
 		mes "[Instructor Rugen]";
 		mes "The patients are showing remarkable improvements, though they need to stay in bed for now.";
-		mes "I'll feed the stems to the most critical patients, and wait for Dr. Tiblack to finish her research.";
+		mes "I'll feed the stems to the most critical patients, and wait for Dr. Teablack to finish his research.";
 		next;
 		mes "[Instructor Rugen]";
-		mes "I'll give you a report on the patients' responses to the stem. Please bring the report to ^0000FFDr. Tiblack^000000.";
+		mes "I'll give you a report on the patients' responses to the stem. Please bring the report to ^0000FFDr. Teablack^000000.";
 		mes "Hah hah.";
 		mes "It worked!";
 		erasequest 11361;// Antidote
@@ -3059,10 +3059,10 @@ moro_vol,105,71,5	script	Instructor Rugen#ep14bs	4_M_YOUNGKNIGHT,{
 	if (ep14_3_newerabs == 23) {
 		mes "[Instructor Rugen]";
 		mes "The patients are showing remarkable improvements, though they need to stay in bed for now.";
-		mes "I'll feed the stems to the most critical patients, and wait for Dr. Tiblack to finish her research.";
+		mes "I'll feed the stems to the most critical patients, and wait for Dr. Teablack to finish his research.";
 		next;
 		mes "[Instructor Rugen]";
-		mes "I'll give you a report on the patients' responses to the stem. Please bring the report to ^0000FFDr. Tiblack^000000.";
+		mes "I'll give you a report on the patients' responses to the stem. Please bring the report to ^0000FFDr. Teablack^000000.";
 		mes "Hah hah.";
 		mes "It worked!";
 		close;

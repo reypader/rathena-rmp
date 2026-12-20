@@ -53803,7 +53803,7 @@ Body:
       }
   - Id: 300494
     AegisName: Tes_Card
-    Name: Tes Card
+    Name: Tess Card # metaling: upstream has "Tes Card"
     Type: Card
     Weight: 10
     Locations:
@@ -53813,7 +53813,7 @@ Body:
       DropEffect: CLIENT
   - Id: 300495
     AegisName: S_Tes_Card
-    Name: Secret Wing Philopontes Card
+    Name: Secret Wing Philopontess Card # metaling: upstream has "Philopontes"
     Type: Card
     Weight: 10
     Locations:

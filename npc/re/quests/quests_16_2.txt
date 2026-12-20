@@ -645,7 +645,7 @@ prt_cas_q,18,37,5	script	Skia Nerius#ep162_01	4_EP16_SKIA,{
 		next;
 		cutin "ep16_spica_nerius01.bmp",1;
 		mes "[Spica]";
-		mes "By the way, I received a letter from ^4d4dffPhilopontes^000000.";
+		mes "By the way, I received a letter from ^4d4dffPhilopontess^000000.";
 		mes "He told you to visit him at ^4d4dffWerner Laboratory Entrance^000000. Don't forget to visit him.";
 		next;
 		mes "[Spica]";
@@ -1129,7 +1129,7 @@ lhz_in02,238,150,0	script	#ep162_lhz_evt02	HIDDEN_WARP_NPC,1,1,{
 OnTouch:
 	if (terra_gloria_main == 8) {
 		cloakoffnpcself( "Spica Nerius#ep162_02" );
-		cloakoffnpcself( "Philopontes#ep162_01" );
+		cloakoffnpcself( "Philopontess#ep162_01" );
 		cloakoffnpcself( "Crux#ep162_05" );
 	}
 	end;
@@ -1173,11 +1173,11 @@ lhz_in02,237,146,6	script	Crux#ep162_05	4_EP16_CRUX,{
 	}
 }
 
-lhz_in02,239,148,4	script	Philopontes#ep162_01	4_M_PHILOFONTES,{
+lhz_in02,239,148,4	script	Philopontess#ep162_01	4_M_PHILOFONTES,{
 	if (terra_gloria_main == 8) {
 		cutin "ep16_tes01.bmp",2;
 		mes "[Tess]";
-		mes "My name is Philopontes. You can call me Tess.";
+		mes "My name is Philopontess. You can call me Tess.";
 		mes "Naturally, you have to talk to the president about this ... I am sorry we have to meet you this way.";
 		next;
 		mes "[Tess]";
@@ -1194,8 +1194,8 @@ lhz_in02,239,148,4	script	Philopontes#ep162_01	4_M_PHILOFONTES,{
 			cutin "ep16_spica_nerius01.bmp",0;
 			mes "[Spica]";
 			mes "Haha, it must be a tough job.";
-			mes "Philopontes? Please go ahead.";
-			npctalk "Please call me Tess.", "Philopontes#ep162_01", bc_self;
+			mes "Philopontess? Please go ahead.";
+			npctalk "Please call me Tess.", "Philopontess#ep162_01", bc_self;
 			next;
 			cutin "ep16_tes01.bmp",2;
 			mes "[Tess]";
@@ -1302,7 +1302,7 @@ lhz_in02,239,148,4	script	Philopontes#ep162_01	4_M_PHILOFONTES,{
 		cutin "ep16_tes02.bmp",2;
 		mes "[Tess]";
 		mes "If the adventurer talks to them, they will listen.";
-		npctalk "Facing them is not something I would prefer either.", "Philopontes#ep162_01", bc_self;
+		npctalk "Facing them is not something I would prefer either.", "Philopontess#ep162_01", bc_self;
 		next;
 		cutin "ep16_tes01.bmp",2;
 		mes "[Tess]";
@@ -1362,7 +1362,7 @@ lhz_in02,239,148,4	script	Philopontes#ep162_01	4_M_PHILOFONTES,{
 		mes "Thank you for your support in advance.";
 		mes "I will go to the president for a report.";
 		next;
-		cloakonnpcself( "Philopontes#ep162_01" );
+		cloakonnpcself( "Philopontess#ep162_01" );
 		cutin "ep16_spica_nerius05.bmp",0;
 		mes "[Spica]";
 		mes "... What a straightforward man.";
@@ -1395,7 +1395,7 @@ lhz_in02,239,148,4	script	Philopontes#ep162_01	4_M_PHILOFONTES,{
 OnInit:
 	cloakonnpc "Spica Nerius#ep162_02";
 	cloakonnpc "Crux#ep162_05";
-	cloakonnpc "Philopontes#ep162_01";
+	cloakonnpc "Philopontess#ep162_01";
 	end;
 }
 
@@ -2770,7 +2770,7 @@ OnTouch:
 	end;
 }
 
-rebel_in,62,44,5	duplicate(dummy_cloaked_npc)	Philopontes#ep162_02	4_M_PHILOFONTES
+rebel_in,62,44,5	duplicate(dummy_cloaked_npc)	Philopontess#ep162_02	4_M_PHILOFONTES
 
 rebel_in,65,46,5	script	Rebellion Squadder#ep16	4_M_GUNSLINGER2,3,3,{
 	if (terra_gloria_main < 17) {
@@ -2784,8 +2784,8 @@ rebel_in,65,46,5	script	Rebellion Squadder#ep16	4_M_GUNSLINGER2,3,3,{
 		mes "Someone has come, and I think he is looking for you.";
 		mes "I let him come in, even though I had a bad feeling about it.";
 		next;
-		cloakoffnpcself( "Philopontes#ep162_02" );
-		npctalk "Hoo ...", "Philopontes#ep162_02", bc_self;
+		cloakoffnpcself( "Philopontess#ep162_02" );
+		npctalk "Hoo ...", "Philopontess#ep162_02", bc_self;
 		mes "[Tess]";
 		mes "These people are really rude.";
 		mes "... How can they ever put a visitor outside like this?";
@@ -2843,9 +2843,9 @@ rebel_in,65,46,5	script	Rebellion Squadder#ep16	4_M_GUNSLINGER2,3,3,{
 		mes "[Squadder]";
 		mes "From Einbech station to Einbroch, you go on your own.";
 		mes "Now you know the direction.";
-		npctalk "I will be waiting in the hotel.", "Philopontes#ep162_02", bc_self;
+		npctalk "I will be waiting in the hotel.", "Philopontess#ep162_02", bc_self;
 		close2;
-		cloakonnpcself( "Philopontes#ep162_02" );
+		cloakonnpcself( "Philopontess#ep162_02" );
 		if (.@s == 1)
 			warp "einbech",68,208;
 		end;
@@ -2936,7 +2936,7 @@ function	script	F_Terra_Gloria_Inn	{
 	mes "[Nihil]";
 	mes "Once we sent delegates to Schwaltzvalt.";
 	mes "... And they never came back.";
-	npctalk "........", "Philopontes#ep162_03", bc_self;
+	npctalk "........", "Philopontess#ep162_03", bc_self;
 	next;
 	cutin "ep16_nihi_miseria_heine01.bmp",2;
 	mes "[Nihil]";
@@ -3020,7 +3020,7 @@ function	script	F_Terra_Gloria_Inn	{
 	cutin "ep16_skia_nerius04.bmp",0;
 	mes "[Skia]";
 	mes "Yes~";
-	mes "Mr. Philopontes, so long!";
+	mes "Mr. Philopontess, so long!";
 	delitem 25179,1;	// Blessing_Star
 	erasequest 7740;// Star of Blessing obtained
 	setquest 7741;// Let's return
@@ -3036,21 +3036,21 @@ OnTouch:
 	if (terra_gloria_main == 18) {
 		setpcblock PCBLOCK_NPC, true;
 		cloakoffnpcself( "Nihil#ep162_02" );
-		cloakoffnpcself( "Philopontes#ep162_03" );
+		cloakoffnpcself( "Philopontess#ep162_03" );
 		cloakoffnpcself( "Skia#ep162_05" );
 		cloakoffnpcself( "Rookie#ep162_01" );
 		cloakoffnpcself( "Lazy#ep162_01" );
-		npctalk "Mr. Lazy, was that a joke?", "Philopontes#ep162_03", bc_self;
+		npctalk "Mr. Lazy, was that a joke?", "Philopontess#ep162_03", bc_self;
 		sleep2 2000;
 		npctalk "Uhm? Break-in or ambush ...", "Lazy#ep162_01", bc_self;
 		sleep2 3000;
-		npctalk "... That's not the issue here. We cannot just go there and knock the door!", "Philopontes#ep162_03", bc_self;
+		npctalk "... That's not the issue here. We cannot just go there and knock the door!", "Philopontess#ep162_03", bc_self;
 		sleep2 3000;
-		npctalk "Unless we block the area first, they will shut down the laboratory in a flash and escape.", "Philopontes#ep162_03", bc_self;
+		npctalk "Unless we block the area first, they will shut down the laboratory in a flash and escape.", "Philopontess#ep162_03", bc_self;
 		sleep2 3000;
 		npctalk "I see, drug user. So you're saying ... We have a visitor.", "Lazy#ep162_01", bc_self;
 		sleep2 1000;
-		npctalk "Did you say 'drug user'?!", "Philopontes#ep162_03", bc_self;
+		npctalk "Did you say 'drug user'?!", "Philopontess#ep162_03", bc_self;
 		sleep2 2000;
 		npctalk "Here comes the person our welcome visitors have been waiting for, right?", "Lazy#ep162_01", bc_self;
 		sleep2 2000;
@@ -3062,7 +3062,7 @@ OnTouch:
 	}
 	if (terra_gloria_main == 22) {
 		cloakoffnpcself( "Nihil#ep162_02" );
-		cloakoffnpcself( "Philopontes#ep162_03" );
+		cloakoffnpcself( "Philopontess#ep162_03" );
 		cloakoffnpcself( "Skia#ep162_05" );
 	}
 	end;
@@ -3106,7 +3106,7 @@ ein_in01,269,285,5	script	Nihil#ep162_02	4_EP16_NIHIL,{
 		mes "They would have claimed that you had made things worse.";
 		next;
 		mes "[Nihil]";
-		mes "Let's talk about the operation ... Is your name Philopontes?";
+		mes "Let's talk about the operation ... Is your name Philopontess?";
 		mes "We are cooperating now, so may I tell you my opinion?";
 		cutin "ep16_nihi_miseria_heine01.bmp",2;
 		next;
@@ -3119,7 +3119,7 @@ ein_in01,269,285,5	script	Nihil#ep162_02	4_EP16_NIHIL,{
 		mes "[Tess]";
 		mes "In terms of strategy, we are superior.";
 		mes "And we only have a single chance. So you are welcome to give us a good idea.";
-		npctalk "Unless you are a useless idiot.", "Philopontes#ep162_03", bc_self;
+		npctalk "Unless you are a useless idiot.", "Philopontess#ep162_03", bc_self;
 		next;
 		cutin "16loo_02.bmp",1;
 		mes "[Rookie]";
@@ -3143,7 +3143,7 @@ ein_in01,269,285,5	script	Nihil#ep162_02	4_EP16_NIHIL,{
 		next;
 		mes "[Nihil]";
 		mes "no retreat path in the area where the facility is located.";
-		npctalk "No retreat path.", "Philopontes#ep162_03", bc_self;
+		npctalk "No retreat path.", "Philopontess#ep162_03", bc_self;
 		next;
 		cutin "16loo_01.bmp",1;
 		mes "[Rookie]";
@@ -3152,11 +3152,11 @@ ein_in01,269,285,5	script	Nihil#ep162_02	4_EP16_NIHIL,{
 		cutin "ep16_nihi_miseria_heine01.bmp",2;
 		mes "[Nihil]";
 		mes "They might have installed a gate for teleport. We must disable it first.";
-		npctalk "... You mean they use magic?", "Philopontes#ep162_03", bc_self;
+		npctalk "... You mean they use magic?", "Philopontess#ep162_03", bc_self;
 		next;
 		mes "[Nihil]";
 		mes "We must do it quickly, so that the enemy cannot take any countermeasures even if they recognize it.";
-		npctalk "That's quite possible.", "Philopontes#ep162_03", bc_self;
+		npctalk "That's quite possible.", "Philopontess#ep162_03", bc_self;
 		next;
 		cutin "16loo_01.bmp",1;
 		mes "[Rookie]";
@@ -3181,7 +3181,7 @@ ein_in01,269,285,5	script	Nihil#ep162_02	4_EP16_NIHIL,{
 		next;
 		mes "[Skia]";
 		mes "What you have to concentrate on in this facility is the central room.";
-		npctalk "That's correct.", "Philopontes#ep162_03", bc_self;
+		npctalk "That's correct.", "Philopontess#ep162_03", bc_self;
 		next;
 		cutin "ep16_tes01.bmp",1;
 		mes "[Tess]";
@@ -3271,7 +3271,7 @@ ein_in01,274,278,3	script	Lazy#ep162_01	4_M_LAZY,{
 		mes "I'm on vacation from now on!";
 		close3;
 		cutin "",255;
-		npctalk "Who says that?!", "Philopontes#ep162_03", bc_self;
+		npctalk "Who says that?!", "Philopontess#ep162_03", bc_self;
 		npctalk "Hey, Lazy! You are irresponsible!", "Rookie#ep162_01", bc_self;
 		end;
 	}
@@ -3321,7 +3321,7 @@ OnInit:
 	end;
 }
 
-ein_in01,269,282,1	script	Philopontes#ep162_03	4_M_PHILOFONTES,{
+ein_in01,269,282,1	script	Philopontess#ep162_03	4_M_PHILOFONTES,{
 	if (terra_gloria_main == 18) {
 		npctalk "... Please talk to the Prince first.", "", bc_self;
 		end;
@@ -3601,7 +3601,7 @@ que_swat,141,57,5	script	Rebellion squadder#ep16	4_M_GUNSLINGER2,{
 	end;
 }
 
-que_swat,145,57,3	script	Philopontes#ep162_04	4_M_PHILOFONTES,{
+que_swat,145,57,3	script	Philopontess#ep162_04	4_M_PHILOFONTES,{
 	if (checkweight(501,1) == 0) {
 		mes "- Cannot progress with quest because you have too many items in your possession. -";
 		close;

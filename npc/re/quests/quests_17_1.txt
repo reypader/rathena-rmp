@@ -799,7 +799,7 @@ lighthalzen,56,270,3	script	Republic Guard#171_light	4_M_EIN_SOLDIER,{
 	}
 	if (isbegin_quest(7861) == 1) {
 		mes "[Republic Guard]";
-		mes "I've been contacted by Tes.";
+		mes "I've been contacted by Tess.";
 		mes "Don't worry I belong to the Secret Wing.";
 		mes "Aas and Est went to look around this area.";
 		next;
@@ -932,7 +932,7 @@ lighthalzen,55,278,3	script	Rekenber Guard Oscar#171_light	4_M_LGTGUARD,{
 	}
 	if (isbegin_quest(7862) == 2) {
 		mes "[Oscar]";
-		mes "You have a message from Tes back at the Cat on Bullet.";
+		mes "You have a message from Tess back at the Cat on Bullet.";
 		mes "Please return back soon.";
 	}
 	close;
@@ -2560,9 +2560,9 @@ rgsr_in,15,46,1	duplicate(dummy_cloaked_npc)	Pat#171_rgsrin	4_M_REPAIR
 rgsr_in,13,49,5	duplicate(dummy_cloaked_npc)	Laboratory Staff#171_rgsrin2	4_M_SCIENCE
 
 //= PUBCAT MAP
-pub_cat,93,105,3	script	Philopontes#171_cat	4_M_PHILOFONTES,{
+pub_cat,93,105,3	script	Philopontess#171_cat	4_M_PHILOFONTES,{
 	if (terra_gloria_main < 26) {
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Who knew that there was such a place.";
 		mes "It's more amazing than you think.";
 		close;
@@ -2570,35 +2570,35 @@ pub_cat,93,105,3	script	Philopontes#171_cat	4_M_PHILOFONTES,{
 	if (terra_gloria_main == 26 && isbegin_quest(7850) < 2) {
 		cutin "ep16_tes01",1;
 		npctalk "That's it.","",bc_self;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "I've been waiting for you.";
 		mes "This place is a bit chaotic, but the Rebellions rather like it here.";
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "This place will be used as a base while you carry out your other duties.";
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Anyhow, I've analyzed all the information gathered from the last operation.";
 		mes "It turns out there are more facilities with secret laboratories.";
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "We already expected as much when we started our research.";
 		mes "It's not just speculation this time, the evidence is clear now.";
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Elena Volkova is organizing a recon team for investigating the suspected areas.";
 		mes "I think it would greatly help if you joined her team too..";
 		next;
 		cloakoffnpc "Elena Volkova#171_cat",getcharid(0);
 		cutin "162elena_02",2;
 		mes "[Elena Volkova]";
-		mes "Hey~ Tes!";
+		mes "Hey~ Tess!";
 		mes "We sent a recon team to investigate the areas you spoke about.";
 		next;
 		select("Where is it?");
 		cutin "162elena_01",2;
 		mes "[Elena Volkova]";
-		mes "Oh you're the adventurer? Did Tes call you?";
+		mes "Oh you're the adventurer? Did Tess call you?";
 		mes "It would really help if someone as strong as you joined us.";
 		next;
 		mes "[Elena Volkova]";
@@ -2606,12 +2606,12 @@ pub_cat,93,105,3	script	Philopontes#171_cat	4_M_PHILOFONTES,{
 		mes "Lucky said it's just an abandoned smelting plant after a mine closed.";
 		next;
 		cutin "ep16_tes01",1;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "I know it doesn't look like much,";
 		mes "but thanks to the previous data collected by the Werner Institute...";
 		mes "We found an entry to the ^4D4DFFAbandoned Waste of Rudus^000000.";
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "We figured out a path or a location to get inside, so I'd like you to investigate it further.";
 		next;
 		cutin "162elena_01",2;
@@ -2621,7 +2621,7 @@ pub_cat,93,105,3	script	Philopontes#171_cat	4_M_PHILOFONTES,{
 		mes "The adventurer should come after me.";
 		next;
 		cutin "ep16_tes01",1;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Then I'll inform the adventurer of your location separately.";
 		next;
 		cutin "162elena_01",2;
@@ -2630,11 +2630,11 @@ pub_cat,93,105,3	script	Philopontes#171_cat	4_M_PHILOFONTES,{
 		next;
 		cloakonnpc "Elena Volkova#171_cat",getcharid(0);
 		cutin "ep16_tes01",1;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Why not join us and see the situation for yourself?";
 		mes "The location is Einbroch North-East field. The code name for the operating system is Rudus.";
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "I'll call this location <NAVI>[Rudus]<INFO>ein_fild05,158,284,0,101,0</INFO></NAVI> from now on.";
 		mes "I would be grateful if you joined.";
 		if (isbegin_quest(7850) == 0)
@@ -2642,43 +2642,43 @@ pub_cat,93,105,3	script	Philopontes#171_cat	4_M_PHILOFONTES,{
 		completequest 7850;
 		setquest 7851;
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "In the meantime, I will try and learn more about Lighthalzen.";
 		mes "You should have received enough information to start investigating now.";
 		close3;
 	}
 	if (isbegin_quest(7859) == 0) {
 		cutin "ep16_tes01",1;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "<NAVI>[Rudus]<INFO>ein_fild05,158,284,0,101,0</INFO></NAVI> is at Einbroch North-East field.";
 		mes "If you join the recon team, it will definitely help.";
 		close3;
 	}
 	if (isbegin_quest(7859) == 1) {
 		cutin "ep16_tes01",1;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "You went there?";
 		mes "Hmm, so you've found the barrier in the closed mine, and there are monsters behind it?";
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "I don't think it's a research facility, even by looking at the other member's report.";
 		mes "It seems to be a place to cover up unsuccessful experiments.";
 		next;
 		cutin "ep16_tes03",1;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "For some reason, there's been no accident on the outside. Tsk.";
 		mes "For the time being, I think I'm going to split from the rebellions.";
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Unfortunately, Rudus didn't bring out great results. Volkova has been quite helpful.";
 		next;
 		cutin "ep16_tes01",1;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "I'll have to go to the backdoor room now.";
 		mes "It seems I've picked up bad customers, but with the adventurer's help it shouldn't be a problem.";
 		completequest 7859;
 		setquest 7860;
-		cloakoffnpc "Philopontes#171_cat2",getcharid(0);
+		cloakoffnpc "Philopontess#171_cat2",getcharid(0);
 		cloakoffnpc "Middle-Aged Man#171_cat",getcharid(0);
 		cloakoffnpc "Rekenber Senior Guard#171_cat",getcharid(0);
 		cloakoffnpc "Commander Est#171_cat",getcharid(0);
@@ -2686,33 +2686,33 @@ pub_cat,93,105,3	script	Philopontes#171_cat	4_M_PHILOFONTES,{
 	}
 	if (isbegin_quest(7860) == 1) {
 		cutin "ep16_tes01",1;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "It's that room over there. It's a place where only rebellions leaders can go in or out.";
 		mes "All the captains are inside.";
 		close3;
 	}
 	if (isbegin_quest(7861) == 1) {
 		cutin "ep16_tes01",1;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "It's the building at the top left of our Headquarters, in <NAVI>[Lighthalzen]<INFO>lighthalzen,56,270,0,101,0</INFO></NAVI>.";
 		mes "There will be Rekenber guards sent by Aas and troop dispatched by the republic.";
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Est will also be there, you'll find the location easily.";
 		mes "I hope this mission goes well.";
 		close3;
 	}
 	if (isbegin_quest(7862) == 2 && isbegin_quest(7864) == 0) {
 		cutin "ep16_tes01",2;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "You're back.";
 		mes "Est came back first and I wasn't sure something had happened to you.";
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "The information I got from Est was incredible.";
 		mes "And it seems Lazy has something to tell you.";
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Kaya should be there too.";
 		mes "I have to analyze the data everyone is giving me, it's piling up.";
 		mes "You have enough to do already.";
@@ -2726,15 +2726,15 @@ pub_cat,93,105,3	script	Philopontes#171_cat	4_M_PHILOFONTES,{
 	}
 	if (isbegin_quest(7863) == 1) {
 		cutin "ep16_tes01",2;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Is it related to the laboratory's security.";
 		mes  "Aas told me you had something to deliver.";
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "I think it's a conscious decision from Schlein to have left these documents.";
 		mes "Tsk, that Schlein.";
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "I understand.";
 		mes "I will analyze this along with the other materials.";
 		getexp 200000,200000;
@@ -2743,7 +2743,7 @@ pub_cat,93,105,3	script	Philopontes#171_cat	4_M_PHILOFONTES,{
 	}
 	if (isbegin_quest(7864) == 1) {
 		cutin "ep16_tes01",2;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Lazy seems to be up to something.";
 		mes "He's somewhere here in the pub, go and find him.";
 		cloakoffnpc "Lazy#171_cat",getcharid(0);
@@ -2753,13 +2753,13 @@ pub_cat,93,105,3	script	Philopontes#171_cat	4_M_PHILOFONTES,{
 	}
 	if (isbegin_quest(17014) == 1) {
 		cutin "ep16_tes01",1;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "I thought you were investigating with Lazy, it looks like you didn't get great results.";
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "I finished analyzing the information you gathered from Regenschirm earlier, there were traces of supplies and research data.";
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "So far, I believe it was a trick from the Enterprise, from those who sit back at the company.";
 		mes "Huh...";
 		cloakoffnpc "Kaya#171_cat3",getcharid(0);
@@ -2776,7 +2776,7 @@ pub_cat,93,105,3	script	Philopontes#171_cat	4_M_PHILOFONTES,{
 		npctalk "I'm sorry to interrupt so suddenly.","Kaya#pub_cat_dummy",bc_self;
 		next;
 		cutin "ep16_tes02",1;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "It seems it was from the group that pretended to be part of the security personnel and then attacked the laboratory.";
 		mes "What could their motives be?";
 		next;
@@ -2789,7 +2789,7 @@ pub_cat,93,105,3	script	Philopontes#171_cat	4_M_PHILOFONTES,{
 		mes "We had fired them because of their unethical experiments, I'm guessing it's them.";
 		next;
 		cutin "ep16_tes01",1;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Hmm... That part of the investigation still needs more clarity.";
 		mes "I'm going to try and find more information about the new laboratories.";
 		next;
@@ -2803,35 +2803,35 @@ pub_cat,93,105,3	script	Philopontes#171_cat	4_M_PHILOFONTES,{
 		next;
 		cloakonnpc "Kaya#171_cat3",getcharid(0);
 		cutin "ep16_tes01",1;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "... then I'll keep you informed about the next operation.";
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "There is another closed mine at Einbroch, in the North-West region.";
 		mes "There are many abandoned mines in the area...";
 		next;
 		cutin "ep16_tes03",1;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "I should have looked at them more, but I don't have enough resources...";
 		next;
 		cutin "ep16_tes01",1;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Anyway, this time around, the elders of the Rebellion are going to participate in the operation.";
 		mes "They are very strong supporters.";
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Meet with a <NAVI>[Rebellion Crew]<INFO>ein_fild03,278,269,0,101,0</INFO></NAVI> member at the North-West region of Einbroch.";
 		completequest 17014;
 		setquest 7865;
 		close3;
 	}
 	if (isbegin_quest(7865) == 1) {
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Meet with a <NAVI>[Rebellion Crew]<INFO>ein_fild03,278,269,0,101,0</INFO></NAVI> member at the North-West region of Einbroch.";
 		close;
 	}
 	cutin "ep16_tes01",2;
-	mes "[Tes]";
+	mes "[Tess]";
 	mes "I'm a bit tired. There are tons of documents to analyze.";
 	close3;
 
@@ -2853,7 +2853,7 @@ pub_cat,150,105,0	script	#EP171_EVT_CAT00	HIDDEN_WARP_NPC,1,1,{
 
 OnTouch:
 	if (isbegin_quest(7860) == 1) {
-		cloakoffnpc "Philopontes#171_cat2",getcharid(0);
+		cloakoffnpc "Philopontess#171_cat2",getcharid(0);
 		cloakoffnpc "Middle-Aged Man#171_cat",getcharid(0);
 		cloakoffnpc "Rekenber Senior Guard#171_cat",getcharid(0);
 		cloakoffnpc "Commander Est#171_cat",getcharid(0);
@@ -2861,7 +2861,7 @@ OnTouch:
 		end;
 	}
 	if (isbegin_quest(7860) == 2 && isbegin_quest(7861) == 0) {
-		cloakoffnpc "Philopontes#171_cat2",getcharid(0);
+		cloakoffnpc "Philopontess#171_cat2",getcharid(0);
 		cloakoffnpc "Middle-Aged Man#171_cat",getcharid(0);
 		end;
 	}
@@ -2870,7 +2870,7 @@ OnTouch:
 	end;
 }
 
-pub_cat,160,102,5	script	Philopontes#171_cat2	4_M_PHILOFONTES,{
+pub_cat,160,102,5	script	Philopontess#171_cat2	4_M_PHILOFONTES,{
 	if (isbegin_quest(7860) == 1) {
 		cutin "ep162_est01",2;
 		mes "[Est]";
@@ -2878,7 +2878,7 @@ pub_cat,160,102,5	script	Philopontes#171_cat2	4_M_PHILOFONTES,{
 		mes "How the hell you become a government without an army?";
 		next;
 		cutin "ep16_tes01",0;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "I can't say anything about that.";
 		mes "I don't have the authority to create and grow my own army.";
 		next;
@@ -2919,7 +2919,7 @@ pub_cat,160,102,5	script	Philopontes#171_cat2	4_M_PHILOFONTES,{
 		mes "Your president always looks down on us.";
 		next;
 		cutin "ep16_tes03",0;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "That's not it, Est.";
 		mes "You do know there's a reason for that, right?";
 		next;
@@ -2932,18 +2932,18 @@ pub_cat,160,102,5	script	Philopontes#171_cat2	4_M_PHILOFONTES,{
 		next;
 		select("So what's going on?");
 		mes "[Est]";
-		mes "I'm a little too excited. I'll shut up. Tes, explain it please.";
+		mes "I'm a little too excited. I'll shut up. Tess, explain it please.";
 		next;
 		cutin "ep16_tes01",0;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "To put it simply, our affiliated Enterprise research institute, Regenschirm, is occupied by a large group of enemies.";
 		mes "A special unit under Est's command will be dispatched for the recapture.";
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "So that's why Est was so nervous.";
 		next;
 		select("Why aren't the Enterprise guards helping?");
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Well you see...";
 		npctalk "That's all my fault!","Rekenber Senior Guard#171_cat",bc_self;
 		next;
@@ -3038,7 +3038,7 @@ pub_cat,160,102,5	script	Philopontes#171_cat2	4_M_PHILOFONTES,{
 		next;
 		cutin "ep162_est03",2;
 		mes "[Est]";
-		mes "Tes, watch out your back. Haha, you'll be alright.";
+		mes "Tess, watch out your back. Haha, you'll be alright.";
 		next;
 		cutin "ep171_kaya01",0;
 		mes "[Middle-Aged Man]";
@@ -3062,7 +3062,7 @@ pub_cat,163,102,3	script	Middle-Aged Man#171_cat	4_EP17_KAYA,{
 	if (isbegin_quest(7860) == 1) {
 		cutin "ep171_kaya01",0;
 		mes "[Middle-Aged Man]";
-		mes "I don't think I should be starting this conversation, so why do not you speak with Tes instead?";
+		mes "I don't think I should be starting this conversation, so why do not you speak with Tess instead?";
 		close3;
 	}
 	if (isbegin_quest(7860) == 2 && isbegin_quest(7861) == 0) {
@@ -3079,10 +3079,10 @@ pub_cat,163,102,3	script	Middle-Aged Man#171_cat	4_EP17_KAYA,{
 		mes "I've sent help requests here and there, but I haven't gotten good replies yet.";
 		next;
 		cutin "ep16_tes01",1;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "An unusually large number of companies have contacted the Rekenber directly for support.";
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes  "But as a general soldier in the Schwarzwald Republic, it was too difficult to handle it ourselves and eventually we took advantage of the Rebellion and the adventurer's strength.";
 		next;
 		cutin "ep171_kaya02",2;
@@ -3100,7 +3100,7 @@ pub_cat,163,102,3	script	Middle-Aged Man#171_cat	4_EP17_KAYA,{
 		mes "they don't know what the enterprise is thinking. Neither can they officially seek and request help.";
 		next;
 		cutin "ep16_tes03",1;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Sigh, wait.";
 		mes "You're not wrong, of course, but there are separate reasons for this.";
 		mes "It looks like your sister has made some kind of deal with the president.";
@@ -3110,7 +3110,7 @@ pub_cat,163,102,3	script	Middle-Aged Man#171_cat	4_EP17_KAYA,{
 		mes "No, it wouldn't have been necessary to make such a deal if the right people were governing in the first place!";
 		next;
 		cutin "ep16_tes03",1;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Don't you think if the Enterprise had managed itself properly to begin with, we wouldn't be in this situation right now?";
 		next;
 		cutin "ep171_kaya02",2;
@@ -3120,16 +3120,16 @@ pub_cat,163,102,3	script	Middle-Aged Man#171_cat	4_EP17_KAYA,{
 		mes "With our plan in action, I believe we have a better future ahead of us.";
 		next;
 		cutin "ep16_tes01",1;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "I agree, we have to act quickly though.";
 		mes "So " + strcharinfo(0) + ",";
 		mes "If possible, could you join Est and do some planning?";
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "As said they were called 'Heart Hunters'.";
 		mes "Maybe there is a connection with the previous incident. There may be additional information we can send to Rune-Midgard.";
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Kaya and I will stay here to process and relay the incoming information.";
 		mes "I will leave the battle side of things to you and Est.";
 		next;
@@ -3139,11 +3139,11 @@ pub_cat,163,102,3	script	Middle-Aged Man#171_cat	4_EP17_KAYA,{
 		setquest 7861;
 		next;
 		cutin "ep16_tes01",1;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "I'll see you outside.";
 		close2;
 		cutin "",255;
-		cloakonnpc "Philopontes#171_cat2",getcharid(0);
+		cloakonnpc "Philopontess#171_cat2",getcharid(0);
 		end;
 	}
 	cutin "ep171_kaya01",0;
@@ -3914,7 +3914,7 @@ sp_rudus,184,360,5	script	Elena Volkova#171_rudus	4_F_ELENA,{
 		mes "Something doesn't feel right here though.";
 		next;
 		mes "[Elena Volkova]";
-		mes "Anyway, I should go beyond the barrier to get satisfying information for Tes?";
+		mes "Anyway, I should go beyond the barrier to get satisfying information for Tess?";
 		mes "My crew is working on securing the doorway first. If you open it, go check out the other side.";
 		next;
 		mes "[Elena Volkova]";
@@ -3946,7 +3946,7 @@ sp_rudus,184,360,5	script	Elena Volkova#171_rudus	4_F_ELENA,{
 		cutin "162elena_01",2;
 		mes "[Elena Volkova]";
 		mes "Now, it's finally Elena Volkova's time to shine!";
-		mes "Adventurer, return to Cat on Bullet and tell Tes what happened here.";
+		mes "Adventurer, return to Cat on Bullet and tell Tess what happened here.";
 		next;
 		mes "[Elena Volkova]";
 		mes "There is no difference whether you report it or someone else does.";
@@ -3960,7 +3960,7 @@ sp_rudus,184,360,5	script	Elena Volkova#171_rudus	4_F_ELENA,{
 	if (isbegin_quest(7859) == 1) {
 		cutin "162elena_01",2;
 		mes "[Elena Volkova]";
-		mes "The USU will manage somehow, go ahead and report back to Tes about the situation.";
+		mes "The USU will manage somehow, go ahead and report back to Tess about the situation.";
 		mes "In the meantime, I have to help out my team.";
 		close3;
 	}
@@ -3986,7 +3986,7 @@ sp_rudus,193,284,0	script	Rookie#171_rudus	4_M_ROOKIE,{
 		cutin "16loo_01",2;
 		mes "[Rookie]";
 		mes "Are you an adventurer?";
-		mes "Did Tes send you? If you want more information, you'll have to find it yourself.";
+		mes "Did Tess send you? If you want more information, you'll have to find it yourself.";
 		next;
 		mes "[Rookie]";
 		mes "Would you look at this place?";
@@ -4046,7 +4046,7 @@ sp_rudus,193,284,0	script	Rookie#171_rudus	4_M_ROOKIE,{
 		mes "What is it? Are we in a criminal camp?";
 		next;
 		mes "[Rookie]";
-		mes "No that's not it. If it was such a facility, Tes wouldn't have known about it.";
+		mes "No that's not it. If it was such a facility, Tess wouldn't have known about it.";
 		mes "Well, for now, you should just go in.";
 		next;
 		select("I hear suspicious sounds...");
@@ -4083,7 +4083,7 @@ sp_rudus,193,284,0	script	Rookie#171_rudus	4_M_ROOKIE,{
 		select("The monsters came out.");
 		mes "[Rookie]";
 		mes "The monsters!?";
-		mes "Let's report to Elena! Then, return to Cat on Bullet and report back to Tes!";
+		mes "Let's report to Elena! Then, return to Cat on Bullet and report back to Tess!";
 		next;
 		mes "[Rookie]";
 		mes "Do you think the monsters can get out from the small gap?";
@@ -4576,7 +4576,7 @@ OnTouch:
 		cloakoffnpc "Worker#171_rvs_4",getcharid(0);
 		cloakoffnpc "Worker#171_rvs_5",getcharid(0);
 		cloakoffnpc "Worker#171_rvs_1",getcharid(0);
-		cloakoffnpc "Tes#171_rvs_1",getcharid(0);
+		cloakoffnpc "Tess#171_rvs_1",getcharid(0);
 		cloakoffnpc "Kaya#171_rvs_1",getcharid(0);
 		cloakoffnpc "Aas#171_rvs_1",getcharid(0);
 		cloakoffnpc "Magenta#171_rvs_1",getcharid(0);
@@ -4761,7 +4761,7 @@ sp_cor,168,81,7	script	Advance Squad#171_rvs_1	4_F_REBELLION3,{
 		mes "Should we charge in?";
 		171_worker_talk(39,.@moc$);
 		next;
-		cloakoffnpc "Tes#171_rvs_1",getcharid(0);
+		cloakoffnpc "Tess#171_rvs_1",getcharid(0);
 		cloakoffnpc "Kaya#171_rvs_1",getcharid(0);
 		cloakoffnpc "Aas#171_rvs_1",getcharid(0);
 		cloakoffnpc "Magenta#171_rvs_1",getcharid(0);
@@ -4769,12 +4769,12 @@ sp_cor,168,81,7	script	Advance Squad#171_rvs_1	4_F_REBELLION3,{
 		cloakoffnpc "Tommy#171_rvs_1",getcharid(0);
 		cloakoffnpc "Goni#171_rvs_1",getcharid(0);
 		cutin "ep16_tes01",2;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Why would you charge in without orders?";
 		171_worker_talk(40,.@poor$);
 		171_worker_talk(41,.@cook$);
 		next;
-		select("Vice President! Tes!");
+		select("Vice President! Tess!");
 		cutin "",255;
 		mes "[Worker]";
 		mes "Why do you keep coming? Get out! Get out!";
@@ -4957,21 +4957,21 @@ sp_cor,165,79,1	script	Kaya#171_rvs_1	4_EP17_KAYA,{
 		171_worker_talk(68,.@cook$);
 		next;
 		cutin "ep16_tes01",2;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "I'll talk to them, let me try.";
 		171_worker_talk(69,.@old$);
 		next;
-		mes "[Tes]";
-		mes "Hello everyone. My name is Tes, I'm from the office of the President of Schwarzwald.";
+		mes "[Tess]";
+		mes "Hello everyone. My name is Tess, I'm from the office of the President of Schwarzwald.";
 		171_worker_talk(70,.@poor$);
 		171_worker_talk(71,.@moc$);
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Some time ago, the Rekenber's laboratories have been under investigation because of their illegal experiments.";
 		mes "We've been cooperating with the Vice President over here.";
 		npctalk "Okay, well there's nothing here, so go back!",.@man$,bc_self;
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "The Regenschirm lab, back at Rekenber, was involved with similar experiments and it caused a turmoil.";
 		mes "If you refuse to cooperate, you will be charged with illegal acts and your refusal to cooperate.";
 		171_worker_talk(72,.@poor$);
@@ -4994,7 +4994,7 @@ sp_cor,165,79,1	script	Kaya#171_rvs_1	4_EP17_KAYA,{
 		171_worker_talk(76,.@moc$);
 		next;
 		cutin "ep16_tes02",2;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Look around you. Even though you're having a hard time here, can you see any researcher trying to explain themselves?";
 		next;
 		cutin "",255;
@@ -5012,7 +5012,7 @@ sp_cor,165,79,1	script	Kaya#171_rvs_1	4_EP17_KAYA,{
 		171_worker_talk(79,.@moc$);
 		next;
 		cutin "ep16_tes01",2;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Hmmm... I won't be able to conclude this easily, let's take a moment to discuss.";
 		171_worker_talk(80,.@cook$);
 		completequest 17015;
@@ -5022,7 +5022,7 @@ sp_cor,165,79,1	script	Kaya#171_rvs_1	4_EP17_KAYA,{
 	if (isbegin_quest(17016) == 1) {
 		cutin "ep171_kaya01",2;
 		mes "[Kaya]";
-		mes "No matter how much I tried to persuade them, they didn't listen. It's not easy to change someone's mind. I should discuss it with Tes.";
+		mes "No matter how much I tried to persuade them, they didn't listen. It's not easy to change someone's mind. I should discuss it with Tess.";
 		close3;
 	}
 	end;
@@ -5033,10 +5033,10 @@ OnInit:
 	end;
 }
 
-sp_cor,166,81,7	script	Tes#171_rvs_1	4_M_PHILOFONTES,{
+sp_cor,166,81,7	script	Tess#171_rvs_1	4_M_PHILOFONTES,{
 	if (isbegin_quest(17015) == 1) {
 		cutin "ep16_tes01",2;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "The Vice President, Kaya Toss, is going to persuade them. Let's listen to him.";
 		close3;
 	}
@@ -5047,7 +5047,7 @@ sp_cor,166,81,7	script	Tes#171_rvs_1	4_M_PHILOFONTES,{
 		.@cook$ = "Worker#171_rvs_5";
 		.@man$ = "Worker#171_rvs_1";
 		cutin "ep16_tes01",2;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "I can't get through to them just with words.";
 		171_worker_talk(81,.@moc$);
 		next;
@@ -5057,7 +5057,7 @@ sp_cor,166,81,7	script	Tes#171_rvs_1	4_M_PHILOFONTES,{
 		171_worker_talk(82,.@old$);
 		next;
 		cutin "ep16_tes02",2;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Even so, we might have to. We split in two teams, one of them keeps them from pursuing, and the rest enter and keep investigating.";
 		171_worker_talk(83,.@poor$);
 		171_worker_talk(84,.@moc$);
@@ -5158,7 +5158,7 @@ sp_cor,166,81,7	script	Tes#171_rvs_1	4_M_PHILOFONTES,{
 		cloakonnpc "Kaya#171_rvs_1",getcharid(0);
 		cloakoffnpc "Kaya#171_rvs_2",getcharid(0);
 		cloakonnpc strnpcinfo(0),getcharid(0);
-		cloakoffnpc "Tes#171_rvs_2",getcharid(0);
+		cloakoffnpc "Tess#171_rvs_2",getcharid(0);
 		cloakonnpc "Worker#171_rvs_3",getcharid(0);
 		cloakonnpc "Worker#171_rvs_5",getcharid(0);
 		cloakonnpc "Worker#171_rvs_1",getcharid(0);
@@ -5282,11 +5282,11 @@ sp_cor,166,81,7	script	Tes#171_rvs_1	4_M_PHILOFONTES,{
 		mes "I'll move the people to a safe location.";
 		next;
 		cutin "ep16_tes01",2;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Let the rest of the people here look at where they went.";
 		171_worker_talk(113,.@man$);
 		next;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Some should stay here to watch out in case they come back, the rest of us will head to the <NAVI>[safe place]<INFO>sp_cor,122,141,0,101,0</INFO></NAVI>!";
 		completequest 17016;
 		setquest 17017;
@@ -5297,7 +5297,7 @@ sp_cor,166,81,7	script	Tes#171_rvs_1	4_M_PHILOFONTES,{
 		cloakonnpc "Tommy#171_rvs_2",getcharid(0);
 		cloakonnpc "Goni#171_rvs_2",getcharid(0);
 		cloakonnpc "Kaya#171_rvs_2",getcharid(0);
-		cloakonnpc "Tes#171_rvs_2",getcharid(0);
+		cloakonnpc "Tess#171_rvs_2",getcharid(0);
 		cloakonnpc "Aas#171_rvs_2",getcharid(0);
 		cloakonnpc "Worker#171_rvs_6",getcharid(0);
 		cloakonnpc "Worker#171_rvs_7",getcharid(0);
@@ -5332,7 +5332,7 @@ sp_cor,167,79,1	script	Advance Squad#171_rvs_2	4_F_REBELLION2,{
 	}
 	if (isbegin_quest(17016) == 1) {
 		mes "[Advance Squad]";
-		mes "I don't think this is going to work. What do you think Tes will say? The fight is still going on.";
+		mes "I don't think this is going to work. What do you think Tess will say? The fight is still going on.";
 		close;
 	}
 	mes "[Advance Squad]";
@@ -5346,7 +5346,7 @@ sp_cor,164,77,1	script	Aas#171_rvs_1	4_EP17_AS,{
 	if (isbegin_quest(17015) == 1)
 		mes "The Vice President is going to convince them.";
 	else
-		mes "Didn't Tes tell you to take action? If you aren't prepared, you should do that now.";
+		mes "Didn't Tess tell you to take action? If you aren't prepared, you should do that now.";
 	close3;
 
 OnInit:
@@ -5460,7 +5460,7 @@ sp_cor,164,82,5	duplicate(dummy_cloaked_npc)	Worker#171_rvs_10	4_M_DSTMANDEAD
 sp_cor,165,86,5	duplicate(dummy_cloaked_npc)	Elyumina#171_rvs	4_EP17_ELYUMINA
 sp_cor,163,87,5	duplicate(dummy_cloaked_npc)	Fool 1#171_rvs_1	3454
 sp_cor,166,88,5	duplicate(dummy_cloaked_npc)	Fool 2#171_rvs_2	3454
-sp_cor,159,68,7	duplicate(dummy_cloaked_npc)	Tes#171_rvs_2	4_M_PHILOFONTES
+sp_cor,159,68,7	duplicate(dummy_cloaked_npc)	Tess#171_rvs_2	4_M_PHILOFONTES
 sp_cor,160,70,7	duplicate(dummy_cloaked_npc)	Kaya#171_rvs_2	4_EP17_KAYA
 sp_cor,163,75,7	duplicate(dummy_cloaked_npc)	Aas#171_rvs_2	4_EP17_AS
 sp_cor,165,82,0	duplicate(dummy_cloaked_npc)	Goni#171_rvs_2	4_M_GONY
@@ -5469,10 +5469,10 @@ sp_cor,162,80,7	duplicate(dummy_cloaked_npc)	Magenta#171_rvs_2	4_M_GUNSLINGER2
 sp_cor,171,84,1	duplicate(dummy_cloaked_npc)	Tommy#171_rvs_2	4_M_GUNSLINGER2
 
 //= Cor Main Area
-sp_cor,122,141,5	script	Tes#171_cor_0	4_M_PHILOFONTES,{
+sp_cor,122,141,5	script	Tess#171_cor_0	4_M_PHILOFONTES,{
 	if (isbegin_quest(17017) == 0) {
 		cutin "ep16_tes01",0;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "This may be hard for you, but please investigate the entrance first.";
 		close3;
 	}
@@ -5480,7 +5480,7 @@ sp_cor,122,141,5	script	Tes#171_cor_0	4_M_PHILOFONTES,{
 		cloakonnpc "Aas#171_cor",getcharid(0);
 		cloakonnpc "Kaya Toss#171_cor",getcharid(0);
 		cutin "ep16_tes01",0;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Is everyone alright?";
 		next;
 		cutin "16lei_02",2;
@@ -5490,7 +5490,7 @@ sp_cor,122,141,5	script	Tes#171_cor_0	4_M_PHILOFONTES,{
 		npctalk "It's a mess, it's a total mess. You can't live without me.","Lazy#sp_cor",bc_self;
 		next;
 		cutin "ep16_tes01",0;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Can't you tell from what you can see? Help with the work if you are free, there's no time to explain.";
 		npctalk "If you arrived a little sooner, you'd have a hole on your tongue. You are quite lucky","",bc_self;
 		next;
@@ -5550,7 +5550,7 @@ sp_cor,122,141,5	script	Tes#171_cor_0	4_M_PHILOFONTES,{
 		npctalk "There is a nice song in the yard.","Worker#171_rvs_11",bc_self;
 		next;
 		cutin "ep16_tes01",2;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "It was a stupid thing to come and attack directly. What are they studying?";
 		unittalk getcharid(3),strcharinfo(0) + " : I'd rather say the combatants on both sides were wrong.";
 		next;
@@ -5576,7 +5576,7 @@ sp_cor,122,141,5	script	Tes#171_cor_0	4_M_PHILOFONTES,{
 		npctalk "Why are you only saying this now?","Worker#171_rvs_14",bc_self;
 		next;
 		cutin "ep16_tes02",2;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Do you trust what we've been saying now?";
 		next;
 		cutin "",255;
@@ -5630,12 +5630,12 @@ sp_cor,122,141,5	script	Tes#171_cor_0	4_M_PHILOFONTES,{
 	}
 	if (isbegin_quest(17018) == 1) {
 		cutin "ep16_tes01",2;
-		mes "[Tes]";
+		mes "[Tess]";
 		mes "Didn't you see <NAVI>[Aas]<INFO>sp_cor,135,147,0,101,0</INFO></NAVI> going with the Vice President? I'm worried about the wounded people.";
 		close3;
 	}
 	cutin "ep16_tes01",2;
-	mes "[Tes]";
+	mes "[Tess]";
 	mes "It will take some time to finish the investigation and gather all the data here.";
 	close3;
 
@@ -6489,7 +6489,7 @@ OnInit:
 	end;
 }
 
-// Interrogation - Rookie, Lazy, Elena, Goni, Tes, and Elyumina
+// Interrogation - Rookie, Lazy, Elena, Goni, Tess, and Elyumina
 sp_cor,136,210,7	script	Goni#rm171_1	4_M_GONY,{
 	switch (isbegin_quest(16358)) {
 	case 0:
@@ -6509,7 +6509,7 @@ sp_cor,136,210,7	script	Goni#rm171_1	4_M_GONY,{
 		cutin "16loo_01",2;
 		cloakoffnpcself( "Rookie#rm171_1" );
 		cloakoffnpcself( "Elena Volkova#rm171_2" );
-		cloakoffnpcself( "Philopontes#rm171_1" );
+		cloakoffnpcself( "Philopontess#rm171_1" );
 		mes "[Rookie]";
 		mes "Ah, you came early. I thought you'd come later after a break.";
 		mes "Mr. Lazy, please bring out the prisoner.";
@@ -6544,7 +6544,7 @@ sp_cor,136,210,7	script	Goni#rm171_1	4_M_GONY,{
 		if (isbegin_quest(16359) < 2) {
 			cloakoffnpcself( "Rookie#rm171_1" );
 			cloakoffnpcself( "Elena Volkova#rm171_2" );
-			cloakoffnpcself( "Philopontes#rm171_1" );
+			cloakoffnpcself( "Philopontess#rm171_1" );
 			cloakoffnpcself( "Lazy#rm171_1" );
 			cloakoffnpcself( "Elyumina#rm171_1" );
 		}
@@ -6765,7 +6765,7 @@ sp_cor,135,216,5	script	Rookie#rm171_1	4_M_ROOKIE,{
 		cloakonnpcself( "Elena Volkova#rm171_2" );
 		cloakonnpcself( "Lazy#rm171_1" );
 		cloakonnpcself( "Elyumina#rm171_2" );
-		cloakonnpcself( "Philopontes#rm171_1" );
+		cloakonnpcself( "Philopontess#rm171_1" );
 		cutin "",255;
 		end;
 	case 2:
@@ -8352,7 +8352,7 @@ OnInit:
 	cloakonnpc();
 	cloakonnpc "Lazy#rm171_1";
 	cloakonnpc "Elyumina#rm171_1";
-	cloakonnpc "Philopontes#rm171_1";
+	cloakonnpc "Philopontess#rm171_1";
 	end;
 }
 
@@ -8376,9 +8376,9 @@ sp_cor,140,213,3	script	Elyumina#rm171_1	4_EP17_ELYUMINA,{
 
 sp_cor,136,217,3	duplicate(dummy_cloaked_npc)	Elyumina#rm171_2	4_EP17_ELYUMINA
 
-sp_cor,138,220,3	script	Philopontes#rm171_1	4_M_PHILOFONTES,{
+sp_cor,138,220,3	script	Philopontess#rm171_1	4_M_PHILOFONTES,{
 	cutin "ep16_tes01",1;
-	mes "[Tes]";
+	mes "[Tess]";
 	mes "Since this is an important interrogation, there should be as many government agents present as the others, to prevent miscommunication later.";
 	npctalk "Lazy: Philopon Woman, you're so thorough.", "Lazy#rm171_1", bc_self;
 	close3;

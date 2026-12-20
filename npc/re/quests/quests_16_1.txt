@@ -13538,11 +13538,11 @@ prt_cas,84,225,4	script	Levuiere Wigner#ep16wig01	4_EP16_LOUVIERE,{
 	close;
 }
 
-prt_cas,76,236,3	script	Bagette Teeblack#ep16_1	4_M_ALCHE_D,{
-	mes "[Bagette Teeblack]";
+prt_cas,76,236,3	script	Bazett Teablack#ep16_1	4_M_ALCHE_D,{
+	mes "[Bazett Teablack]";
 	mes "I have a lot of study to do... I feel terrible to be dragged to a banquet like this.";
 	next;
-	mes "[Bagette Teeblack]";
+	mes "[Bazett Teablack]";
 	mes "I wonder if Theodor is handling the work well by himself.";
 	close;
 }
