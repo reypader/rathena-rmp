@@ -4996,7 +4996,7 @@ rachel,116,200,5	script	Niren#sms01	4_F_MADAME,{
 		next;
 		cutin "ra_gwoman.bmp",0;
 		mes "[Niren]";
-		mes "Are we sure about the involvement of the Youth Amal Vice-Chancellor?";
+		mes "Are we sure about the involvement of Vice-Chancellor Yus Amal?";
 		next;
 		cutin "ep18_miriam_01.png",1;
 		mes "[Miriam]";
@@ -5013,7 +5013,7 @@ rachel,116,200,5	script	Niren#sms01	4_F_MADAME,{
 		select( "Because I even witnessed it." );
 		cutin "ra_gwoman.bmp",0;
 		mes "[Niren]";
-		mes "One thing that's troubling is that the Vice-Chancellor of Youth Amal wouldn't be unaware of the value of the Ymir's Heart Fragment. Simply causing conflict by infiltrating the organization wouldn't have been enough to easily betray it...";
+		mes "One thing that's troubling is that Vice-Chancellor Yus Amal wouldn't be unaware of the value of the Ymir's Heart Fragment. Simply causing conflict by infiltrating the organization wouldn't have been enough to easily betray it...";
 		next;
 		cutin "ep18_suad_01.png",2;
 		mes "[Suad]";
@@ -5324,7 +5324,7 @@ oz_dun01,225,119,3	script(CLOAKED)	Maram#c12_01	4_EP18_MARAM,{
 		cutin "ep18_maram_01.png",2;
 		next;
 		mes "[Maram]";
-		mes "Due to Priest Yus rampage, Suad was kind of forced to escort him away.";
+		mes "Due to Priest Yus's rampage, Suad was kind of forced to escort him away.";
 		mes "They said they'll discuss the details at the temple.";
 		next;
 		mes "[Maram]";
@@ -5411,7 +5411,7 @@ ra_temin,254,117,5	script(CLOAKED)	Miriam#c12_02	4_EP18_MIRIAM,{
 		cutin "ra_gwoman.bmp",2;
 		mes "[Niren]";
 		mes "You really have no shame.";
-		mes "I never imagined Youth would do such a thing.";
+		mes "I never imagined Yus would do such a thing.";
 		next;
 		mes "[Niren]";
 		mes "Do you remember he used to be the leader of the hardliners?";
@@ -5427,7 +5427,7 @@ ra_temin,254,117,5	script(CLOAKED)	Miriam#c12_02	4_EP18_MIRIAM,{
 		mes "That's not the will of the gods.";
 		next;
 		mes "[Niren]";
-		mes "Youth has violated taboo.";
+		mes "Yus has violated taboo.";
 		mes "Daring to call oneself a servant of the gods and trying to take the gods as one's own.";
 		next;
 		mes "[Niren]";
@@ -5457,7 +5457,7 @@ ra_temin,254,117,5	script(CLOAKED)	Miriam#c12_02	4_EP18_MIRIAM,{
 		mes "[Niren]";
 		mes "Oh, we were discussing without even realizing that the adventurer had arrived.";
 		mes "What about your investigation?";
-		mes "It's about the remnants of that blasphemous thing found in Youth's mansion.";
+		mes "It's about the remnants of that blasphemous thing found in Yus's mansion.";
 		next;
 		cutin "ep18_miriam_01.png",0;
 		mes "[Miriam]";
@@ -5554,7 +5554,7 @@ ra_temin,258,117,3	script(CLOAKED)	Elly's Figure#c12_02	4_EP17_TABLET,{
 		next;
 		cutin "ep18_suad_03.png",0;
 		mes "[Suad]";
-		mes "I understand well that Yuseh got caught up in the illusion's ploy and tried to summon a goddess but ended up self-destructing.";
+		mes "I understand well that Yus got caught up in the illusion's ploy and tried to summon a goddess but ended up self-destructing.";
 		mes "But what about the illusion? Where did Bagot and the heart go?";
 		next;
 		cutin "ep18_suad_01.png",0;
@@ -5756,7 +5756,7 @@ ra_temin,258,117,3	script(CLOAKED)	Elly's Figure#c12_02	4_EP17_TABLET,{
 		next;
 		cutin "ep18_maram_01.png",2;
 		mes "[Maram]";
-		mes "Then shall I go and listen to Miriam and Yuse's story together?";
+		mes "Then shall I go and listen to Miriam and Yus's story together?";
 		mes "I want to help find Ymir's heart fragment.";
 		next;
 		cutin "ra_gwoman.bmp",2;
@@ -5767,7 +5767,7 @@ ra_temin,258,117,3	script(CLOAKED)	Elly's Figure#c12_02	4_EP17_TABLET,{
 		mes "[Niren]";
 		mes "Prayers are always directed towards God,";
 		mes "to support those who make wishes ...";
-		mes "But what did Yuse pray for?";
+		mes "But what did Yus pray for?";
 		next;
 		mes "[Niren]";
 		mes "At the end of that prayer is only downfall.";
@@ -5791,7 +5791,7 @@ ra_temin,254,114,7	script(CLOAKED)	Suad#c12last	4_EP18_SUAD,{
 }
 
 ra_temin,258,114,3	script(CLOAKED)	Niren#c12last	4_F_RACHOLD,{
-	npctalk "I didn't expect Youth to be like that...", "Niren#c12last", bc_self;
+	npctalk "I didn't expect Yus to be like that...", "Niren#c12last", bc_self;
 	end;
 }
 
