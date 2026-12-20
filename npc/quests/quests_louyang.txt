@@ -3163,7 +3163,7 @@ lou_in02,123,39,4	script	Poison King#lou	824,{
 			mes "Did something happen to him?";
 			mes "I've been worried since he hasn't come to visit me since you last came to speak with me.";
 			next;
-			if (countitem(678) > 1) {
+			if (countitem(678) > 0) { // metaling: upstream wants 2 but takes 1
 				if (select("Give him Poison Bottle.:Cancel and go to 'Song Zhi Du.'") == 1) {
 					delitem 678,1; //Poison_Bottle
 					mes "[Nagash Arses]";
@@ -3201,7 +3201,7 @@ lou_in02,123,39,4	script	Poison King#lou	824,{
 					mes "Will you excuse";
 					mes "me for a second...?";
 					set ch_poison,15;
-					changequest 11077,11078;
+					changequest 11076,11078; // metaling: upstream has 11077, which is only given on the poisoning path
 					close;
 				}
 				mes "["+strcharinfo(0)+"]";
