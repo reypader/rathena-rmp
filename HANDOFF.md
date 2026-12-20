@@ -7,10 +7,7 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
 Rule, by the user (2026-12-19): every parked decision is kept in this file. Add it here when it is parked; when it
 is settled, remove it here and record the outcome with the details below.
 
-- **Academy quiz:** `academy.txt` 6880/6885 "Happening" gives Thief two points and Archer none. Give one to Archer?
 - **"Memory Record":** change the two DB names (6757, 6824) or about 107 lines of dialog? See "Memory Record, parked".
-- **Quest text against quest data:** quest 7538 names other monsters than `quest_db` wants (`mission_main.txt` 374);
-  `quests_louyang.txt` 3166 needs 2 Poison Bottles but takes 1.
 
 The "Parked in wave N" lists in step 2 have the line numbers and the smaller items.
 
@@ -189,6 +186,13 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
   Memory Record", look like translation errors themselves, and quest titles in `quest_db` say "Memory
   Record". Left as written. Decide with the user whether to fix the two DB names in place (step 1
   rule: real errors only) or apply them to the dialog.
+- **Quest data fixed 2026-12-20 (user's go-ahead):**
+  - Quest 7538 (Nidabehl Challenge 2) now counts Heavy Metaling and Cobalt Mineral, as in the dialog, the Korean client text
+    and the Nidabehl spawns. It had Skeleton General and Am Mut, copied from 7535.
+  - Poison King (`quests_louyang.txt`, Nagash Arses): needs 1 Poison Bottle, the one he takes (was 2). His step also swapped
+    quest 11077, but the player holds 11076 there, so the quest log stayed stuck from then on. Characters already past it
+    keep the old log entry; the quest itself runs on `ch_poison`.
+  - Academy quiz (`academy.txt` 6880/6885, Thief gets two points, Archer none): left as it is (user's decision).
 - **Quest titles and last names, settled 2026-12-20 (user's go-ahead):** 92 titles in `db/re/quest_db.yml` now use the names
   from the dialog and DBs, each with `# metaling: upstream has`. Besides the parked ones: "Lope & Euridi" (was Ropewa &
   Yuridi; "wa" is Korean for "and"), the Mora missing persons (as on their remains NPCs), Daora, Atnad, Verkhasel, Karacas
@@ -443,12 +447,9 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
   - Garbled: `quests_malangdo.txt` 1561-1562 "only the harvest of fussy"; `monster_race.txt` 2244-2245 (Ei'felle,
     "physical development."); `lvl4_weapon_quest.txt` 1964-1965. Raw CP949 bytes at `quests_malangdo.txt` 813 and
     the "Tip !!" lines near 9645 and 9691.
-  - `mission_main.txt` 374: quest 7538's text names "Heavy Metaling and Cobalt Mineral", but `quest_db` wants
-    Skeleton General and Am Mut.
   - "Meoneonuncle" (`cities/malaya.txt`) may be the Manananggal. "Dragon Teeth" (`magic_books.txt` 677) is item
     7266 "Denture from Dragon Mask". Both left.
   - Bakonawa Lake spawns mob 2328 (DB "Drum") as "Caldron".
-  - `quests_louyang.txt` 3166 needs 2 Poison Bottles but takes 1. Possibly deliberate.
 - **Parked in wave 7:**
   - Garbled or cut off: `quests_lighthalzen.txt` 486-488 (the start of Fishbone's sentence is missing),
     927-929 "you find a key / Key inside the box. You / to keep this Yellow Key" and 4908 "your brother's
