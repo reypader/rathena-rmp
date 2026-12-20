@@ -110,7 +110,7 @@ repo root. Generated files go in `work/` (gitignored).
   - Check a short `old` against the whole word: "aswel" → "as well" inside "aswell" gives "as welll".
 - **Settled in wave 6 (2026-12-18):**
   - A **wrong or misspelled DB name** is fixed in place for mobs too (3750 "Matte Drainliar"), and for an
-    item whose AegisName shows what was meant (6010 "Pickaxe", was "Hoe"). (User decision.)
+    item whose AegisName shows what was meant (6010 "Pickaxe", was "Hoe"; 6757 "Memory Record", was "The Memory Recorder"). (User decision.)
   - **Ghost Palace** keeps its own spawn names ("Cursed Gatekeeper", "Broken Promise"...). (User decision.)
   - An adverb "everyday" becomes "every day".
   - "Gigantes" (not Giantes), "Celena" (Gunslinger guild leader, not Selena), "Calberine", "Briashen",

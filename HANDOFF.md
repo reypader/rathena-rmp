@@ -7,7 +7,7 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
 Rule, by the user (2026-12-19): every parked decision is kept in this file. Add it here when it is parked; when it
 is settled, remove it here and record the outcome with the details below.
 
-- **"Memory Record":** change the two DB names (6757, 6824) or about 107 lines of dialog? See "Memory Record, parked".
+None at the moment.
 
 The "Parked in wave N" lists in step 2 have the line numbers and the smaller items.
 
@@ -181,11 +181,9 @@ The "Parked in wave N" lists in step 2 have the line numbers and the smaller ite
   times, and Rookie "Lucky" about 17 times; both look like deliberate aliases. The Schwarzwald spellings
   ("Schwaltzvalt", "Schwartz") in `quests_16_2` were left as written; only `quests_17_1` 3086 "Schwartz
   Republic" was changed. The `quest_db` title of 7701 now says Ymir like the dialog.
-- **Memory Record, parked (wave 1):** `quests_15_1`/`15_2` say "Memory Record(s)" about 107 times,
-  including item requests. The DB names, 6757 "The Memory Recorder" and 6824 "Experimental Dong
-  Memory Record", look like translation errors themselves, and quest titles in `quest_db` say "Memory
-  Record". Left as written. Decide with the user whether to fix the two DB names in place (step 1
-  rule: real errors only) or apply them to the dialog.
+- **Memory Record, settled 2026-12-20 (user's decision):** the item DB names were translation errors and now match the dialog:
+  6757 "Memory Record" (was The Memory Recorder) and 6824 "Laboratory Memory Record" (was Experimental Dong Memory Record).
+  Client item names rebuilt and installed (backup `translation_kit/out/itemInfo_true.before_memory_record.lub`).
 - **Quest data fixed 2026-12-20 (user's go-ahead):**
   - Quest 7538 (Nidabehl Challenge 2) now counts Heavy Metaling and Cobalt Mineral, as in the dialog, the Korean client text
     and the Nidabehl spawns. It had Skeleton General and Am Mut, copied from 7535.
