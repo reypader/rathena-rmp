@@ -1,0 +1,10 @@
+# Built or fetched: recreated by setup.sh and build_all.sh (see README.md)
+bin/
+bin50/
+cache/
+grf_src/
+forced/
+out/
+__pycache__/
+# Machine-specific settings (copy client.conf.example)
+client.conf

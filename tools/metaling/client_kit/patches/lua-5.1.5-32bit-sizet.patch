@@ -1,0 +1,37 @@
+--- a/lua-5.1.5/src/ldump.c	2007-12-27 21:02:25.000000000 +0800
++++ b/lua-5.1.5/src/ldump.c	2026-12-08 18:30:45.857790607 +0800
+@@ -62,12 +62,12 @@
+ {
+  if (s==NULL || getstr(s)==NULL)
+  {
+-  size_t size=0;
++  unsigned int size=0;
+   DumpVar(size,D);
+  }
+  else
+  {
+-  size_t size=s->tsv.len+1;		/* include trailing '\0' */
++  unsigned int size=(unsigned int)(s->tsv.len+1);		/* include trailing '\0' */
+   DumpVar(size,D);
+   DumpBlock(getstr(s),size,D);
+  }
+--- a/lua-5.1.5/src/lundump.c	2008-04-05 03:51:41.000000000 +0800
++++ b/lua-5.1.5/src/lundump.c	2026-12-08 18:30:45.869399579 +0800
+@@ -75,7 +75,7 @@
+ 
+ static TString* LoadString(LoadState* S)
+ {
+- size_t size;
++ unsigned int size;
+  LoadVar(S,size);
+  if (size==0)
+   return NULL;
+@@ -220,7 +220,7 @@
+  *h++=(char)LUAC_FORMAT;
+  *h++=(char)*(char*)&x;				/* endianness */
+  *h++=(char)sizeof(int);
+- *h++=(char)sizeof(size_t);
++ *h++=(char)sizeof(unsigned int);
+  *h++=(char)sizeof(Instruction);
+  *h++=(char)sizeof(lua_Number);
+  *h++=(char)(((lua_Number)0.5)==0);		/* is lua_Number integral? */

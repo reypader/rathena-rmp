@@ -1,0 +1,52 @@
+--- a/lua-5.0.3/src/ldump.c	2003-02-12 07:52:12.000000000 +0800
++++ b/lua-5.0.3/src/ldump.c	2026-12-08 18:43:43.188752257 +0800
+@@ -44,7 +44,8 @@
+ 
+ static void DumpSize(size_t x, DumpState* D)
+ {
+- DumpBlock(&x,sizeof(x),D);
++ unsigned int y=(unsigned int)x;
++ DumpBlock(&y,sizeof(y),D);
+ }
+ 
+ static void DumpNumber(lua_Number x, DumpState* D)
+@@ -145,7 +146,7 @@
+  DumpByte(VERSION,D);
+  DumpByte(luaU_endianness(),D);
+  DumpByte(sizeof(int),D);
+- DumpByte(sizeof(size_t),D);
++ DumpByte(sizeof(unsigned int),D);
+  DumpByte(sizeof(Instruction),D);
+  DumpByte(SIZE_OP,D);
+  DumpByte(SIZE_A,D);
+--- a/lua-5.0.3/src/lundump.c	2003-04-08 04:34:20.000000000 +0800
++++ b/lua-5.0.3/src/lundump.c	2026-12-08 18:43:43.189076126 +0800
+@@ -83,7 +83,7 @@
+ 
+ static size_t LoadSize (LoadState* S)
+ {
+- size_t x;
++ unsigned int x;
+  LoadBlock(S,&x,sizeof(x));
+  return x;
+ }
+@@ -239,7 +239,7 @@
+ 	S->name,V(version),V(VERSION0));
+  S->swap=(luaU_endianness()!=LoadByte(S));	/* need to swap bytes? */
+  TESTSIZE(sizeof(int),"int");
+- TESTSIZE(sizeof(size_t), "size_t");
++ TESTSIZE(sizeof(unsigned int), "size_t");
+  TESTSIZE(sizeof(Instruction), "Instruction");
+  TESTSIZE(SIZE_OP, "OP");
+  TESTSIZE(SIZE_A, "A");
+--- a/lua-5.0.3/src/llimits.h	2003-02-21 03:33:23.000000000 +0800
++++ b/lua-5.0.3/src/llimits.h	2026-12-08 18:44:17.338303986 +0800
+@@ -114,7 +114,7 @@
+ ** type for virtual-machine instructions
+ ** must be an unsigned with (at least) 4 bytes (see details in lopcodes.h)
+ */
+-typedef unsigned long Instruction;
++typedef unsigned int Instruction;
+ 
+ 
+ /* maximum depth for calls (unsigned short) */
