@@ -16,6 +16,9 @@ import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import npcscan  # noqa: E402
+
 ROOT = os.getcwd()
 HERE = os.path.dirname(os.path.abspath(__file__))
 WORK = os.path.join(HERE, 'work')
@@ -24,9 +27,7 @@ CLIENT = sys.argv[1] if len(sys.argv) > 1 else \
 
 HDR = re.compile(r'^([a-z0-9_@\-]+),(\d+),(\d+)(?:,\d+)?\t(script|shop|cashshop|itemshop|pointshop|marketshop|'
                  r'duplicate\([^)]*\)|warp\d?)\t([^\t]+)')
-FLOATING = re.compile(r'^(-|function)\t|^\S+\t(script|function)\t')
 QCMD = re.compile(r'\b(setquest|changequest|completequest|erasequest|checkquest|isbegin_quest)\b\s*\(?\s*([^;]*)')
-ENDCMD = re.compile(r'\b(changequest|completequest|erasequest)\b\s*\(?\s*(\d{3,})\b(?!\s*[+*-])')
 LITERAL = re.compile(r'(?<![\w.$@])(\d{3,})(?![\w+*-])')
 
 
@@ -56,19 +57,13 @@ def read_quest_db():
 def scan_scripts(files):
     npcs = collections.defaultdict(list)            # map -> [(x, y, name)]
     uses = collections.defaultdict(set)             # quest -> {file}
-    enders = collections.defaultdict(set)           # quest -> {(map, x, y, name) or 'floating'}
     var_cmds, nav, navi = collections.Counter(), collections.Counter(), collections.Counter()
     for f in files:
-        cur = None
         for line in open(os.path.join(ROOT, f), encoding='utf-8', errors='replace'):
             m = HDR.match(line)
             if m:
                 npcs[m.group(1)].append((int(m.group(2)), int(m.group(3)), m.group(5)))
-                cur = (m.group(1), int(m.group(2)), int(m.group(3)), m.group(5)) \
-                    if not m.group(4).startswith('warp') else None
                 continue
-            if FLOATING.match(line):
-                cur = 'floating'
             code = line.split('//')[0]
             if 'navigateto' in code:
                 nav[f] += 1
@@ -83,9 +78,7 @@ def scan_scripts(files):
                     var_cmds[f] += 1
                 for n in (nums if m.group(1) == 'changequest' else nums[:1]):
                     uses[int(n)].add(f)
-            for m in ENDCMD.finditer(code):
-                enders[int(m.group(2))].add(cur or 'floating')
-    return npcs, uses, enders, var_cmds, nav, navi
+    return npcs, uses, var_cmds, nav, navi
 
 
 def read_client(path):
@@ -120,7 +113,8 @@ def check_target(npcs, mp, x, y):
 def main():
     files = loaded_files()
     qdb = read_quest_db()
-    npcs, uses, enders, var_cmds, nav, navi = scan_scripts(files)
+    npcs, uses, var_cmds, nav, navi = scan_scripts(files)
+    _, enders = npcscan.scan(ROOT, files)
     client = read_client(CLIENT)
     os.makedirs(WORK, exist_ok=True)
 
@@ -144,13 +138,10 @@ def main():
                 stats['link target: ' + res.split(' cells')[0].replace('from', '').strip()
                       if 'cells' not in res else 'link target: over 5 cells from any NPC'] += 1
                 notes.append(f'{mp},{x},{y}: {res}')
-        e = enders.get(q, set())
-        placed = sorted(x for x in e if x != 'floating')
-        ender = '' if not e else ('; '.join(f'{m},{x},{y} {n}' for m, x, y, n in placed) +
-                                 (' +floating' if 'floating' in e else ''))
+        e = enders.get(q, [])
+        ender = '; '.join(f'{n.map},{n.x},{n.y} {n.name}' + (' (invisible)' if n.invisible else '') for n in e)
         if kind == 'step' and state == 'no link':
-            stats['unlinked step ender: ' + ('none' if not e else 'one placed NPC' if len(e) == 1 and placed
-                                             else 'floating only' if not placed else 'several')] += 1
+            stats['unlinked step ender: ' + ('none' if not e else 'one placed NPC' if len(e) == 1 else 'several')] += 1
         for f in uses[q]:
             by_file[f][(kind, state)] += 1
         rows.append((q, qdb[q]['title'], state, kind, 'Y' if qdb[q]['targets'] else '',

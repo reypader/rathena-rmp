@@ -6,8 +6,9 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
 - **Step 2 (proofreading and names) is finished** except for the user's in-game checks and the client scan, both listed
   under step 2. NPC names, quest titles, the last item names and two quest data errors were settled on 2026-12-20; the
   outcomes are under "Open" in step 2.
-- **Now: milestone step 4, quest guidance, assessment done 2026-12-21** (see "Step 4" below). The user chose to
-  look at it before step 3. Step 3 (easier dialog navigation) is not started. The approach proposed for it: survey how
+- **Now: milestone step 4, quest guidance.** Assessment done, and the Port Malaya pilot was built and installed on
+  2026-12-21 (see "Step 4"). **Waiting for the user's in-game check of the pilot** before other regions follow. Step 3
+  (easier dialog navigation) is not started; the user chose step 4 first. The approach proposed for step 3: survey how
   the scripts handle menus, `next` and `close`, agree on rules, then pilot one small file. The rule in `CLAUDE.md`
   comes first: an early close must never skip a variable or item change that a later step needs.
 - **Pushed:** everything up to this handoff went to `origin/metaling` on 2026-12-20 at the user's request. Later commits
@@ -28,9 +29,7 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
 Rule, by the user (2026-12-19): every parked decision is kept in this file. Add it here when it is parked; when it
 is settled, remove it here and record the outcome with the details below.
 
-- **Step 4, how to add the missing guidance** (asked 2026-12-21). Options and numbers are under "Step 4: Proposed".
-  The user agreed to the Malaya pilot of option 1, after a look at "finding" quests: how much to give away for hidden
-  objects is still open.
+None at the moment.
 
 The "Parked in wave N" lists in step 2 have the line numbers and the smaller items.
 
@@ -75,15 +74,39 @@ that ends the step and link problems), `files.tsv` (per script) and `no_quest_lo
   which nothing tells the player beforehand. If one NPC ends the step, `assess.py` picks it, even when it is a hidden object,
   so generated links would give away the exact spot.
 
-## Proposed (waiting for the user)
-1. **Client quest window links** for the 1,666 steps with one ending NPC: append a `<NAVI>` link to that NPC to the
-   English description, through `translation_kit/overrides/`, generated from `quests.tsv`. No script or quest state
-   changes. Pilot one region first and click the links in game: the `<INFO>map,x,y,0,101,0</INFO>` format is copied
-   from the existing links, and the navigation window's NPC names come from the Korean `navi_*_krpri.lub`.
-2. **`navigateto` for the older quests without a quest log,** added after the line that sends the player on, file by
-   file and by hand (it changes no state). Optionally later: give the big ones quest log entries (new quest IDs plus
-   client text), which is much more work.
-3. Fix the three missing quest IDs (3465, 14577, 14578) in `quest_db` and the client.
+## Decisions (user, 2026-12-21)
+- Guidance goes into the **client quest window** first: links to where each step is done, generated from reviewed guide
+  files. `navigateto` for older quests without a quest log comes later.
+- **Hidden objects are linked like NPCs** (maps are large, cluttered and full of monsters). Each link also carries an
+  area in words, in case the user reverts that (`gen_client.py --no-hidden-links`).
+- Invisible click objects get the **sparkle** when approached during their step, and **hidden requirements** are
+  written into the quest text.
+- Rules and the per-region workflow: `tools/metaling/questnav/README.md`.
+
+## Pilot: Port Malaya (2026-12-21)
+- `tools/metaling/questnav/guides/malaya.tsv`: 117 quest IDs from `quests_malaya.txt`, 100 of them now carry guide lines
+  in the quest window (verbs such as "Talk to:", "Report to:", "Search:", plus "Requires:" and "Note:" lines in dark
+  green, `^1d6b3a`). The other 17 are cooldown markers, "delivered" markers, or already had links.
+- Server: the Hospital Door and the Bushes (Nurse quest) and Totoy's Drawer (Secret in the Woods) sparkle during their
+  steps. The map server loads cleanly.
+- Client: `translation_kit/forced/OngoingQuestInfoList_True.lua` and `OngoingQuestInfoList.lua` (generated), rebuilt and
+  installed. Only those two `.lub` files changed; no original string was lost. Backup:
+  `translation_kit/out/before_questnav_malaya/`.
+- **In-game check for the user:**
+  - Open the quest window on a Malaya quest. The green lines appear under the description, and clicking a link starts
+    navigation, also to another map (e.g. the Lost Child in Baryo Mahiwaga) and to an invisible target (the Bushes,
+    a Black Bamboo). The navigation window may show Korean names: that data is still untranslated.
+  - Is the text readable and not too long? Imelda's materials quest (7366) has the longest lines.
+  - The sparkle: `@set malaya_bang 13`, then walk near the Bushes at `malaya 53 68`; `@set malaya_buwaya 3`, then
+    `@warp ma_in01 44 102` for the drawer. Reset the variables afterwards.
+- Not done in the pilot: walk-in triggers get no sparkle (the link leads onto them). The pilot only covers quests that
+  have a quest log entry.
+
+## Still open from the assessment
+- Fix the three quest IDs missing from `quest_db` (3465, 14577, 14578) in `quest_db` and the client.
+- `navigateto` (or a quest log) for the 115 older quest files without one.
+- Kill and item requirements in `Targets` (379 of 2,972 steps have them).
+- Existing client links that look wrong (`quests_13_1` Keshibien, Moscovia, Monster Society 8664).
 
 # Step 2: proofreading NPC dialog (typos and names)
 

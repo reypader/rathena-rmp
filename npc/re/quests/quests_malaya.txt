@@ -4295,7 +4295,7 @@ OnInit:
 	end;
 }
 
-ma_in01,44,105,3	script	Drawer#buwaya	844,{
+ma_in01,44,105,3	script	Drawer#buwaya	844,2,2,{ // metaling: touch area for the sparkle below
 	if (malaya_buwaya == 3) {
 		mes "- You look for the Green Potion in Totoy's drawer. -";
 		next;
@@ -4311,6 +4311,10 @@ ma_in01,44,105,3	script	Drawer#buwaya	844,{
 		mes "Does this mean I have to get the potion myself? That Totoy is really a troublemaker.";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while the quest needs the drawer
+	if (malaya_buwaya == 3)
+		specialeffect EF_LEVEL99_4;
 	end;
 }
 
@@ -7522,7 +7526,7 @@ ma_dun01,152,23,4	script	Suspicious Wooden Stick::MalayaStick0	858,{
 	}
 }
 
-malaya,48,76,4	script	Hospital Door#ma_n1	844,{
+malaya,48,76,4	script	Hospital Door#ma_n1	844,3,3,{ // metaling: touch area for the sparkle below
 	if (malaya_bang == 3) {
 		mes "Pushed hard on the door, but it won't open.";
 		mes "It doesn't feel like it's locked or stuck, but encased by a layer of something.";
@@ -7555,6 +7559,11 @@ malaya,48,76,4	script	Hospital Door#ma_n1	844,{
 		mes "The hospital door seems to be closed.";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while a quest step needs the door, as Thanatos Tower does
+	if (malaya_bang == 3 || malaya_bang == 11)
+		specialeffect EF_LEVEL99_4;
+	end;
 }
 
 malaya,64,78,4	script	Village Woman#mab	583,{
@@ -7776,7 +7785,7 @@ malaya,210,200,5	script	Dr. Boon#ma	865,{
 	}
 }
 
-malaya,53,68,4	script	Bushes#ma	844,{
+malaya,53,68,4	script	Bushes#ma	844,3,3,{ // metaling: touch area for the sparkle below
 	if (malaya_bang < 13) {
 		mes "It's just a bush.";
 		mes "A sweet scent of wood rises when shaken.";
@@ -7882,6 +7891,11 @@ malaya,53,68,4	script	Bushes#ma	844,{
 		mes "Think the child's gone home now.";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while the quest needs the bushes
+	if (malaya_bang == 13)
+		specialeffect EF_LEVEL99_4;
+	end;
 }
 
 -	script	Suspicious Wooden Stick::MalayaStick	-1,{
