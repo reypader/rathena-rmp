@@ -7,9 +7,8 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   under step 2. NPC names, quest titles, the last item names and two quest data errors were settled on 2026-12-20; the
   outcomes are under "Open" in step 2.
 - **The client kit moved into this repo (2026-12-21):** `tools/metaling/client_kit/` (its `README.md`). A clean clone
-  plus a fresh client reproduces the installed client; details in "Client kit move" below. **Waiting on the user:**
-  install the relocated build once (only the source names inside the `.lub` files change), and whether the old
-  `translation_kit/` in the game folder can go.
+  plus a fresh client reproduces the installed client; details in "Client kit move" below. The relocated build is
+  installed and the old `translation_kit/` is deleted (user, 2026-12-21).
 - **Milestone step 4, quest guidance, run in agent waves.** Malaya and Lasagna were done by hand, wave 1 (Dewata,
   Louyang, Brasilis) by 3 Sonnet agents, all installed on 2026-12-21. The user checked the Malaya links in game: they
   work. **After the kit move: run wave 2** following `tools/metaling/questnav/README.md` ("One wave"); see "Step 4: next" below.
@@ -54,10 +53,11 @@ files as they were), then the changes.
   `.lub` files differ only in the source name (same header and bytecode). In between, every generated input
   (`forced/*`, the merged `out/*.lua`, `out/grf/skill*.lub`) was byte-identical to the old kit's, except CR line
   endings in three `funcs/` files (the repo stores LF; the bytecode is the same).
-- **Next install:** `install.py --check` reports those 14 files as "differs only in its source name" until the
-  relocated build is installed once. Installing them changes nothing the client uses.
-- The old `translation_kit/` stays in the game folder (with its `out/` backups and history) until the user agrees it
-  can go. `SystemEN/CLAUDE.md` and `SystemEN/HANDOFF.md` there now point here.
+- **Installed 2026-12-21** (user's go-ahead): the 14 files, so the game matches the repo build exactly
+  (`install.py --check`: nothing to install). Previous copies: `tools/metaling/client_kit/out/installed_before/2026-12-21_193306/`.
+- **The old `translation_kit/` was deleted** (user, 2026-12-21), with its `out/` backups. Every `translation_kit/out/...`
+  backup named elsewhere in this file is gone; `new.grf.bak*` in the game folder remain. `SystemEN/CLAUDE.md` and
+  `SystemEN/HANDOFF.md` there are history and point here.
 
 # Parked decisions (need the user)
 

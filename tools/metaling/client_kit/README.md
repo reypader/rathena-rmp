@@ -5,8 +5,8 @@ and the patched `new.grf`. Its inputs are this folder, the rAthena data in this 
 guides), ROenglishRE's text at a pinned commit, and the client's own files. Nothing here is copied from the game by
 hand, so a fresh client can be brought to the same state with three commands.
 
-Until 2026-12-21 the kit lived in the game folder as `translation_kit/`, which is not in git. That copy is kept, with
-its build history in `out/` and the notes in the game folder's `SystemEN/HANDOFF.md`, until the user agrees it can go.
+Until 2026-12-21 the kit lived in the game folder as `translation_kit/`, which is not in git (deleted after the move).
+Its history is in the game folder's `SystemEN/HANDOFF.md`.
 
 ## From a fresh client
 Needs bash, git, curl, gcc, make, python3 (with PyYAML for `mkref.py`) and iconv.

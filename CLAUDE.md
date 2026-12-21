@@ -55,8 +55,8 @@ Game folder: `/run/media/charchar/internal_1tb_a/games/metaling/`. It is not a g
 - Item names (`db/re/item_db_*.yml` `Name`) and skill names (`db/re/skill_db.yml` `Description`) are generated into
   the client from this repo; quest window guidance from `tools/metaling/questnav/guides/`. After changing any of them,
   run `build_all.sh` and install.
-- The old kit, `translation_kit/` in the game folder, and its notes (`SystemEN/CLAUDE.md`, `SystemEN/HANDOFF.md`) hold
-  the history up to 2026-12-21. The old kit stays until the user agrees it can go.
+- The game folder's `SystemEN/CLAUDE.md` and `SystemEN/HANDOFF.md` hold the client history up to 2026-12-21 (the old
+  `translation_kit/` they describe was deleted that day).
 - Job names are in `new.grf` (`data\luafiles514\lua files\datainfo\pcjobname.lub`). Monster names are inside the
   GRFs too and haven't been audited.
 - Quest text: `System/OngoingQuestInfoList_True.lub`, `RecommendedQuestInfoList*.lub`, and `questid2display.txt`

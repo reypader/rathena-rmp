@@ -8,7 +8,7 @@ Usage (from the repo root, after mkref.py):
 
 NAME_CHANGES.tsv: id, client name before, rAthena name. The client kit's gen_rathena_names.py writes it as
 tools/metaling/client_kit/out/rathena_names.tsv when run on a build without forced/itemInfo_true.lua (the 2026-12-14
-list is translation_kit/out/rathena_names_changes.tsv in the game folder).
+list, translation_kit/out/rathena_names_changes.tsv, was deleted with the old kit).
 
 Output rows are candidates, not fixes: about half are plurals or loose descriptions. It only sees
 names that sit next to an ID the code uses or are color-highlighted, so it supplements the agents'
