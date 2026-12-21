@@ -4314,7 +4314,7 @@ ma_in01,44,105,3	script	Drawer#buwaya	844,2,2,{ // metaling: touch area for the 
 	end;
 OnTouch_: // metaling: sparkle while the quest needs the drawer
 	if (malaya_buwaya == 3)
-		specialeffect EF_LEVEL99_4;
+		specialeffect EF_LEVEL99_4, SELF;
 	end;
 }
 
@@ -7562,7 +7562,7 @@ malaya,48,76,4	script	Hospital Door#ma_n1	844,3,3,{ // metaling: touch area for 
 	end;
 OnTouch_: // metaling: sparkle while a quest step needs the door, as Thanatos Tower does
 	if (malaya_bang == 3 || malaya_bang == 11)
-		specialeffect EF_LEVEL99_4;
+		specialeffect EF_LEVEL99_4, SELF;
 	end;
 }
 
@@ -7894,7 +7894,7 @@ malaya,53,68,4	script	Bushes#ma	844,3,3,{ // metaling: touch area for the sparkl
 	end;
 OnTouch_: // metaling: sparkle while the quest needs the bushes
 	if (malaya_bang == 13)
-		specialeffect EF_LEVEL99_4;
+		specialeffect EF_LEVEL99_4, SELF;
 	end;
 }
 

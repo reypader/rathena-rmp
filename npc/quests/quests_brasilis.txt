@@ -930,7 +930,7 @@ OnTouch_:
 
 bra_fild01,245,53,3	script	#Monkeybra	1057,{}
 
-bra_fild01,245,52,3	script	Monkey#bra	HIDDEN_NPC,{
+bra_fild01,245,52,3	script	Monkey#bra	HIDDEN_NPC,3,3,{ // metaling: touch area for the sparkle below
 	if (brazil_gua == 8) {
 		mes "[Monkey]";
 		mes "What is it??!!";
@@ -974,6 +974,11 @@ bra_fild01,245,52,3	script	Monkey#bra	HIDDEN_NPC,{
 		mes "kkkickkksk!";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while the monkey step is active
+	if (brazil_gua == 8)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 // Water Lily Quest :: brazil_tre.sc
@@ -1617,7 +1622,7 @@ OnTouchNPC:
 	end;
 }
 
-bra_dun02,71,200,3	script	Water lily#bra	HIDDEN_NPC,{
+bra_dun02,71,200,3	script	Water lily#bra	HIDDEN_NPC,3,3,{ // metaling: touch area for the sparkle below
 	if (brazil_regia == 4) {
 		mes "An unusual Water lily is blooming here. You can't stop staring at it, knowing that few people have seen this flower bloom.";
 		next;
@@ -1724,6 +1729,11 @@ bra_dun02,71,200,3	script	Water lily#bra	HIDDEN_NPC,{
 		getitem 7553,1; //Lotus_Flower
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while a Water lily step is active
+	if (brazil_regia == 4 || brazil_regia == 7)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 // Dungeon Access Quest :: brazil_tre.sc
@@ -2001,7 +2011,7 @@ brasilis,180,249,5	script	Daniel#bra	4_M_KID1,{
 	}
 }
 
-bra_in01,149,184,3	script	Door#bra	CLEAR_NPC,{
+bra_in01,149,184,3	script	Door#bra	CLEAR_NPC,2,2,{ // metaling: touch area for the sparkle below
 	if (brazil_ghost > 0) {
 		mes "- A key is inserted in the locked door. -";
 		next;
@@ -2088,9 +2098,14 @@ bra_in01,149,184,3	script	Door#bra	CLEAR_NPC,{
 		mes "- A key is inserted in the locked door. -";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while Pedro's song needs the door
+	if (brazil_ghost == 2)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-bra_in01,144,187,3	script	Toilet#bra	CLEAR_NPC,{
+bra_in01,144,187,3	script	Toilet#bra	CLEAR_NPC,2,2,{ // metaling: touch area for the sparkle below
 	if (brazil_ghost > 0) {
 		mes "- Looks like an ordinary toilet -";
 		next;
@@ -2174,9 +2189,14 @@ bra_in01,144,187,3	script	Toilet#bra	CLEAR_NPC,{
 		mes "- Looks like an ordinary toilet -";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while Pedro's song needs the toilet
+	if (brazil_ghost == 3)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-bra_in01,134,189,3	script	Faucet#bra	CLEAR_NPC,{
+bra_in01,134,189,3	script	Faucet#bra	CLEAR_NPC,2,2,{ // metaling: touch area for the sparkle below
 	if (brazil_ghost > 0) {
 		mes "- It seems like an ordinary faucet -";
 		next;
@@ -2249,9 +2269,14 @@ bra_in01,134,189,3	script	Faucet#bra	CLEAR_NPC,{
 		mes "- It seems like an ordinary faucet -";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while Pedro's song needs the faucet
+	if (brazil_ghost == 4)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-bra_in01,138,184,3	script	Carpet#bra	CLEAR_NPC,{
+bra_in01,138,184,3	script	Carpet#bra	CLEAR_NPC,2,2,{ // metaling: touch area for the sparkle below
 	if (brazil_ghost > 0) {
 		mes "- A carpet with an intricate pattern on it -";
 		next;
@@ -2331,9 +2356,14 @@ bra_in01,138,184,3	script	Carpet#bra	CLEAR_NPC,{
 		mes "- A carpet with an intricate pattern on it -";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while Pedro's song needs the carpet
+	if (brazil_ghost == 5)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-bra_in01,151,180,3	script	Mirror#bra	CLEAR_NPC,{
+bra_in01,151,180,3	script	Mirror#bra	CLEAR_NPC,2,2,{ // metaling: touch area for the sparkle below
 	if (brazil_ghost > 0) {
 		mes "- You can see a clean mirror without any marks or dust -";
 		next;
@@ -2447,6 +2477,11 @@ bra_in01,151,180,3	script	Mirror#bra	CLEAR_NPC,{
 		mes "- You can see a clean mirror without any marks or dust -";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while Pedro's song needs the mirror
+	if (brazil_ghost == 6)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 bra_in01,136,180,5	script	Ghost#bra	1867,{
@@ -2557,7 +2592,7 @@ OnTouch_:
 bra_in01,138,174,0	warp	outbathroom#bra	1,1,bra_in01,12,183
 bra_in01,206,98,0	warp	tobath#bra	1,1,bra_in01,138,176
 
-bra_in01,206,188,1	script	Open Manhole#todunbra	CLEAR_NPC,{
+bra_in01,206,188,1	script	Open Manhole#todunbra	CLEAR_NPC,3,3,{ // metaling: touch area for the sparkle below
 	if (brazil_ghost == 7) {
 		enablenpc "Ghost#bra_end";
 		mes "[Ghost]";
@@ -2594,6 +2629,11 @@ bra_in01,206,188,1	script	Open Manhole#todunbra	CLEAR_NPC,{
 	}
 	warp "bra_dun01",87,47;
 	end;
+	end;
+OnTouch_: // metaling: sparkle while a step needs the manhole
+	if (brazil_ghost == 7 || checkquest(2202) == 1 || checkquest(2205) == 1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 
@@ -2602,7 +2642,7 @@ bra_dun01,87,43,1	script	Pipe#bra	CLEAR_NPC,{
 	end;
 }
 
-bra_fild01,323,136,1	script	Pipe#brafild	CLEAR_NPC,{
+bra_fild01,323,136,1	script	Pipe#brafild	CLEAR_NPC,3,3,{ // metaling: touch area for the sparkle below
 	if (brazil_ghost > 6) {
 		mes "You see a rusty pipe. It seems to be linked to somewhere beneath the jungle.";
 		next;
@@ -2621,6 +2661,11 @@ bra_fild01,323,136,1	script	Pipe#brafild	CLEAR_NPC,{
 		mes "You see a rusty pipe. It seems to be linked to somewhere beneath the jungle.";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while a step needs the way to Beyond the Waterfall
+	if (checkquest(2202) == 1 || checkquest(2205) == 1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 bra_in01,206,190,3	script	Ghost#bra_end	1867,{

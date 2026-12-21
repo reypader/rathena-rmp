@@ -56,7 +56,8 @@ For each quest ID, find where the scripts set it (`setquest`, `changequest A,B`)
    map has no walking route (a boarding NPC, a warper, an instance entrance).
 6. **Instances**: link the NPC that creates or enters the instance (`Enter ... with`), and add a `req` row for its
    level and party checks (`BaseLevel`, `getcharid(1)`).
-7. **Requirements the player isn't told before failing** (level, party, job, weapon, item): add a `req` row. A gate that
+7. **Weight in scripts is in tenths:** `MaxWeight - Weight < 15000` means 1,500 free weight as the player sees it.
+   **Requirements the player isn't told before failing** (level, party, job, weapon, item): add a `req` row. A gate that
    the NPC explains before the quest is accepted doesn't need one, unless the quest log leads the player into it.
 8. **Skip**: cooldown/timer quests, quests the client already links (`client` = linked), and "done" markers (a quest
    set to remember one of several deliveries).

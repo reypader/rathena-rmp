@@ -111,6 +111,17 @@ def main():
                 used.update(int(n) for n in re.findall(r'(?<![\w.$@])(\d{3,})(?![\w+*-])', m.group(1)))
     used &= set(titles)
 
+    # quests another guide already covers are skipped here (gen_client.py refuses a quest guided twice)
+    import glob
+    elsewhere = {}
+    for g in glob.glob(os.path.join(HERE, 'guides', '*.tsv')):
+        if os.path.abspath(g) == os.path.abspath(out):
+            continue
+        for line in open(g, encoding='utf-8').read().splitlines()[1:]:
+            r = line.split('\t')
+            if len(r) > 1 and r[1] in ('link', 'req', 'note', 'review'):
+                elsewhere[int(r[0])] = os.path.basename(g)
+
     wanted_maps = {n.map for q in used for n in enders.get(q, [])}
     boxes = npcscan.map_sizes(ROOT, wanted_maps)
     names = map_names()
@@ -122,6 +133,9 @@ def main():
         e = [n for n in enders.get(q, []) if n.map not in GM_MAPS]
         base = {'quest': q, 'kind': kind, 'client': state, 'title': titles.get(q, ''),
                 'summary': c['summary'], 'description': c['description']}
+        if q in elsewhere:
+            rows.append(dict(base, action='skip', text=f'guided in {elsewhere[q]}'))
+            continue
         if kind == 'cooldown' or c['linked']:
             rows.append(dict(base, action='skip'))
             continue

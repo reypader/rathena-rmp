@@ -2155,7 +2155,7 @@ lou_in02,156,38,0	script	Studying Officer#lou	822,{
 	close;
 }
 
-lou_in02,204,169,0	script	Supply Stack#1lou	111,{
+lou_in02,204,169,0	script	Supply Stack#1lou	111,2,2,{ // metaling: touch area for the sparkle below
 	if (MaxWeight - Weight < 2000) {
 		mes "^3355FF* Wait a minute! *";
 		mes "You're carrying too many items with you. Please put some of your items into your Kafra Storage and try again. ^000000";
@@ -2203,9 +2203,14 @@ lou_in02,204,169,0	script	Supply Stack#1lou	111,{
 	mes "[Jiang Xiayou]";
 	mes "Hey, don't touch anything! If you mess anything up, you've gotta pile it up again, got it? If you don't want to clean up after yourself, don't make a mess!";
 	close;
+	end;
+OnTouch_: // metaling: sparkle while the medicine search needs the supply stacks
+	if (ch_par == 4)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-lou_in02,207,168,0	script	Supply Stack#5lou	111,{
+lou_in02,207,168,0	script	Supply Stack#5lou	111,2,2,{ // metaling: touch area for the sparkle below
 	if (MaxWeight - Weight < 2000) {
 		mes "^3355FF* Wait a minute !! *";
 		mes "You're carrying too many items with you. Please put some of your items into your Kafra Storage and try again.^000000";
@@ -2255,9 +2260,14 @@ lou_in02,207,168,0	script	Supply Stack#5lou	111,{
 	mes "Hey, don't touch anything! If you mess anything up, you've gotta pile it up again, got it? If you don't want to clean up after yourself, don't make a mess!";
 	emotion ET_ROCK, getnpcid(0, "Storage Keeper#lou");
 	close;
+	end;
+OnTouch_: // metaling: sparkle while the medicine search needs the supply stacks
+	if (ch_par == 4)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-lou_in02,206,163,0	script	Supply Stack#4lou	111,{
+lou_in02,206,163,0	script	Supply Stack#4lou	111,2,2,{ // metaling: touch area for the sparkle below
 	if (MaxWeight - Weight < 2000) {
 		mes "^3355FF* Wait a minute !! *";
 		mes "You're carrying too many items with you. Please put some of your items into your Kafra Storage and try again.^000000";
@@ -2307,9 +2317,14 @@ lou_in02,206,163,0	script	Supply Stack#4lou	111,{
 	mes "[Jiang Xiayou]";
 	mes "Hey, don't touch anything! If you mess anything up, you've gotta pile it up again, got it? If you don't want to clean up after yourself, don't make a mess!";
 	close;
+	end;
+OnTouch_: // metaling: sparkle while the medicine search needs the supply stacks
+	if (ch_par == 4)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-lou_in02,198,170,0	script	Supply Stack#3lou	111,{
+lou_in02,198,170,0	script	Supply Stack#3lou	111,2,2,{ // metaling: touch area for the sparkle below
 	if (MaxWeight - Weight < 2000) {
 		mes "^3355FF* Wait a minute !! *";
 		mes "You're carrying too many items with you. Please put some of your items into your Kafra Storage and try again.^000000";
@@ -2359,9 +2374,14 @@ lou_in02,198,170,0	script	Supply Stack#3lou	111,{
 	mes "[Jiang Xiayou]";
 	mes "Hey, don't touch anything! If you mess anything up, you've gotta pile it up again, got it? If you don't want to clean up after yourself, don't make a mess!";
 	close;
+	end;
+OnTouch_: // metaling: sparkle while the medicine search needs the supply stacks
+	if (ch_par == 4)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-lou_in02,192,170,0	script	Supply Stack#2	111,{
+lou_in02,192,170,0	script	Supply Stack#2	111,2,2,{ // metaling: touch area for the sparkle below
 	if (MaxWeight - Weight < 2000) {
 		mes "^3355FF* Wait a minute !! *";
 		mes "You're carrying too many items with you. Please put some of your items into your Kafra Storage and try again.^000000";
@@ -2407,6 +2427,11 @@ lou_in02,192,170,0	script	Supply Stack#2	111,{
 	mes "[Jiang Xiayou]";
 	mes "Hey, don't touch anything! If you mess anything up, you've gotta pile it up again, got it? If you don't want to clean up after yourself, don't make a mess!";
 	close;
+	end;
+OnTouch_: // metaling: sparkle while the medicine search needs the supply stacks
+	if (ch_par == 4)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 louyang,129,121,0	warp	Storage Warp#1	1,1,lou_in02,203,161
@@ -4326,7 +4351,7 @@ OnTouch_:
 	end;
 }
 
-louyang,217,278,0	script	 #lou_path	111,{
+louyang,217,278,0	script	 #lou_path	111,3,3,{ // metaling: touch area for the sparkle below
 	if (ch_poison == 12 || ch_poison == 16) {
 		mes "["+strcharinfo(0)+"]";
 		mes "What's this?";
@@ -4340,9 +4365,14 @@ louyang,217,278,0	script	 #lou_path	111,{
 		end;
 	}
 	end;
+	end;
+OnTouch_: // metaling: sparkle while the crack in the wall is the way into the castle
+	if (ch_poison == 12 || ch_poison == 16)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-lou_in01,107,163,0	script	 #lou_drink1	111,{
+lou_in01,107,163,0	script	 #lou_drink1	111,2,2,{ // metaling: touch area for the sparkle below
 	if (ch_poison == 12) {
 		mes "^3355FFYou found a drink bottle that's possibly owned by Bai Long, lord of Luoyang.^000000";
 		next;
@@ -4372,6 +4402,11 @@ lou_in01,107,163,0	script	 #lou_drink1	111,{
 	}
 	mes "^3355FFYou found a drink bottle. It's fancy enough that the only possible owner could be Bai Long, lord of Luoyang.^000000";
 	close;
+	end;
+OnTouch_: // metaling: sparkle while the quest needs the drink bottle
+	if (ch_poison == 12 || ch_poison == 16)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 lou_in01,118,167,0	script	 #lou_drink2	111,{

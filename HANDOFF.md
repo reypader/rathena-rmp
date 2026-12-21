@@ -6,12 +6,13 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
 - **Step 2 (proofreading and names) is finished** except for the user's in-game checks and the client scan, both listed
   under step 2. NPC names, quest titles, the last item names and two quest data errors were settled on 2026-12-20; the
   outcomes are under "Open" in step 2.
-- **Now: milestone step 4, quest guidance.** Assessment done, and the Port Malaya pilot was built and installed on
-  2026-12-21 (see "Step 4"). The user checked the links in game the same day: they work. Rolling out region by
-  region. Step 3
-  (easier dialog navigation) is not started; the user chose step 4 first. The approach proposed for step 3: survey how
-  the scripts handle menus, `next` and `close`, agree on rules, then pilot one small file. The rule in `CLAUDE.md`
-  comes first: an early close must never skip a variable or item change that a later step needs.
+- **Now: milestone step 4, quest guidance, run in agent waves.** Malaya and Lasagna were done by hand, wave 1 (Dewata,
+  Louyang, Brasilis) by 3 Sonnet agents, all installed on 2026-12-21. The user checked the Malaya links in game: they
+  work. **Next session: run wave 2** following `tools/metaling/questnav/README.md` ("One wave"); see "Step 4: next" below.
+  The user asked for a new session per wave to manage context (2026-12-21). Step 3 (easier dialog navigation) is not
+  started; the user chose step 4 first. The approach proposed for step 3: survey how the scripts handle menus, `next`
+  and `close`, agree on rules, then pilot one small file. The rule in `CLAUDE.md` comes first: an early close must
+  never skip a variable or item change that a later step needs.
 - **Pushed:** everything up to this handoff went to `origin/metaling` on 2026-12-20 at the user's request. Later commits
   stay local until the user asks again.
 - **Nothing from 2026-12-20 was tested in game.** The map server loads cleanly (24,169 NPCs, no script errors).
@@ -113,6 +114,38 @@ that ends the step and link problems), `files.tsv` (per script) and `no_quest_lo
   in town ("Way in" lines); the Adventurer's Club diner door is a hidden spot at `lasagna 56,186` that only opens during
   the recorder quest; steps that start in Dragon Nest need "Board the ship with: Eggling"; the cooking quests
   14154-14157 end at the Sous Chef (Doram) or at Dacquoise in the academy (humans).
+
+## Wave 1: Dewata, Louyang, Brasilis (2026-12-21, 3 Sonnet agents)
+- Guides: `guides/dewata.tsv` (31 quests), `louyang.tsv` (28), `brasilis.tsv` (30); 83 quests got lines, 263 in all.
+  Agent reports: `tools/metaling/questnav/work/reports/wave1_*.md` (gitignored). Each agent took 3-5 minutes.
+- **Checked by the orchestrator:** every line read; requirements, counts and conditions checked against the scripts.
+  One error found and fixed: Lero's weight check `MaxWeight - Weight < 15000` is 1,500 weight, not 15,000 (weights are
+  in tenths; now in `instructions.md`). Everything else held.
+- **Sparkle added** (`SELF`, only during the step): Dewata's 40 palm trees (template `DewataPalm` plus `,3,3` on each
+  copy), Louyang's 5 Supply Stacks, the crack in the castle wall and Bai Long's drink bottle, Brasilis's Monkey, Water
+  lily, the five Art Museum bathroom objects, the Open Manhole and the Pipe. Malaya's three now use `SELF` too. The map
+  server loads cleanly (24,169 NPCs). Not checked in game.
+- Client rebuilt and installed (only the two quest files changed, nothing lost). Backup `translation_kit/out/before_questnav_wave1/`.
+- **Script bugs reported by the agents, checked, not fixed (need the user):**
+  - `quests_louyang.txt` 4352: on the poisoning branch, quest 11077 is set and never ended, so it stays in the log.
+    2133 `checkquest(.@i < 2)` is a typo but harmless (it evaluates `checkquest(0)`, -1, which is true).
+  - `quests_brasilis.txt` (from the agent's report, not yet checked line by line): the Curator sets `brazil_ghost = 2`
+    even when the player is further along; the Open Manhole warps anyone with no quest check; Brasilis Girl gives the
+    hat without checking for the Lotus Flower; the Recluse checks for 10 Bananas but never takes them (the Water lily
+    does later).
+- **Client quest text problems** (for the client scan): Dewata "Oil Palm Fruit" (item: Palm Oil Fruit) and "Comodo
+  Dragon" (mob: Comodo); Brasilis 2201 never mentions going to Jasira after Marta, 2203 says "admire" where the player
+  must click the Water lily and give bananas, 2206 doesn't mention the flower.
+
+## Step 4: next
+- **Wave 2:** about 1,800 unlinked steps remain in 138 script files (`python3 -I tools/metaling/questnav/assess.py`, then
+  `work/files.tsv`). Biggest: `quests_16_1` 131, `quests_eclage` 128, `quests_16_2` 88, `quests_illusion_dungeons` 85,
+  `quests_dicastes` 77, `academy` 72, `eden_quests` 57, `quests_hugel` 57, `quests_mora` 53, `quests_nameless` 49,
+  `quests_malangdo` 49, `quests_rachel` 47, `quests_rockridge` 46, `quests_veins` 42. Suggested: 8-10 agents per wave,
+  one file each for the big ones, small files grouped by region (several guide files per agent is fine).
+- Before a wave, if `assess.py` fails because `work/files.tsv` of the proofreading is missing, rerun
+  `tools/metaling/proofread/mkref.py`.
+- Lines installed so far are not tested in game beyond Malaya; ask the user to spot-check a quest or two per wave.
 
 ## Still open from the assessment
 - Fix the three quest IDs missing from `quest_db` (3465, 14577, 14578) in `quest_db` and the client.
