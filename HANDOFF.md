@@ -2,13 +2,14 @@
 
 Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the client folder.
 
-# Where things stand (2026-12-20)
+# Where things stand (2026-12-21)
 - **Step 2 (proofreading and names) is finished** except for the user's in-game checks and the client scan, both listed
   under step 2. NPC names, quest titles, the last item names and two quest data errors were settled on 2026-12-20; the
   outcomes are under "Open" in step 2.
-- **Next: milestone step 3, easier dialog navigation.** Not started. Proposed to the user, not yet approved: first survey how
-  the scripts handle menus, `next` and `close` now, then agree on rules, then try them on one small file before any wide change.
-  The rule in `CLAUDE.md` comes first: an early close must never skip a variable or item change that a later step needs.
+- **Now: milestone step 4, quest guidance, assessment done 2026-12-21** (see "Step 4" below). The user chose to
+  look at it before step 3. Step 3 (easier dialog navigation) is not started. The approach proposed for it: survey how
+  the scripts handle menus, `next` and `close`, agree on rules, then pilot one small file. The rule in `CLAUDE.md`
+  comes first: an early close must never skip a variable or item change that a later step needs.
 - **Pushed:** everything up to this handoff went to `origin/metaling` on 2026-12-20 at the user's request. Later commits
   stay local until the user asks again.
 - **Nothing from 2026-12-20 was tested in game.** The map server loads cleanly (24,169 NPCs, no script errors).
@@ -27,9 +28,49 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
 Rule, by the user (2026-12-19): every parked decision is kept in this file. Add it here when it is parked; when it
 is settled, remove it here and record the outcome with the details below.
 
-None at the moment.
+- **Step 4, how to add the missing guidance** (asked 2026-12-21). Options and numbers are under "Step 4: Proposed".
 
 The "Parked in wave N" lists in step 2 have the line numbers and the smaller items.
+
+# Step 4: quest guidance
+
+## Assessment (2026-12-21)
+Tool: `tools/metaling/questnav/assess.py` (run from the repo root after the proofread `mkref.py`). Output goes to
+`tools/metaling/questnav/work/` (gitignored): `quests.tsv` (one row per quest ID with its client link state, the NPC
+that ends the step and link problems), `files.tsv` (per script) and `no_quest_log.tsv`.
+- **Three places can guide a player:** the client quest window (`OngoingQuestInfoList_True`: `<NAVI>` links in the
+  description, or the `NpcNavi`/`NpcPosX`/`NpcPosY` fields), `<NAVI>` links in NPC dialog, and `navigateto`, which
+  opens the route when the script runs it. The client text also supports `<ITEM>name<INFO>id</INFO></ITEM>` tooltip
+  links (73 quests use them); that is relevant to item requirements.
+- **Quest log quests:** the loaded scripts use 3,409 quest IDs. Every one in `quest_db` has client quest text. Of the
+  2,972 real steps (cooldown markers set aside), 896 have a client link and 2,076 have none. For 1,666 of the unlinked
+  steps exactly one placed NPC ends the step (`changequest`/`completequest`/`erasequest`), so a link target can be
+  derived from the script. 123 have several NPCs, 42 only floating NPCs or functions and 245 are never ended by a
+  literal ID. Biggest gaps: `quests_16_1` (131), `quests_eclage` (128), `quests_malaya` (106, none linked),
+  `quests_16_2` (88), illusion dungeons (85), Lasagna (80, none linked), `quests_dicastes`, `academy`, Eden, Hugel.
+- **Server-side guidance is rare:** only 13 loaded files call `navigateto` and 15 have `<NAVI>` dialog links, mostly
+  episode 16-18, Lasagna and the academy.
+- **Older quests without a quest log:** 115 quest and job files (59,894 `mes` lines) never call `setquest`. The Sign,
+  Kiel Hyre, the four seals, party/guild relay, headgear quests 2004-2006, the level 4 weapons, Comodo, Bard, Eye of
+  Hellion, the skill quests and the first-class tutorials among them. They have no quest window entry at all.
+- **Existing client links:** 42 point more than 5 cells from any NPC (mostly field spots, some suspect: `quests_13_1`
+  10065-10072 Keshibien 14 cells off, Moscovia 18060-18063, Monster Society 8664), and 58 to maps with no NPC
+  (hunting grounds, so probably fine).
+- **Quest IDs used but missing from `quest_db`:** 3465 (`illusion_investigation.txt` sets it: the log entry fails like
+  14564 did), 14577 and 14578 (Lasagna meal box delivery, set and checked), 5265 and 5270 (`quests_15_1` 6215/6217,
+  `isbegin_quest` checks only).
+- **Item and kill requirements:** 379 of the 2,972 steps have `Targets` in `quest_db`, and 2,593 have none. They are not
+  yet split into kill steps, item steps and plain errands.
+
+## Proposed (waiting for the user)
+1. **Client quest window links** for the 1,666 steps with one ending NPC: append a `<NAVI>` link to that NPC to the
+   English description, through `translation_kit/overrides/`, generated from `quests.tsv`. No script or quest state
+   changes. Pilot one region first and click the links in game: the `<INFO>map,x,y,0,101,0</INFO>` format is copied
+   from the existing links, and the navigation window's NPC names come from the Korean `navi_*_krpri.lub`.
+2. **`navigateto` for the older quests without a quest log,** added after the line that sends the player on, file by
+   file and by hand (it changes no state). Optionally later: give the big ones quest log entries (new quest IDs plus
+   client text), which is much more work.
+3. Fix the three missing quest IDs (3465, 14577, 14578) in `quest_db` and the client.
 
 # Step 2: proofreading NPC dialog (typos and names)
 
