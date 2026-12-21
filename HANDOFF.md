@@ -7,7 +7,8 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   under step 2. NPC names, quest titles, the last item names and two quest data errors were settled on 2026-12-20; the
   outcomes are under "Open" in step 2.
 - **Now: milestone step 4, quest guidance.** Assessment done, and the Port Malaya pilot was built and installed on
-  2026-12-21 (see "Step 4"). **Waiting for the user's in-game check of the pilot** before other regions follow. Step 3
+  2026-12-21 (see "Step 4"). The user checked the links in game the same day: they work. Rolling out region by
+  region. Step 3
   (easier dialog navigation) is not started; the user chose step 4 first. The approach proposed for step 3: survey how
   the scripts handle menus, `next` and `close`, agree on rules, then pilot one small file. The rule in `CLAUDE.md`
   comes first: an early close must never skip a variable or item change that a later step needs.
@@ -92,6 +93,7 @@ that ends the step and link problems), `files.tsv` (per script) and `no_quest_lo
 - Client: `translation_kit/forced/OngoingQuestInfoList_True.lua` and `OngoingQuestInfoList.lua` (generated), rebuilt and
   installed. Only those two `.lub` files changed; no original string was lost. Backup:
   `translation_kit/out/before_questnav_malaya/`.
+- **In game (user, 2026-12-21): the links work.** Not reported yet: readability and the sparkle.
 - **In-game check for the user:**
   - Open the quest window on a Malaya quest. The green lines appear under the description, and clicking a link starts
     navigation, also to another map (e.g. the Lost Child in Baryo Mahiwaga) and to an invisible target (the Bushes,
