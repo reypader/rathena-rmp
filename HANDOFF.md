@@ -29,6 +29,8 @@ Rule, by the user (2026-12-19): every parked decision is kept in this file. Add 
 is settled, remove it here and record the outcome with the details below.
 
 - **Step 4, how to add the missing guidance** (asked 2026-12-21). Options and numbers are under "Step 4: Proposed".
+  The user agreed to the Malaya pilot of option 1, after a look at "finding" quests: how much to give away for hidden
+  objects is still open.
 
 The "Parked in wave N" lists in step 2 have the line numbers and the smaller items.
 
@@ -61,6 +63,17 @@ that ends the step and link problems), `files.tsv` (per script) and `no_quest_lo
   `isbegin_quest` checks only).
 - **Item and kill requirements:** 379 of the 2,972 steps have `Targets` in `quest_db`, and 2,593 have none. They are not
   yet split into kill steps, item steps and plain errands.
+
+- **"Finding" quests** (asked by the user 2026-12-21; `tools/metaling/questnav/hidden_objects.py`): quest, job and
+  instance scripts have about 450 invisible objects the player must find and click (sprite 111/139/844), and about 660
+  invisible walk-in triggers. Inside buildings they usually sit on furniture drawn on the map (drawers, shelves). On
+  fields and dungeon floors they are a real search: Thanatos Tower's five keys (`thana_quest.txt`: Rune Devices on
+  `tha_t03` 67,70 and `tha_t04` 195,195, statues on `tha_t05` and `tha_t06`, the sword on `tha_t06`), Kiel Hyre, Gonryun,
+  the Trace of Battle on `moc_fild12`, Malaya's Black Bamboo. The official design gives an area clue in the text ("search
+  the 3rd floor") and, for 18 objects only, a sparkle when the player comes within a few cells (`OnTouch` with
+  `specialeffect EF_LEVEL99_4` while the quest is active). The Thanatos keys also need a level 4 weapon or a Taekwon,
+  which nothing tells the player beforehand. If one NPC ends the step, `assess.py` picks it, even when it is a hidden object,
+  so generated links would give away the exact spot.
 
 ## Proposed (waiting for the user)
 1. **Client quest window links** for the 1,666 steps with one ending NPC: append a `<NAVI>` link to that NPC to the
