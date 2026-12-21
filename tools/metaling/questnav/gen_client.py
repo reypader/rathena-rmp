@@ -16,6 +16,7 @@ The verb is drawn in GUIDE_COLOR; that color also marks the lines as generated, 
 earlier run added (the input build may already contain them).
 --no-hidden-links writes invisible targets as plain text (label and area) instead of links.
 --check validates the guides and prints what would change, without writing.
+--validate FILE... checks only those guide files and prints their lines as the player will read them (for reviewers).
 """
 import collections
 import glob
@@ -24,6 +25,8 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import npcscan  # noqa: E402
 KIT = '/run/media/charchar/internal_1tb_a/games/metaling/translation_kit'
 TARGETS = ['OngoingQuestInfoList_True', 'OngoingQuestInfoList']
 GUIDE_COLOR = '^1d6b3a'
@@ -64,9 +67,9 @@ def read_descriptions(path):
     return out
 
 
-def read_guides():
+def read_guides(paths=None):
     rows, problems = [], []
-    for path in sorted(glob.glob(os.path.join(HERE, 'guides', '*.tsv'))):
+    for path in paths or sorted(glob.glob(os.path.join(HERE, 'guides', '*.tsv'))):
         lines = open(path, encoding='utf-8').read().splitlines()
         cols = lines[0].split('\t')
         for no, line in enumerate(lines[1:], 2):
@@ -86,7 +89,42 @@ def read_guides():
             elif a != 'skip':
                 problems.append(f"{r['where']}: unknown action {a!r}")
             rows.append(r)
+    # a quest guided in two files would get its lines twice
+    owner = {}
+    for r in rows:
+        if r.get('action') in ('link', 'req', 'note'):
+            f = r['where'].split(':')[0]
+            if owner.setdefault(r['quest'], f) != f:
+                problems.append(f"{r['where']}: quest {r['quest']} is also guided in {owner[r['quest']]}")
+    problems += check_targets([r for r in rows if r.get('action') == 'link'])
     return rows, problems
+
+
+def check_targets(links):
+    """Every link must point at a placed NPC (within 5 cells) or at least at a walkable cell of a known map."""
+    root = os.getcwd()
+    files = [l.split('\t')[2].strip() for l in
+             open(os.path.join(root, 'tools/metaling/proofread/work/files.tsv')).read().splitlines()[1:]]
+    by_map, _ = npcscan.scan(root, files)
+    good = [r for r in links if r.get('x', '').isdigit() and r.get('y', '').isdigit()]
+    cells = npcscan.load_cells(root, {r['map'] for r in good})
+    problems = []
+    for r in good:
+        x, y = int(r['x']), int(r['y'])
+        near = any(max(abs(n.x - x), abs(n.y - y)) <= 5 for n in by_map.get(r['map'], []))
+        if r['map'] not in cells:
+            problems.append(f"{r['where']}: map {r['map']} is not in the map cache")
+        elif not near and not npcscan.walkable(cells, r['map'], x, y):
+            problems.append(f"{r['where']}: {r['map']},{x},{y} is neither near an NPC nor walkable")
+        elif not near:
+            r['_far'] = True
+    far = [r for r in good if r.get('_far')]
+    if far:
+        print(f'note: {len(far)} link(s) point at a walkable cell with no NPC within 5 cells (fine for search spots '
+              f'and walk-in triggers; check the others):')
+        for r in far:
+            print(f"  {r['where']}: quest {r['quest']} [{r['label']}] {r['map']},{r['x']},{r['y']}")
+    return problems
 
 
 def guide_lines(rows, hidden_links):
@@ -118,6 +156,15 @@ def guide_lines(rows, hidden_links):
 
 
 def main():
+    if '--validate' in sys.argv:
+        paths = sys.argv[sys.argv.index('--validate') + 1:]
+        rows, problems = read_guides(paths)
+        print('\n'.join(problems) or 'no problems')
+        for q, lines in guide_lines(rows, True).items():
+            print(q)
+            for line in lines:
+                print('   ', re.sub(r'<INFO>[^<]*</INFO>|</?NAVI>|\^[0-9a-fA-F]{6}', '', line))
+        sys.exit(1 if problems else 0)
     hidden_links = '--no-hidden-links' not in sys.argv
     check = '--check' in sys.argv
     rows, problems = read_guides()

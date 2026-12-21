@@ -135,3 +135,25 @@ def area(box, x, y):
     cy = 0 if y < y0 + (y1 - y0) / 3 else 2 if y > y0 + 2 * (y1 - y0) / 3 else 1
     ns, ew = ['south', '', 'north'][cy], ['west', '', 'east'][cx]
     return (ns + '-' + ew if ns and ew else ns or ew or 'centre')
+
+
+def load_cells(root, wanted):
+    """Cell types of each wanted map from db/map_cache.dat: {map: (xs, ys, bytes)}; 1 = wall, 5 = cliff."""
+    import zlib
+    d = open(os.path.join(root, 'db/map_cache.dat'), 'rb').read()
+    _, count = struct.unpack_from('<IH', d, 0)
+    off, out = 8, {}
+    for _ in range(count):
+        name = d[off:off + 12].split(b'\0')[0].decode()
+        xs, ys, ln = struct.unpack_from('<hhi', d, off + 12)
+        if name in wanted:
+            out[name] = (xs, ys, zlib.decompress(d[off + 20:off + 20 + ln]))
+        off += 20 + ln
+    return out
+
+
+def walkable(cells, mp, x, y):
+    if mp not in cells:
+        return False
+    xs, ys, c = cells[mp]
+    return 0 <= x < xs and 0 <= y < ys and c[y * xs + x] not in (1, 5)

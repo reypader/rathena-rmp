@@ -17,7 +17,7 @@ Columns:
   text    for link rows: the verb in front of the link ("Talk to", "Report to", "Search"); links of one quest
           with the same verb share a line. For req rows: the requirement.
   The rest is for the reviewer and ignored: kind, client (linked / no link), title, summary, description, npc,
-  invisible.
+  invisible, evidence (file:line in the scripts that backs a row the reviewer added or changed).
 """
 import os
 import re
@@ -30,7 +30,7 @@ import npcscan  # noqa: E402
 ROOT = os.getcwd()
 CLIENT = '/run/media/charchar/internal_1tb_a/games/metaling/translation_kit/out/OngoingQuestInfoList_True.lua'
 COLS = ['quest', 'action', 'label', 'map', 'x', 'y', 'area', 'text',
-        'kind', 'client', 'title', 'summary', 'description', 'npc', 'invisible']
+        'kind', 'client', 'title', 'summary', 'description', 'npc', 'invisible', 'evidence']
 GM_MAPS = {'sec_in02', 'sec_pri'}     # GM rooms: test and admin NPCs, never a link target
 INDOOR = re.compile(r'_in\d*$|_in\d|^in_|_i?n_|_house')
 
