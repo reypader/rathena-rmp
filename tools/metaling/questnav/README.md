@@ -43,3 +43,5 @@ files go in `work/` (gitignored). The `guides/` files are hand-reviewed and trac
 
 ## Pilot: Port Malaya (2026-12-21)
 `guides/malaya.tsv`: 117 quests, 100 given guide lines. The review decisions are in the file itself.
+
+Region 2, Lasagna (2026-12-21): `guides/lasagna.tsv`, 80 quests. Notes in `HANDOFF.md`.

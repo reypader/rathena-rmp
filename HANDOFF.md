@@ -104,6 +104,16 @@ that ends the step and link problems), `files.tsv` (per script) and `no_quest_lo
 - Not done in the pilot: walk-in triggers get no sparkle (the link leads onto them). The pilot only covers quests that
   have a quest log entry.
 
+## Region 2: Lasagna (2026-12-21)
+- `guides/lasagna.tsv`: 80 quests from `lasagna_npcs.txt` (Doram start, Vigilante Corp, the Con-Chliina, Dragon Nest,
+  Kahlugna milk, recorder interviews, the field errands). No script changes: its one invisible search object (Thorny
+  Vine's Thorn) already glows. Client rebuilt and installed with Malaya's 100 (180 quests in all); backup
+  `translation_kit/out/before_questnav_lasagna/`. Not checked in game.
+- Places a draft can't know, found by reading the scripts: the Vigilante prison is only reached through Chief Peperoncino
+  in town ("Way in" lines); the Adventurer's Club diner door is a hidden spot at `lasagna 56,186` that only opens during
+  the recorder quest; steps that start in Dragon Nest need "Board the ship with: Eggling"; the cooking quests
+  14154-14157 end at the Sous Chef (Doram) or at Dacquoise in the academy (humans).
+
 ## Still open from the assessment
 - Fix the three quest IDs missing from `quest_db` (3465, 14577, 14578) in `quest_db` and the client.
 - `navigateto` (or a quest log) for the 115 older quest files without one.
