@@ -48,4 +48,4 @@ if [ ! -f "$NEW_GRF_ORIG" ]; then
 	cp -a "$GAME/new.grf" "$NEW_GRF_ORIG"; echo "Kept the untouched new.grf as $NEW_GRF_ORIG"
 fi
 [ -f "$K/grf_src/skillinfoz/skillinfolist.lub" ] || python3 -I "$K/gen_rathena_skills.py" extract "$NEW_GRF_ORIG"
-echo "Setup done. Next: build_all.sh, then install.sh (game closed)."
+echo "Setup done. Next: build_all.sh, then install.py (game closed)."

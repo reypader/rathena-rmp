@@ -45,19 +45,18 @@ running under Wine with an English translation. The server runs in Docker (Podma
 
 ## The client
 Game folder: `/run/media/charchar/internal_1tb_a/games/metaling/`. It is not a git repo.
-Read `SystemEN/CLAUDE.md` and `SystemEN/HANDOFF.md` there before touching client files.
-- The client reads `System/` directly. English builds come from `translation_kit/`
-  (`rebuild.sh` writes to `translation_kit/out/`).
+- **Every client change is built from this repo** by `tools/metaling/client_kit/` (read its `README.md` first):
+  `setup.sh` once, then `build_all.sh` builds the English `System/*.lub` files and `new.grf` into its `out/`, and
+  `install.py` installs them (client closed). The game folder is set in the kit's gitignored `client.conf`.
+- The client reads `System/` directly, not `SystemEN/`. `System_KR_backup/` and `new.grf.orig` (here `new.grf.bak`)
+  in the game folder are the untouched originals every build starts from.
 - Client strings are **CP949 bytes**. Decode with `iconv -f CP949 -t UTF-8` when reading; never
   re-encode client files.
-- English item names: `translation_kit/out/itemInfo_true.lua`. Since 2026-12-14 they are generated
-  from this repo's item DB: `translation_kit/gen_rathena_names.py` writes
-  `translation_kit/forced/itemInfo_true.lua`, which `rebuild.sh` applies on top of ROenglishRE. After
-  changing a `Name:` here, rerun the generator and `rebuild.sh`, then install the result
-  (see the client's `SystemEN/HANDOFF.md`).
-- Skill names: since 2026-12-15 generated from this repo's `db/re/skill_db.yml` `Description` by
-  `translation_kit/gen_rathena_skills.py` and patched into `new.grf` (it overrides `data.grf`). After
-  changing a `Description:` here, rerun `build` and reinstall (see the client's `SystemEN/HANDOFF.md`).
+- Item names (`db/re/item_db_*.yml` `Name`) and skill names (`db/re/skill_db.yml` `Description`) are generated into
+  the client from this repo; quest window guidance from `tools/metaling/questnav/guides/`. After changing any of them,
+  run `build_all.sh` and install.
+- The old kit, `translation_kit/` in the game folder, and its notes (`SystemEN/CLAUDE.md`, `SystemEN/HANDOFF.md`) hold
+  the history up to 2026-12-21. The old kit stays until the user agrees it can go.
 - Job names are in `new.grf` (`data\luafiles514\lua files\datainfo\pcjobname.lub`). Monster names are inside the
   GRFs too and haven't been audited.
 - Quest text: `System/OngoingQuestInfoList_True.lub`, `RecommendedQuestInfoList*.lub`, and `questid2display.txt`
@@ -88,8 +87,8 @@ Work through these in order:
      still needs investigating.
    - In progress (since 2026-12-21, started before step 3 by the user's choice): links, places,
      requirements and notes in the client quest window, region by region in agent waves. Tools,
-     rules and workflow: `tools/metaling/questnav/README.md`. State: `HANDOFF.md`. First, the
-     client kit move described in `HANDOFF.md`.
+     rules and workflow: `tools/metaling/questnav/README.md`. State: `HANDOFF.md`. The client kit moved into
+     this repo first (2026-12-21).
 
 ## Conventions
 - NPC script reference: `doc/script_commands.txt`. Quest DB format: `doc/quest_db.txt`.

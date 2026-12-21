@@ -1,7 +1,7 @@
 #!/bin/bash
 # Rebuilds English System\*.lub files: Korean originals (System_KR_backup) + English text (ROenglishRE, fetched into
 # cache/SystemEN), compiled with a Lua 5.1 luac patched to emit 32-bit size_t headers (1B 4C 75 61 51 00 01 04 04 04 08 00)
-# like the client. Output goes to out/, with the same relative paths as in System\. build_all.sh runs this; install.sh
+# like the client. Output goes to out/, with the same relative paths as in System\. build_all.sh runs this; install.py
 # copies the result into the game.
 set -e
 . "$(dirname "$0")/kitenv.sh"
@@ -42,4 +42,4 @@ PRE="$KR/Rune/runesystemid.lub" build Rune/runeset_desc.lub 0 none.lua "$EN/Rune
 "$LC" -s -o "$OUT/LuaFiles514/MsgString.lub" "$K/MsgString.lua"
 "$K/bin50/lua" "$K/gen50.lua" "$KR/MsgString.lub" "$K/MsgString.lua" "$OUT/MsgString50.lua"
 compile "$K/bin50/luac" MsgString.lub MsgString50.lua
-echo "Built into $OUT. install.sh copies the .lub files into $GAME/System/."
+echo "Built into $OUT. install.py copies the .lub files into $GAME/System/."

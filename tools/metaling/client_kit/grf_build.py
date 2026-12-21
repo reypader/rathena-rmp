@@ -9,7 +9,7 @@ Steps, in order, on a copy of NEW_GRF_ORIG:
      The .csv is base64 KEY,text; the client reads it, not the .txt copy.
   3. Skill names: out/grf/skillinfolist.lub and skilldescript.lub from `gen_rathena_skills.py build` (run it first).
   4. House spellings (Swordsman, Wootan) in every text file: `gen_spelling_grf.py --install` on the copy.
-Every step starts from the download, so the result doesn't depend on what new.grf held before. install.sh copies
+Every step starts from the download, so the result doesn't depend on what new.grf held before. install.py copies
 out/new.grf into the game. Entries are appended (see grf_replace.py), so compare GRFs entry by entry (verify.py),
 not byte by byte.
 """
