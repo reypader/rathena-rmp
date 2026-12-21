@@ -28,7 +28,7 @@ sys.path.insert(0, HERE)
 import npcscan  # noqa: E402
 
 ROOT = os.getcwd()
-CLIENT = '/run/media/charchar/internal_1tb_a/games/metaling/translation_kit/out/OngoingQuestInfoList_True.lua'
+CLIENT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'client_kit', 'out', 'OngoingQuestInfoList_True.lua')
 COLS = ['quest', 'action', 'label', 'map', 'x', 'y', 'area', 'text',
         'kind', 'client', 'title', 'summary', 'description', 'npc', 'invisible', 'evidence']
 GM_MAPS = {'sec_in02', 'sec_pri'}     # GM rooms: test and admin NPCs, never a link target

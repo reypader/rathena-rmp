@@ -5,7 +5,7 @@ usage:
   python3 -I gen_rathena_skills.py extract GRF   copy the English skill sources out of GRF into grf_src/
   python3 -I gen_rathena_skills.py build         write out/grf/skillinfolist.lub and skilldescript.lub
 
-The rAthena server (~/Downloads/ragnarok_references/rathena, branch metaling) is authoritative for
+The rAthena server (this repo, branch metaling) is authoritative for
 skill names (user's decision, 2026-12-14). Its db/re/skill_db.yml `Description` is the skill's name.
 
 Skill names live in the GRF, not in System/: new.grf holds ROenglishRE's plain-text Lua sources for
@@ -22,9 +22,8 @@ For every skill in both, with a different name:
 Only those lines change; every other byte is kept. rAthena names must be ASCII.
 Writes out/rathena_skills_changes.tsv: id, AegisName, client name before, rAthena name, old title if replaced.
 
-Install (game closed; back up new.grf first):
-  python3 -I grf_replace.py ../new.grf "data\\luafiles514\\lua files\\skillinfoz\\skillinfolist.lub" out/grf/skillinfolist.lub
-  python3 -I grf_replace.py ../new.grf "data\\luafiles514\\lua files\\skillinfoz\\skilldescript.lub" out/grf/skilldescript.lub
+grf_build.py puts both files into out/new.grf, and install.py installs it (build_all.sh runs all of this).
+`setup.sh` runs `extract` on the untouched new.grf.
 """
 import os, re, sys, zlib
 
@@ -32,12 +31,12 @@ sys.dont_write_bytecode = True
 K = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, K)
 from grf_replace import read_table  # noqa: E402
+from kitpaths import OUT, RATHENA_DB  # noqa: E402
 
-RATHENA = os.path.expanduser("~/Downloads/ragnarok_references/rathena/db/re/skill_db.yml")
+RATHENA = os.path.join(RATHENA_DB, "skill_db.yml")
 INNER = "data\\luafiles514\\lua files\\skillinfoz\\"
 FILES = ("skillid.lub", "skillinfolist.lub", "skilldescript.lub", "skilltreeview.lub")
 SRC = os.path.join(K, "grf_src", "skillinfoz")
-OUT = os.path.join(K, "out")
 
 def extract(grf):
     os.makedirs(SRC, exist_ok=True)
@@ -116,6 +115,7 @@ def build():
         if i not in changes: changes[i] = [m.group(1).decode(), old_names.get(i, b"").decode("cp949", "replace"), rath[i], "no"]
     for i, row in changes.items(): row[3] = titles.get(i, "")
     desc = splice(desc, edits)
+    # The marker still names the kit's old folder; kept so new.grf doesn't change for a comment. extract() looks for "metaling".
     mark = b"-- metaling: skill names replaced with rAthena's by translation_kit/gen_rathena_skills.py\n"
     info, desc = mark + info, mark + desc
     os.makedirs(os.path.join(OUT, "grf"), exist_ok=True)

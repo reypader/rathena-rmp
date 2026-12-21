@@ -4,9 +4,9 @@
     python3 -I tools/metaling/questnav/gen_client.py [--no-hidden-links] [--check]
 
 Reads every tools/metaling/questnav/guides/*.tsv (see draft.py for the columns) and the client's current English
-build (translation_kit/out/OngoingQuestInfoList_True.lua and OngoingQuestInfoList.lua), and writes
-translation_kit/forced/<same name>.lua. build.lua applies those after the merge (FORCE=), so rerun rebuild.sh, check
-and install afterwards (see the client's SystemEN/HANDOFF.md).
+build (tools/metaling/client_kit/out/OngoingQuestInfoList_True.lua and OngoingQuestInfoList.lua), and writes
+tools/metaling/client_kit/forced/<same name>.lua. build.lua applies those after the merge (FORCE=); the kit's
+build_all.sh runs this, then rebuilds (see tools/metaling/client_kit/README.md).
 
 Each guided quest gets extra Description lines, after the original text:
     Talk to: [Imelda] in the north of Port Malaya          (links of one verb share a line)
@@ -27,7 +27,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import npcscan  # noqa: E402
-KIT = '/run/media/charchar/internal_1tb_a/games/metaling/translation_kit'
+KIT = os.path.join(HERE, '..', 'client_kit')
 TARGETS = ['OngoingQuestInfoList_True', 'OngoingQuestInfoList']
 GUIDE_COLOR = '^1d6b3a'
 RESET = '^000000'

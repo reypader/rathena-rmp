@@ -8,7 +8,7 @@ For every quest ID that the loaded scripts use, report what points the player on
 
 Run from the repo root after `tools/metaling/proofread/mkref.py` (it reads work/files.tsv there):
     python3 -I tools/metaling/questnav/assess.py [CLIENT_ONGOING_LUA]
-The default client file is translation_kit/out/OngoingQuestInfoList_True.lua in the game folder.
+The default client file is tools/metaling/client_kit/out/OngoingQuestInfoList_True.lua (the kit's last build).
 Writes tools/metaling/questnav/work/quests.tsv and files.tsv and prints a summary.
 """
 import collections
@@ -23,7 +23,7 @@ ROOT = os.getcwd()
 HERE = os.path.dirname(os.path.abspath(__file__))
 WORK = os.path.join(HERE, 'work')
 CLIENT = sys.argv[1] if len(sys.argv) > 1 else \
-    '/run/media/charchar/internal_1tb_a/games/metaling/translation_kit/out/OngoingQuestInfoList_True.lua'
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'client_kit', 'out', 'OngoingQuestInfoList_True.lua')
 
 HDR = re.compile(r'^([a-z0-9_@\-]+),(\d+),(\d+)(?:,\d+)?\t(script|shop|cashshop|itemshop|pointshop|marketshop|'
                  r'duplicate\([^)]*\)|warp\d?)\t([^\t]+)')

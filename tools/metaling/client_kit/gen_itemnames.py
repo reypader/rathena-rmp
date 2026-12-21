@@ -8,7 +8,7 @@ usage: python3 -I gen_itemnames.py BUILT_itemInfo_true.lub
 Sources, in priority order, for each item whose identified name is still Korean:
   1. The same Korean name on another item ID that already has an English name in the build
      (keeps ROenglishRE's conventions: e.g. 제네릭 -> Genetic, 성제 -> Star Emperor).
-  2. rAthena's db/re/item_db*.yml Name, skipping names cut off at rAthena's 50-character limit.
+  2. rAthena's db/re/item_db*.yml Name (this repo), skipping names cut off at rAthena's 50-character limit.
   3. CORRECTIONS below override both (truncated or inconsistent names).
 Unidentified names: same as the identified name if they were the same in Korean, otherwise the
 English type word the build uses most often for that Korean type word (투구 -> Unidentified Helmet).
@@ -18,9 +18,9 @@ translation always wins. Names are ASCII; non-ASCII names are rejected.
 """
 import collections, glob, os, re, subprocess, sys
 
-K = os.path.dirname(os.path.abspath(__file__))
-G = os.path.dirname(K)
-RATHENA = os.path.expanduser("~/Downloads/ragnarok_references/rathena/db/re/")
+sys.dont_write_bytecode = True
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from kitpaths import K, OUT, RATHENA_DB, kr  # noqa: E402
 HANGUL = re.compile(r"[가-힣]")
 
 CORRECTIONS = {
@@ -64,7 +64,7 @@ def dump(korean_lub, built_lub, tmpdir):
 
 def rathena_names():
     names = {}
-    for f in sorted(glob.glob(RATHENA + "item_db*.yml")):
+    for f in sorted(glob.glob(os.path.join(RATHENA_DB, "item_db*.yml"))):
         cur = None
         for line in open(f, encoding="utf-8"):
             m = re.match(r"\s*- Id:\s*(\d+)\s*$", line)
@@ -80,10 +80,10 @@ def rathena_names():
 
 def main():
     built = sys.argv[1]
-    tmp = os.path.join(K, "out")
-    kr, en = dump(os.path.join(G, "System_KR_backup", "itemInfo_true.lub"), built, tmp)
+    os.makedirs(OUT, exist_ok=True)
+    kr_names, en = dump(os.path.join(kr(), "itemInfo_true.lub"), built, OUT)
     known, uknown = collections.defaultdict(collections.Counter), collections.defaultdict(collections.Counter)
-    for i, (kn, ku) in kr.items():
+    for i, (kn, ku) in kr_names.items():
         if i not in en: continue
         en_n, en_u = en[i]
         if kn and en_n and not HANGUL.search(en_n): known[kn][en_n] += 1
@@ -92,7 +92,7 @@ def main():
     plan, stats = {}, collections.Counter()
     for i, (n, u) in sorted(en.items()):
         if not (HANGUL.search(n) or HANGUL.search(u)): continue
-        kn, ku = kr.get(i, (n, u))
+        kn, ku = kr_names.get(i, (n, u))
         new = {}
         if HANGUL.search(n):
             if i in CORRECTIONS: new["identifiedDisplayName"] = CORRECTIONS[i]; stats["name: correction"] += 1

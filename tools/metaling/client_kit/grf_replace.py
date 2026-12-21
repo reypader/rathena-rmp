@@ -40,9 +40,16 @@ def read_table(f):
         raise SystemExit("entry count mismatch: header %d, table %d" % (cnt, len(ents)))
     return h, ents, pad
 
-def main():
-    grf, inner, newfile = sys.argv[1], sys.argv[2].encode("cp949"), sys.argv[3]
-    data = open(newfile, "rb").read()
+def read_entry(f, e):
+    """Decompressed contents of entry e (from read_table) of the open archive f."""
+    f.seek(46 + e[5])
+    raw = zlib.decompress(f.read(e[2])[:e[1]]) if e[1] else b""
+    if len(raw) != e[3]:
+        raise SystemExit("size mismatch in %r" % e[0])
+    return raw
+
+def replace(grf, inner, data):
+    """Replace the entry named inner (bytes, CP949, any case) of grf with data, append-only."""
     with open(grf, "r+b") as f:
         h, ents, pad = read_table(f)
         hits = [e for e in ents if e[0].lower() == inner.lower()]
@@ -61,8 +68,14 @@ def main():
         f.write(struct.pack("<III", pad, len(ctab), len(raw)) + ctab)
         f.seek(30)
         f.write(struct.pack("<Q", table_pos - 46))
+    return len(comp), data_pos, table_pos
+
+def main():
+    grf, inner, newfile = sys.argv[1], sys.argv[2].encode("cp949"), sys.argv[3]
+    data = open(newfile, "rb").read()
+    comp, data_pos, table_pos = replace(grf, inner, data)
     print("replaced %s: %d bytes (%d compressed) at %d; new table at %d"
-          % (inner.decode("cp949"), len(data), len(comp), data_pos, table_pos))
+          % (inner.decode("cp949"), len(data), comp, data_pos, table_pos))
 
 if __name__ == "__main__":
     main()

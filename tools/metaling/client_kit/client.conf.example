@@ -1,0 +1,13 @@
+# Copy to client.conf (gitignored) and edit. Read by kitenv.sh and kitpaths.py; the environment variable of the same
+# name, if set, wins. KEY=VALUE lines only: no quotes, no shell syntax.
+
+# The game folder: the one holding the client exe, System/, data.grf and new.grf.
+GAME=/path/to/games/metaling
+
+# The untouched new.grf from the client download. setup.sh copies new.grf there if the file doesn't exist yet,
+# so run setup.sh before any other change to new.grf. Every new.grf build starts from this copy.
+# Default: $GAME/new.grf.orig
+#NEW_GRF_ORIG=/path/to/games/metaling/new.grf.orig
+
+# Login server address written into new.grf's data\clientinfo.xml. Leave unset to keep the download's address.
+SERVER_ADDRESS=127.0.0.1

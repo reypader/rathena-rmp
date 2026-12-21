@@ -3,7 +3,7 @@
 
 usage: python3 -I gen_rathena_names.py BUILT_itemInfo_true.lub
 
-The rAthena server (~/Downloads/ragnarok_references/rathena, branch metaling) is authoritative for
+The rAthena server (this repo, branch metaling) is authoritative for
 item names (user's decision, 2026-12-14). For every item in both the client build and rAthena's
 db/re/item_db_*.yml whose identified name differs, the client gets rAthena's Name. Unidentified
 names are left alone.
@@ -24,7 +24,8 @@ import os, re, subprocess, sys
 
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from gen_itemnames import K, G, HANGUL, dump, rathena_names  # noqa: E402
+from gen_itemnames import dump, rathena_names  # noqa: E402
+from kitpaths import K, OUT, kr  # noqa: E402
 
 ASCII = {"\u2019": "'", "\u2018": "'", "\u201c": '"', "\u201d": '"', "\u2192": " to ", "\u2160": " I",
          "\u2161": " II", "\u2162": " III", "\u00fc": "u", "\u016b": "u", "\u200b": ""}
@@ -42,8 +43,9 @@ def truncated(r, c):
 
 def main():
     built = sys.argv[1]
-    out = os.path.join(K, "out")
-    _, cli = dump(os.path.join(G, "System_KR_backup", "itemInfo_true.lub"), built, out)
+    out = OUT
+    os.makedirs(out, exist_ok=True)
+    _, cli = dump(os.path.join(kr(), "itemInfo_true.lub"), built, out)
     rath = rathena_names()
     forced, skipped = [], []
     for i, (c, _u) in sorted(cli.items()):

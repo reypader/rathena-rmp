@@ -1,0 +1,5 @@
+# Keys of data\msgstringtable.csv that are blank in the downloaded new.grf, and their English text (grf_build.py).
+# MSI_DATE_DAY and MSI_NOTIFY_TARGET_WHO are blank on purpose (Korean grammar).
+MSI_GUILD_STORAGE_ITEM_IN_OUT	In/Out
+MSI_ZEROQUEST_QUESTHELP_2	- ALL: View all accepted quests
+MSI_ZEROQUEST_QUESTHELP_4	- You can narrow your search further within the quest list sorted by the combo box.

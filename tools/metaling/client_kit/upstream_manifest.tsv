@@ -1,3 +1,5 @@
+# ROenglishRE	https://github.com/llchrisll/ROenglishRE.git	0684eddba47f87f6c77a14c25416e86a35d30461	2026-11-07 master
+# local path	upstream path	size	git blob
 LuaFiles514/itemInfo.lua	Translation/Renewal/SystemEN/LuaFiles514/itemInfo.lua	22796678	44f91009e5aad53d4851ecf8cf74fdad9de7e78a
 LuaFiles514/itemInfo_f.lua	Translation/Compatibility/2024-03-11/SystemEN/LuaFiles514/itemInfo_f.lua	5151	c36f203692ce3fc85a5b52c80c4f93f17ecb51d9
 LuaFiles514/rotp_f.lua	Translation/Renewal/SystemEN/LuaFiles514/rotp_f.lua	2282	6041f2667fc2949994faa606bc2b754777a29104

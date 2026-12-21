@@ -1,5 +1,6 @@
 -- hangul.lua FILE.lub [PRELUDE.lub] : prints path<TAB>string for every displayed string containing Hangul
 -- (sprite/image fields skipped). Paths collapse the top-level key to "*". Output is CP949; pipe through iconv to read.
+if not arg[1] then io.stderr:write("usage: lua hangul.lua FILE.lub [PRELUDE.lub]\n") os.exit(1) end -- without a file, loadfile reads stdin
 local base=setmetatable({}, {__index=_G})
 if arg[2] then local c=assert(loadfile(arg[2])) setfenv(c,base) c() end
 local e=setmetatable({}, {__index=base}) local c=assert(loadfile(arg[1])) setfenv(c,e) pcall(c)
