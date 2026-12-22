@@ -4841,7 +4841,7 @@ un_bk_q,220,350,4	script	Bioengineer Ebrik#EP15.2MR	4_M_01,{
 			setquest (5359 + .@r);
 			mes "[Bioengineer Ebrik]";
 			if (.@r == 1)
-				mes "should be delivered to the Mechanical AI team. You can deliver this to Mugeosi.";
+				mes "should be delivered to the Mechanical AI team. You can deliver this to Al.";	// metaling: was Mugeosi; Mechanician Al takes the grapes (5360)
 			else if (.@r == 2)
 				mes "should be delivered to the Facilities manager team. You can deliver this to Remodeling.";
 			else
@@ -4859,7 +4859,7 @@ un_bk_q,220,350,4	script	Bioengineer Ebrik#EP15.2MR	4_M_01,{
 			next;
 			mes "[Bioengineer Ebrik]";
 			if (isbegin_quest(5360) == 1)
-				mes "has to be delivered to Mugeosi of the Mechanical AI team.";
+				mes "has to be delivered to Al of the Mechanical AI team.";	// metaling: was Mugeosi
 			else if (isbegin_quest(5361) == 1)
 				mes "has to be delivered to Remodeling of the Facilities manager team.";
 			else
@@ -5477,12 +5477,16 @@ un_bunker,103,95,4	script	Mysterious Device#EP15.2MR1	2_BOARD2,{
 		}
 	}
 	.@all = .@cooldown_status_day[0] + .@cooldown_status_day[1] + .@cooldown_status_day[2] + .@cooldown_status_day[3] + .@cooldown_status_day[4];
-	if (.@all == 1) {
+	// metaling: with no journey active the device did nothing, and the journeys are only handed out
+	// inside un_bk_q, so they could never start. Now it takes the player to Bunker Sayhu (day 1).
+	if (.@all == 1 || .@all == 0) {
 		mes "A mysteriously intense driving energy can be felt from this device.";
 		next;
 		if (select( "Ignore", "Pull it" ) == 1)
 			close;
-		if (.@cooldown_status_day[0] == 1)
+		if (.@all == 0)
+			warp "un_bk_q",98,143;
+		else if (.@cooldown_status_day[0] == 1)
 			warp "un_bk_q",98,143;
 		else if (.@cooldown_status_day[1] == 1)
 			warp "un_bk_q",45,276;

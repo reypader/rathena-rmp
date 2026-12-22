@@ -447,7 +447,8 @@ comodo,226,123,5	script	Wandering Bard	741,{
 			}
 			else {
 				cutin "job_bard_aiolo01",2;
-				set xmas_npc,1;
+				if (xmas_npc < 1)	// metaling: was set to 1 on every visit, which restarted the Lutie errand
+					set xmas_npc,1;
 				mes "[Lalo]";
 				mes "Eh, you still haven't become his friend?";
 				mes "Talking will not be enough.";

@@ -4498,7 +4498,8 @@ function	script	jewel_13_2	{
 		    close;
 		}
 		.@num = getarg(1);
-		if (checkquest(8240+.@num) == -1) {
+		// metaling: a lost Gem can be dug up again (it could not be, and 8246 could not be finished)
+		if (checkquest(8240+.@num) == -1 || countitem(7574+.@num) < 1) {
 			mes "- Under a round pile of earth, -";
 			mes "- there's a "+ .@color$ +" Gem -";
 			mes "- half-buried. -";
@@ -4514,7 +4515,8 @@ function	script	jewel_13_2	{
 			if (rand(1,4) == 2) {
 				mes "- You dug up a pile of earth -";
 				mes "- and pulled out the "+ .@color$ +" Gem -";
-				setquest 8240+.@num;
+				if (checkquest(8240+.@num) == -1)
+					setquest 8240+.@num;
 				getitem 7574+.@num,1;
 				close;
 			}
@@ -4573,7 +4575,7 @@ OnTimer300000:
 	stopnpctimer;
 	end;
 OnTouch_: // metaling: sparkle while this jewel is to be dug up (8246)
-	if (ep13_2_rhea == 5 && checkquest(8241) == -1)
+	if (ep13_2_rhea == 5 && (checkquest(8241) == -1 || countitem(7575) < 1))
 		specialeffect EF_LEVEL99_4, SELF;
 	end;
 }
@@ -4609,7 +4611,7 @@ OnTimer300000:
 	stopnpctimer;
 	end;
 OnTouch_: // metaling: sparkle while this jewel is to be dug up (8246)
-	if (ep13_2_rhea == 5 && checkquest(8242) == -1)
+	if (ep13_2_rhea == 5 && (checkquest(8242) == -1 || countitem(7576) < 1))
 		specialeffect EF_LEVEL99_4, SELF;
 	end;
 }

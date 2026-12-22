@@ -2047,7 +2047,9 @@ job_monk,225,180,1	script	Hyunmoo#mk	89,{
 		warp "prt_monk",194,168;
 		end;
 	}
-	else if (MONK_Q > 14 && MONK_Q < 25 && (countitem(1069) == 0 || countitem(1070)  == 0)) {
+	// metaling: was "countitem(1069) == 0 || countitem(1070) == 0", so 30 of one mushroom and none of the other never
+	// reached the pass check below, and some of both (under 30) got no answer at all
+	else if (MONK_Q > 14 && MONK_Q < 25 && countitem(1069) < 30 && countitem(1070) < 30) {
 		mes "[Hyunmoo]";
 		mes "Nice to meet you. My name is Hyunmoo. I am in charge of the mushroom test.";
 		next;

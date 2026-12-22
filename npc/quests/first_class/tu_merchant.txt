@@ -475,7 +475,7 @@ alberta_in,70,51,5	script	Guarnien	4W_M_02,{
 		next;
 		mes "[Guarnien]";
 		.@chk_soji = getskilllv("MC_INCCARRY");
-		if(.@chk_soji > 3 && .@chk_soji < 10){
+		if(.@chk_soji > 3){	// metaling: was "&& .@chk_soji < 10", so a mastered skill (level 10) was turned away
 			mes "Ah. I can tell that you have. Not bad! By now you should be able to learn the ^871F78Discount^000000 skill, but I'll teach you about that later.";
 			next;
 			mes "[Guarnien]";

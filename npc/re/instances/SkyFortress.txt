@@ -77,8 +77,17 @@ prt_q,249,79,4	script	Scientist Doyeon#a1	4_M_MAYOR,{
 			callsub S_Info;
 			close;
 		}
-		if (isbegin_quest(9418) == 0) {// first entrance
+		// metaling: Doyeon completed 9418 without checking that the Ragged Golem was defeated.
+		// Until it is, she opens the warp again instead.
+		if (isbegin_quest(9418) == 0 || checkquest(9418,HUNTING) != 2) {// first entrance
 			.@party_name$ = getpartyname(getcharid(1));
+			if (isbegin_quest(9418) == 1) {
+				mes "[Scientist Doyeon]";
+				mes "You're back, but that huge Golem";
+				mes "is still standing in the Sky Fortress.";
+				mes "Please try again.";
+				next;
+			}
 			mes "[Scientist Doyeon]";
 			mes "I'm a scientist";
 			mes "living in Prontera.";
@@ -341,7 +350,8 @@ prt_q,243,75,3	script	Fortress Entry Warp Portal#1	PORTAL,{
 		mes "to proceed. -";
 		close;
 	}
-	if (checkquest(9419,PLAYTIME) == 2 || (checkquest(9419,PLAYTIME) == -1 && isbegin_quest(9418) != 1)) {
+	// metaling: also open while 9418 is held and the Ragged Golem not yet defeated (see Doyeon)
+	if (checkquest(9419,PLAYTIME) == 2 || (checkquest(9419,PLAYTIME) == -1 && (isbegin_quest(9418) != 1 || checkquest(9418,HUNTING) != 2))) {
 		setarray .@menu$[0], "Don't step into the warp.", "Step into the warp.";
 		.@type = 1;
 	}

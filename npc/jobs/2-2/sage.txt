@@ -513,6 +513,7 @@ yuno_in03,154,35,4	script	Staff of the Academy#a	742,{
 			delitem 1007,1; //Penetration
 			mes "[Metheus Sylphe]";
 			mes "Well done. Let me proceed with your application request.";
+			set .@SAGE_Q_T,SAGE_Q;	// metaling: the signature line was empty on this path
 			set SAGE_Q,4;
 			next;
 		}
@@ -520,6 +521,7 @@ yuno_in03,154,35,4	script	Staff of the Academy#a	742,{
 			set Zeny, Zeny-70000;
 			mes "[Metheus Sylphe]";
 			mes "Well done. Let me proceed with your application request.";
+			set .@SAGE_Q_T,SAGE_Q;	// metaling: the signature line was empty on this path
 			set SAGE_Q,4;
 			next;
 		}
@@ -541,7 +543,9 @@ yuno_in03,154,35,4	script	Staff of the Academy#a	742,{
 				setarray .@count[0], 50,50,50,50;
 				break;
 			}
-			set .@size, (getarraysize(.@item)-1); 
+			// metaling: the size was one short, so the last item was neither checked nor taken, and after
+			// paying, Metheus said "not ready" and closed before the application form (the "not ready" lines lacked an else)
+			set .@size, getarraysize(.@item);
 			for( set .@i,0 ; .@i < .@size && countitem(.@item[.@i]) >= .@count[.@i] ; set .@i,.@i+1 );
 			if(.@i == .@size) {  
 				if (Zeny > 29999) {
@@ -554,6 +558,7 @@ yuno_in03,154,35,4	script	Staff of the Academy#a	742,{
 					set SAGE_Q,4;
 					next;
 				}
+				else {
 				mes "[Metheus Sylphe]";
 				mes "I am sorry to say that you are not ready yet.";
 				mes "Although you brought all of the items, the money you have now is less than 30,000 zeny.";
@@ -562,6 +567,7 @@ yuno_in03,154,35,4	script	Staff of the Academy#a	742,{
 				mes "As I told you before, you must bring all of those items, as well as the 30,000 zeny together.";
 				mes "Please make sure that you have the required items and money.";
 				close;
+				}
 			}
 			else {
 				mes "[Metheus Sylphe]";

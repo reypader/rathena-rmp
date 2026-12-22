@@ -1821,6 +1821,7 @@ OnDisable:
 	mapannounce "moc_fild22b","Head of the Alliance: All alliance members. All of you should stop your attacks and return to work. That's all.",bc_map;
 	set $@ep13_test,0;
 	disablenpc "Head of the Alliance#moo";
+	stopnpctimer;	// metaling: the timer kept running after a passed test, and OnTimer900000 then reset the player
 	end;
 
 OnMyMobDead:

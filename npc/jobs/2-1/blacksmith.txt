@@ -205,7 +205,7 @@ ein_in01,18,28,4	script	Guildsman#BLS	731,{
 				close;
 			}
 		}
-		else if (BSMITH_Q > 0  && BSMITH_Q < 8) {
+		else if (BSMITH_Q > 0  && BSMITH_Q < 9) {	// metaling: was < 8, so state 8 got no answer and no close button
 			mes "[Altiregen]";
 			mes "You haven't left yet?";
 			mes "Go to Einbech and find ^8E6B23Geschupenschte^000000. Finish helping him out, and when you're done, come back to me.";
@@ -498,7 +498,7 @@ ein_in01,201,27,3	script	Guildsman#alberta	63,{
 				next;
 				mes "[Geschupenschte]";
 				mes "Let's see...your score is..." + .@black_q + " points.";
-				if (.@black_q == 100) {
+				if (.@black_q == 100 || (BSMITH_Q == 2 && .@black_q >= 90)) {	// metaling: the retry promises that one question may be missed
 					set BSMITH_Q,3;
 					if (checkquest(2001) != -1) {
 						changequest 2001,2002;

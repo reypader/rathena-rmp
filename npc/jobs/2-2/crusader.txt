@@ -726,7 +726,10 @@ prt_church,95,127,3	script	Crusader	745,{
 		mes "is " + .@cru_t + " points...";
 		if(.@cru_t == 100) {
 			set CRUS_Q, 8;
-			changequest 3011,3013;
+			if (checkquest(3012) != -1)	// metaling: after a failed quiz the player holds 3012, so 3011 -> 3013 failed
+				changequest 3012,3013;
+			else
+				changequest 3011,3013;
 			mes "Superb! Now, it's time for";
 			mes "you to take the next test.";
 			next;
@@ -739,7 +742,10 @@ prt_church,95,127,3	script	Crusader	745,{
 		}
 		else if(.@cru_t == 90) {
 			set CRUS_Q, 8;
-			changequest 3011,3013;
+			if (checkquest(3012) != -1)	// metaling: after a failed quiz the player holds 3012, so 3011 -> 3013 failed
+				changequest 3012,3013;
+			else
+				changequest 3011,3013;
 			mes "Well done~ Now, it's time for";
 			mes "you to take the next test.";
 			next;
@@ -752,7 +758,10 @@ prt_church,95,127,3	script	Crusader	745,{
 		}
 		else if (.@cru_t == 80 && CRUS_Q == 7) {
 			set CRUS_Q,8;
-			changequest 3011,3013;
+			if (checkquest(3012) != -1)	// metaling: after a failed quiz the player holds 3012, so 3011 -> 3013 failed
+				changequest 3012,3013;
+			else
+				changequest 3011,3013;
 			mes "Seems like you prepared a lot so I'll let you pass this time.";
 			mes "Hurry now and go take the next test.";
 			next;

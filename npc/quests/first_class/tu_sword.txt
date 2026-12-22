@@ -21,6 +21,20 @@
 
 // Shurank
 //============================================================
+// metaling: keeps exactly one tutorial step (8211-8228) in the quest log. The steps were changed with the wrong
+// source IDs (8218 -> 8219 while holding 8217...), or not at all (Provoke cases 8 and 9, 8214 at Bash Level 10,
+// the Sword Mastery step), so old entries stayed in the log and new ones were never given.
+function	script	F_tu_sword_log	{
+	.@new = getarg(0);
+	for ( .@q = 8211; .@q <= 8228; .@q++ ) {
+		if (.@q != .@new && checkquest(.@q) != -1 && checkquest(.@q) != 2)
+			erasequest .@q;
+	}
+	if (checkquest(.@new) == -1)
+		setquest .@new;
+	return;
+}
+
 izlude_in,82,163,3	script	Shurank	733,{
 	mes "[Shurank]";
 	if(Class == Job_Novice || Class == Job_Baby){
@@ -109,6 +123,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "Here is a humble reward for";
 			mes "your great efforts. But do not let your talents allow you to grow arrogant!";
 			set tu_swordman, 23;
+			callfunc "F_tu_sword_log",8228;
 			completequest 8228;
 			if (checkre(3))
 				getexp 186,0;
@@ -168,6 +183,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 		mes "Before you go, please take this.";
 		mes "I hope that you make good use of it as you train to become stronger and stronger. Good luck out there.";
 		set tu_swordman, 23;
+		callfunc "F_tu_sword_log",8228;
 		completequest 8228;
 		getitem 1113,1; //Scimiter
 		close;
@@ -200,7 +216,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "in recognition of";
 			mes "your accomplishment.";
 			set tu_swordman, 22;
-			changequest 8227,8228;
+			callfunc "F_tu_sword_log",8228;
 			if (checkre(3))
 				getexp 186,0;
 			else
@@ -215,6 +231,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 		mes "Next time, I will tell you more about the Magnum Break skill.";
 		mes "I'll be here when you're ready to learn more.";
 		set tu_swordman, 22;
+		callfunc "F_tu_sword_log",8228;	// metaling: without a mastered Sword Mastery the log kept 8227
 		close;
 	case 13:
 		mes "You should leave as soon as possible to meet Dequ'ee in Geffen. You do remember where to find him, don't you?";
@@ -229,8 +246,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "[Shurank]";
 			mes "From that gleam of toughness upon your skin, I see now that I was foolish to ask. Well done~";
 			set tu_swordman, 13;
-			erasequest 8221;
-			setquest 8222;
+			callfunc "F_tu_sword_log",8222;
 			if (checkre(3))
 				getexp 126,0;
 			else
@@ -277,8 +293,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			next;
 			mes "[Shurank]";
 			mes "Since you've learned the Endure skill already, I don't think I need to explain it any further. You've done well.";
-			erasequest 8221;
-			setquest 8222;
+			callfunc "F_tu_sword_log",8222;
 			set tu_swordman, 13;
 			next;
 			mes "[Shurank]";
@@ -294,8 +309,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "[Shurank]";
 			mes "From that gleam of toughness upon your skin, I see now that I was foolish to ask. Well done~";
 			set tu_swordman, 13;
-			erasequest 8221;
-			setquest 8222;
+			callfunc "F_tu_sword_log",8222;
 			if (checkre(3))
 				getexp 126,0;
 			else
@@ -338,7 +352,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "if you can endure attacks";
 			mes "from your enemies!";
 			set tu_swordman, 11;
-			changequest 8220,8221;
+			callfunc "F_tu_sword_log",8221;
 			close;
 		} else if((.@chk_endure > 0) && (.@chk_endure < 2)){
 			mes "[Shurank]";
@@ -359,8 +373,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "[Shurank]";
 			mes "Since you've learned the Endure skill already, I don't think I need to explain it any further. You've done well.";
 			set tu_swordman, 13;
-			erasequest 8221;
-			setquest 8222;
+			callfunc "F_tu_sword_log",8222;
 			next;
 			mes "[Shurank]";
 			mes "Ah, once again, I have";
@@ -374,8 +387,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "[Shurank]";
 			mes "Hm. But judging from the gleam of toughness on your skin, I suppose teaching you about Endure would be a waste of your time. Well done!";
 			set tu_swordman, 13;
-			erasequest 8221;
-			setquest 8222;
+			callfunc "F_tu_sword_log",8222;
 			if (checkre(3))
 				getexp 126,0;
 			else
@@ -400,6 +412,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "[Shurank]";
 			mes "Ah, I see that you have a fairly good understanding of the Provoke skill. Let me reward you in this small way for your efforts.";
 			set tu_swordman, 10;
+			callfunc "F_tu_sword_log",8220;	// metaling: the log kept the old Provoke entry
 			if (checkre(3))
 				getexp 112,0;
 			else
@@ -417,6 +430,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "an outstanding Swordsman.";
 			mes "Here is a small reward...";
 			set tu_swordman, 10;
+			callfunc "F_tu_sword_log",8220;	// metaling: the log kept the old Provoke entry
 			if (checkre(3))
 				getexp 126,0;
 			else
@@ -464,11 +478,13 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "[Shurank]";
 			mes "Alright, come back to me when you become sufficiently skilled in the use of Provoke. In the meantime, keep training.";
 			set tu_swordman, 9;
+			callfunc "F_tu_sword_log",8219;	// metaling: the log kept the old Provoke entry
 			close;
 		} else if((.@chk_provoke > 4) && (.@chk_provoke < 10)){
 			mes "[Shurank]";
 			mes "Ah, I see that you have a fairly good understanding of the Provoke skill. Let me reward you in this small way for your efforts.";
 			set tu_swordman, 10;
+			callfunc "F_tu_sword_log",8220;	// metaling: the log kept the old Provoke entry
 			if (checkre(3))
 				getexp 112,0;
 			else
@@ -486,6 +502,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "an outstanding Swordsman.";
 			mes "Here is a small reward...";
 			set tu_swordman, 10;
+			callfunc "F_tu_sword_log",8220;	// metaling: the log kept the old Provoke entry
 			if (checkre(3))
 				getexp 126,0;
 			else
@@ -537,7 +554,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "Now I ask that you train yourself in the use of Provoke. Come back";
 			mes "to me when you have a sufficient understanding of the use of the Provoke skill.";
 			set tu_swordman, 8;
-			changequest 8217,8218;
+			callfunc "F_tu_sword_log",8218;
 			close;
 		} else if((.@chk_provoke > 0) && (.@chk_provoke < 5)){
 			mes "[Shurank]";
@@ -564,13 +581,13 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "Now I ask that you train yourself in the use of Provoke. Come back";
 			mes "to me when you have a sufficient understanding of the use of the Provoke skill.";
 			set tu_swordman, 9;
-			changequest 8218,8219;
+			callfunc "F_tu_sword_log",8219;
 			close;
 		} else if((.@chk_provoke > 4) && (.@chk_provoke < 10)){
 			mes "[Shurank]";
 			mes "Ah, I see that you have a fairly good understanding of the Provoke skill. Let me reward you in this small way for your efforts.";
 			set tu_swordman, 10;
-			changequest 8219,8220;
+			callfunc "F_tu_sword_log",8220;
 			if (checkre(3))
 				getexp 112,0;
 			else
@@ -588,10 +605,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "an outstanding Swordsman.";
 			mes "Here is a small reward...";
 			set tu_swordman, 10;
-			completequest 8218;
-			completequest 8219;
-			completequest 8220;
-			setquest 8221;
+			callfunc "F_tu_sword_log",8221;
 			if (checkre(3))
 				getexp 126,0;
 			else
@@ -648,7 +662,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 		mes "Although there's a Warp service,";
 		mes "I recommend traveling by foot. You cannot grow strong without testing your strength and practicing your skills!";
 		set tu_swordman, 6;
-		changequest 8215,8216;
+		callfunc "F_tu_sword_log",8216;
 		close;
 	case 4:
 		mes "Since you've mastered Bash,";
@@ -706,7 +720,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			set tu_swordman, 5;
 			next;
 		}
-		setquest 8215;
+		callfunc "F_tu_sword_log",8215;
 		mes "[Shurank]";
 		mes "By now, I believe that you know enough about the Increase HP Recovery skill. Next time, I shall teach you what I know about the Provoke skill.";
 		close;
@@ -728,7 +742,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "Here's a small prize in recognition of your efforts thus far. But don't relax yet! You still have a long way to go before grasping";
 			mes "all of the basics.";
 			set tu_swordman, 4;
-			changequest 8213,8214;
+			callfunc "F_tu_sword_log",8214;
 			if (checkre(3))
 				getexp 97,0;
 			else
@@ -767,7 +781,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "Here's a little reward for all of your hard work. I hope you realize the importance of using Bash as";
 			mes "you grow stronger.";
 			set tu_swordman, 3;
-			changequest 8212,8213;
+			callfunc "F_tu_sword_log",8213;
 			if (checkre(3))
 				getexp 83,0;
 			else
@@ -782,7 +796,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "Here's a small prize in recognition of your efforts thus far. But don't relax yet! You still have a long way to go before grasping";
 			mes "all of the basics.";
 			set tu_swordman, 4;
-			changequest 8212,8214;
+			callfunc "F_tu_sword_log",8214;
 			if (checkre(3))
 				getexp 97,0;
 			else
@@ -821,7 +835,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "Still, for your training efforts, let me give you a humble reward. But remember, we still have more";
 			mes "of the fundamentals to cover!";
 			set tu_swordman, 2;
-			changequest 8211,8212;
+			callfunc "F_tu_sword_log",8212;
 			if (checkre(3))
 				getexp 58,0;
 			else
@@ -854,7 +868,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "[Shurank]";
 			mes "For your efforts and patience, I offer you this small reward. Please take it and grow even stronger...";
 			set tu_swordman, 3;
-			changequest 8211,8213;
+			callfunc "F_tu_sword_log",8213;
 			if (checkre(3))
 				getexp 83,0;
 			else
@@ -872,7 +886,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "Here's a small prize in recognition of your efforts thus far. But don't relax yet! You still have a long way to go before grasping";
 			mes "all of the basics.";
 			set tu_swordman, 4;
-			changequest 8211,8214;
+			callfunc "F_tu_sword_log",8214;
 			if (checkre(3))
 				getexp 97,0;
 			else
@@ -913,7 +927,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 				getexp 49,0;
 			else
 				getexp 490,0;
-			setquest 8211;
+			callfunc "F_tu_sword_log",8211;
 			close;
 		} else if((.@chk_bash > 0) && (.@chk_bash < 5)){
 			mes "[Shurank]";
@@ -936,7 +950,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "Still, for your training efforts, let me give you a humble reward. But remember, we still have more";
 			mes "of the fundamentals to cover!";
 			set tu_swordman, 2;
-			setquest 8212;
+			callfunc "F_tu_sword_log",8212;
 			if (checkre(3))
 				getexp 58,0;
 			else
@@ -962,7 +976,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			mes "Still, for your training efforts, let me give you a humble reward. But remember, we still have more";
 			mes "of the fundamentals to cover!";
 			set tu_swordman, 3;
-			setquest 8213;
+			callfunc "F_tu_sword_log",8213;
 			if (checkre(3))
 				getexp 83,0;
 			else
@@ -983,7 +997,7 @@ izlude_in,82,163,3	script	Shurank	733,{
 			// completequest 8211;
 			// completequest 8212;
 			// completequest 8213;
-			setquest 8214;
+			callfunc "F_tu_sword_log",8214;
 			if (checkre(3))
 				getexp 97,0;
 			else
@@ -1078,7 +1092,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 		mes "Why don't you report back to Shurank now? I guess he still";
 		mes "wants to show you the ropes of Swordsmanship.";
 		set tu_swordman, 21;
-		changequest 8226,8227;
+		callfunc "F_tu_sword_log",8227;
 		close2;
 		if (checkre(0))
 			warp "izlude",127,100;
@@ -1139,7 +1153,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 			mes "[Dequ'ee]";
 			mes "Hurry over to Morocc and monitor Bankley in case he does anything desperate. If something happens, report to me right away!";
 			set tu_swordman, 19;
-			changequest 8224,8225;
+			callfunc "F_tu_sword_log",8225;
 			if (checkre(3))
 				getexp 162,0;
 			else
@@ -1919,7 +1933,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 						mes "out, it's the only clue";
 						mes "that we have...";
 						set tu_swordman, 16;
-						changequest 8223,8224;
+						callfunc "F_tu_sword_log",8224;
 						close;
 					} else {
 						mes "[Dequ'ee]";
@@ -1995,7 +2009,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 		mes "near that city.";
 		next;
 		set tu_swordman, 14;
-		changequest 8222,8223;
+		callfunc "F_tu_sword_log",8223;
 		warp "moc_fild07",359,201;
 		close;
 	}
@@ -2188,7 +2202,7 @@ geffen,154,143,3	script	Dequ'ee	734,{
 					mes "[Dequ'ee]";
 					mes "Thank you for taking the trouble to come this far. Let me reward you with some experience points.";
 					set tu_swordman, 7;
-					changequest 8216,8217;
+					callfunc "F_tu_sword_log",8217;
 					if (checkre(3))
 						getexp 112,0;
 					else
@@ -2429,7 +2443,7 @@ morocc_in,12,156,3	script	Bankley	97,{
 		mes "^3355FFBankley had a sad, pitiable expression on his face. Since the color is still fresh in his cheeks, he died only a little while ago.";
 		mes "^3355FFThere is a long, deep wound in his chest, and a blood drenched knife is clenched in his right hand.^000000";
 		set tu_swordman, 20;
-		changequest 8225,8226;
+		callfunc "F_tu_sword_log",8226;
 		close;
 	}
 	mes "[Bankley]";
