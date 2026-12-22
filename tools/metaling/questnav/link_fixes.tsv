@@ -13,3 +13,5 @@ quest	old	new	why
 3001	comodo,211,155	comodo,226,123	Bard Lalo: npc/jobs/2-2/bard.txt:30
 3003	comodo,211,155	comodo,226,123	Bard Lalo: npc/jobs/2-2/bard.txt:30
 3004	comodo,211,155	comodo,226,123	Bard Lalo: npc/jobs/2-2/bard.txt:30
+1330	harboro1,344,61	rockrdg1,36,250	Mr. McPhy outside the village: npc/re/quests/quests_rockridge.txt:5159
+8036	man_fild01,0,101	airplane,33,69,0,101	Kaci: npc/quests/quests_airship.txt:2887 (the original link had no y)

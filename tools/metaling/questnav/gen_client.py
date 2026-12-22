@@ -35,6 +35,9 @@ KIT = os.path.join(HERE, '..', 'client_kit')
 TARGETS = ['OngoingQuestInfoList_True', 'OngoingQuestInfoList']
 GUIDE_COLOR = '^1d6b3a'
 RESET = '^000000'
+# Windows-1252 symbols the English translation left in the CP949 text (the client can't draw them) -> readable ones
+STRAY = {'\udcbb': '-', '\udca4': '*', '\udcb0': '°', '\udc85': '...', '\udcad': '', '\udcf8': 'o', '\udcf6': 'o',
+         '\udcf1': 'n'}
 
 
 def navi_maps():
@@ -234,7 +237,7 @@ def main():
             if q not in desc:
                 missing.append(q)
                 continue
-            base = [s for s in desc[q] if not s.startswith(GUIDE_COLOR)]
+            base = [''.join(STRAY.get(c, c) for c in s) for s in desc[q] if not s.startswith(GUIDE_COLOR)]
             if any(re.search(r'[\udc80-\udcff]', s) for s in base):
                 sys.exit(f'{target} quest {q}: its text has bytes that are not CP949; fix it in the client first')
             forced[q] = fix_links(q, base, fixes.get(q, []), target) + lines
