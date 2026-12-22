@@ -16,7 +16,8 @@ lua_build() { # lua_build VERSION SHA256 PATCH DEST MAKE_TARGET
 	[ -x "$K/$dest/luac" ] && [ -x "$K/$dest/lua" ] && return
 	mkdir -p "$src" "$K/$dest"
 	[ -f "$src/lua-$v.tar.gz" ] || curl -sSf -o "$src/lua-$v.tar.gz" "https://www.lua.org/ftp/lua-$v.tar.gz"
-	echo "$sum  $src/lua-$v.tar.gz" | sha256sum -c --quiet
+	local got; got=$(sha256sum "$src/lua-$v.tar.gz" | cut -d' ' -f1)  # no -c: macOS's sha256sum lacks --quiet
+	[ "$got" = "$sum" ] || { echo "lua-$v.tar.gz: sha256 $got, expected $sum" >&2; exit 1; }
 	rm -rf "$src/lua-$v"; tar -xzf "$src/lua-$v.tar.gz" -C "$src"
 	(cd "$src" && patch -s -p1 < "$K/patches/$patch")
 	make -s -C "$src/lua-$v" $target > "$src/lua-$v.log" 2>&1 || { echo "Lua $v build failed: see $src/lua-$v.log" >&2; exit 1; }

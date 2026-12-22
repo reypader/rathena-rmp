@@ -26,7 +26,7 @@ while IFS=$'\t' read -r local up size blob; do
 	[ "$got" = "$blob" ] || { echo "$up: blob $got at $COMMIT, manifest says $blob" >&2; exit 1; }
 	mkdir -p "$(dirname "$DST/$local")"
 	git -C "$R" cat-file blob "$blob" > "$DST/$local.tmp"
-	[ "$(git hash-object "$DST/$local.tmp")" = "$blob" ] && [ "$(stat -c %s "$DST/$local.tmp")" = "$size" ] \
+	[ "$(git hash-object "$DST/$local.tmp")" = "$blob" ] && [ "$(wc -c < "$DST/$local.tmp" | tr -d ' ')" = "$size" ] \
 		|| { echo "$local: content check failed" >&2; exit 1; }
 	mv "$DST/$local.tmp" "$DST/$local"; n=$((n + 1))
 done < "$M"
