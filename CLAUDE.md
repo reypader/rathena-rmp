@@ -87,10 +87,12 @@ Work through these in order:
      still needs investigating.
    - Links, places, requirements and notes in the client quest window: done for every quest
      (2026-12-21 to 22, before step 3 by the user's choice). The script bugs found on the way are
-     still to be fixed. Tools, rules and workflow: `tools/metaling/questnav/README.md`. State: `HANDOFF.md`. The client kit moved into
+     fixed (2026-12-22). Tools, rules and workflow: `tools/metaling/questnav/README.md`. State: `HANDOFF.md`. The client kit moved into
      this repo first (2026-12-21).
 
 ## Conventions
+- **Solo players** (user, 2026-12-22): every quest, instance and access must be possible alone. Lower multi-player
+  gates (party size, players in an area, waiting rooms) to one player or add a solo path, with a `// metaling:` comment.
 - NPC script reference: `doc/script_commands.txt`. Quest DB format: `doc/quest_db.txt`.
 - Verify script edits by restarting the map server and checking `docker compose logs map` for
   `[Error]` and `[Warning]` lines mentioning the changed file.

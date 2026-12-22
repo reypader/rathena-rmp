@@ -11,8 +11,9 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   installed and the old `translation_kit/` is deleted (user, 2026-12-21).
 - **Milestone step 4, quest guidance: all waves are done (2026-12-22).** 2,120 quests have guide lines, every unlinked
   step was reviewed, and the client is installed. The user checked the Malaya links in game: they work; nothing later was
-  tested in game. **Next: the collected script bugs** (user: collect them during the waves, fix them towards the end),
-  see "Step 4: next" below. The user wanted sessions kept short to manage context (2026-12-21). Step 3 (easier dialog navigation) is not
+  tested in game. **The collected script bugs are fixed (2026-12-22)**, see "Script bug fixes" below. **Next: the solo
+  access wave** (user's rule, 2026-12-22: every quest, instance and access must be possible for a solo player), see
+  "Step 4: next". The user wanted sessions kept short to manage context (2026-12-21). Step 3 (easier dialog navigation) is not
   started; the user chose step 4 first. The approach proposed for step 3: survey how the scripts handle menus, `next`
   and `close`, agree on rules, then pilot one small file. The rule in `CLAUDE.md` comes first: an early close must
   never skip a variable or item change that a later step needs.
@@ -291,9 +292,53 @@ Small:
   Energy Crystal/High Energy Crystal, Mana Crystallines/Mana Crystal, Ore Box/Purple Ore Crate, "Farmiliar" (11121),
   Molgenstein/Morgenstein, 12532's broken item link. The rest is in the reports.
 
+## Script bug fixes (2026-12-22)
+Commits ddca28d-4b0d298. The lists under waves 1-4 above are settled by this section. The map server loads cleanly (24,169
+NPCs, 4,824 quests). Nothing was tested in game. Guide notes that warned about a fixed bug were removed or reworded, and the
+client was rebuilt and installed (the two quest files; backup `tools/metaling/client_kit/out/installed_before/2026-12-22_230417/`).
+- **Decisions (user, 2026-12-22):**
+  - **Solo players must be able to do every quest, instance and access.** Multi-player gates are lowered to one player or
+    get a solo path, without asking again (also in `CLAUDE.md`).
+  - Bunker journeys: with no journey active, the Mysterious Device takes the player to Bunker Sayhu (day 1).
+  - Thanatos: Burled opens the 3rd floor gate for one player. Hugel 8047: the Arcade Owner takes the player to Eukran.
+  - Sky Fortress: Doyeon checks the kill (Stefan.J.E.Wolf, quest 9418) and opens the warp again until it is done;
+    reporting stays leader-only.
+- **Fixed:** everything in the lists above except the items below. Ayothaya's Shaman quest IDs were realigned with their
+  client texts (12035 first materials, 12036 slates, 12037 second materials, 12038 comrade, 12039 report), guarded so
+  players already in the quest end up on the right entry. The Swordsman tutorial's log goes through one helper,
+  `F_tu_sword_log`. The academy's job quests (9266, 12307, 14142, 13101) are completed in `Job_Change`
+  (`Global_Functions.txt`). `quest_db` got 14577 and 14578. Also found and fixed on the way: Sage's signature line, Rock Ridge
+  sand mound IDs that clashed with 16085/16087/16088, Jasira's lost Lotus Flower, the librarian's third menu (16.2).
+- **Not fixed, on purpose:**
+  - 3465 (Terrian): the Illusion of Labyrinth is unfinished upstream. Its monsters are commented out in `mob_db` and nothing
+    spawns on `prt_mz03_i`, so the `quest_db` entry stays commented out.
+  - Missing content, no quest blocked: Bazett's three other investigation spots (`quests_13_2.txt`, fewer Manuk Coins), the
+    academy's Fire Eggs (2299), vending machine (12306), "Hono O" (4268) and the old training ground (7117-7127).
+  - Not bugs: the Eden Cat Paw Agent exists (`quests_dicastes.txt:7451`, same room as Instructor Ur; 50,000 zeny and Base
+    Level 70 the first time; the 7233 guide now shows the route). Brasilis' Open Manhole is only reachable after the quest
+    gate; the Recluse checking the Bananas that the Water lily takes later is the design. Hotcha gives no Job exp at Base 100+
+    and Job 50+, like the other Mora dealers.
+  - Needs an official value: 10084 has no hunt target (Wild Rose, count unknown; the guide says no hunt is needed), and Royal
+    Guard digging spots 06 and 07 share a cell.
+  - Story text: Rookie's Fluorescent Liquid source (`quests_17_2.txt:3815`).
+  - Harmless dead code: `quests_rockridge.txt` second `rock_main_quest == 20` (Concave Rock), `quests_rachel.txt:1379`, Hotcha's
+    second `.@playtime == 2` (`quests_mora.txt`).
+- **To check in game:** pull the bunker's Mysterious Device (`un_bunker 103,95`) with no journey; Rock Ridge sand mounds during
+  16078 (mounds and cacti visible, effects shown, the Coyote encounters still happen); Burled's gate alone (`tha_t02 231,161`,
+  `thana_tower` > 0); the Arcade Owner at Hugel's bingo arcade with `hg_ma1` 6; a Sky Fortress run left before the boss; the
+  Swordsman tutorial's quest log.
+
 ## Step 4: next
-- **Fix the script bugs** listed above and under waves 1 and 2. Suggested order: the ones that block a quest, then the quest
-  log ones, then the small ones; ask the user about the ones that change official behaviour (Thanatos gate, bunker entry).
+- **Solo access wave** (user's rule). Surveyed 2026-12-22 (grep for party counts, `getareausers`, waiting rooms):
+  - Party Relay (`npc/quests/partyrelay.txt`): leader of a party of 6 or more, in a guild, at every step.
+  - Guild Relay (`npc/quests/guildrelay.txt:2525-2582`): parties of exactly 6, 8 or 10 members.
+  - Louyang revolution (`quests_louyang.txt:4700-4920`, `QL_REVOL`): each stage needs one more party member, up to 8.
+  - Nameless Island treasure (`quests_nameless.txt:9947`): a party of 2 or more.
+  - Hugel Bingo (`npc/other/hugel_bingo.txt:29`): the waiting room needs 5 players (8047 no longer needs it).
+  - Minigames and PvP, probably out of scope (ask): Poring War (10, or 5 a team), battlegrounds (Tierra, Flavius, KvM),
+    the arena waiting rooms (already 1).
+  - Not yet searched: instance scripts that check the party size another way, `mobcount`/`getmapusers` gates, and "only the
+    leader" steps (Sky Fortress reporting stays leader-only by the user's choice; a party of one works there).
 - Then the points under "Still open from the assessment".
 - If the client data changes (`data.grf`), rerun `tools/metaling/questnav/navi_maps.py`.
 - Before a wave, if `assess.py` fails because `work/files.tsv` of the proofreading is missing, rerun
@@ -301,7 +346,7 @@ Small:
 - Lines installed so far are not tested in game beyond Malaya; ask the user to spot-check a quest or two per wave.
 
 ## Still open from the assessment
-- Fix the three quest IDs missing from `quest_db` (3465, 14577, 14578) in `quest_db` and the client.
+- Quest IDs missing from `quest_db`: 14577 and 14578 were added (2026-12-22); 3465 cannot work (see "Script bug fixes").
 - `navigateto` (or a quest log) for the 115 older quest files without one.
 - Kill and item requirements in `Targets` (379 of 2,972 steps have them).
 - In game: does a quest window link to a map the navigation doesn't know (an instance, `ecl_in04`) do anything? If it
