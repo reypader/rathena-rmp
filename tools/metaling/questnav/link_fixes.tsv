@@ -1,0 +1,10 @@
+quest	old	new	why
+2183	splendide,160 264	splendide,160,264	comma missing
+3460	tur_d03_i,125,86	tur_d03_i,125,186	Orian: npc/re/quests/illusion_investigation.txt:770
+7201	dic_fild02,71,357	dic_fild02,224,74	middle of the 30 crack spots: npc/re/quests/quests_dicastes.txt:4969
+8664	ra_fild01,368,183	ra_fild03,368,183	Map Examiner Lauren: npc/re/quests/juno_monster_society.txt
+10065	lhz_in01,201,152	lhz_in01,132,259	Sikaiz: npc/quests/quests_13_1.txt:794
+10066	lhz_in01,201,152	lhz_in01,132,259	Sikaiz: npc/quests/quests_13_1.txt:794
+10067	lhz_in01,201,152	lhz_in01,132,259	Sikaiz: npc/quests/quests_13_1.txt:794
+10069	lhz_in01,201,152	lhz_in01,132,259	Sikaiz: npc/quests/quests_13_1.txt:794
+10072	lhz_in01,201,152	lhz_in01,132,259	Sikaiz: npc/quests/quests_13_1.txt:794

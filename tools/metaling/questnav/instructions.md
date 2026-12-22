@@ -108,3 +108,6 @@ Write `tools/metaling/questnav/work/reports/<batch>.md` (create the folder if ne
   `quest_db` `Drops` rates are not multiplied.
 - An `area` like "in Thor Volcano Dungeon" for a side map behind a portal sends the player wandering; name the portal and
   its floor. Don't write "of Inside X" (a map name); write "in the east of X".
+- "Nothing gives item 6713, so the temple can't be passed" was wrong: `quest_db` `Drops` hand out quest items by
+  `AegisName` while the quest is active. Before reporting an item as impossible to get, grep `db/re/` and `npc/` for its
+  `AegisName` too, not only its ID.

@@ -75,6 +75,25 @@ def read_descriptions(path):
     return out
 
 
+def read_link_fixes():
+    """{quest: [(old target, new target)]} from link_fixes.tsv: wrong links in the client's own quest text."""
+    out = collections.defaultdict(list)
+    for line in open(os.path.join(HERE, 'link_fixes.tsv'), encoding='utf-8').read().splitlines()[1:]:
+        q, old, new = line.split('\t')[:3]
+        out[int(q)].append((old, new))
+    return out
+
+
+def fix_links(q, lines, fixes, target):
+    """The description lines with their wrong links corrected (they may be already, in the last build)."""
+    for old, new in fixes:
+        if any(f'<INFO>{old},' in s for s in lines):
+            lines = [s.replace(f'<INFO>{old},', f'<INFO>{new},') for s in lines]
+        elif not any(f'<INFO>{new},' in s for s in lines):
+            print(f'  warning: {target} quest {q} has no link to {old}; check link_fixes.tsv')
+    return lines
+
+
 def read_guides(paths=None):
     rows, problems = [], []
     for path in paths or sorted(glob.glob(os.path.join(HERE, 'guides', '*.tsv'))):
@@ -190,6 +209,7 @@ def main():
         print('\n'.join(problems))
         sys.exit(f'{len(problems)} problem(s); nothing written')
     extra = guide_lines(rows, hidden_links)
+    fixes = read_link_fixes()
     for target in TARGETS:
         desc = read_descriptions(os.path.join(KIT, 'out', target + '.lua'))
         forced, missing = {}, []
@@ -200,12 +220,16 @@ def main():
             base = [s for s in desc[q] if not s.startswith(GUIDE_COLOR)]
             if any(re.search(r'[\udc80-\udcff]', s) for s in base):
                 sys.exit(f'{target} quest {q}: its text has bytes that are not CP949; fix it in the client first')
-            forced[q] = base + lines
+            forced[q] = fix_links(q, base, fixes.get(q, []), target) + lines
         # quests guided before but no longer: restore their original text
         for q, lines in desc.items():
             if q not in extra and any(s.startswith(GUIDE_COLOR) for s in lines):
                 forced[q] = [s for s in lines if not s.startswith(GUIDE_COLOR)]
-        print(f'{target}: {len(forced)} quests get guide lines; {len(missing)} guided quests not in this file')
+        guided = len(forced)
+        for q in sorted(fixes):
+            if q in desc and q not in extra:
+                forced[q] = fix_links(q, forced.get(q, desc[q]), fixes[q], target)
+        print(f'{target}: {guided} quests get guide lines; {len(missing)} guided quests not in this file')
         if check:
             for q in list(forced)[:3]:
                 print(f'  {q}:', ' | '.join(forced[q][-3:]))
