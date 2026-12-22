@@ -10569,7 +10569,7 @@ rebel_in,104,24,7	duplicate(dummy_cloaked_npc)	Nice Looking Gun#16.2rm	4_M_REBEL
 rebel_in,106,25,3	duplicate(dummy_cloaked_npc)	Charity#16.2rm	4_CAT
 
 // Milo - Cat
-einbech,34,209,3	script	Empty bench#16.2rm2	HIDDEN_NPC,{
+einbech,34,209,3	script	Empty bench#16.2rm2	HIDDEN_NPC,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (isbegin_quest(16041) == 1 || isbegin_quest(16043) == 1) {
 		if (countitem(25162) < 1) {
 			mes "No more Crispy Anchovy. Let's go back to Milo and get some more.";
@@ -10613,12 +10613,17 @@ einbech,34,209,3	script	Empty bench#16.2rm2	HIDDEN_NPC,{
 		cloakonnpcself( "Charity#16.2rmb3" );
 	end;
 
+OnTouch_: // metaling: sparkle while Charity is being looked for (16041, 16043)
+	if ((isbegin_quest(16041) == 1 || isbegin_quest(16043) == 1) && countitem(25162) > 0)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 OnTimer30000:
 	stopnpctimer;
 	enablenpc();
 	end;
 }
-einbech,144,98,3	duplicate(Empty bench#16.2rm2)	Empty bench#16.2rm3	HIDDEN_NPC
+// metaling: ",3,3" touch area added for the sparkle in Empty bench#16.2rm2
+einbech,144,98,3	duplicate(Empty bench#16.2rm2)	Empty bench#16.2rm3	HIDDEN_NPC,3,3
 
 einbech,34,203,7	duplicate(dummy_cloaked_npc)	Charity#16.2rmb2	4_CAT
 einbech,141,98,5	duplicate(dummy_cloaked_npc)	Charity#16.2rmb3	4_CAT

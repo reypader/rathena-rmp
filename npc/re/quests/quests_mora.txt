@@ -378,6 +378,10 @@ OnTouch:
 	mes "- You decide to look around. -";
 	donpcevent "Bush"+.@i+"Timer::OnEnable";
 	close;
+OnTouch_: // metaling: sparkle while the Lapine search (11183) is on (the copies below have touch areas for it)
+	if (ep14_1_bs == 3)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 OnEnable:
 	enablenpc();
 	donpcevent "Bush"+charat(strnpcinfo(2),9)+"Timer::OnDisable";
@@ -446,37 +450,38 @@ OnTimer5000:
 	end;
 }
 
-spl_fild02,79,104,0	duplicate(#mora_bush)	Bush#ep14_1_bs1	111
+// metaling: ",2,2" touch areas added to the bushes for the sparkle in #mora_bush
+spl_fild02,79,104,0	duplicate(#mora_bush)	Bush#ep14_1_bs1	111,2,2
 spl_fild02,79,104,0	duplicate(#mora_pouch)	#ep14_1_bs1	139,2,2
 spl_fild02,79,104,6	duplicate(#mora_fairy)	Fairy#cmd11	440
 spl_fild02,79,104,6	duplicate(#mora_fairy)	Fairy#cmd12	445
 spl_fild02,79,104,6	duplicate(#mora_fairy)	Fairy#cmd13	439
 
-spl_fild02,103,344,0	duplicate(#mora_bush)	Bush#ep14_1_bs2	111
+spl_fild02,103,344,0	duplicate(#mora_bush)	Bush#ep14_1_bs2	111,2,2
 spl_fild02,103,344,0	duplicate(#mora_pouch)	#ep14_1_bs2	139,2,2
 spl_fild02,103,344,6	duplicate(#mora_fairy)	Fairy#cmd21	440
 spl_fild02,103,344,6	duplicate(#mora_fairy)	Fairy#cmd22	445
 spl_fild02,103,344,6	duplicate(#mora_fairy)	Fairy#cmd23	439
 
-spl_fild02,261,323,0	duplicate(#mora_bush)	Bush#ep14_1_bs3	111
+spl_fild02,261,323,0	duplicate(#mora_bush)	Bush#ep14_1_bs3	111,2,2
 spl_fild02,261,323,0	duplicate(#mora_pouch)	#ep14_1_bs3	139,2,2
 spl_fild02,261,323,6	duplicate(#mora_fairy)	Fairy#cmd31	440
 spl_fild02,261,323,6	duplicate(#mora_fairy)	Fairy#cmd32	445
 spl_fild02,261,323,6	duplicate(#mora_fairy)	Fairy#cmd33	439
 
-spl_fild02,137,305,0	duplicate(#mora_bush)	Bush#ep14_1_bs4	111
+spl_fild02,137,305,0	duplicate(#mora_bush)	Bush#ep14_1_bs4	111,2,2
 spl_fild02,137,305,0	duplicate(#mora_pouch)	#ep14_1_bs4	139,2,2
 spl_fild02,137,305,6	duplicate(#mora_fairy)	Fairy#cmd41	440
 spl_fild02,137,305,6	duplicate(#mora_fairy)	Fairy#cmd42	445
 spl_fild02,137,305,6	duplicate(#mora_fairy)	Fairy#cmd43	439
 
-spl_fild02,23,196,0	duplicate(#mora_bush)	Bush#ep14_1_bs5	111
+spl_fild02,23,196,0	duplicate(#mora_bush)	Bush#ep14_1_bs5	111,2,2
 spl_fild02,23,196,0	duplicate(#mora_pouch)	#ep14_1_bs5	139,2,2
 spl_fild02,23,196,6	duplicate(#mora_fairy)	Fairy#cmd51	440
 spl_fild02,23,196,6	duplicate(#mora_fairy)	Fairy#cmd52	445
 spl_fild02,23,196,6	duplicate(#mora_fairy)	Fairy#cmd53	439
 
-spl_fild02,186,260,0	duplicate(#mora_bush)	Bush#ep14_1_bs6	111
+spl_fild02,186,260,0	duplicate(#mora_bush)	Bush#ep14_1_bs6	111,2,2
 spl_fild02,186,260,0	duplicate(#mora_pouch)	#ep14_1_bs6	139,2,2
 spl_fild02,186,260,6	duplicate(#mora_fairy)	Fairy#cmd61	440
 spl_fild02,186,260,6	duplicate(#mora_fairy)	Fairy#cmd62	445
@@ -3451,7 +3456,7 @@ L_CheckWeight:
 	return;
 }
 
-mora,114,79,0	script	Black Shadow#ep14_muk	844,{
+mora,114,79,0	script	Black Shadow#ep14_muk	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (checkweight(1201,1) == 0 || MaxWeight - Weight < 500) {
 		mes "^FF0000- Warning message -";
 		mes "- Hang on there!! -";
@@ -4055,6 +4060,10 @@ L_CheckPCAlive:
 		end;
 	}
 	return;
+OnTouch_: // metaling: sparkle while the player looks for Fishee (5034)
+	if (checkquest(5034) > -1 && checkquest(5034) < 2)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 OnInit:
 	disablenpc "Black Shadow#ep14_muk";
 	end;
@@ -4355,11 +4364,16 @@ mora,118,86,0	duplicate(???#mora)	???#ep14_muk05	844,2,2
 	}
 	mes "You see a puddle with a calm surface.";
 	close;
+OnTouch_: // metaling: sparkle at the puddle of the player's own family search (5030-5033)
+	if (ep14_1_goki == 30 && checkquest(5029 + atoi(charat(strnpcinfo(2),9))) > -1 && checkquest(5029 + atoi(charat(strnpcinfo(2),9))) < 2)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
-bif_fild02,315,285,0	duplicate(#mora_puddle)	Puddle#ep14_muk01	844
-bif_fild02,65,109,0	duplicate(#mora_puddle)	Puddle#ep14_muk02	844
-bif_fild02,223,71,0	duplicate(#mora_puddle)	Puddle#ep14_muk03	844
-bif_fild02,113,340,0	duplicate(#mora_puddle)	Puddle#ep14_muk04	844
+// metaling: ",3,3" touch areas added to the puddles for the sparkle in #mora_puddle
+bif_fild02,315,285,0	duplicate(#mora_puddle)	Puddle#ep14_muk01	844,3,3
+bif_fild02,65,109,0	duplicate(#mora_puddle)	Puddle#ep14_muk02	844,3,3
+bif_fild02,223,71,0	duplicate(#mora_puddle)	Puddle#ep14_muk03	844,3,3
+bif_fild02,113,340,0	duplicate(#mora_puddle)	Puddle#ep14_muk04	844,3,3
 
 // Mora Daily Quests :: ep14_1_dealer
 //============================================================
@@ -5130,16 +5144,17 @@ function	script	mora_remains	{
 	mes "You see traces of recent digging.";
 	close;
 }
-1@mist,132,100,0	script	Tazaar's Remains#33	844,{ callfunc "mora_remains",12243,"Tazaar",6,526,3; }	//Royal_Jelly
-1@mist,102,242,0	script	Naizar's Remains#33	844,{ callfunc "mora_remains",12244,"Naizar",5,942,17; }	//Yoyo_Tail
-1@mist,145,245,0	script	Meshir's Remains#33	844,{ callfunc "mora_remains",12245,"Meshir",5,943,4; }	//Solid_Shell
-1@mist,196,276,0	script	Noirit's Remains#33	844,{ callfunc "mora_remains",12246,"Noirit",6,549,3; }	//Nice_Sweet_Potato
-1@mist,304,327,0	script	Pajama God's Remains#33	844,{ callfunc "mora_remains",12247,"Pajama God",5,945,18; }	//Raccoon_Leaf
-1@mist,334,287,0	script	Mendel's Remains#33	844,{ callfunc "mora_remains",12248,"Mendel",7,946,31; }	//Snail's_Shell
-1@mist,330,177,0	script	Milebit's Remains#33	844,{ callfunc "mora_remains",12249,"Milebit",5,7008,17; }	//Stiff_Horn
-1@mist,284,84,0	script	Kunmun's Remains#33	844,{ callfunc "mora_remains",12250,"Kunmun",4,6380,20; }	//Mora_Coin
-1@mist,170,54,0	script	Tsaihokin's Remains#33	844,{ callfunc "mora_remains",12251,"Tsaihokin",2,929,5; }	//Immortal_Heart
-1@mist,118,43,0	script	Tuar's Remains#33	844,{ callfunc "mora_remains",12252,"Tuar",3,6380,20; }	//Mora_Coin
+// metaling: touch areas and OnTouch_ added to the remains: they sparkle while their search task is on
+1@mist,132,100,0	script	Tazaar's Remains#33	844,3,3,{ callfunc "mora_remains",12243,"Tazaar",6,526,3; end; OnTouch_: if (checkquest(12243) > -1) specialeffect EF_LEVEL99_4, SELF; end; }	//Royal_Jelly
+1@mist,102,242,0	script	Naizar's Remains#33	844,3,3,{ callfunc "mora_remains",12244,"Naizar",5,942,17; end; OnTouch_: if (checkquest(12244) > -1) specialeffect EF_LEVEL99_4, SELF; end; }	//Yoyo_Tail
+1@mist,145,245,0	script	Meshir's Remains#33	844,3,3,{ callfunc "mora_remains",12245,"Meshir",5,943,4; end; OnTouch_: if (checkquest(12245) > -1) specialeffect EF_LEVEL99_4, SELF; end; }	//Solid_Shell
+1@mist,196,276,0	script	Noirit's Remains#33	844,3,3,{ callfunc "mora_remains",12246,"Noirit",6,549,3; end; OnTouch_: if (checkquest(12246) > -1) specialeffect EF_LEVEL99_4, SELF; end; }	//Nice_Sweet_Potato
+1@mist,304,327,0	script	Pajama God's Remains#33	844,3,3,{ callfunc "mora_remains",12247,"Pajama God",5,945,18; end; OnTouch_: if (checkquest(12247) > -1) specialeffect EF_LEVEL99_4, SELF; end; }	//Raccoon_Leaf
+1@mist,334,287,0	script	Mendel's Remains#33	844,3,3,{ callfunc "mora_remains",12248,"Mendel",7,946,31; end; OnTouch_: if (checkquest(12248) > -1) specialeffect EF_LEVEL99_4, SELF; end; }	//Snail's_Shell
+1@mist,330,177,0	script	Milebit's Remains#33	844,3,3,{ callfunc "mora_remains",12249,"Milebit",5,7008,17; end; OnTouch_: if (checkquest(12249) > -1) specialeffect EF_LEVEL99_4, SELF; end; }	//Stiff_Horn
+1@mist,284,84,0	script	Kunmun's Remains#33	844,3,3,{ callfunc "mora_remains",12250,"Kunmun",4,6380,20; end; OnTouch_: if (checkquest(12250) > -1) specialeffect EF_LEVEL99_4, SELF; end; }	//Mora_Coin
+1@mist,170,54,0	script	Tsaihokin's Remains#33	844,3,3,{ callfunc "mora_remains",12251,"Tsaihokin",2,929,5; end; OnTouch_: if (checkquest(12251) > -1) specialeffect EF_LEVEL99_4, SELF; end; }	//Immortal_Heart
+1@mist,118,43,0	script	Tuar's Remains#33	844,3,3,{ callfunc "mora_remains",12252,"Tuar",3,6380,20; end; OnTouch_: if (checkquest(12252) > -1) specialeffect EF_LEVEL99_4, SELF; end; }	//Mora_Coin
 
 // Knights of the Neighborhood :: ep14_1_mora_knight
 //============================================================

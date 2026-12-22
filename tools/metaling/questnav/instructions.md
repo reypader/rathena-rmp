@@ -91,3 +91,11 @@ Write `tools/metaling/questnav/work/reports/<batch>.md` (create the folder if ne
 - The ender of "collect 10 samples" was the NPC you report to; the samples came from 7 invisible traces elsewhere.
 - A quest marker ("Delivered to Pedro!") got six links. Markers get `skip`.
 - An admin NPC in the GM room was a draft target. Drop such rows.
+- A note named an item by its description ("Luxurious Dishes"); the server item is "High-Class Dish". Write item and
+  monster names as `db/re/item_db_*.yml` and `mob_db.yml` have them (`Name`).
+- "Defeat: [Zeith]" for an NPC frozen in ice that the player frees by attacking a monster copy. Say what the player does.
+- "Removed at the 04:00 reset": `TimeLimit: 4h` (no `+`) is a time of day when the quest expires; say that instead.
+- A hunt note named no hunting ground because the monster has no field spawn: grep `npc/` for its ID (`monster` lines in
+  instance scripts) before giving up.
+- Links to maps the client navigation doesn't know (`--validate` lists them) become plain text. Make their `area` say how
+  to get there, and add a `Way in` row for the NPC that warps the player in.

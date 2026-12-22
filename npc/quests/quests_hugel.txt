@@ -5188,7 +5188,7 @@ hu_fild06,190,367,3	script	Torpy's Mom	701,{
 	}
 }
 
-hugel,100,176,3	script	Suspicious Barrel	111,{
+hugel,100,176,3	script	Suspicious Barrel	111,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (hg_ubu01 == 3) {
 		mes "[Strange Man]";
 		mes "So... hun...gry...";
@@ -5366,6 +5366,11 @@ hugel,100,176,3	script	Suspicious Barrel	111,{
 		mes "^800080However, it doesn't seem to be a big deal.^000000";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while the hungry man in the barrel waits (12046, 12047)
+	if (hg_ubu01 >= 3 && hg_ubu01 <= 5)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 hugel,100,174,3	script	Strange Man#Hugel	898,{
@@ -7370,7 +7375,7 @@ OnTouch_:
 	}
 }
 
-hugel,72,101,0	script	Burupu's Instructions	111,{
+hugel,72,101,0	script	Burupu's Instructions	111,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (hg_milk < 6) {
 		mes "^3355FFYou've found a small^000000";
 		mes "^3355FFnotebook on the ground.^000000";
@@ -7502,6 +7507,11 @@ hugel,72,101,0	script	Burupu's Instructions	111,{
 	}
 	close2;
 	if (checkquest(12042) > -1) erasequest 12042;
+	end;
+	end;
+OnTouch_: // metaling: sparkle while Burupu's notebook is still to be read (12042)
+	if (checkquest(12042) > -1)
+		specialeffect EF_LEVEL99_4, SELF;
 	end;
 }
 

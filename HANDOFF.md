@@ -2,7 +2,7 @@
 
 Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the client folder.
 
-# Where things stand (2026-12-21)
+# Where things stand (2026-12-22)
 - **Step 2 (proofreading and names) is finished** except for the user's in-game checks and the client scan, both listed
   under step 2. NPC names, quest titles, the last item names and two quest data errors were settled on 2026-12-20; the
   outcomes are under "Open" in step 2.
@@ -10,9 +10,10 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   plus a fresh client reproduces the installed client; details in "Client kit move" below. The relocated build is
   installed and the old `translation_kit/` is deleted (user, 2026-12-21).
 - **Milestone step 4, quest guidance, run in agent waves.** Malaya and Lasagna were done by hand, wave 1 (Dewata,
-  Louyang, Brasilis) by 3 Sonnet agents, all installed on 2026-12-21. The user checked the Malaya links in game: they
-  work. **After the kit move: run wave 2** following `tools/metaling/questnav/README.md` ("One wave"); see "Step 4: next" below.
-  The user asked for a new session per wave to manage context (2026-12-21). Step 3 (easier dialog navigation) is not
+  Louyang, Brasilis) by 3 Sonnet agents (2026-12-21), wave 2 (episodes 16.1 and 16.2, Eclage, illusion dungeons, Dicastes,
+  academy, Eden, Hugel, Mora) by 8 Sonnet agents (2026-12-22); all installed, 960 quests guided. The user checked the
+  Malaya links in game: they work. **Next: wave 3**, see "Step 4: next" below. The user asked for a new session per wave
+  to manage context (2026-12-21). Step 3 (easier dialog navigation) is not
   started; the user chose step 4 first. The approach proposed for step 3: survey how the scripts handle menus, `next`
   and `close`, agree on rules, then pilot one small file. The rule in `CLAUDE.md` comes first: an early close must
   never skip a variable or item change that a later step needs.
@@ -170,12 +171,68 @@ that ends the step and link problems), `files.tsv` (per script) and `no_quest_lo
   Dragon" (mob: Comodo); Brasilis 2201 never mentions going to Jasira after Marta, 2203 says "admire" where the player
   must click the Water lily and give bananas, 2206 doesn't mention the flower.
 
+## Wave 2 (2026-12-22, 8 Sonnet agents)
+- Guides (quests in the file / quests given lines): `ep16_1` 179/133, `eclage` 194/104, `ep16_2` 134/81, `illusion`
+  158/89 (also `illusion_investigation.txt`), `dicastes` 100/62, `academy` 83/44, `eden` 74/70 (`eden_quests` and
+  `eden_tutorial` only), `hugel` 58/58, `mora` 91/56. 697 quests got lines, 960 in all. Unlinked steps: 1,813 -> 1,146.
+  Reports: `tools/metaling/questnav/work/reports/wave2_*.md` (gitignored). Agents took 4-13 minutes each.
+- **Tool fixes found on the way:**
+  - `npcscan.py` read only `db/map_cache.dat`. The renewal server loads `db/import`, `db/re`, then `db/map_cache.dat` and
+    keeps the first copy, so Prontera, Alberta and `prt_in` were "not in the map cache". Fixed.
+  - **The client navigation only knows 690 maps** (`data.grf` `navi_map_krpri.lub`): most instances (`1@mist`, `1@mir`...),
+    `ecl_in04` (the Laphine residence, Hiel's workshop, the prison), `new_1-3` (academy garden), `que_bingo`, `que_hugel`
+    are missing. The official quest text never links into an instance. `navi_maps.py` extracts the list into the committed
+    `navi_maps.txt`; `gen_client.py` writes links to other maps as plain text and `--validate` lists them (48 now). Their
+    `area` says how to get there. **Unverified in game**: whether such a link would have worked after all.
+  - Links of one line that share an area now print it once, after the last of them.
+- **Checked by the orchestrator:** every printed line read; requirements, counts, drop rates, item names and timers checked
+  against the scripts and databases. Changed: Mora's daily note ("removed at the 04:00 reset" -> "finish it before 04:00,
+  when it expires": `TimeLimit: 4h` is a time of day) and a Parus note (they only live in the Hazy Forest instance);
+  Illusion's "Defeat: [Zeith]" -> "Break the ice around" (they are frozen); ep16_1 "Luxurious Dishes" -> "High-Class
+  Dishes" (server name); academy 2296 got the way into the garden (Adept Adventurer).
+- **Sparkle added** (`SELF`, only during the step): Dicastes' 30 crack spots; Mora's 6 bushes, 4 puddles (only the
+  player's own), Black Shadow and the 10 remains in the Hazy Forest instance; ep16_1's 19 prison torches; ep16_2's two
+  village benches; Eclage's four burglary clues (only the next one), the Residence entrance, Monthly Eclage, Hiel's rift
+  device (states 19/36/38/43; the report said 18) and the Etran rift spot (through its walk-in trigger); Hugel's Burupu's
+  notebook and the Suspicious Barrel. Illusion's candidates were skipped: they are cloaked visible NPCs that a walk-in
+  trigger reveals, not invisible objects. The map server loads cleanly (24,169 NPCs). Not checked in game.
+- Client rebuilt and installed (only the two quest files changed; no original string lost, the 5 lost strings are older
+  guide lines rewritten by the shared-area change). Backup `tools/metaling/client_kit/out/installed_before/2026-12-22_163345/`.
+- **Script bugs reported by the agents (need the user; not fixed):**
+  - `quests_16_2.txt:14123` (checked): case 16025 (30 Pitman, Gun Powder) does `setquest 16026`, so 16025 can never be set
+    and the player gets the Venomous/Noxious quest instead. `:14040`: 16022 is never offered. `:14348` `.@r == 3` is
+    unreachable; `:14258` mixes up the loop variable (works by accident).
+  - `quests_dicastes.txt:4319, 4408, 4480`: `checkquest(...) >= -1` is always true. After Cheshire's delivery the crack
+    spots give nothing unless daily 7201 is on, so a player who gave Cheshire exactly 10 of each can't get Doha's spares.
+  - Academy: 2299 has no Fire Egg spawned (still finishable); 5158 sends the player to Izlude's armor shop, which doesn't
+    sell the Cotton Shirt (guide links Prontera's); 12306's vending machine doesn't exist; 12307, 13101, 14142, 9266 are
+    never ended and stay in the log; 4268 names "Hono O", who doesn't exist; 7117-7127 (old training ground) can't start.
+  - Quest 3465 is commented out in `quest_db`, so Terrian (`illusion_investigation.txt:1320`) gives nothing visible (known).
+  - Eden: Instructor Ur (`eden_quests.txt:2852`) mentions a Cat Paw Agent in HQ who doesn't exist, so 7233 has no stated
+    way to the Midgard Expedition Camp. Hugel: Burupu's notebook (`quests_hugel.txt:7504`) erases 12042 before the milking.
+    Hugel 8047: Eukran only talks after a Bingo round, which seems to need 5 players (solo players may be stuck).
+  - Mora: Hotcha (`:4515`) gives no exp for Base > 99 with Job >= 50; the Commodities Dealer (`:4903`) uses `< 99`.
+- **Client text problems** (for the client scan): Dicastes 7201 points at `dic_fild02,71,357` (the crack spots are at
+  x 171-269, y 29-119), "Shai" for Shay (7192, 7194), Bouy "north-west" (he is east); Eclage 9225-9239 and 9262 show a
+  literal `# Note_0N` summary, 4256 "worn-out bookshelf" (Worn Out Pages), 12281 "Grape Extract Herb Tea" (Grape Juice
+  Herbal Tea), 12286 "Dark Debris" (Fragment of Darkness), 14141 lists 5 of 6 items and other names, 13056 "Rossi"
+  (Rosi), 11315 Glaces "near the entrance" (far north); Illusion 3460 links `tur_d03_i,125,86` (Orian is at 125,186), the
+  Turtle texts 16101-16113 describe another quest, 11565 mentions items for a plain hunt, "Defeaet" in 3417; ep16_1
+  "Lowenburg" for Roegenburg (7682, 14495); ep16_2 11459 says report to Lazy (Larcis ends it), 7737 sends the player to
+  the Einbroch station, "Bolkova"/"Est" for Volkova/Erst; academy 12307's NAVI link `alberta_in,75 48` is malformed; Eden
+  12040-12043 carry another quest's titles ("Benkaistein's Journal"), 9169 sends the player to South Prontera (the
+  Catalog Magician is in Eden HQ), 7238 "Toren" (Thorn); Mora 12233 says three Rotten Bandages (the script takes 1).
+- **Not covered yet** (no guide): the Eden board quests (11114-11133, `11-25.txt` etc.), `26-40.txt` (8274-8279),
+  `41-55.txt` (12072), `71-85.txt` (5057, 10102).
+
 ## Step 4: next
-- **Wave 2:** about 1,800 unlinked steps remain in 138 script files (`python3 -I tools/metaling/questnav/assess.py`, then
-  `work/files.tsv`). Biggest: `quests_16_1` 131, `quests_eclage` 128, `quests_16_2` 88, `quests_illusion_dungeons` 85,
-  `quests_dicastes` 77, `academy` 72, `eden_quests` 57, `quests_hugel` 57, `quests_mora` 53, `quests_nameless` 49,
-  `quests_malangdo` 49, `quests_rachel` 47, `quests_rockridge` 46, `quests_veins` 42. Suggested: 8-10 agents per wave,
-  one file each for the big ones, small files grouped by region (several guide files per agent is fine).
+- **Wave 3:** 1,146 unlinked steps remain in 128 script files (`python3 -I tools/metaling/questnav/assess.py`, then
+  `work/files.tsv`). Biggest: `quests_nameless` 49, `quests_malangdo` 49, `quests_rachel` 47, `quests_rockridge` 46,
+  `quests_veins` 42, `quests_13_1` 41, `quests_15_2` 40, `quests_lighthalzen` 39, `quests_15_1` 38, `quests_ein` 28,
+  `quests_14_3_bis` 24, `quests_17_1` 23, then the Eden level files (`eden_100_111` and up, 13-20 each). `quests_eclage`
+  (41) and `academy` (28) stay listed only because their remaining steps were reviewed and skipped. Suggested: 8-10 agents,
+  about 40-60 steps each (several small files per agent).
+- If the client data changes (`data.grf`), rerun `tools/metaling/questnav/navi_maps.py`.
 - Before a wave, if `assess.py` fails because `work/files.tsv` of the proofreading is missing, rerun
   `tools/metaling/proofread/mkref.py`.
 - Lines installed so far are not tested in game beyond Malaya; ask the user to spot-check a quest or two per wave.
@@ -185,6 +242,8 @@ that ends the step and link problems), `files.tsv` (per script) and `no_quest_lo
 - `navigateto` (or a quest log) for the 115 older quest files without one.
 - Kill and item requirements in `Targets` (379 of 2,972 steps have them).
 - Existing client links that look wrong (`quests_13_1` Keshibien, Moscovia, Monster Society 8664).
+- In game: does a quest window link to a map the navigation doesn't know (an instance, `ecl_in04`) do anything? If it
+  works, `gen_client.py` can link them again.
 
 # Step 2: proofreading NPC dialog (typos and names)
 

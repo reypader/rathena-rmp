@@ -17982,7 +17982,7 @@ prt_prison,95,72,6	script	Prisoner 95EB72#EP161E	4_BAPHOMET,{
 }
 
 // Torchs
-prt_prison,146,268,4	script	Torch#EP161EB01	CLEAR_NPC,{
+prt_prison,146,268,4	script	Torch#EP161EB01	CLEAR_NPC,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (checkweight(1301,1) == 0) {
 		mes "- You cannot proceed with the quest since you have too many items. -";
 		close;
@@ -18009,6 +18009,10 @@ prt_prison,146,268,4	script	Torch#EP161EB01	CLEAR_NPC,{
 	}
 	close;
 
+OnTouch_: // metaling: sparkle while a prison torch quest is on (5436, 5438)
+	if (isbegin_quest(5436) == 1 || isbegin_quest(5438) == 1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 OnTimer30000:
 OnTimer60000:
 OnTimer90000:
@@ -18024,24 +18028,25 @@ OnTimer180000:
 	enablenpc();
 	end;
 }
-prt_prison,177,268,4	duplicate(Torch#EP161EB01)	Torch#EP161EB02	CLEAR_NPC
-prt_prison,170,286,4	duplicate(Torch#EP161EB01)	Torch#EP161EB03	CLEAR_NPC
-prt_prison,39,160,4	duplicate(Torch#EP161EB01)	Torch#EP161EB04	CLEAR_NPC
-prt_prison,72,160,4	duplicate(Torch#EP161EB01)	Torch#EP161EB05	CLEAR_NPC
-prt_prison,81,148,4	duplicate(Torch#EP161EB01)	Torch#EP161EB06	CLEAR_NPC
-prt_prison,81,138,4	duplicate(Torch#EP161EB01)	Torch#EP161EB07	CLEAR_NPC
-prt_prison,72,126,4	duplicate(Torch#EP161EB01)	Torch#EP161EB08	CLEAR_NPC
-prt_prison,38,126,4	duplicate(Torch#EP161EB01)	Torch#EP161EB09	CLEAR_NPC
-prt_prison,141,152,4	duplicate(Torch#EP161EB01)	Torch#EP161EB10	CLEAR_NPC
-prt_prison,159,153,4	duplicate(Torch#EP161EB01)	Torch#EP161EB11	CLEAR_NPC
-prt_prison,158,135,4	duplicate(Torch#EP161EB01)	Torch#EP161EB12	CLEAR_NPC
-prt_prison,141,135,4	duplicate(Torch#EP161EB01)	Torch#EP161EB13	CLEAR_NPC
-prt_prison,122,46,4	duplicate(Torch#EP161EB01)	Torch#EP161EB14	CLEAR_NPC
-prt_prison,129,46,4	duplicate(Torch#EP161EB01)	Torch#EP161EB15	CLEAR_NPC
-prt_prison,186,46,4	duplicate(Torch#EP161EB01)	Torch#EP161EB16	CLEAR_NPC
-prt_prison,186,37,4	duplicate(Torch#EP161EB01)	Torch#EP161EB17	CLEAR_NPC
-prt_prison,237,139,4	duplicate(Torch#EP161EB01)	Torch#EP161EB18	CLEAR_NPC
-prt_prison,246,140,4	duplicate(Torch#EP161EB01)	Torch#EP161EB19	CLEAR_NPC
+// metaling: ",3,3" touch areas added to the torches for the sparkle in Torch#EP161EB01
+prt_prison,177,268,4	duplicate(Torch#EP161EB01)	Torch#EP161EB02	CLEAR_NPC,3,3
+prt_prison,170,286,4	duplicate(Torch#EP161EB01)	Torch#EP161EB03	CLEAR_NPC,3,3
+prt_prison,39,160,4	duplicate(Torch#EP161EB01)	Torch#EP161EB04	CLEAR_NPC,3,3
+prt_prison,72,160,4	duplicate(Torch#EP161EB01)	Torch#EP161EB05	CLEAR_NPC,3,3
+prt_prison,81,148,4	duplicate(Torch#EP161EB01)	Torch#EP161EB06	CLEAR_NPC,3,3
+prt_prison,81,138,4	duplicate(Torch#EP161EB01)	Torch#EP161EB07	CLEAR_NPC,3,3
+prt_prison,72,126,4	duplicate(Torch#EP161EB01)	Torch#EP161EB08	CLEAR_NPC,3,3
+prt_prison,38,126,4	duplicate(Torch#EP161EB01)	Torch#EP161EB09	CLEAR_NPC,3,3
+prt_prison,141,152,4	duplicate(Torch#EP161EB01)	Torch#EP161EB10	CLEAR_NPC,3,3
+prt_prison,159,153,4	duplicate(Torch#EP161EB01)	Torch#EP161EB11	CLEAR_NPC,3,3
+prt_prison,158,135,4	duplicate(Torch#EP161EB01)	Torch#EP161EB12	CLEAR_NPC,3,3
+prt_prison,141,135,4	duplicate(Torch#EP161EB01)	Torch#EP161EB13	CLEAR_NPC,3,3
+prt_prison,122,46,4	duplicate(Torch#EP161EB01)	Torch#EP161EB14	CLEAR_NPC,3,3
+prt_prison,129,46,4	duplicate(Torch#EP161EB01)	Torch#EP161EB15	CLEAR_NPC,3,3
+prt_prison,186,46,4	duplicate(Torch#EP161EB01)	Torch#EP161EB16	CLEAR_NPC,3,3
+prt_prison,186,37,4	duplicate(Torch#EP161EB01)	Torch#EP161EB17	CLEAR_NPC,3,3
+prt_prison,237,139,4	duplicate(Torch#EP161EB01)	Torch#EP161EB18	CLEAR_NPC,3,3
+prt_prison,246,140,4	duplicate(Torch#EP161EB01)	Torch#EP161EB19	CLEAR_NPC,3,3
 
 // Sector F
 prt_prison,117,188,4	script	Prisoner 117FM188#EP161F	4_MISTRESS,{

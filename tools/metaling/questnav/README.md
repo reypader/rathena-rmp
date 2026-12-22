@@ -12,6 +12,7 @@ files go in `work/` (gitignored). The `guides/` files are hand-reviewed and trac
 | `npcscan.py` | Shared scanner: NPC positions, step enders (through templates, duplicates and functions), map bounds. |
 | `draft.py` | Drafts `guides/<region>.tsv` from the scripts of a region. The column meanings are in its docstring. |
 | `gen_client.py` | Turns every guide into the client kit's `tools/metaling/client_kit/forced/OngoingQuestInfoList*.lua` (the kit's `build_all.sh` runs it). `--validate FILE` checks one guide (link targets must be near an NPC or on a walkable cell) and prints its lines as players read them. |
+| `navi_maps.py` | Writes `navi_maps.txt` (committed): the 690 maps the client navigation knows, from `data.grf`. Links to other maps (most instances, `ecl_in04`...) are written as plain text. Rerun when `data.grf` changes. |
 | `instructions.md` | The review agents' rules, column meanings and past mistakes. Every agent reads it first. |
 
 ## Rules (user's decisions, 2026-12-21)
@@ -20,6 +21,8 @@ files go in `work/` (gitignored). The `guides/` files are hand-reviewed and trac
 - **Sparkle:** an invisible object the player has to click gets `specialeffect EF_LEVEL99_4` on touch while its quest
   step is active, as Thanatos Tower does (`// metaling:` comment; the header needs a touch area like `844,3,3,{`).
   Use `specialeffect EF_LEVEL99_4, SELF;` so only the player who comes close sees it. Walk-in triggers don't need one: the link leads onto them and they fire on contact.
+- **Maps the navigation doesn't know** (not in `navi_maps.txt`): their links become plain text, so the `area` must say
+  how to get there. The official quest text never links into an instance either.
 - **Requirements:** add a `req` row for anything that stops a step without warning (level, party, weapon). Gates that
   the NPC explains before a quest starts don't need one, unless the quest log leads the player there (Buwaya: 130).
   `note` rows hold tips such as respawn times or random chances.
@@ -32,11 +35,12 @@ files go in `work/` (gitignored). The `guides/` files are hand-reviewed and trac
 
    > First read `<repo>/tools/metaling/questnav/instructions.md` and follow it exactly. Also read
    > `<repo>/tools/metaling/questnav/README.md` ("Rules"). For worked examples of finished guides, look at
-   > `guides/malaya.tsv` and `guides/lasagna.tsv` (they predate the evidence column). Repo root: `<repo>` (run commands
+   > `guides/malaya.tsv` and `guides/lasagna.tsv` (they predate the evidence column) and `guides/dewata.tsv` (has it).
+   > Repo root: `<repo>` (run commands
    > from there). Batch name: `<wave>_<region>`. Your assignment: the guide file `tools/metaling/questnav/guides/<region>.tsv`,
    > drafted from `<script>`. Review every quest in it by reading the scripts (the quests may also be set or ended in other
    > files: grep `npc/` excluding pre-re). Edit only that guide file and your report
-   > `tools/metaling/questnav/work/reports/<wave>_<region>.md`. Before you finish, run
+   > `tools/metaling/questnav/work/reports/<wave>_<region>.md`. Do not commit. Before you finish, run
    > `python3 -I tools/metaling/questnav/gen_client.py --validate tools/metaling/questnav/guides/<region>.tsv` and read every
    > line it prints as a player would. End with a short summary: quests reviewed, rows added, changed, skipped, review rows
    > left, and anything you were unsure about.
@@ -73,3 +77,6 @@ files go in `work/` (gitignored). The `guides/` files are hand-reviewed and trac
 Region 2, Lasagna (2026-12-21): `guides/lasagna.tsv`, 80 quests. Notes in `HANDOFF.md`.
 
 Wave 1 (2026-12-21, 3 agents): `guides/dewata.tsv`, `louyang.tsv`, `brasilis.tsv`. Notes in `HANDOFF.md`.
+
+Wave 2 (2026-12-22, 8 agents): `guides/ep16_1.tsv`, `eclage`, `ep16_2`, `illusion`, `dicastes`, `academy`, `eden`, `hugel`,
+`mora`. Notes in `HANDOFF.md`.
