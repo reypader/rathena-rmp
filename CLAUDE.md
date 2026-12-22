@@ -85,9 +85,9 @@ Work through these in order:
      `db/re/quest_db.yml` `Targets` and the client quest files.
    - rAthena's quest window objectives only cover monster kills. How to show item requirements
      still needs investigating.
-   - In progress (since 2026-12-21, started before step 3 by the user's choice): links, places,
-     requirements and notes in the client quest window, region by region in agent waves. Tools,
-     rules and workflow: `tools/metaling/questnav/README.md`. State: `HANDOFF.md`. The client kit moved into
+   - Links, places, requirements and notes in the client quest window: done for every quest
+     (2026-12-21 to 22, before step 3 by the user's choice). The script bugs found on the way are
+     still to be fixed. Tools, rules and workflow: `tools/metaling/questnav/README.md`. State: `HANDOFF.md`. The client kit moved into
      this repo first (2026-12-21).
 
 ## Conventions

@@ -12,6 +12,8 @@ files go in `work/` (gitignored). The `guides/` files are hand-reviewed and trac
 | `npcscan.py` | Shared scanner: NPC positions, step enders (through templates, duplicates and functions), map bounds. |
 | `draft.py` | Drafts `guides/<region>.tsv` from the scripts of a region. The column meanings are in its docstring. |
 | `gen_client.py` | Turns every guide into the client kit's `tools/metaling/client_kit/forced/OngoingQuestInfoList*.lua` (the kit's `build_all.sh` runs it). `--validate FILE` checks one guide (link targets must be near an NPC or on a walkable cell) and prints its lines as players read them. |
+| `link_fixes.tsv` | Wrong links in the client's own quest text: old target, new target, why. `gen_client.py` warns when an old link is gone. |
+| `rewrites.tsv` | New title, summary and text for client entries that describe another quest (kRO reused the ID). A title starting with `[Standby]` marks a cooldown. Guide lines are added after the text as usual. |
 | `navi_maps.py` | Writes `navi_maps.txt` (committed): the 690 maps the client navigation knows, from `data.grf`. Links to other maps (most instances, `ecl_in04`...) are written as plain text. Rerun when `data.grf` changes. |
 | `instructions.md` | The review agents' rules, column meanings and past mistakes. Every agent reads it first. |
 
@@ -80,3 +82,7 @@ Wave 1 (2026-12-21, 3 agents): `guides/dewata.tsv`, `louyang.tsv`, `brasilis.tsv
 
 Wave 2 (2026-12-22, 8 agents): `guides/ep16_1.tsv`, `eclage`, `ep16_2`, `illusion`, `dicastes`, `academy`, `eden`, `hugel`,
 `mora`. Notes in `HANDOFF.md`.
+
+Waves 3 and 4 (2026-12-22, 16 agents): `nameless`, `malangdo`, `rachel`, `veins`, `rockridge`, `ep13`, `ep15`,
+`lighthalzen`, `misc`, `instances`, `ep14_18`, `eden_levels`, `old_towns`, `jobs_first_21`, `jobs_22`, `jobs_third`. That
+covers every quest that had no link. Notes in `HANDOFF.md`.

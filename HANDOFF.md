@@ -9,11 +9,10 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
 - **The client kit moved into this repo (2026-12-21):** `tools/metaling/client_kit/` (its `README.md`). A clean clone
   plus a fresh client reproduces the installed client; details in "Client kit move" below. The relocated build is
   installed and the old `translation_kit/` is deleted (user, 2026-12-21).
-- **Milestone step 4, quest guidance, run in agent waves.** Malaya and Lasagna were done by hand, wave 1 (Dewata,
-  Louyang, Brasilis) by 3 Sonnet agents (2026-12-21), wave 2 (episodes 16.1 and 16.2, Eclage, illusion dungeons, Dicastes,
-  academy, Eden, Hugel, Mora) by 8 Sonnet agents (2026-12-22); all installed, 960 quests guided. The user checked the
-  Malaya links in game: they work. **Next: wave 3**, see "Step 4: next" below. The user asked for a new session per wave
-  to manage context (2026-12-21). Step 3 (easier dialog navigation) is not
+- **Milestone step 4, quest guidance: all waves are done (2026-12-22).** 2,120 quests have guide lines, every unlinked
+  step was reviewed, and the client is installed. The user checked the Malaya links in game: they work; nothing later was
+  tested in game. **Next: the collected script bugs** (user: collect them during the waves, fix them towards the end),
+  see "Step 4: next" below. The user wanted sessions kept short to manage context (2026-12-21). Step 3 (easier dialog navigation) is not
   started; the user chose step 4 first. The approach proposed for step 3: survey how the scripts handle menus, `next`
   and `close`, agree on rules, then pilot one small file. The rule in `CLAUDE.md` comes first: an early close must
   never skip a variable or item change that a later step needs.
@@ -222,16 +221,80 @@ that ends the step and link problems), `files.tsv` (per script) and `no_quest_lo
   the Einbroch station, "Bolkova"/"Est" for Volkova/Erst; academy 12307's NAVI link `alberta_in,75 48` is malformed; Eden
   12040-12043 carry another quest's titles ("Benkaistein's Journal"), 9169 sends the player to South Prontera (the
   Catalog Magician is in Eden HQ), 7238 "Toren" (Thorn); Mora 12233 says three Rotten Bandages (the script takes 1).
-- **Not covered yet** (no guide): the Eden board quests (11114-11133, `11-25.txt` etc.), `26-40.txt` (8274-8279),
-  `41-55.txt` (12072), `71-85.txt` (5057, 10102).
+
+## Waves 3 and 4 (2026-12-22, 16 Sonnet agents)
+- Guides (quests in the file / quests given lines). Wave 3: `nameless` 49/49, `malangdo` 116/35, `rachel` 52/40, `veins`
+  42/38, `rockridge` 79/45, `ep13` 159/58, `ep15` 125/63, `lighthalzen` 81/73. Wave 4: `misc` 108/51, `instances` 116/44,
+  `ep14_18` 496/68, `eden_levels` 236/164, `old_towns` 144/125, `jobs_first_21` 114/95, `jobs_22` 120/105, `jobs_third`
+  120/107. 2,120 quests in all. 215 steps still have no link: all but one (18003, a "done" marker) are in a guide, as
+  `skip` or as text only. Reports: `tools/metaling/questnav/work/reports/wave{3,4}_*.md` (gitignored).
+- **New: `link_fixes.tsv`** corrects 18 wrong links in the client's own quest text (Sikaiz, Bard Lalo, Kaci, Monster
+  Society 8664, Dicastes 7201, Illusion 3460...).
+- **New: `rewrites.tsv`** replaces title, summary and text of 63 client entries that describe another quest. kRO gave
+  their IDs to newer quests: 18060-18079 and 18100-18121 (Moscovia; the client had Shadow Cross, Abyss Chaser and Lime
+  Evenor texts), 16078-16080 (Rockridge coyotes), 16101-16117 (Turtle illusion), 12040-12043 (Burupu in Hugel). All quests
+  the scripts use were compared by title and text; no other block looked wrong. If kRO's newer quests are ever added to
+  this server, those IDs clash.
+- **Generator fix:** entries with a cooldown flag were skipped silently (their first field is not `Description`). Symbols
+  the client can't draw (Windows-1252 leftovers like the "angle" sign) are replaced in guided quests only.
+- **Checked by the orchestrator:** every printed line and cited requirement; the hunting grounds of `eden_levels` and `misc`
+  against the spawns, and item drops of the job, Eden and old town guides against `mob_db`, both by script.
+- **Sparkle added** (`SELF`, only during the step): wave 3 in 13 files, wave 4 in 19 files (Turtle Island, Ayothaya slates,
+  Moscovia, third job tests, magic book essences, Temple of the Demon God...). Skipped: Ayothaya's bloodstains, which
+  already have a touch trigger. The map server loads cleanly (24,169 NPCs).
+- Client checks: no string lost except the rewritten entries and fixed links. Backups:
+  `tools/metaling/client_kit/out/installed_before/2026-12-22_212233/` and `..._212349/`.
+- **To check in game:** a Moscovia quest (18060 or 18100: text, link, no cooldown mark), one job change, one Eden board hunt,
+  a sparkle (Fire pot in Gallina's house), and whether links into the dance school and across Turtle Island's floors route.
+
+### Script bugs collected in waves 3 and 4 (not fixed; "checked" = the orchestrator read the code)
+Blocks a quest or loses something:
+- `quests_15_2.txt:5459-5495` (checked): the bunker journeys (5341-5370) can't be started. The Mysterious Device only warps
+  to `un_bk_q` when a journey quest is active, and those are only given inside `un_bk_q`.
+- `quests_rockridge.txt:2601-2607` (checked): sand mounds rremef06-14 never appear (wrong NPC name); `:2509, :2536` the last
+  mound gives nothing after 30 Coyotes, so 16078 can become impossible. `:759-763` (checked) a lost Purple Ore Crate can't
+  be replaced. Minor: `:2545, :2736, :2879` duplicates never uncloaked, `:1848` unreachable.
+- `quests_13_2.txt:4491` a lost jewel can't be dug up again (8246); `:6533-6536, 6614-6617` three of Bazett's four spots
+  don't exist. `quests_13_1.txt:1819-1824` the test timer is never stopped and can reset a player who passed.
+- `npc/jobs/2-2/sage.txt:544-567` (checked): Metheus takes the items and 30,000 zeny, then says "not ready" and leaves the
+  log on 2043-2045; the last item of each list is never checked (array size minus 1).
+- `npc/jobs/2-2/crusader.txt:764-766` (checked): after a failed quiz 3013-3015 never appear (log stays on 3012).
+- `tu_merchant.txt:477`: Enlarge Weight Limit at exactly 10 ends the tutorial. `tu_sword.txt:986` 8214 is never completed;
+  `:203, :171, :393, :435, :567, :573` leave 8217, 8218 or 8227 in the log.
+- `2-2/monk.txt:2050, 2096` (checked): 30 of one mushroom and none of the other doesn't pass. `2-2/bard.txt:450` talking to
+  Lalo again restarts the Lutie errand. `2-1/blacksmith.txt:357, 501` one miss is promised, only 100 points pass; `:208`
+  Altiregen has a state without a close button.
+- `SkyFortress.txt:71-170`: Doyeon completes 9418 without a kill check, and only the leader can report (checked).
+- `thana_quest.txt:542`: the 3rd floor gate needs 5 players by the guide (official, but blocks solo players: decide).
+Leaves the quest log wrong:
+- `quests_lighthalzen.txt:1526` (191, 573) 12014 stays forever if the Permit is used before returning to Fishbone;
+  `quests_nameless.txt:6031` 3115 stays for Rogues, `:3562-3570` a lost Debt Note; `quests_niflheim.txt:731` 11041 stays
+  (wrong first ID); `quests_ayothaya.txt:976, 1139` and `:1467-1654` 12032 and 12036-12038 run ahead or behind;
+  `quests_moscovia.txt:789-830` the second voyage's `changequest` fails; `quests_malangdo.txt:5966` sets 7250 twice;
+  `gdevent_aru.txt:160, 293, 436` (and `gdevent_sch.txt`) 2144 is erased only for the leader;
+  `quests_rachel.txt:5348` (checked) High Priest Zhed changes 17007 to 17008, IDs that episode 17.1 uses (a leftover of
+  the old Nameless Island IDs).
+Small:
+- `quests_nameless.txt:6484-6511` (checked) level 70 exactly is ignored; `quests_rachel.txt:2664` (checked) missing `close;`,
+  `:1379` dead branches; `quests_ein.txt:6365` needs exactly one Violin; `2012_headgears.txt:43` blank crystal name;
+  `magic_books.txt:601-682` finished essences can be found again; `SealedShrine.txt:266` `> 990000` should be `>=`;
+  `quest_db.yml` 11124 (Hornet) waits `+1d`, its neighbours reset at 04:00; 10084 has no hunt target; Royal Guard digging
+  spots 06 and 07 share a cell (`royal_guard.txt:482-483`); Genetic 2217 needs 11 shards, the text says 10.
+- `quests_15_2.txt:4839, 4857` Ebrik names Mugeosi, but Al takes the grapes. `quests_17_2.txt:3815` Rookie says a Heart
+  Hunter scout drops Fluorescent Liquid (Rhyncho, Phylla, Plaga do).
+
+### Client text problems of waves 3 and 4 (for the client scan; guide lines give the right facts where it matters)
+- Wrong amounts: 9013 (3 gemstones, needs 10), 2020, 2021, 2045, 3006-3008, 3017, 7001-7003, 6021, 2217, 13071, 13141,
+  7268, 12343, 12344. Wrong step: 6016, 6018, 11145, 10107-10123 (NPCs that don't exist), 12003, 12004, 12014, 2123-2128
+  (Thor Volcano, one step off), 10077, 8199. Passwords to type: 5367, 12003, 3122.
+- Names: Jaina/Jeyna, Solti/Salty, Pierrot Piel/Pier, Ismael/Ishmael, Crooks/Crux, Yggdrasilberry/Fresh Fruit, High Purity
+  Energy Crystal/High Energy Crystal, Mana Crystallines/Mana Crystal, Ore Box/Purple Ore Crate, "Farmiliar" (11121),
+  Molgenstein/Morgenstein, 12532's broken item link. The rest is in the reports.
 
 ## Step 4: next
-- **Wave 3:** 1,146 unlinked steps remain in 128 script files (`python3 -I tools/metaling/questnav/assess.py`, then
-  `work/files.tsv`). Biggest: `quests_nameless` 49, `quests_malangdo` 49, `quests_rachel` 47, `quests_rockridge` 46,
-  `quests_veins` 42, `quests_13_1` 41, `quests_15_2` 40, `quests_lighthalzen` 39, `quests_15_1` 38, `quests_ein` 28,
-  `quests_14_3_bis` 24, `quests_17_1` 23, then the Eden level files (`eden_100_111` and up, 13-20 each). `quests_eclage`
-  (41) and `academy` (28) stay listed only because their remaining steps were reviewed and skipped. Suggested: 8-10 agents,
-  about 40-60 steps each (several small files per agent).
+- **Fix the script bugs** listed above and under waves 1 and 2. Suggested order: the ones that block a quest, then the quest
+  log ones, then the small ones; ask the user about the ones that change official behaviour (Thanatos gate, bunker entry).
+- Then the points under "Still open from the assessment".
 - If the client data changes (`data.grf`), rerun `tools/metaling/questnav/navi_maps.py`.
 - Before a wave, if `assess.py` fails because `work/files.tsv` of the proofreading is missing, rerun
   `tools/metaling/proofread/mkref.py`.
@@ -241,7 +304,6 @@ that ends the step and link problems), `files.tsv` (per script) and `no_quest_lo
 - Fix the three quest IDs missing from `quest_db` (3465, 14577, 14578) in `quest_db` and the client.
 - `navigateto` (or a quest log) for the 115 older quest files without one.
 - Kill and item requirements in `Targets` (379 of 2,972 steps have them).
-- Existing client links that look wrong (`quests_13_1` Keshibien, Moscovia, Monster Society 8664).
 - In game: does a quest window link to a map the navigation doesn't know (an instance, `ecl_in04`) do anything? If it
   works, `gen_client.py` can link them again.
 
