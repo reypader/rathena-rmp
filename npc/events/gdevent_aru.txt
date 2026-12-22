@@ -67,6 +67,9 @@ arug_dun01,199,195,5	script	Dwarf#aru_gd	826,{
 	}
 	set .@chk_urquest,checkquest(2143,PLAYTIME);
 	set .@chk_yourgdname$,getguildname(getcharid(2));
+	// metaling: only the member who talked to Pierrot at the end lost 2144; the others kept it in the log
+	if (checkquest(2144) != -1 && ($@gdeventv_a1 == 0 || $@gdevents_a$ != .@chk_yourgdname$))
+		erasequest 2144;
 	if ($@gdeventv_a1 == 0) {
 		if ($@gdevents_a$ == "") {
 			set $@gdeventv_a1,1;
@@ -806,7 +809,8 @@ arug_que01,100,81,3	script	Pierrot Pier#aru_gd	715,{
 			mes "[Pierrot Pier]";
 			mes "I hope to see you again very soon, I must go back to being a doll now.";
 			mes "See you next time!";
-			erasequest 2144;
+			if (checkquest(2144) != -1)
+				erasequest 2144;
 			close;
 		}
 		else {

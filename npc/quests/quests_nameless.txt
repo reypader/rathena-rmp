@@ -3573,6 +3573,11 @@ comodo,224,187,3	script	Muff	86,{
 		mes "to Dorian... Hopefully";
 		mes "you left it with him!";
 		set diamond_edq,10;
+		// metaling: state 10 holds quest 3105; the log stayed on 3108/3109 and the later changes failed
+		if (checkquest(3109) != -1)
+			changequest 3109,3105;
+		else if (checkquest(3108) != -1)
+			changequest 3108,3105;
 		close;
 	}
 	if (diamond_edq > 13) {
@@ -6076,6 +6081,10 @@ in_rogue,366,46,3	script	Rogue Investigator	828,{
 		mes "the place if you really want.";
 		mes "But chances are slim that";
 		mes "you'll find anything at all.";
+		// metaling: Rogues were told for free but the log stayed on 3115, so the later quest changes failed
+		if (checkquest(3115) != -1)
+			changequest 3115,3116;
+		set diamond_edq,23;
 		close;
 	}
 	else if ((diamond_edq == 22) && (BaseClass == Job_Thief)) {
@@ -6506,7 +6515,7 @@ prontera,148,326,3	script	Chief Officer#edq	734,{
 		mes "in the Kafra Storage.";
 		close;
 	}
-	if ((zdan_edq == 0) && (BaseLevel > 70)) {
+	if ((zdan_edq == 0) && (BaseLevel >= 70)) {	// metaling: was "> 70", so level 70 matched neither this nor the "< 70" refusal below
 		mes "[Chief Officer]";
 		mes "Adventurers, this is";
 		mes "your chance to protect";
@@ -6515,7 +6524,7 @@ prontera,148,326,3	script	Chief Officer#edq	734,{
 		mes "Wanted Notice for more details.";
 		close;
 	}
-	if ((zdan_edq == 1) && (BaseLevel > 70)) {
+	if ((zdan_edq == 1) && (BaseLevel >= 70)) {	// metaling: was "> 70"
 		mes "[Chief Officer]";
 		mes "Attention, attention.";
 		mes "The Homeland Security Office";

@@ -188,6 +188,9 @@ lighthalzen,294,223,7	script	Guard#lhz02	4_M_LGTGUARD,{
 lighthalzen,341,224,3	script	Fishbone	4_M_LGTGUARD,{
 	// Quest is finished.
 	if (MISC_QUEST&512) {
+		// metaling: a player who used the Laboratory Permit before coming back here kept 12014 in the log
+		if (isbegin_quest(12014) == 1)
+			completequest 12014;// More missions
 		mes "[Fishbone]";
 		mes "Oh hey, it's you!";
 		mes "Now, listen. If you wanna";

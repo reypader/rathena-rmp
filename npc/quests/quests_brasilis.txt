@@ -1438,6 +1438,12 @@ brasilis,270,145,5	script	Brasilis Girl#bra	4_F_BRZ_INDIAN,5,5,{
 		mes "I can't just lie in my bed forever. Don't you agree?";
 		close;
 	}
+	else if (brazil_regia == 8 && countitem(7553) < 1) {	// metaling: she gave the hat even without the Lotus Flower
+		mes "[Jasira]";
+		mes "Uh? Why have you come back?";
+		mes "Didn't Jasi give you anything for me?";
+		close;
+	}
 	else if (brazil_regia == 8) {
 		mes "[Jasira]";
 		mes "Uh? Why have you come back?";
@@ -1715,7 +1721,7 @@ bra_dun02,71,200,3	script	Water lily#bra	HIDDEN_NPC,3,3,{ // metaling: touch are
 		mes "Do you know what it is?";
 		close;
 	}
-	else if (brazil_regia == 7) {
+	else if (brazil_regia == 7 || (brazil_regia == 8 && countitem(7553) < 1)) {	// metaling: a lost Lotus Flower can be picked again
 		if (!checkweight(1201,1)) {
 			mes "- wait a second!! -";
 			mes "- you have too many items -";
@@ -1731,7 +1737,7 @@ bra_dun02,71,200,3	script	Water lily#bra	HIDDEN_NPC,3,3,{ // metaling: touch are
 	}
 	end;
 OnTouch_: // metaling: sparkle while a Water lily step is active
-	if (brazil_regia == 4 || brazil_regia == 7)
+	if (brazil_regia == 4 || brazil_regia == 7 || (brazil_regia == 8 && countitem(7553) < 1))
 		specialeffect EF_LEVEL99_4, SELF;
 	end;
 }
@@ -2531,7 +2537,8 @@ bra_in01,7,181,5	script	Curator#bra	4_M_BRZ_MAN2,{
 				next;
 				mes "The curator looks around calmly then opens the door.";
 				delitem 11515,1; //Coconut
-				brazil_ghost = 2;
+				if (brazil_ghost == 1)	// metaling: was set to 2 for every step 1-6, which put a player at steps 3-6 back and broke the quest log
+					brazil_ghost = 2;
 				close2;
 				warp "bra_in01",138,176;
 				end;

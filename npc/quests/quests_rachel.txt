@@ -2673,6 +2673,9 @@ rachel,157,183,3	script	Sincere Follower Urstia	916,{
 		mes "Please come back after";
 		mes "using the Kafra Service";
 		mes "to store some of your items.^000000";
+		close2;	// metaling: the close was missing, so the script went on after the weight warning
+		cutin "",255;
+		end;
 	}
 	if (ice_necklace_q < 1) {
 		mes "[Urstialla]";
@@ -5345,7 +5348,9 @@ ra_temin,277,159,3	script	High Priest Zhed#rachel	932,{
 					mes "I'm sure that she can tell you";
 					mes "more about what happened.";
 					set aru_monas,12;
-					changequest 17007,17008;
+					// metaling: a leftover of the old Nameless Island IDs (commented out there too); 17007 and 17008 now
+					// belong to episode 17.1, so a player in that episode had its quest changed here
+					// changequest 17007,17008;
 					next;
 					mes "[High Priest Zhed]";
 					mes "If you do decide to";

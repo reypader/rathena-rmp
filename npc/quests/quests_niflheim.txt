@@ -728,7 +728,10 @@ niflheim,153,215,3	script	Feylin	794,{
 								mes "with someone else. Oh, also let";
 								mes "him know that I forgive him.";
 								set nif_revive,6;
-								changequest 11040,11043;
+								if (checkquest(11041) != -1)	// metaling: the player holds 11041 here (11040 was changed at the start of the talk)
+									changequest 11041,11043;
+								else
+									changequest 11040,11043;
 								getitem 934,1; //Mementos
 								next;
 								mes "[Elly]";

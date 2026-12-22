@@ -728,6 +728,13 @@ moscovia,135,49,5	script	Mr. Ibanoff#npc	4_M_RUSBALD,{
 		mes "again.";
 		mos_whale_edq = 19;
 		// changequest 18113,18114;
+		// metaling: state 19 holds 18114; a player who sails again kept 18115-18117, so the next voyage's changes failed
+		for ( .@q = 18115; .@q <= 18117; .@q++ ) {
+			if (isbegin_quest(.@q) == 1) {
+				changequest .@q,18114;
+				break;
+			}
+		}
 		next;
 		mes "[Mr. Ibanoff]";
 		mes "I can guess you'd like to go to";

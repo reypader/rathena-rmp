@@ -4944,7 +4944,7 @@ L_CheckQuest:
 		specialeffect2 EF_STEAL;
 		if (BaseLevel > 99 && JobLevel < 50)
 			getexp 0, JobLevel * JobLevel * (110/100) * 50;
-		else if( BaseLevel < 99 && JobLevel < 70 )
+		else if( BaseLevel < 100 && JobLevel < 70 )	// metaling: was < 99, so a level 99 character got no exp (the other dealers use < 100)
 			getexp 0, JobLevel * JobLevel * (110/100) * 10;
 		getitem 6380,1; //Mora_Coin
 		close;

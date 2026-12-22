@@ -2129,7 +2129,7 @@ lou_in02,156,38,0	script	Studying Officer#lou	822,{
 			mes "so I was able to find it again pretty easily. I hope it's useful to you.";
 			set ch_par,15;
 			for(set .@i,11051; .@i<=11054; set .@i,.@i+1) {
-				if (checkquest(.@i) > -1 && checkquest(.@i < 2))
+				if (checkquest(.@i) > -1 && checkquest(.@i) < 2)	// metaling: was "checkquest(.@i < 2)" (harmless typo)
 					completequest .@i;
 			}
 			setquest 11055;
@@ -4024,6 +4024,8 @@ lou_in02,253,45,0	script	Employee#poison	822,{
 		mes "But before you go, let me give you some poison and a medicinal pill.";
 		mes "I made these with the leftover materials and medicine in the storage.";
 		set ch_poison,14;
+		if (checkquest(11077) != -1)	// metaling: the poisoning path ends here, but 11077 was never ended and stayed in the log
+			completequest 11077;
 		getitem 678,3; //Poison_Bottle
 		next;
 		mes "[Song Zhi Du]";

@@ -67,6 +67,9 @@ schg_dun01,194,148,5	script	Dwarf#sch_gd	826,{
 	}
 	set .@chk_urquest,checkquest(2143,PLAYTIME);
 	set .@chk_yourgdname$,getguildname(getcharid(2));
+	// metaling: only the member who talked to Pierrot at the end lost 2144; the others kept it in the log
+	if (checkquest(2144) != -1 && ($@gdeventv_s1 == 0 || $@gdevents_s$ != .@chk_yourgdname$))
+		erasequest 2144;
 	if ($@gdeventv_s1 == 0) {
 		if ($@gdevents_s$ == "") {
 			set $@gdeventv_s1,1;
@@ -806,7 +809,8 @@ schg_que01,100,81,3	script	Pierrot Pier#sch_gd	715,{
 			mes "[Pierrot Pier]";
 			mes "I hope to see you again very soon, I must go back to being a doll now.";
 			mes "See you next time!";
-			erasequest 2144;
+			if (checkquest(2144) != -1)
+				erasequest 2144;
 			close;
 		}
 		else {

@@ -4316,7 +4316,7 @@ dicastes01,207,210,5	script	Walking Knit#ep133_15	449,{
 			mes "Ah, did you see the group of cats in front of the castle?";
 			mes "They are really soft and cuddly unlike us.";
 			next;
-			if (checkquest(7188) >= -1) {
+			if (checkquest(7188) == -1) {	// metaling: was ">= -1" (always true), which set the quest again on every visit
 				mes "[Knit]";
 				mes "And especially their ear and tail!!";
 				next;
@@ -4405,7 +4405,7 @@ dicastes01,112,248,5	script	Resting Piom#ep133_16	491,{
 		mes "Huh? You're... human!";
 		mes "Why are you here?";
 		next;
-		if (checkquest(7189) >= -1) {
+		if (checkquest(7189) == -1) {	// metaling: was ">= -1" (always true), which set the quest again on every visit
 			select("About a human with cat ears..");
 			mes "[Piom]";
 			mes "HAHAHAHA!!!";
@@ -4477,7 +4477,7 @@ dicastes01,249,140,3	script	Training Galten#ep133_17	450,{
 		mes "Hmm? Aren't you the outsider that came here awhile ago?";
 		mes "Have you come to see the training grounds?";
 		next;
-		if (checkquest(7190) >= -1) {
+		if (checkquest(7190) == -1) {	// metaling: was ">= -1" (always true), which set the quest again on every visit
 			select("About a human with cat ears..");
 			mes "[Galten]";
 			mes "Cat ears?";

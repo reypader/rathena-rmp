@@ -7344,7 +7344,7 @@ Body:
         Count: 30
   - Id: 11124
     Title: "Request : Hunt Hornet - Complete" # metaling: upstream has "Honet"
-    TimeLimit: +1d
+    TimeLimit: 4h # metaling: upstream has +1d; the other "Complete" markers of this board reset at 04:00
   - Id: 11125
     Title: "Request : Hunt Condor - Complete"
     TimeLimit: 4h
@@ -10660,6 +10660,12 @@ Body:
   - Id: 14576
     Title: Meal Box Delivery Time
     TimeLimit: 4h
+  # metaling: 14577 and 14578 (the daily meal box delivery) are set and checked by lasagna_npcs.txt but were missing,
+  # so setquest failed and the hand-in never worked. The client has their texts.
+  - Id: 14577
+    Title: Meal Box Delivery
+  - Id: 14578
+    Title: Delivery Complete Report
   - Id: 14579
     Title: Interview with Captain
   - Id: 14580

@@ -140,6 +140,15 @@ function	script	F_ClearGarbage	{
 //////////////////////////////////////////////////////////////////////////////////
 function	script	Job_Change	{
 	jobchange getarg(0),Upper;
+	// metaling: the Criatura Academy's "go to the job guild" quests were never ended and stayed in the log
+	switch( getarg(0) ) {
+	case Job_Mage:		.@quest = 9266; break;
+	case Job_Merchant:	.@quest = 12307; break;
+	case Job_Archer:	.@quest = 14142; break;
+	case Job_Taekwon:	.@quest = 13101; break;
+	}
+	if (.@quest && isbegin_quest(.@quest) == 1)
+		completequest .@quest;
 //	logmes "CLASS CHANGE: " +strcharinfo(0)+ " become a "+jobname(Class);
 	return;
 }

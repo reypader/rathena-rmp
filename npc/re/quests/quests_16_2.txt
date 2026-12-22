@@ -14042,8 +14042,9 @@ rebel_in,109,54,3	script	Jana Levedeva#16.2rm	4_F_ANYA,{
 		erasequest 16020;// Daily babysitting
 		break;
 	}
-	setarray .@quest_id[0], 16021, 16023, 16025, 16026, 16027;
-	setarray .@quest_list[0], 16021, 16023, 16024, 16025, 16026, 16027;
+	// metaling: 16022 (the second book) was missing from both lists, so it was never offered
+	setarray .@quest_id[0], 16021, 16022, 16023, 16025, 16026, 16027;
+	setarray .@quest_list[0], 16021, 16022, 16023, 16024, 16025, 16026, 16027;
 
 	.@size_quest_list = getarraysize( .@quest_list );
 	for ( .@i = 0; .@i < .@size_quest_list && isbegin_quest(.@quest_list[.@i]) == 0; .@i++ )
@@ -14125,7 +14126,7 @@ rebel_in,109,54,3	script	Jana Levedeva#16.2rm	4_F_ANYA,{
 			mes "Please defeat 30 Pitman in Einbech mine and bring us a Gun Powder.";
 			mes "Older " + .@genre$ + " I'm sure this is a piece of cake for you. We will count on you!";
 			npctalk "Ilya Lebedev: We will count on you!", "Ilya Lebedev#16.2rm", bc_self;
-			setquest 16026;// Service: Exploring the Mine Dungeon
+			setquest 16025;// Service: Exploring the Mine Dungeon	// metaling: was 16026 (the Venomous/Noxious one)
 			close;
 		case 16026:
 			mes "[Jana Levedeva]";
@@ -14260,8 +14261,8 @@ rebel_in,109,54,3	script	Jana Levedeva#16.2rm	4_F_ANYA,{
 		getitem 25155,3;// Swz_Honor_Token
 		close;
 	case 16027:
-		for ( .@i = 16027; .@quest_id <= 16031; .@quest_id++ ) {
-			if (isbegin_quest(.@quest_id) == 1)
+		for ( .@q = 16027; .@q <= 16031; .@q++ ) {	// metaling: the loop counted with .@quest_id from 0
+			if (isbegin_quest(.@q) == 1)
 				.@cookie++;
 		}
 		if (.@cookie > 0) {
@@ -14306,7 +14307,7 @@ OnInit:
 
 	// daily
 	questinfo( QTYPE_QUEST, QMARK_NONE, "checkquest(16020,PLAYTIME) == 2" );
-	questinfo( QTYPE_QUEST, QMARK_NONE, "lebedev_quest_16_2 > 10 && checkquest(16020,PLAYTIME) == -1 && isbegin_quest(16021) == 0 && isbegin_quest(16023) == 0 && isbegin_quest(16024) == 0 && isbegin_quest(16025) == 0 && isbegin_quest(16026) == 0 && isbegin_quest(16027) == 0" );
+	questinfo( QTYPE_QUEST, QMARK_NONE, "lebedev_quest_16_2 > 10 && checkquest(16020,PLAYTIME) == -1 && isbegin_quest(16021) == 0 && isbegin_quest(16022) == 0 && isbegin_quest(16023) == 0 && isbegin_quest(16024) == 0 && isbegin_quest(16025) == 0 && isbegin_quest(16026) == 0 && isbegin_quest(16027) == 0" );
 	questinfo( QTYPE_QUEST, QMARK_NONE, "isbegin_quest(16027) == 2 && isbegin_quest(16028) == 2 && isbegin_quest(16029) == 2 && isbegin_quest(16030) == 2 && isbegin_quest(16031) == 2" );
 	questinfo( QTYPE_QUEST, QMARK_NONE, "isbegin_quest(16024) == 1 && countitem(25160) > 0" );
 	questinfo( QTYPE_QUEST, QMARK_NONE, "checkquest(16025,HUNTING) == 2 && countitem(6244) > 0" );
@@ -14350,7 +14351,7 @@ prt_in,165,89,1	script	Librarian in charge of juveniles 	1_F_LIBRARYGIRL,{
 		setarray .@menu$[0], "A story of 101 cookies", "No Gun No Life", "Linsa, the Owl of Wizard";
 	else if (.@r == 1)
 		setarray .@menu$[0], "My younger sister is so cute", "Record of my travel to Kunrun by foot", "The secret of the business told by Babayaga";
-	else if (.@r == 3)
+	else	// metaling: was "if (.@r == 3)", which rand(3) never returns
 		setarray .@menu$[0], "Guidebook for food materials in Dungeon", "Famous Lasagna Restaurants", "Hair&Beauty - Fairy's edition";
 
 	switch( .@quest_id[.@i] ) {
