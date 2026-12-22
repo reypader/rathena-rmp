@@ -13729,7 +13729,7 @@ izlude,96,125,7	script	Enchanter Mounds#iz	4_CAT_SAILOR2,{
 		mes "The experience course starts from the experience of the simple socket enchant.";
 		next;
 		mes "[Mounds]";
-		mes "For this, you need material. Will you buy a cotton shirt at Izlude Armor shop?";
+		mes "For this, you need material. Will you buy a cotton shirt at Prontera Armor shop?";	// metaling: was Izlude, whose armor dealer has no Cotton Shirt
 		next;
 		setquest 5158;
 		mes "[Mounds]";

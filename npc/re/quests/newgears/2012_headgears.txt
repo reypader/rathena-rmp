@@ -40,7 +40,7 @@ moc_para01,41,169,3	script	Reno#2012hat	64,{
 			if (.@i < 3)	// hunting quest wait time
 				mes "The waiting time for a "+.@type$[.@i]+" collection quest has expired. You can now take another request.";
 			else        	// buff wait time
-				mes "The waiting time for storing "+.@crystal$[.@i]+" Energy Crystals has expired. You can now store them again.";
+				mes "The waiting time for storing "+.@crystal$[.@i-3]+" Energy Crystals has expired. You can now store them again.";	// metaling: was .@crystal$[.@i] (3-5, past the end), so the name was blank
 			close;
 		}
 	}

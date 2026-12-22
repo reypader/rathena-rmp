@@ -598,7 +598,7 @@ dic_in01,25,190,0	script	Mysterious Documents	CLEAR_NPC,{
 		set .@r, rand(1,10);
 		if (.@r == 1) {
 			if (getskilllv(2213) > 0) {
-				if (checkquest(12218) == 1) {
+				if (checkquest(12218) != -1) {	// metaling: was "== 1", so an essence already handed in (completed) could be found again
 					mes "You already own this document.";
 					close;
 				}
@@ -616,7 +616,7 @@ dic_in01,25,190,0	script	Mysterious Documents	CLEAR_NPC,{
 		}
 		if (.@r == 2) {
 			if (getskilllv(2217) > 0) {
-				if (checkquest(12219) == 1) {
+				if (checkquest(12219) != -1) {	// metaling: was "== 1", so an essence already handed in (completed) could be found again
 					mes "You already own this document.";
 					close;
 				}
@@ -634,7 +634,7 @@ dic_in01,25,190,0	script	Mysterious Documents	CLEAR_NPC,{
 		}
 		if (.@r == 3) {
 			if (getskilllv(2217) > 0) {
-				if (checkquest(12220) == 1) {
+				if (checkquest(12220) != -1) {	// metaling: was "== 1", so an essence already handed in (completed) could be found again
 					mes "You already own this document.";
 					close;
 				}
@@ -651,7 +651,7 @@ dic_in01,25,190,0	script	Mysterious Documents	CLEAR_NPC,{
 		}
 		if (.@r == 4) {
 			if (getskilllv(2217) > 0) {
-				if (checkquest(12221) == 1) {
+				if (checkquest(12221) != -1) {	// metaling: was "== 1", so an essence already handed in (completed) could be found again
 					mes "You already own this document.";
 					close;
 				}
@@ -669,7 +669,7 @@ dic_in01,25,190,0	script	Mysterious Documents	CLEAR_NPC,{
 		}
 		if (.@r == 5) {
 			if (getskilllv(2217) > 0) {
-				if (checkquest(12222) == 1) {
+				if (checkquest(12222) != -1) {	// metaling: was "== 1", so an essence already handed in (completed) could be found again
 					mes "You already own this document.";
 					close;
 				}

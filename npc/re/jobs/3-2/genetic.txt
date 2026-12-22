@@ -852,7 +852,7 @@ job3_gen01,91,48,3	script	Demi Calberine#gen	982,{
 		mes "Ugh~ I think they dropped around here somewhere.";
 		mes "I only need 10! I need to put the other parts together first... Please could you help me?!";
 		changequest 2216,2217;
-		set job_gen,63;
+		set job_gen,64;	// metaling: was 63, so 11 parts were needed (74 - 63); she asks for 10
 		close;
 	} else if (job_gen > 62 && job_gen < 74) {
 		mes "Ah, oh no, oh no~~~";

@@ -6386,7 +6386,7 @@ ein_in01,200,101,5	script	Klitzer#ein	854,{
 		mes "should be just fine.";
 		close;
 	}
-	if ((EIN_LOVERQ == 3) && (countitem(1901) == 1)) {
+	if ((EIN_LOVERQ == 3) && (countitem(1901) > 0)) {	// metaling: was "== 1", so carrying a second Violin gave only idle chat
 		mes "[Klitzer]";
 		mes "What brings you here?";
 		mes "Aren't you tired of hearing";
