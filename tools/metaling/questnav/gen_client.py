@@ -75,7 +75,7 @@ def read_descriptions(path):
     """{quest: [description lines]} from a built Lua file (CP949, %q strings)."""
     text = open(path, 'rb').read().decode('cp949', errors='surrogateescape')   # a few stray bytes exist
     out = {}
-    for m in re.finditer(r'\n\tT\[(\d+)\] = \{\n\t\tDescription = \{\n(.*?)\n\t\t\}', text, re.S):
+    for m in re.finditer(r'\n\tT\[(\d+)\] = \{\n(?:\t\tCoolTimeQuest = \d+,\n)?\t\tDescription = \{\n(.*?)\n\t\t\}', text, re.S):
         out[int(m.group(1))] = [lua_unescape(s) for s in re.findall(r'"((?:[^"\\]|\\.|\\\n)*)"', m.group(2))]
     return out
 
