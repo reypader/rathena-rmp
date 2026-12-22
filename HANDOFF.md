@@ -228,7 +228,7 @@ that ends the step and link problems), `files.tsv` (per script) and `no_quest_lo
   `ep14_18` 496/68, `eden_levels` 236/164, `old_towns` 144/125, `jobs_first_21` 114/95, `jobs_22` 120/105, `jobs_third`
   120/107. 2,120 quests in all. 215 steps still have no link: all but one (18003, a "done" marker) are in a guide, as
   `skip` or as text only. Reports: `tools/metaling/questnav/work/reports/wave{3,4}_*.md` (gitignored).
-- **New: `link_fixes.tsv`** corrects 18 wrong links in the client's own quest text (Sikaiz, Bard Lalo, Kaci, Monster
+- **New: `link_fixes.tsv`** corrects 16 wrong links in the client's own quest text (Sikaiz, Bard Lalo, Kaci, Monster
   Society 8664, Dicastes 7201, Illusion 3460...).
 - **New: `rewrites.tsv`** replaces title, summary and text of 63 client entries that describe another quest. kRO gave
   their IDs to newer quests: 18060-18079 and 18100-18121 (Moscovia; the client had Shadow Cross, Abyss Chaser and Lime
