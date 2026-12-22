@@ -99,3 +99,7 @@ Write `tools/metaling/questnav/work/reports/<batch>.md` (create the folder if ne
   instance scripts) before giving up.
 - Links to maps the client navigation doesn't know (`--validate` lists them) become plain text. Make their `area` say how
   to get there, and add a `Way in` row for the NPC that warps the player in.
+- **Many `review` rows say "no NPC ends this step"** because the script uses a variable for the quest ID
+  (`setquest .@quest`, `completequest 11100 + .@i`). Trace the variable (arrays, `callfunc` arguments, `switch` blocks) to the
+  NPC. Daily hunts and collections usually end at the NPC that gave them.
+- Rows drafted as `skip` need only a glance: they are cooldowns, already linked, or guided in another file.
