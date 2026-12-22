@@ -1261,7 +1261,7 @@ yuno_in04,188,118,4	script	Book#juperos	111,{
 
 // Bronze Statue - juperos_01 99 112
 
-juperos_01,99,112,4	script	Bronze Statue#1	844,{
+juperos_01,99,112,4	script	Bronze Statue#1	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (yuno_hist > 3) {
 		mes "^3355FF''Do you wish to see";
 		mes "the end of the madness?";
@@ -1321,6 +1321,11 @@ juperos_01,99,112,4	script	Bronze Statue#1	844,{
 			close;
 		}
 	}
+	end;
+OnTouch_: // metaling: sparkle while the statue is to be examined (11017)
+	if (yuno_hist == 2)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 yuno_in04,169,109,1	script	Ambitious Hollgrehenn	111,{

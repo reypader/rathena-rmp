@@ -5662,7 +5662,7 @@ verus04,116,219,5	script	Tamarin#ep15_1elb	4_M_TAMARIN,{
 	}
 }
 
-verus04,116,226,0	script	Fountain#ep15_1elb	HIDDEN_NPC,{
+verus04,116,226,0	script	Fountain#ep15_1elb	HIDDEN_NPC,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (ep15_1_elb == 6) {
 		mes "[Du]";
 		mes "Look, I wiped it, and it sparkles!";
@@ -5731,9 +5731,13 @@ verus04,116,226,0	script	Fountain#ep15_1elb	HIDDEN_NPC,{
 	mes "- Ordinary-looking Fountain -";
 	mes "- There's nothing in it. -";
 	close;
+OnTouch_: // metaling: sparkle while this spot is to be searched (11367)
+	if (ep15_1_elb == 6)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-verus04,95,238,0	script	Sundries#ep15_1elb	HIDDEN_NPC,{
+verus04,95,238,0	script	Sundries#ep15_1elb	HIDDEN_NPC,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (ep15_1_elb == 7) {
 		mes "[Alph]";
 		mes "Hm...";
@@ -5761,9 +5765,13 @@ verus04,95,238,0	script	Sundries#ep15_1elb	HIDDEN_NPC,{
 	}
 	mes "- The ground is littered with sundries. -";
 	close;
+OnTouch_: // metaling: sparkle while this spot is to be searched (11368)
+	if (ep15_1_elb == 7)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-verus04,79,249,0	script	Tree#ep15_1elb	HIDDEN_NPC,{
+verus04,79,249,0	script	Tree#ep15_1elb	HIDDEN_NPC,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (ep15_1_elb == 8) {
 		mes "[Du]";
 		mes "I've been wondering since we arrived: don't trees need sunlight to grow?";
@@ -5808,9 +5816,13 @@ verus04,79,249,0	script	Tree#ep15_1elb	HIDDEN_NPC,{
 	mes "A tall, verdant tree.";
 	mes "Nothing looks special about it, except that it's growing underground.";
 	close;
+OnTouch_: // metaling: sparkle while this spot is to be searched (11369)
+	if (ep15_1_elb == 8)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-verus04,62,255,0	script	Signboard#ep15_1elb	HIDDEN_NPC,{
+verus04,62,255,0	script	Signboard#ep15_1elb	HIDDEN_NPC,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (ep15_1_elb == 9) {
 		mes "[Mark]";
 		mes "Hey!";
@@ -5919,6 +5931,10 @@ verus04,62,255,0	script	Signboard#ep15_1elb	HIDDEN_NPC,{
 	}
 	mes "- The door is blocked. -";
 	close;
+OnTouch_: // metaling: sparkle while this spot is to be searched (11370)
+	if (ep15_1_elb == 9)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 verus03,46,23,3	script	Du#ep15_1elb03	4_M_REDMAN,{
@@ -5957,7 +5973,7 @@ verus03,46,23,3	script	Du#ep15_1elb03	4_M_REDMAN,{
 	close;
 }
 
-verus03,44,65,0	script	Fountain#ep15_1elb03	HIDDEN_NPC,{
+verus03,44,65,0	script	Fountain#ep15_1elb03	HIDDEN_NPC,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (ep15_1_elb == 11) {
 		mes "[Alph]";
 		mes "Hm...";
@@ -6014,6 +6030,10 @@ verus03,44,65,0	script	Fountain#ep15_1elb03	HIDDEN_NPC,{
 	mes "- Ordinary-looking Fountain -";
 	mes "- There's nothing in it. -";
 	close;
+OnTouch_: // metaling: sparkle while this spot is to be searched (11372)
+	if (ep15_1_elb == 11)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 verus03,88,237,3	script	Mark#ep15_1elb03	4_M_BLUEMAN,{

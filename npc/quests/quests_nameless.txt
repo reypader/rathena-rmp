@@ -3700,7 +3700,7 @@ OnTouch_:
 	end;
 }
 
-cmd_fild01,55,160,0	script	Heap of Earth	844,{
+cmd_fild01,55,160,0	script	Heap of Earth	844,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (diamond_edq == 1) {
 		mes "^3355FFIt looks like someone";
 		mes "dug a hole in the ground,";
@@ -3770,6 +3770,10 @@ cmd_fild01,55,160,0	script	Heap of Earth	844,{
 	mes "out of the ordinary. Heh.";
 	mes "I'm not weird like that.";
 	close;
+OnTouch_: // metaling: sparkle while the heap is to be dug up (3100, 3101)
+	if (diamond_edq == 1 || diamond_edq == 2)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 -	script	::Dorian_izlude	-1,{
@@ -4650,6 +4654,10 @@ OnTouch:
 	mes "a hand on my precious";
 	mes "masterpiece inventions! ";
 	close;
+OnTouch_: // metaling: sparkle while Dorian's machine is needed (3105, 3108)
+	if (diamond_edq == 10 || (diamond_edq == 13 && countitem(7722) == 0))
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 // Broken Diamond
@@ -6265,7 +6273,7 @@ cmd_in02,94,208,5	script	Investigator	828,{
 	}
 }
 
-cmd_in02,69,188,1	script	Small Safe	844,{
+cmd_in02,69,188,1	script	Small Safe	844,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if ((diamond_edq == 22) || (diamond_edq == 23)) {
 		mes "^3355FFThere is a small";
 		mes "safe hidden under the";
@@ -6321,9 +6329,13 @@ cmd_in02,69,188,1	script	Small Safe	844,{
 	mes "Oh well, I don't";
 	mes "think it's important.";
 	close;
+OnTouch_: // metaling: sparkle while the safe is to be opened (3116, 3117)
+	if (diamond_edq >= 22 && diamond_edq <= 24)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-cmd_in02,69,196,0	script	Odd Switch#Switch1	844,{
+cmd_in02,69,196,0	script	Odd Switch#Switch1	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if ((diamond_edq == 22) || (diamond_edq == 23)) {
 		mes "^3355FFThere is a tiny";
 		mes "switch on the ground";
@@ -6349,9 +6361,13 @@ cmd_in02,69,196,0	script	Odd Switch#Switch1	844,{
 OnInit:
 	hideonnpc "Odd Switch#Switch1";
 	end;
+OnTouch_: // metaling: sparkle while the switches are to be pressed (3116)
+	if (diamond_edq == 22 || diamond_edq == 23)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-cmd_in02,80,189,0	script	Odd Switch#Switch2	844,{
+cmd_in02,80,189,0	script	Odd Switch#Switch2	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if ((diamond_edq == 22) || (diamond_edq == 23)) {
 		mes "^3355FFThere is a tiny";
 		mes "switch on the ground";
@@ -6378,6 +6394,10 @@ cmd_in02,80,189,0	script	Odd Switch#Switch2	844,{
 
 OnInit:
 	hideonnpc "Odd Switch#Switch2";
+	end;
+OnTouch_: // metaling: sparkle while the switches are to be pressed (3116)
+	if (diamond_edq == 22 || diamond_edq == 23)
+		specialeffect EF_LEVEL99_4, SELF;
 	end;
 }
 
@@ -8435,6 +8455,8 @@ OnInit:
 	end;
 
 OnTouch:
+	if (zdan_edq >= 15 && zdan_edq <= 17) // metaling: sparkle while the hideout is to be entered (3132, 3133)
+		specialeffect EF_LEVEL99_4, SELF;
 	if (zdan_edq == 15) {
 		mes "^FF0000*Creak Creak*^000000";
 		next;

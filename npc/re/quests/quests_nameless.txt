@@ -15,4 +15,4 @@
 //============================================================ 
 
 izlude_in,57,92,3	duplicate(Dorian_izlude)	Dorian	878,2,2
-izlude_in,58,90,1	duplicate(StrangeMachine_izlude)	Strange Machine	111	// unconfirmed
+izlude_in,58,90,1	duplicate(StrangeMachine_izlude)	Strange Machine	111,2,2	// metaling: ",2,2" for the sparkle; unconfirmed

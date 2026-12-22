@@ -3273,7 +3273,7 @@ yuno_in04,96,106,5	script	Passionate Student	4_M_SAGE_A,{
 	close;
 }
 
-yuno_in04,168,117,3	script	Book#lhz	HIDDEN_NPC,{
+yuno_in04,168,117,3	script	Book#lhz	HIDDEN_NPC,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (friendship == 11) {
 		mes "^3355FFThere's nothing";
 		mes "over here that you";
@@ -3295,6 +3295,10 @@ yuno_in04,168,117,3	script	Book#lhz	HIDDEN_NPC,{
 	mes "any real interest";
 	mes "over here for now.^000000";
 	close;
+OnTouch_: // metaling: sparkle while the book is to be found (12004)
+	if (friendship == 10)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 // Cursed Spirit Quest
@@ -5486,7 +5490,7 @@ lhz_in01,27,247,5	script	Representative#li_02	1_F_LIBRARYGIRL,{
 	}
 }
 
-lhz_in01,25,251,3	script	Rekenber Guidebook#li	HIDDEN_NPC,{
+lhz_in01,25,251,3	script	Rekenber Guidebook#li	HIDDEN_NPC,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	mes "..............";
 	next;
 	mes "^3131FF#The Vision^000000";
@@ -5520,6 +5524,10 @@ lhz_in01,25,251,3	script	Rekenber Guidebook#li	HIDDEN_NPC,{
 	next;
 	mes "..............";
 	close;
+OnTouch_: // metaling: sparkle while the guidebook is to be read (2089)
+	if (lhz_curse == 10)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 lhz_in01,273,121,1	script	Mad Scientist#li	4_LGTSCIENCE,{
@@ -9733,7 +9741,7 @@ OnTimer190000:
 
 
 
-lhz_in01,182,35,0	script	File Search Engine	HIDDEN_NPC,{
+lhz_in01,182,35,0	script	File Search Engine	HIDDEN_NPC,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 
 	if((lhz_boss > 28) && (lhz_boss < 35))
 	{
@@ -9861,6 +9869,10 @@ L_Search:
 	mes "you no longer need to";
 	mes "search through the files.^000000";
 	close;
+OnTouch_: // metaling: sparkle while the archive is to be searched (12026)
+	if (lhz_boss > 28 && lhz_boss < 35)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 lhz_in01,177,31,0	script	Door#sneak	HIDDEN_NPC,{
@@ -9901,7 +9913,7 @@ lhz_in01,177,31,0	script	Door#sneak	HIDDEN_NPC,{
 	}
 }
 
-lhz_in01,184,40,0	script	Area 1-5	HIDDEN_NPC,{
+lhz_in01,184,40,0	script	Area 1-5	HIDDEN_NPC,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 
 	if(checkweight(7344,1) != 1)
 	{
@@ -9948,6 +9960,11 @@ lhz_in01,184,40,0	script	Area 1-5	HIDDEN_NPC,{
 		getitem 7344,1;
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while the archive shelf is to be read (12026)
+	if (lhz_boss == 31)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 lhz_in01,184,52,0	script	Area 1-7	HIDDEN_NPC,{
@@ -10172,7 +10189,7 @@ lhz_in01,177,56,0	script	Area 6-1	HIDDEN_NPC,{
 	}
 }
 
-lhz_dun02,282,278,0	script	Broken Machine	HIDDEN_NPC,{
+lhz_dun02,282,278,0	script	Broken Machine	HIDDEN_NPC,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 
 	if(checkweight(7346,1) != 1)
 	{
@@ -10250,6 +10267,11 @@ lhz_dun02,282,278,0	script	Broken Machine	HIDDEN_NPC,{
 		mes "seem completely useless.^000000";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while the machine is to be searched (12016)
+	if (lhz_boss == 6)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 sec_in02,17,170,4	script	boss::lght_boss_admin	1_M_SIGNMONK,{

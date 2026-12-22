@@ -4074,7 +4074,7 @@ ein_in01,67,242,3	script	Zelmeto	851,{
 	}
 }
 
-ein_in01,49,232,3	script	2nd Control Panel#ins	111,{
+ein_in01,49,232,3	script	2nd Control Panel#ins	111,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (EinFactory == 1 || EinFactory == 2) {
 		if (isbegin_quest(8017) == 1)
 			changequest 8017,8018;
@@ -4088,9 +4088,13 @@ ein_in01,49,232,3	script	2nd Control Panel#ins	111,{
 		close;
 	}
 	end;
+OnTouch_: // metaling: sparkle while Zelmeto wants this machine checked (8017)
+	if (EinFactory == 1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-ein_in01,108,217,3	script	3rd Pressure Governor#1	111,{
+ein_in01,108,217,3	script	3rd Pressure Governor#1	111,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (EinFactory == 3 || EinFactory == 4) {
 		if (isbegin_quest(8019) == 1)
 			changequest 8019,8020;
@@ -4105,9 +4109,13 @@ ein_in01,108,217,3	script	3rd Pressure Governor#1	111,{
 		close;
 	}
 	end;
+OnTouch_: // metaling: sparkle while Zelmeto wants this machine checked (8019)
+	if (EinFactory == 3)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-ein_in01,62,258,3	script	Main Control Panel#ins	111,{
+ein_in01,62,258,3	script	Main Control Panel#ins	111,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (EinFactory == 5 || EinFactory == 6) {
 		if (isbegin_quest(8021) == 1)
 			changequest 8021,8022;
@@ -4122,9 +4130,13 @@ ein_in01,62,258,3	script	Main Control Panel#ins	111,{
 		close;
 	}
 	end;
+OnTouch_: // metaling: sparkle while Zelmeto wants this machine checked (8021)
+	if (EinFactory == 5)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-ein_in01,46,197,3	script	Conveyor#ins	111,{
+ein_in01,46,197,3	script	Conveyor#ins	111,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (EinFactory == 7 || EinFactory == 8) {
 		if (isbegin_quest(8023) == 1)
 			changequest 8023,8024;
@@ -4138,9 +4150,13 @@ ein_in01,46,197,3	script	Conveyor#ins	111,{
 		close;
 	}
 	end;
+OnTouch_: // metaling: sparkle while Zelmeto wants this machine checked (8023)
+	if (EinFactory == 7)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-ein_in01,100,266,3	script	Pipe#ins	111,{
+ein_in01,100,266,3	script	Pipe#ins	111,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (EinFactory == 9 || EinFactory == 10) {
 		if (isbegin_quest(8025) == 1)
 			changequest 8025,8026;
@@ -4155,9 +4171,13 @@ ein_in01,100,266,3	script	Pipe#ins	111,{
 		close;
 	}
 	end;
+OnTouch_: // metaling: sparkle while Zelmeto wants this machine checked (8025)
+	if (EinFactory == 9)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-ein_in01,95,239,3	script	Conveyor#ins2	111,{
+ein_in01,95,239,3	script	Conveyor#ins2	111,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (EinFactory == 11 || EinFactory == 12) {
 		if (isbegin_quest(8027) == 1)
 			changequest 8027,8028;
@@ -4170,6 +4190,10 @@ ein_in01,95,239,3	script	Conveyor#ins2	111,{
 		mes "all of its screws are rusted.^000000";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while Zelmeto wants this machine checked (8027)
+	if (EinFactory == 11)
+		specialeffect EF_LEVEL99_4, SELF;
 	end;
 }
 

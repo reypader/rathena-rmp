@@ -2788,7 +2788,7 @@ verus04,172,149,3	script	Commander Arquien#e152v01	4_F_EDEN_MASTER,{
 	}
 }
 
-verus04,170,150,3	script	Record player#e152a01	CLEAR_NPC,{
+verus04,170,150,3	script	Record player#e152a01	CLEAR_NPC,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (.is_playing == 1) {
 		mes "This thing is currently playing..";
 		close;
@@ -3449,6 +3449,11 @@ verus04,170,150,3	script	Record player#e152a01	CLEAR_NPC,{
 		ep15_2_permit = 6;
 	}
 	close3;
+	end;
+OnTouch_: // metaling: sparkle while a Memory Record is to be played (7646, 7648, 7654, 7655)
+	if (ep15_1_atnad == 24 || ep15_1_atnad == 28 || isbegin_quest(7654) == 1 || isbegin_quest(7655) == 1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 

@@ -3442,7 +3442,7 @@ mid_camp,166,248,4	script	Sorcerer#ep13bs	937,{
 	close;
 }
 
-spl_fild02,348,76,0	script	Tree#ep13bs1::ep13tree	111,{
+spl_fild02,348,76,0	script	Tree#ep13bs1::ep13tree	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (checkweight(1201,1) == 0) {
 		mes "- Wait a minute !! -";
 		mes "- Currently you're carrying -";
@@ -3481,14 +3481,19 @@ spl_fild02,348,76,0	script	Tree#ep13bs1::ep13tree	111,{
 		}
 	}
 	end;
+OnTouch_: // metaling: sparkle while Diego needs branches (11087)
+	if (ep13_newbs == 6)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-spl_fild02,232,145,0	duplicate(ep13tree)	Tree#ep13bs2	111
-spl_fild02,380,197,0	duplicate(ep13tree)	Tree#ep13bs3	111
-spl_fild02,304,151,0	duplicate(ep13tree)	Tree#ep13bs4	111
-spl_fild02,183,235,0	duplicate(ep13tree)	Tree#ep13bs5	111
+// metaling: ",3,3" touch areas added for the sparkle in ep13tree
+spl_fild02,232,145,0	duplicate(ep13tree)	Tree#ep13bs2	111,3,3
+spl_fild02,380,197,0	duplicate(ep13tree)	Tree#ep13bs3	111,3,3
+spl_fild02,304,151,0	duplicate(ep13tree)	Tree#ep13bs4	111,3,3
+spl_fild02,183,235,0	duplicate(ep13tree)	Tree#ep13bs5	111,3,3
 
-mid_camp,267,263,0	script	Post#ep13bs1	111,{
+mid_camp,267,263,0	script	Post#ep13bs1	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (ep13_newbs < 6) {
 		mes "- The posts of the -";
 		mes "- barracks are broken. -";
@@ -3570,9 +3575,14 @@ mid_camp,267,263,0	script	Post#ep13bs1	111,{
 		mes "- but my repair is perfect. -";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while the tent post is to be repaired (11088)
+	if (ep13_newbs == 7)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-mid_camp,267,258,0	script	Post#ep13bs2	111,{
+mid_camp,267,258,0	script	Post#ep13bs2	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (ep13_newbs < 6) {
 		mes "- The posts of the -";
 		mes "- barracks are broken. -";
@@ -3647,6 +3657,11 @@ mid_camp,267,258,0	script	Post#ep13bs2	111,{
 		mes "- but my repair is perfect. -";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while the tent post is to be repaired (11089)
+	if (ep13_newbs == 8)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 // Attitude to the New :: ep13_ecology
@@ -8253,7 +8268,7 @@ mid_camp,69,144,0	script	Ferocious Gorurug	421,{
 	}
 }
 
-spl_fild02,314,165,0	script	School of Fish#1::Fishinghole	844,{
+spl_fild02,314,165,0	script	School of Fish#1::Fishinghole	844,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if ((checkquest(12060,PLAYTIME) == -1) && (countitem(6039) < 20)) {
 		specialeffect2 EF_BUBBLE;
 		specialeffect2 EF_INVENOM;
@@ -8313,11 +8328,17 @@ spl_fild02,314,165,0	script	School of Fish#1::Fishinghole	844,{
 		mes "Fish are swimming in the water.";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while the Messy File is to be fished out (8201)
+	if (ep13_1_rhea == 13)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-spl_fild02,321,169,0	duplicate(Fishinghole)	School of Fish#2	844
-spl_fild02,326,171,0	duplicate(Fishinghole)	School of Fish#3	844
-mid_camp,75,135,0	duplicate(Fishinghole)	School of Fish#4	844
+// metaling: ",3,3" touch areas added for the sparkle in Fishinghole
+spl_fild02,321,169,0	duplicate(Fishinghole)	School of Fish#2	844,3,3
+spl_fild02,326,171,0	duplicate(Fishinghole)	School of Fish#3	844,3,3
+mid_camp,75,135,0	duplicate(Fishinghole)	School of Fish#4	844,3,3
 
 mid_camp,66,122,55	script	Henry Clifford	712,{
 	if (countitem(6049) > 0) {
@@ -8446,25 +8467,30 @@ OnTimer120000:
 	enablenpc();
 	stopnpctimer;
 	end;
+OnTouch_: // metaling: sparkle while minerals are wanted (8250)
+	if (isbegin_quest(8250) == 1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
-man_fild01,180,170,0	duplicate(manukrock)	Mysterious Rock#1	844
-man_fild01,147,157,0	duplicate(manukrock)	Mysterious Rock#2	844
-man_fild01,114,174,0	duplicate(manukrock)	Mysterious Rock#3	844
-man_fild01,92,155,0	duplicate(manukrock)	Mysterious Rock#4	844
-man_fild01,170,318,0	duplicate(manukrock)	Mysterious Rock#5	844
-man_fild01,146,269,0	duplicate(manukrock)	Mysterious Rock#6	844
-man_fild01,118,238,0	duplicate(manukrock)	Mysterious Rock#7	844
-man_fild01,70,246,0	duplicate(manukrock)	Mysterious Rock#8	844
-man_fild01,64,197,0	duplicate(manukrock)	Mysterious Rock#9	844
-man_fild03,82,134,0	duplicate(manukrock)	Mysterious Rock#10	844
-man_fild03,67,160,0	duplicate(manukrock)	Mysterious Rock#11	844
-man_fild03,66,171,0	duplicate(manukrock)	Mysterious Rock#12	844
-man_fild03,81,198,0	duplicate(manukrock)	Mysterious Rock#13	844
-man_fild03,82,216,0	duplicate(manukrock)	Mysterious Rock#14	844
-man_fild03,98,226,0	duplicate(manukrock)	Mysterious Rock#15	844
-man_fild03,104,248,0	duplicate(manukrock)	Mysterious Rock#16	844
-man_fild03,91,272,0	duplicate(manukrock)	Mysterious Rock#17	844
-man_fild03,95,301,0	duplicate(manukrock)	Mysterious Rock#18	844
+// metaling: ",3,3" touch areas added for the sparkle in manukrock
+man_fild01,180,170,0	duplicate(manukrock)	Mysterious Rock#1	844,3,3
+man_fild01,147,157,0	duplicate(manukrock)	Mysterious Rock#2	844,3,3
+man_fild01,114,174,0	duplicate(manukrock)	Mysterious Rock#3	844,3,3
+man_fild01,92,155,0	duplicate(manukrock)	Mysterious Rock#4	844,3,3
+man_fild01,170,318,0	duplicate(manukrock)	Mysterious Rock#5	844,3,3
+man_fild01,146,269,0	duplicate(manukrock)	Mysterious Rock#6	844,3,3
+man_fild01,118,238,0	duplicate(manukrock)	Mysterious Rock#7	844,3,3
+man_fild01,70,246,0	duplicate(manukrock)	Mysterious Rock#8	844,3,3
+man_fild01,64,197,0	duplicate(manukrock)	Mysterious Rock#9	844,3,3
+man_fild03,82,134,0	duplicate(manukrock)	Mysterious Rock#10	844,3,3
+man_fild03,67,160,0	duplicate(manukrock)	Mysterious Rock#11	844,3,3
+man_fild03,66,171,0	duplicate(manukrock)	Mysterious Rock#12	844,3,3
+man_fild03,81,198,0	duplicate(manukrock)	Mysterious Rock#13	844,3,3
+man_fild03,82,216,0	duplicate(manukrock)	Mysterious Rock#14	844,3,3
+man_fild03,98,226,0	duplicate(manukrock)	Mysterious Rock#15	844,3,3
+man_fild03,104,248,0	duplicate(manukrock)	Mysterious Rock#16	844,3,3
+man_fild03,91,272,0	duplicate(manukrock)	Mysterious Rock#17	844,3,3
+man_fild03,95,301,0	duplicate(manukrock)	Mysterious Rock#18	844,3,3
 
 sec_in02,80,171,0	script	Piece of crack#sec	406,{
 	callfunc "F_GM_NPC";

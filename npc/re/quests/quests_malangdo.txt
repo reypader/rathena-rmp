@@ -2471,7 +2471,7 @@ OnTouch:
 	close;
 }
 
-malangdo,246,184,0	script	1st Rate Point	111,{
+malangdo,246,184,0	script	1st Rate Point	111,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (checkweight(1201,1) == 0) {
 		mes " - Notice !! -";
 		mes " - Since you have too many items - ";
@@ -2507,6 +2507,11 @@ malangdo,246,184,0	script	1st Rate Point	111,{
 		mes "- Didn't get water. -";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while the pail is to be filled (11233, 11234)
+	if (ma_tomas >= 28 && ma_tomas <= 32 && countitem(6431) > 0)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 mal_dun01,133,125,5	script	Star Candy#mal	552,{
@@ -2675,11 +2680,17 @@ mal_dun01,133,125,5	script	Star Candy#mal	552,{
 		mes "- sank into the ground. -";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while this skin spot is to be cleaned (11234)
+	if (ma_tomas == atoi(strnpcinfo(2)))
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
-mal_dun01,143,137,0	duplicate(#skin_mal)	Dry Skin#29	111
-mal_dun01,131,150,0	duplicate(#skin_mal)	Prickly Skin#30	111
-mal_dun01,116,144,0	duplicate(#skin_mal)	Chapped Skin#31	111
-mal_dun01,120,129,0	duplicate(#skin_mal)	Hard Skin#32	111
+// metaling: ",3,3" touch areas added for the sparkle in #skin_mal
+mal_dun01,143,137,0	duplicate(#skin_mal)	Dry Skin#29	111,3,3
+mal_dun01,131,150,0	duplicate(#skin_mal)	Prickly Skin#30	111,3,3
+mal_dun01,116,144,0	duplicate(#skin_mal)	Chapped Skin#31	111,3,3
+mal_dun01,120,129,0	duplicate(#skin_mal)	Hard Skin#32	111,3,3
 
 malangdo,190,167,7	script	Portali#mal	546,{
 	if (ma_tomas < 100) {
@@ -3948,7 +3959,7 @@ mal_in02,76,63,7	script	Cleanyang	544,{
 	}
 }
 
-mal_in02,29,67,0	script	#CaptainRoom3	844,{
+mal_in02,29,67,0	script	#CaptainRoom3	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (checkweight(1201,1) == 0) {
 		mes "- You have too many items so you can't continue the quest. -";
 		close;
@@ -4025,9 +4036,13 @@ mal_in02,29,67,0	script	#CaptainRoom3	844,{
 	}
 	mes "I don't have any business here.";
 	close;
+OnTouch_: // metaling: sparkle while this biscuit spot is still to be found (7260, 7268)
+	if ((mal_qook == 1 || checkquest(7268) > -1) && checkquest(7261) == -1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-mal_in02,183,49,0	script	#MeetingFloor4	844,{
+mal_in02,183,49,0	script	#MeetingFloor4	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (checkweight(1201,1) == 0) {
 		mes "- You have too many items so you can't continue the quest. -";
 		close;
@@ -4072,9 +4087,13 @@ mal_in02,183,49,0	script	#MeetingFloor4	844,{
 	}
 	mes "I don't have any business here.";
 	close;
+OnTouch_: // metaling: sparkle while this biscuit spot is still to be found (7260, 7268)
+	if ((mal_qook == 1 || checkquest(7268) > -1) && checkquest(7263) == -1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-mal_in02,103,22,0	script	#MalBed5	844,{
+mal_in02,103,22,0	script	#MalBed5	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (checkweight(1201,1) == 0) {
 		mes "- You have too many items so you can't continue the quest. -";
 		close;
@@ -4117,9 +4136,13 @@ mal_in02,103,22,0	script	#MalBed5	844,{
 	mes "The bed for sailors.";
 	mes "Lots of cat's hair are attached.";
 	close;
+OnTouch_: // metaling: sparkle while this biscuit spot is still to be found (7260, 7268)
+	if ((mal_qook == 1 || checkquest(7268) > -1) && checkquest(7262) == -1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-malangdo,141,178,0	script	#Darkweed6	844,{
+malangdo,141,178,0	script	#Darkweed6	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (checkweight(1201,1) == 0) {
 		mes "- You have too many items so you can't continue the quest. -";
 		close;
@@ -4154,6 +4177,10 @@ malangdo,141,178,0	script	#Darkweed6	844,{
 	mes "Many weeds are growing under the cat tower.";
 	mes "It seems to be hard to clean.";
 	close;
+OnTouch_: // metaling: sparkle while this biscuit spot is still to be found (7268)
+	if (checkquest(7268) > -1 && checkquest(7269) == -1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 malangdo,133,134,0	script	Strange Pile of Sand#7	557,{
@@ -4200,7 +4227,7 @@ malangdo,133,134,0	script	Strange Pile of Sand#7	557,{
 }
 malangdo,197,237,0	duplicate(Strange Pile of Sand#7)	Strange Pile of Sand#12	557
 
-malangdo,232,131,0	script	#UnderStairs8	844,{
+malangdo,232,131,0	script	#UnderStairs8	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (checkweight(1201,1) == 0) {
 		mes "- You have too many items so you can't continue the quest. -";
 		close;
@@ -4232,9 +4259,13 @@ malangdo,232,131,0	script	#UnderStairs8	844,{
 	mes "Out of people's hand under the stairs.";
 	mes "Sometimes, I look around there when I search for lost toys.";
 	close;
+OnTouch_: // metaling: sparkle while this biscuit spot is still to be found (7268)
+	if (checkquest(7268) > -1 && checkquest(7271) == -1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-mal_in01,74,20,0	script	#CornerTower9	844,{
+mal_in01,74,20,0	script	#CornerTower9	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (checkweight(1201,1) == 0) {
 		mes "- You have too many items so you can't continue the quest. -";
 		close;
@@ -4263,9 +4294,13 @@ mal_in01,74,20,0	script	#CornerTower9	844,{
 	mes "There are cat's bed near cat tower.";
 	mes "Specially, some cats love an out of the way place.";
 	close;
+OnTouch_: // metaling: sparkle while this biscuit spot is still to be found (7268)
+	if (checkquest(7268) > -1 && checkquest(7272) == -1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-mal_in01,159,225,0	script	#CornerLocker10	844,{
+mal_in01,159,225,0	script	#CornerLocker10	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (checkweight(1201,1) == 0) {
 		mes "- You have too many items so you can't continue the quest. -";
 		close;
@@ -4294,9 +4329,13 @@ mal_in01,159,225,0	script	#CornerLocker10	844,{
 	mes "The corner of gap is between locker that is used by cat's gamers and wall.";
 	mes "If drop kind of small toys there, never find them at all.";
 	close;
+OnTouch_: // metaling: sparkle while this biscuit spot is still to be found (7268)
+	if (checkquest(7268) > -1 && checkquest(7273) == -1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-mal_in01,24,72,0	script	#FootholdTower11	844,{
+mal_in01,24,72,0	script	#FootholdTower11	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (checkweight(1201,1) == 0) {
 		mes "- You have too many items so you can't continue the quest. -";
 		close;
@@ -4326,6 +4365,10 @@ mal_in01,24,72,0	script	#FootholdTower11	844,{
 	mes "This cat tower is for playing and resting in Malangdo.";
 	mes "When I look cats on the cat tower, It looks like a tree laden with cats...";
 	close;
+OnTouch_: // metaling: sparkle while this biscuit spot is still to be found (7268)
+	if (checkquest(7268) > -1 && checkquest(7274) == -1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 // Help Chef Nyas :: mal_day_qook
@@ -5387,7 +5430,7 @@ malangdo,215,201,3	script	[Meow Team] Roku#nya_10	553,{
 	}
 }
 
-malangdo,212,204,0	script	Beginning Compass#nya_02	844,{
+malangdo,212,204,0	script	Beginning Compass#nya_02	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (countitem(6428) == 0) {
 		mes "There is a strange machine.";
 		mes "The kids said this was the ride called Duruduru compass of the Meow Bravery Team.";
@@ -5470,6 +5513,11 @@ L_Viewpoint:
 		mes "After inserting the card and pressing the red button, the path to the destination lit up.";
 	mes "The order will be "+.@str$+"^000000.";
 	return;
+	end;
+OnTouch_: // metaling: sparkle while the race can be started
+	if (countitem(6428) > 0 && nyadven02 < 11)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 -	script	#malangdo_compass	-1,{
@@ -5579,14 +5627,19 @@ L_Viewpoint:
 		close;
 	}
 	close;
+OnTouch_: // metaling: sparkle when this compass is the next one in the race (7244, 7245)
+	if (countitem(6428) > 0 && (nyadven02 == 10 + atoi(strnpcinfo(2)) || nyadven02 == 20 + atoi(charat("52143", atoi(strnpcinfo(2)) - 1))))
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
-malangdo,213,89,0	duplicate(#malangdo_compass)	Red Flame Compass#1	844
-malangdo,128,103,0	duplicate(#malangdo_compass)	Blue Flame Compass#2	844
-malangdo,73,253,0	duplicate(#malangdo_compass)	Gold Flame Compass#3	844
-malangdo,153,146,0	duplicate(#malangdo_compass)	Forest Compass#4	844
-malangdo,111,178,0	duplicate(#malangdo_compass)	Cloud Compass#5	844
+// metaling: ",2,2" touch areas added for the sparkle in #malangdo_compass
+malangdo,213,89,0	duplicate(#malangdo_compass)	Red Flame Compass#1	844,2,2
+malangdo,128,103,0	duplicate(#malangdo_compass)	Blue Flame Compass#2	844,2,2
+malangdo,73,253,0	duplicate(#malangdo_compass)	Gold Flame Compass#3	844,2,2
+malangdo,153,146,0	duplicate(#malangdo_compass)	Forest Compass#4	844,2,2
+malangdo,111,178,0	duplicate(#malangdo_compass)	Cloud Compass#5	844,2,2
 
-malangdo,175,163,0	script	Meowbell#nya_12	844,{
+malangdo,175,163,0	script	Meowbell#nya_12	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (countitem(6428) == 0) {
 		mes "There is a fancy bell which doesn't fit in with the ship.";
 		mes "This bell is used in a game by the Meow Bravery Team.";
@@ -5659,6 +5712,11 @@ malangdo,175,163,0	script	Meowbell#nya_12	844,{
 		mes "I will give you the fail stamp!!";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle when the race ends at the bell (7244, 7245)
+	if (nyadven02 == 16 || nyadven02 == 26)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 malangdo,176,165,3	script	Deckhand Bubi#nya_16	544,{
@@ -6095,7 +6153,7 @@ malangdo,173,177,7	script	Friend of Detective#mal	559,{
 	end;
 }
 
-malangdo,174,175,0	script	Noisy Machine#nya_13	844,{
+malangdo,174,175,0	script	Noisy Machine#nya_13	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (nyadven < 7) {
 		mes "There is a strange machine.";
 		mes "It has a Red, Blue, Yellow, and Green luminous body with buttons to react,";
@@ -6294,6 +6352,11 @@ L_ShowLights:
 		next;
 	}
 	return;
+	end;
+OnTouch_: // metaling: sparkle while the machine is to be stopped (7247)
+	if ((nyadven == 7 || nyadven == 8) && countitem(6429) > 0)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 // callfunc "F_Mal_Picture",<quest ID>,<chance to kick?>,<description 1>,<description 2>,<description 3>;
@@ -6334,7 +6397,7 @@ function	script	F_Mal_Picture	{
 	}
 }
 
-mal_in02,187,45,0	script	Box#nya01	844,{
+mal_in02,187,45,0	script	Box#nya01	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	switch(callfunc(
 		"F_Mal_Picture",
 		7251,1,
@@ -6358,9 +6421,14 @@ mal_in02,187,45,0	script	Box#nya01	844,{
 		mes "This is a box which used to contain a piece of the painting.";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while this painting piece is missing (7250)
+	if (nyadven == 10 && checkquest(7251) == -1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-mal_in02,170,75,0	script	Book#nya02	844,{
+mal_in02,170,75,0	script	Book#nya02	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	switch(callfunc(
 		"F_Mal_Picture",
 		7252,1,
@@ -6383,9 +6451,14 @@ mal_in02,170,75,0	script	Book#nya02	844,{
 		mes "This is a book which used to contain a piece of the painting.";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while this painting piece is missing (7250)
+	if (nyadven == 10 && checkquest(7252) == -1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-mal_in02,133,98,0	script	Dirty Bed#nya03	844,{
+mal_in02,133,98,0	script	Dirty Bed#nya03	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	switch(callfunc(
 		"F_Mal_Picture",
 		7253,1,
@@ -6410,9 +6483,14 @@ mal_in02,133,98,0	script	Dirty Bed#nya03	844,{
 		mes "There are a lot of furs from cats.";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while this painting piece is missing (7250)
+	if (nyadven == 10 && checkquest(7253) == -1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-mal_in02,31,57,0	script	Seashell#nya04	844,{
+mal_in02,31,57,0	script	Seashell#nya04	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	switch(callfunc(
 		"F_Mal_Picture",
 		7254,0,
@@ -6427,9 +6505,14 @@ mal_in02,31,57,0	script	Seashell#nya04	844,{
 		mes "This is the seashell where a piece of the painting was hidden.";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while this painting piece is missing (7250)
+	if (nyadven == 10 && checkquest(7254) == -1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-mal_in02,114,56,0	script	Ship Pillar#nya05	844,{
+mal_in02,114,56,0	script	Ship Pillar#nya05	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	switch(callfunc(
 		"F_Mal_Picture",
 		7255,1,
@@ -6453,9 +6536,14 @@ mal_in02,114,56,0	script	Ship Pillar#nya05	844,{
 		mes "I can see the crack where a piece of the painting was hidden.";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while this painting piece is missing (7250)
+	if (nyadven == 10 && checkquest(7255) == -1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-mal_in02,139,30,0	script	Ventilation Window#nya06	844,{
+mal_in02,139,30,0	script	Ventilation Window#nya06	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	switch(callfunc(
 		"F_Mal_Picture",
 		7256,0,
@@ -6474,6 +6562,11 @@ mal_in02,139,30,0	script	Ventilation Window#nya06	844,{
 		mes "Why are ventilation windows set up on the floor?";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while this painting piece is missing (7250)
+	if (nyadven == 10 && checkquest(7256) == -1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 mal_in02,166,74,4	script	Neat Crew#nyaong01	555,{

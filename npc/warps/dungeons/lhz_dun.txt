@@ -52,7 +52,7 @@ lhz_dun03,139,137,0	warp	lhz_dun5-2	1,1,lhz_dun02,149,142
 
 //--------------------------Sewer Pipe--------------------------
 
-lighthalzen,313,301,0	script	Sewer Pipe#lt	111,{
+lighthalzen,313,301,0	script	Sewer Pipe#lt	111,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (MISC_QUEST&512) {
 		mes "^3355FFYou found some sort";
 		mes "of large sewage pipe.";
@@ -72,6 +72,10 @@ lighthalzen,313,301,0	script	Sewer Pipe#lt	111,{
 	mes "emanating from inside";
 	mes "the pipe is barely endurable.^000000";
 	close;
+OnTouch_: // metaling: sparkle while the laboratory is to be entered (12016)
+	if ((MISC_QUEST&512) && lhz_boss == 6)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 //--------------------------Warp--------------------------

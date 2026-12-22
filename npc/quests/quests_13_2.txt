@@ -442,20 +442,25 @@ OnTimer120000:
 	enablenpc();
 	stopnpctimer;
 	end;
+OnTouch_: // metaling: sparkle while minerals are wanted (8250)
+	if (isbegin_quest(8250) == 1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-man_fild02,146,81,0	duplicate(manukrock2)	Mysterious Rock#31	844
-man_fild02,140,148,0	duplicate(manukrock2)	Mysterious Rock#32	844
-man_fild02,88,263,0	duplicate(manukrock2)	Mysterious Rock#33	844
-man_fild02,146,365,0	duplicate(manukrock2)	Mysterious Rock#34	844
-man_fild02,336,305,0	duplicate(manukrock2)	Mysterious Rock#35	844
-man_fild02,248,124,0	duplicate(manukrock2)	Mysterious Rock#36	844
-man_fild02,285,115,0	duplicate(manukrock2)	Mysterious Rock#37	844
-man_fild02,346,116,0	duplicate(manukrock2)	Mysterious Rock#38	844
-man_fild02,358,174,0	duplicate(manukrock2)	Mysterious Rock#39	844
-man_fild02,241,227,0	duplicate(manukrock2)	Mysterious Rock#40	844
+// metaling: ",3,3" touch areas added for the sparkle in manukrock2
+man_fild02,146,81,0	duplicate(manukrock2)	Mysterious Rock#31	844,3,3
+man_fild02,140,148,0	duplicate(manukrock2)	Mysterious Rock#32	844,3,3
+man_fild02,88,263,0	duplicate(manukrock2)	Mysterious Rock#33	844,3,3
+man_fild02,146,365,0	duplicate(manukrock2)	Mysterious Rock#34	844,3,3
+man_fild02,336,305,0	duplicate(manukrock2)	Mysterious Rock#35	844,3,3
+man_fild02,248,124,0	duplicate(manukrock2)	Mysterious Rock#36	844,3,3
+man_fild02,285,115,0	duplicate(manukrock2)	Mysterious Rock#37	844,3,3
+man_fild02,346,116,0	duplicate(manukrock2)	Mysterious Rock#38	844,3,3
+man_fild02,358,174,0	duplicate(manukrock2)	Mysterious Rock#39	844,3,3
+man_fild02,241,227,0	duplicate(manukrock2)	Mysterious Rock#40	844,3,3
 
-spl_fild03,226,151,0	script	School of Fish#5::FishingHole_spl3	844,{
+spl_fild03,226,151,0	script	School of Fish#5::FishingHole_spl3	844,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if ((checkquest(12060,PLAYTIME) == -1) && (countitem(6039) < 20)) {
 		specialeffect2 EF_BUBBLE;
 		specialeffect2 EF_INVENOM;
@@ -518,16 +523,21 @@ spl_fild03,226,151,0	script	School of Fish#5::FishingHole_spl3	844,{
 		close;
 	}
 	end;
+OnTouch_: // metaling: sparkle while the Messy File is to be fished out (8201)
+	if (ep13_1_rhea == 13)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
-spl_fild03,268,230,0	duplicate(FishingHole_spl3)	School of Fish#6	844
-spl_fild03,293,253,0	duplicate(FishingHole_spl3)	School of Fish#7	844
-spl_fild03,165,100,0	duplicate(FishingHole_spl3)	School of Fish#8	844
-spl_fild03,317,190,0	duplicate(FishingHole_spl3)	School of Fish#9	844
-spl_fild01,41,118,0	duplicate(FishingHole_spl3)	School of Fish#10	844
-spl_fild01,317,361,0	duplicate(FishingHole_spl3)	School of Fish#11	844
-spl_fild01,55,269,0	duplicate(FishingHole_spl3)	School of Fish#12	844
-spl_fild01,332,131,0	duplicate(FishingHole_spl3)	School of Fish#13	844
-spl_fild01,170,74,0	duplicate(FishingHole_spl3)	School of Fish#14	844
+// metaling: ",3,3" touch areas added for the sparkle in FishingHole_spl3
+spl_fild03,268,230,0	duplicate(FishingHole_spl3)	School of Fish#6	844,3,3
+spl_fild03,293,253,0	duplicate(FishingHole_spl3)	School of Fish#7	844,3,3
+spl_fild03,165,100,0	duplicate(FishingHole_spl3)	School of Fish#8	844,3,3
+spl_fild03,317,190,0	duplicate(FishingHole_spl3)	School of Fish#9	844,3,3
+spl_fild01,41,118,0	duplicate(FishingHole_spl3)	School of Fish#10	844,3,3
+spl_fild01,317,361,0	duplicate(FishingHole_spl3)	School of Fish#11	844,3,3
+spl_fild01,55,269,0	duplicate(FishingHole_spl3)	School of Fish#12	844,3,3
+spl_fild01,332,131,0	duplicate(FishingHole_spl3)	School of Fish#13	844,3,3
+spl_fild01,170,74,0	duplicate(FishingHole_spl3)	School of Fish#14	844,3,3
 
 // Two Tribes :: ep13_2_msg
 //============================================================
@@ -4532,7 +4542,7 @@ function	script	jewel_13_2	{
 	end;
 }
 
-spl_fild02,27,218,0	script	Half-buried Gem#1	844,{
+spl_fild02,27,218,0	script	Half-buried Gem#1	844,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	callfunc "jewel_13_2","Red",1;
 
 OnInit:
@@ -4562,9 +4572,13 @@ OnTimer300000:
 	donpcevent "Half-buried Gem#1::OnEnable";
 	stopnpctimer;
 	end;
+OnTouch_: // metaling: sparkle while this jewel is to be dug up (8246)
+	if (ep13_2_rhea == 5 && checkquest(8241) == -1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-man_fild03,227,109,0	script	Half-buried Gem#2	844,{
+man_fild03,227,109,0	script	Half-buried Gem#2	844,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	callfunc "jewel_13_2","Blue",2;
 
 OnInit:
@@ -4593,6 +4607,10 @@ OnTimer300000:
 	killmonster "man_fild03","Half-buried Gem#2::OnMyMobDead";
 	donpcevent "Half-buried Gem#2::OnEnable";
 	stopnpctimer;
+	end;
+OnTouch_: // metaling: sparkle while this jewel is to be dug up (8246)
+	if (ep13_2_rhea == 5 && checkquest(8242) == -1)
+		specialeffect EF_LEVEL99_4, SELF;
 	end;
 }
 
