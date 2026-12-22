@@ -1,7 +1,7 @@
 # rAthena: metaling server
 
 A customized rAthena (renewal) server for the **metaling** client, a Korean `2026-02-19` Ragexe
-running under Wine with an English translation. The server runs in Docker (Podman) on this machine.
+running under Wine with an English translation. The server runs in Docker on the development machine.
 
 ## Branches
 - Remotes: `origin` is our public fork, `reypader/rathena-rmp` (push `metaling` there). `upstream` is the
@@ -12,6 +12,17 @@ running under Wine with an English translation. The server runs in Docker (Podma
   specific upstream commits.
 - To keep rebases cheap, prefer override files over editing upstream files (see below). When an
   upstream file must change, keep the edit small and add a `// metaling:` comment explaining it.
+
+## Machine setup
+Nothing machine-specific is tracked: never write a machine's own path into a tracked file.
+- **Game folder and client settings:** `GAME`, `NEW_GRF_ORIG` and `SERVER_ADDRESS` in
+  `tools/metaling/client_kit/client.conf` (gitignored; copy `client.conf.example`). An environment variable of the
+  same name overrides the file. Read the game folder from there; if it's missing, ask the user.
+- **Python:** every `tools/metaling/` script runs in the venv `tools/metaling/.venv` (gitignored), with the packages
+  in `tools/metaling/requirements.txt`. The kit's `setup.sh` creates and updates it; without the kit:
+  `python3 -m venv tools/metaling/.venv && tools/metaling/.venv/bin/pip install -r tools/metaling/requirements.txt`.
+  Run scripts as `tools/metaling/.venv/bin/python -I ...`. A new package goes in `requirements.txt`, never into the
+  system Python.
 
 ## Where customizations live
 - **Server config** goes in `tools/docker/asset/*.txt`. docker-compose mounts each file over
@@ -38,13 +49,13 @@ running under Wine with an English translation. The server runs in Docker (Podma
 - Source change (`src/`): the builder only compiles when the binaries are missing. Run
   `rm -f ../../login-server ../../char-server ../../map-server && docker compose up builder`,
   then restart the servers. A full build takes about 10 minutes.
-- `docker` is Podman. Its storage is on `/run/media/charchar/internal_120gb_a/tools/.podman`.
+- `docker` is Docker Desktop on some machines and Podman on others; the commands here work with both.
 - Database: `docker exec rathena-db mariadb -uragnarok -pragnarok ragnarok`. Passwords are
   stored as plain text (`use_MD5_passwords: no`).
 - The host has no MySQL headers, so a host `make` fails. Build inside Docker.
 
 ## The client
-Game folder: `/run/media/charchar/internal_1tb_a/games/metaling/`. It is not a git repo.
+Game folder: `GAME` in the kit's `client.conf` (see "Machine setup"). It is not a git repo.
 - **Every client change is built from this repo** by `tools/metaling/client_kit/` (read its `README.md` first):
   `setup.sh` once, then `build_all.sh` builds the English `System/*.lub` files and `new.grf` into its `out/`, and
   `install.py` installs them (client closed). The game folder is set in the kit's gitignored `client.conf`.

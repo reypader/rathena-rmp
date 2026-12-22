@@ -1,7 +1,7 @@
 # NPC dialog proofreading: typos and names
 
 You are proofreading NPC dialog in rAthena (Ragnarok Online server) script files. Repository root:
-`/home/charchar/Downloads/ragnarok_references/rathena`. Script syntax reference, if needed:
+the "Repo root" your task gives. Script syntax reference, if needed:
 `doc/script_commands.txt`.
 
 **Do not edit any file in the repository.** Your only output is one TSV file of proposed changes, at
