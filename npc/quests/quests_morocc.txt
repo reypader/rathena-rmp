@@ -1920,6 +1920,10 @@ OnEnable:
 	enablenpc "Group of Evil#edq";
 	set $@re_moc_time$,"";
 	end;
+OnTouch_: // metaling: sparkle while Satan Morocc can be called (3053)
+	if ((rebirth_moc_edq == 4 || rebirth_moc_edq == 7) && $@re_moc == 1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 moc_fild21,177,239,0	script	Time-Space Gap#edq	844,1,1,{
@@ -1963,6 +1967,10 @@ OnTimer1800000:
 
 OnTimer21600000:
 	donpcevent "Time-Space Gap#edq::OnDisable";
+	end;
+OnTouch_: // metaling: sparkle while the gap is to be clicked again (3053)
+	if (rebirth_moc_edq == 4 && $@re_moc == 3)
+		specialeffect EF_LEVEL99_4, SELF;
 	end;
 }
 

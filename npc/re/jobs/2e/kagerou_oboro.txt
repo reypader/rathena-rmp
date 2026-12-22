@@ -62,7 +62,7 @@ OnTouch:
 	end;
 }
 
-que_ng,21,76,0	script	Wall with a Drawing#ko	844,{
+que_ng,21,76,0	script	Wall with a Drawing#ko	844,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (Class == Job_Oboro || Class == Job_Kagerou) {
 		mes "You should no longer use this secret passage.";
 		close;
@@ -94,6 +94,10 @@ que_ng,21,76,0	script	Wall with a Drawing#ko	844,{
 		mes "There is a wall with a great drawing on it.";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while the hidden room is wanted (5131-5146)
+	if (job_kagero > 0 && Class == Job_Ninja)
+		specialeffect EF_LEVEL99_4, SELF;
 	end;
 }
 
@@ -2244,7 +2248,7 @@ job_ko,117,128,0	script	Drawer#ko	844,{
 	close;
 }
 
-job_ko,131,124,0	script	Crafting Tools#ko_01	844,{
+job_ko,131,124,0	script	Crafting Tools#ko_01	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (MaxWeight - Weight < 1000 || checkweight(1201,1) == 0) {
 		mes "Too heavy! Please reduce your weight.";  //custom translation
 		close;
@@ -2402,11 +2406,17 @@ L_ForgeWeapon:
 		set @job_ko_forge, @job_ko_forge + 2;
 	set @job_ko_lastaction, .@i;
 	return 1;
+	end;
+OnTouch_: // metaling: sparkle while a weapon is to be forged (5142)
+	if (isbegin_quest(5138) == 1 && isbegin_quest(5142) == 1 && isbegin_quest(5143) == 0 && isbegin_quest(5144) == 0 && isbegin_quest(5145) == 0)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
-job_ko,129,129,0	duplicate(Crafting Tools#ko_01)	Crafting Tools#ko_02	844
-job_ko,116,124,0	duplicate(Crafting Tools#ko_01)	Crafting Tools#ko_03	844
+// metaling: ",2,2" touch areas added for the sparkle in Crafting Tools#ko_01
+job_ko,129,129,0	duplicate(Crafting Tools#ko_01)	Crafting Tools#ko_02	844,2,2
+job_ko,116,124,0	duplicate(Crafting Tools#ko_01)	Crafting Tools#ko_03	844,2,2
 
-job_ko,121,121,0	script	Refinement Tools#ko_01	844,{
+job_ko,121,121,0	script	Refinement Tools#ko_01	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (isbegin_quest(5138) == 1 && isbegin_quest(5142) == 0 && (isbegin_quest(5143) == 1 || isbegin_quest(5144) == 1) && isbegin_quest(5145) == 1) {
 		disable_items;
 	} else {
@@ -2508,8 +2518,13 @@ job_ko,121,121,0	script	Refinement Tools#ko_01	844,{
 		close;
 	}
 	end;
+OnTouch_: // metaling: sparkle while the weapon is to be refined (5145)
+	if (isbegin_quest(5145) == 1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
-job_ko,127,121,0	duplicate(Refinement Tools#ko_01)	Refinement Tools#ko_02	844
+// metaling: ",2,2" touch areas added for the sparkle in Refinement Tools#ko_01
+job_ko,127,121,0	duplicate(Refinement Tools#ko_01)	Refinement Tools#ko_02	844,2,2
 
 // Test of Battle
 //============================================================

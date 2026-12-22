@@ -124,7 +124,7 @@ mosk_dun01,207,276,3	script	Milestone#1-2	HIDDEN_NPC,{
 	close;
 }
 
-mosk_dun01,264,191,3	script	Milestone#1-3	HIDDEN_NPC,{
+mosk_dun01,264,191,3	script	Milestone#1-3	HIDDEN_NPC,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	mes "- There is writing on a big rock. -";
 	next;
 	mes "^3131FF- Those who advance may get hurt but are brave of heart and those who move back will remain safe.";
@@ -138,6 +138,10 @@ mosk_dun01,264,191,3	script	Milestone#1-3	HIDDEN_NPC,{
 	}
 	mes "- You decide to stay. -";
 	close;
+OnTouch_: // metaling: sparkle while a quest leads to Dremuci Forest
+	if (isbegin_quest(10121) == 1 || isbegin_quest(4172) == 1 || isbegin_quest(18063) == 1 || isbegin_quest(18066) == 1 || isbegin_quest(18073) == 1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 mosk_dun02,168,28,3	script	Milestone#2-1	HIDDEN_NPC,{

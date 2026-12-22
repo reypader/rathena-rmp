@@ -344,7 +344,7 @@ prt_cas,172,275,5	script	Middle-aged Gentleman#rg	1_M_LIBRARYMASTER,{
 	}
 }
 
-glast_01,240,366,5	script	Memory of King Schmidtz	844,{
+glast_01,240,366,5	script	Memory of King Schmidtz	844,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (checkweight(1201,1) == 0 || MaxWeight - Weight < 1000) {
 		mes "- Your pack is too heavy. -";
 		mes "- Lighten your body first -";
@@ -443,9 +443,13 @@ glast_01,240,366,5	script	Memory of King Schmidtz	844,{
 		end;
 	}
 	end;
+OnTouch_: // metaling: sparkle while the king's memory is looked for (12094)
+	if (job_royal == 5)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-gl_church,173,88,0	script	Delicate trace#01	844,{
+gl_church,173,88,0	script	Delicate trace#01	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (job_royal == 4 && countitem(6274) == 0) {
 		progressbar "ffff00",5;
 		set .@roy_ran, rand(1,70);
@@ -474,17 +478,22 @@ OnTimer40000:
 	end;
 	specialeffect EF_MAPPILLAR;
 	end;
+OnTouch_: // metaling: sparkle while the saint's cloth is dug for (12093)
+	if (job_royal == 4 && countitem(6274) == 0)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
-gl_church,158,103,0	duplicate(Delicate trace#01)	Delicate trace#02	844
-gl_church,139,90,0	duplicate(Delicate trace#01)	Delicate trace#03	844
-gl_church,126,62,0	duplicate(Delicate trace#01)	Delicate trace#04	844
-gl_church,148,5,0	duplicate(Delicate trace#01)	Delicate trace#05	844
-gl_church,185,72,0	duplicate(Delicate trace#01)	Delicate trace#06	844
-gl_church,185,72,0	duplicate(Delicate trace#01)	Delicate trace#07	844
-gl_church,211,94,0	duplicate(Delicate trace#01)	Delicate trace#08	844
-gl_church,185,125,0	duplicate(Delicate trace#01)	Delicate trace#09	844
-gl_church,143,125,0	duplicate(Delicate trace#01)	Delicate trace#10	844
-gl_church,105,115,0	duplicate(Delicate trace#01)	Delicate trace#11	844
+// metaling: ",2,2" touch areas added for the sparkle in Delicate trace#01
+gl_church,158,103,0	duplicate(Delicate trace#01)	Delicate trace#02	844,2,2
+gl_church,139,90,0	duplicate(Delicate trace#01)	Delicate trace#03	844,2,2
+gl_church,126,62,0	duplicate(Delicate trace#01)	Delicate trace#04	844,2,2
+gl_church,148,5,0	duplicate(Delicate trace#01)	Delicate trace#05	844,2,2
+gl_church,185,72,0	duplicate(Delicate trace#01)	Delicate trace#06	844,2,2
+gl_church,185,72,0	duplicate(Delicate trace#01)	Delicate trace#07	844,2,2
+gl_church,211,94,0	duplicate(Delicate trace#01)	Delicate trace#08	844,2,2
+gl_church,185,125,0	duplicate(Delicate trace#01)	Delicate trace#09	844,2,2
+gl_church,143,125,0	duplicate(Delicate trace#01)	Delicate trace#10	844,2,2
+gl_church,105,115,0	duplicate(Delicate trace#01)	Delicate trace#11	844,2,2
 
 gl_church,158,100,0	script	#Clue of traces	111,4,4,{
 	end;

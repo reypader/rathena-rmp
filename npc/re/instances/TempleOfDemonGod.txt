@@ -107,7 +107,7 @@ moro_cav,41,73,4	script	Guardian Nidhogg#epeom01	4_F_NYDHOG,{
 	}
 }
 
-moro_cav,45,75,0	script	Yggdrasil Lookalike#eom_gate	CLEAR_NPC,{
+moro_cav,45,75,0	script	Yggdrasil Lookalike#eom_gate	CLEAR_NPC,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	switch( checkquest(7593,HUNTING) ) {
 	case -1:
 		mes "[Nidhogg]";
@@ -192,6 +192,11 @@ moro_cav,45,75,0	script	Yggdrasil Lookalike#eom_gate	CLEAR_NPC,{
 			erasequest 7596;
 		close3;
 	}
+	end;
+OnTouch_: // metaling: sparkle while the Temple of the Demon God is to be entered (7593)
+	if (checkquest(7593,HUNTING) == 0 || checkquest(7593,HUNTING) == 1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 1@eom,1,1,0	script	#demon_god_variables	-1,{
@@ -369,7 +374,7 @@ OnMyMobDead:
 	end;
 }
 
-1@eom,104,56,0	script	Empty Soul Globe#ahat01	CLEAR_NPC,{
+1@eom,104,56,0	script	Empty Soul Globe#ahat01	CLEAR_NPC,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if ('step == 2) {
 		if (strnpcinfo(2) == "ahat01")
 			callsub( S_Globe, 1, "Ahat", 6713, "ahat02" );
@@ -416,8 +421,13 @@ S_Globe:
 		}
 	}
 	close;
+OnTouch_: // metaling: sparkle while the soul globes are to be filled (7596)
+	if ('step == 2)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
-1@eom,98,56,0	duplicate(Empty Soul Globe#ahat01)	Empty Soul Globe#shnaim01	CLEAR_NPC
+// metaling: ",2,2" touch areas added for the sparkle in Empty Soul Globe#ahat01
+1@eom,98,56,0	duplicate(Empty Soul Globe#ahat01)	Empty Soul Globe#shnaim01	CLEAR_NPC,2,2
 
 1@eom,104,56,0	duplicate(dummy_npc)	Filled Soul Globe#ahat02	CLEAR_NPC
 1@eom,98,56,0	duplicate(dummy_npc)	Filled Soul Globe#shnaim02	CLEAR_NPC

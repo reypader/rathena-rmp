@@ -1346,7 +1346,7 @@ alberta_in,18,102,4	script	Letter#tur	111,{
 	close;
 }
 
-alberta,246,117,4	script	Voyage log#tur	111,{
+alberta,246,117,4	script	Voyage log#tur	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (rand(2)) {
 		mes "[Voyage log]";
 		mes "03:20 am";
@@ -1531,9 +1531,14 @@ alberta,246,117,4	script	Voyage log#tur	111,{
 		mes "^3355FFYou've closed the voyage log.^000000";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while the voyage log is to be read (11029)
+	if (TURTLE == 1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-tur_dun01,160,81,4	script	Skull Stone#tur	111,{
+tur_dun01,160,81,4	script	Skull Stone#tur	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (TURTLE == 2) {
 		mes "^3355FFUnder the stone^000000";
 		mes "^3355FFis a tiny key hole^000000";
@@ -1574,9 +1579,13 @@ tur_dun01,160,81,4	script	Skull Stone#tur	111,{
 	mes "^3355FFstone tomb with a^000000";
 	mes "^3355FFhorrible skull on it.^000000";
 	close;
+OnTouch_: // metaling: sparkle for the Turtle Island quest (11030)
+	if (TURTLE == 2)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-tur_dun02,132,251,4	script	Turtle Tree Roots#tur	111,{
+tur_dun02,132,251,4	script	Turtle Tree Roots#tur	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (TURTLE == 3) {
 		mes "^3355FFUnder the tree roots^000000";
 		mes "^3355FFis a tiny key hole^000000";
@@ -1632,9 +1641,13 @@ tur_dun02,132,251,4	script	Turtle Tree Roots#tur	111,{
 	mes "^3355FFanchored into^000000";
 	mes "^3355FFthe ground here.^000000";
 	close;
+OnTouch_: // metaling: sparkle for the Turtle Island quest (11031)
+	if (TURTLE == 3)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-tur_dun02,46,125,4	script	A pile of turtle crystal	111,{
+tur_dun02,46,125,4	script	A pile of turtle crystal	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (TURTLE == 7) {
 		mes "^3355FFAmong the Turtle Crystals,^000000";
 		mes "^3355FFyou find a strange key hole.^000000";
@@ -1687,9 +1700,13 @@ tur_dun02,46,125,4	script	A pile of turtle crystal	111,{
 	mes "^3355FFCrystals that can only be^000000";
 	mes "^3355FFfound on Turtle Island.^000000";
 	close;
+OnTouch_: // metaling: sparkle for the Turtle Island quest (11033)
+	if (TURTLE == 7)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-tur_dun02,49,158,4	script	Turtle Pillar#tur	111,{
+tur_dun02,49,158,4	script	Turtle Pillar#tur	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (TURTLE == 8) {
 		mes "^3355FFAt the base of the pillar^000000";
 		mes "^3355FFis a tiny key hole with^000000";
@@ -1787,9 +1804,13 @@ tur_dun02,49,158,4	script	Turtle Pillar#tur	111,{
 	next;
 	mes "^3355FFOr is it...?^000000";
 	close;
+OnTouch_: // metaling: sparkle for the Turtle Island quest (11034)
+	if (TURTLE == 8)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-tur_dun01,203,155,4	script	Turtle stone#tur	111,{
+tur_dun01,203,155,4	script	Turtle stone#tur	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (TURTLE == 4) {
 		mes "^3355FFOn top of the stone";
 		mes "is a small key hole";
@@ -1835,9 +1856,13 @@ tur_dun01,203,155,4	script	Turtle stone#tur	111,{
 	mes "the words,";
 	mes "'1st stage.'^000000";
 	close;
+OnTouch_: // metaling: sparkle for the Turtle Island quest (11032)
+	if (TURTLE == 4)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-tur_dun02,75,249,4	script	Turtle stone#tur2	111,{
+tur_dun02,75,249,4	script	Turtle stone#tur2	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (TURTLE == 10) {
 		mes "^3355FFOn top of the stone";
 		mes "is a small keyhole";
@@ -1883,9 +1908,13 @@ tur_dun02,75,249,4	script	Turtle stone#tur2	111,{
 	mes "'2nd stage'";
 	mes "are written.^000000";
 	close;
+OnTouch_: // metaling: sparkle for the Turtle Island quest (11035)
+	if (TURTLE == 10)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-tur_dun03,118,233,4	script	Turtle Stone#tur3	111,{
+tur_dun03,118,233,4	script	Turtle Stone#tur3	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (TURTLE == 11) {
 		mes "^3355FFOn top of the stone";
 		mes "is a small key hole";
@@ -1931,9 +1960,13 @@ tur_dun03,118,233,4	script	Turtle Stone#tur3	111,{
 	mes "'3rd stage,'";
 	mes "are written.^000000";
 	close;
+OnTouch_: // metaling: sparkle for the Turtle Island quest (11036)
+	if (TURTLE == 11)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-tur_dun04,113,178,4	script	Turtle Statue#tur	111,{
+tur_dun04,113,178,4	script	Turtle Statue#tur	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (TURTLE == 12) {
 		mes "^3355FFOn top of the statue";
 		mes "is a small key hole";
@@ -1998,6 +2031,10 @@ tur_dun04,113,178,4	script	Turtle Statue#tur	111,{
 	mes "stone. On top of it is";
 	mes "the word 'Security.'^000000";
 	close;
+OnTouch_: // metaling: sparkle for the Turtle Island quest (11037)
+	if (TURTLE == 12)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 tur_dun03,105,76,4	script	Knight Leader#tur	110,5,5,{

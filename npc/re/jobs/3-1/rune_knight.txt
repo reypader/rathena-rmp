@@ -912,7 +912,7 @@ job3_rune01,55,50,3	script	Rune Knight, Renoa	469,2,2,{
 	close;
 }
 
-job3_rune01,58,51,1	script	Rune Furnace	844,{
+job3_rune01,58,51,1	script	Rune Furnace	844,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (job_rune_edq < 15) {
 		mes "[Rune Knight, Renoa]";
 		mes "You don't want to touch that thing. Believe me, I'm not kidding.";
@@ -982,9 +982,13 @@ job3_rune01,58,51,1	script	Rune Furnace	844,{
 	mes "[Rune Knight, Renoa]";
 	mes "You don't want to touch that thing. Believe me, I'm not kidding.";
 	close;
+OnTouch_: // metaling: sparkle while runes are to be made (3214)
+	if (job_rune_edq == 15)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-job3_rune01,40,54,1	script	Runes and Rune Knights	844,{
+job3_rune01,40,54,1	script	Runes and Rune Knights	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (job_rune_edq < 8) {
 		mes "[Rune Knight, Renoa]";
 		mes "Besides touching stuff in this place without permission. Would you be able to understand the contents of the book?";
@@ -1041,9 +1045,14 @@ job3_rune01,40,54,1	script	Runes and Rune Knights	844,{
 			close;
 		}
 	}
+	end;
+OnTouch_: // metaling: sparkle while the books are to be read (3206)
+	if (job_rune_edq >= 8 && job_rune_edq < 11)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-job3_rune01,43,44,1	script	The Principles of Runes	844,{
+job3_rune01,43,44,1	script	The Principles of Runes	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (job_rune_edq < 8) {
 		mes "[Rune Knight, Renoa]";
 		mes "Besides touching stuff in this place without permission. Would you be able to understand the contents of the book?";
@@ -1088,9 +1097,14 @@ job3_rune01,43,44,1	script	The Principles of Runes	844,{
 			close;
 		}
 	}
+	end;
+OnTouch_: // metaling: sparkle while the books are to be read (3206)
+	if (job_rune_edq >= 8 && job_rune_edq < 11)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-job3_rune01,50,36,1	script	Runes, Make & Use	844,{
+job3_rune01,50,36,1	script	Runes, Make & Use	844,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (job_rune_edq < 8) {
 		mes "[Rune Knight, Renoa]";
 		mes "Besides touching stuff in this place without permission. Would you be able to understand the contents of the book?";
@@ -1187,6 +1201,11 @@ job3_rune01,50,36,1	script	Runes, Make & Use	844,{
 			close;
 		}
 	}
+	end;
+OnTouch_: // metaling: sparkle while the books are to be read (3206)
+	if (job_rune_edq >= 8 && job_rune_edq < 11)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 mid_camp,238,250,3	script	Rune Knight Sage Guard	468,2,2,{

@@ -859,7 +859,7 @@ lhz_dun04,151,276,3	script	Researcher#memo	4_LGTSCIENCE,{
 	}
 }
 
-lhz_dun04,147,279,0	script	Laboratory Entrance#memo	CLEAR_NPC,{
+lhz_dun04,147,279,0	script	Laboratory Entrance#memo	CLEAR_NPC,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if ((MaxWeight - Weight) < 1000 || !checkweight(1201, 1)) {
 		mes "^FF0000You cannot continue the process due to possessing too many belongings.^000000";
 		close;
@@ -915,6 +915,11 @@ lhz_dun04,147,279,0	script	Laboratory Entrance#memo	CLEAR_NPC,{
 		mes "^FF0000Please try again.^000000";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle once the laboratory can be entered
+	if (lght_duk01 >= 7)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 // The Lab No.1 : System 1_1

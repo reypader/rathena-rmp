@@ -758,7 +758,7 @@ ve_in,238,120,4	script	Drunkard#Aru1	940,{
 	close;
 }
 
-ve_fild07,125,128,0	script	Boat#Aru	111,{
+ve_fild07,125,128,0	script	Boat#Aru	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (aru_monas < 16) {
 		mes "^3355FFThis boat seems to ";
 		mes "be in decent condition.";
@@ -880,6 +880,11 @@ ve_fild07,125,128,0	script	Boat#Aru	111,{
 			close;
 		}
 	}
+	end;
+OnTouch_: // metaling: sparkle while an Eden mission leads to the Cursed Abbey
+	if (isbegin_quest(13109) == 1 || isbegin_quest(13133) == 1 || isbegin_quest(13135) == 1 || isbegin_quest(13137) == 1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 ve_fild07,128,130,1	script	Secret Agent#Aru	97,{

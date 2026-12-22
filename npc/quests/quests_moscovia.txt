@@ -1056,7 +1056,7 @@ S_D_2:
 //----------------------------------------------------------------------------
 // Rudder
 //----------------------------------------------------------------------------
-mosk_ship,101,111,4	script	rudder#ship	HIDDEN_NPC,{
+mosk_ship,101,111,4	script	rudder#ship	HIDDEN_NPC,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (mos_whale_edq == 5)
 		callsub S_Rud1,1,0;
 	else if (mos_whale_edq == 4) {
@@ -1180,6 +1180,10 @@ S_Rud1:
 		}
 	}
 	close;
+OnTouch_: // metaling: sparkle while the rudder is to be steered (18107, 18115)
+	if (mos_whale_edq == 5 || mos_whale_edq == 7 || mos_whale_edq == 20 || mos_whale_edq == 22 || (mos_whale_edq >= 91 && mos_whale_edq <= 94) || (mos_whale_edq >= 241 && mos_whale_edq <= 244))
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 //----------------------------------------------------------------------------
@@ -3100,7 +3104,7 @@ mosk_in,161,279,3	duplicate(Bed#mos1)	Bed#mos2	HIDDEN_NPC
 //----------------------------------------------------------------------------
 // Fire pot + Mikhail
 //----------------------------------------------------------------------------
-mosk_in,205,268,3	script	Fire pot#mos	HIDDEN_NPC,{
+mosk_in,205,268,3	script	Fire pot#mos	HIDDEN_NPC,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (!mos_swan) {
 		mes "- It's a fire pot to heat the room or bake something -";
 		close;
@@ -3284,6 +3288,10 @@ mosk_in,205,268,3	script	Fire pot#mos	HIDDEN_NPC,{
 	}
 	mes "- It's a fire pot to heat the room or bake something -";
 	close;
+OnTouch_: // metaling: sparkle while the fire pot is to be searched (18060, 18064, 18068)
+	if (mos_swan == 1 || mos_swan == 11 || mos_swan == 24)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 mosk_in,202,269,5	script	Mikhail#mos	4_M_RUSCHILD,{
@@ -3832,7 +3840,7 @@ OnTouch:
 //----------------------------------------------------------------------------
 // Swamp
 //----------------------------------------------------------------------------
-mosk_dun03,153,90,3	script	Bubbling Swamp#mos1	CLEAR_NPC,{
+mosk_dun03,153,90,3	script	Bubbling Swamp#mos1	CLEAR_NPC,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if ((MaxWeight-Weight) < 2000) {
 		mes "- Your bag is very heavy today -";
 		close;
@@ -3875,6 +3883,10 @@ mosk_dun03,153,90,3	script	Bubbling Swamp#mos1	CLEAR_NPC,{
 	next;
 	mes "- Gas bubbles are rising. The atmosphere here is pretty scary -";
 	close;
+OnTouch_: // metaling: sparkle while the swamp is to be searched (18063, 18066)
+	if (mos_swan == 10 || (mos_swan > 12 && mos_swan < 23))
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 //----------------------------------------------------------------------------
@@ -4942,7 +4954,7 @@ OnTouch:
 //----------------------------------------------------------------------------
 // Book
 //----------------------------------------------------------------------------
-mosk_in,217,45,0	script	#book_russia	HIDDEN_NPC,{
+mosk_in,217,45,0	script	#book_russia	HIDDEN_NPC,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (mos_nowinter == 15) {
 		mes "-Beside the pot,";
 		mes "There is an unusually large book.";
@@ -5184,12 +5196,16 @@ mosk_in,217,45,0	script	#book_russia	HIDDEN_NPC,{
 	}
 	mes "-It's an unusually large book laid down, open.-";
 	close;
+OnTouch_: // metaling: sparkle while the book is to be read (18077)
+	if (mos_nowinter == 15)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 //----------------------------------------------------------------------------
 // Mixing Pot
 //----------------------------------------------------------------------------
-mosk_in,221,43,0	script	#bowl	HIDDEN_NPC,{
+mosk_in,221,43,0	script	#bowl	HIDDEN_NPC,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (mos_nowinter != 16) end;
 	mes "-It is a very dirty pot.";
 	mes "Something is boiling";
@@ -5461,12 +5477,17 @@ mosk_in,221,43,0	script	#bowl	HIDDEN_NPC,{
 		}
 		next;
 	}
+	end;
+OnTouch_: // metaling: sparkle while the medicine is to be brewed (18077)
+	if (mos_nowinter == 16)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 //----------------------------------------------------------------------------
 // Center of Town
 //----------------------------------------------------------------------------
-moscovia,224,190,0	script	#nowinterplz	CLEAR_NPC,{
+moscovia,224,190,0	script	#nowinterplz	CLEAR_NPC,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (mos_nowinter != 19) end;
 	if (countitem(7765)) {// Yaga_Secret_Medicine
 		mes "["+strcharinfo(0)+"]";
@@ -5502,6 +5523,10 @@ moscovia,224,190,0	script	#nowinterplz	CLEAR_NPC,{
 	mes "Ah, where did I place";
 	mes "the magic bottle that Baba Yaga gave to me...";
 	close;
+OnTouch_: // metaling: sparkle while the medicine is to be dropped here (18078)
+	if (mos_nowinter == 19)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 //----------------------------------------------------------------------------

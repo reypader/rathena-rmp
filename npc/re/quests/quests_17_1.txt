@@ -143,7 +143,7 @@ OnInit:
 	end;
 }
 
-rebel_in,161,91,0	script	Ornament Box#171_rebelin	HIDDEN_NPC,{
+rebel_in,161,91,0	script	Ornament Box#171_rebelin	HIDDEN_NPC,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (isbegin_quest(11602) == 1) {
 		mes "- It contains an envelope. -";
 		next;
@@ -174,6 +174,10 @@ rebel_in,161,91,0	script	Ornament Box#171_rebelin	HIDDEN_NPC,{
 
 OnInit:
 	questinfo(QTYPE_QUEST,QMARK_YELLOW,"isbegin_quest(11602) == 1");
+	end;
+OnTouch_: // metaling: sparkle while the ornament box is to be searched (11602)
+	if (isbegin_quest(11602) == 1)
+		specialeffect EF_LEVEL99_4, SELF;
 	end;
 }
 

@@ -345,10 +345,14 @@ yuno_in02,93,207,1	script	Book of Ymir	111,{
 	close;
 }
 
-yuno_in05,49,43,1	script	Heart of Ymir	111,{
+yuno_in05,49,43,1	script	Heart of Ymir	111,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (BaseLevel > 98 && JobLevel > 49 && Class >= Job_Knight && Class <= Job_Crusader2) {
 		if (valkyrie_Q == 2) warp "valkyrie",48,8;
 	}
+	end;
+OnTouch_: // metaling: sparkle while the Hall of Honor is looked for (1000)
+	if (valkyrie_Q == 2 && BaseLevel > 98 && JobLevel > 49)
+		specialeffect EF_LEVEL99_4, SELF;
 	end;
 }
 

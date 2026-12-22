@@ -3342,7 +3342,7 @@ ba_maison,118,68,3	duplicate(dummy_cloaked_npc)	Manager#ep172_m_ap0	4_EP17_MASTE
 ba_maison,120,67,3	duplicate(dummy_cloaked_npc)	Elyumina#ep172_m_el01	4_EP17_ELYUMINA
 ba_maison,122,66,1	duplicate(dummy_cloaked_npc)	Rebellion#ep172_m_rb01	4_M_REBELLION3
 
-ba_maison,150,47,0	script	#ep172_body-0	CLEAR_NPC,{
+ba_maison,150,47,0	script	#ep172_body-0	CLEAR_NPC,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	.@id = atoi(replacestr(strnpcinfo(2), "ep172_body-", ""));
 	.@quest = 18003 + .@id;
 	if (ep17_2_main == 26 && isbegin_quest(.@quest) == 0 && countitem(1000226) < 5) {
@@ -3377,17 +3377,22 @@ OnInit:
 	.@quest = 18003 + .@id;
 	questinfo( QTYPE_CLICKME, QMARK_YELLOW, "isbegin_quest(18002) == 1 && isbegin_quest(" + .@quest + ") == 0 && countitem(1000226) < 5" );
 	end;
+OnTouch_: // metaling: sparkle while Beta's cores are to be recovered
+	if (ep17_2_main == 26 && countitem(1000226) < 5 && isbegin_quest(18003 + atoi(replacestr(strnpcinfo(2), "ep172_body-", ""))) == 0)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-ba_maison,208,87,0	duplicate(#ep172_body-0)	#ep172_body-1	CLEAR_NPC
-ba_maison,221,193,0	duplicate(#ep172_body-0)	#ep172_body-2	CLEAR_NPC
-ba_maison,314,146,0	duplicate(#ep172_body-0)	#ep172_body-3	CLEAR_NPC
-ba_maison,338,267,0	duplicate(#ep172_body-0)	#ep172_body-4	CLEAR_NPC
-ba_maison,275,313,0	duplicate(#ep172_body-0)	#ep172_body-5	CLEAR_NPC
-ba_maison,207,276,0	duplicate(#ep172_body-0)	#ep172_body-6	CLEAR_NPC
-ba_maison,131,197,0	duplicate(#ep172_body-0)	#ep172_body-7	CLEAR_NPC
-ba_maison,64,187,0	duplicate(#ep172_body-0)	#ep172_body-8	CLEAR_NPC
-ba_maison,70,256,0	duplicate(#ep172_body-0)	#ep172_body-9	CLEAR_NPC
+// metaling: ",3,3" touch areas added for the sparkle in #ep172_body-0
+ba_maison,208,87,0	duplicate(#ep172_body-0)	#ep172_body-1	CLEAR_NPC,3,3
+ba_maison,221,193,0	duplicate(#ep172_body-0)	#ep172_body-2	CLEAR_NPC,3,3
+ba_maison,314,146,0	duplicate(#ep172_body-0)	#ep172_body-3	CLEAR_NPC,3,3
+ba_maison,338,267,0	duplicate(#ep172_body-0)	#ep172_body-4	CLEAR_NPC,3,3
+ba_maison,275,313,0	duplicate(#ep172_body-0)	#ep172_body-5	CLEAR_NPC,3,3
+ba_maison,207,276,0	duplicate(#ep172_body-0)	#ep172_body-6	CLEAR_NPC,3,3
+ba_maison,131,197,0	duplicate(#ep172_body-0)	#ep172_body-7	CLEAR_NPC,3,3
+ba_maison,64,187,0	duplicate(#ep172_body-0)	#ep172_body-8	CLEAR_NPC,3,3
+ba_maison,70,256,0	duplicate(#ep172_body-0)	#ep172_body-9	CLEAR_NPC,3,3
 
 ba_maison,150,47,3	duplicate(dummy_cloaked_npc)	#ep172_beta-0	4_EP17_BROKENBETA
 ba_maison,208,87,3	duplicate(dummy_cloaked_npc)	#ep172_beta-1	4_EP17_BROKENBETA

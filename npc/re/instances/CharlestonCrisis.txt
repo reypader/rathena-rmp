@@ -1704,7 +1704,7 @@ OnTimer300:
 	end;
 }
 
-1@mcd,109,219,5	script	Main Computer#1	CLEAR_NPC,{
+1@mcd,109,219,5	script	Main Computer#1	CLEAR_NPC,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if ('ep15_1_mcd01 < 3)
 		end;
 	switch( checkquest(13188,PLAYTIME) ) {
@@ -1751,6 +1751,10 @@ OnTimer300:
 		getitem 6752,1;	// Charleston_Parts
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle once the main computer answers (13187)
+	if ('ep15_1_mcd01 >= 3)
+		specialeffect EF_LEVEL99_4, SELF;
 	end;
 }
 

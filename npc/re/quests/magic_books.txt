@@ -727,8 +727,43 @@ function	script	Magic_Book_Essence	{
 	mes "Someone already used this area.";
 	close;
 }
-thor_v02,163,104,0	script	Powerful Lava Energy#33	CLEAR_NPC,{ callfunc "Magic_Book_Essence",12218,7097,40,"Lava"; end; }
-thor_v01,185,91,0	script	Powerful Flame Energy#33	CLEAR_NPC,{ callfunc "Magic_Book_Essence",12219,7098,10,"Flame"; end; }
-ice_dun03,137,148,0	script	Powerful Glacier Energy	CLEAR_NPC,{ callfunc "Magic_Book_Essence",12220,7561,10,"Glacier"; end; }
-ein_dun02,181,124,0	script	Powerful Fossil Energy	CLEAR_NPC,{ callfunc "Magic_Book_Essence",12221,7312,10,"Fossil"; end; }
-gon_dun02,252,198,0	script	Powerful Storm Energy#33	CLEAR_NPC,{ callfunc "Magic_Book_Essence",12222,7266,10,"Storm"; end; }
+thor_v02,163,104,0	script	Powerful Lava Energy#33	CLEAR_NPC,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
+	callfunc "Magic_Book_Essence",12218,7097,40,"Lava";
+	end;
+OnTouch_: // metaling: sparkle while the essence is to be gathered (12218)
+	if (checkquest(12218) == 1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
+}
+thor_v01,185,91,0	script	Powerful Flame Energy#33	CLEAR_NPC,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
+	callfunc "Magic_Book_Essence",12219,7098,10,"Flame";
+	end;
+OnTouch_: // metaling: sparkle while the essence is to be gathered (12219)
+	if (checkquest(12219) == 1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
+}
+ice_dun03,137,148,0	script	Powerful Glacier Energy	CLEAR_NPC,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
+	callfunc "Magic_Book_Essence",12220,7561,10,"Glacier";
+	end;
+OnTouch_: // metaling: sparkle while the essence is to be gathered (12220)
+	if (checkquest(12220) == 1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
+}
+ein_dun02,181,124,0	script	Powerful Fossil Energy	CLEAR_NPC,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
+	callfunc "Magic_Book_Essence",12221,7312,10,"Fossil";
+	end;
+OnTouch_: // metaling: sparkle while the essence is to be gathered (12221)
+	if (checkquest(12221) == 1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
+}
+gon_dun02,252,198,0	script	Powerful Storm Energy#33	CLEAR_NPC,2,2,{ // metaling: touch area for the sparkle (OnTouch_)
+	callfunc "Magic_Book_Essence",12222,7266,10,"Storm";
+	end;
+OnTouch_: // metaling: sparkle while the essence is to be gathered (12222)
+	if (checkquest(12222) == 1)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
+}

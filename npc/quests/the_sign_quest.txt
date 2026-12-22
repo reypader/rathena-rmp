@@ -12272,7 +12272,7 @@ OnTimer45000:
 	end;
 }
 
-geffen,119,48,0	script	Fountain#s	111,{
+geffen,119,48,0	script	Fountain#s	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	callfunc "F_UpdateSignVars";
 	if (countitem(7025) > 0) {
 		mes "^3355FFAs you approach the fountain,";
@@ -12301,6 +12301,11 @@ geffen,119,48,0	script	Fountain#s	111,{
 		mes "Geffen Fountain.^000000";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while an Eden mission leads to Geffenia (13095)
+	if (isbegin_quest(13095) == 1 && countitem(7025) > 0)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 que_sign01,196,44,0	script	Starter#serin	-1,32,32,{

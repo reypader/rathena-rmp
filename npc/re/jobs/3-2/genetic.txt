@@ -582,7 +582,7 @@ job3_gen01,25,58,3	script	Devries#gen	865,{
 	close;
 }
 
-job3_gen01,83,72,3	script	Delivery Box#generic	111,{
+job3_gen01,83,72,3	script	Delivery Box#generic	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	mes "- There's a big box. -";
 	if (job_gen == 2) {
 		next;
@@ -609,9 +609,13 @@ job3_gen01,83,72,3	script	Delivery Box#generic	111,{
 		}
 	}
 	close;
+OnTouch_: // metaling: sparkle while Devries wants a cookie (2215)
+	if (job_gen == 2)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-job3_gen01,12,56,3	script	Plant Guide#generic	111,{
+job3_gen01,12,56,3	script	Plant Guide#generic	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	mes "<The Easiest Alchemy in the World>";
 	mes "Written by Bob Ross.";
 	next;
@@ -646,6 +650,11 @@ job3_gen01,12,56,3	script	Plant Guide#generic	111,{
 		mes "I'm sure that you would be into the Alchemy world at the moment you read this book.";
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while the Plant Guide is to be read (2215)
+	if (job_gen == 6)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 // QuestID,PlantName,Description{,Part?}
@@ -675,32 +684,56 @@ function	script	Genetic_Job_Plant	{
 	close;
 }
 
-job3_gen01,36,55,3	script	Bigibigi Grass#gen	844,{
+job3_gen01,36,55,3	script	Bigibigi Grass#gen	844,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	callfunc "Genetic_Job_Plant",2209,"Bigibigi Grass","The size is quite big to be normal grass so it's called Bigibigi Grass.";
 	end;
+OnTouch_: // metaling: sparkle while plants are to be gathered
+	if (job_gen == 7 && isbegin_quest(2209) == 0)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
-job3_gen01,36,45,3	script	Muka Tree#gen	844,{
+job3_gen01,36,45,3	script	Muka Tree#gen	844,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	callfunc "Genetic_Job_Plant",2210,"Muka Tree","This is the Muka Tree which protects its delicate inside with sharp thorns.",1;
 	end;
+OnTouch_: // metaling: sparkle while plants are to be gathered
+	if (job_gen == 7 && isbegin_quest(2210) == 0)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
-job3_gen01,42,55,3	script	Bogi Vine#gen	844,{
+job3_gen01,42,55,3	script	Bogi Vine#gen	844,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	callfunc "Genetic_Job_Plant",2211,"Bogi Vine","This is a Bogi Vine which has a very fast growth speed.",1;
 	end;
+OnTouch_: // metaling: sparkle while plants are to be gathered
+	if (job_gen == 7 && isbegin_quest(2211) == 0)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
-job3_gen01,30,58,3	script	Aolatura#gen	844,{
+job3_gen01,30,58,3	script	Aolatura#gen	844,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	callfunc "Genetic_Job_Plant",2212,"Aolatura","This is known to blossom ten thousand flowers as it only blooms once per lifetime.";
 	end;
-}
-job3_gen01,30,63,3	script	Congra#gen	844,{
-	callfunc "Genetic_Job_Plant",2213,"Congra","It's a plant that has a big and solid stem with enormous leaves.";
+OnTouch_: // metaling: sparkle while plants are to be gathered
+	if (job_gen == 7 && isbegin_quest(2212) == 0)
+		specialeffect EF_LEVEL99_4, SELF;
 	end;
 }
-job3_gen01,32,38,3	script	Sticky Grass#gen	844,{
+job3_gen01,30,63,3	script	Congra#gen	844,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
+	callfunc "Genetic_Job_Plant",2213,"Congra","It's a plant that has a big and solid stem with enormous leaves.";
+	end;
+OnTouch_: // metaling: sparkle while plants are to be gathered
+	if (job_gen == 7 && isbegin_quest(2213) == 0)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
+}
+job3_gen01,32,38,3	script	Sticky Grass#gen	844,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	callfunc "Genetic_Job_Plant",2214,"Sticky Grass","I may not know the name but it's sticky and can stick to just about anything.";
+	end;
+OnTouch_: // metaling: sparkle while plants are to be gathered
+	if (job_gen == 7 && isbegin_quest(2214) == 0)
+		specialeffect EF_LEVEL99_4, SELF;
 	end;
 }
 
-job3_gen01,7,50,3	script	Testing Table#gen	844,{
+job3_gen01,7,50,3	script	Testing Table#gen	844,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (job_gen == 7) {
 		mes "- This is a testing table with a lot of equipment. I think I can study the combinations here with plants. -";
 		next;
@@ -778,6 +811,10 @@ job3_gen01,7,50,3	script	Testing Table#gen	844,{
 	}
 	mes "- This is a testing table with a lot of equipment. I think I can study the combinations here with plants. -";
 	close;
+OnTouch_: // metaling: sparkle while the plants are to be tested
+	if (job_gen == 7)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 job3_gen01,21,67,3	script	Super Cultivator#gen	844,{
@@ -975,14 +1012,19 @@ OnTimer7000:
 	enablenpc();
 	stopnpctimer;
 	end;
+OnTouch_: // metaling: sparkle while the metal shards are wanted (2217)
+	if (job_gen > 62 && job_gen < 74)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
-job3_gen01,84,45,3	duplicate(Scattered Stuff#gen)	Scattered Stuff#gen1	111
-job3_gen01,77,41,3	duplicate(Scattered Stuff#gen)	Scattered Stuff#gen2	111
-job3_gen01,78,57,3	duplicate(Scattered Stuff#gen)	Scattered Stuff#gen3	111
-job3_gen01,89,59,3	duplicate(Scattered Stuff#gen)	Scattered Stuff#gen4	111
-job3_gen01,90,51,3	duplicate(Scattered Stuff#gen)	Scattered Stuff#gen5	111
-job3_gen01,83,27,3	duplicate(Scattered Stuff#gen)	Scattered Stuff#gen6	111
-job3_gen01,74,45,3	duplicate(Scattered Stuff#gen)	Scattered Stuff#gen7	111
+// metaling: ",1,1" touch areas added for the sparkle in Scattered Stuff#gen
+job3_gen01,84,45,3	duplicate(Scattered Stuff#gen)	Scattered Stuff#gen1	111,1,1
+job3_gen01,77,41,3	duplicate(Scattered Stuff#gen)	Scattered Stuff#gen2	111,1,1
+job3_gen01,78,57,3	duplicate(Scattered Stuff#gen)	Scattered Stuff#gen3	111,1,1
+job3_gen01,89,59,3	duplicate(Scattered Stuff#gen)	Scattered Stuff#gen4	111,1,1
+job3_gen01,90,51,3	duplicate(Scattered Stuff#gen)	Scattered Stuff#gen5	111,1,1
+job3_gen01,83,27,3	duplicate(Scattered Stuff#gen)	Scattered Stuff#gen6	111,1,1
+job3_gen01,74,45,3	duplicate(Scattered Stuff#gen)	Scattered Stuff#gen7	111,1,1
 
 job3_gen01,18,39,3	script	Warning#gen	837,{
 	mes "= Warning =";

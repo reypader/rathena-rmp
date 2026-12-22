@@ -1982,7 +1982,7 @@ ayo_dun01,259,44,0	duplicate(AyoHint)	 #hint02_2	-1,2,0
 ayo_dun01,259,46,0	duplicate(AyoHint)	 #hint02_3	-1,2,0
 
 // Puzzle pieces
-ayo_dun01,198,164,0	script	 #hun_thai_1	111,{
+ayo_dun01,198,164,0	script	 #hun_thai_1	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (ayodunquest == 3) {
 		set ayodunquest,4;
 		mes "^3355FFYou find a piece of a stone slate with letters etched on it. It seems to be the 1st part of the slate.^000000";
@@ -1992,9 +1992,13 @@ ayo_dun01,198,164,0	script	 #hun_thai_1	111,{
 	}
 	mes "^3355FFYou find a piece of a stone slate with letters etched on it. It seems to be the 1st part of the slate.^000000";
 	close;
+OnTouch_: // metaling: sparkle while the slate pieces are wanted (12037)
+	if (ayodunquest == 3)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-ayo_dun01,87,16,0	script	 #hun_thai_2	111,{
+ayo_dun01,87,16,0	script	 #hun_thai_2	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (ayodunquest == 4) {
 		set ayodunquest,5;
 		mes "^3355FFYou find a piece of a stone slate with letters etched on it. It seems to be the 2nd part of the slate.^000000";
@@ -2004,9 +2008,13 @@ ayo_dun01,87,16,0	script	 #hun_thai_2	111,{
 	}
 	mes "^3355FFYou find a piece of a stone slate with letters etched on it. It seems to be the 2nd part of the slate.^000000";
 	close;
+OnTouch_: // metaling: sparkle while the slate pieces are wanted (12037)
+	if (ayodunquest == 4)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-ayo_dun01,268,214,0	script	 #hun_thai_3	111,{
+ayo_dun01,268,214,0	script	 #hun_thai_3	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (ayodunquest == 5) {
 		set ayodunquest,6;
 		mes "^3355FFYou find a piece of a stone slate with letters etched on it. It seems to be the 3rd part of the slate.^000000";
@@ -2016,9 +2024,13 @@ ayo_dun01,268,214,0	script	 #hun_thai_3	111,{
 	}
 	mes "^3355FFYou find a piece of a stone slate with letters etched on it. It seems to be the 3rd part of the slate.^000000";
 	close;
+OnTouch_: // metaling: sparkle while the slate pieces are wanted (12037)
+	if (ayodunquest == 5)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-ayo_dun01,147,274,0	script	 #hun_thai_4	111,{
+ayo_dun01,147,274,0	script	 #hun_thai_4	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (ayodunquest == 6) {
 		set ayodunquest,7;
 		mes "^3355FFYou find a piece of a stone slate with letters etched on it. It seems to be the 4th part of the slate.^000000";
@@ -2028,9 +2040,13 @@ ayo_dun01,147,274,0	script	 #hun_thai_4	111,{
 	}
 	mes "^3355FFYou find a piece of a stone slate with letters etched on it. It seems to be the 4th part of the slate.^000000";
 	close;
+OnTouch_: // metaling: sparkle while the slate pieces are wanted (12037)
+	if (ayodunquest == 6)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-ayo_dun01,99,118,0	script	 #hun_thai_5	111,{
+ayo_dun01,99,118,0	script	 #hun_thai_5	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (ayodunquest == 7) {
 		set ayodunquest,8;
 		mes "^3355FFYou find a piece of a stone slate with letters etched on it. It seems to be the 5th part of the slate.^000000";
@@ -2040,9 +2056,13 @@ ayo_dun01,99,118,0	script	 #hun_thai_5	111,{
 	}
 	mes "^3355FFYou find a piece of a stone slate with letters etched on it. It seems to be the 5th part of the slate.^000000";
 	close;
+OnTouch_: // metaling: sparkle while the slate pieces are wanted (12037)
+	if (ayodunquest == 7)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-ayo_dun01,16,188,0	script	 #hun_thai_6	111,{
+ayo_dun01,16,188,0	script	 #hun_thai_6	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (ayodunquest == 8) {
 		set ayodunquest,9;
 		// setquest 12036;
@@ -2053,9 +2073,13 @@ ayo_dun01,16,188,0	script	 #hun_thai_6	111,{
 	}
 	mes "^3355FFYou find a piece of a stone slate with letters etched on it. It seems to be the last part of the slate.^000000";
 	close;
+OnTouch_: // metaling: sparkle while the slate pieces are wanted (12037)
+	if (ayodunquest == 8)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-ayo_dun01,24,283,0	script	 #2_dun_in	111,{
+ayo_dun01,24,283,0	script	 #2_dun_in	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (ayodunquest > 10) {
 		if (countitem(7287) > 0) {
 			mes "^3355FFThe holy threads";
@@ -2077,9 +2101,13 @@ ayo_dun01,24,283,0	script	 #2_dun_in	111,{
 	}
 	mes "^3355FFYou find what seems to be the entrance to the 2nd level. However, you are filled with an overwhelming sense of dread. Somehow, you can't bring yourself to go down...^000000";
 	close;
+OnTouch_: // metaling: sparkle once the 2nd floor can be entered (12033, 12039)
+	if (ayodunquest > 10 && countitem(7287) > 0)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
-ayo_dun02,268,108,0	script	 #reward_tiger	111,{
+ayo_dun02,268,108,0	script	 #reward_tiger	111,3,3,{ // metaling: touch area for the sparkle (OnTouch_)
 	if (ayodunquest == 11 && countitem(7287) > 0) {
 		mes "^3355FFYou find half of the skeletal remains of a person sticking out from the ground. It seems to be the remains of Boonthom's comrade.^000000";
 		next;
@@ -2098,6 +2126,11 @@ ayo_dun02,268,108,0	script	 #reward_tiger	111,{
 		getitem 603,1; //Old_Blue_Box
 		close;
 	}
+	end;
+OnTouch_: // metaling: sparkle while the comrade is searched for (12039)
+	if (ayodunquest == 11 && countitem(7287) > 0)
+		specialeffect EF_LEVEL99_4, SELF;
+	end;
 }
 
 // Tom Tung Goong Quest :: ayo_tom
