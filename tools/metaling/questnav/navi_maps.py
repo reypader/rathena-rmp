@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """List the maps the client's navigation knows, for gen_client.py (milestone step 4).
 
-    python3 -I tools/metaling/questnav/navi_maps.py
+    tools/metaling/.venv/bin/python -I tools/metaling/questnav/navi_maps.py
 
 Reads data.grf's navigation\\navi_map_krpri.lub from the game folder (the client kit's client.conf, GAME), loads it
 with the kit's Lua 5.1 and writes tools/metaling/questnav/navi_maps.txt: one map name per line. The navigation can only

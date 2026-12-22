@@ -4,7 +4,7 @@
 Lists NPCs in quest, job and instance scripts that use an invisible sprite (111, 139, 844, ...) and give items or
 change variables. "click to search" ones have dialog; "walk-in trigger" ones only react to OnTouch. "cue" means the
 object already shows an effect when the player comes close (OnTouch specialeffect), as in Thanatos Tower.
-Run from the repo root after the proofread mkref.py:  python3 -I tools/metaling/questnav/hidden_objects.py .
+Run from the repo root after the proofread mkref.py:  tools/metaling/.venv/bin/python -I tools/metaling/questnav/hidden_objects.py .
 Rough heuristic: check any object by reading its script.
 """
 import re, sys, collections

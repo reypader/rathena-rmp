@@ -1,0 +1,2 @@
+# Python packages for the metaling tools. Install into tools/metaling/.venv (client_kit/setup.sh does it; see CLAUDE.md, "Machine setup").
+PyYAML==6.0.5

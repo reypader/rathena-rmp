@@ -9,13 +9,14 @@ Until 2026-12-21 the kit lived in the game folder as `translation_kit/`, which i
 Its history is in the game folder's `SystemEN/HANDOFF.md`.
 
 ## From a fresh client
-Needs bash, git, curl, gcc, make, python3 (with PyYAML for `mkref.py`) and iconv.
+Needs bash, git, curl, gcc, make, python3 and iconv; works on Linux and macOS. `setup.sh` makes the venv
+`tools/metaling/.venv` with the packages in `tools/metaling/requirements.txt`, and every Python command here runs in it.
 ```bash
 cd tools/metaling/client_kit
 cp client.conf.example client.conf   # set GAME to the game folder, and SERVER_ADDRESS
 ./setup.sh        # compilers, ROenglishRE, back up System/ and new.grf (before anything is installed)
 ./build_all.sh    # builds everything into out/ and compares it with the game
-python3 -I install.py   # client closed: installs what differs, keeping the previous copies
+../.venv/bin/python -I install.py   # client closed: installs what differs, keeping the previous copies
 ```
 `setup.sh` must run while `System/` and `new.grf` are still the client's own: it keeps them as `System_KR_backup/` and
 `new.grf.orig` in the game folder, and every build starts from those. It refuses files this kit has built.
@@ -113,7 +114,7 @@ blob of each manifest path (`git rev-parse <commit>:<path>`; check the Compatibi
 line 1 and the rows of `upstream_manifest.tsv`, rerun `fetch_roenglishre.sh`, scan the new files, `build_all.sh`, and
 run the checks on every changed file. If the overrides stop matching, the build says which.
 `extra/itemnames.lua` fills gaps in ROenglishRE's item names: after an update, rebuild once with an empty file and run
-`python3 -I gen_itemnames.py out/itemInfo_true.lub`. Skill files in a new ROenglishRE GRF release: replace
+`../.venv/bin/python -I gen_itemnames.py out/itemInfo_true.lub`. Skill files in a new ROenglishRE GRF release: replace
 `grf_src/` with `gen_rathena_skills.py extract` on that GRF.
 
 ## Not automated

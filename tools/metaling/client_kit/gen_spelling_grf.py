@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """House spellings in new.grf: Swordsman (not Swordman) and Wootan (not Utan), as on the rAthena server.
 
-usage (game closed): python3 -I gen_spelling_grf.py GRF [--install]
+usage (game closed): ../.venv/bin/python -I gen_spelling_grf.py GRF [--install]
 
 Without --install it only writes the changed files to out/grf_spelling/ and prints the changed lines.
 With --install it works on a copy of GRF: every changed file is replaced with grf_replace.py's method, read

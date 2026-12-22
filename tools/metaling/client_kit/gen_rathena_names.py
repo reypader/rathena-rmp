@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate forced/itemInfo_true.lua: make the client show rAthena's item names.
 
-usage: python3 -I gen_rathena_names.py BUILT_itemInfo_true.lub
+usage: ../.venv/bin/python -I gen_rathena_names.py BUILT_itemInfo_true.lub
 
 The rAthena server (this repo, branch metaling) is authoritative for
 item names (user's decision, 2026-12-14). For every item in both the client build and rAthena's

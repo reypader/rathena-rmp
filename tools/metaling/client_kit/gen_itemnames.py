@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate extra/itemnames.lua: English names for items whose names are still Korean after the merge.
 
-usage: python3 -I gen_itemnames.py BUILT_itemInfo_true.lub
+usage: ../.venv/bin/python -I gen_itemnames.py BUILT_itemInfo_true.lub
   BUILT_itemInfo_true.lub must be a build made WITHOUT extra/itemnames.lua (otherwise the gaps are
   already filled and nothing is generated for them).
 

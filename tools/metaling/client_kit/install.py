@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Compare the kit's builds with the game, and install them.
 
-usage: python3 -I install.py --check     report which files differ from the game; change nothing
-       python3 -I install.py             install every file that differs (the client must be closed)
+usage: ../.venv/bin/python -I install.py --check     report which files differ from the game; change nothing
+       ../.venv/bin/python -I install.py             install every file that differs (the client must be closed)
 
 Files: the System/ .lub files rebuild.sh writes (TARGETS) and out/new.grf (grf_build.py). Before a file is replaced,
 the game's copy is saved: System/ files under out/installed_before/<time>/, new.grf as new.grf.bak-<time> in the game

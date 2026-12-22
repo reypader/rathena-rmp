@@ -1,6 +1,6 @@
 """Build the reference tables the proofreading agents check names against.
 
-Usage (from the repo root): python3 -I tools/metaling/proofread/mkref.py [SOURCE_DIR]
+Usage (from the repo root): tools/metaling/.venv/bin/python -I tools/metaling/proofread/mkref.py [SOURCE_DIR]
 
 Writes into tools/metaling/proofread/work/ (gitignored):
   ref/items.tsv   Id, AegisName, Name         from db/re/item_db_{usable,equip,etc}.yml

@@ -1,6 +1,6 @@
 """Merge agents' proposal TSVs into one review list.
 
-Usage: python3 -I tools/metaling/proofread/merge.py OUT.tsv PROPOSAL.tsv...
+Usage: tools/metaling/.venv/bin/python -I tools/metaling/proofread/merge.py OUT.tsv PROPOSAL.tsv...
 
 Keeps every distinct (file, line, old) row and adds a `source` column naming the proposal file(s).
 Rows whose old == new are dropped. Two agents proposing different fixes for the same `old` are

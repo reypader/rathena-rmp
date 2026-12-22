@@ -1,5 +1,6 @@
 #!/bin/bash
 # One-time setup, safe to rerun (each step is skipped when its result exists):
+#   0. the Python venv tools/metaling/.venv, with the packages in tools/metaling/requirements.txt (updated every run)
 #   1. build the patched Lua 5.1 and 5.0 compilers into bin/ and bin50/ (from lua.org tarballs + patches/)
 #   2. fetch ROenglishRE's text sources into cache/SystemEN (fetch_roenglishre.sh)
 #   3. back up the client's Korean System/ to System_KR_backup/ (the build reads the Korean originals from there)
@@ -8,6 +9,10 @@
 # Steps 3 and 4 must run on a fresh client, before anything is installed: they refuse files this kit has built.
 set -e
 . "$(dirname "$0")/kitenv.sh"
+
+# 0. Python venv, so no tool depends on the system Python's packages
+[ -x "$PY" ] || { python3 -m venv "$VENV"; echo "Created the venv $VENV"; }
+"$PY" -m pip install -q --disable-pip-version-check -r "$REPO/tools/metaling/requirements.txt"
 
 # 1. compilers. The client wants 32-bit size_t headers: Lua 5.1 "1B 4C 75 61 51 00 01 04 04 04 08 00",
 # Lua 5.0 "1B 4C 75 61 50 01 04 04 04 06 08 09" (the 5.0 patch also makes Instruction 4 bytes).
@@ -45,8 +50,8 @@ fi
 
 # 4 and 5. new.grf. gen_rathena_skills.py extract refuses a GRF that already holds our skill files.
 if [ ! -f "$NEW_GRF_ORIG" ]; then
-	python3 -I "$K/gen_rathena_skills.py" extract "$GAME/new.grf"
+	"$PY" -I "$K/gen_rathena_skills.py" extract "$GAME/new.grf"
 	cp -a "$GAME/new.grf" "$NEW_GRF_ORIG"; echo "Kept the untouched new.grf as $NEW_GRF_ORIG"
 fi
-[ -f "$K/grf_src/skillinfoz/skillinfolist.lub" ] || python3 -I "$K/gen_rathena_skills.py" extract "$NEW_GRF_ORIG"
+[ -f "$K/grf_src/skillinfoz/skillinfolist.lub" ] || "$PY" -I "$K/gen_rathena_skills.py" extract "$NEW_GRF_ORIG"
 echo "Setup done. Next: build_all.sh, then install.py (game closed)."

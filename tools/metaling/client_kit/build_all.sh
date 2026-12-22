@@ -9,18 +9,19 @@
 #   2. new.grf: gen_rathena_skills.py build (rAthena's skill names), then grf_build.py
 set -e
 . "$(dirname "$0")/kitenv.sh"
+[ -x "$PY" ] || { echo "No Python venv at $VENV: run setup.sh" >&2; exit 1; }
 cd "$REPO"
 if [ ! -f "$OUT/itemInfo_true.lub" ] || [ ! -f "$OUT/OngoingQuestInfoList_True.lua" ]; then
 	echo "== First build, without generated names and guidance"; "$K/rebuild.sh"
 fi
 echo "== Generators"
-python3 -I "$K/gen_rathena_names.py" "$OUT/itemInfo_true.lub"
-[ -f tools/metaling/proofread/work/files.tsv ] || python3 -I tools/metaling/proofread/mkref.py
-python3 -I tools/metaling/questnav/gen_client.py
+"$PY" -I "$K/gen_rathena_names.py" "$OUT/itemInfo_true.lub"
+[ -f tools/metaling/proofread/work/files.tsv ] || "$PY" -I tools/metaling/proofread/mkref.py
+"$PY" -I tools/metaling/questnav/gen_client.py
 echo "== System/ files"
 "$K/rebuild.sh"
 echo "== new.grf"
-python3 -I "$K/gen_rathena_skills.py" build
-python3 -I "$K/grf_build.py"
+"$PY" -I "$K/gen_rathena_skills.py" build
+"$PY" -I "$K/grf_build.py"
 echo "== Compared with the game"
-python3 -I "$K/install.py" --check
+"$PY" -I "$K/install.py" --check

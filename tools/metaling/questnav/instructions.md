@@ -69,7 +69,7 @@ For each quest ID, find where the scripts set it (`setquest`, `changequest A,B`)
     says.
 
 ## Check your work
-Run `python3 -I tools/metaling/questnav/gen_client.py --validate <your guide file>` from the repo root. It must report
+Run `tools/metaling/.venv/bin/python -I tools/metaling/questnav/gen_client.py --validate <your guide file>` from the repo root. It must report
 no problems except the `review` rows you listed in your report. It also prints every quest's lines as the player will
 read them: read them all once, as a player would. A link to a walkable cell with no NPC within 5 cells is listed as a
 note; that is fine for search spots and walk-in triggers, but check the others.

@@ -43,7 +43,7 @@ files go in `work/` (gitignored). The `guides/` files are hand-reviewed and trac
    > drafted from `<script>`. Review every quest in it by reading the scripts (the quests may also be set or ended in other
    > files: grep `npc/` excluding pre-re). Edit only that guide file and your report
    > `tools/metaling/questnav/work/reports/<wave>_<region>.md`. Do not commit. Before you finish, run
-   > `python3 -I tools/metaling/questnav/gen_client.py --validate tools/metaling/questnav/guides/<region>.tsv` and read every
+   > `tools/metaling/.venv/bin/python -I tools/metaling/questnav/gen_client.py --validate tools/metaling/questnav/guides/<region>.tsv` and read every
    > line it prints as a player would. End with a short summary: quests reviewed, rows added, changed, skipped, review rows
    > left, and anything you were unsure about.
 
@@ -55,7 +55,7 @@ files go in `work/` (gitignored). The `guides/` files are hand-reviewed and trac
    reports in `HANDOFF.md` for the user; don't fix script logic without the user's go-ahead.
 
 ## One region (by hand)
-1. `python3 -I tools/metaling/questnav/draft.py <region> <script> [...]`. It refuses to overwrite a guide.
+1. `tools/metaling/.venv/bin/python -I tools/metaling/questnav/draft.py <region> <script> [...]`. It refuses to overwrite a guide.
 2. Review every row against the script. `review` rows must be settled; `gen_client.py` refuses them. Things the draft
    can't know:
    - The ender is where the step **ends**. When the work happens elsewhere (collect, hunt, search), add rows for
@@ -67,11 +67,11 @@ files go in `work/` (gitignored). The `guides/` files are hand-reviewed and trac
    - GM test NPCs (`sec_in02`) are dropped by the draft.
 3. Add the sparkle to the region's invisible click objects that lack it (`hidden_objects.py` lists them), restart the
    map server and check its log.
-4. `python3 -I tools/metaling/questnav/gen_client.py --check`, then `tools/metaling/client_kit/build_all.sh` (it runs
+4. `tools/metaling/.venv/bin/python -I tools/metaling/questnav/gen_client.py --check`, then `tools/metaling/client_kit/build_all.sh` (it runs
    `gen_client.py` and rebuilds). Its last lines must list only `OngoingQuestInfoList_True.lub` and
    `OngoingQuestInfoList.lub` as differing. Run the kit's checks on both (`tools/metaling/client_kit/README.md`,
    "Checks before installing": string constants old vs new, nothing lost and every new one carries the guide color;
-   `hangul.lua`), then `python3 -I tools/metaling/client_kit/install.py` while the client is closed.
+   `hangul.lua`), then `tools/metaling/.venv/bin/python -I tools/metaling/client_kit/install.py` while the client is closed.
 
 ## Pilot: Port Malaya (2026-12-21)
 `guides/malaya.tsv`: 117 quests, 100 given guide lines. The review decisions are in the file itself.

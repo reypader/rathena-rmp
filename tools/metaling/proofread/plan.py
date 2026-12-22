@@ -1,6 +1,6 @@
 """Split the remaining dialog into agent-sized batches.
 
-Usage (from the repo root, after mkref.py): python3 -I tools/metaling/proofread/plan.py [BUDGET]
+Usage (from the repo root, after mkref.py): tools/metaling/.venv/bin/python -I tools/metaling/proofread/plan.py [BUDGET]
 
 Reads work/files.tsv and done.txt, writes work/batches.tsv:
   batch  file  from  to  mes_lines

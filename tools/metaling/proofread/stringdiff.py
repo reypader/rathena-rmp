@@ -1,6 +1,6 @@
 """Check that uncommitted changes under npc/ touch only the contents of string literals.
 
-Usage (from the repo root): python3 -I tools/metaling/proofread/stringdiff.py
+Usage (from the repo root): tools/metaling/.venv/bin/python -I tools/metaling/proofread/stringdiff.py
 Exit status 1, with the offending line pairs printed, if any code outside "..." changed or a
 change added or removed lines.
 """

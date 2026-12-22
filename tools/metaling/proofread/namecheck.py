@@ -3,7 +3,7 @@ with the highlighted (color-coded) phrases its dialog shows, and find highlighte
 item names the client used before it switched to rAthena's names.
 
 Usage (from the repo root, after mkref.py):
-  python3 -I tools/metaling/proofread/namecheck.py . tools/metaling/proofread/work/ref \
+  tools/metaling/.venv/bin/python -I tools/metaling/proofread/namecheck.py . tools/metaling/proofread/work/ref \
       NAME_CHANGES.tsv FILE... > candidates.tsv
 
 NAME_CHANGES.tsv: id, client name before, rAthena name. The client kit's gen_rathena_names.py writes it as

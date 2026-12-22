@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Turn the reviewed guides into client quest window text (milestone step 4).
 
-    python3 -I tools/metaling/questnav/gen_client.py [--no-hidden-links] [--check]
+    tools/metaling/.venv/bin/python -I tools/metaling/questnav/gen_client.py [--no-hidden-links] [--check]
 
 Reads every tools/metaling/questnav/guides/*.tsv (see draft.py for the columns) and the client's current English
 build (tools/metaling/client_kit/out/OngoingQuestInfoList_True.lua and OngoingQuestInfoList.lua), and writes

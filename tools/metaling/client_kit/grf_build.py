@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build out/new.grf: the client download's new.grf (NEW_GRF_ORIG) with every change this kit makes to it.
 
-usage: python3 -I grf_build.py
+usage: ../.venv/bin/python -I grf_build.py
 
 Steps, in order, on a copy of NEW_GRF_ORIG:
   1. data\\clientinfo.xml: the login server <address> becomes SERVER_ADDRESS (skipped when that setting is empty).

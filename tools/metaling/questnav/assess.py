@@ -7,7 +7,7 @@ For every quest ID that the loaded scripts use, report what points the player on
 - the NPC that ends the step (changequest/completequest/erasequest), as a candidate link target.
 
 Run from the repo root after `tools/metaling/proofread/mkref.py` (it reads work/files.tsv there):
-    python3 -I tools/metaling/questnav/assess.py [CLIENT_ONGOING_LUA]
+    tools/metaling/.venv/bin/python -I tools/metaling/questnav/assess.py [CLIENT_ONGOING_LUA]
 The default client file is tools/metaling/client_kit/out/OngoingQuestInfoList_True.lua (the kit's last build).
 Writes tools/metaling/questnav/work/quests.tsv and files.tsv and prints a summary.
 """

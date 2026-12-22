@@ -18,7 +18,7 @@ repo root. Generated files go in `work/` (gitignored).
 | `done.txt` | Files finished and committed. `plan.py` skips them. |
 
 ## One wave
-1. `python3 -I tools/metaling/proofread/mkref.py && python3 -I tools/metaling/proofread/plan.py`.
+1. `tools/metaling/.venv/bin/python -I tools/metaling/proofread/mkref.py && tools/metaling/.venv/bin/python -I tools/metaling/proofread/plan.py`.
    Rerun `mkref.py` after DB or script changes; rerun `plan.py` after updating `done.txt`.
 2. Spawn one agent per batch (`general-purpose`, `model: sonnet`, background), about 8–10 at a
    time. The prompt, with the batch's rows from `work/batches.tsv` filled in:

@@ -2,8 +2,8 @@
 """Make the client show rAthena's skill names.
 
 usage:
-  python3 -I gen_rathena_skills.py extract GRF   copy the English skill sources out of GRF into grf_src/
-  python3 -I gen_rathena_skills.py build         write out/grf/skillinfolist.lub and skilldescript.lub
+  ../.venv/bin/python -I gen_rathena_skills.py extract GRF   copy the English skill sources out of GRF into grf_src/
+  ../.venv/bin/python -I gen_rathena_skills.py build         write out/grf/skillinfolist.lub and skilldescript.lub
 
 The rAthena server (this repo, branch metaling) is authoritative for
 skill names (user's decision, 2026-12-14). Its db/re/skill_db.yml `Description` is the skill's name.

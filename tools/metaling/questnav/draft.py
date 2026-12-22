@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Draft a quest guide file for one region (milestone step 4).
 
-    python3 -I tools/metaling/questnav/draft.py NAME SCRIPT [SCRIPT...] [--client LUA] [--force]
+    tools/metaling/.venv/bin/python -I tools/metaling/questnav/draft.py NAME SCRIPT [SCRIPT...] [--client LUA] [--force]
 
 Writes tools/metaling/questnav/guides/NAME.tsv with one row per link target of every quest step the scripts use.
 The file is meant to be reviewed and edited by hand, then turned into client quest text by gen_client.py. It refuses
