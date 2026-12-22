@@ -15,6 +15,8 @@ Each guided quest gets extra Description lines, after the original text:
 The verb is drawn in GUIDE_COLOR; that color also marks the lines as generated, so a rerun first drops the lines an
 earlier run added (the input build may already contain them).
 --no-hidden-links writes invisible targets as plain text (label and area) instead of links.
+rewrites.tsv replaces the title, summary and text of entries that describe another quest; link_fixes.tsv corrects wrong
+links in the client's own text.
 Targets on maps the client navigation doesn't know (navi_maps.txt, from navi_maps.py: most instances, some
 interiors) are always plain text: the client can't route there.
 --check validates the guides and prints what would change, without writing.
@@ -81,6 +83,18 @@ def read_link_fixes():
     for line in open(os.path.join(HERE, 'link_fixes.tsv'), encoding='utf-8').read().splitlines()[1:]:
         q, old, new = line.split('\t')[:3]
         out[int(q)].append((old, new))
+    return out
+
+
+def read_rewrites():
+    """{quest: {field: value}} from rewrites.tsv: whole client entries that describe another quest. kRO gave some
+    quest IDs to newer quests; this server still uses them for the old ones. False removes a field."""
+    out = {}
+    for line in open(os.path.join(HERE, 'rewrites.tsv'), encoding='utf-8').read().splitlines()[1:]:
+        q, title, summary, description = line.split('\t')
+        standby = title.startswith('[Standby]')
+        out[int(q)] = {'Title': title, 'Summary': summary, 'Description': [description],
+                       'IconName': 'ico_dq.bmp' if standby else 'ico_nq.bmp', 'CoolTimeQuest': 1 if standby else False}
     return out
 
 
@@ -210,8 +224,11 @@ def main():
         sys.exit(f'{len(problems)} problem(s); nothing written')
     extra = guide_lines(rows, hidden_links)
     fixes = read_link_fixes()
+    rewrites = read_rewrites()
     for target in TARGETS:
         desc = read_descriptions(os.path.join(KIT, 'out', target + '.lua'))
+        for q in set(rewrites) & set(desc):
+            desc[q] = list(rewrites[q]['Description'])
         forced, missing = {}, []
         for q, lines in sorted(extra.items()):
             if q not in desc:
@@ -229,6 +246,8 @@ def main():
         for q in sorted(fixes):
             if q in desc and q not in extra:
                 forced[q] = fix_links(q, forced.get(q, desc[q]), fixes[q], target)
+        for q in set(rewrites) & set(desc):
+            forced.setdefault(q, desc[q])
         print(f'{target}: {guided} quests get guide lines; {len(missing)} guided quests not in this file')
         if check:
             for q in list(forced)[:3]:
@@ -243,7 +262,11 @@ def main():
                 fh.write(f'\t[{q}] = {{ Description = {{\n')
                 for s in lines:
                     fh.write(f'\t\t{lua_quote(s)},\n')
-                fh.write('\t} },\n')
+                fh.write('\t}')
+                for field, v in rewrites.get(q, {}).items():
+                    if field != 'Description':
+                        fh.write(f', {field} = ' + ('false' if v is False else str(v) if v == 1 else lua_quote(v)))
+                fh.write(' },\n')
             fh.write('} }\n')
         # every character must survive the CP949 conversion in rebuild.sh
         open(path, encoding='utf-8').read().encode('cp949')

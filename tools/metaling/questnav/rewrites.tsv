@@ -1,0 +1,45 @@
+quest	title	summary	description
+18060	Missing Boy Mikhail	Look for Mikhail in Gallina's house	Gallina's son Mikhail broke her Matrushka and ran away. She thinks he is still in the village. Look around her house, then ask his sister Anna what happened.
+18061	Mikhail's Whereabouts	Ask the Landlord of the inn	Anna says Mikhail went out to get some paste. The Landlord of the Sticky Herb Tree Inn is fond of him and may know where he went.
+18062	Missing Boy Mikhail	Ask in the pub	The Landlord sent Mikhail to the pub. Ask the Pub Owner about him, then the man he sent Mikhail to.
+18063	The Isolated Swamp	Search the Bubbling Swamp	Victor told Mikhail about sticky herbs growing in a swamp, deep in the forest of a large island near Moscovia. Go there and look for traces of the boy.
+18064	Back to the Village	Search Gallina's house again	There was no trace of Mikhail at the swamp. Go back to Gallina's house and search it once more.
+18065	High-Strength Adhesive	Ask Victor how to make adhesive	You found Mikhail hiding in the fire pot. He is too afraid to come out while the Matrushka is broken. Ask Victor how to make a strong adhesive.
+18066	Back to the Swamp	Gather 10 Sticky Herb	Victor needs 10 Sticky Herb and 1 Medicine Bowl for the adhesive. The herbs grow in the Bubbling Swamp.
+18067	Make the Paste	Bring the materials to Victor	You have the herbs. Bring 10 Sticky Herb and 1 Medicine Bowl to Victor.
+18068	Fixing the Matrushka	Bring the adhesive to Mikhail	Bring Victor's adhesive to Mikhail, who is still hiding in the fire pot in Gallina's house.
+18069	Report to Gallina	Talk to Gallina	Mikhail has glued the Matrushka together and is taking it back. Tell Gallina that her son is safe.
+18070	Banishing Winter	Talk to Baba Yaga again	You agreed to help Baba Yaga make a Secret Medicine that banishes winter. She is looking for her recipe: come back and talk to her again.
+18071	Making the Magic Dust	Gather the materials for Baba Yaga	Baba Yaga told you what she needs for the magic dust. Gather everything and bring it to her.
+18072	Making the Magic Dust	Gather the materials for Baba Yaga	Baba Yaga told you what she needs for the magic dust. Gather everything and bring it to her.
+18073	The Dragon's Lair	Find the Magic Gourd Bottle	The Magic Gourd Bottle can hold what people say. It is hidden among the bones in the lair of a dragon.
+18074	The Magic Gourd Bottle	Return to Baba Yaga	You found the Magic Gourd Bottle. Take it back to Baba Yaga.
+18075	Containing People's Speech	Collect the wish of 3 villagers	Fill the bottle with the words "I don't want winter to come", spoken freely by a child, a young person and a middle-aged person in Moscovia.
+18076	Containing People's Speech	Prove your innocence to the Csar	You have all three voices. But people saw you with Baba Yaga, and the Csar wants proof that you are not plotting with the witch.
+18077	Csar's Request	Brew the Secret Medicine	The Csar lets you go on. Return to Baba Yaga and brew the Secret Medicine with the help of her book.
+18078	Baba Yaga's Secret Medicine	Break the bottle in the town centre	Take the Secret Medicine to the centre of Moscovia and break the bottle there.
+18079	Winter is Banished	Report to the Csar	The air has grown warm: the magic worked. Tell the Csar about it.
+18100	Legends from Moscovia	Listen to Berbayeff	Berbayeff has a story about Moscovia that nobody else believes. Listen to him.
+18101	The Moving Island	Ask about the moving island	Berbayeff once saw an island that moves. He says Mr. Ibanoff has sailed all over the world and may be able to help.
+18102	In Search of the Moving Island	Talk to Mr. Ibanoff	To look for the moving island you need a ship. Talk to Mr. Ibanoff and listen to his adventures.
+18103	In Search of the Moving Island	Listen to Mr. Ibanoff	Mr. Ibanoff likes a good listener. Hear out his adventure stories.
+18104	Mr. Ibanoff's New Friend	Ask Mr. Ibanoff for his ship	Mr. Ibanoff now thinks of you as a friend. Ask him to lend you his ship.
+18105	Repairing Charabel	Gather the repair materials	Mr. Ibanoff's ship, the Charabel, must be repaired before it can sail. Bring him the materials.
+18106	As the Tide Turns	Wait for the tide and go aboard	The Charabel is repaired. It can only sail when the tide is right.
+18107	Departing	Steer the Charabel	You are at sea. Follow Mr. Ibanoff's orders at the rudder and look for the moving island.
+18108	The Moving Island?	Look over the side of the ship	Something is moving out at sea. Go and have a look.
+18109	The Moving Island???	Look around the island	You have ended up on an unknown island. Find out where you are.
+18110	The Aged Stranger	Talk to the Aged Stranger	An old man lives alone on this island. Talk to him.
+18111	Whale Island!	Tell Mr. Ibanoff	The moving island is a whale! You are back in Moscovia: tell Mr. Ibanoff what you saw.
+18112	A Story for the Csar	Tell the Csar	Tell the Csar about Whale Island.
+18113	Evidence for the Csar	Find Whale Island again	The Csar wants evidence that Whale Island exists. Ask Mr. Ibanoff to sail there again.
+18114	Before Sunset	Go aboard the Charabel	Mr. Ibanoff will sail to Whale Island once more. Go aboard and talk to him.
+18115	Departing	Steer the Charabel	You are at sea again. Follow Mr. Ibanoff's orders at the rudder until you find Whale Island.
+18116	Whale Island!	Talk to the Aged Stranger	You are on Whale Island again. Ask the Aged Stranger for something that will convince the Csar.
+18117	Materials for Evidence	Gather materials for the Aged Stranger	The Aged Stranger can make an instrument found only on Whale Island. Bring him the materials.
+18119	Gusli	Learn to play the Gusli	The Aged Stranger made you a GUSLI. Learn to play it before you show it to the Csar.
+18120	Gusli	Play for the Csar	The Aged Stranger has nothing more to teach you. Go back to Moscovia and play the GUSLI for the Csar.
+18121	Shafka	Gather materials for a Shafka hat	Irina can make a Shafka hat for you if you bring her the materials.
+16078	Peace of the Family	Find 5 Juice Mix Packages, hunt 30 Coyotes	Mrs. Cacturon lost her son's agave juice mix in the wasteland. Find 5 Juice Mix Packages and hunt 30 Coyotes for her.
+16079	[Standby] Hunting Coyotes Again	Reset at 04:00	Mrs. Cacturon will ask for your help again after the waiting time.
+16080	Hunting Coyotes Again	Hunt 30 Coyotes	Coyotes are troubling Mrs. Cacturon's family again. Hunt 30 of them.
