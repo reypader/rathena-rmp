@@ -15,6 +15,8 @@ Each guided quest gets extra Description lines, after the original text:
 The verb is drawn in GUIDE_COLOR; that color also marks the lines as generated, so a rerun first drops the lines an
 earlier run added (the input build may already contain them).
 --no-hidden-links writes invisible targets as plain text (label and area) instead of links.
+Targets on maps the client navigation doesn't know (navi_maps.txt, from navi_maps.py: most instances, some
+interiors) are always plain text: the client can't route there.
 --check validates the guides and prints what would change, without writing.
 --validate FILE... checks only those guide files and prints their lines as the player will read them (for reviewers).
 """
@@ -31,6 +33,12 @@ KIT = os.path.join(HERE, '..', 'client_kit')
 TARGETS = ['OngoingQuestInfoList_True', 'OngoingQuestInfoList']
 GUIDE_COLOR = '^1d6b3a'
 RESET = '^000000'
+
+
+def navi_maps():
+    """Maps the client navigation can route to (navi_maps.txt)."""
+    return {l.strip() for l in open(os.path.join(HERE, 'navi_maps.txt'), encoding='utf-8')
+            if l.strip() and not l.startswith('#')}
 
 
 def lua_unescape(s):
@@ -118,6 +126,13 @@ def check_targets(links):
             problems.append(f"{r['where']}: {r['map']},{x},{y} is neither near an NPC nor walkable")
         elif not near:
             r['_far'] = True
+    known = navi_maps()
+    plain = [r for r in good if r['map'] not in known]
+    if plain:
+        print(f'note: {len(plain)} link(s) target maps the client navigation does not know; they are written as plain '
+              f'text, so their area words must say how to get there:')
+        for r in plain:
+            print(f"  {r['where']}: quest {r['quest']} [{r['label']}] {r['map']},{r['x']},{r['y']}")
     far = [r for r in good if r.get('_far')]
     if far:
         print(f'note: {len(far)} link(s) point at a walkable cell with no NPC within 5 cells (fine for search spots '
@@ -128,6 +143,7 @@ def check_targets(links):
 
 
 def guide_lines(rows, hidden_links):
+    known = navi_maps()
     by_quest = collections.OrderedDict()
     for r in rows:
         if r['action'] in ('link', 'req', 'note'):
@@ -141,12 +157,14 @@ def guide_lines(rows, hidden_links):
         lines = []
         for verb, links in verbs.items():
             items = []
-            for r in links:
-                if r.get('invisible') == 'Y' and not hidden_links:
+            for i, r in enumerate(links):
+                if (r.get('invisible') == 'Y' and not hidden_links) or r['map'] not in known:
                     item = r['label']
                 else:
                     item = f"<NAVI>[{r['label']}]<INFO>{r['map']},{r['x']},{r['y']},0,101,0</INFO></NAVI>"
-                items.append(item + (' ' + r['area'] if r.get('area') else ''))
+                # an area shared by the next link is said once, after the last of them
+                shared = i + 1 < len(links) and links[i + 1].get('area') == r.get('area')
+                items.append(item + (' ' + r['area'] if r.get('area') and not shared else ''))
             lines.append(f'{GUIDE_COLOR}{verb}:{RESET} ' + ', '.join(items))
         for r in rs:
             if r['action'] in ('req', 'note'):
