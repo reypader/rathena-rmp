@@ -11,7 +11,7 @@ folder. GRFs are compared entry by entry (names, flags and contents), because gr
 A .lub that "differs only in its source name" holds the same bytecode under another chunk name (luac records the
 source file's path). Builds made before the kit moved into the repo carry an absolute path there.
 """
-import datetime, os, shutil, struct, sys
+import datetime, os, shutil, struct, subprocess, sys
 
 sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -63,13 +63,9 @@ def compare_grf(a, b):
 
 
 def client_running():
-    for pid in os.listdir('/proc'):
-        try:
-            if pid.isdigit() and b'Ragexe' in open(f'/proc/{pid}/cmdline', 'rb').read():
-                return True
-        except OSError:
-            pass
-    return False
+    # ps, not /proc: macOS has no /proc. -ww keeps long Wine command lines whole on both systems.
+    cmds = subprocess.run(['ps', '-A', '-ww', '-o', 'command='], capture_output=True, check=True).stdout
+    return b'Ragexe' in cmds
 
 
 def main():
