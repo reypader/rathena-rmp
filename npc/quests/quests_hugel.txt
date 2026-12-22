@@ -6498,14 +6498,17 @@ OnTouch:
 		mes "play a game?";
 		next;
 		select("I want to meet the game coordinator.");
+		// metaling: Eukran's room is only reached by playing Bingo, which needs 5 players.
+		// The Arcade Owner now lets the player in, so solo players can finish the quest.
 		mes "[Arcade Owner]";
-		mes "I'm sorry, but if he's on";
-		mes "duty, we can't really let you";
-		mes "meet him unless you come";
-		mes "here to play a game. Our";
-		mes "game coordinators tend";
-		mes "to be pretty busy...";
-		close;
+		mes "The game coordinator?";
+		mes "Eukran is taking a break";
+		mes "between games right now.";
+		mes "Alright, I'll let you see him,";
+		mes "but please don't keep him long.";
+		close2;
+		warp "que_bingo",50,187;
+		end;
 	}
 }
 
@@ -7505,9 +7508,7 @@ hugel,72,101,0	script	Burupu's Instructions	111,2,2,{ // metaling: touch area fo
 		mes "to insert into Booboo's comb.";
 		break;
 	}
-	close2;
-	if (checkquest(12042) > -1) erasequest 12042;
-	end;
+	close;	// metaling: reading the notebook erased 12042 ("milk Booboo yourself"), so the log was empty until the milking
 	end;
 OnTouch_: // metaling: sparkle while Burupu's notebook is still to be read (12042)
 	if (checkquest(12042) > -1)
@@ -7673,6 +7674,7 @@ L_MilkCow:
 		mes "report to Kurupe.^000000";
 		if (hg_milk == 12) set hg_milk,13;
 		else set hg_milk,8;
+		if (checkquest(12042) > -1) erasequest 12042;	// metaling: moved here from Burupu's notebook
 		setquest 12043;
 		close;
 	}
