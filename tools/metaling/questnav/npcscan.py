@@ -106,25 +106,42 @@ def scan(root, files):
     return by_map, enders
 
 
-def map_sizes(root, wanted):
-    """Walkable bounding box of each wanted map, from db/map_cache.dat: {map: (x0, y0, x1, y1)}."""
+# The map server loads these in this order and keeps the first copy of each map (map.cpp map_readallmaps):
+# the renewal cache holds its own Prontera, Alberta and prt_in.
+MAP_CACHES = ('db/import/map_cache.dat', 'db/re/map_cache.dat', 'db/map_cache.dat')
+
+
+def _map_cache(root, wanted):
+    """Yield (name, xs, ys, cells) for each wanted map, from the copy the renewal map server uses."""
     import zlib
-    d = open(os.path.join(root, 'db/map_cache.dat'), 'rb').read()
-    _, count = struct.unpack_from('<IH', d, 0)
-    off, out = 8, {}
-    for _ in range(count):
-        name = d[off:off + 12].split(b'\0')[0].decode()
-        xs, ys, ln = struct.unpack_from('<hhi', d, off + 12)
-        if name in wanted:
-            cells = zlib.decompress(d[off + 20:off + 20 + ln])
-            walk = bytes(0 if c in (1, 5) else 1 for c in cells)                 # 1 wall, 5 cliff
-            rows = [sum(walk[i:i + xs]) for i in range(0, len(walk), xs)]
-            cols = [sum(walk[x::xs]) for x in range(xs)]
-            # ignore stray cells: a row or column needs 3 walkable cells to count
-            ry = [y for y, n in enumerate(rows) if n >= 3] or [0, ys - 1]
-            rx = [x for x, n in enumerate(cols) if n >= 3] or [0, xs - 1]
-            out[name] = (rx[0], ry[0], rx[-1], ry[-1])
-        off += 20 + ln
+    seen = set()
+    for rel in MAP_CACHES:
+        path = os.path.join(root, rel)
+        if not os.path.exists(path):
+            continue
+        d = open(path, 'rb').read()
+        _, count = struct.unpack_from('<IH', d, 0)
+        off = 8
+        for _ in range(count):
+            name = d[off:off + 12].split(b'\0')[0].decode()
+            xs, ys, ln = struct.unpack_from('<hhi', d, off + 12)
+            if name in wanted and name not in seen:
+                seen.add(name)
+                yield name, xs, ys, zlib.decompress(d[off + 20:off + 20 + ln])
+            off += 20 + ln
+
+
+def map_sizes(root, wanted):
+    """Walkable bounding box of each wanted map, from the map caches: {map: (x0, y0, x1, y1)}."""
+    out = {}
+    for name, xs, ys, cells in _map_cache(root, wanted):
+        walk = bytes(0 if c in (1, 5) else 1 for c in cells)                 # 1 wall, 5 cliff
+        rows = [sum(walk[i:i + xs]) for i in range(0, len(walk), xs)]
+        cols = [sum(walk[x::xs]) for x in range(xs)]
+        # ignore stray cells: a row or column needs 3 walkable cells to count
+        ry = [y for y, n in enumerate(rows) if n >= 3] or [0, ys - 1]
+        rx = [x for x, n in enumerate(cols) if n >= 3] or [0, xs - 1]
+        out[name] = (rx[0], ry[0], rx[-1], ry[-1])
     return out
 
 
@@ -138,18 +155,8 @@ def area(box, x, y):
 
 
 def load_cells(root, wanted):
-    """Cell types of each wanted map from db/map_cache.dat: {map: (xs, ys, bytes)}; 1 = wall, 5 = cliff."""
-    import zlib
-    d = open(os.path.join(root, 'db/map_cache.dat'), 'rb').read()
-    _, count = struct.unpack_from('<IH', d, 0)
-    off, out = 8, {}
-    for _ in range(count):
-        name = d[off:off + 12].split(b'\0')[0].decode()
-        xs, ys, ln = struct.unpack_from('<hhi', d, off + 12)
-        if name in wanted:
-            out[name] = (xs, ys, zlib.decompress(d[off + 20:off + 20 + ln]))
-        off += 20 + ln
-    return out
+    """Cell types of each wanted map from the map caches: {map: (xs, ys, bytes)}; 1 = wall, 5 = cliff."""
+    return {name: (xs, ys, cells) for name, xs, ys, cells in _map_cache(root, wanted)}
 
 
 def walkable(cells, mp, x, y):
