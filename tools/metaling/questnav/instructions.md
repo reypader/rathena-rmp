@@ -103,3 +103,8 @@ Write `tools/metaling/questnav/work/reports/<batch>.md` (create the folder if ne
   (`setquest .@quest`, `completequest 11100 + .@i`). Trace the variable (arrays, `callfunc` arguments, `switch` blocks) to the
   NPC. Daily hunts and collections usually end at the NPC that gave them.
 - Rows drafted as `skip` need only a glance: they are cooldowns, already linked, or guided in another file.
+- **Drop chances:** this server multiplies item drops by 100 (`item_rate_*: 10000`), so a `mob_db` `Rate: 50` is 50%, and
+  5 is 5%. Name the monster with the best chance, and don't call a drop rare from the database number alone.
+  `quest_db` `Drops` rates are not multiplied.
+- An `area` like "in Thor Volcano Dungeon" for a side map behind a portal sends the player wandering; name the portal and
+  its floor. Don't write "of Inside X" (a map name); write "in the east of X".
