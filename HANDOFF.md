@@ -375,7 +375,8 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   fights (job-change test rooms, ambushes, monsters the script spawns and counts itself); a quest window counter would
   count the wrong thing there, so they keep their notes. Rockridge 9460 (ore fragments) is an item
   step and has a `Bring:` line; the Devil's Tower 7569 (the injured) only waits for the kills of 7570, which has `Targets`.
-- **Items can't be counters:** rAthena's `Targets` count kills only. About half of the quest texts name every item a
+- **Items can't be counters yet:** rAthena's `Targets` count kills only (the client can show an item's name and count:
+  see "Item counter test: Jellopy"). About half of the quest texts name every item a
   step takes; the rest say nothing, or call it something else ("Patrol Journal" for the Patrol Log). The `Bring:` line
   gives the item DB's name as a tooltip link and the count the script takes, and leaves the text alone.
 - **Tools:** `item` rows in `gen_client.py` (33ca6d5); `items.py` drafts them (8e286fa, 861c23d, 5ca208a).
@@ -538,14 +539,21 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
 - **For the user to judge:** the entry for Welshyun's question hints at the answer (Odin's silver-roofed hall) without
   giving it.
 
-## Item counter test: Jellopy (2026-12-23, set up, not run)
+## Item counter test: Jellopy (2026-12-23, stage 1 seen in game)
+- **Result (user, Linux machine, 2026-12-23): the label works.** The quest window shows "Jellopy 0/5", not "Poring". The
+  title ("Raccoon Mansedan") and description are the client's own text for quest 4318. Not reported yet: the view after
+  a relog, clicking the objective, handing the items over.
+- **Drawback:** the list's subheading says "Monster". Most likely `MSI_RENEW_QUEST_DETAIL_MONSTER` ("Monster") in `new.grf`'s
+  `data\msgstringtable.csv` (not tested; the older quest window has `MSI_QUESTUI_HUNTMONSTER`, "Target monsters"). A
+  neutral word such as "Objectives" would fit both kinds, but it is one string for every quest. It needs a small addition
+  to the kit (`grf_build.py` only fills blank keys) and the user's OK to replace `new.grf`.
+- **Open (user):** change the heading, and do stage 2 (live count, "Then decide" below)?
 - **Question:** can the quest window show an item counter ("Jellopy 0/5")? `Targets` count kills only, but an objective
   written with `Id` and `MapName` instead of `Mob` is sent with Poring as the monster and `MapName` as its name
   (`clif_quest_string()` in `src/map/clif.cpp`). Unknown: whether the client shows that name or "Poring".
-- **State:** stage 1 (display only) loads cleanly on the Mac: the quest entry, and the NPC in a throwaway map server.
-  Nobody has run it in game; the Mac has no Wine. The user continues on a machine that runs the client.
+- **State:** stage 1 (display only) is set up on the Linux machine and loads cleanly.
 - **The two test files are not in git and must stay out of it** (never `git add -A` while they exist). They exist on
-  the Mac only; recreate them on the other machine with the commands below. There is no source change.
+  the Mac and the Linux machine; the commands below recreate them. There is no source change.
 - **Expected in stage 1:** the count stays 0/5 even with Jellopy in the bag; nothing on the server raises it yet.
 
 ### Set up
@@ -651,7 +659,7 @@ Remove the quest from every character that took it (the NPC's menu, or the datab
 restart the map server.
 
 ## Step 4: next
-- **First:** run the Jellopy counter test in game, see "Item counter test: Jellopy".
+- **First:** decide on the "Monster" heading and stage 2 of the Jellopy counter test, see "Item counter test: Jellopy".
 - The other points under "Still open from the assessment".
 - If the client data changes (`data.grf`), rerun `tools/metaling/questnav/navi_maps.py`.
 - Before a wave, if `assess.py` fails because `work/files.tsv` of the proofreading is missing, rerun
