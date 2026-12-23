@@ -9661,12 +9661,19 @@ wolfvill,202,166,3	script	Eruin#ep18	4_F_SHABBY,{
 			mes "<NAVI>[Gray Wolf Forest]<INFO>gw_fild01,25,101,0,101,0</INFO></NAVI>I'd like you to collect about 5 of the things caught in the trap.";
 			close;
 		}
-		if (.@trap01 > 0)
-			delitem 1000412, .@trap01;
-		if (.@trap02 > 0)
-			delitem 1000413, .@trap02;
-		if (.@trap03 > 0)
-			delitem 1000414, .@trap03;
+		// metaling: take 5 catches in all, not every one carried
+		.@left = 5;
+		.@n = min(.@left, .@trap01);
+		if (.@n > 0)
+			delitem 1000412, .@n;
+		.@left -= .@n;
+		.@n = min(.@left, .@trap02);
+		if (.@n > 0)
+			delitem 1000413, .@n;
+		.@left -= .@n;
+		.@n = min(.@left, .@trap03);
+		if (.@n > 0)
+			delitem 1000414, .@n;
 
 		completequest 8688;
 		setquest 8689;
@@ -9749,12 +9756,19 @@ wolfvill,202,166,3	script	Eruin#ep18	4_F_SHABBY,{
 			mes "It would be nice if you could gather about 5 things caught in traps from <NAVI>[Gray Wolf Forest]<INFO>gw_fild01,25,101,0,101,0</INFO></NAVI>.";
 			close;
 		}
-		if (.@trap01 > 0)
-			delitem 1000412, .@trap01;
-		if (.@trap02 > 0)
-			delitem 1000413, .@trap02;
-		if (.@trap03 > 0)
-			delitem 1000414, .@trap03;
+		// metaling: take 5 catches in all, not every one carried
+		.@left = 5;
+		.@n = min(.@left, .@trap01);
+		if (.@n > 0)
+			delitem 1000412, .@n;
+		.@left -= .@n;
+		.@n = min(.@left, .@trap02);
+		if (.@n > 0)
+			delitem 1000413, .@n;
+		.@left -= .@n;
+		.@n = min(.@left, .@trap03);
+		if (.@n > 0)
+			delitem 1000414, .@n;
 
 		erasequest 8690;
 		setquest 8689;

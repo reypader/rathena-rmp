@@ -1340,7 +1340,7 @@ ba_maison,146,109,5	script	Tasty#172nw01	4_EP17_BASIC_B,{
 		next;
 		mes "[Tasty]";
 		mes "Do you happen to have a Barmil Ticket? It's use to eat at the restaurant. I'll give you this, so come and eat later! I'll prepare a good food for you! As thanks!";
-		delitem 1000232,countitem(1000232);
+		delitem 1000232,1; // metaling: was every chip carried; 1 is what the check asks for
 		ep17_2_main = 12;
 		erasequest 17335;
 		setquest 17336;
@@ -3532,11 +3532,11 @@ ba_maison,303,141,3	script	Elena Volkova#ep172_eln	4_F_ELENA,{
 		mes "[Elena Volkova]";
 		mes "Huh? Where will I bring this guy?";
 		mes "Ah, the guesthouse. We are currently using it as a prison.";
-		mes "Follow me. Also, I'll take all the cores with me.";
+		mes "Follow me. Also, I'll take the five cores with me.";
 		ep17_2_main = 28;
 		erasequest 18013;
 		setquest 18014;
-		delitem 1000226,countitem(1000226);
+		delitem 1000226,5; // metaling: was every core carried; 18002 asks for 5
 		getitem 1000103,10;
 		getexp 515668,0;	// getbaseexp_ratio?
 		close2;

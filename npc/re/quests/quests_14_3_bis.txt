@@ -190,9 +190,9 @@ moro_vol,98,107,3	script	Magic Scholar#143avt01	4_M_FAIRYAVANT,{
 			if (countitem(6708) > 2) {
 				mes "[Avant]";
 				mes "Not bad, rookie.";
-				mes "Let me take the Mana Crystals.";
+				mes "Let me take three Mana Crystals.";
 				mes "Good job.";
-				delitem 6708, countitem(6708);// Mana_crystal
+				delitem 6708,3;// Mana_crystal // metaling: was every crystal carried; 3 is what the check asks for
 				erasequest 7583;// Collecting Mana
 				setquest 7584;// Unending Battle
 				getexp 350000,350000;
@@ -969,12 +969,12 @@ moro_vol,136,84,3	script	Jarute HesLanta#ep143	4_MAN_JERUTOO,{
 			mes "[Jarute HesLanta]";
 			mes "Good job.";
 			mes "I can't thank you enough.";
-			mes "Let me take all the Bradium Boxes.";
+			mes "Let me take 10 Bradium Boxes.";
 			next;
 			mes "[Jarute HesLanta]";
 			mes "I can feel other people's eyes on us. Hah hah.";
 			mes "See you again.";
-			delitem 6392, countitem(6392);// Bradium_Box
+			delitem 6392,10;// Bradium_Box // metaling: was every box carried; 10 is what the check asks for
 			erasequest 7579;// Collecting Bradiums
 			setquest 7580;// Collecting Every Day
 			getexp 800000,800000;
