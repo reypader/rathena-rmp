@@ -485,9 +485,8 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   quests set and completed at once (2016, 8008), the Monk mushrooms (either kind, 3027), and test items that are handed
   out or cleaned up. No whole-stack taker needed fixing (audit below). Client rebuilt and installed (backup
   `tools/metaling/client_kit/out/installed_before/2026-12-23_114500/`). Nothing tested in game.
-  - Seen on the way, not fixed: `crusader.txt` line 74. A player who already has the item list (3006-3008) and hands in a
-    Chivalry Emblem and a Hand of God instead moves on, but the quest is not changed to 3009, so the quest window stays on
-    the item list and the later `changequest 3009,3010` has nothing to change.
+  - Fixed on the way (user, 2026-12-23, `// metaling:`): the Crusader recruiter (`crusader.txt`) takes a Chivalry Emblem and
+    a Hand of God instead of his item list, but left the quest window on the list. It now moves on to 3009.
 - **Whole-stack takers, all loaded scripts checked (2026-12-23)**, so waves 9 and 10 don't need to look again. The search was
   `grep -rnE 'delitem[ (]*[^,;]+, *countitem' npc` plus counts read into a variable first.
   - Fixed (`// metaling:`): the Drunken Man (`quests_ein.txt`, 100 Apples), Rock Ridge's Demon (14672, 10 Deadly Poison

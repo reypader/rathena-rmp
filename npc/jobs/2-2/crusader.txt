@@ -82,6 +82,15 @@
 		delitem 1004, 1;
 		delitem 1009, 1;
 		set CRUS_Q,4;
+		// metaling: the quest window stayed on the item list, or showed no quest at all
+		if (checkquest(3006) != -1)
+			changequest 3006,3009;
+		else if (checkquest(3007) != -1)
+			changequest 3007,3009;
+		else if (checkquest(3008) != -1)
+			changequest 3008,3009;
+		else if (checkquest(3009) == -1)
+			setquest 3009;
 		mes "[Michael Halig]";
 		mes "Murnak and others like him will test the limits of your capabilities and help you find your path. Return to me after you have completed their tests...";
 		close;
