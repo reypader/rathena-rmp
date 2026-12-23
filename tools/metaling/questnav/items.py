@@ -98,10 +98,19 @@ def scan_block(lines, i, quest):
                 keep.append(j)
             break
         keep.append(j)
+    # walking on: stop at the end of the dialog, or where the ender's own block closes (the next branch begins)
+    depth = 0
     for j in range(b, min(len(lines), b + 11)):
         code = code_of(lines[j])
         if j > b and (QUESTCMD.search(code) or STOP.search(lines[j])):
             break
+        if j > b:
+            for ch in code:
+                depth += {'{': 1, '}': -1}.get(ch, 0)
+                if depth < 0:
+                    break
+            if depth < 0:
+                break
         keep.append(j)
         if END.search(code):
             break
