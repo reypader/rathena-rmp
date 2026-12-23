@@ -55,7 +55,10 @@ Nothing machine-specific is tracked: never write a machine's own path into a tra
 - The host has no MySQL headers, so a host `make` fails. Build inside Docker.
 
 ## The client
-Game folder: `GAME` in the kit's `client.conf` (see "Machine setup"). It is not a git repo.
+Game folder: `GAME` in the kit's `client.conf` (see "Machine setup"). It is its own git repo (since 2026-12-23), local
+and private: it holds Gravity's data, so never push it anywhere public. Its `.gitignore` ignores everything except the
+files we change (the kit's 15 `System/` files, hand-edited `savedata/`, settings, notes). `new.grf` is ignored because
+the kit rebuilds it. A new `install.py` target must be added to that `.gitignore` too.
 - **Every client change is built from this repo** by `tools/metaling/client_kit/` (read its `README.md` first):
   `setup.sh` once, then `build_all.sh` builds the English `System/*.lub` files and `new.grf` into its `out/`, and
   `install.py` installs them (client closed). The game folder is set in the kit's gitignored `client.conf`.
@@ -110,3 +113,5 @@ Work through these in order:
 - Verify script edits by restarting the map server and checking `docker compose logs map` for
   `[Error]` and `[Warning]` lines mentioning the changed file.
 - Commit on `metaling` in small, topic-focused commits.
+- **Commit in both repos** (user, 2026-12-23): when work changes the client, commit here and, after `install.py`, in the
+  game folder's repo too. Name this repo's commit in the client commit's message. Skip a repo with no changes.
