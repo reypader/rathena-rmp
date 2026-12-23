@@ -838,7 +838,7 @@ lasagna,168,125,3	script	Kid#doram04t	4_DR_KID_01,{
 			mes "~Gulps~";
 			mes "I'm leaving! Right now!";
 			mes "Thank you for finding the box!";
-			delitem 1081, countitem(1081);// Delivery Box
+			delitem 1081, 1;// Delivery Box // metaling: only the 1 asked for, not every one carried
 			completequest 7716;// To the Village!
 			getexp 70,70;
 			classchange( HIDDEN_WARP_NPC, "", bc_self );
@@ -891,7 +891,7 @@ lasagna,165,125,5	script	Tool Merchant#doram05t	4_DR_M_01,{
 			mes "~Gulps~";
 			mes "I'm leaving! Right now!";
 			mes "Thank you for finding the box!";
-			delitem 1081, countitem(1081);// Delivery Box
+			delitem 1081, 1;// Delivery Box // metaling: only the 1 asked for, not every one carried
 			completequest 7716;// To the Village!
 			getexp 70,70;
 			classchange( HIDDEN_WARP_NPC, "Kid#doram04t", bc_self );
@@ -4788,7 +4788,7 @@ lasagna,205,325,5	script	Eggling#dorcon	4_M_MERCAT1,2,2,{
 			mes "[Eggling]";
 			mes "Get in there.";
 			erasequest 14540;// An errand out of nowhere
-			delitem 25049, countitem(25049);// Basilac Clam
+			delitem 25049, 3;// Basilac Clam // metaling: only the 3 asked for, not every one carried
 			getitem 11601,10;// Delicious Anchovy
 			getexp 300,300;
 			lasagna_quest[1] = 28;
@@ -6852,7 +6852,7 @@ conch_in,181,61,5	script	Boatswain#dorcon	4_M_BOSSCAT,{
 		erasequest 14558;// Dirty Creatures
 		setquest 14559;// Charm Effect Duration
 		delitem 22985,20;// Basil
-		delitem 25049, countitem(25049);// Basilac Clam
+		delitem 25049, 5;// Basilac Clam // metaling: only the 5 asked for, not every one carried
 		getexp 500000,0;// none jexp
 		conch_in_boatswain = 4;
 		close;

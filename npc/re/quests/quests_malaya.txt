@@ -1726,7 +1726,7 @@ malaya,295,171,3	script	Collection Dealer Woeon	582,{
 					mes "[Woeon]";
 					mes "So I have all the Jejellopys...";
 					mes "Come back again!";
-					delitem 6498, countitem(6498); //Jejellopy
+					delitem 6498, 30; //Jejellopy // metaling: only the 30 asked for, not every one carried
 					setquest 7392;
 					erasequest 7391;
 					if (!VIP_SCRIPT || vip_status(VIP_STATUS_ACTIVE))
@@ -2820,7 +2820,7 @@ ma_fild01,261,208,2	script	Kiko in Mumbaki	580,{
 			mes "[Kiko in Mumbaki]";
 			mes "Moreover, holding on to Evil Spirit Bones will only do you harm,";
 			mes "so I'll take them all to purify.";
-			delitem 6507, countitem(6507); // Evil_Bone
+			delitem 6507, 10; // Evil_Bone // metaling: only the 10 asked for, not every one carried
 			delitem 523, 10; //Holy_Water
 			getitem 6505, 10; //Purified_Bone
 			setquest 7407;
