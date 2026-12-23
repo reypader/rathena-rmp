@@ -554,6 +554,10 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   this must rebuild the map server. Faster than the builder's `make clean server`: from `tools/docker/`,
   `docker compose run --rm --no-deps -T builder sh -c 'cd /rathena && make -j5 map'` (2 minutes; only if the last build was
   made there with the same configure options).
+- **Kills and items mix (user, in game, 2026-12-23):** a second throwaway quest (4314: 5 Poring, 5 Jellopy, 2 Sticky Mucus;
+  `npc/custom/metaling_mixed_test.txt`, Linux machine only) worked. Its removal is like the first one's.
+- **Pilot proposed:** Dewata and Brasilis, the 22 quests with `Bring:` lines. No script there calls `checkquest(..., HUNTING)`.
+  5054 (Keris) takes 4 items, one more than fits. Waits for the user's go-ahead.
 - **Before using it on real quests:** 3 objectives per quest, kills included; scripts that call `checkquest(..., HUNTING)` on
   the quest see the item counts too; decide whether a counted item keeps its `Bring:` line.
 - The test quest's client text is an unused Korean event, 너구리 만세단 (IDs 4310-4325): "Raccoon Mansedan" is a half-translated
