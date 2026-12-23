@@ -1,5 +1,7 @@
-# Keys of data\msgstringtable.csv that are blank in the downloaded new.grf, and their English text (grf_build.py).
+# Keys of data\msgstringtable.csv that grf_build.py changes: key, our text, the download's text (none: blank there).
 # MSI_DATE_DAY and MSI_NOTIFY_TARGET_WHO are blank on purpose (Korean grammar).
 MSI_GUILD_STORAGE_ITEM_IN_OUT	In/Out
 MSI_ZEROQUEST_QUESTHELP_2	- ALL: View all accepted quests
 MSI_ZEROQUEST_QUESTHELP_4	- You can narrow your search further within the quest list sorted by the combo box.
+# The quest window's heading above the counters: neutral, because item counters use it too.
+MSI_RENEW_QUEST_DETAIL_MONSTER	Objectives	Monster

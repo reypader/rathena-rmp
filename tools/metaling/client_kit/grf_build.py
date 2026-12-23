@@ -5,7 +5,8 @@ usage: ../.venv/bin/python -I grf_build.py
 
 Steps, in order, on a copy of NEW_GRF_ORIG:
   1. data\\clientinfo.xml: the login server <address> becomes SERVER_ADDRESS (skipped when that setting is empty).
-  2. data\\msgstringtable.csv: the keys in msgstringtable_fill.tsv, blank in the download, get their English text.
+  2. data\\msgstringtable.csv: the keys in msgstringtable_fill.tsv get our text. Each row names the download's text
+     (blank if left out), and the build stops if the download holds something else.
      The .csv is base64 KEY,text; the client reads it, not the .txt copy.
   3. Skill names: out/grf/skillinfolist.lub and skilldescript.lub from `gen_rathena_skills.py build` (run it first).
   4. House spellings (Swordsman, Wootan) in every text file: `gen_spelling_grf.py --install` on the copy.
@@ -47,8 +48,8 @@ def msgstrings(grf):
     for line in open(os.path.join(K, 'msgstringtable_fill.tsv'), encoding='utf-8'):
         if line.startswith('#') or not line.strip():
             continue
-        key, text = line.rstrip('\n').split('\t')
-        fill[key.encode('ascii')] = text.encode('cp949')
+        key, text, *old = line.rstrip('\n').split('\t')
+        fill[key.encode('ascii')] = text.encode('cp949'), (old[0] if old else '').encode('cp949')
     csv = entry(grf, 'data\\msgstringtable.csv')
     lines, done = csv.split(b'\n'), set()
     for i, line in enumerate(lines):
@@ -57,14 +58,15 @@ def msgstrings(grf):
             continue
         key = base64.b64decode(m[1])
         if key in fill:
-            if base64.b64decode(m[2]):
-                raise SystemExit(f'msgstringtable.csv: {key.decode()} is not blank in the download; check msgstringtable_fill.tsv')
-            lines[i] = m[1] + b',' + base64.b64encode(fill[key]) + m[3]
+            text, old = fill[key]
+            if base64.b64decode(m[2]) != old:
+                raise SystemExit(f'msgstringtable.csv: {key.decode()} has other text in the download; check msgstringtable_fill.tsv')
+            lines[i] = m[1] + b',' + base64.b64encode(text) + m[3]
             done.add(key)
     if done != set(fill):
         raise SystemExit(f'msgstringtable.csv: keys not found: {sorted(k.decode() for k in set(fill) - done)}')
     replace(grf, b'data\\msgstringtable.csv', b'\n'.join(lines))
-    print(f'msgstringtable.csv: {len(done)} keys filled')
+    print(f'msgstringtable.csv: {len(done)} keys set')
 
 
 def skills(grf):
