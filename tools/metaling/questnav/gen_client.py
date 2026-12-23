@@ -10,6 +10,7 @@ build_all.sh runs this, then rebuilds (see tools/metaling/client_kit/README.md).
 
 Each guided quest gets extra Description lines, after the original text:
     Talk to: [Imelda] in the north of Port Malaya          (links of one verb share a line)
+    Bring: 20 [Patrol Log], 10,000 zeny                      (item rows, with item tooltip links)
     Requires: ...                                            (req rows)
     Note: ...                                                (note rows)
 The verb is drawn in GUIDE_COLOR; that color also marks the lines as generated, so a rerun first drops the lines an
@@ -101,6 +102,59 @@ def read_rewrites():
     return out
 
 
+_ITEM_NAMES = {}
+
+
+def item_names(root=None):
+    """{item ID: Name} from the renewal item DB (db/re/item_db_*.yml), the names the client shows too."""
+    if not _ITEM_NAMES:
+        import yaml
+        root = root or os.getcwd()
+        for path in sorted(glob.glob(os.path.join(root, 'db', 're', 'item_db_*.yml'))):
+            iid = None
+            for line in open(path, encoding='utf-8'):
+                m = re.match(r'  - Id: (\d+)\s*(#.*)?$', line)
+                if m:
+                    iid = int(m.group(1))
+                elif iid is not None and line.startswith('    Name: '):
+                    _ITEM_NAMES[iid] = str(yaml.safe_load(line[10:]))
+                    iid = None
+    return _ITEM_NAMES
+
+
+def item_problem(r):
+    """What is wrong with an item row (label "<ID> <Name>" or "zeny", text = count), or None."""
+    label, count = r.get('label', ''), r.get('text', '')
+    if not count.isdigit() or int(count) < 1:
+        return f'item row needs a count above 0 in text, not {count!r}'
+    if label == 'zeny':
+        return None
+    if any(ch in label for ch in '[]<>'):
+        return 'label must not contain [ ] < >'
+    m = re.match(r'(\d+) (.+)$', label)
+    if not m:
+        return f'item row label must be "<item ID> <Name>" or "zeny", not {label!r}'
+    name = item_names().get(int(m.group(1)))
+    if name is None:
+        return f'item {m.group(1)} is not in the item DB'
+    if name != m.group(2):
+        return f'item {m.group(1)} is named {name!r} in the item DB, not {m.group(2)!r}'
+    return None
+
+
+def bring_line(items):
+    """The Bring: line of a quest's item rows, in row order."""
+    out = []
+    for r in items:
+        n = f"{int(r['text']):,}"
+        if r['label'] == 'zeny':
+            out.append(f'{n} zeny')
+        else:
+            iid = r['label'].split(' ', 1)[0]
+            out.append(f"{n} <ITEM>[{item_names()[int(iid)]}]<INFO>{iid}</INFO></ITEM>")
+    return f'{GUIDE_COLOR}Bring:{RESET} ' + ', '.join(out)
+
+
 def fix_links(q, lines, fixes, target):
     """The description lines with their wrong links corrected (they may be already, in the last build)."""
     for old, new in fixes:
@@ -130,13 +184,17 @@ def read_guides(paths=None):
             elif a in ('req', 'note'):
                 if not r.get('text'):
                     problems.append(f"{r['where']}: {a} row needs text")
+            elif a == 'item':
+                p = item_problem(r)
+                if p:
+                    problems.append(f"{r['where']}: {p}")
             elif a != 'skip':
                 problems.append(f"{r['where']}: unknown action {a!r}")
             rows.append(r)
     # a quest guided in two files would get its lines twice
     owner = {}
     for r in rows:
-        if r.get('action') in ('link', 'req', 'note'):
+        if r.get('action') in ('link', 'req', 'note', 'item'):
             f = r['where'].split(':')[0]
             if owner.setdefault(r['quest'], f) != f:
                 problems.append(f"{r['where']}: quest {r['quest']} is also guided in {owner[r['quest']]}")
@@ -182,7 +240,7 @@ def guide_lines(rows, hidden_links):
     known = navi_maps()
     by_quest = collections.OrderedDict()
     for r in rows:
-        if r['action'] in ('link', 'req', 'note'):
+        if r['action'] in ('link', 'req', 'note', 'item'):
             by_quest.setdefault(int(r['quest']), []).append(r)
     out = {}
     for q, rs in by_quest.items():
@@ -202,6 +260,9 @@ def guide_lines(rows, hidden_links):
                 shared = i + 1 < len(links) and links[i + 1].get('area') == r.get('area')
                 items.append(item + (' ' + r['area'] if r.get('area') and not shared else ''))
             lines.append(f'{GUIDE_COLOR}{verb}:{RESET} ' + ', '.join(items))
+        bring = [r for r in rs if r['action'] == 'item']
+        if bring:
+            lines.append(bring_line(bring))
         for r in rs:
             if r['action'] in ('req', 'note'):
                 lines.append(f"{GUIDE_COLOR}{'Requires' if r['action'] == 'req' else 'Note'}:{RESET} {r['text']}")
@@ -217,7 +278,7 @@ def main():
         for q, lines in guide_lines(rows, True).items():
             print(q)
             for line in lines:
-                print('   ', re.sub(r'<INFO>[^<]*</INFO>|</?NAVI>|\^[0-9a-fA-F]{6}', '', line))
+                print('   ', re.sub(r'<INFO>[^<]*</INFO>|</?NAVI>|</?ITEM>|\^[0-9a-fA-F]{6}', '', line))
         sys.exit(1 if problems else 0)
     hidden_links = '--no-hidden-links' not in sys.argv
     check = '--check' in sys.argv

@@ -10,12 +10,15 @@ to overwrite an existing guide unless --force is given.
 Columns:
   quest   quest ID
   action  link: add a link to this target; req: add the text as a requirement line; skip: nothing;
+          item: an item the step takes (items.py drafts these), shown on one "Bring:" line with item tooltip links;
           review: undecided (gen_client.py refuses the file while any are left)
   label   link text, the NPC's display name by default
   map, x, y   link target
   area    where it is, in words ("in the north of Port Malaya"); shown after the link
   text    for link rows: the verb in front of the link ("Talk to", "Report to", "Search"); links of one quest
           with the same verb share a line. For req rows: the requirement.
+  For item rows: label is "<item ID> <Name>" with the item DB's Name ("7097 Patrol Log") or "zeny", and text is the
+  count. map, x, y and area stay empty.
   The rest is for the reviewer and ignored: kind, client (linked / no link), title, summary, description, npc,
   invisible, evidence (file:line in the scripts that backs a row the reviewer added or changed).
 """
