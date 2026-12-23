@@ -9944,14 +9944,15 @@ moc_fild18,108,116,0	script	#treasure	844,{
 		input .@input$;
 		getpartymember(getcharid(1));
 		set .@partymembercount,$@partymembercount;
-		if (.@partymembercount > 1) {
+		// metaling: was > 1 (a party of 2); solo players must be able to open it (a party of one)
+		if (.@partymembercount > 0) {
 			if (((.@input$ == "OpenSesame") && (treasure_nd == 9)) || ((.@input$ == "UnlockTreasure") && (treasure_nd == 10))) {
 				mes "^3355FFThe Z Gang must have split";
 				mes "the spell document in two";
-				mes "parts because one person";
-				mes "isn't enough to open this";
-				mes "chest. It's a good thing";
-				mes "you brought a friend.^000000";
+				mes "parts so that no one person";
+				mes "could open this chest.";
+				mes "Good thing you pieced";
+				mes "both halves together.^000000";
 				next;
 				mes "^3355FFYou cast the spell,";
 				mes "the chest opens, and";
@@ -9984,9 +9985,10 @@ moc_fild18,108,116,0	script	#treasure	844,{
 		}
 		else {
 			mes "^3355FFThe treasure chest still";
-			mes "won't open. Then again,";
-			mes "this doesn't seem to be";
-			mes "a one man job...^000000";
+			mes "won't open. It seems to";
+			mes "answer only to a party.";
+			mes "Maybe you should form";
+			mes "one, even by yourself...^000000";
 			close;
 		}
 	}

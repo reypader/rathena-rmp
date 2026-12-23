@@ -954,7 +954,8 @@ moc_fild20,354,183,3	script	Continental Guard#01::MocConGuard	707,3,3,{
 					if (convertpcinfo(.@partymembercid[.@i], CPC_ACCOUNT))
 						.@onlinemembers++;
 				}
-				if ((.@onlinemembers > 1) && (countitem(7826) > 0)) {
+				// metaling: was 2 online party members; solo players must be able to enter (a party of one)
+				if ((.@onlinemembers > 0) && (countitem(7826) > 0)) {
 					mes "[Continental Guard]";
 					mes "......";
 					next;
@@ -967,15 +968,15 @@ moc_fild20,354,183,3	script	Continental Guard#01::MocConGuard	707,3,3,{
 					warp "moc_fild21",38,193;
 					end;
 				}
-				else if ((.@onlinemembers < 2) && (countitem(7826) > 0)) {
+				else if ((.@onlinemembers < 1) && (countitem(7826) > 0)) {
 					mes "[Continental Guard]";
 					mes "Welcome, members of the Continental Guards. I have a special order from Chief Balrog for you, so let me read it for you.";
 					next;
 					mes "[Continental Guard]";
-					mes "'Due to the dangers of this area, I hereby prohibit members of the Continental Guard to investigate the area alone. You must organize a party of at least 2 members to carry out your missions from now on.'";
+					mes "'Due to the dangers of this area, members of the Continental Guard may only investigate the area as a registered party. You must organize a party to carry out your missions from now on.'";
 					next;
 					mes "[Continental Guard]";
-					mes "...You understand that, right? Please go back to the site, and come back in a party of at least 2 members. Thank you.";
+					mes "...You understand that, right? Please go back to the site, and come back in a party. Thank you.";
 					close;
 				}
 				else if (countitem(7826) < 1) {
@@ -1015,7 +1016,7 @@ moc_fild20,354,183,3	script	Continental Guard#01::MocConGuard	707,3,3,{
 		}
 		switch(select("Enter the First Field to Investigate:Enter the Second Field to Investigate:Return to Morocc's Accident Site:Cancel Conversation")) {
 		case 1:
-			if ((.@onlinemembers > 1) && (countitem(7826) > 0)) {
+			if ((.@onlinemembers > 0) && (countitem(7826) > 0)) {	// metaling: was > 1 (2 online party members)
 				mes "[Continental Guard]";
 				mes "......";
 				next;
@@ -1028,15 +1029,15 @@ moc_fild20,354,183,3	script	Continental Guard#01::MocConGuard	707,3,3,{
 				warp "moc_fild21",38,193;
 				end;
 			}
-			else if ((.@onlinemembers < 2) && (countitem(7826) > 0)) {
+			else if ((.@onlinemembers < 1) && (countitem(7826) > 0)) {
 				mes "[Continental Guard]";
 				mes "Welcome, members of the Continental Guards. I have a special order from Chief Balrog for you, so let me read it for you.";
 				next;
 				mes "[Continental Guard]";
-				mes "'Due to the dangers of this area, I hereby prohibit members of the Continental Guard to investigate the area alone. You must organize a party of at least 2 members to carry out your missions from now on.'";
+				mes "'Due to the dangers of this area, members of the Continental Guard may only investigate the area as a registered party. You must organize a party to carry out your missions from now on.'";
 				next;
 				mes "[Continental Guard]";
-				mes "...You understand that, right? Please go back to the site, and come back in a party of at least 2 members. Thank you.";
+				mes "...You understand that, right? Please go back to the site, and come back in a party. Thank you.";
 				close;
 			}
 			else if (countitem(7826) < 1) {
@@ -1048,7 +1049,7 @@ moc_fild20,354,183,3	script	Continental Guard#01::MocConGuard	707,3,3,{
 				close;
 			}
 		case 2:
-			if ((.@onlinemembers > 1) && (countitem(7826) > 0)) {
+			if ((.@onlinemembers > 0) && (countitem(7826) > 0)) {	// metaling: was > 1 (2 online party members)
 				mes "[Continental Guard]";
 				mes "......";
 				next;
@@ -1061,15 +1062,15 @@ moc_fild20,354,183,3	script	Continental Guard#01::MocConGuard	707,3,3,{
 				warp "moc_fild22",38,193;
 				end;
 			}
-			else if ((.@onlinemembers < 2) && (countitem(7826) > 0)) {
+			else if ((.@onlinemembers < 1) && (countitem(7826) > 0)) {
 				mes "[Continental Guard]";
 				mes "Welcome, members of the Continental Guards. I have a special order from Chief Balrog for you, so let me read it for you.";
 				next;
 				mes "[Continental Guard]";
-				mes "'Due to the dangers of this area, I hereby prohibit members of the Continental Guard to investigate the area alone. You must organize a party of at least 2 members to carry out your missions from now on.'";
+				mes "'Due to the dangers of this area, members of the Continental Guard may only investigate the area as a registered party. You must organize a party to carry out your missions from now on.'";
 				next;
 				mes "[Continental Guard]";
-				mes "...So please go back to the site, and come back in a party of at least 2 members. Thank you.";
+				mes "...So please go back to the site, and come back in a party. Thank you.";
 				close;
 			}
 			else if (countitem(7826) < 1) {
