@@ -44,7 +44,7 @@ files go in `work/` (gitignored). The `guides/` files are hand-reviewed and trac
    between branches).
 3. Look for steps the scan can't see: list the `delitem` lines of the guide's scripts that no row's evidence names. The
    scan misses quest IDs from tables or variables (`setarray .@i[0],20,5046,...; changequest .@i[1],...`, `callsub
-   L_Quest,12073`); add those rows by hand. `delitem` far from any quest command is usually crafting or a shop.
+   L_Quest,12073`) and Zeny paid with a variable amount (`Zeny -= .@cost`); add those rows by hand. `delitem` far from any quest command is usually crafting or a shop.
 4. `gen_client.py --validate guides/<guide>.tsv` and read every `Bring:` line, then build and install as in step 4 of
    "One region".
 
