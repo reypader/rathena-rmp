@@ -145,10 +145,18 @@ Body:
     Title: Lope & Euridi - Song of the Abyss # metaling: upstream has "Ropewa & Yuridi"
   - Id: 1116
     Title: Lope & Euridi - Dead Man's Song # metaling: upstream has "Ropewa & Yuridi"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Ring_Of_Lope
   - Id: 1117
     Title: Lope & Euridi - Eternal Promise, Broken Ring # metaling: upstream has "Ropewa & Yuridi"
   - Id: 1118
     Title: Neighborhood Knight - I Need Clues
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Clue_Of_Lope
   - Id: 1119
     Title: Neighborhood Knight - Cooldown
     TimeLimit: 4h
@@ -166,6 +174,13 @@ Body:
     Title: Help the poor cat
   - Id: 1151
     Title: Help the poor cat
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Bad_Can_Sack
+      - Id: 2 # metaling: item counter
+        Count: 30
+        Item: Bad_Can
   - Id: 1152
     Title: Help the poor cat
     TimeLimit: 4h
@@ -192,24 +207,40 @@ Body:
     Title: Rumor, Time and Legend
   - Id: 1180
     Title: Get Rid of Bakonawa
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 2
+        Item: Lost_Belongings
     Drops:
       - Mob: TIYANAK
         Item: Lost_Belongings
         Rate: 3000
   - Id: 1181
     Title: Get Rid of Bakonawa
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 7
+        Item: Lost_Belongings
     Drops:
       - Mob: TIYANAK
         Item: Lost_Belongings
         Rate: 3000
   - Id: 1182
     Title: Get Rid of Bakonawa
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Lost_Belongings
     Drops:
       - Mob: TIYANAK
         Item: Lost_Belongings
         Rate: 3000
   - Id: 1183
     Title: Get Rid of Bakonawa
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Lost_Belongings
     Drops:
       - Mob: TIYANAK
         Item: Lost_Belongings
@@ -345,10 +376,18 @@ Body:
     Title: Cursed Swordsman # metaling: upstream has "Swordman"
   - Id: 1264
     Title: Flaming Basin and Doom Prayers
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 15
+        Item: BurningFeather
   - Id: 1265
     Title: Flaming Basin and Doom Prayers
   - Id: 1266
     Title: Flaming Basin and Doom Prayers
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: PatrolLog
     Drops:
       - Mob: FIRE_SAND_MAN
         Item: PatrolLog
@@ -367,14 +406,29 @@ Body:
         Count: 20
   - Id: 1270
     Title: Flaming Basin and Doom Prayers
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 40
+        Item: Stone_Of_Blessing
   - Id: 1271
     Title: Flaming Basin and Doom Prayers
   - Id: 1272
     Title: Flaming Basin and Doom Prayers
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Monster_Blood
   - Id: 1273
     Title: Flaming Basin and Doom Prayers
   - Id: 1274
     Title: Flaming Basin and Doom Prayers
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: ToothOfFlameGolem
+      - Id: 2 # metaling: item counter
+        Count: 30
+        Item: ToothOfFlameFrilldora
   - Id: 1275
     Title: Flaming Basin and Doom Prayers
   - Id: 1297
@@ -447,20 +501,44 @@ Body:
     Title: Job Change to Blacksmith
   - Id: 2008
     Title: Job Change to Blacksmith
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Arc_Wand
   - Id: 2009
     Title: Job Change to Blacksmith
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Gladius
   - Id: 2010
     Title: Job Change to Blacksmith
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Tsurugi
   - Id: 2011
     Title: Job Change to Blacksmith
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Arbalest
   - Id: 2012
     Title: Job Change to Blacksmith
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Ring_Pommel_Saber
   - Id: 2013
     Title: Job Change to Blacksmith
   - Id: 2014
     Title: Job Change to Blacksmith
   - Id: 2015
     Title: Job Change to Blacksmith
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Hammer_Of_Blacksmith
   - Id: 2016
     Title: Job Change to Blacksmith
   - Id: 2017
@@ -487,10 +565,22 @@ Body:
     Title: Job Change to Rogue
   - Id: 2028
     Title: Job Change to Alchemist
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 7
+        Item: Berserk_Potion
   - Id: 2029
     Title: Job Change to Alchemist
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 100
+        Item: Portable_Furnace
   - Id: 2030
     Title: Job Change to Alchemist
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 7500
+        Item: Fire_Arrow
   - Id: 2031
     Title: Job Change to Alchemist
   - Id: 2032
@@ -507,6 +597,13 @@ Body:
     Title: Job Change to Alchemist
   - Id: 2038
     Title: Job Change to Alchemist
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Portable_Furnace
+      - Id: 2 # metaling: item counter
+        Count: 5
+        Item: Coal
   - Id: 2039
     Title: Job Change to Alchemist
   - Id: 2040
@@ -517,8 +614,28 @@ Body:
     Title: Job Change to Sage
   - Id: 2043
     Title: Job Change to Sage
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 50
+        Item: Feather_Of_Birds
+      - Id: 2 # metaling: item counter
+        Count: 50
+        Item: Fluff
+      - Id: 3 # metaling: item counter
+        Count: 25
+        Item: Iron_Ore
   - Id: 2044
     Title: Job Change to Sage
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 50
+        Item: Clover
+      - Id: 2 # metaling: item counter
+        Count: 50
+        Item: Feather
+      - Id: 3 # metaling: item counter
+        Count: 25
+        Item: Chinese_Ink
   - Id: 2045
     Title: Job Change to Sage
   - Id: 2046
@@ -551,10 +668,28 @@ Body:
     Title: Job Change to Sage
   - Id: 2060
     Title: Job Change to Sage
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Stone
   - Id: 2061
     Title: Job Change to Sage
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 50
+        Item: Crystal_Arrow
+      - Id: 2 # metaling: item counter
+        Count: 50
+        Item: Stone_Arrow
+      - Id: 3 # metaling: item counter
+        Count: 50
+        Item: Arrow_Of_Wind
   - Id: 2062
     Title: Job Change to Sage
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Holy_Water
   - Id: 2063
     Title: The Crow of the Fate - 1
   - Id: 2064
@@ -585,6 +720,10 @@ Body:
     Title: Cursed Property
   - Id: 2076
     Title: Cursed Property
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 100
+        Item: Apple
   - Id: 2077
     Title: Cursed Property
   - Id: 2078
@@ -603,6 +742,10 @@ Body:
     Title: The past went wrong
   - Id: 2085
     Title: The past went wrong
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Picture_Letter
   - Id: 2086
     Title: The Enterprise
   - Id: 2087
@@ -613,12 +756,27 @@ Body:
     Title: The Enterprise
   - Id: 2090
     Title: The Enterprise
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Glass_Bead
   - Id: 2091
     Title: The Enterprise
   - Id: 2092
     Title: The Enterprise
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Holy_Water
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Bunch_Of_Flowers
   - Id: 2093
     Title: The Enterprise
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Worn_Out_Pendant
   - Id: 2094
     Title: The Enterprise
   - Id: 2095
@@ -629,14 +787,39 @@ Body:
     Title: A Mage in the Ice Dungeon
   - Id: 2111
     Title: A Mage in the Ice Dungeon
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Hammer
+      - Id: 2 # metaling: item counter
+        Count: 5
+        Item: Rough_Wind
+      - Id: 3 # metaling: item counter
+        Count: 1
+        Item: Scroll
   - Id: 2112
     Title: A Mage in the Ice Dungeon
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Hammer_Of_Wind
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Magic_Necklace
   - Id: 2113
     Title: A Mage in the Ice Dungeon
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Magic_Necklace_
   - Id: 2114
     Title: Thor Volcano base camp
   - Id: 2115
     Title: Thor Volcano base camp
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: File01
   - Id: 2116
     Title: Thor Volcano base camp
   - Id: 2117
@@ -649,6 +832,10 @@ Body:
     Title: Thor Volcano base camp
   - Id: 2121
     Title: Thor Volcano base camp
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: File01
   - Id: 2122
     Title: Thor Volcano base camp
   - Id: 2123
@@ -681,10 +868,22 @@ Body:
     Title: For Arunafeltz
   - Id: 2137
     Title: For Arunafeltz
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: File02
   - Id: 2138
     Title: For Arunafeltz
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Red_Jewel
   - Id: 2139
     Title: For Arunafeltz
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: File02
   - Id: 2140
     Title: For Arunafeltz
   - Id: 2141
@@ -733,19 +932,39 @@ Body:
     Title: Finding a Tree Giant
   - Id: 2179
     Title: Dr. Lifeguard's request
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Rough_Mineral
   - Id: 2180
     Title: Dr. Lifeguard's request
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Rough_Mineral
   - Id: 2181
     Title: Dr. Lifeguard's request
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Rough_Mineral
   - Id: 2182
     Title: Rough Minerals
     TimeLimit: +18h
   - Id: 2183
     Title: Flower of Alfheim
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Flower_Of_Alfheim
   - Id: 2184
     Title: Flower of Alfheim
   - Id: 2185
     Title: Spirit of Alfheim
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Spirit_Of_Alfheim
   - Id: 2186
     Title: Helping Grenouille
     TimeLimit: +18h
@@ -854,10 +1073,18 @@ Body:
     Title: Secret in the Woods
   - Id: 2272
     Title: Secret in the Woods
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Green_Potion
   - Id: 2273
     Title: Secret in the Woods
   - Id: 2274
     Title: Secret in the Woods
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Collected_Sample
   - Id: 2275
     Title: Secret in the Woods
   - Id: 2276
@@ -917,6 +1144,13 @@ Body:
     Title: Job Change to Bard
   - Id: 3002
     Title: Job Change to Bard
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Chinese_Ink
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Sticky_Mucus
   - Id: 3003
     Title: Job Change to Bard
   - Id: 3004
@@ -937,6 +1171,10 @@ Body:
     Title: Job Change to Crusader
   - Id: 3013
     Title: Job Change to Crusader
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Holy_Water
   - Id: 3014
     Title: Job Change to Crusader
   - Id: 3015
@@ -947,16 +1185,76 @@ Body:
     Title: Job Change to Monk
   - Id: 3018
     Title: Job Change to Monk
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Yoyo_Tail
+      - Id: 2 # metaling: item counter
+        Count: 5
+        Item: Iron_Ore
+      - Id: 3 # metaling: item counter
+        Count: 3
+        Item: Blue_Herb
   - Id: 3019
     Title: Job Change to Monk
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Stem
+      - Id: 2 # metaling: item counter
+        Count: 5
+        Item: Jellopy
+      - Id: 3 # metaling: item counter
+        Count: 10
+        Item: Worm_Peelings
   - Id: 3020
     Title: Job Change to Monk
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Solid_Shell
+      - Id: 2 # metaling: item counter
+        Count: 20
+        Item: Shell
+      - Id: 3 # metaling: item counter
+        Count: 5
+        Item: Zargon
   - Id: 3021
     Title: Job Change to Monk
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Cyfar
+      - Id: 2 # metaling: item counter
+        Count: 10
+        Item: White_Herb
+      - Id: 3 # metaling: item counter
+        Count: 10
+        Item: Yellow_Herb
   - Id: 3022
     Title: Job Change to Monk
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Tooth_Of_Bat
+      - Id: 2 # metaling: item counter
+        Count: 5
+        Item: Bear's_Foot
+      - Id: 3 # metaling: item counter
+        Count: 20
+        Item: Poison_Spore
   - Id: 3023
     Title: Job Change to Monk
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Porcupine_Spike
+      - Id: 2 # metaling: item counter
+        Count: 20
+        Item: Spiderweb
+      - Id: 3 # metaling: item counter
+        Count: 10
+        Item: Short_Leg
   - Id: 3024
     Title: Job Change to Monk
   - Id: 3025
@@ -994,14 +1292,26 @@ Body:
     Title: Resurrection of Satan Morocc - 1
   - Id: 3051
     Title: Resurrection of Satan Morocc - 2
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Live_Coal
   - Id: 3052
     Title: Resurrection of Satan Morocc - 3
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 50
+        Item: Ice_Heart
   - Id: 3053
     Title: Resurrection of Satan Morocc - 4
   - Id: 3054
     Title: Resurrection of Satan Morocc - 5
   - Id: 3055
     Title: Resurrection of Satan Morocc - 6
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Morroc_Skin
   - Id: 3056
     Title: Resurrection of Satan Morocc - 7
   - Id: 3060
@@ -1012,6 +1322,10 @@ Body:
     Title: Kids in Veins - Find the Locksmith!
   - Id: 3063
     Title: Kids in Veins - Mr. Lockenlock?
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Yellow_Potion
   - Id: 3064
     Title: Kids in Veins - Organic Chamelepu Soap
   - Id: 3065
@@ -1093,6 +1407,10 @@ Body:
     Title: Consolidating Heavy Debt - Let's Run the Magic Dryer
   - Id: 3109
     Title: Consolidating Heavy Debt - Restoring the Bond of Debt
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Debt_Note
   - Id: 3110
     Title: Stolen Diamond - Tracking the Diamond
   - Id: 3111
@@ -1111,12 +1429,20 @@ Body:
     Title: Stolen Diamond - Odd Switches
   - Id: 3118
     Title: Stolen Diamond - Diamond Found!
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Diamond_Of_Ruin
   - Id: 3119
     Title: Z Gang Wanted - Wanted Notice
   - Id: 3120
     Title: Z Gang Wanted - About Z Gang
   - Id: 3121
     Title: Z Gang Wanted - Valdes's Favor
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Int_Dish04
   - Id: 3122
     Title: Z Gang Wanted - Information from Valdes
   - Id: 3123
@@ -1143,6 +1469,10 @@ Body:
     Title: Z Gang Wanted - Agit Found!
   - Id: 3134
     Title: Z Gang Wanted - Clean Sweep of Z Gang
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Forbidden_Secret_Art
   - Id: 3135
     Title: Nidhoggur's Nest
     TimeLimit: 3d 4h
@@ -1209,6 +1539,9 @@ Body:
     Targets:
       - Mob: MUMMY
         Count: 30
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Rotten_Bandage
   - Id: 3251
     Title: Request - An alligator of Counterattack
     Targets:
@@ -1223,6 +1556,13 @@ Body:
     Title: Request - Missing occult mania
   - Id: 3254
     Title: Request - A country wants you
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Fine_Sand
+      - Id: 2 # metaling: item counter
+        Count: 30
+        Item: Grit
   - Id: 3255
     Title: Request - A wild boar subjugate operation
     Targets:
@@ -1230,6 +1570,10 @@ Body:
         Count: 30
   - Id: 3256
     Title: Request - Ready for waiting summer
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Sticky_Webfoot
   - Id: 3257
     Title: Request - A grudge of women
     Targets:
@@ -1237,11 +1581,18 @@ Body:
         Count: 30
   - Id: 3258
     Title: Request - A material of delicacy
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 40
+        Item: Great_Leaf
   - Id: 3259
     Title: Request - A agony of a doll master
     Targets:
       - Mob: MARIONETTE
         Count: 30
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Golden_Hair
   - Id: 3260
     Title: Request - Tiresome flies
     Targets:
@@ -1254,8 +1605,19 @@ Body:
         Count: 30
   - Id: 3262
     Title: Request - Queer hobby
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 40
+        Item: Blossom_Of_Maneater
   - Id: 3263
     Title: Request - A mallet of goblin
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Dokkaebi_Horn
+      - Id: 2 # metaling: item counter
+        Count: 30
+        Item: Wooden_Block
   - Id: 3265
     Title: Request - Missing occult mania
   - Id: 3331
@@ -1295,11 +1657,19 @@ Body:
     Title: Removing Biomagnetic Jamming Chips
   - Id: 3390
     Title: Eorpa, The Manager of the Second Power Plant
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: GAMJammingChip
   - Id: 3391
     Title: Illusion Sprinkled Potato Chips - Standby
     TimeLimit: 4h
   - Id: 3392
     Title: Plated Chip Spread by Illusion
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: GAMJammingChip
   - Id: 3400
     Title: Insect Monster Hunt - Standby
     TimeLimit: 4h
@@ -1316,6 +1686,10 @@ Body:
     Title: The Fishing Rod of the Missing Person
   - Id: 3408
     Title: Procurement of Abyssal Essence
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: E_Abyss1
   - Id: 3409
     Title: Vortex leading to the Deep Sea
   - Id: 3410
@@ -1331,8 +1705,16 @@ Body:
         Count: 10
   - Id: 3412
     Title: Collect Abyssal Essence
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: E_Abyss1
   - Id: 3413
     Title: Collect Abyssal Essence - Daily
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: E_Abyss1
   - Id: 3414
     Title: Collect Abyssal Essence - Standby
     TimeLimit: 4h
@@ -1645,18 +2027,88 @@ Body:
     Title: Job Change to Hunter
   - Id: 4002
     Title: Job Change to Hunter
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Insect_Feeler
+      - Id: 2 # metaling: item counter
+        Count: 5
+        Item: Wooden_Block
+      - Id: 3 # metaling: item counter
+        Count: 3
+        Item: White_Herb
   - Id: 4003
     Title: Job Change to Hunter
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Bill_Of_Birds
+      - Id: 2 # metaling: item counter
+        Count: 5
+        Item: Skel_Bone
+      - Id: 3 # metaling: item counter
+        Count: 3
+        Item: Green_Herb
   - Id: 4004
     Title: Job Change to Hunter
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Colorful_Shell
+      - Id: 2 # metaling: item counter
+        Count: 3
+        Item: Animal's_Skin
+      - Id: 3 # metaling: item counter
+        Count: 5
+        Item: Red_Herb
   - Id: 4005
     Title: Job Change to Hunter
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Horn
+      - Id: 2 # metaling: item counter
+        Count: 3
+        Item: Poison_Spore
+      - Id: 3 # metaling: item counter
+        Count: 10
+        Item: Fluff
   - Id: 4006
     Title: Job Change to Hunter
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 9
+        Item: Shell
+      - Id: 2 # metaling: item counter
+        Count: 9
+        Item: Worm_Peelings
+      - Id: 3 # metaling: item counter
+        Count: 9
+        Item: Yellow_Herb
   - Id: 4007
     Title: Job Change to Hunter
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Tooth_Of_Bat
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Sticky_Mucus
+      - Id: 3 # metaling: item counter
+        Count: 1
+        Item: Bear's_Foot
   - Id: 4008
     Title: Job Change to Hunter
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 2
+        Item: Porcupine_Spike
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Yoyo_Tail
+      - Id: 3 # metaling: item counter
+        Count: 1
+        Item: Acorn
   - Id: 4009
     Title: Job Change to Hunter
   - Id: 4010
@@ -1667,6 +2119,10 @@ Body:
     Title: Job Change to Hunter
   - Id: 4013
     Title: Job Change to Hunter
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Penetration
   - Id: 4133
     Title: Iara
     Targets: # metaling: item counters
@@ -1958,6 +2414,10 @@ Body:
     TimeLimit: 4h
   - Id: 4254
     Title: Fairy with a stomache
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Green_Herb
   - Id: 4255
     Title: Revenge!
     Targets:
@@ -1965,6 +2425,16 @@ Body:
         Count: 20
   - Id: 4256
     Title: An accomplice?
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Pile_Of_Acorn
+      - Id: 2 # metaling: item counter
+        Count: 10
+        Item: Worn_Out_Page
+      - Id: 3 # metaling: item counter
+        Count: 10
+        Item: Mould_Powder
   - Id: 4257
     Title: Conspiracy
   - Id: 4258
@@ -1975,12 +2445,31 @@ Body:
     Title: Bee
   - Id: 4261
     Title: Counterattack (1)
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Stem
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Green_Herb
   - Id: 4262
     Title: Counterattack (2)
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Weeds
   - Id: 4263
     Title: Counteroffensive (1)
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 2
+        Item: Rat_Tail
   - Id: 4264
     Title: Counteroffensive (2)
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Tiny_Mouse_Tail
   - Id: 4265
     Title: Bookshelf use
   - Id: 4266
@@ -2090,6 +2579,10 @@ Body:
     Title: Extermination Crisis
   - Id: 5000
     Title: The Crow of the Fate - 7
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 100
+        Item: Spawn
   - Id: 5001
     Title: King Froggie VII's revenge
     Targets:
@@ -2097,8 +2590,16 @@ Body:
         Count: 50
   - Id: 5002
     Title: The hero of the frogs
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 100
+        Item: Posionous_Canine
   - Id: 5003
     Title: Frog Hiding Skill
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 50
+        Item: Scales_Shell
   - Id: 5004
     Title: Food Shortage
     Targets:
@@ -2269,6 +2770,10 @@ Body:
         Count: 15
   - Id: 5057
     Title: Local Rising - Ready the Festival
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Festival_Mask
   - Id: 5058
     Title: The mood of the players-(1)
   - Id: 5059
@@ -2538,6 +3043,10 @@ Body:
     Title: Enchant tutorial (1)
   - Id: 5158
     Title: Enchant tutorial (2)
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Cotton_Shirt
   - Id: 5159
     Title: Enchant tutorial (3)
   - Id: 5161
@@ -2727,8 +3236,16 @@ Body:
     Title: Gerev's Request
   - Id: 5316
     Title: Seiden's Request
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Stone
   - Id: 5317
     Title: Piffs's Request
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Collected_Herb
   - Id: 5318
     Title: Come Back Tomorrow
     TimeLimit: 4h
@@ -2773,6 +3290,10 @@ Body:
     TimeLimit: +22h
   - Id: 5359
     Title: Grape Harvest
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Fresh_Grape
   - Id: 5360
     Title: Grape Delivery
   - Id: 5361
@@ -2926,13 +3447,25 @@ Body:
     Title: "[Complete] Restricted Sector"
   - Id: 5425
     Title: To My Beloved Fellow
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Prisoner_Letter
   - Id: 5426
     Title: "[Standby] To My Beloved Fellow"
     TimeLimit: 4h
   - Id: 5427
     Title: "[Repeat] To My Beloved Fellow"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Prisoner_Letter
   - Id: 5428
     Title: Lowly Standards
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Red_Eyes
     Drops:
       - Mob: WATCHER
         Item: Red_Eyes
@@ -2942,6 +3475,10 @@ Body:
     TimeLimit: 4h
   - Id: 5430
     Title: "[Repeat] Lowly Standards"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Red_Eyes
     Drops:
       - Mob: WATCHER
         Item: Red_Eyes
@@ -2959,13 +3496,25 @@ Body:
     Title: "[Repeat] Cleaning is complete"
   - Id: 5436
     Title: Finding Lights
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Bright_Lights
   - Id: 5437
     Title: "[Standby] Finding Lights"
     TimeLimit: 4h
   - Id: 5438
     Title: "[Repeat]Finding Lights"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Bright_Lights
   - Id: 5439
     Title: Refreshing Prison Life
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Desiccant
     Drops:
       - Mob: FROZENWOLF
         Item: Desiccant
@@ -2975,6 +3524,10 @@ Body:
     TimeLimit: 4h
   - Id: 5441
     Title: "[Repeat] Refreshing Prison Life"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Desiccant
     Drops:
       - Mob: FROZENWOLF
         Item: Desiccant
@@ -2988,6 +3541,10 @@ Body:
     Title: "[Repeat] Suppressing Darkness"
   - Id: 5445
     Title: Bothersome Little Thing
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Sandpaper
     Drops:
       - Mob: TAFFY
         Item: Sandpaper
@@ -2997,6 +3554,10 @@ Body:
     TimeLimit: 4h
   - Id: 5447
     Title: "[Repeat] Bothersome Little Thing"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Sandpaper
     Drops:
       - Mob: TAFFY
         Item: Sandpaper
@@ -3060,20 +3621,50 @@ Body:
     Title: Headache
   - Id: 5729
     Title: To Einbech
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Flame_Heart
   - Id: 5730
     Title: Things that can destroy the device
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Mistic_Frozen
   - Id: 5731
     Title: Clana Namieri
   - Id: 5732
     Title: To Lighthalzen
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Mistic_Frozen
+      - Id: 2 # metaling: item counter
+        Count: 3
+        Item: Rough_Wind
   - Id: 5733
     Title: Clana Namieri
   - Id: 5734
     Title: Core materials are always a problem
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Star_Crumb
   - Id: 5735
     Title: To Yuno
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Great_Nature
   - Id: 5736
     Title: To Einbroch
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Great_Nature
+      - Id: 2 # metaling: item counter
+        Count: 3
+        Item: Flame_Heart
   - Id: 5737
     Title: Clana Namieri
   - Id: 5739
@@ -3314,12 +3905,28 @@ Body:
     TimeLimit: 4h
   - Id: 5938
     Title: "[Daily] Half Flower Gathering"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Ep18_Half_Flower
   - Id: 5939
     Title: "[Daily] Half Flower Gathering"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Ep18_Half_Flower
   - Id: 5940
     Title: "[Daily] Half Flower Gathering"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Ep18_Half_Flower
   - Id: 5941
     Title: "[Daily] Half Flower Gathering"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Ep18_Half_Flower
   - Id: 5942
     Title: Flower Room Opening Ceremony
   - Id: 6000
@@ -3330,6 +3937,16 @@ Body:
     Title: Job Change to Taekwon
   - Id: 6005
     Title: Job Change to Soul-Linker
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Crystal_Jewel__
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Immortal_Heart
+      - Id: 3 # metaling: item counter
+        Count: 1
+        Item: Witherless_Rose
   - Id: 6006
     Title: Job Change to Soul-Linker
   - Id: 6007
@@ -3338,14 +3955,35 @@ Body:
     Title: Job Change to Soul-Linker
   - Id: 6010
     Title: Job Change to Super Novice
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Sticky_Mucus
+      - Id: 2 # metaling: item counter
+        Count: 30
+        Item: Resin
   - Id: 6015
     Title: A favor from Cougar
   - Id: 6016
     Title: A favor from a Suspicious Man
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Phracon
+      - Id: 2 # metaling: item counter
+        Count: 5
+        Item: Cyfar
   - Id: 6017
     Title: Red Leopard Joe's Reply
   - Id: 6018
     Title: Cougar's Madness
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Cyfar
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Phracon
   - Id: 6020
     Title: Master Miller's Letter
   - Id: 6021
@@ -3354,6 +3992,10 @@ Body:
     Title: Making a voucher
   - Id: 6023
     Title: Wise Bull Horn's Favor
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Milk
   - Id: 6024
     Title: Job Change to Gunslinger!
   - Id: 6025
@@ -3387,6 +4029,13 @@ Body:
     Title: Warrior of the Sun, the Moon, and the Stars - the Altar
   - Id: 7010
     Title: Warrior of the Sun, the Moon, and the Stars - Stars?
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Star_Crumb
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Sparkling_Dust
   - Id: 7011
     Title: Warrior of the Sun, the Moon, and the Stars
   - Id: 7012
@@ -3403,6 +4052,13 @@ Body:
     Title: Pursuing Rayan Moore
   - Id: 7018
     Title: Pursuing Rayan Moore
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Morocc_Tracing_Log
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Crystal_Of_Feardoom
   - Id: 7019
     Title: Pursuing Rayan Moore
   - Id: 7020
@@ -3443,22 +4099,66 @@ Body:
     Title: Case closed?
   - Id: 7038
     Title: Passion for Baked Sweet Potatoes
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Sweet_Potato
+      - Id: 2 # metaling: item counter
+        Count: 30
+        Item: Log
   - Id: 7039
     Title: Dodging the conversation
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 2
+        Item: Nice_Sweet_Potato
   - Id: 7040
     Title: Dodging the conversation
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 2
+        Item: Nice_Sweet_Potato
   - Id: 7041
     Title: Politics is for the Politicians
   - Id: 7042
     Title: Part-time Job - Tatacho's feed
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 50
+        Item: Delicious_Fish
   - Id: 7043
     Title: Part-time Job - Cornus's feed
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Great_Leaf
+      - Id: 2 # metaling: item counter
+        Count: 30
+        Item: Browny_Root
   - Id: 7044
     Title: Part-time Job - Hillslion's feed1 # metaling: upstream has "Hillthrion"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Monster's_Feed
+      - Id: 2 # metaling: item counter
+        Count: 30
+        Item: Pet_Food
   - Id: 7045
     Title: Part-time Job - Hillslion's feed2 # metaling: upstream has "Hillthrion"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 50
+        Item: Meat
+      - Id: 2 # metaling: item counter
+        Count: 30
+        Item: Pet_Food
   - Id: 7046
     Title: Part-time Job - warm rugs
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Fur
   - Id: 7047
     Title: Part-time Job - Let's call it a day!
     TimeLimit: +5h
@@ -3502,12 +4202,23 @@ Body:
     Title: Messenger - Terra's Whereabouts
   - Id: 7064
     Title: Messenger - Terra's Whereabouts
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 6
+        Item: Yggdrasilberry
   - Id: 7065
     Title: Messenger - Terra's Whereabouts
   - Id: 7066
     Title: Messenger - Prove the Truth
   - Id: 7067
     Title: Messenger - Prove the Truth
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Shaggy_Muffler
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Bradium_Fragments
   - Id: 7068
     Title: Messenger - Prove the Truth
   - Id: 7069
@@ -3536,16 +4247,31 @@ Body:
         Count: 1
   - Id: 7077
     Title: Collecting Dragon Eggs
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Egg_Of_Draco
   - Id: 7078
     Title: Collecting Dragon Eggs
     TimeLimit: 4h
   - Id: 7079
     Title: Finding Refined Bradium
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Purified_Bradium
   - Id: 7080
     Title: Finding Refined Bradium
     TimeLimit: 4h
   - Id: 7081
     Title: Helping the Laphine Craftsman
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 15
+        Item: Fluorescent_Liquid
+      - Id: 2 # metaling: item counter
+        Count: 15
+        Item: Crystalized_Teardrop
   - Id: 7082
     Title: Helping the Laphine Craftsman
     TimeLimit: 4h
@@ -3594,6 +4320,10 @@ Body:
     TimeLimit: +3h
   - Id: 7108
     Title: Special task of an assassin guild  7
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Key_Of_The_Mansion
   - Id: 7109
     Title: Special task of an assassin guild  8
   - Id: 7110
@@ -3811,8 +4541,22 @@ Body:
     Title: A young guy in Lighthalzen
   - Id: 7178
     Title: Destination of Deception, Delusion and Gaiety
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Cheat_Key
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Virtual_Key
+      - Id: 3 # metaling: item counter
+        Count: 1
+        Item: Mirth_Key
   - Id: 7179
     Title: Vicente, you dare!
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Master_Brush
   - Id: 7180
     Title: Message from Doomk
   - Id: 7181
@@ -3837,6 +4581,10 @@ Body:
     Title: Information Gathering - at the Guards
   - Id: 7191
     Title: Shay's designation - BK
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 2
+        Item: Sapa_Feat_Cert
   - Id: 7192
     Title: BK's Information
   - Id: 7193
@@ -3849,30 +4597,76 @@ Body:
     Title: What's this suspicious magic power?
   - Id: 7197
     Title: Proofs Of Sapha's Honor? # metaling: upstream has "Sapha Certifications?"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Sapa_Feat_Cert
   - Id: 7198
     Title: Audience with Ahat
   - Id: 7199
     Title: Secret Order from Ahat
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Solid_Bloodstain
+      - Id: 2 # metaling: item counter
+        Count: 10
+        Item: Frozen_Skin_Piece
+      - Id: 3 # metaling: item counter
+        Count: 10
+        Item: Suspicious_Magic_Stone
   - Id: 7200
     Title: Cheshire's call
     TimeLimit: 4h
   - Id: 7201
     Title: Removing traces
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Solid_Bloodstain
+      - Id: 2 # metaling: item counter
+        Count: 10
+        Item: Frozen_Skin_Piece
+      - Id: 3 # metaling: item counter
+        Count: 10
+        Item: Suspicious_Magic_Stone
   - Id: 7202
     Title: Secret order from Doha - Collect proof
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Solid_Bloodstain
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Frozen_Skin_Piece
+      - Id: 3 # metaling: item counter
+        Count: 1
+        Item: Suspicious_Magic_Stone
   - Id: 7203
     Title: Secret order from Doha - Final Report
   - Id: 7206
     Title: New Day for Cheshire
   - Id: 7207
     Title: Cheshire's Box
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Bradium_Box
   - Id: 7208
     Title: Wait for Cheshire?
     TimeLimit: 4h
   - Id: 7209
     Title: Forget the box.
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Purified_Bradium
   - Id: 7210
     Title: Daily delivery
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Bradium_Box
   - Id: 7211
     Title: Misty Forest Labyrinth Exploration
     TimeLimit: +2h30mn
@@ -3894,6 +4688,13 @@ Body:
         Count: 10
   - Id: 7217
     Title: "Paradise Advanced: Romeo Hunt 3"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Shoulder_Protection
+      - Id: 2 # metaling: item counter
+        Count: 7
+        Item: Sharp_Leaf
   - Id: 7218
     Title: "Paradise Advanced: Romeo Complete"
   - Id: 7219
@@ -3966,8 +4767,19 @@ Body:
     Title: "Paradise Advanced: Margaret Complete"
   - Id: 7238
     Title: Toren's Errands (Easy)
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Iron_Ore
+      - Id: 2 # metaling: item counter
+        Count: 10
+        Item: Iron
   - Id: 7239
     Title: Toren's Errands (Normal)
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Old_Steel_Plate
   - Id: 7240
     Title: Strengthening Equipment
   - Id: 7241
@@ -3977,12 +4789,24 @@ Body:
     Title: Play with the baby cat
   - Id: 7243
     Title: Nyadventure-Duruduru Compass
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Bravery_Card_A
   - Id: 7244
     Title: Nyadventure-Duruduru Race
     TimeLimit: +3mn
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Bravery_Card_A
   - Id: 7245
     Title: Nyadventure-Duruduru Race
     TimeLimit: +3mn
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Bravery_Card_A
   - Id: 7246
     Title: Nyadventure-I'm coming now.
   - Id: 7247
@@ -3992,6 +4816,10 @@ Body:
     TimeLimit: 4h
   - Id: 7250
     Title: Nyadventure-Hidden Treasure?
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 6
+        Item: Picture_Piece
   - Id: 7251
     Title: Nyadventure-The First piece of Painting
   - Id: 7252
@@ -4011,6 +4839,10 @@ Body:
     Title: Nyadventure-Painting completed
   - Id: 7259
     Title: Gift from the Mew Bravery Team
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 6
+        Item: Picture_Piece
   - Id: 7260
     Title: The origin of Bugs
   - Id: 7261
@@ -4025,6 +4857,13 @@ Body:
     Title: Rage of Chef Nyas
   - Id: 7266
     Title: Declaration of Chef Nyas
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Grain
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Plain_Sauce
   - Id: 7267
     Title: Appointed time with Cleanyang
     TimeLimit: 4h
@@ -4186,6 +5025,13 @@ Body:
     Title: Cautious Village
   - Id: 7351
     Title: Better than My Old Button
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 6
+        Item: Blue_Gemstone
+      - Id: 2 # metaling: item counter
+        Count: 6
+        Item: Holy_Water
   - Id: 7352
     Title: Sailor Wants a Button
   - Id: 7353
@@ -4216,21 +5062,55 @@ Body:
     Title: Better than My Old Button-2
   - Id: 7366
     Title: Traditional Spiritual Protection and Impudent Girl-1
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 6
+        Item: Sharp_Bamboo
+      - Id: 2 # metaling: item counter
+        Count: 6
+        Item: Salt_Bag
+      - Id: 3 # metaling: item counter
+        Count: 6
+        Item: Silver_Cross
   - Id: 7367
     Title: Traditional Spiritual Protection and Impudent Girl-2
     TimeLimit: +10mn
   - Id: 7368
     Title: Deliver Spiritual Protection-Pedro
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Soul_Protection
   - Id: 7369
     Title: Deliver Spiritual Protection-Nardo
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Soul_Protection
   - Id: 7370
     Title: Deliver Spiritual Protection-Pandoi
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Soul_Protection
   - Id: 7371
     Title: Deliver Spiritual Protection-Woeon
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Soul_Protection
   - Id: 7372
     Title: Deliver Spiritual Protection-Talah
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Soul_Protection
   - Id: 7373
     Title: Deliver Spiritual Protection-Romel
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Soul_Protection
   - Id: 7374
     Title: Love and Spiritual Protection for All
   - Id: 7375
@@ -4238,8 +5118,16 @@ Body:
     TimeLimit: 4h
   - Id: 7376
     Title: Old Man and Cast Iron Cauldron-1 # metaling: upstream has "Cast-Iron Caldron"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Cast_Iron_Caldron
   - Id: 7377
     Title: Old Man and Cast Iron Cauldron-2 # metaling: upstream has "Cast-Iron Caldron"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Soul_Protection
   - Id: 7378
     Title: Old Man and Cast Iron Cauldron-Regular Trades # metaling: upstream has "Cast-Iron Caldron"
     TimeLimit: 4h
@@ -4247,6 +5135,16 @@ Body:
     Title: Peace Preacher
   - Id: 7380
     Title: To Smith a Traditional Spiritual Protection
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 6
+        Item: Sharp_Bamboo
+      - Id: 2 # metaling: item counter
+        Count: 6
+        Item: Salt_Bag
+      - Id: 3 # metaling: item counter
+        Count: 6
+        Item: Silver_Cross
   - Id: 7381
     Title: High Demand on Spiritual Protection Material
     TimeLimit: 4h
@@ -4264,6 +5162,10 @@ Body:
     Title: Deliver to Romel
   - Id: 7388
     Title: Maries's Child
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Insideout_Shirt
   - Id: 7389
     Title: Give the Shirt to Maries's Child
   - Id: 7390
@@ -4271,6 +5173,10 @@ Body:
     TimeLimit: 4h
   - Id: 7391
     Title: Jejeling and Jejellopy
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Jejellopy
     Drops:
       - Mob: JEJELING
         Item: Jejellopy
@@ -4285,6 +5191,9 @@ Body:
         Count: 10
       - Mob: MANANANGGAL
         Count: 10
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Silver_Bracelet
   - Id: 7394
     Title: Shiny Tomorrow
     TimeLimit: 4h
@@ -4294,12 +5203,26 @@ Body:
     Title: Angry Soul on Ferry Ship
   - Id: 7397
     Title: Mumbaki Phong's Advice
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Mysterious_Flower
+      - Id: 2 # metaling: item counter
+        Count: 3
+        Item: Elegant_Flower
+      - Id: 3 # metaling: item counter
+        Count: 3
+        Item: Beautiful_Flower
     Drops:
       - Mob: ENGKANTO
         Item: Elegant_Flower
         Rate: 3000
   - Id: 7398
     Title: Offering Bouquet Recommended by Mumbaki
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Offering_Bouquet
   - Id: 7399
     Title: Soul Diwata's Story
   - Id: 7400
@@ -4309,6 +5232,16 @@ Body:
     TimeLimit: 4h
   - Id: 7402
     Title: Bouquet for Diwata
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Mysterious_Flower
+      - Id: 2 # metaling: item counter
+        Count: 3
+        Item: Elegant_Flower
+      - Id: 3 # metaling: item counter
+        Count: 3
+        Item: Beautiful_Flower
     Drops:
       - Mob: ENGKANTO
         Item: Elegant_Flower
@@ -4325,6 +5258,13 @@ Body:
     TimeLimit: 4h
   - Id: 7406
     Title: Agree to Collecting Bones!
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Evil_Bone
+      - Id: 2 # metaling: item counter
+        Count: 10
+        Item: Holy_Water
     Drops:
       - Mob: BUNGISNGIS
         Item: Evil_Bone
@@ -4337,6 +5277,10 @@ Body:
         Rate: 5000
   - Id: 7407
     Title: Purified Bone
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Purified_Bone
   - Id: 7408
     Title: Agree to Come Back Tomorrow?
     TimeLimit: 4h
@@ -4365,10 +5309,31 @@ Body:
     Title: Kardui's request
   - Id: 7418
     Title: For Eclage 1
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Horn_Of_Hilsrion
+      - Id: 2 # metaling: item counter
+        Count: 5
+        Item: Mystic_Horn
+      - Id: 3 # metaling: item counter
+        Count: 5
+        Item: Horseshoe
   - Id: 7419
     Title: For Eclage 2
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Mail_Package
   - Id: 7420
     Title: For Eclage 3
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Pinguicula's_fruit_Jam
+      - Id: 2 # metaling: item counter
+        Count: 3
+        Item: Luciola's_Honey_Jam
   - Id: 7421
     Title: That's enough
   - Id: 7422
@@ -4385,11 +5350,25 @@ Body:
     Title: At times like this, face it straight on!
   - Id: 7428
     Title: Yai of the wild
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Horn_Of_Hilsrion
+      - Id: 2 # metaling: item counter
+        Count: 10
+        Item: Mystic_Horn
+      - Id: 3 # metaling: item counter
+        Count: 10
+        Item: Horseshoe
   - Id: 7429
     Title: Wild recent trend!
     TimeLimit: 4h
   - Id: 7430
     Title: Deliveryman that runs through space
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Mail_Package
   - Id: 7431
     Title: A mailman never rests!
     TimeLimit: 4h
@@ -4412,6 +5391,13 @@ Body:
     Title: Avant the Scholar of Magics
   - Id: 7437
     Title: Shenime's favor
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Dustball
+      - Id: 2 # metaling: item counter
+        Count: 10
+        Item: Leaf_Bookmark
   - Id: 7438
     Title: Secret sponsorship
   - Id: 7439
@@ -4420,12 +5406,23 @@ Body:
     Title: Minuel's witness
   - Id: 7441
     Title: Mail is here!
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Dustball
+      - Id: 2 # metaling: item counter
+        Count: 10
+        Item: Leaf_Bookmark
   - Id: 7442
     Title: The identity of the scholar of magics
   - Id: 7443
     Title: Interfere with the research!
   - Id: 7444
     Title: What Avant was researching
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Avant_Research_Data
   - Id: 7445
     Title: Avant's back
   - Id: 7446
@@ -4853,6 +5850,9 @@ Body:
     Targets:
       - Mob: E_ANGRY_MIMIC
         Count: 1
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Bradium_Box
     Drops:
       - Mob: E_ANGRY_MIMIC
         Item: Bradium_Box
@@ -4862,6 +5862,9 @@ Body:
     Targets:
       - Mob: E_ANGRY_MIMIC
         Count: 10
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Bradium_Box
     Drops:
       - Mob: E_ANGRY_MIMIC
         Item: Bradium_Box
@@ -4883,6 +5886,10 @@ Body:
     TimeLimit: 4h
   - Id: 7583
     Title: Collecting Mana
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Mana_crystal
     Drops:
       - Mob: B_MOROCC_1
         Item: Mana_crystal
@@ -4990,6 +5997,10 @@ Body:
     TimeLimit: 4h
   - Id: 7615
     Title: Core Collection
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Power_Control_Device
     Drops:
       - Mob: RECON_ROBOT
         Item: Power_Control_Device
@@ -5005,6 +6016,10 @@ Body:
     TimeLimit: 4h
   - Id: 7617
     Title: Turning In Excavation Report
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Excavator_Repoet
   - Id: 7618
     Title: Reporting the Results - Down
     TimeLimit: 4h
@@ -5014,6 +6029,10 @@ Body:
     Title: Young Blood?
   - Id: 7621
     Title: Bottling the Energy
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Condensed_Energy
   - Id: 7622
     Title: Good News!
   - Id: 7623
@@ -5022,12 +6041,30 @@ Body:
     Title: In Search of a Delicacy
   - Id: 7625
     Title: Count On Me
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 2
+        Item: Meat
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Mora_Mandarin
+      - Id: 3 # metaling: item counter
+        Count: 1
+        Item: Banana
   - Id: 7626
     Title: Delicacy for Him
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Beef_Toast
   - Id: 7627
     Title: Last Exploration
   - Id: 7628
     Title: New Power Source
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Condensed_Energy
   - Id: 7629
     Title: Tomorrow for Tomorrow's Energy
     TimeLimit: 4h
@@ -5042,23 +6079,43 @@ Body:
     Title: Mysterious Piece
   - Id: 7644
     Title: Record Player
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Memory_Record
   - Id: 7645
     Title: Piece of Memory Record
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Memory_Record
   - Id: 7646
     Title: Play Memory Record
   - Id: 7647
     Title: Report Memory Record
   - Id: 7648
     Title: Memory Records of the Laboratories
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Lab_Memory_Record
   - Id: 7649
     Title: Report Memory Record Content
   - Id: 7650
     Title: Collect Memory Records of Research facilities
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Memory_Record
   - Id: 7651
     Title: One Memory a Day
     TimeLimit: 4h
   - Id: 7652
     Title: Collect Memory Records of Laboratories
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Lab_Memory_Record
   - Id: 7653
     Title: One Memory a Day 2
     TimeLimit: 4h
@@ -5150,6 +6207,10 @@ Body:
         Rate: 5000
   - Id: 7716
     Title: To the Village!
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Merchant_Box_1
   - Id: 7717
     Title: Merchant's Kindness
   - Id: 7718
@@ -5159,6 +6220,9 @@ Body:
     Targets:
       - Mob: RED_PLANT
         Count: 3
+      - Id: 1 # metaling: item counter
+        Count: 2
+        Item: Red_Herb
   - Id: 7720
     Title: Service Manual
   - Id: 7721
@@ -5193,6 +6257,10 @@ Body:
     Title: Find Star of Blessing!
   - Id: 7740
     Title: Star of Blessing obtained
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Blessing_Star
   - Id: 7741
     Title: Let's return
   - Id: 7742
@@ -5210,16 +6278,40 @@ Body:
     TimeLimit: 4h
   - Id: 7746
     Title: A pair of old rings
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Old_Couple_Ring
   - Id: 7747
     Title: Locket Pendant
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Locket_Pendant
   - Id: 7748
     Title: Wooden Rosary
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Wood_Rosary
   - Id: 7749
     Title: Bow Thimble Decoration
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Deco_Thimble_Archer
   - Id: 7750
     Title: Assassin Dagger with Glyph
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Assassin_PT_Dagger
   - Id: 7751
     Title: Portable Sewing Kit
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Portable_Sewingbox
   - Id: 7752
     Title: Well hidden
   - Id: 7753
@@ -5318,6 +6410,10 @@ Body:
     Title: Hear Me Out 2
   - Id: 7803
     Title: Happy for Broken Trust
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Mane_Of_Cow
   - Id: 7804
     Title: Location of the Ores
   - Id: 7805
@@ -5335,6 +6431,10 @@ Body:
         Count: 3
   - Id: 7808
     Title: Case Solved
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Violet_Stone_Box
   - Id: 7809
     Title: Collecting Ores
   - Id: 7839
@@ -5485,6 +6585,10 @@ Body:
     Title: Find the Guild Master!
   - Id: 8007
     Title: Acceptance from the Guild Master
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Frozen_Heart
   - Id: 8008
     Title: Job Change to Assassin
   - Id: 8009
@@ -5533,10 +6637,27 @@ Body:
     Title: Factory Inspection
   - Id: 8031
     Title: Factory Inspection
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Tube
+      - Id: 2 # metaling: item counter
+        Count: 10
+        Item: Screw
+      - Id: 3 # metaling: item counter
+        Count: 10
+        Item: Old_Steel_Plate
   - Id: 8032
     Title: Tarlock's Favor
   - Id: 8033
     Title: Ferlock's Favor
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 2
+        Item: Will_Of_Darkness
+      - Id: 2 # metaling: item counter
+        Count: 2
+        Item: Prickly_Fruit
   - Id: 8034
     Title: Ferlock's Favor
   - Id: 8035
@@ -5573,12 +6694,20 @@ Body:
     Title: Danger coming on to Thierry
   - Id: 8051
     Title: Euslan's Medicine
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Rune_Of_Darkness
   - Id: 8052
     Title: Thierry's Favor
   - Id: 8053
     Title: Find Postell
   - Id: 8054
     Title: Message from Postell
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: White_Potion
   - Id: 8055
     Title: Nursing Allen
   - Id: 8056
@@ -5607,12 +6736,40 @@ Body:
     Title: Cellette's Fish Cake Soup
   - Id: 8068
     Title: Cellette's Fish Cake Soup
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Whip
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Fish_Ball_Soup
   - Id: 8069
     Title: Cellette's Fish Cake Soup
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Fish_Ball_Soup
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Bookclip_In_Memory
   - Id: 8070
     Title: Cellette's Fish Cake Soup
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Mushroom_Spore
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Fish_Ball_Soup
   - Id: 8071
     Title: Cellette's Fish Cake Soup
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: White_Platter
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Fish_Ball_Soup
   - Id: 8072
     Title: Cellette's Fish Cake Soup
   - Id: 8073
@@ -5625,10 +6782,18 @@ Body:
     Title: Klitzer and Calla
   - Id: 8077
     Title: Klitzer and Calla
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Violin
   - Id: 8078
     Title: Klitzer and Calla
   - Id: 8079
     Title: Klitzer and Calla
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Flower
   - Id: 8080
     Title: Klitzer and Calla
   - Id: 8081
@@ -5637,14 +6802,26 @@ Body:
     Title: Klitzer and Calla
   - Id: 8083
     Title: Klitzer and Calla
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Coal
   - Id: 8084
     Title: Klitzer and Calla
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Coal
   - Id: 8085
     Title: Klitzer and Calla
   - Id: 8086
     Title: Klitzer and Calla
   - Id: 8087
     Title: Klitzer and Calla
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Tuxedo
   - Id: 8088
     Title: Klitzer and Calla
   - Id: 8089
@@ -5671,6 +6848,10 @@ Body:
     Title: Vincent's Recommendation
   - Id: 8100
     Title: Recommendation from High Priest Zhed
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 40
+        Item: Ice_Heart
   - Id: 8101
     Title: Recommendation from High Priest Zhed
   - Id: 8102
@@ -5709,20 +6890,40 @@ Body:
     Title: Conversation with Mr. Shendar
   - Id: 8119
     Title: Bruspetti's Diary
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Diary_Of_Blue
   - Id: 8120
     Title: Conversation with Katinshuell
   - Id: 8121
     Title: Conversation with Katinshuell
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Knife
   - Id: 8122
     Title: Bruspetti's resting place
   - Id: 8123
     Title: Ayothaya's world famous dish, Tom Yum Goong
   - Id: 8124
     Title: Ayothaya's world famous dish, Tom Yum Goong
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Prawn
   - Id: 8125
     Title: Ayothaya's world famous dish, Tom Yum Goong
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Lemon
   - Id: 8126
     Title: Ayothaya's world famous dish, Tom Yum Goong
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Chilli
   - Id: 8127
     Title: Momotaro Field Trip
   - Id: 8128
@@ -5741,6 +6942,10 @@ Body:
     Title: Boy at the Northern Shrine
   - Id: 8135
     Title: Fox Expelled
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Fox_Tail
   - Id: 8136
     Title: The Gray Wolf's Warning
   - Id: 8137
@@ -5847,20 +7052,40 @@ Body:
     Title: The Tripartite Union's Feud
   - Id: 8197
     Title: Document Delivery
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Invite_To_Meeting
   - Id: 8198
     Title: Report to the United Research Official
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Invite_To_Meeting
   - Id: 8199
     Title: United Research Official's Favor
   - Id: 8200
     Title: Ryosen's Document Requests
   - Id: 8201
     Title: Missing Document
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Rough_File
   - Id: 8202
     Title: Document Restoration
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Rough_File
   - Id: 8203
     Title: Document Restoration
   - Id: 8204
     Title: Ryosen
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Neat_Report
   - Id: 8205
     Title: Report to the United Research Official
   - Id: 8206
@@ -5871,6 +7096,10 @@ Body:
     Title: Hansenne's Favor
   - Id: 8209
     Title: Hue's Report
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Neat_Report
   - Id: 8210
     Title: Report to the United Research Official
   - Id: 8211
@@ -5935,8 +7164,22 @@ Body:
     Title: Guarnien's Lecture
   - Id: 8241
     Title: Collection of Red Jewel
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Red_Jewel_
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Blue_Jewel_
   - Id: 8242
     Title: Collection of blue Jewel
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Red_Jewel_
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Blue_Jewel_
   - Id: 8243
     Title: Learning new languages
   - Id: 8244
@@ -5945,6 +7188,13 @@ Body:
     Title: Language sample investigation
   - Id: 8246
     Title: Language sample investigation
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Red_Jewel_
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Blue_Jewel_
   - Id: 8247
     Title: Research progress
   - Id: 8248
@@ -5953,6 +7203,10 @@ Body:
     Title: Compressing Information
   - Id: 8250
     Title: Storage Gem
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Unidentified_Mineral
   - Id: 8251
     Title: Injection of Magic
   - Id: 8252
@@ -5968,16 +7222,28 @@ Body:
     Title: The test of power for existence
   - Id: 8257
     Title: Providing food of Teardrop
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Dragon_Fly_Wing
   - Id: 8258
     Title: Providing food of Teardrop
   - Id: 8259
     Title: to a place for taking a practical technique test
   - Id: 8260
     Title: Mission! Documents delivery
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Approval_Report
   - Id: 8261
     Title: When you play the flute,then the wolf show up!
   - Id: 8262
     Title: Ranger master never again
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Bow__
   - Id: 8265
     Title: One time a one hour!
   - Id: 8266
@@ -6408,8 +7674,16 @@ Body:
     Title: Water Purification (1)
   - Id: 8692
     Title: Water Purification (2)
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Ep18_Water_Filter
   - Id: 8693
     Title: Water Purification (3)
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Ep18_Purified_Bucket
   - Id: 8694
     Title: "[Cooldown] Water Purification"
     TimeLimit: 4h
@@ -6417,8 +7691,16 @@ Body:
     Title: "[Daily] Water Purification (1)"
   - Id: 8696
     Title: "[Daily] Water Purification (2)"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Ep18_Water_Filter
   - Id: 8697
     Title: "[Daily] Water Purification (3)"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Ep18_Purified_Bucket
   - Id: 8698
     Title: Horim's Bizarre Adventure (1)
   - Id: 8699
@@ -6512,6 +7794,16 @@ Body:
     Title: Glory of a Knight!
   - Id: 9013
     Title: Job Change to Wizard
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Red_Gemstone
+      - Id: 2 # metaling: item counter
+        Count: 10
+        Item: Blue_Gemstone
+      - Id: 3 # metaling: item counter
+        Count: 10
+        Item: Yellow_Gemstone
   - Id: 9014
     Title: Job Change to Wizard
   - Id: 9015
@@ -6622,6 +7914,10 @@ Body:
     Title: Window Shopper Catalogue
   - Id: 9171
     Title: Enchanting Items
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Jellopy
   - Id: 9172
     Title: Enchanted Items
   - Id: 9173
@@ -6874,6 +8170,10 @@ Body:
     TimeLimit: 4h
   - Id: 9460
     Title: Collecting Ore Fragments
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Violet_Stone_Chip
     Drops:
       - Mob: COWRAIDERS1
         Item: Violet_Stone_Chip
@@ -6959,18 +8259,46 @@ Body:
     Title: Search the knife
   - Id: 10035
     Title: Deliver the knife
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Knife
   - Id: 10036
     Title: Material Supply-Candy
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Candy
   - Id: 10037
     Title: Material Supply-Crap Shells
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Crap_Shell
   - Id: 10038
     Title: Material Supply-Conch
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Conch
   - Id: 10039
     Title: Material Supply-Fish Tail
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Fish_Tail
   - Id: 10040
     Title: Material Supply-White Platter
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: White_Platter
   - Id: 10041
     Title: Material Supply-?
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 100
+        Item: Heart_Of_Mermaid
   - Id: 10042
     Title: Find the Piano Keys-5 remained
   - Id: 10043
@@ -7051,10 +8379,21 @@ Body:
     Title: Escape from the reality, into the broad world
   - Id: 10081
     Title: Escape from the reality, into the broad world
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Banana
   - Id: 10082
     Title: Escape from the reality, into the broad world
   - Id: 10083
     Title: Escape from the reality, into the broad world
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Monster's_Feed
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Red_Potion
   - Id: 10084
     Title: Escape from the reality, into the broad world
   - Id: 10085
@@ -7192,12 +8531,20 @@ Body:
     Title: Inspection of Odin Shrine
   - Id: 11001
     Title: Inspection of Odin Shrine
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Rune_Of_Darkness
   - Id: 11002
     Title: Inspection of Odin Shrine
   - Id: 11003
     Title: Inspection of Odin Shrine
   - Id: 11004
     Title: Inspection of Odin Shrine
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Rune_Of_Darkness
   - Id: 11005
     Title: Inspection of Odin Shrine
   - Id: 11006
@@ -7260,10 +8607,21 @@ Body:
     Title: Meet the Dead
   - Id: 11041
     Title: Meet the Dead
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Witherless_Rose
+      - Id: 2 # metaling: item counter
+        Count: 10
+        Item: Leaf_Of_Yggdrasil
   - Id: 11042
     Title: Meet the Dead
   - Id: 11043
     Title: Meet the Dead
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Mementos
   - Id: 11044
     Title: Herb Medicine - Being a Doctor's Assistance
   - Id: 11045
@@ -7290,6 +8648,10 @@ Body:
     Title: Herb Medicine - Being a Doctor's Assistance
   - Id: 11056
     Title: Herb Medicine - Being a Doctor's Assistance
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Herb_Medicine
   - Id: 11057
     Title: Herb Medicine - Being a Doctor's Assistance
   - Id: 11070
@@ -7302,16 +8664,31 @@ Body:
     Title: Poison King
   - Id: 11074
     Title: Poison King
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Large_Jellopy
   - Id: 11075
     Title: Poison King
   - Id: 11076
     Title: Poison King
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Poison_Bottle
   - Id: 11077
     Title: Poison King
   - Id: 11078
     Title: Poison King
   - Id: 11079
     Title: Poison King
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Sticky_Mucus
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Empty_Bottle
   - Id: 11080
     Title: Poison King
   - Id: 11081
@@ -7328,6 +8705,13 @@ Body:
     Title: New Surroundings
   - Id: 11087
     Title: Repairing the Tent
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Strong_Bine
+      - Id: 2 # metaling: item counter
+        Count: 20
+        Item: Ordinary_Branch
   - Id: 11088
     Title: Repairing the Tent
   - Id: 11089
@@ -7340,24 +8724,48 @@ Body:
     Title: Delivering Supplies
   - Id: 11093
     Title: Delivering Supplies
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Supply_Box
   - Id: 11094
     Title: Delivering Supplies
   - Id: 11095
     Title: Delivering Supplies
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Supply_Box
   - Id: 11096
     Title: Delivering Supplies
   - Id: 11097
     Title: Delivering Supplies
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Supply_Box
   - Id: 11098
     Title: Delivering Supplies
   - Id: 11099
     Title: To My Friend
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Letter_From_Lugen
   - Id: 11100
     Title: To My Friend
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Letter_From_Otto
   - Id: 11101
     Title: Secret note of Bazett # metaling: upstream has "Bazet"
   - Id: 11102
     Title: Secret note of Bazett # metaling: upstream has "Bazet"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Bazett's_Order
   - Id: 11103
     Title: Secret note of Bazett # metaling: upstream has "Bazet"
   - Id: 11104
@@ -7365,6 +8773,10 @@ Body:
     TimeLimit: 4h
   - Id: 11105
     Title: Tendrilion skin # metaling: upstream has "Tendrilrion"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Horn_Of_Hilsrion
   - Id: 11106
     Title: Job changing to Warlock
   - Id: 11107
@@ -7548,6 +8960,10 @@ Body:
     Title: Request from Frede
   - Id: 11174
     Title: Supply Shortage
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Small_Bradium
   - Id: 11175
     Title: Supply Shortage
     TimeLimit: +2h
@@ -7566,6 +8982,10 @@ Body:
     Title: Pouch
   - Id: 11187
     Title: Pouch
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Small_Pocket
   - Id: 11188
     Title: Pouch
   - Id: 11189
@@ -7608,6 +9028,10 @@ Body:
     Title: A Very Heavy Burden
   - Id: 11208
     Title: Daphne
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Splendid_Supply_Kit
   - Id: 11209
     Title: Hardships of Tomas # metaling: upstream has "Hardships of Thomas"
   - Id: 11210
@@ -7626,8 +9050,16 @@ Body:
     Title: Malangdo Reunion
   - Id: 11217
     Title: Malangdo Reunion
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Fresh_Fruit
   - Id: 11218
     Title: Malangdo Reunion
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Fresh_Fruit
   - Id: 11219
     Title: Malangdo Reunion
   - Id: 11220
@@ -7638,6 +9070,10 @@ Body:
     Title: Repair of cracks
   - Id: 11223
     Title: Repair of cracks
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Fix_Kit
   - Id: 11224
     Title: Repair of cracks
   - Id: 11225
@@ -7668,6 +9104,10 @@ Body:
     Title: Repair of cracks
   - Id: 11238
     Title: Malangdo Fruits
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Fresh_Fruit
   - Id: 11239
     Title: Malangdo Fruits
     TimeLimit: 4h
@@ -7695,6 +9135,10 @@ Body:
     TimeLimit: +16h
   - Id: 11284
     Title: Nurse at Port Malaya-1
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 2
+        Item: Rotten_Bandage
   - Id: 11285
     Title: Nurse at Port Malaya-2
   - Id: 11286
@@ -7759,6 +9203,10 @@ Body:
     Title: Goliath
   - Id: 11314
     Title: Goliath
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 2
+        Item: Leaf_Made_Wood
   - Id: 11315
     Title: And time keeps on flowing
   - Id: 11316
@@ -7775,8 +9223,16 @@ Body:
     Title: And time keeps on flowing
   - Id: 11322
     Title: And time keeps on flowing
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 128
+        Item: Dustball
   - Id: 11323
     Title: And time keeps on flowing
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 128
+        Item: Birthday_Candle
   - Id: 11324
     Title: And time keeps on flowing
   - Id: 11325
@@ -7801,6 +9257,10 @@ Body:
     Title: Red seed and green seed
   - Id: 11335
     Title: Dreaming boy
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Pile_Of_Acorn
   - Id: 11336
     Title: Dreaming boy
   - Id: 11337
@@ -7812,21 +9272,33 @@ Body:
     Targets:
       - Mob: PORING
         Count: 10
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Jellopy
   - Id: 11340
     Title: Carrots are delicious!
     Targets:
       - Mob: LUNATIC
         Count: 10
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Carrot
   - Id: 11341
     Title: Rolling Fabre's clothing
     Targets:
       - Mob: FABRE
         Count: 10
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Fluff
   - Id: 11342
     Title: Antidote Material~
     Targets:
       - Mob: HORNET
         Count: 10
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Bee_Sting
   - Id: 11343
     Title: Conversation with Alice
   - Id: 11344
@@ -7834,6 +9306,9 @@ Body:
     Targets:
       - Mob: PUPA
         Count: 5
+      - Id: 1 # metaling: item counter
+        Count: 2
+        Item: Chrysalis
   - Id: 11345
     Title: Conversation with Alice
   - Id: 11346
@@ -7844,6 +9319,10 @@ Body:
     Title: Acolyte_Solid bone(LV.23)
   - Id: 11349
     Title: Dimensional Travel
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Monster's_Feed
   - Id: 11350
     Title: Dimensional Travel
   - Id: 11351
@@ -7859,6 +9338,9 @@ Body:
     Targets:
       - Mob: FIREPIT
         Count: 20
+      - Id: 1 # metaling: item counter
+        Count: 50
+        Item: BurningSkin
   - Id: 11356
     Title: Specimen Collection
   - Id: 11357
@@ -7870,6 +9352,10 @@ Body:
     Title: Specimen Collection
   - Id: 11359
     Title: Antidote
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 25
+        Item: YummyStem
   - Id: 11360
     Title: Antidote
   - Id: 11361
@@ -7884,6 +9370,10 @@ Body:
     Title: To Phantasmagorika!
   - Id: 11366
     Title: To Phantasmagorika!
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Old_Steel_Plate
   - Id: 11367
     Title: Looking for the Traces
   - Id: 11368
@@ -7990,6 +9480,10 @@ Body:
     Title: Why Should I Prepare for the Banquets?
   - Id: 11419
     Title: Why Should I Prepare for the Banquets?
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 15
+        Item: Luxurious_Dish
     Drops:
       - Mob: GLASS_PLATE
         Item: Luxurious_Dish
@@ -8010,6 +9504,10 @@ Body:
     TimeLimit: 4h
   - Id: 11426
     Title: "Banquet: Washing 15 Dishes"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 15
+        Item: Luxurious_Dish
     Drops:
       - Mob: GLASS_PLATE
         Item: Luxurious_Dish
@@ -8037,6 +9535,10 @@ Body:
     Title: Vigilante Corp
   - Id: 11440
     Title: Vigilante Corp
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Hard_Thorn_Vines
   - Id: 11441
     Title: Vigilante Corp
   - Id: 11442
@@ -8045,6 +9547,10 @@ Body:
     Title: Vigilante Corp
   - Id: 11444
     Title: Vigilante Corp
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 2
+        Item: High_Quality_Cloth
     Drops:
       - Mob: DR_RODA_FROG
         Item: High_Quality_Cloth
@@ -8084,6 +9590,9 @@ Body:
     Targets:
       - Mob: EP16_2_H_HUNTER_EV
         Count: 1
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: High_Class_Tea
     Drops:
       - Mob: EP16_2_H_HUNTER_EV
         Item: High_Class_Tea
@@ -8096,6 +9605,9 @@ Body:
     Targets:
       - Mob: EP16_2_H_HUNTER_V
         Count: 1
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Old_Letter
     Drops:
       - Mob: EP16_2_H_HUNTER_V
         Item: Old_Letter
@@ -8108,6 +9620,9 @@ Body:
     Targets:
       - Mob: EP16_2_H_HUNTER_MD
         Count: 5
+      - Id: 1 # metaling: item counter
+        Count: 4
+        Item: Very_Shining_Ring
     Drops:
       - Mob: EP16_2_H_HUNTER_MD
         Item: Very_Shining_Ring
@@ -8223,6 +9738,10 @@ Body:
     TimeLimit: 4h
   - Id: 11615
     Title: Sewer Pipe Straggler
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Leaf_Of_Yggdrasil
   - Id: 11616
     Title: Sewer Pipe Straggler
   - Id: 11617
@@ -8409,6 +9928,10 @@ Body:
     Title: How to make friends with spirits
   - Id: 11779
     Title: How to make friends with spirits
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Strawberry
   - Id: 11780
     Title: How to make friends with spirits
   - Id: 11781
@@ -8427,6 +9950,10 @@ Body:
     Title: Maku's other friend
   - Id: 12005
     Title: Benkaistein
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Friend's_Diary
   - Id: 12006
     Title: Benkaistein's lost item
   - Id: 12007
@@ -8445,22 +9972,48 @@ Body:
     Title: Delivery complete
   - Id: 12014
     Title: More missions
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Jellopy
   - Id: 12015
     Title: Ghalstein
   - Id: 12016
     Title: Sneaking into the Laboratory
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Pile_Of_Ymir_Heart
+      - Id: 2 # metaling: item counter
+        Count: 10
+        Item: Lab_Staff_Record
+      - Id: 3 # metaling: item counter
+        Count: 10
+        Item: Armlet_Of_Prisoner
   - Id: 12017
     Title: Membership approved
   - Id: 12018
     Title: Meeting the President
   - Id: 12019
     Title: The President's Mission
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: File01
   - Id: 12020
     Title: Rescuing a Secret Wing Member
   - Id: 12021
     Title: The Sealed File Folder
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: File02
   - Id: 12022
     Title: The Sealed File Folder
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: File02
   - Id: 12023
     Title: Shinokas the researcher
   - Id: 12024
@@ -8469,14 +10022,29 @@ Body:
     Title: Rekenber's Secret Archive
   - Id: 12026
     Title: Rekenber's Secret Archive
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Indication_Of_Member02
   - Id: 12027
     Title: Rekenber's Secret Archive
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: File03
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: File02
   - Id: 12028
     Title: Kurelle the traitor
   - Id: 12029
     Title: Lost Engagement Ring
   - Id: 12030
     Title: Engagement Ring Found
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Thai_Ring
   - Id: 12031
     Title: Find Annon
   - Id: 12032
@@ -8485,6 +10053,10 @@ Body:
     Title: Traces of blood
   - Id: 12034
     Title: Annon's side of the story
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: White_Potion
   - Id: 12035
     Title: Holy Threads
   - Id: 12036
@@ -8499,6 +10071,10 @@ Body:
     Title: Benkaistein's Journal
   - Id: 12041
     Title: Benkaistein's Journal
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Lapier
   - Id: 12042
     Title: Benkaistein's Journal
   - Id: 12043
@@ -8511,6 +10087,10 @@ Body:
     Title: Soothing a crying child 3
   - Id: 12047
     Title: Soothing a crying child 4
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Vit_Dish01
   - Id: 12048
     Title: Soothing a crying child 5
   - Id: 12049
@@ -8638,18 +10218,40 @@ Body:
     Title: Mysterious guy
   - Id: 12091
     Title: Just save the burning heart
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 100
+        Item: Burning_Heart
   - Id: 12092
     Title: Long lasting story
   - Id: 12093
     Title: the record the intelligence Lyoda left
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Saint_Cloth_Piece
   - Id: 12094
     Title: The damaged shield letter
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: King_Shield
   - Id: 12096
     Title: Towards Karacas # metaling: upstream has "Karakas"
   - Id: 12097
     Title: Basic preparation
   - Id: 12098
     Title: Tour of dungeon
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Clear_Reagent
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Black_Reagent
+      - Id: 3 # metaling: item counter
+        Count: 1
+        Item: Red_Reagent
   - Id: 12099
     Title: Remove Root Cause
     Targets:
@@ -9119,6 +10721,10 @@ Body:
     Title: A suspicious prisoner
   - Id: 12281
     Title: An unwanted favor
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Int_Dish01
   - Id: 12282
     Title: Gossip king Clever
   - Id: 12283
@@ -9127,6 +10733,10 @@ Body:
     Title: A cat merchant's source of information
   - Id: 12285
     Title: A way to calm down a cat
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Malang_Sp_Can
   - Id: 12286
     Title: Information traded for some canned foods
   - Id: 12287
@@ -9157,6 +10767,13 @@ Body:
     Title: Revisiting Robert
   - Id: 12300
     Title: Revisiting Etran
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Golden_Leaf
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Old_Left_Lapine
   - Id: 12301
     Title: Two remaining friends
   - Id: 12302
@@ -9241,6 +10858,10 @@ Body:
     Title: Rebellion Job Change Quest
   - Id: 12342
     Title: Rebellion Job Change Quest
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Tiny_Flame
   - Id: 12343
     Title: Rebellion Job Change Quest
     Targets:
@@ -9271,6 +10892,10 @@ Body:
     TimeLimit: +3h
   - Id: 12368
     Title: Operate the old robot
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: OldTank
   - Id: 12369
     Title: Secret Business Relation
   - Id: 12371
@@ -9302,16 +10927,40 @@ Body:
     TimeLimit: 4h
   - Id: 12383
     Title: Sweet Potato Delivery
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 160
+        Item: Sweet_Potato
   - Id: 12384
     Title: Meat Delivery
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 50
+        Item: Meat
   - Id: 12385
     Title: Carrot Delivery
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 160
+        Item: Carrot
   - Id: 12386
     Title: Banana Delivery
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 160
+        Item: Banana
   - Id: 12387
     Title: Pumpkin Delivery
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 160
+        Item: Pumpkin
   - Id: 12388
     Title: Mushroom Delivery
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 60
+        Item: Mushroom
   - Id: 12389
     Title: Guardian of Rock Ridge
   - Id: 12390
@@ -9735,6 +11384,10 @@ Body:
     TimeLimit: 4h
   - Id: 13002
     Title: Brigan collecting
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 50
+        Item: Brigan
   - Id: 13003
     Title: Carat Request
     Targets:
@@ -9906,6 +11559,13 @@ Body:
     TimeLimit: 4h
   - Id: 13061
     Title: Food support
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Meat
+      - Id: 2 # metaling: item counter
+        Count: 10
+        Item: Pile_Of_Acorn
   - Id: 13062
     Title: Food support - complete
     TimeLimit: 4h
@@ -9919,6 +11579,10 @@ Body:
     TimeLimit: 4h
   - Id: 13065
     Title: Collecting a souvenir
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Leaf_Bookmark
   - Id: 13066
     Title: This is enough for souvenirs
     TimeLimit: 4h
@@ -9972,6 +11636,10 @@ Body:
     TimeLimit: 4h
   - Id: 13079
     Title: Bloody Page Research
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Bloody_Page
   - Id: 13080
     Title: Bloody Page Research - Wait
     TimeLimit: 4h
@@ -10017,6 +11685,10 @@ Body:
     TimeLimit: 4h
   - Id: 13091
     Title: Mystic Horn Research
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Mystic_Horn
   - Id: 13092
     Title: Mystic Horn Research - Wait
     TimeLimit: 4h
@@ -10054,6 +11726,13 @@ Body:
     TimeLimit: 4h
   - Id: 13099
     Title: Fragments and Rusty Screw
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Mystery_Piece
+      - Id: 2 # metaling: item counter
+        Count: 20
+        Item: Screw
   - Id: 13100
     Title: Fragments and Rusty Screw - Wait
     TimeLimit: 4h
@@ -10359,17 +12038,29 @@ Body:
     TimeLimit: 4h
   - Id: 13204
     Title: "Monthly Brigan : Grylls' Request"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 30
+        Item: Iron_Bug
   - Id: 13205
     Title: Grylls' Request - Complete
     TimeLimit: 4h
   - Id: 14118
     Title: Wuhari's concern
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Younger_Bro_Letter
   - Id: 14119
     Title: Test of patience
   - Id: 14120
     Title: Test of patience 2
   - Id: 14121
     Title: Test of patience 3
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Younger_Bro_Letter
   - Id: 14122
     Title: Time for two
   - Id: 14123
@@ -10382,6 +12073,10 @@ Body:
     Title: Searching for Ms. Goatie's husband
   - Id: 14128
     Title: Obtaining the research report
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Stained_Research_Book
   - Id: 14131
     Title: Analysis time
     TimeLimit: +5mn
@@ -10395,8 +12090,16 @@ Body:
     Title: A terrible scene in the field
   - Id: 14137
     Title: An interesting proposition
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Piece_Of_Lapine_Wing
   - Id: 14138
     Title: The big corpse
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Piece_Of_Lapine_Wing
   - Id: 14139
     Title: To Wuhuru
   - Id: 14140
@@ -10429,12 +12132,46 @@ Body:
     Title: Hunting training - Skeleton
   - Id: 14154
     Title: Fragrant herb mix
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Clover
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Green_Herb
+      - Id: 3 # metaling: item counter
+        Count: 1
+        Item: Red_Herb
   - Id: 14155
     Title: Crunchy salad
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Apple
+      - Id: 2 # metaling: item counter
+        Count: 2
+        Item: Carrot
   - Id: 14156
     Title: Anything shabushabu
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Jellopy
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Fluff
+      - Id: 3 # metaling: item counter
+        Count: 1
+        Item: Feather
   - Id: 14157
     Title: Baked golden apple
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Apple
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Clover
   - Id: 14158
     Title: Presentation of the Archer manual
   - Id: 14159
@@ -10507,10 +12244,21 @@ Body:
     Title: To the Royal Prison
   - Id: 14472
     Title: Gourmet Bigfoot
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Vit_Dish05
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Dex_Dish05
   - Id: 14473
     Title: To Veins
   - Id: 14474
     Title: Report to Isenhonor
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Letters_Stamped_Seal
   - Id: 14475
     Title: To Jurgen
   - Id: 14476
@@ -10523,20 +12271,61 @@ Body:
     Title: Clean-up out of Apology
   - Id: 14480
     Title: Conquer the Grease
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Poring_Loofah
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Orange
+      - Id: 3 # metaling: item counter
+        Count: 1
+        Item: Alchol
   - Id: 14481
     Title: Conquer the Mold
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Poring_Loofah
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Mould_Powder
+      - Id: 3 # metaling: item counter
+        Count: 1
+        Item: Holy_Water
   - Id: 14482
     Title: Conquer the Dirt of Devil
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Poring_Loofah
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Fine_Sand
+      - Id: 3 # metaling: item counter
+        Count: 1
+        Item: Lemon
   - Id: 14483
     Title: Report the Completion of the Clean-up
   - Id: 14484
     Title: There Was a Furniture Delivery Man
   - Id: 14485
     Title: I Am Upset
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Beef_Head_Meat
   - Id: 14486
     Title: I Heard the Story
   - Id: 14487
     Title: Please Find the Token of Memory
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Filled_With_SeaStones
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Witherless_Rose
     Drops:
       - Mob: MEDUSA
         Item: Filled_With_SeaStones
@@ -10547,6 +12336,13 @@ Body:
     Title: I Have to Turn It Down
   - Id: 14490
     Title: My Love Once More
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 15
+        Item: Filled_With_SeaStones
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Witherless_Rose
     Drops:
       - Mob: MEDUSA
         Item: Filled_With_SeaStones
@@ -10558,6 +12354,13 @@ Body:
     TimeLimit: 4h
   - Id: 14493
     Title: Today I Feel
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 15
+        Item: Filled_With_SeaStones
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Witherless_Rose
     Drops:
       - Mob: MEDUSA
         Item: Filled_With_SeaStones
@@ -10570,6 +12373,10 @@ Body:
     Title: To Isaac
   - Id: 14497
     Title: Delivery for Wolf
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Biz_Items_Sample
   - Id: 14498
     Title: Which Rumor
   - Id: 14499
@@ -10577,12 +12384,22 @@ Body:
     Targets:
       - Mob: MAJORUROS
         Count: 33
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Midgards_Histories
+      - Id: 2 # metaling: item counter
+        Count: 12
+        Item: Soft_Silk_Cloth
   - Id: 14500
     Title: Complete checking out the book
   - Id: 14501
     Title: Report to Wolf
   - Id: 14502
     Title: To Isaac
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Secret_Documents
   - Id: 14503
     Title: Report to Wolf
   - Id: 14504
@@ -10595,21 +12412,64 @@ Body:
     Title: To Maximilian
   - Id: 14508
     Title: Jewel and Cloth
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Scarlet_Jewel
+      - Id: 2 # metaling: item counter
+        Count: 50
+        Item: Feather
   - Id: 14509
     Title: Still Making It
     TimeLimit: 4h
   - Id: 14510
     Title: Pink Petal-like Dress
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 15
+        Item: Soft_Silk_Cloth
+      - Id: 2 # metaling: item counter
+        Count: 30
+        Item: Red_Herb
+      - Id: 3 # metaling: item counter
+        Count: 10
+        Item: White_Herb
   - Id: 14511
     Title: Beautiful Flower Decoration
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Beautiful_Flower
+      - Id: 2 # metaling: item counter
+        Count: 5
+        Item: Mysterious_Flower
+      - Id: 3 # metaling: item counter
+        Count: 5
+        Item: Elegant_Flower
   - Id: 14512
     Title: Dress of the Night Sky
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Piece_Of_Black_Cloth
   - Id: 14513
     Title: Shawl of the Blazing Sun
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Hot_Hair
   - Id: 14514
     Title: Step of the Fairy
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Fancy_Fairy_Wing
   - Id: 14515
     Title: Sparkling Star
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Sparkling_Dust
   - Id: 14516
     Title: Suspicious Shadow
   - Id: 14518
@@ -10636,6 +12496,10 @@ Body:
     Title: To Purser
   - Id: 14536
     Title: Delivery to Chef
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Carlou_Nyac
   - Id: 14537
     Title: When do we take off?
   - Id: 14538
@@ -10644,6 +12508,10 @@ Body:
     Title: Crazy Dragon
   - Id: 14540
     Title: An errand out of nowhere
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Basil_Rac
     Drops:
       - Mob: DR_BASILISK1
         Item: Basil_Rac
@@ -10689,12 +12557,26 @@ Body:
     Title: We can start sail now
   - Id: 14555
     Title: Whole new world of taste
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 4
+        Item: Fruit_Of_Mastela
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Cat_Hard_Biscuit
   - Id: 14556
     Title: There also is a scary thing for me
   - Id: 14557
     Title: Truth is alway harsh
   - Id: 14558
     Title: Dirty Creatures
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Dr_Life_Potion_02
+      - Id: 2 # metaling: item counter
+        Count: 5
+        Item: Basil_Rac
     Drops:
       - Mob: DR_BASILISK2
         Item: Basil_Rac
@@ -10704,18 +12586,36 @@ Body:
     TimeLimit: 4h
   - Id: 14560
     Title: New Ingredient
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Basil_Rac
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Holy_Water
     Drops:
       - Mob: DR_BASILISK2
         Item: Basil_Rac
         Rate: 5000
   - Id: 14561
     Title: Dirty and Filty
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Basil_Rac
     Drops:
       - Mob: DR_BASILISK2
         Item: Basil_Rac
         Rate: 5000
   - Id: 14562
     Title: The basic are the best
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Dr_Life_Potion_02
+      - Id: 2 # metaling: item counter
+        Count: 5
+        Item: Basil_Rac
     Drops:
       - Mob: DR_BASILISK2
         Item: Basil_Rac
@@ -10725,10 +12625,25 @@ Body:
     TimeLimit: 4h
   - Id: 14564 # metaling: missing upstream, used by lasagna_npcs.txt
     Title: I love buns, too
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Bun
   - Id: 14565
     Title: Emergency food supplies
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Cat_Hard_Biscuit
+      - Id: 2 # metaling: item counter
+        Count: 5
+        Item: Malang_Sp_Can
   - Id: 14566
     Title: Brilliant idea
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Ice_Piece
   - Id: 14567
     Title: Kaluna milk is in Danger!
   - Id: 14568
@@ -10745,6 +12660,10 @@ Body:
     Title: I need the time on my own
   - Id: 14574
     Title: Meal Box Delivery
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Full_Lunch
   - Id: 14575
     Title: Delivery Complete Report
   - Id: 14576
@@ -10754,6 +12673,10 @@ Body:
   # so setquest failed and the hand-in never worked. The client has their texts.
   - Id: 14577
     Title: Meal Box Delivery
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Full_Lunch
   - Id: 14578
     Title: Delivery Complete Report
   - Id: 14579
@@ -10791,6 +12714,9 @@ Body:
     Targets:
       - Mob: DR_RODA_FROG
         Count: 10
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Sticky_Webfoot
   - Id: 14590
     Title: Hunter's destination
     Targets:
@@ -10801,6 +12727,9 @@ Body:
     Targets:
       - Mob: DR_SPORE
         Count: 10
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Mushroom_Spore
   - Id: 14592
     Title: Resting Time
     TimeLimit: 4h
@@ -10827,11 +12756,23 @@ Body:
     Targets:
       - Mob: WASTE_STOVE
         Count: 10
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Steel
+      - Id: 2 # metaling: item counter
+        Count: 15
+        Item: Old_Steel_Plate
   - Id: 14604
     Title: National Fuel Solar Fuel
     Targets:
       - Mob: WASTE_STOVE
         Count: 10
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Burn_Tree
+      - Id: 2 # metaling: item counter
+        Count: 3
+        Item: Coal
   - Id: 14605
     Title: Sparkling things
     Targets:
@@ -10844,11 +12785,23 @@ Body:
     Targets:
       - Mob: WASTE_STOVE
         Count: 10
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Steel
+      - Id: 2 # metaling: item counter
+        Count: 15
+        Item: Old_Steel_Plate
   - Id: 14607
     Title: National Fuel Solar Fuel
     Targets:
       - Mob: WASTE_STOVE
         Count: 10
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Burn_Tree
+      - Id: 2 # metaling: item counter
+        Count: 3
+        Item: Coal
   - Id: 14608
     Title: Sparkling things
     Targets:
@@ -10864,6 +12817,9 @@ Body:
     Targets:
       - Mob: EP16_2_BROKEN_GUN
         Count: 5
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Broken_Gun_Wreck
     Drops:
       - Mob: EP16_2_BROKEN_GUN
         Item: Broken_Gun_Wreck
@@ -10873,6 +12829,9 @@ Body:
     Targets:
       - Mob: EP16_2_BROKEN_GUN
         Count: 5
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Broken_Gun_Wreck
     Drops:
       - Mob: EP16_2_BROKEN_GUN
         Item: Broken_Gun_Wreck
@@ -10928,6 +12887,13 @@ Body:
     Title: Lost in Thought
   - Id: 14660
     Title: Ingredients for Fake Blood
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Sticky_Blood
+      - Id: 2 # metaling: item counter
+        Count: 10
+        Item: Mushroom_Sap
     Drops:
       - Mob: ILL_DRAINLIAR
         Item: Sticky_Blood
@@ -10964,6 +12930,9 @@ Body:
     Targets:
       - Mob: ILL_NIGHTMARE
         Count: 10
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Swaying_Mane
     Drops:
       - Mob: ILL_NIGHTMARE
         Item: Swaying_Mane
@@ -10990,6 +12959,12 @@ Body:
     Targets:
       - Mob: GASTER
         Count: 15
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: DeadlyPoisonPowder
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Explosive_Powder
   - Id: 14673
     Title: Time to Make Bombs
     TimeLimit: 4h
@@ -11001,11 +12976,21 @@ Body:
     Targets:
       - Mob: ILL_DRAINLIAR
         Count: 10
+      - Id: 1 # metaling: item counter
+        Count: 20
+        Item: Short_Bat_Fur
   - Id: 14676
     Title: Break Time
     TimeLimit: 4h
   - Id: 14677
     Title: Studying in Dim Light
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: NightmareOfLump
+      - Id: 2 # metaling: item counter
+        Count: 10
+        Item: Shining_Spore
   - Id: 14678
     Title: Time to Study
     TimeLimit: 4h
@@ -11044,6 +13029,10 @@ Body:
     Title: To Payon
   - Id: 14694
     Title: To Prontera Field
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: HelpmeShorty
   - Id: 14695
     Title: Cheer up, Sunsammi!
     TimeLimit: +30mn
@@ -11176,6 +13165,10 @@ Body:
     TimeLimit: 4h
   - Id: 15110
     Title: Fighting Ice with Fire
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Dry_Branch
   - Id: 15111
     Title: Hunt Angry Ice Titans # metaling: upstream has "Furious Ice"
     Targets:
@@ -11274,11 +13267,18 @@ Body:
     Title: "Service: Book lending agent"
   - Id: 16024
     Title: "Service: Loaned book delivery"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Borrow_Book
   - Id: 16025
     Title: "Service: Exploring the Mine Dungeon"
     Targets:
       - Mob: PITMAN
         Count: 30
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Gun_Powder
   - Id: 16026
     Title: "Service: Exploring the Mine Dungeon"
     Targets:
@@ -11286,25 +13286,56 @@ Body:
         Count: 20
       - Mob: VENOMOUS
         Count: 20
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Explosive_Powder
   - Id: 16027
     Title: "Service: Cookies delivery"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Handmade_cookie2
   - Id: 16028
     Title: "Service: Cookies delivery"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Handmade_cookie2
   - Id: 16029
     Title: "Service: Cookies delivery"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Handmade_cookie2
   - Id: 16030
     Title: "Service: Cookies delivery"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Handmade_cookie2
   - Id: 16031
     Title: "Service: Cookies delivery"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Handmade_cookie2
   - Id: 16032
     Title: Hospitality to senior
   - Id: 16033
     Title: Bring dessert and listen the story
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Handmade_cookie2
   - Id: 16034
     Title: Sweet cookies once a day
     TimeLimit: 4h
   - Id: 16035
     Title: "Delivery: Explosive revolver materials"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Rachels_Revolver
   - Id: 16036
     Title: Expert's keen eye
   - Id: 16037
@@ -11312,10 +13343,22 @@ Body:
     TimeLimit: 4h
   - Id: 16038
     Title: Collect 2 Oridecons
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 2
+        Item: Oridecon
   - Id: 16039
     Title: Collect 2 Eluniums
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 2
+        Item: Elunium
   - Id: 16040
     Title: Collect 5 Irons
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Iron
   - Id: 16041
     Title: "Investigation: Capture strolling cat operation"
   - Id: 16042
@@ -11329,8 +13372,16 @@ Body:
     Title: Veteran's small memorial service
   - Id: 16046
     Title: DIY obtaining bouquet materials
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Smooth_Paper
   - Id: 16047
     Title: Quiet memorial ceremony
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Cherish_Bouquet
   - Id: 16048
     Title: Traces of old story
   - Id: 16049
@@ -11340,18 +13391,38 @@ Body:
     Title: Tribute hour
   - Id: 16051
     Title: DIY obtaining bouquet materials
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Smooth_Paper
   - Id: 16052
     Title: Quiet memorial ceremony
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Cherish_Bouquet
   - Id: 16053
     Title: Ongoing old story
   - Id: 16054
     Title: Differentiated advertising strategy
   - Id: 16055
     Title: "Advertising: Dou you want a clean city?"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Arms_Shop_AD
   - Id: 16056
     Title: "Advertising: Then blow it all away!"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Arms_Shop_AD
   - Id: 16057
     Title: "Advertising: Suitable revenge for old age!"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Arms_Shop_AD
   - Id: 16058
     Title: Slow advertising effect
     TimeLimit: 4h
@@ -11402,6 +13473,9 @@ Body:
     Targets:
       - Mob: COYOTE
         Count: 30
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Juice_Package
   - Id: 16079
     Title: Back for More Coyotes Tomorrow
     TimeLimit: 4h
@@ -11457,6 +13531,9 @@ Body:
         Count: 10
       - Mob: ILL_SOLIDER
         Count: 10
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Rotten_Meat
   - Id: 16102
     Title: Emergency food procurement 2
     Targets:
@@ -11483,6 +13560,9 @@ Body:
     Targets:
       - Mob: ILL_ASSULTER
         Count: 10
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Shabby_Metal_Chip
     Drops:
       - Mob: ILL_ASSULTER
         Item: Shabby_Metal_Chip
@@ -11497,6 +13577,9 @@ Body:
         Count: 10
       - Mob: ILL_SOLIDER
         Count: 10
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Rotten_Meat
   - Id: 16112
     Title: Endless Hunger 2
     Targets:
@@ -11759,6 +13842,10 @@ Body:
     TimeLimit: 4h
   - Id: 16435
     Title: Searching for Gardener
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: GARDENERS_COOKIE
   - Id: 16436
     Title: Searching for Gardener - Waiting
     TimeLimit: 4h
@@ -12033,6 +14120,10 @@ Body:
     Title: Finding Patrick
   - Id: 17032
     Title: Finding Patrick
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Id_Card
   - Id: 17033
     Title: For all future work
   - Id: 17034
@@ -12040,6 +14131,9 @@ Body:
     Targets:
       - Mob: EP17_1_DOLOR1
         Count: 20
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Id_Card
     Drops:
       - Mob: EP17_1_DOLOR1
         Item: Id_Card
@@ -12080,6 +14174,10 @@ Body:
     Title: "Repeater Confirmed: Restaurant"
   - Id: 17335
     Title: Parts of the repeater
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Autodoll_Communicator
     Drops:
       - Mob: EP17_2_BETA_BASIC_NG
         Item: Autodoll_Communicator
@@ -12094,6 +14192,10 @@ Body:
     Title: Supply the spare parts
   - Id: 17340
     Title: Supply the spare parts
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Autodoll_Communicator
     Drops:
       - Mob: EP17_2_BETA_BASIC_NG
         Item: Autodoll_Communicator
@@ -12138,6 +14240,10 @@ Body:
     Title: Head body arms legs
   - Id: 17358
     Title: Basement status check completed
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: EMERGENCY_KEY
   - Id: 17359
     Title: Ground warehouse clearance
     Targets:
@@ -12187,6 +14293,9 @@ Body:
         Count: 10
       - Mob: EP17_2_BETA_CLEANER_B
         Count: 10
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Broken_AutoDoll_Parts
   - Id: 17377
     Title: Between hot and cold baths - Waiting
     TimeLimit: 4h
@@ -12234,10 +14343,21 @@ Body:
     Title: Where is My Home (2)
   - Id: 17506
     Title: Where is My Home (3)
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 3
+        Item: Steel
   - Id: 17507
     Title: Where is My Home (4)
   - Id: 17508
     Title: "[Daily] Shortage of Supplies"
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Steel
+      - Id: 2 # metaling: item counter
+        Count: 10
+        Item: Ep18_Very_Ddan_Crystal
     Drops:
       - Mob: EP18_GREY_WOLF
         Item: Ep18_Very_Ddan_Crystal
@@ -12249,6 +14369,10 @@ Body:
     Title: There are no evil beasts in this world (1)
   - Id: 17511
     Title: There are no evil beasts in this world (2)
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Meat
   - Id: 17512
     Title: There are no evil beasts in this world (3)
   - Id: 17513
@@ -12317,6 +14441,10 @@ Body:
     Title: Broken Core 10
   - Id: 18013
     Title: To the designated point
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 5
+        Item: Broken_Dollcore
   - Id: 18014
     Title: Unexpected big fish
   - Id: 18015
@@ -12328,6 +14456,9 @@ Body:
     Targets:
       - Mob: MD_SWEETY
         Count: 1
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: ELYUMINA_RADAR
   - Id: 18018
     Title: To the non-official lounge
   - Id: 18019
@@ -12346,6 +14477,10 @@ Body:
     TimeLimit: 4h
   - Id: 18024
     Title: Core collection
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Broken_Dollcore
     Drops:
       - Mob: G_EP17_2_HEART_HUNTER
         Item: Broken_Dollcore
@@ -12384,8 +14519,19 @@ Body:
     Title: Back to the swamp
   - Id: 18067
     Title: Make the paste
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 10
+        Item: Sticky_Herb
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Medicine_Bowl
   - Id: 18068
     Title: Fixing the Matrushka
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: High_Strength_Adhesive
   - Id: 18069
     Title: Report to Gallina
   - Id: 18070
@@ -12402,10 +14548,22 @@ Body:
     Title: Containing People's Speech
   - Id: 18076
     Title: Containing People's Speech
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 40
+        Item: Yaga_Pestle
   - Id: 18077
     Title: Csar's Request
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Magic_Gourd_Bottle
   - Id: 18078
     Title: Baba Yaga's Secret Medicine
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Yaga_Secret_Medicine
   - Id: 18079
     Title: Winter is Banished
   - Id: 18080
@@ -12419,6 +14577,10 @@ Body:
     Title: Fact Finding
   - Id: 18085
     Title: Direction of Prayer
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Ep18_Mini_Elly
   - Id: 18086
     Title: "[Daily] Gray Wolf Forest Hunting"
     Targets:
@@ -13429,6 +15591,16 @@ Body:
     TimeLimit: +4h
   - Id: 60211
     Title: Thor Volcano base camp
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: File01
+      - Id: 2 # metaling: item counter
+        Count: 1
+        Item: Broken_Thermometer
+      - Id: 3 # metaling: item counter
+        Count: 1
+        Item: Note_Of_Geologist
   - Id: 60212
     Title: Thor Volcano base camp
   - Id: 60213
@@ -13509,6 +15681,10 @@ Body:
     Title: The Eye of Hellion
   - Id: 65005
     Title: The Eye of Hellion
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Wheel
   - Id: 65006
     Title: The Eye of Hellion
   - Id: 65007
@@ -13541,15 +15717,27 @@ Body:
     Title: The Eye of Hellion
   - Id: 65021
     Title: The Eye of Hellion
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: White_Potion
   - Id: 65022
     Title: The Eye of Hellion
   - Id: 65023
     Title: The Eye of Hellion
   - Id: 65024
     Title: The Eye of Hellion
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Blue_Gemstone
   - Id: 65025
     Title: The Eye of Hellion
   - Id: 65026
     Title: The Eye of Hellion
   - Id: 65027
     Title: The Eye of Hellion
+    Targets:
+      - Id: 1 # metaling: item counter
+        Count: 1
+        Item: Slate
