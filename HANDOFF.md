@@ -9,6 +9,13 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
 - **The client kit moved into this repo (2026-12-21):** `tools/metaling/client_kit/` (its `README.md`). A clean clone
   plus a fresh client reproduces the installed client; details in "Client kit move" below. The relocated build is
   installed and the old `translation_kit/` is deleted (user, 2026-12-21).
+- **Moved to a Mac (2026-12-23):** the workspace is a fresh clone on macOS with Docker Desktop (arm64); the old machine
+  ran Linux with Podman. Mac fixes: 2ad8263 (kit shell tools), 69bb5f2 (Python venv), ca5d00e (no machine paths),
+  06089e3 (`install.py` looked for the client in `/proc`). The server builds and loads cleanly here (24,169 NPCs, 4,824
+  quests), and `install.py --check` finds the game identical to the repo build. **The old machine's gitignored work did
+  not move:** the wave reports in `tools/metaling/questnav/work/reports/` and the kit's `out/installed_before/` backups
+  named below exist only there. The game folder came with its `new.grf.bak*` files. An upstream rathena checkout on the
+  Mac used the same container names and database volume; its containers were removed (user, 2026-12-23).
 - **Milestone step 4, quest guidance: all waves are done (2026-12-22).** 2,120 quests have guide lines, every unlinked
   step was reviewed, and the client is installed. The user checked the Malaya links in game: they work; nothing later was
   tested in game. **The collected script bugs are fixed (2026-12-22)**, see "Script bug fixes" below. **Next: the solo
