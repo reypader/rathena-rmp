@@ -20,7 +20,7 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   step was reviewed, and the client is installed. The user checked the Malaya links in game: they work; nothing later was
   tested in game. **The collected script bugs are fixed (2026-12-22)**, see "Script bug fixes" below. **The solo access
   wave is done (2026-12-23)**, see "Solo access wave" below; social and PvP activities stay multi-player (parked item).
-  **Item requirements: waves 1 to 8 of 10 are done (2026-12-23)**, see "Item requirements" below; next is wave 9. The
+  **Item requirements: waves 1 to 9 of 10 are done (2026-12-23)**, see "Item requirements" below; next is wave 10. The
   other points under "Still open from the assessment" wait. The user wanted sessions kept short to manage context (2026-12-21). Step 3 (easier dialog navigation) is not
   started; the user chose step 4 first. The approach proposed for step 3: survey how the scripts handle menus, `next`
   and `close`, agree on rules, then pilot one small file. The rule in `CLAUDE.md` comes first: an early close must
@@ -475,6 +475,19 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   12004; now notes). The Juperos plates (11019-11022, any new one of four kinds) and Baba Yaga's diamond (any of three)
   stay in words. `req` rows and notes that repeated the new line were removed. Client rebuilt and installed (backup
   `tools/metaling/client_kit/out/installed_before/2026-12-23_113835/`). Nothing tested in game.
+- **Wave 9: jobs_22, jobs_first_21 and jobs_third, done** (draft b1712e57f, review 49e0735ae). 68 quests have a `Bring:`
+  line. Misses added by hand: Mr. Smith's lists (2018, 2019), the Alchemist and Sage application items (2028-2030, 2043,
+  2044), Bain's parts (2038), Uncle Hairy's (3002), the Crusader lists (3006-3008) and Holy Water (3013), the Blacksmith
+  material and delivery steps (2003-2012, 2015), all seven Hunter lists (4002-4008), Sir Andrew's second list (9002) and
+  Cheehee's stars (7010). The client text is wrong in 2003, 2005-2007, 3006-3008, 4002 and 7001-7003; a note says so.
+  Only checked, so notes: Lucius' items (2053-2059) and Aile's (7001-7003, she takes only the 10,000 Zeny). Dropped:
+  the Illusion Flower (2033, an optional shortcut, now a note), the Maneater Blossom (3001, Lalo refuses it), rows on
+  quests set and completed at once (2016, 8008), the Monk mushrooms (either kind, 3027), and test items that are handed
+  out or cleaned up. No whole-stack taker needed fixing (audit below). Client rebuilt and installed (backup
+  `tools/metaling/client_kit/out/installed_before/2026-12-23_114500/`). Nothing tested in game.
+  - Seen on the way, not fixed: `crusader.txt` line 74. A player who already has the item list (3006-3008) and hands in a
+    Chivalry Emblem and a Hand of God instead moves on, but the quest is not changed to 3009, so the quest window stays on
+    the item list and the later `changequest 3009,3010` has nothing to change.
 - **Whole-stack takers, all loaded scripts checked (2026-12-23)**, so waves 9 and 10 don't need to look again. The search was
   `grep -rnE 'delitem[ (]*[^,;]+, *countitem' npc` plus counts read into a variable first.
   - Fixed (`// metaling:`): the Drunken Man (`quests_ein.txt`, 100 Apples), Rock Ridge's Demon (14672, 10 Deadly Poison
@@ -494,12 +507,11 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   (lines whose quest text links the item already are left out). Most are shops, enchants, crafting, cleanup or
   cooldown dailies; the rest are real misses. In wave 3 it listed about 40 lines per guide, 9 of them real.
 - **Waves left**, about 50 quests each (`items.py --dry-run`, 2026-12-23, review rows in brackets; it misses quests ended through `callsub`, so grep
-  the guide's scripts for `callsub` with item IDs too): 9: jobs_22 16 (6),
-  jobs_first_21 13 (9), jobs_third 15 (12). 10: rockridge 12 (5), rachel 6, veins 7, academy 7 (3), eden 5 (2), then
+  the guide's scripts for `callsub` with item IDs too): 10: rockridge 12 (5), rachel 6, veins 7, academy 7 (3), eden 5 (2), then
   the two kill steps above and item steps in quests no guide lists.
 
 ## Step 4: next
-- Item requirements, wave 9 (see "Item requirements" above).
+- Item requirements, wave 10 (see "Item requirements" above).
 - The other points under "Still open from the assessment".
 - If the client data changes (`data.grf`), rerun `tools/metaling/questnav/navi_maps.py`.
 - Before a wave, if `assess.py` fails because `work/files.tsv` of the proofreading is missing, rerun
