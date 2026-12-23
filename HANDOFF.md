@@ -400,8 +400,8 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   `tools/metaling/client_kit/out/installed_before/2026-12-23_095721/`). Nothing tested in game.
 - **Wave 3: ep13 and ep15, done** (24fc725-0e2b701). 56 quests got a `Bring:` line (ep13 39, ep15 17). The scan's
   usual blind spot was the biggest source of misses: the NPC takes the items, and the quest only changes on the next
-  talk or with a bare `setquest` (ep13 7038, 7039, 7064, 8197, 8203; ep15 5359, 7648, 7650, 7652). Worth knowing in
-  game: Snorren (ep13 7064) takes every Yggdrasil Berry you carry, not only the 6 the quest gives; now a note.
+  talk or with a bare `setquest` (ep13 7038, 7039, 7064, 8197, 8203; ep15 5359, 7648, 7650, 7652). Snorren (ep13 7064)
+  took every Yggdrasil Berry you carried; he now takes the 6 the quest gives (user, 2026-12-23, `// metaling:`).
   Counts follow the scripts where the client text differs (Taab's feed jobs, 7043-7046, take 30 where the text says
   10). Quests no guide listed because their IDs are computed (`setquest 2179+...`, `changequest 7031+...`) were added
   to `ep13.tsv`: Dr. Lifeguard's daily ore runs 2179-2181 (with item rows) and 7031-7033 (skip). Dropped: Lugen's

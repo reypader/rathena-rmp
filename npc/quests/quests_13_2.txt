@@ -1767,9 +1767,8 @@ man_in01,175,59,5	script	Snorren#ep13_13	454,{
 				mes "I saw this fruit from time to time, but never thought this would be a cure..?";
 				next;
 				mes "[Snorren]";
-				mes "I will take everything you've brought with you!";
-				set .@temp_ig,countitem(607);
-				delitem 607,.@temp_ig; //Yggdrasilberry
+				mes "I will take six of them!";
+				delitem 607,6; //Yggdrasilberry // metaling: was every berry carried; 6 is what the check asks for
 				set ep13_mdrama,18;
 				next;
 				mes "[Snorren]";
