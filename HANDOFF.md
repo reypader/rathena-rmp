@@ -20,7 +20,7 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   step was reviewed, and the client is installed. The user checked the Malaya links in game: they work; nothing later was
   tested in game. **The collected script bugs are fixed (2026-12-22)**, see "Script bug fixes" below. **The solo access
   wave is done (2026-12-23)**, see "Solo access wave" below; social and PvP activities stay multi-player (parked item).
-  **Item requirements: waves 1 to 6 of 10 are done (2026-12-23)**, see "Item requirements" below; next is wave 7. The
+  **Item requirements: waves 1 to 7 of 10 are done (2026-12-23)**, see "Item requirements" below; next is wave 8. The
   other points under "Still open from the assessment" wait. The user wanted sessions kept short to manage context (2026-12-21). Step 3 (easier dialog navigation) is not
   started; the user chose step 4 first. The approach proposed for step 3: survey how the scripts handle menus, `next`
   and `close`, agree on rules, then pilot one small file. The rule in `CLAUDE.md` comes first: an early close must
@@ -80,6 +80,11 @@ is settled, remove it here and record the outcome with the details below.
   10-14 players around Lospii; Gift Boxes, Old Blue and Violet Boxes, a chance at Sabbath, Slaughter or Quadrille, exp),
   Guild Relay (castle-owning guild, 12 second-class jobs, parties of exactly 6, 8 or 10; Soul items, Yggdrasil items)
   and Hugel Bingo (5 players; Prize Medals). Marriage stays two-player, with no reward question.
+
+- **The Boatswain's dailies can't be finished** (found 2026-12-23, read in the script, not tested): in
+  `npc/re/custom/lasagna/lasagna_npcs.txt`, about line 6869, `if (.@count == 0)` is the wrong way round. `.@count` is 1
+  when items are missing, so a player who has them (14560, 14561, 14562) is called empty-handed, and one who doesn't
+  reaches the `delitem`, which fails and ends the script. Proposed fix: `if (.@count)`.
 
 The "Parked in wave N" lists in step 2 have the line numbers and the smaller items.
 
@@ -453,6 +458,17 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   Not requirements: the Temple of Demon God souls, the Villa hard-mode key, Gelkah's Courtesy Ticket prizes. Client
   rebuilt and installed (backup `tools/metaling/client_kit/out/installed_before/2026-12-23_111519/`). Nothing tested
   in game.
+- **Wave 7: malaya and lasagna, done** (draft 438d46ca3, script fix 794cca2de, review 2956b8d60). 48 quests have a `Bring:` line.
+  **Whole-stack takers fixed** (`// metaling:`): Woeon (7391, 30 Jejellopy), Kiko (7406, 10 Evil Spirit Bones), the Kid
+  and the Tool Merchant (7716, 1 Delivery Box; spare boxes from extra Eggrings now stay with the player), Eggling
+  (14540, 3 Basilac Clams), the Boatswain (14558, 5 Basilac Clams; he still says "Give me all you have"). None are left
+  in these two scripts. Moved: Malaya's holy item deliveries 7359-7364 are set and completed at once, so 7351 lists the 6
+  Blue Gemstones and 6 Holy Waters. Misses added by hand: Totoy's Green Potion (2272), the nurse's Rotten Bandages
+  (11284), the flowers for Diwata's repeat bouquet (7402), and the daily lunchbox run (14577, 14578), which no guide
+  listed and now has links too. Only shown, so a note: the Delivery Box at Aglio (7715), Haru's Red Herb (7718). Sloth
+  (7719) checks 2 Red Herbs and takes 1. Dropped: the Boarding Pass (14545, set and completed at once). Not requirements:
+  the agimat and belt crafting, the refiner and tattooist, the Pintados dyestuff donations, Doram Token shops. Client rebuilt and
+  installed (backup `tools/metaling/client_kit/out/installed_before/2026-12-23_112328/`). Nothing tested in game.
 - **Whole-stack takers in later waves' files** (`grep -nE "delitem[ (]*[0-9A-Za-z_.@]+ *, *countitem\(" npc`): check
   each in its wave and fix it the same way where a step needs a fixed count, e.g. `LostFarm.txt` (instances),
   `quests_15_*`, `quests_16_1`, `quests_rockridge`, `quests_malaya`, the third-class job quests.
@@ -461,12 +477,12 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   (lines whose quest text links the item already are left out). Most are shops, enchants, crafting, cleanup or
   cooldown dailies; the rest are real misses. In wave 3 it listed about 40 lines per guide, 9 of them real.
 - **Waves left**, about 50 quests each (`items.py --dry-run`, 2026-12-23, review rows in brackets; it misses quests ended through `callsub`, so grep
-  the guide's scripts for `callsub` with item IDs too): 7: malaya 29 (2), lasagna 23 (4). 8: old_towns 28 (2), lighthalzen 12 (2), nameless 10. 9: jobs_22 16 (6),
+  the guide's scripts for `callsub` with item IDs too): 8: old_towns 28 (2), lighthalzen 12 (2), nameless 10. 9: jobs_22 16 (6),
   jobs_first_21 13 (9), jobs_third 15 (12). 10: rockridge 12 (5), rachel 6, veins 7, academy 7 (3), eden 5 (2), then
   the two kill steps above and item steps in quests no guide lists.
 
 ## Step 4: next
-- Item requirements, wave 7 (see "Item requirements" above).
+- Item requirements, wave 8 (see "Item requirements" above).
 - The other points under "Still open from the assessment".
 - If the client data changes (`data.grf`), rerun `tools/metaling/questnav/navi_maps.py`.
 - Before a wave, if `assess.py` fails because `work/files.tsv` of the proofreading is missing, rerun
