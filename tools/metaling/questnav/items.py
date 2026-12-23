@@ -177,7 +177,11 @@ def main():
             print(f'  {q}: the client text links every item already', file=sys.stderr)
             continue
         first = next(r for r in rows if r['quest'] == str(q))
-        for key, e in sorted(found[q].items(), key=lambda kv: (kv[0] != 'zeny', str(kv[0]))):
+        # in the order the script takes them (its last mention is usually the delitem), Zeny last
+        def order(kv):
+            f, no = kv[1]['where'][-1].rsplit(':', 1)
+            return (kv[0] == 'zeny', f, int(no))
+        for key, e in sorted(found[q].items(), key=order):
             r = dict.fromkeys(cols, '')
             for c in ('kind', 'client', 'title', 'summary', 'description'):
                 r[c] = first.get(c, '')
