@@ -175,6 +175,17 @@ def main():
     done = {r['quest'] for r in rows if r['action'] == 'item' or
             (r['action'] in ('skip', 'review') and item_label.match(r.get('label', '')))}
     owned = {int(r['quest']) for r in rows if r['action'] in ('link', 'req', 'note') and r['quest'] not in done}
+    # quests this guide lists only as skip (most: the client linked them already) are its too, unless another guide
+    # lists them; cooldown markers never take items
+    elsewhere = set()
+    for other in glob.glob(os.path.join(HERE, 'guides', '*.tsv')):
+        if os.path.abspath(other) != os.path.abspath(path):
+            elsewhere |= {l.split('\t', 1)[0] for l in open(other, encoding='utf-8').read().splitlines()[1:]}
+    listed = collections.defaultdict(set)
+    for r in rows:
+        listed[r['quest']].add(r['action'])
+    owned |= {int(q) for q, acts in listed.items() if acts == {'skip'} and q not in elsewhere and q not in done
+              and next(r for r in rows if r['quest'] == q).get('kind') != 'cooldown'}
     names, aegis = gen_client.item_names(), aegis_ids()
     desc = gen_client.read_descriptions(os.path.join(gen_client.KIT, 'out', 'OngoingQuestInfoList_True.lua'))
     found = collect(loaded_files(), owned, aegis)
