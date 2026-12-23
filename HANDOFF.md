@@ -25,8 +25,8 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   started; the user chose step 4 first. The approach proposed for step 3: survey how the scripts handle menus, `next`
   and `close`, agree on rules, then pilot one small file. The rule in `CLAUDE.md` comes first: an early close must
   never skip a variable or item change that a later step needs.
-- **Pushed:** everything up to this handoff went to `origin/metaling` on 2026-12-20 at the user's request. Later commits
-  stay local until the user asks again.
+- **Pushed:** everything up to this handoff went to `origin/metaling` on 2026-12-23 at the user's request (before that,
+  2026-12-20). Later commits stay local until the user asks again.
 - **Nothing from 2026-12-20 was tested in game.** The map server loads cleanly (24,169 NPCs, no script errors).
 - **Lessons from the name work:**
   - Renaming an NPC means its header, speaker tags and every quoted reference. `stringdiff.py` reports the header lines as
