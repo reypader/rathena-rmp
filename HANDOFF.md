@@ -420,6 +420,14 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   Tamarin's Yummy Stem check (11357; 11359 takes them). Not requirements: the Juno Monster Society sodas (cooldown
   resets, teleports), the illusion enchant and biolab entry fees. Client rebuilt and installed (backup
   `tools/metaling/client_kit/out/installed_before/2026-12-23_103829/`). Nothing tested in game.
+- **Whole-stack takers in waves 1-3, fixed** (7536e81, user, 2026-12-23): Song Zhi Du (Louyang 11074, 11075; the note
+  now only warns that 7 tries in 10 fail), Sun Mao (8 Gunpowder), ep15's Operation Control Devices (7615, 20) and Fresh
+  Grapes (5359, 30), Dr. Lifeguard's ore dailies (ep13 2179-2181, 10 or 5 Rough Minerals). Left as they are: cleanups
+  of quest-only items (ep13's Tracing Log and Valdes, ep15's Reward Coordinator, Piffs and the memory portal, Malangdo's
+  Picture Fragments, Lifeguard's Stone Fragments), Hibba swapping the Expedition Reports for a new set, the Token of
+  Destruction 1:1 exchange, Mora 1112 (already capped at 30), the debug helper at `verus04,3,3`. Seen on the way, not
+  fixed: the Reward Coordinator (`quests_15_1.txt`, about line 6211) checks the Wood count before deleting the Ropes.
+  Client rebuilt and installed (backup `out/installed_before/`, latest). Nothing tested in game.
 - **Whole-stack takers in later waves' files** (`grep -nE "delitem[ (]*[0-9A-Za-z_.@]+ *, *countitem\(" npc`): check
   each in its wave and fix it the same way where a step needs a fixed count, e.g. `LostFarm.txt` (instances),
   `quests_15_*`, `quests_16_1`, `quests_rockridge`, `quests_malaya`, the third-class job quests.
