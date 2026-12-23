@@ -3,5 +3,7 @@
 MSI_GUILD_STORAGE_ITEM_IN_OUT	In/Out
 MSI_ZEROQUEST_QUESTHELP_2	- ALL: View all accepted quests
 MSI_ZEROQUEST_QUESTHELP_4	- You can narrow your search further within the quest list sorted by the combo box.
-# The quest window's heading above the counters: neutral, because item counters use it too.
-MSI_RENEW_QUEST_DETAIL_MONSTER	Objectives	Monster
+# The quest window's headings, short because the client cuts them after about 9 letters. The counters' heading ("Monster")
+# is neutral, because item counters use it too.
+MSI_RENEW_QUEST_DETAIL_DESCRIPTION	Details	Description
+MSI_RENEW_QUEST_DETAIL_MONSTER	Goals	Monster

@@ -64,7 +64,7 @@ to the same instructions as the Korean one.
 **`new.grf`** (`grf_build.py`), from the downloaded `new.grf` every time:
 1. `data\clientinfo.xml`: the login server address (`SERVER_ADDRESS`).
 2. `data\msgstringtable.csv`: the keys in `msgstringtable_fill.tsv` (3 that are blank in the download, and
-   the quest window's "Monster" heading, now "Objectives"). The build stops if the download's text isn't the expected one.
+   the quest window's "Description" and "Monster" headings, now "Details" and "Goals"). The build stops if the download's text isn't the expected one.
 3. `skillinfoz\skillinfolist.lub`, `skilldescript.lub`: rAthena's skill names (`gen_rathena_skills.py build`, from
    `grf_src/`, which `setup.sh` extracts from the download).
 4. House spellings in every text file (`gen_spelling_grf.py`). Names after `_` and upper-case IDs are left alone.
