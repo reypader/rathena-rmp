@@ -179,6 +179,7 @@ uint64 QuestDatabase::parseBodyNode(const ryml::NodeRef& node) {
 				target->element = ELE_ALL;
 				target->mapid = -1;
 				target->map_name = "";
+				target->item_id = 0;
 			}
 
 			if (!this->nodeExists(targetNode, "Mob")) {
@@ -285,6 +286,23 @@ uint64 QuestDatabase::parseBodyNode(const ryml::NodeRef& node) {
 					}
 
 					target->mapid = map_mapindex2mapid(mapindex);
+				}
+
+				// metaling: item objectives
+				if (this->nodeExists(targetNode, "Item")) {
+					std::string item_name;
+
+					if (!this->asString(targetNode, "Item", item_name))
+						return 0;
+
+					std::shared_ptr<item_data> item = item_db.search_aegisname( item_name.c_str() );
+
+					if (!item) {
+						this->invalidWarning(targetNode["Item"], "Item %s does not exist, skipping.\n", item_name.c_str());
+						return 0;
+					}
+
+					target->item_id = item->nameid;
 				}
 
 				if (this->nodeExists(targetNode, "MapName")) {
@@ -533,6 +551,7 @@ int32 quest_pc_login(map_session_data *sd)
 	if (!sd->avail_quests)
 		return 1;
 
+	quest_update_items(sd, 0, false); // metaling: item objectives
 	clif_quest_send_list(sd);
 
 #if PACKETVER < 20141022
@@ -616,6 +635,7 @@ int32 quest_add(map_session_data *sd, int32 quest_id)
 	sd->quest_log[n].time = (uint32)quest_time(qi);
 	sd->quest_log[n].state = Q_ACTIVE;
 	sd->save_quest = true;
+	quest_update_items(sd, 0, false); // metaling: item objectives
 
 	clif_quest_add(sd, &sd->quest_log[n]);
 	clif_quest_update_objective(sd, &sd->quest_log[n]);
@@ -665,6 +685,7 @@ int32 quest_change(map_session_data *sd, int32 qid1, int32 qid2)
 	sd->quest_log[i].time = (uint32)quest_time(qi);
 	sd->quest_log[i].state = Q_ACTIVE;
 	sd->save_quest = true;
+	quest_update_items(sd, 0, false); // metaling: item objectives
 
 	clif_quest_delete(sd, qid1);
 	clif_quest_add(sd, &sd->quest_log[i]);
@@ -772,6 +793,9 @@ void quest_update_objective(map_session_data *sd, mob_data* md)
 		for (int32 j = 0; j < qi->objectives.size(); j++) {
 			uint8 objective_check = 0;
 
+			if (qi->objectives[j]->item_id != 0) // metaling: item objectives don't count kills
+				continue;
+
 			if (qi->objectives[j]->mob_id == md->mob_id)
 				objective_check = total_check;
 			else if (qi->objectives[j]->mob_id == 0) {
@@ -835,6 +859,56 @@ void quest_update_objective(map_session_data *sd, mob_data* md)
 		}
 	}
 	pc_show_questinfo(sd);
+}
+
+/**
+ * metaling: Recounts the item objectives of a character's quests from the inventory.
+ * Counts go up and down with the inventory and stop at the objective's count.
+ * @param sd: Character's data
+ * @param nameid: Item whose amount changed, or 0 to recount every item objective
+ * @param notify: Whether to send changed counts to the client
+ */
+void quest_update_items(map_session_data *sd, t_itemid nameid, bool notify)
+{
+	nullpo_retv(sd);
+
+	for (int32 i = 0; i < sd->avail_quests; i++) {
+		if (sd->quest_log[i].state == Q_COMPLETE)
+			continue;
+
+		std::shared_ptr<s_quest_db> qi = quest_search(sd->quest_log[i].quest_id);
+		if (!qi)
+			continue;
+
+		bool changed = false;
+
+		for (size_t j = 0; j < qi->objectives.size(); j++) {
+			const std::shared_ptr<s_quest_objective>& objective = qi->objectives[j];
+
+			if (objective->item_id == 0 || (nameid != 0 && objective->item_id != nameid))
+				continue;
+
+			int32 count = 0;
+
+			for (int32 k = 0; k < MAX_INVENTORY && count < objective->count; k++) {
+				if (sd->inventory.u.items_inventory[k].nameid == objective->item_id && sd->inventory.u.items_inventory[k].expire_time == 0) // no rentals, like countitem
+					count += sd->inventory.u.items_inventory[k].amount;
+			}
+
+			count = min(count, static_cast<int32>(objective->count));
+
+			if (sd->quest_log[i].count[j] != count) {
+				sd->quest_log[i].count[j] = count;
+				changed = true;
+			}
+		}
+
+		if (changed) {
+			sd->save_quest = true;
+			if (notify)
+				clif_quest_update_objective(sd, &sd->quest_log[i]);
+		}
+	}
 }
 
 /**
@@ -963,6 +1037,7 @@ static int32 quest_reload_check_sub(map_session_data *sd, va_list ap)
 	sd->num_quests = j;
 	ARR_FIND(0, sd->num_quests, i, sd->quest_log[i].state == Q_COMPLETE);
 	sd->avail_quests = i;
+	quest_update_items(sd, 0, true); // metaling: item objectives
 
 	return 1;
 }

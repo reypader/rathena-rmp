@@ -36,6 +36,7 @@ struct s_quest_objective {
 	int16 mapid;
 	std::string map_name;
 	std::vector<uint16> mobs_allowed;
+	t_itemid item_id; // metaling: when set, the objective counts this item in the inventory instead of kills
 };
 
 struct s_quest_db {
@@ -77,6 +78,7 @@ int32 quest_delete(map_session_data *sd, int32 quest_id);
 int32 quest_change(map_session_data *sd, int32 qid1, int32 qid2);
 int32 quest_update_objective_sub(block_list *bl, va_list ap);
 void quest_update_objective(map_session_data *sd, mob_data* md);
+void quest_update_items(map_session_data *sd, t_itemid nameid, bool notify); // metaling: item objectives
 int32 quest_update_status(map_session_data *sd, int32 quest_id, e_quest_state status);
 int32 quest_check( const map_session_data* sd, int32 quest_id, e_quest_check_type type );
 

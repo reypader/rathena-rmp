@@ -6085,6 +6085,7 @@ enum e_additem_result pc_additem(map_session_data *sd,struct item *item,int32 am
 	}
 
 	achievement_update_objective(sd, AG_GET_ITEM, 1, id->value_sell);
+	quest_update_items(sd, id->nameid, true); // metaling: item objectives
 	pc_show_questinfo(sd);
 
 	return ADDITEM_SUCCESS;
@@ -6109,6 +6110,8 @@ char pc_delitem(map_session_data *sd,int32 n,int32 amount,int32 type, int16 reas
 
 	log_pick_pc(sd, log_type, -amount, &sd->inventory.u.items_inventory[n]);
 
+	const t_itemid nameid = sd->inventory.u.items_inventory[n].nameid; // metaling: the slot may be cleared below
+
 	sd->inventory.u.items_inventory[n].amount -= amount;
 	sd->weight -= sd->inventory_data[n]->weight*amount ;
 	if( sd->inventory.u.items_inventory[n].amount <= 0 ){
@@ -6122,6 +6125,7 @@ char pc_delitem(map_session_data *sd,int32 n,int32 amount,int32 type, int16 reas
 	if(!(type&2))
 		clif_updatestatus(*sd,SP_WEIGHT);
 
+	quest_update_items(sd, nameid, true); // metaling: item objectives
 	pc_show_questinfo(sd);
 
 	return 0;

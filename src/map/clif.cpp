@@ -17848,6 +17848,8 @@ std::string clif_quest_string( std::shared_ptr<s_quest_objective> objective ){
 
 	if( !objective->map_name.empty() ){
 		str += objective->map_name;
+	}else if( objective->item_id != 0 ){ // metaling: item objectives show the item's name
+		str += itemdb_ename( objective->item_id );
 	}
 
 	if( !race_name.empty() ){

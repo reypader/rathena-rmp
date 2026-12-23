@@ -63,6 +63,9 @@ If Id is supplied, Count is required for each new entry.
     MaxLevel           Maximum monster level target. Set to 0 to ignore MaxLevel on import.
     Location           Map name where kills are counted.
     MapName            Displayed map name in quest UI.
+    Item               (metaling) Item to collect (aegis item name), only with Id. The counter follows the amount in the
+                       inventory, up and down, instead of kills. The quest UI shows the item's name (cut at 23 bytes)
+                       unless MapName is set. checkquest(<ID>,HUNTING) returns 2 while the items are held.
     MapMobTargets      List of monster names. Only names in the list will increase the kill counter. Only active when Id is used.
       <name>: <bool>   Monster name and whether the monster is added or removed from the list.
 
