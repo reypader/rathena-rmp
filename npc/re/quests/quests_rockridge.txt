@@ -3100,7 +3100,7 @@ rockrdg1,262,90,7	script	Crouched Horse#rr	4_M_CACTUSMAN1,{
 			mes "I know you mean well,";
 			mes "but I don't need so many.";
 		}
-		delitem 25260, .@count;// Violet_Stone_Chip
+		delitem 25260, 10;// Violet_Stone_Chip // metaling: only the 10 asked for, not every one carried
 		erasequest 9460;// Collecting Ore Fragments
 		setquest 9461;// Enough Ores
 		getexp 25000,20000;
