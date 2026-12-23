@@ -20,7 +20,7 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   step was reviewed, and the client is installed. The user checked the Malaya links in game: they work; nothing later was
   tested in game. **The collected script bugs are fixed (2026-12-22)**, see "Script bug fixes" below. **The solo access
   wave is done (2026-12-23)**, see "Solo access wave" below; social and PvP activities stay multi-player (parked item).
-  **Item requirements: waves 1 to 7 of 10 are done (2026-12-23)**, see "Item requirements" below; next is wave 8. The
+  **Item requirements: waves 1 to 8 of 10 are done (2026-12-23)**, see "Item requirements" below; next is wave 9. The
   other points under "Still open from the assessment" wait. The user wanted sessions kept short to manage context (2026-12-21). Step 3 (easier dialog navigation) is not
   started; the user chose step 4 first. The approach proposed for step 3: survey how the scripts handle menus, `next`
   and `close`, agree on rules, then pilot one small file. The rule in `CLAUDE.md` comes first: an early close must
@@ -465,20 +465,41 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   installed (backup `tools/metaling/client_kit/out/installed_before/2026-12-23_112328/`). Nothing tested in game.
 - **The Boatswain's dailies fixed** (user, 2026-12-23, `// metaling:`): 14560, 14561 and 14562 had the item check the
   wrong way round, so players with the items were refused and players without them hit a failing `delitem`. Not tested in game.
-- **Whole-stack takers in later waves' files** (`grep -nE "delitem[ (]*[0-9A-Za-z_.@]+ *, *countitem\(" npc`): check
-  each in its wave and fix it the same way where a step needs a fixed count, e.g. `LostFarm.txt` (instances),
-  `quests_15_*`, `quests_16_1`, `quests_rockridge`, the third-class job quests.
+- **Wave 8: old_towns, lighthalzen and nameless, done** (draft d8590aae5, script fix 61f764d35, review a97bbbdf3). 63 quests have a
+  `Bring:` line. Misses added by hand: the Drunken Man's 100 Apples (2076, now with a link to him), the Glass Bead (2090), the
+  Old Pendant (2093), the Friend's Diary (12005), Fishbone's Jellopy (12014), the files for the Secret Wing (12019, 12021,
+  12022, 12027), Ayothaya's Shaman, White Potion and Red Chile (12034, 12035, 12037, 8126), Moscovia's magic dust, gourd
+  bottle and GUSLI materials (18071, 18072, 18077, 18117), Valdes' wine (3121) and Gooho Ahn's materials (3130). Satra
+  takes 30 Coal over three visits (8084). Dropped: the fox's Holy Water, Bear's Footskin and Tiger Skin (8134; they only
+  improve the odds), the Debt Note at the dryer (3108), and items that are only looked at (Old Pendant 2092, Friend's Diary
+  12004; now notes). The Juperos plates (11019-11022, any new one of four kinds) and Baba Yaga's diamond (any of three)
+  stay in words. `req` rows and notes that repeated the new line were removed. Client rebuilt and installed (backup
+  `tools/metaling/client_kit/out/installed_before/2026-12-23_113835/`). Nothing tested in game.
+- **Whole-stack takers, all loaded scripts checked (2026-12-23)**, so waves 9 and 10 don't need to look again. The search was
+  `grep -rnE 'delitem[ (]*[^,;]+, *countitem' npc` plus counts read into a variable first.
+  - Fixed (`// metaling:`): the Drunken Man (`quests_ein.txt`, 100 Apples), Rock Ridge's Demon (14672, 10 Deadly Poison
+    Powder and 1 Explosive Powder), the Orc Warrior (`2004_headgears.txt`, only the vouchers missing to 10,000), Librarian
+    Jekan (`megingard_seal.txt`, 1 Lantern), Alberta's Tourist (`obb_quest.txt`, 1 Well-baked Cookie; his line now says one).
+  - Left, cleanup of quest or test items: the third job tests, Rebellion's artifacts and Tiny Flame, Monk mushrooms,
+    `the_sign_quest`, `eye_of_hellion`, `dandelion_request`, Morocc's written requests, Okolnir's key, Rock Ridge's Violet
+    Stone, the TE missions' stolen goods.
+  - Left, the player agrees to hand over or sell everything: Thanatos' Liei, Kafra Passes, Glacial Hearts (Rachel), Stems
+    (`tu_archer`), Ei'felle's medals, the coin and ammo exchanges.
+  - Left, other: Riott (`bard_skills.txt`) takes your Eggs only when you have fewer than the 5 he wants; the Ranger test
+    confiscates every Bomb Poring Box, so none can be used in the test.
+  - Seen on the way, not fixed: the TE item missions (`te_mission_main.txt`, about line 411) ask for 10, 20 or 30 items but
+    accept 10 at every level.
 - **Finding misses (step 3 of the README workflow):** `items.py --unclaimed GUIDE...` lists the `delitem` lines of the
   guides' scripts that no item row's evidence names, with the quest command next to each and the guides that list it
   (lines whose quest text links the item already are left out). Most are shops, enchants, crafting, cleanup or
   cooldown dailies; the rest are real misses. In wave 3 it listed about 40 lines per guide, 9 of them real.
 - **Waves left**, about 50 quests each (`items.py --dry-run`, 2026-12-23, review rows in brackets; it misses quests ended through `callsub`, so grep
-  the guide's scripts for `callsub` with item IDs too): 8: old_towns 28 (2), lighthalzen 12 (2), nameless 10. 9: jobs_22 16 (6),
+  the guide's scripts for `callsub` with item IDs too): 9: jobs_22 16 (6),
   jobs_first_21 13 (9), jobs_third 15 (12). 10: rockridge 12 (5), rachel 6, veins 7, academy 7 (3), eden 5 (2), then
   the two kill steps above and item steps in quests no guide lists.
 
 ## Step 4: next
-- Item requirements, wave 8 (see "Item requirements" above).
+- Item requirements, wave 9 (see "Item requirements" above).
 - The other points under "Still open from the assessment".
 - If the client data changes (`data.grf`), rerun `tools/metaling/questnav/navi_maps.py`.
 - Before a wave, if `assess.py` fails because `work/files.tsv` of the proofreading is missing, rerun
