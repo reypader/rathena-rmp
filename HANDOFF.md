@@ -543,11 +543,14 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
 - **Result (user, Linux machine, 2026-12-23): the label works.** The quest window shows "Jellopy 0/5", not "Poring". The
   title ("Raccoon Mansedan") and description are the client's own text for quest 4318. Not reported yet: the view after
   a relog, clicking the objective, handing the items over.
-- **Drawback:** the list's subheading says "Monster". Most likely `MSI_RENEW_QUEST_DETAIL_MONSTER` ("Monster") in `new.grf`'s
-  `data\msgstringtable.csv` (not tested; the older quest window has `MSI_QUESTUI_HUNTMONSTER`, "Target monsters"). A
-  neutral word such as "Objectives" would fit both kinds, but it is one string for every quest. It needs a small addition
-  to the kit (`grf_build.py` only fills blank keys) and the user's OK to replace `new.grf`.
-- **Open (user):** change the heading, and do stage 2 (live count, "Then decide" below)?
+- **Heading (user's decision, 2026-12-23):** the subheading above the counters said "Monster"; it becomes "Objectives" for
+  every quest (`MSI_RENEW_QUEST_DETAIL_MONSTER` in `new.grf`'s string table). It is a row in the kit's
+  `msgstringtable_fill.tsv`, so every build applies it. Installed on the Linux machine; not yet seen in game. Other machines:
+  pull, `build_all.sh`, `install.py` (`new.grf` is in no git repo).
+- **Live count:** picking up Jellopy doesn't raise it, as expected in stage 1. Proposed instead of stage 2 below: an `Item`
+  field for `Targets` in `quest_db.yml`, recounted from hooks in `pc_additem` and `pc_delitem`, at quest start and at login.
+  Limits: 3 objectives per quest (`MAX_QUEST_OBJECTIVES`), and scripts that check kill counts would see item counts too.
+  Waits for the user's go-ahead.
 - **Question:** can the quest window show an item counter ("Jellopy 0/5")? `Targets` count kills only, but an objective
   written with `Id` and `MapName` instead of `Mob` is sent with Poring as the monster and `MapName` as its name
   (`clif_quest_string()` in `src/map/clif.cpp`). Unknown: whether the client shows that name or "Poring".
@@ -659,7 +662,7 @@ Remove the quest from every character that took it (the NPC's menu, or the datab
 restart the map server.
 
 ## Step 4: next
-- **First:** decide on the "Monster" heading and stage 2 of the Jellopy counter test, see "Item counter test: Jellopy".
+- **First:** check the "Objectives" heading in game and decide on live item counts, see "Item counter test: Jellopy".
 - The other points under "Still open from the assessment".
 - If the client data changes (`data.grf`), rerun `tools/metaling/questnav/navi_maps.py`.
 - Before a wave, if `assess.py` fails because `work/files.tsv` of the proofreading is missing, rerun
