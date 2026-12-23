@@ -487,8 +487,8 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
     (`tu_archer`), Ei'felle's medals, the coin and ammo exchanges.
   - Left, other: Riott (`bard_skills.txt`) takes your Eggs only when you have fewer than the 5 he wants; the Ranger test
     confiscates every Bomb Poring Box, so none can be used in the test.
-  - Seen on the way, not fixed: the TE item missions (`te_mission_main.txt`, about line 411) ask for 10, 20 or 30 items but
-    accept 10 at every level.
+  - Fixed on the way (user, 2026-12-23, `// metaling:`): the TE item missions (`te_mission_main.txt`) ask for 10, 20 or 30
+    items but accepted 10 at every level; they now need the full count. Not tested in game.
 - **Finding misses (step 3 of the README workflow):** `items.py --unclaimed GUIDE...` lists the `delitem` lines of the
   guides' scripts that no item row's evidence names, with the quest command next to each and the guides that list it
   (lines whose quest text links the item already are left out). Most are shops, enchants, crafting, cleanup or

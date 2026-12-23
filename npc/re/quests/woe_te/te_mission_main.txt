@@ -410,7 +410,7 @@ S_Coord:
 
 			if (.@mission01 == 1) {
 				if (.@playtime_check == 0) {
-					if (countitem(.@item_quest) > 9) {
+					if (countitem(.@item_quest) >= .@num_items) { // metaling: was > 9, so the 20 and 30 item missions accepted 10
 						mes .@num_items +" or more of "+ .@string$[0] +" let's see you've done it right.";
 						mes .@string$[1];
 						mes "Anyway, good job.";
