@@ -532,10 +532,12 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   and the steps for the next quest: `tools/metaling/questnav/README.md`, "A quest without a quest log". The six invisible
   click objects sparkle. Map server loads cleanly (24,170 NPCs, 4,852 quests); client built and installed (only the two
   quest files differ: 28 entries added, none changed).
-- **Not tested in game.** The open risk is whether the client shows entries with new IDs. To check: `@set HELLIONQ 36`
-  and relog: "The Eye of Hellion" should appear and point to Clanux (`prontera 269,326`). Talk to him: the entry should change
-  to the training dummy (`prontera 223,82`), which should sparkle. `@set HELLIONQ 0` and relog afterwards:
-  the entry goes away.
+- **In game (user, 2026-12-23): the client shows entries with new IDs**, and they move on with the quest. After `@set HELLIONQ`
+  a relog is needed. The sparkle is subtle; the user keeps it for now (alternative looked at: Thanatos Tower's charm stone
+  circle, `EF_BEGINSPELL5` repeated from a timer).
+- **Links to blocked cells failed in game** (the training dummy, `prontera 223,82`, is on a cell nobody can stand on). 581 of
+  our 3,216 links had that. `gen_client.py` now links the nearest walkable cell (`npcscan.standable`). 40 of the client's
+  own links have the same fault; not changed.
 - **For the user to judge:** the entry for Welshyun's question hints at the answer (Odin's silver-roofed hall) without
   giving it.
 
