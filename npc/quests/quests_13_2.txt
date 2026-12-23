@@ -4818,7 +4818,7 @@ man_in01,372,221,5	script	Scientist#lifeguard	449,{
 				mes "[Dr. Lifeguard]";
 				mes "If you want to help my study for the sake of the Sapha, come to me at any time.";
 				mes "I will be very happy for any help you can give.";
-				set .@stone_chk,countitem(6077);
+				set .@stone_chk,(ep13_2_tre == 2) ? 10 : 5; // metaling: was every mineral carried; take what the check asks for
 				set .@stoneelse_chk,countitem(6078);
 				delitem 6077,.@stone_chk; //Rough_Mineral
 				delitem 6078,.@stoneelse_chk; //Stone_Fragments

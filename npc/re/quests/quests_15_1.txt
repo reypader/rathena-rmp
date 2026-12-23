@@ -1360,7 +1360,7 @@ verus04,144,193,3	script	Ian Atnad#ep152	4_M_IAN,{
 		next;
 		mes "[Aures]";
 		mes "I will write the report soon so I will ask for your help then as well.";
-		delitem 6749, countitem(6749);// Power_Control_Device
+		delitem 6749,20;// Power_Control_Device // metaling: was every device carried; 20 is what the check asks for
 		erasequest 7615;// Core Collection
 		setquest 7619;// Assisting the Excavation Team
 		getexp 750000,500000;
@@ -2018,7 +2018,7 @@ S_Daily:
 		mes "[Ian Atnad]";
 		mes "......This time I will use it well without breaking it.";
 		mes "Let's slowly get into restoration as well.";
-		delitem 6749, countitem(6749);// Power_Control_Device
+		delitem 6749,20;// Power_Control_Device // metaling: was every device carried; 20 is what the check asks for
 		erasequest 7615;// Core Collection
 		setquest 7616;// Core Collection - Down
 		getexp 1500000,1000000;
