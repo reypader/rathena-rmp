@@ -454,10 +454,9 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   rebuilt and installed (backup `tools/metaling/client_kit/out/installed_before/2026-12-23_111519/`). Nothing tested
   in game.
 - **Wave 7: malaya and lasagna, done** (draft 438d46ca3, script fix 794cca2de, review 2956b8d60). 48 quests have a `Bring:` line.
-  **Whole-stack takers fixed** (`// metaling:`): Woeon (7391, 30 Jejellopy), Kiko (7406, 10 Evil Spirit Bones), the Kid
-  and the Tool Merchant (7716, 1 Delivery Box; spare boxes from extra Eggrings now stay with the player), Eggling
-  (14540, 3 Basilac Clams), the Boatswain (14558, 5 Basilac Clams; he still says "Give me all you have"). None are left
-  in these two scripts. Moved: Malaya's holy item deliveries 7359-7364 are set and completed at once, so 7351 lists the 6
+  **Whole-stack takers fixed** (`// metaling:`): Woeon (7391, 30 Jejellopy), Kiko (7406, 10 Evil Spirit Bones), Eggling
+  (14540, 3 Basilac Clams), the Boatswain (14558, 5 Basilac Clams; he still says "Give me all you have"). Left as it is: the Kid and the
+  Tool Merchant (7716) take every Delivery Box, a cleanup of spares from extra Eggrings that nothing later needs (user). Moved: Malaya's holy item deliveries 7359-7364 are set and completed at once, so 7351 lists the 6
   Blue Gemstones and 6 Holy Waters. Misses added by hand: Totoy's Green Potion (2272), the nurse's Rotten Bandages
   (11284), the flowers for Diwata's repeat bouquet (7402), and the daily lunchbox run (14577, 14578), which no guide
   listed and now has links too. Only shown, so a note: the Delivery Box at Aglio (7715), Haru's Red Herb (7718). Sloth

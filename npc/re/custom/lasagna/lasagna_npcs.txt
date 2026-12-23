@@ -838,7 +838,7 @@ lasagna,168,125,3	script	Kid#doram04t	4_DR_KID_01,{
 			mes "~Gulps~";
 			mes "I'm leaving! Right now!";
 			mes "Thank you for finding the box!";
-			delitem 1081, 1;// Delivery Box // metaling: only the 1 asked for, not every one carried
+			delitem 1081, countitem(1081);// Delivery Box
 			completequest 7716;// To the Village!
 			getexp 70,70;
 			classchange( HIDDEN_WARP_NPC, "", bc_self );
@@ -891,7 +891,7 @@ lasagna,165,125,5	script	Tool Merchant#doram05t	4_DR_M_01,{
 			mes "~Gulps~";
 			mes "I'm leaving! Right now!";
 			mes "Thank you for finding the box!";
-			delitem 1081, 1;// Delivery Box // metaling: only the 1 asked for, not every one carried
+			delitem 1081, countitem(1081);// Delivery Box
 			completequest 7716;// To the Village!
 			getexp 70,70;
 			classchange( HIDDEN_WARP_NPC, "Kid#doram04t", bc_self );
