@@ -4,7 +4,7 @@
     tools/metaling/.venv/bin/python -I tools/metaling/questnav/items.py GUIDE [--dry-run]
 
 For every quest that guides/GUIDE.tsv guides (it has a link, req or note row there), finds each literal
-`changequest Q` / `completequest Q` in the loaded scripts and reads the code around it: back to the start of its
+`changequest Q` / `completequest Q` / `erasequest Q` in the loaded scripts and reads the code around it: back to the start of its
 branch (another quest command, a `case`, a label or a header, at most 40 lines) and on to the end of the dialog
 (`close`, `end`, `return`, at most 10 lines). There it collects `delitem` and `countitem` comparisons with literal
 items and counts, and Zeny payments. Each item becomes an `item` row (see draft.py), inserted after the quest's
@@ -27,9 +27,10 @@ sys.path.insert(0, HERE)
 import gen_client  # noqa: E402
 
 ROOT = os.getcwd()
-ENDER = re.compile(r'\b(changequest|completequest)\b\s*\(?\s*(\d{3,})\b')
+ENDER = re.compile(r'\b(changequest|completequest|erasequest)\b\s*\(?\s*(\d{3,})\b')
 QUESTCMD = re.compile(r'\b(setquest|changequest|completequest|erasequest|checkquest|isbegin_quest)\b')
 STOP = re.compile(r'^\s*(case\s+[^:]+:|default\s*:|[A-Za-z_][A-Za-z0-9_]*:\s*$|function\b)|^[^\t/ ].*\t(script|duplicate)')
+BOOKKEEPING = re.compile(r'^\s*((setquest|changequest|completequest|erasequest)\b[^;{}]*;\s*)+$')
 END = re.compile(r'\b(close|end|return|close2|close3)\s*;')
 ITEM = r'([0-9]+|[A-Z][A-Za-z0-9_]*)'
 DELITEM = re.compile(r'\bdelitem\b\s*\(?\s*([^,;)]+?)\s*,\s*([^,;)]+?)\s*[,;)]')
@@ -73,9 +74,15 @@ def scan_block(lines, i, quest):
     """The code around the ender on line i: [(kind, item or expression, count or None, line no)]. Walking back, lines
     inside blocks that closed before the ender (other branches) are left out; the condition that opens such a block
     (`if (countitem(X) < 10) { ... close; }`) is kept."""
-    keep = []
+    # the quest commands written next to the ender (setquest A; erasequest Q; setquest B;) are one change
+    a = b = i
+    while a > 0 and BOOKKEEPING.match(code_of(lines[a - 1])):
+        a -= 1
+    while b + 1 < len(lines) and BOOKKEEPING.match(code_of(lines[b + 1])):
+        b += 1
+    keep = list(range(a, b + 1))
     depth = 0
-    for j in range(i - 1, max(-1, i - 41), -1):
+    for j in range(a - 1, max(-1, a - 41), -1):
         code = code_of(lines[j])
         for ch in reversed(code):
             if ch == '}':
@@ -91,15 +98,15 @@ def scan_block(lines, i, quest):
                 keep.append(j)
             break
         keep.append(j)
-    for j in range(i, min(len(lines), i + 11)):
+    for j in range(b, min(len(lines), b + 11)):
         code = code_of(lines[j])
-        if j > i and (QUESTCMD.search(code) or STOP.search(lines[j])):
+        if j > b and (QUESTCMD.search(code) or STOP.search(lines[j])):
             break
         keep.append(j)
         if END.search(code):
             break
     found = []
-    for j in sorted(keep):
+    for j in sorted(set(keep)):
         code = code_of(lines[j])
         if re.match(r'\s*mes\b', code):
             continue
@@ -152,6 +159,9 @@ def main():
     text = open(path, encoding='utf-8').read().splitlines()
     cols = text[0].split('\t')
     rows = [dict(zip(cols, l.split('\t'))) for l in text[1:]]
+    if 'evidence' not in cols:          # the first guides (malaya, lasagna) predate the column
+        cols.append('evidence')
+        text[0] += '\tevidence'
     item_label = re.compile(r'^(\d+ |zeny$|item: )')
     done = {r['quest'] for r in rows if r['action'] == 'item' or
             (r['action'] in ('skip', 'review') and item_label.match(r.get('label', '')))}
