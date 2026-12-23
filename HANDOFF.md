@@ -536,7 +536,8 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   a relog is needed. The sparkle is subtle; the user keeps it for now (alternative looked at: Thanatos Tower's charm stone
   circle, `EF_BEGINSPELL5` repeated from a timer).
 - **Links to blocked cells failed in game** (the training dummy, `prontera 223,82`, is on a cell nobody can stand on). 581 of
-  our 3,216 links had that. `gen_client.py` now links the nearest walkable cell (`npcscan.standable`). 40 of the client's
+  our 3,216 links had that. `gen_client.py` now links the nearest walkable cell (`npcscan.standable`). Installed on
+  the Linux machine; the user checked it (2026-12-23). 40 of the client's
   own links have the same fault; not changed.
 - **For the user to judge:** the entry for Welshyun's question hints at the answer (Odin's silver-roofed hall) without
   giving it.
