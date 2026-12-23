@@ -4795,6 +4795,15 @@ lou_in02,77,37,7	script	Hermit	824,{
 				mes "There you go. Now, divide these materials equally among the eight of you. The eight of you must fully cooperate with each other, or our plan will fail. Understood?";
 				close;
 			} else if (@partymember < QL_REVOL +1) {
+				// metaling: solo path; solo players must be able to finish every quest. A lone leader
+				// (a party of one) may skip the recruiting and carry out the mission alone (L_Alone).
+				if (@partymember <= 1) {
+					mes "[Sun Mao]";
+					mes "We still need more comrades before we can act. But if you are willing, there is another way...";
+					next;
+					if (select("I'll keep recruiting.:I'll carry out the mission alone.") == 2)
+						callsub L_Alone;
+				}
 				mes "[Sun Mao]";
 				switch(QL_REVOL) {
 				case 1:
@@ -4850,7 +4859,7 @@ lou_in02,77,37,7	script	Hermit	824,{
 				}
 			}
 		} else if (QL_REVOL == 8) {
-			if (@partymember == 8) {
+			if (@partymember == 8 || @partymember <= 1) {	// metaling: or a lone leader on the solo path (L_Alone)
 				if (countitem(7204) > 7) {
 					mes "[Sun Mao]";
 					mes "Welcome back! I see that the mission has been successfully accomplished! Great work, men!";
@@ -4867,6 +4876,11 @@ lou_in02,77,37,7	script	Hermit	824,{
 					next;
 					mes "[Sun Mao]";
 					mes "Once again, I thank you for your help. Now, go in safety.";
+					close;
+				}
+				if (@partymember <= 1) {	// metaling: solo path
+					mes "[Sun Mao]";
+					mes "Take the chemicals I gave you to Hao Chenryu in the government office, and bring the gunpowder he makes back to me.";
 					close;
 				}
 				mes "[Sun Mao]";
@@ -4896,10 +4910,50 @@ lou_in02,77,37,7	script	Hermit	824,{
 			mes "I would like to commend you and your comrades for your excellent performance in the last mission. Come back anytime if you wish to be assigned to another task for our cause.";
 			close;
 		}
+		if (getcharid(1) == 0 && QL_REVOL < 9) {	// metaling: solo path; it starts from a party of one (L_Alone)
+			mes "[Sun Mao]";
+			mes "You haven't formed a party yet? Form one and lead it, even if it is only you for now, then come back to me.";
+			close;
+		}
 		mes "[Sun Mao]";
 		mes "Remember that the authoritative center of the party is its leader. The party members must act as one in order to accomplish their goals.";
 		close;
 	}
+	end;
+
+// metaling: solo path. The lone leader gets all 8 sets of chemicals, disguised so that the soldiers
+// let them pass (Soldier#1, Soldier#2), and Hao Chenryu turns them all into gunpowder at once.
+L_Alone:
+	mes "[Sun Mao]";
+	mes "Alone...? You have courage. Very well, we cannot wait for more recruits forever.";
+	next;
+	if (BaseLevel < 50) {
+		mes "[Sun Mao]";
+		mes "I recognize your pledge to fight for us, but I fear that you are not yet ready for the task I have available for you.";
+		next;
+		mes "[Sun Mao]";
+		mes "Go out and train to gain more experience. Come back when you feel that you are ready for this task.";
+		close;
+	}
+	mes "[Sun Mao]";
+	mes "Recently, some of the evil martial arts organizations have conspired with corrupt government officials in the interest to expand their power.";
+	next;
+	mes "[Sun Mao]";
+	mes "These corrupt government officials have been suspicious of our gunpowder research and arrested our comrade, ^3355FFHao Chenryu^000000, our gunpowder expert, under the pretext of investigation.";
+	next;
+	mes "[Sun Mao]";
+	mes "Without him, we cannot produce the gunpowder we'll need for our movement. Since you are a new recruit, as well as a Midgardian, the officials will not know who you are.";
+	next;
+	mes "[Sun Mao]";
+	mes "Your mission will be to deliver these chemicals to Hao Chenryu, who is held captive in the government office, and to bring the gunpowder he makes back to me.";
+	next;
+	set QL_REVOL,8;
+	getitem 7068,8; //Burn_Tree
+	getitem 7096,8; //Cold_Magma
+	getitem 7004,8; //Mud_Lump
+	mes "[Sun Mao]";
+	mes "I have wrapped the chemicals like herbal medicine, so the guards won't look twice at them. Hao Chenryu will know what to do. Go now, and be careful!";
+	close;
 }
 
 lou_in01,43,147,3	script	Gunpowder Expert	750,{
@@ -4914,7 +4968,7 @@ lou_in01,43,147,3	script	Gunpowder Expert	750,{
 			mes "[Hao Chenryu]";
 			mes "I only trust my comrades in the cause for Luoyang, so leave me alone. Death before oppression! Freedom for Luoyang!";
 			close;
-		} else if (@partymember != 8) {
+		} else if (@partymember != 8 && !(QL_REVOL == 8 && @partymember <= 1)) {	// metaling: or a lone recruit on the solo path
 			mes "[Hao Chenryu]";
 			mes "Mao told me that eight Midgardians";
 			mes "would be coming.";
@@ -4941,6 +4995,17 @@ lou_in01,43,147,3	script	Gunpowder Expert	750,{
 			next;
 			switch(select("Make Gunpowder.:Cancel.")) {
 			case 1:
+				if (QL_REVOL == 8 && @partymember <= 1) {	// metaling: solo path; all the gunpowder at once, disguised
+					.@n = min(countitem(7068), countitem(7096), countitem(7004), 8);
+					delitem 7068,.@n; //Burn_Tree
+					delitem 7096,.@n; //Cold_Magma
+					delitem 7004,.@n; //Mud_Lump
+					mes "[Hao Chenryu]";
+					mes "You came all alone? Then I'll make all of it at once. I'll wrap the gunpowder the way Mao wrapped the chemicals, so the soldiers won't find it.";
+					set ch_make,1;
+					getitem 7204,.@n; //Gunpowder
+					close;
+				}
 				delitem 7068,1; //Burn_Tree
 				delitem 7096,1; //Cold_Magma
 				delitem 7004,1; //Mud_Lump
@@ -4992,7 +5057,8 @@ lou_in01,43,147,3	script	Gunpowder Expert	750,{
 }
 
 lou_in01,45,138,3	script	Soldier#1	825,{
-	if (countitem(7204)) {
+	getpartymember(getcharid(1));
+	if (countitem(7204) && !(QL_REVOL == 8 && $@partymembercount <= 1)) {	// metaling: the solo path's gunpowder is disguised (L_Alone)
 		mes "[Soldier]";
 		mes "Hold on there!";
 		next;
@@ -5010,7 +5076,8 @@ lou_in01,45,138,3	script	Soldier#1	825,{
 }
 
 lou_in01,82,139,7	script	Soldier#2	825,{
-	if (countitem(7068) || countitem(7096) || countitem(7004)) {
+	getpartymember(getcharid(1));
+	if ((countitem(7068) || countitem(7096) || countitem(7004)) && !(QL_REVOL == 8 && $@partymembercount <= 1)) {	// metaling: the solo path's chemicals are disguised (L_Alone)
 		mes "[Soldier]";
 		mes "I am sorry, but it is prohibited to enter with some of the products";
 		mes "you are carrying. I cannot let you in.";
