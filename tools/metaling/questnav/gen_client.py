@@ -258,6 +258,20 @@ def check_targets(links):
 
 def guide_lines(rows, hidden_links):
     known = navi_maps()
+    # The client finds no route to a cell nobody can stand on (seen in game, 2026-12-23), and many NPCs are on one
+    # (counters, furniture, statues): link the nearest walkable cell. The guides keep the NPC's own position.
+    links = [r for r in rows if r['action'] == 'link' and r['map'] in known]
+    cells = npcscan.load_cells(os.getcwd(), {r['map'] for r in links})
+    spot, moved = {}, 0
+    for r in links:
+        at = (r['map'], int(r['x']), int(r['y']))
+        if at not in spot:
+            spot[at] = npcscan.standable(cells, *at)
+            if not spot[at]:
+                print(f"note: {r['where']}: no walkable cell near {at}; the link may not navigate")
+                spot[at] = at[1:]
+        moved += spot[at] != at[1:]
+    print(f'{moved} link(s) moved to the nearest walkable cell')
     by_quest = collections.OrderedDict()
     for r in rows:
         if r['action'] in ('link', 'req', 'note', 'item'):
@@ -275,7 +289,8 @@ def guide_lines(rows, hidden_links):
                 if (r.get('invisible') == 'Y' and not hidden_links) or r['map'] not in known:
                     item = r['label']
                 else:
-                    item = f"<NAVI>[{r['label']}]<INFO>{r['map']},{r['x']},{r['y']},0,101,0</INFO></NAVI>"
+                    x, y = spot[r['map'], int(r['x']), int(r['y'])]
+                    item = f"<NAVI>[{r['label']}]<INFO>{r['map']},{x},{y},0,101,0</INFO></NAVI>"
                 # an area shared by the next link is said once, after the last of them
                 shared = i + 1 < len(links) and links[i + 1].get('area') == r.get('area')
                 items.append(item + (' ' + r['area'] if r.get('area') and not shared else ''))

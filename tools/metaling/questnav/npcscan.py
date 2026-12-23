@@ -164,3 +164,24 @@ def walkable(cells, mp, x, y):
         return False
     xs, ys, c = cells[mp]
     return 0 <= x < xs and 0 <= y < ys and c[y * xs + x] not in (1, 5)
+
+
+def standable(cells, mp, x, y, reach=10, room=40):
+    """(x, y) itself if walkable, else the nearest walkable cell within `reach` that isn't in a closed pocket (fewer than
+    `room` connected cells, such as the space behind a counter) unless every one is. None if there is none."""
+    if walkable(cells, mp, x, y):
+        return x, y
+
+    def roomy(start):
+        seen, todo = {start}, [start]
+        while todo and len(seen) < room:
+            cx, cy = todo.pop()
+            for n in ((cx + 1, cy), (cx - 1, cy), (cx, cy + 1), (cx, cy - 1)):
+                if n not in seen and walkable(cells, mp, *n):
+                    seen.add(n)
+                    todo.append(n)
+        return len(seen) >= room
+
+    near = sorted((dx * dx + dy * dy, x + dx, y + dy) for dx in range(-reach, reach + 1) for dy in range(-reach, reach + 1))
+    free = [(cx, cy) for _, cx, cy in near if walkable(cells, mp, cx, cy)]
+    return next((c for c in free if roomy(c)), free[0] if free else None)

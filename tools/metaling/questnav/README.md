@@ -25,6 +25,8 @@ files go in `work/` (gitignored). The `guides/` files are hand-reviewed and trac
 - **Sparkle:** an invisible object the player has to click gets `specialeffect EF_LEVEL99_4` on touch while its quest
   step is active, as Thanatos Tower does (`// metaling:` comment; the header needs a touch area like `844,3,3,{`).
   Use `specialeffect EF_LEVEL99_4, SELF;` so only the player who comes close sees it. Walk-in triggers don't need one: the link leads onto them and they fire on contact.
+- **Blocked cells:** the client can't navigate to a cell nobody can stand on. Write the NPC's own position in the guide;
+  `gen_client.py` links the nearest walkable cell.
 - **Maps the navigation doesn't know** (not in `navi_maps.txt`): their links become plain text, so the `area` must say
   how to get there. The official quest text never links into an instance either.
 - **Requirements:** add a `req` row for anything that stops a step without warning (level, party, weapon). Gates that
