@@ -3307,7 +3307,7 @@ OnTouch_:
 					else
 						mes "an Orc Lady!!";
 					next;
-					delitem 931,countitem(931); //Orcish_Voucher
+					delitem 931,10000-orcs_hero_hat2; //Orcish_Voucher // metaling: only what is missing to 10,000, not every one carried
 					set orcs_hero_hat,14;
 					set orcs_hero_hat2,10000;
 					getitem 2299,1; //Viking_Helm

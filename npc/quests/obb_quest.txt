@@ -315,8 +315,8 @@ alberta,43,244,0	script	Tourist#thai	99,{
 			mes "He ate all the meat I gave him";
 			mes "and it was all gone in a flash.^000000";
 			if (countitem(538) > 0) {
-				mes "^0000FF...Oh my! He took my cookies without even asking and ate all of those too!!^000000";
-				delitem 538,countitem(538); //Well_Baked_Cookie
+				mes "^0000FF...Oh my! He took one of my cookies without even asking and ate that too!!^000000";
+				delitem 538,1; //Well_Baked_Cookie // metaling: only 1, not every one carried
 			}
 			next;
 			mes "[Tourist]";

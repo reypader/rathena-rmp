@@ -831,14 +831,14 @@ prt_in,172,106,0	script	Librarian#megin	833,{
 							mes "Y-you really do want";
 							mes "to help me, don't you?";
 							if (countitem(2203) && countitem(1041)) {
-								delitem 1041,countitem(1041); //Lantern
+								delitem 1041,1; //Lantern // metaling: only 1, not every one carried
 								delitem 2203,1; //Spectacles
 							}
 							else if (countitem(2203)) {
 								delitem 2203,1;
 							}
 							else if (countitem(1041)) {
-								delitem 1041,countitem(1041);
+								delitem 1041,1; // metaling: only 1, not every one carried
 							}
 							set god_eremes,6;
 							next;

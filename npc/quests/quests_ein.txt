@@ -5464,7 +5464,7 @@ airplane,31,77,5	script	Drunken Man#ein	853,{
 			close;
 		}
 		else {
-			delitem 512,countitem(512); //Apple
+			delitem 512,100; //Apple // metaling: only the 100 he needs, not every one carried
 			next;
 			mes "["+strcharinfo(0)+"]";
 			mes "Do you want";

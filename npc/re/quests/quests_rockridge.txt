@@ -4740,8 +4740,8 @@ harboro2,164,80,5	script	Demon#srdg01	4_M_NFMAN,{
 		next;
 		mes "[Demon]";
 		mes "Go rest today and come back tomorrow in the morning. See ya!";
-		delitem 25277, countitem(25277);// DeadlyPoisonPowder
-		delitem 6213, countitem(6213);// Explosive_Powder
+		delitem 25277, 10;// DeadlyPoisonPowder // metaling: only the 10 asked for, not every one carried
+		delitem 6213, 1;// Explosive_Powder // metaling: only the 1 asked for, not every one carried
 		erasequest 14672;// Preparing for the Firework Festival
 		setquest 14673;// Time to Make Bombs
 		getitem 25250,3;// Coin_Of_Rr
