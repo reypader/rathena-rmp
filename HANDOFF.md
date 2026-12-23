@@ -20,7 +20,7 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   step was reviewed, and the client is installed. The user checked the Malaya links in game: they work; nothing later was
   tested in game. **The collected script bugs are fixed (2026-12-22)**, see "Script bug fixes" below. **The solo access
   wave is done (2026-12-23)**, see "Solo access wave" below; social and PvP activities stay multi-player (parked item).
-  **Item requirements: waves 1 to 3 of 10 are done (2026-12-23)**, see "Item requirements" below; next is wave 4. The
+  **Item requirements: waves 1 to 4 of 10 are done (2026-12-23)**, see "Item requirements" below; next is wave 5. The
   other points under "Still open from the assessment" wait. The user wanted sessions kept short to manage context (2026-12-21). Step 3 (easier dialog navigation) is not
   started; the user chose step 4 first. The approach proposed for step 3: survey how the scripts handle menus, `next`
   and `close`, agree on rules, then pilot one small file. The rule in `CLAUDE.md` comes first: an early close must
@@ -407,17 +407,33 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   to `ep13.tsv`: Dr. Lifeguard's daily ore runs 2179-2181 (with item rows) and 7031-7033 (skip). Dropped: Lugen's
   Supply Box check-ins (11092, 11094, 11096), the Record Fragments that 7652/7655 hand out. Client rebuilt and
   installed (backup `tools/metaling/client_kit/out/installed_before/2026-12-23_101648/`). Nothing tested in game.
+- **Wave 4: ep14_18 and misc, done** (draft 0390b32, script fix b9eae81, review 11cd4e7). 42 quests have a `Bring:` line
+  or a note. **NPCs that took the whole stack now take the count the step asks for** (user, 2026-12-23, `// metaling:`):
+  Jarute (7579, 10 Bradium Boxes), Avant (7583, 3 Mana Crystals), Tasty (17335, 1 Communication Chip), Elena (18013,
+  5 Cores of a Broken Doll) and Eruin's trap dailies (8688, 8690, 5 catches in any mix; that fix added 14 lines to
+  `quests_18.txt`, and the guide's evidence lines were moved with it). Left as they are: Seihyu's Gardener's Cookie
+  (16435; you can only hold one), cleanups of items that became useless (`quests_14_3_bis.txt` 850-852, `homun_s.txt`,
+  the Guild Dungeon papers). Misses added by hand: the Half Flower dailies 5938-5941, the Gardener's Cookie (16435, in
+  `ep14_18.tsv`; `instances.tsv` lists the quest too, so leave it out there), the Water Filter (8692, 8696), and a note
+  that hidden ambush spots around the Flame Basin Scout take 2-3 Patrol Logs each (1266). Dropped: 5936's Half Flower and
+  Dien's envelope (taken only if carried), Gudra's Recording Note (she hands a new one over), the Freezing Traps,
+  Tamarin's Yummy Stem check (11357; 11359 takes them). Not requirements: the Juno Monster Society sodas (cooldown
+  resets, teleports), the illusion enchant and biolab entry fees. Client rebuilt and installed (backup
+  `tools/metaling/client_kit/out/installed_before/2026-12-23_103829/`). Nothing tested in game.
+- **Whole-stack takers in later waves' files** (`grep -nE "delitem[ (]*[0-9A-Za-z_.@]+ *, *countitem\(" npc`): check
+  each in its wave and fix it the same way where a step needs a fixed count, e.g. `LostFarm.txt` (instances),
+  `quests_15_*`, `quests_16_1`, `quests_rockridge`, `quests_malaya`, the third-class job quests.
 - **Finding misses (step 3 of the README workflow):** `items.py --unclaimed GUIDE...` lists the `delitem` lines of the
   guides' scripts that no item row's evidence names, with the quest command next to each and the guides that list it
   (lines whose quest text links the item already are left out). Most are shops, enchants, crafting, cleanup or
   cooldown dailies; the rest are real misses. In wave 3 it listed about 40 lines per guide, 9 of them real.
-- **Waves left**, about 50 quests each (`items.py --dry-run`, 2026-12-23, review rows in brackets): 4: ep14_18 44 (10), misc 4. 5: ep16_1 34 (5), illusion 16. 6: ep16_2 40, dicastes 6, instances 2, eden_levels 1.
+- **Waves left**, about 50 quests each (`items.py --dry-run`, 2026-12-23, review rows in brackets): 5: ep16_1 34 (5), illusion 16. 6: ep16_2 40, dicastes 6, instances 2, eden_levels 1.
   7: malaya 29 (2), lasagna 23 (4). 8: old_towns 28 (2), lighthalzen 12 (2), nameless 10. 9: jobs_22 16 (6),
   jobs_first_21 13 (9), jobs_third 15 (12). 10: rockridge 12 (5), rachel 6, veins 7, academy 7 (3), eden 5 (2), then
   the two kill steps above and item steps in quests no guide lists.
 
 ## Step 4: next
-- Item requirements, wave 4 (see "Item requirements" above).
+- Item requirements, wave 5 (see "Item requirements" above).
 - The other points under "Still open from the assessment".
 - If the client data changes (`data.grf`), rerun `tools/metaling/questnav/navi_maps.py`.
 - Before a wave, if `assess.py` fails because `work/files.tsv` of the proofreading is missing, rerun
