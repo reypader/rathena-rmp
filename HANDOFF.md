@@ -20,7 +20,7 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   step was reviewed, and the client is installed. The user checked the Malaya links in game: they work; nothing later was
   tested in game. **The collected script bugs are fixed (2026-12-22)**, see "Script bug fixes" below. **The solo access
   wave is done (2026-12-23)**, see "Solo access wave" below; social and PvP activities stay multi-player (parked item).
-  **Item requirements: waves 1 to 4 of 10 are done (2026-12-23)**, see "Item requirements" below; next is wave 5. The
+  **Item requirements: waves 1 to 5 of 10 are done (2026-12-23)**, see "Item requirements" below; next is wave 6. The
   other points under "Still open from the assessment" wait. The user wanted sessions kept short to manage context (2026-12-21). Step 3 (easier dialog navigation) is not
   started; the user chose step 4 first. The approach proposed for step 3: survey how the scripts handle menus, `next`
   and `close`, agree on rules, then pilot one small file. The rule in `CLAUDE.md` comes first: an early close must
@@ -428,6 +428,18 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   Destruction 1:1 exchange, Mora 1112 (already capped at 30), the debug helper at `verus04,3,3`. Seen on the way, not
   fixed: the Reward Coordinator (`quests_15_1.txt`, about line 6211) checks the Wood count before deleting the Ropes.
   Client rebuilt and installed (backup `tools/metaling/client_kit/out/installed_before/2026-12-23_105115/`). Nothing tested in game.
+- **Wave 5: ep16_1 and illusion, done** (draft 5427887, script fix 98a8be4, review 4b3faff). 50 quests have a `Bring:`
+  line or a note. **Whole-stack takers fixed** (`// metaling:`): the Wigner quests' Stone That Contained Sea (14487 takes
+  10, Mary's 14490 and daily 14493 take 15; the stones can't be stored, so spares were lost for the next daily). Left as
+  it is: Narin's Shell Fragment (`quests_illusion_dungeons.txt` 6134, a story item the knight handed over). Settled: the
+  prisoner's flower steps (5442 any one of nine flowers; the repeat 5444 takes the first one carried in list order, with
+  a chance per kind, both in notes), the cleaning umbrella 14479 (its spot quests 14480-14482 list the items; the Maid
+  gives 3 Poring Scourers, one per spot), the paired food hunts (16101/16102, 16111/16112: one handover of 10 Rotten Meat
+  ends both, so only part 1 lists it, and the old `req` rows that said the same were removed). Dropped: Searud's Fishing
+  Rod (3407, taken only if carried). `--unclaimed` found no misses: the rest are Honor Token shops, the Rune Magic Powder
+  and Jellopy exchanges, the Worn-Out Belt mount and heal services, and the Banquet Invitation taken if carried. Client
+  rebuilt and installed (backup `tools/metaling/client_kit/out/installed_before/2026-12-23_105904/`). Nothing tested in
+  game.
 - **Whole-stack takers in later waves' files** (`grep -nE "delitem[ (]*[0-9A-Za-z_.@]+ *, *countitem\(" npc`): check
   each in its wave and fix it the same way where a step needs a fixed count, e.g. `LostFarm.txt` (instances),
   `quests_15_*`, `quests_16_1`, `quests_rockridge`, `quests_malaya`, the third-class job quests.
@@ -435,13 +447,13 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   guides' scripts that no item row's evidence names, with the quest command next to each and the guides that list it
   (lines whose quest text links the item already are left out). Most are shops, enchants, crafting, cleanup or
   cooldown dailies; the rest are real misses. In wave 3 it listed about 40 lines per guide, 9 of them real.
-- **Waves left**, about 50 quests each (`items.py --dry-run`, 2026-12-23, review rows in brackets): 5: ep16_1 34 (5), illusion 16. 6: ep16_2 40, dicastes 6, instances 2, eden_levels 1.
+- **Waves left**, about 50 quests each (`items.py --dry-run`, 2026-12-23, review rows in brackets): 6: ep16_2 40, dicastes 6, instances 2, eden_levels 1.
   7: malaya 29 (2), lasagna 23 (4). 8: old_towns 28 (2), lighthalzen 12 (2), nameless 10. 9: jobs_22 16 (6),
   jobs_first_21 13 (9), jobs_third 15 (12). 10: rockridge 12 (5), rachel 6, veins 7, academy 7 (3), eden 5 (2), then
   the two kill steps above and item steps in quests no guide lists.
 
 ## Step 4: next
-- Item requirements, wave 5 (see "Item requirements" above).
+- Item requirements, wave 6 (see "Item requirements" above).
 - The other points under "Still open from the assessment".
 - If the client data changes (`data.grf`), rerun `tools/metaling/questnav/navi_maps.py`.
 - Before a wave, if `assess.py` fails because `work/files.tsv` of the proofreading is missing, rerun
