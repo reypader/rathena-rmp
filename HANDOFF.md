@@ -20,7 +20,7 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   step was reviewed, and the client is installed. The user checked the Malaya links in game: they work; nothing later was
   tested in game. **The collected script bugs are fixed (2026-12-22)**, see "Script bug fixes" below. **The solo access
   wave is done (2026-12-23)**, see "Solo access wave" below; social and PvP activities stay multi-player (parked item).
-  **Item requirements: waves 1 to 5 of 10 are done (2026-12-23)**, see "Item requirements" below; next is wave 6. The
+  **Item requirements: waves 1 to 6 of 10 are done (2026-12-23)**, see "Item requirements" below; next is wave 7. The
   other points under "Still open from the assessment" wait. The user wanted sessions kept short to manage context (2026-12-21). Step 3 (easier dialog navigation) is not
   started; the user chose step 4 first. The approach proposed for step 3: survey how the scripts handle menus, `next`
   and `close`, agree on rules, then pilot one small file. The rule in `CLAUDE.md` comes first: an early close must
@@ -440,6 +440,19 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   and Jellopy exchanges, the Worn-Out Belt mount and heal services, and the Banquet Invitation taken if carried. Client
   rebuilt and installed (backup `tools/metaling/client_kit/out/installed_before/2026-12-23_105904/`). Nothing tested in
   game.
+- **Wave 6: ep16_2, dicastes, instances, eden_levels, done** (draft 5be13df2d, review f6c6798d7). 63 quests have a `Bring:` line. **No whole-stack fixes were needed:** every
+  `delitem X, countitem(X)` in these scripts clears an instance-only item (Sealed Shrine's Token of Apostle and Essence
+  of Fire, Lost Farm's Pitaya tails, the Heart Hunter base's Antique Gunpowder) or counts the whole hand-in on purpose
+  (Silk's tails, where 20 or more give a better reward). Fixed rows: BK takes 2 Proofs Of Sapha's Honor over two talks
+  (7191); Doha's final report 7203 ends with 7202, so only 7202 lists the evidence; the Crispy Anchovy (16044) and the
+  Boss Pitaya Tail (8588, now in the note: it adds 2 to the reward) are only taken if carried. Misses added by hand:
+  Cheshire's trace daily (7201, 10 of each), Rachel's material dailies (16038-16040, quest from `rand`), the flower girl's
+  Slick Paper (16046, 16051), and **eden_levels' mission boards** (the scan found 1 quest: the rest end through
+  `callsub`): 56-70's 3250-3263 (3250's text says 20 Rotten Bandages, the script takes 30), 71-85's Festival Masks (5057),
+  Mingmin's gathering (13079, 13091, 13099). Spike's 11116/11119/11123 and the 26-40 board link their items already.
+  Not requirements: the Temple of Demon God souls, the Villa hard-mode key, Gelkah's Courtesy Ticket prizes. Client
+  rebuilt and installed (backup `tools/metaling/client_kit/out/installed_before/2026-12-23_111519/`). Nothing tested
+  in game.
 - **Whole-stack takers in later waves' files** (`grep -nE "delitem[ (]*[0-9A-Za-z_.@]+ *, *countitem\(" npc`): check
   each in its wave and fix it the same way where a step needs a fixed count, e.g. `LostFarm.txt` (instances),
   `quests_15_*`, `quests_16_1`, `quests_rockridge`, `quests_malaya`, the third-class job quests.
@@ -447,13 +460,13 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   guides' scripts that no item row's evidence names, with the quest command next to each and the guides that list it
   (lines whose quest text links the item already are left out). Most are shops, enchants, crafting, cleanup or
   cooldown dailies; the rest are real misses. In wave 3 it listed about 40 lines per guide, 9 of them real.
-- **Waves left**, about 50 quests each (`items.py --dry-run`, 2026-12-23, review rows in brackets): 6: ep16_2 40, dicastes 6, instances 2, eden_levels 1.
-  7: malaya 29 (2), lasagna 23 (4). 8: old_towns 28 (2), lighthalzen 12 (2), nameless 10. 9: jobs_22 16 (6),
+- **Waves left**, about 50 quests each (`items.py --dry-run`, 2026-12-23, review rows in brackets; it misses quests ended through `callsub`, so grep
+  the guide's scripts for `callsub` with item IDs too): 7: malaya 29 (2), lasagna 23 (4). 8: old_towns 28 (2), lighthalzen 12 (2), nameless 10. 9: jobs_22 16 (6),
   jobs_first_21 13 (9), jobs_third 15 (12). 10: rockridge 12 (5), rachel 6, veins 7, academy 7 (3), eden 5 (2), then
   the two kill steps above and item steps in quests no guide lists.
 
 ## Step 4: next
-- Item requirements, wave 6 (see "Item requirements" above).
+- Item requirements, wave 7 (see "Item requirements" above).
 - The other points under "Still open from the assessment".
 - If the client data changes (`data.grf`), rerun `tools/metaling/questnav/navi_maps.py`.
 - Before a wave, if `assess.py` fails because `work/files.tsv` of the proofreading is missing, rerun
