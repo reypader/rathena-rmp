@@ -165,7 +165,7 @@ function applyOverrides(res) if #overrides > 0 then ovrWalk(res) end end
 -- FORCE=file (CP949 Lua data returning { <table> = { [key] = { field = value } } }): after merging,
 -- set those fields unconditionally, even where the Korean base is not Korean. Generated files only
 -- (forced/itemInfo_true.lua from gen_rathena_names.py: rAthena's item names). Keys missing from the
--- merged table are an error. A field set to false is removed.
+-- merged table are an error, unless the entry is marked New = true. A field set to false is removed.
 local FORCE = os.getenv("FORCE")
 local forced = {}
 if FORCE and FORCE ~= "" then local c = assert(loadfile(FORCE)); setfenv(c, {}); forced = assert(c()) end
@@ -174,6 +174,10 @@ local function applyForced(name, res)
   local f = forced[name]; if not f then return end
   for k, fields in pairs(f) do
     local e = res[k]
+    if fields.New then -- an entry of our own (questnav/new_quests.tsv): create it
+      if e ~= nil then error("FORCE: " .. name .. "[" .. tostring(k) .. "] is marked New but exists") end
+      e = {}; res[k] = e; fields.New = nil
+    end
     if type(e) ~= "table" then error("FORCE: " .. name .. "[" .. tostring(k) .. "] not in the merged table") end
     for field, v in pairs(fields) do
       if v == false then v = nil end -- false: remove the field

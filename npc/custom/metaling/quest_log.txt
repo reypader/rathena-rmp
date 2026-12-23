@@ -1,0 +1,57 @@
+//===== rAthena Script =======================================
+//= Quest window entries for quests that only use a variable
+//===== By: ==================================================
+//= metaling
+//===== Description: =========================================
+//= Older quests track their progress in a character variable and
+//= never call setquest, so the quest window shows nothing.
+//= F_QuestLog makes the quest window match the variable: it adds
+//= the entry of the current step and removes the quest's others.
+//= The quest scripts call it after every change of the variable;
+//= the login event catches up characters who are mid-quest.
+//=
+//= To add a quest: a block in F_QuestLog (value of the variable,
+//= quest ID; values not listed show nothing), the variable in
+//= OnInit below, the IDs in db/re/quest_db.yml, and the client
+//= text in tools/metaling/questnav/ (new_quests.tsv, guides/).
+//============================================================
+
+// callfunc "F_QuestLog","<variable>";
+function	script	F_QuestLog	{
+	.@var$ = getarg(0);
+	if (.@var$ == "HELLIONQ") {	// npc/quests/eye_of_hellion.txt
+		setarray .@step[0],
+			36,65000, 38,65001, 39,65002, 40,65003, 41,65003, 42,65004, 43,65005, 44,65006,
+			45,65007, 46,65007, 47,65008, 48,65009, 49,65010, 50,65011, 51,65012, 52,65013,
+			53,65014, 54,65014, 55,65015, 56,65016, 57,65017, 58,65018, 59,65019, 60,65020,
+			61,65021, 62,65019, 63,65022, 64,65023, 65,65024, 66,65025, 67,65026, 68,65027;
+	}
+	else {
+		debugmes "F_QuestLog: no steps for variable " + .@var$;
+		return;
+	}
+	.@value = getd(.@var$);
+	.@size = getarraysize(.@step);
+	for (.@i = 0; .@i < .@size; .@i += 2) {
+		if (.@step[.@i] == .@value)
+			.@quest = .@step[.@i + 1];
+	}
+	for (.@i = 1; .@i < .@size; .@i += 2) {
+		if (.@step[.@i] != .@quest && checkquest(.@step[.@i]) != -1)
+			erasequest .@step[.@i];
+	}
+	if (.@quest && checkquest(.@quest) == -1)
+		setquest .@quest;
+	return;
+}
+
+-	script	metaling_quest_log	-1,{
+OnInit:
+	setarray .vars$[0],"HELLIONQ";
+	end;
+
+OnPCLoginEvent:
+	for (.@i = 0; .@i < getarraysize(.vars$); .@i++)
+		callfunc "F_QuestLog",.vars$[.@i];
+	end;
+}

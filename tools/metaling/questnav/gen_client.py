@@ -16,6 +16,7 @@ Each guided quest gets extra Description lines, after the original text:
 The verb is drawn in GUIDE_COLOR; that color also marks the lines as generated, so a rerun first drops the lines an
 earlier run added (the input build may already contain them).
 --no-hidden-links writes invisible targets as plain text (label and area) instead of links.
+new_quests.tsv holds our own entries (65000 and up), which the client doesn't have.
 rewrites.tsv replaces the title, summary and text of entries that describe another quest; link_fixes.tsv corrects wrong
 links in the client's own text.
 Targets on maps the client navigation doesn't know (navi_maps.txt, from navi_maps.py: most instances, some
@@ -102,6 +103,17 @@ def read_rewrites():
     return out
 
 
+def read_new_quests():
+    """{quest: {field: value}} from new_quests.tsv: our own entries, for older quests that only use a variable
+    (npc/custom/metaling/quest_log.txt). New tells build.lua to create the entry."""
+    out = {}
+    for line in open(os.path.join(HERE, 'new_quests.tsv'), encoding='utf-8').read().splitlines()[1:]:
+        q, title, summary, description = line.split('\t')
+        out[int(q)] = {'Title': title, 'Summary': summary, 'Description': [description], 'IconName': 'ico_nq.bmp',
+                       'New': True}
+    return out
+
+
 _ITEM_NAMES = {}
 
 
@@ -153,6 +165,14 @@ def bring_line(items):
             iid = r['label'].split(' ', 1)[0]
             out.append(f"{n} <ITEM>[{item_names()[int(iid)]}]<INFO>{iid}</INFO></ITEM>")
     return f'{GUIDE_COLOR}Bring:{RESET} ' + ', '.join(out)
+
+
+def built_new(target):
+    """The new_quests.tsv IDs the last run wrote for this target: the build in out/ may already have them."""
+    path = os.path.join(KIT, 'forced', target + '.lua')
+    if not os.path.exists(path):
+        return set()
+    return {int(q) for q in re.findall(r'\n\t\[(\d+)\] = \{(?:(?!\n\t\[).)*?, New = true \}', open(path, encoding='utf-8').read(), re.S)}
 
 
 def fix_links(q, lines, fixes, target):
@@ -289,8 +309,15 @@ def main():
     extra = guide_lines(rows, hidden_links)
     fixes = read_link_fixes()
     rewrites = read_rewrites()
+    new_quests = read_new_quests()
     for target in TARGETS:
         desc = read_descriptions(os.path.join(KIT, 'out', target + '.lua'))
+        clash = [q for q in new_quests if q in desc and desc[q][0] != new_quests[q]['Description'][0]
+                 and q not in built_new(target)]
+        if clash:
+            sys.exit(f'{target}: new_quests.tsv IDs the client already uses: {clash}')
+        for q, fields in new_quests.items():
+            desc[q] = list(fields['Description'])
         for q in set(rewrites) & set(desc):
             desc[q] = list(rewrites[q]['Description'])
         forced, missing = {}, []
@@ -312,6 +339,8 @@ def main():
                 forced[q] = fix_links(q, forced.get(q, desc[q]), fixes[q], target)
         for q in set(rewrites) & set(desc):
             forced.setdefault(q, desc[q])
+        for q in new_quests:
+            forced.setdefault(q, desc[q])
         print(f'{target}: {guided} quests get guide lines; {len(missing)} guided quests not in this file')
         if check:
             for q in list(forced)[:3]:
@@ -327,9 +356,9 @@ def main():
                 for s in lines:
                     fh.write(f'\t\t{lua_quote(s)},\n')
                 fh.write('\t}')
-                for field, v in rewrites.get(q, {}).items():
+                for field, v in {**rewrites.get(q, {}), **new_quests.get(q, {})}.items():
                     if field != 'Description':
-                        fh.write(f', {field} = ' + ('false' if v is False else str(v) if v == 1 else lua_quote(v)))
+                        fh.write(f', {field} = ' + (str(v).lower() if isinstance(v, bool) else str(v) if v == 1 else lua_quote(v)))
                 fh.write(' },\n')
             fh.write('} }\n')
         # every character must survive the CP949 conversion in rebuild.sh

@@ -13406,3 +13406,60 @@ Body:
   - Id: 62238
     Title: Midgardian Mercenary timer
     TimeLimit: +3h
+  # metaling: 65000 and up are our own entries for quests that only use a variable (npc/custom/metaling/quest_log.txt)
+  - Id: 65000
+    Title: The Eye of Hellion
+  - Id: 65001
+    Title: The Eye of Hellion
+  - Id: 65002
+    Title: The Eye of Hellion
+  - Id: 65003
+    Title: The Eye of Hellion
+  - Id: 65004
+    Title: The Eye of Hellion
+  - Id: 65005
+    Title: The Eye of Hellion
+  - Id: 65006
+    Title: The Eye of Hellion
+  - Id: 65007
+    Title: The Eye of Hellion
+  - Id: 65008
+    Title: The Eye of Hellion
+  - Id: 65009
+    Title: The Eye of Hellion
+  - Id: 65010
+    Title: The Eye of Hellion
+  - Id: 65011
+    Title: The Eye of Hellion
+  - Id: 65012
+    Title: The Eye of Hellion
+  - Id: 65013
+    Title: The Eye of Hellion
+  - Id: 65014
+    Title: The Eye of Hellion
+  - Id: 65015
+    Title: The Eye of Hellion
+  - Id: 65016
+    Title: The Eye of Hellion
+  - Id: 65017
+    Title: The Eye of Hellion
+  - Id: 65018
+    Title: The Eye of Hellion
+  - Id: 65019
+    Title: The Eye of Hellion
+  - Id: 65020
+    Title: The Eye of Hellion
+  - Id: 65021
+    Title: The Eye of Hellion
+  - Id: 65022
+    Title: The Eye of Hellion
+  - Id: 65023
+    Title: The Eye of Hellion
+  - Id: 65024
+    Title: The Eye of Hellion
+  - Id: 65025
+    Title: The Eye of Hellion
+  - Id: 65026
+    Title: The Eye of Hellion
+  - Id: 65027
+    Title: The Eye of Hellion
