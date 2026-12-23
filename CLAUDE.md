@@ -55,10 +55,19 @@ Nothing machine-specific is tracked: never write a machine's own path into a tra
 - The host has no MySQL headers, so a host `make` fails. Build inside Docker.
 
 ## The client
-Game folder: `GAME` in the kit's `client.conf` (see "Machine setup"). It is its own git repo (since 2026-12-23), local
-and private: it holds Gravity's data, so never push it anywhere public. Its `.gitignore` ignores everything except the
+Game folder: `GAME` in the kit's `client.conf` (see "Machine setup"). It is its own git repo (since 2026-12-23) with
+a private GitHub remote. It holds Gravity's data, so it must never be public. Its `.gitignore` ignores everything except the
 files we change (the kit's 15 `System/` files, hand-edited `savedata/`, settings, notes). `new.grf` is ignored because
 the kit rebuilds it. A new `install.py` target must be added to that `.gitignore` too.
+- **Untracked game files (strict rule; user, 2026-12-23):** git cannot show or undo changes to files the game folder's
+  repo doesn't track, `new.grf` included.
+  - **Before** anything adds, changes or deletes one (by any tool, script or `install.py`; `install.py --check` shows
+    whether it will replace `new.grf`): stop, tell the user which file and why, and wait for their OK.
+  - **After** one has changed, whoever did it: tell the user at once and let them decide (track it, restore it, or accept
+    it). Run `client_kit/untracked.py --accept` only once they have decided.
+  - The hooks in `.claude/settings.json` run `untracked.py`: they ask before Edit/Write on such a file, and warn after a
+    tool call and at session start. They can't foresee what a shell command will change, so the rule applies regardless.
+    `untracked.py` without options lists what differs. Files the client writes itself (its `RUNTIME` list) are left out.
 - **Every client change is built from this repo** by `tools/metaling/client_kit/` (read its `README.md` first):
   `setup.sh` once, then `build_all.sh` builds the English `System/*.lub` files and `new.grf` into its `out/`, and
   `install.py` installs them (client closed). The game folder is set in the kit's gitignored `client.conf`.

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Edit|Write|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "k=\"$CLAUDE_PROJECT_DIR/tools/metaling\"; [ -x \"$k/.venv/bin/python\" ] || exit 0; \"$k/.venv/bin/python\" -I \"$k/client_kit/untracked.py\" --hook",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Bash|Edit|Write|NotebookEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "k=\"$CLAUDE_PROJECT_DIR/tools/metaling\"; [ -x \"$k/.venv/bin/python\" ] || exit 0; \"$k/.venv/bin/python\" -I \"$k/client_kit/untracked.py\" --hook",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "k=\"$CLAUDE_PROJECT_DIR/tools/metaling\"; [ -x \"$k/.venv/bin/python\" ] || exit 0; \"$k/.venv/bin/python\" -I \"$k/client_kit/untracked.py\" --hook",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

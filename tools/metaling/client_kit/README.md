@@ -72,6 +72,7 @@ to the same instructions as the Korean one.
 | File | Purpose |
 |---|---|
 | `setup.sh`, `build_all.sh`, `install.py` | The three steps above. |
+| `untracked.py` | Lists game files changed outside the game folder's git repo; also the Claude Code hook that warns about them. |
 | `client.conf.example` | Settings: `GAME`, `SERVER_ADDRESS`, `NEW_GRF_ORIG`. Copy to `client.conf` (gitignored). |
 | `kitenv.sh`, `kitpaths.py` | Paths and settings for the shell and Python scripts. |
 | `fetch_roenglishre.sh`, `upstream_manifest.tsv` | ROenglishRE's sources: commit, and upstream path, size and Git blob of each file. |
