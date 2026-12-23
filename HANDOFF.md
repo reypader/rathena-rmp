@@ -20,7 +20,7 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   step was reviewed, and the client is installed. The user checked the Malaya links in game: they work; nothing later was
   tested in game. **The collected script bugs are fixed (2026-12-22)**, see "Script bug fixes" below. **The solo access
   wave is done (2026-12-23)**, see "Solo access wave" below; social and PvP activities stay multi-player (parked item).
-  **Item requirements: waves 1 to 9 of 10 are done (2026-12-23)**, see "Item requirements" below; next is wave 10. The
+  **Item requirements: all 10 waves are done (2026-12-23)**, see "Item requirements" below. The
   other points under "Still open from the assessment" wait. The user wanted sessions kept short to manage context (2026-12-21). Step 3 (easier dialog navigation) is not
   started; the user chose step 4 first. The approach proposed for step 3: survey how the scripts handle menus, `next`
   and `close`, agree on rules, then pilot one small file. The rule in `CLAUDE.md` comes first: an early close must
@@ -373,8 +373,8 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
 ("Rules", "Item rows for one guide").
 - **Kill counters were nearly complete:** 178 of the 192 guided hunting steps have `Targets`. The other 14 are scripted
   fights (job-change test rooms, ambushes, monsters the script spawns and counts itself); a quest window counter would
-  count the wrong thing there, so they keep their notes. Still to look at one by one: Rockridge 9460 (ore fragments)
-  and the Devil's Tower 7569 (the injured).
+  count the wrong thing there, so they keep their notes. Rockridge 9460 (ore fragments) is an item
+  step and has a `Bring:` line; the Devil's Tower 7569 (the injured) only waits for the kills of 7570, which has `Targets`.
 - **Items can't be counters:** rAthena's `Targets` count kills only. About half of the quest texts name every item a
   step takes; the rest say nothing, or call it something else ("Patrol Journal" for the Patrol Log). The `Bring:` line
   gives the item DB's name as a tooltip link and the count the script takes, and leaves the text alone.
@@ -487,7 +487,20 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   `tools/metaling/client_kit/out/installed_before/2026-12-23_114500/`). Nothing tested in game.
   - Fixed on the way (user, 2026-12-23, `// metaling:`): the Crusader recruiter (`crusader.txt`) takes a Chivalry Emblem and
     a Hand of God instead of his item list, but left the quest window on the list. It now moves on to 3009.
-- **Whole-stack takers, all loaded scripts checked (2026-12-23)**, so waves 9 and 10 don't need to look again. The search was
+- **Wave 10: rockridge, rachel, veins, academy, eden and unlisted quests, done** (draft 6c0e1d5d4, script fix 2edde99e4,
+  review 875339baf). 41 quests have a `Bring:` line. **Whole-stack taker fixed** (`// metaling:`): Rock Ridge's Crouched
+  Horse (9460, a daily) took every Fragment of Purple Ore; he now takes 10. The audit below had missed it. Misses added by
+  hand: the Rock Ridge food deliveries (12383-12388), the pope's 40 Glacial Hearts (8100), each camel feeding (3071-3075),
+  Subino's hunts (11339-11344), Thorn's Used Iron Plate (7239). Only checked, so notes: Ivory's soap ingredients (3065),
+  Lockenlock's Steel (3081), Leonie's Red Potion (1238), the Novice Poring Egg (2296), the thermometer and folder at Thor
+  Volcano (2117-2119). Dropped: quests set and completed at once (7809, 9457, 16082-16088), the Thief Manual (cleanup
+  when a course is cancelled), Vicente's Stone and Lumin's Red Herb (not taken), the Tutorial Mantles (9172, just handed out).
+  - **Quests no guide lists:** 105 of the 3,409 quest IDs named literally in scripts are in no guide. Three of them have
+    item steps the scan can see, now in `jobs_third.tsv`: the Shadow Chaser keys and brush (7178, 7179) and the Spirit Handler's Strawberry
+    (11779, which nothing in the quest window mentioned). The Faceworm's Nest finds only start a cooldown.
+  - Client rebuilt and installed (backup `tools/metaling/client_kit/out/installed_before/2026-12-23_115019/`). The map
+    server loads cleanly. Nothing tested in game.
+- **Whole-stack takers, all loaded scripts checked (2026-12-23)**, and rescanned in wave 10. The search was
   `grep -rnE 'delitem[ (]*[^,;]+, *countitem' npc` plus counts read into a variable first.
   - Fixed (`// metaling:`): the Drunken Man (`quests_ein.txt`, 100 Apples), Rock Ridge's Demon (14672, 10 Deadly Poison
     Powder and 1 Explosive Powder), the Orc Warrior (`2004_headgears.txt`, only the vouchers missing to 10,000), Librarian
@@ -505,12 +518,8 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   guides' scripts that no item row's evidence names, with the quest command next to each and the guides that list it
   (lines whose quest text links the item already are left out). Most are shops, enchants, crafting, cleanup or
   cooldown dailies; the rest are real misses. In wave 3 it listed about 40 lines per guide, 9 of them real.
-- **Waves left**, about 50 quests each (`items.py --dry-run`, 2026-12-23, review rows in brackets; it misses quests ended through `callsub`, so grep
-  the guide's scripts for `callsub` with item IDs too): 10: rockridge 12 (5), rachel 6, veins 7, academy 7 (3), eden 5 (2), then
-  the two kill steps above and item steps in quests no guide lists.
 
 ## Step 4: next
-- Item requirements, wave 10 (see "Item requirements" above).
 - The other points under "Still open from the assessment".
 - If the client data changes (`data.grf`), rerun `tools/metaling/questnav/navi_maps.py`.
 - Before a wave, if `assess.py` fails because `work/files.tsv` of the proofreading is missing, rerun
@@ -520,7 +529,7 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
 ## Still open from the assessment
 - Quest IDs missing from `quest_db`: 14577 and 14578 were added (2026-12-22); 3465 cannot work (see "Script bug fixes").
 - `navigateto` (or a quest log) for the 115 older quest files without one.
-- Kill and item requirements: in progress, see "Item requirements" (kill counters are done; items get `Bring:` lines).
+- Kill and item requirements: done (2026-12-23), see "Item requirements".
 - In game: does a quest window link to a map the navigation doesn't know (an instance, `ecl_in04`) do anything? If it
   works, `gen_client.py` can link them again.
 
