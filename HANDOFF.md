@@ -376,7 +376,7 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   count the wrong thing there, so they keep their notes. Rockridge 9460 (ore fragments) is an item
   step and has a `Bring:` line; the Devil's Tower 7569 (the injured) only waits for the kills of 7570, which has `Targets`.
 - **Items as counters:** not possible when these waves were done (`Targets` counted kills only); possible since
-  2026-12-23, see "Item counter test: Jellopy". About half of the quest texts name every item a
+  2026-12-23, see "Item counters in the quest window". About half of the quest texts name every item a
   step takes; the rest say nothing, or call it something else ("Patrol Journal" for the Patrol Log). The `Bring:` line
   gives the item DB's name as a tooltip link and the count the script takes, and leaves the text alone.
 - **Tools:** `item` rows in `gen_client.py` (33ca6d5); `items.py` drafts them (8e286fa, 861c23d, 5ca208a).
@@ -539,141 +539,30 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
 - **For the user to judge:** the entry for Welshyun's question hints at the answer (Odin's silver-roofed hall) without
   giving it.
 
-## Item counter test: Jellopy (2026-12-23, works in game)
-- **Result (user, Linux machine, 2026-12-23): the label works.** The quest window shows "Jellopy 0/5", not "Poring". The
-  title ("Raccoon Mansedan") and description are the client's own text for quest 4318. Not reported yet: the view after
-  a relog, clicking the objective, handing the items over.
-- **Heading (user's decision, 2026-12-23):** the subheading above the counters said "Monster"; it becomes "Objectives" for
-  every quest (`MSI_RENEW_QUEST_DETAIL_MONSTER` in `new.grf`'s string table). It is a row in the kit's
-  `msgstringtable_fill.tsv`, so every build applies it. Installed on the Linux machine and seen in game. Other machines:
-  pull, `build_all.sh`, `install.py` (`new.grf` is in no git repo).
-- **Live count works (user, in game, 2026-12-23).** `Targets` entries with `Id` now take `Item:` (aegis name): the count is
-  the amount in the inventory (no rentals, like `countitem`), up and down, stopped at `Count`, and the label is the item's
-  name. `quest_update_items()` in `src/map/quest.cpp`, called from `pc_additem`, `pc_delitem`, taking or changing a quest,
-  login and database reload; documented in `doc/quest_db.txt`. It replaces the stage 2 idea below. A machine that pulls
-  this must rebuild the map server. Faster than the builder's `make clean server`: from `tools/docker/`,
-  `docker compose run --rm --no-deps -T builder sh -c 'cd /rathena && make -j5 map'` (2 minutes; only if the last build was
-  made there with the same configure options).
-- **Kills and items mix (user, in game, 2026-12-23):** a second throwaway quest (4314: 5 Poring, 5 Jellopy, 2 Sticky Mucus;
-  `npc/custom/metaling_mixed_test.txt`, Linux machine only) worked. Its removal is like the first one's.
-- **Pilot proposed:** Dewata and Brasilis, the 22 quests with `Bring:` lines. No script there calls `checkquest(..., HUNTING)`.
-  5054 (Keris) takes 4 items, one more than fits. Waits for the user's go-ahead.
-- **Before using it on real quests:** 3 objectives per quest, kills included; scripts that call `checkquest(..., HUNTING)` on
-  the quest see the item counts too; decide whether a counted item keeps its `Bring:` line.
-- The test quest's client text is an unused Korean event, 너구리 만세단 (IDs 4310-4325): "Raccoon Mansedan" is a half-translated
-  group name (roughly "Raccoon Hurrah Troupe"), and "Bains Samdoli" is Samdoli, a member in Veins.
-- **Question:** can the quest window show an item counter ("Jellopy 0/5")? `Targets` count kills only, but an objective
-  written with `Id` and `MapName` instead of `Mob` is sent with Poring as the monster and `MapName` as its name
-  (`clif_quest_string()` in `src/map/clif.cpp`). Unknown: whether the client shows that name or "Poring".
-- **State:** stage 1 (display only) is set up on the Linux machine and loads cleanly.
-- **The two test files are not in git and must stay out of it** (never `git add -A` while they exist). They exist on
-  the Mac and the Linux machine; the commands below recreate them. There is no source change.
-- **Expected in stage 1:** the count stays 0/5 even with Jellopy in the bag; nothing on the server raises it yet.
-
-### Set up
-From the repo root. First check that `db/import/quest_db.yml` exists and has no `Body:` yet; if it has one, add only the
-4318 entry to it by hand.
-```bash
-cat >> db/import/quest_db.yml <<'EOF'
-
-# metaling: throwaway quest window counter test. Remove from "Body:" down to undo.
-Body:
-  - Id: 4318
-    Title: Jellopy counter test
-    Targets:
-      - Id: 1
-        Count: 5
-        Location: sec_pri   # jail map without monsters, so kills never count
-        MapName: Jellopy    # sent to the client as the objective's label
-EOF
-cat > npc/custom/metaling_jellopy_test.txt <<'EOF'
-//===== rAthena Script =======================================
-//= THROWAWAY TEST, never commit: quest window item counter
-//===== Description: =========================================
-//= Gives quest 4318, whose objective is labelled "Jellopy" 0/5
-//= (db/import/quest_db.yml), and takes 5 Jellopy to finish it.
-//= Load in game: @loadnpc npc/custom/metaling_jellopy_test.txt
-//============================================================
-
-prontera,160,188,4	script	Jellopy Tester#mtl	4_BOARD3,{
-	mes "[Jellopy Tester]";
-	switch (isbegin_quest(4318)) {
-	case 0:
-		mes "Start the quest window counter test?";
-		next;
-		if (select("Start the test", "Cancel") == 2)
-			close;
-		setquest 4318;
-		mes "[Jellopy Tester]";
-		mes "Quest 4318 added. Open the quest window and look at its objective.";
-		mes "Then bring me 5 " + getitemname(909) + ".";
-		close;
-	case 1:
-		mes "You have " + countitem(909) + " of 5 " + getitemname(909) + ".";
-		next;
-		switch (select("Hand over 5 Jellopy", "Remove the quest", "Cancel")) {
-		case 1:
-			mes "[Jellopy Tester]";
-			if (countitem(909) < 5) {
-				mes "That isn't enough yet.";
-				close;
-			}
-			delitem 909,5;
-			completequest 4318;
-			mes "Quest completed. Check the quest window again.";
-			close;
-		case 2:
-			erasequest 4318;
-			mes "[Jellopy Tester]";
-			mes "Quest 4318 removed.";
-			close;
-		}
-		close;
-	case 2:
-		mes "The test quest is completed. Remove it from your quest log?";
-		next;
-		if (select("Remove it", "Keep it") == 2)
-			close;
-		erasequest 4318;
-		mes "[Jellopy Tester]";
-		mes "Quest 4318 removed. Talk to me to start over.";
-		close;
-	}
-	close;
-}
-EOF
-```
-Then `docker compose restart map` (from `tools/docker/`) and check its log for errors. Quest 4318 is used by no script;
-the client already has text for it ("Let's bring 5 Jellopy to Bains Samdoli.").
-
-### Next: run it (the user, GM character of group 99)
-1. `@loadnpc npc/custom/metaling_jellopy_test.txt` (again after every map server restart), then `@warp prontera 160 186`.
-   The NPC is a notice board, "Jellopy Tester", at `prontera 160,188`. Choose "Start the test".
-2. In the quest window, and in the small tracker if it shows the quest, note:
-   - the objective's name: Jellopy, Poring, something else, or no objective line;
-   - the count: 0/5 or not;
-   - whether the objective can be clicked and offers to navigate to a monster;
-   - errors, garbled text or a crash.
-3. Relog and look again: the login list is a different packet from the one sent when a quest is added.
-4. `@item 909 5`, "Hand over 5 Jellopy": the quest completes. Talk again, "Remove it", to repeat.
-- If the client crashes at login because of the quest, log out and run
-  `docker exec rathena-db mariadb -uragnarok -pragnarok ragnarok -e "DELETE FROM quest WHERE quest_id=4318"`.
-
-### Then decide
-- **Shows "Jellopy 0/5":** ask the user whether to do stage 2, a temporary script command that sets an objective's count
-  and sends `clif_quest_update_objective`. The NPC would set it to `countitem(909)` when talked to, which shows whether
-  the client updates the number live. Needs a rebuild (about 10 minutes). Real use would also need the count to follow
-  item pickup and loss, where nothing runs today.
-- **Shows "Poring" or nothing:** drop stage 2 as planned; the `Bring:` lines stay the way to show item requirements.
-- Record the result here and in "Item requirements" ("Items can't be counters").
-
-### Remove (on each machine that has the files, the Mac included)
-Remove the quest from every character that took it (the NPC's menu, or the database command above). Delete
-`npc/custom/metaling_jellopy_test.txt` and everything from `# metaling: throwaway` down in `db/import/quest_db.yml`, then
-restart the map server.
+## Item counters in the quest window (2026-12-23)
+- **They work (user, in game).** `Targets` entries with `Id` take `Item:` (aegis name): the count is the amount in the
+  inventory (no rentals, like `countitem`), up and down, stopped at `Count`, and the label is the item's name. Kills and
+  items mix in one quest. Code: `quest_update_items()` in `src/map/quest.cpp`, called from `pc_additem`, `pc_delitem`,
+  taking or changing a quest, login and database reload. Format: `doc/quest_db.txt`.
+- **Limits:** 3 objectives per quest, kills included. `checkquest(..., HUNTING)` sees item counts too: before adding counters
+  to a quest, check that its scripts don't use it, or that they still work.
+- **Headings (user):** the client cuts them after about 9 letters, so "Description" and "Monster" became "Details" and "Goals"
+  for every quest (`msgstringtable_fill.tsv` in the client kit; "Objectives" was tried first and cut). Installed on the
+  Linux machine, the new words not yet seen in game.
+- **Pilot: Dewata and Brasilis, done, not yet seen in game.** The 22 quests with `Bring:` lines have counters
+  (`# metaling: item counters` in `db/re/quest_db.yml`). The `Bring:` lines stay: they have the item links. 5054 takes 4
+  items; its Keris Hilt (1) is only in the `Bring:` line.
+- **Next:** the user checks a pilot quest in game, then the other guides with `item` rows, in waves. Per quest: counts from
+  the reviewed `item` rows, at most 3 (leave out what the player needs one of), and the `HUNTING` check above.
+- **Other machines (the Mac):** pull, rebuild the map server, `build_all.sh`, `install.py`. If the test quest 4318 is still set up
+  there, delete `npc/custom/metaling_jellopy_test.txt` and everything from `# metaling: throwaway` down in
+  `db/import/quest_db.yml`. Both tests are removed on the Linux machine.
+- **Faster map server build:** from `tools/docker/`,
+  `docker compose run --rm --no-deps -T builder sh -c 'cd /rathena && make -j5 map'` (2 minutes), if the last build was made
+  there with the same configure options. The builder itself runs `make clean server`.
 
 ## Step 4: next
-- **First:** decide which quests get item counters (`Item:` objectives, working in game), see "Item counter test: Jellopy".
+- **First:** item counters: check the pilot in game, then the next guides, see "Item counters in the quest window".
 - The other points under "Still open from the assessment".
 - If the client data changes (`data.grf`), rerun `tools/metaling/questnav/navi_maps.py`.
 - Before a wave, if `assess.py` fails because `work/files.tsv` of the proofreading is missing, rerun
