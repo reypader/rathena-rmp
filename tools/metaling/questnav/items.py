@@ -2,6 +2,7 @@
 """Draft item rows for one guide: what each quest step takes when it ends (milestone step 4, item requirements).
 
     tools/metaling/.venv/bin/python -I tools/metaling/questnav/items.py GUIDE [--dry-run]
+    tools/metaling/.venv/bin/python -I tools/metaling/questnav/items.py --unclaimed GUIDE...
 
 For every quest that guides/GUIDE.tsv guides (it has a link, req or note row there), or lists only as skip while no
 other guide lists it (most such quests were linked in the client already; cooldown markers are left out), finds each literal
@@ -15,6 +16,9 @@ row whose label starts with "item: ", for the reviewer to settle.
 Left alone: quests that already have an item row, or a skip/review row with an item label (so a rerun adds nothing,
 and an item row the reviewer turned into `skip` stays dropped), and quests whose client text already has an item
 tooltip link for every item found (and takes no Zeny). --dry-run prints the new rows instead of writing them.
+--unclaimed lists, for the review's step 3, the `delitem` lines of the guides' scripts (files with a quest command for
+one of their quests) that no guide's `evidence` names, each with the nearest quest command above it and the guides that
+list that quest (left out when that quest's client text links the item already). Most belong to other guides, or are crafting or shops; the rest are steps the scan missed.
 Quest steps ended through a variable ID (`callsub L_Quest,12073`) are not found; see HANDOFF.md.
 """
 import collections
@@ -160,7 +164,62 @@ def collect(files, quests, aegis):
     return out
 
 
+def guide_rows(name):
+    path = os.path.join(HERE, 'guides', name + '.tsv')
+    text = open(path, encoding='utf-8').read().splitlines()
+    cols = text[0].split('\t')
+    return [dict(zip(cols, l.split('\t'))) for l in text[1:]]
+
+
+def unclaimed(guides):
+    everyone = {os.path.basename(p)[:-4]: guide_rows(os.path.basename(p)[:-4])
+                for p in sorted(glob.glob(os.path.join(HERE, 'guides', '*.tsv')))}
+    claimed, owners = set(), collections.defaultdict(set)
+    for g, rows in everyone.items():
+        for r in rows:
+            owners[r['quest']].add(g)
+            for w in (r.get('evidence') or '').split(','):
+                if w.strip():
+                    claimed.add(w.strip())
+    mine = {r['quest'] for g in guides for r in everyone[g]}
+    names, aegis = gen_client.item_names(), aegis_ids()
+    desc = gen_client.read_descriptions(os.path.join(gen_client.KIT, 'out', 'OngoingQuestInfoList_True.lua'))
+    anycmd = re.compile(QUESTCMD.pattern + r'\s*\(?\s*(\d{3,})')
+    for f in loaded_files():
+        lines = open(os.path.join(ROOT, f), encoding='latin-1').read().split('\n')
+        if not any(m.group(2) in mine for l in lines for m in anycmd.finditer(code_of(l))):
+            continue
+        for i, line in enumerate(lines):
+            code = code_of(line)
+            for m in DELITEM.finditer(code):
+                if f'{f}:{i + 1}' in claimed:
+                    continue
+                what = m.group(1)
+                iid = int(what) if what.isdigit() else aegis.get(what)
+                near = ''
+                # the ender usually follows the delitem; else the nearest quest command above it
+                c, j = None, i
+                for j in range(i + 1, min(len(lines), i + 7)):
+                    c = ENDER.search(code_of(lines[j]))
+                    if c or END.search(code_of(lines[j])):
+                        break
+                if not c:
+                    for j in range(i, max(-1, i - 80), -1):
+                        c = anycmd.search(code_of(lines[j]))
+                        if c:
+                            break
+                if c:
+                    q = c.group(2)
+                    if iid and f'<INFO>{iid}</INFO></ITEM>' in ' '.join(desc.get(int(q), [])):
+                        continue        # the quest's client text links the item already
+                    near = f'{c.group(1)} {q} (line {j + 1}; {",".join(sorted(owners.get(q, ()))) or "no guide"})'
+                name = names.get(iid, what) if iid else what
+                print(f'{f}:{i + 1}\tdelitem {name},{m.group(2)}\t{near or "no quest command within 80 lines"}')
+
+
 def main():
+    if '--unclaimed' in sys.argv:
+        return unclaimed([a for a in sys.argv[1:] if not a.startswith('--')])
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     if len(args) != 1:
         sys.exit(__doc__)
