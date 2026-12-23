@@ -1,0 +1,202 @@
+#!/usr/bin/env python3
+"""Draft item rows for one guide: what each quest step takes when it ends (milestone step 4, item requirements).
+
+    tools/metaling/.venv/bin/python -I tools/metaling/questnav/items.py GUIDE [--dry-run]
+
+For every quest that guides/GUIDE.tsv guides (it has a link, req or note row there), finds each literal
+`changequest Q` / `completequest Q` in the loaded scripts and reads the code around it: back to the start of its
+branch (another quest command, a `case`, a label or a header, at most 40 lines) and on to the end of the dialog
+(`close`, `end`, `return`, at most 10 lines). There it collects `delitem` and `countitem` comparisons with literal
+items and counts, and Zeny payments. Each item becomes an `item` row (see draft.py), inserted after the quest's
+last row; anything it cannot read (a variable item or count, counts that differ between branches) becomes a `review`
+row whose label starts with "item: ", for the reviewer to settle.
+
+Left alone: quests that already have an item row, or a skip/review row with an item label (so a rerun adds nothing,
+and an item row the reviewer turned into `skip` stays dropped), and quests whose client text already has an item
+tooltip link for every item found (and takes no Zeny). --dry-run prints the new rows instead of writing them.
+Quest steps ended through a variable ID (`callsub L_Quest,12073`) are not found; see HANDOFF.md.
+"""
+import collections
+import glob
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import gen_client  # noqa: E402
+
+ROOT = os.getcwd()
+ENDER = re.compile(r'\b(changequest|completequest)\b\s*\(?\s*(\d{3,})\b')
+QUESTCMD = re.compile(r'\b(setquest|changequest|completequest|erasequest|checkquest|isbegin_quest)\b')
+STOP = re.compile(r'^\s*(case\s+[^:]+:|default\s*:|[A-Za-z_][A-Za-z0-9_]*:\s*$|function\b)|^[^\t/ ].*\t(script|duplicate)')
+END = re.compile(r'\b(close|end|return|close2|close3)\s*;')
+ITEM = r'([0-9]+|[A-Z][A-Za-z0-9_]*)'
+DELITEM = re.compile(r'\bdelitem\b\s*\(?\s*([^,;)]+?)\s*,\s*([^,;)]+?)\s*[,;)]')
+COUNTITEM = re.compile(r'\bcountitem\s*\(\s*([^)]+?)\s*\)\s*(<=|>=|==|!=|<|>)?\s*(\d+)?')
+ZENY = re.compile(r'\bZeny\s*-=\s*(\w+)|\bset\s+Zeny\s*,\s*Zeny\s*-\s*(\w+)|\bZeny\s*=\s*Zeny\s*-\s*(\w+)'
+                  r'|\bZeny\s*<\s*(\w+)')
+
+
+def aegis_ids():
+    """{AegisName: item ID} from the renewal item DB."""
+    out = {}
+    for path in sorted(glob.glob(os.path.join(ROOT, 'db', 're', 'item_db_*.yml'))):
+        iid = None
+        for line in open(path, encoding='utf-8'):
+            m = re.match(r'  - Id: (\d+)\s*(#.*)?$', line)
+            if m:
+                iid = int(m.group(1))
+            elif iid is not None and line.startswith('    AegisName: '):
+                out[line[15:].strip()] = iid
+                iid = None
+    return out
+
+
+def loaded_files():
+    return [l.split('\t')[2].strip() for l in
+            open(os.path.join(ROOT, 'tools/metaling/proofread/work/files.tsv')).read().splitlines()[1:]]
+
+
+def needed(op, n):
+    """How many countitem(X) <op> n asks for, or None when the comparison doesn't say."""
+    n = int(n)
+    return {'<': n, '>=': n, '>': n + 1, '<=': n + 1}.get(op)
+
+
+def code_of(line):
+    """The line without comments and string literals (braces in dialog text don't count)."""
+    return re.sub(r'"(?:[^"\\]|\\.)*"', '""', line.split('//')[0])
+
+
+def scan_block(lines, i, quest):
+    """The code around the ender on line i: [(kind, item or expression, count or None, line no)]. Walking back, lines
+    inside blocks that closed before the ender (other branches) are left out; the condition that opens such a block
+    (`if (countitem(X) < 10) { ... close; }`) is kept."""
+    keep = []
+    depth = 0
+    for j in range(i - 1, max(-1, i - 41), -1):
+        code = code_of(lines[j])
+        for ch in reversed(code):
+            if ch == '}':
+                depth += 1
+            elif ch == '{':
+                depth = max(0, depth - 1)
+        if depth:
+            continue
+        if STOP.search(lines[j]):
+            break
+        if QUESTCMD.search(code):
+            if re.search(rf'\b{quest}\b', code):
+                keep.append(j)
+            break
+        keep.append(j)
+    for j in range(i, min(len(lines), i + 11)):
+        code = code_of(lines[j])
+        if j > i and (QUESTCMD.search(code) or STOP.search(lines[j])):
+            break
+        keep.append(j)
+        if END.search(code):
+            break
+    found = []
+    for j in sorted(keep):
+        code = code_of(lines[j])
+        if re.match(r'\s*mes\b', code):
+            continue
+        for m in DELITEM.finditer(code):
+            found.append(('del', m.group(1), m.group(2), j + 1))
+        for m in COUNTITEM.finditer(code):
+            found.append(('count', m.group(1), (m.group(2), m.group(3)), j + 1))
+        for m in ZENY.finditer(code):
+            found.append(('zeny', 'zeny', next(g for g in m.groups() if g), j + 1))
+    return found
+
+
+def collect(files, quests, aegis):
+    """{quest: {key: {'counts': set, 'where': [file:line], 'raw': str}}} where key is an item ID, 'zeny' or a
+    raw expression the scanner couldn't read."""
+    out = collections.defaultdict(lambda: collections.defaultdict(lambda: {'counts': set(), 'where': [], 'raw': ''}))
+    for f in files:
+        lines = open(os.path.join(ROOT, f), encoding='latin-1').read().split('\n')
+        for i, line in enumerate(lines):
+            for m in ENDER.finditer(line.split('//')[0]):
+                q = int(m.group(2))
+                if q not in quests:
+                    continue
+                for kind, what, count, no in scan_block(lines, i, q):
+                    if kind == 'count':
+                        op, n = count
+                        if op is None or n is None:
+                            continue        # countitem(X) used as a number, or with a variable: delitem says more
+                        count = needed(op, n)
+                        if count is None:
+                            continue        # == / != tests: whether the player still has it, not how many
+                    key = what if what == 'zeny' else (int(what) if what.isdigit() else aegis.get(what, what))
+                    if isinstance(key, str) and key != 'zeny' or not str(count).isdigit():
+                        key = f'{kind} {what},{count}' if kind != 'count' else f'countitem({what})'
+                        count = None
+                    e = out[q][key]
+                    if count is not None:
+                        e['counts'].add(int(count))
+                    e['where'].append(f'{f}:{no}')
+                    e['raw'] = what
+    return out
+
+
+def main():
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    if len(args) != 1:
+        sys.exit(__doc__)
+    dry = '--dry-run' in sys.argv
+    path = os.path.join(HERE, 'guides', args[0] + '.tsv')
+    text = open(path, encoding='utf-8').read().splitlines()
+    cols = text[0].split('\t')
+    rows = [dict(zip(cols, l.split('\t'))) for l in text[1:]]
+    item_label = re.compile(r'^(\d+ |zeny$|item: )')
+    done = {r['quest'] for r in rows if r['action'] == 'item' or
+            (r['action'] in ('skip', 'review') and item_label.match(r.get('label', '')))}
+    owned = {int(r['quest']) for r in rows if r['action'] in ('link', 'req', 'note') and r['quest'] not in done}
+    names, aegis = gen_client.item_names(), aegis_ids()
+    desc = gen_client.read_descriptions(os.path.join(gen_client.KIT, 'out', 'OngoingQuestInfoList_True.lua'))
+    found = collect(loaded_files(), owned, aegis)
+    new = collections.defaultdict(list)
+    for q in sorted(found):
+        text_q = ' '.join(s for s in desc.get(q, []) if not s.startswith(gen_client.GUIDE_COLOR))
+        ids = [k for k in found[q] if isinstance(k, int)]
+        if ids and len(ids) == len(found[q]) and all(f'<INFO>{k}</INFO></ITEM>' in text_q for k in ids):
+            print(f'  {q}: the client text links every item already', file=sys.stderr)
+            continue
+        first = next(r for r in rows if r['quest'] == str(q))
+        for key, e in sorted(found[q].items(), key=lambda kv: (kv[0] != 'zeny', str(kv[0]))):
+            r = dict.fromkeys(cols, '')
+            for c in ('kind', 'client', 'title', 'summary', 'description'):
+                r[c] = first.get(c, '')
+            r.update(quest=str(q), evidence=', '.join(dict.fromkeys(e['where'])))
+            if isinstance(key, int) and key not in names:
+                r.update(action='review', label=f'item: {key} is not in the item DB', text='')
+            elif isinstance(key, int) or key == 'zeny':
+                label = f'{key} {names[key]}' if isinstance(key, int) else 'zeny'
+                if len(e['counts']) == 1:
+                    r.update(action='item', label=label, text=str(next(iter(e['counts']))))
+                else:
+                    r.update(action='review', label=f'item: {label}',
+                             text='counts differ: ' + '/'.join(map(str, sorted(e['counts']))))
+            else:
+                r.update(action='review', label=f'item: {key}', text='not a literal item or count')
+            new[str(q)].append('\t'.join(r[c] for c in cols))
+    if dry:
+        for q in new:
+            print('\n'.join(new[q]))
+        return
+    out, pending = [text[0]], dict(new)
+    for i, (line, r) in enumerate(zip(text[1:], rows)):
+        out.append(line)
+        last = i + 1 == len(rows) or rows[i + 1]['quest'] != r['quest']
+        if last and r['quest'] in pending:
+            out.extend(pending.pop(r['quest']))
+    open(path, 'w', encoding='utf-8').write('\n'.join(out) + '\n')
+    print(f'{path}: {sum(len(v) for v in new.values())} rows added for {len(new)} quests')
+
+
+if __name__ == '__main__':
+    main()
