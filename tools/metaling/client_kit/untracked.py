@@ -9,7 +9,7 @@ Git says nothing about ignored files, so this keeps its own baseline (size and m
 file) in the game folder's .git/metaling-untracked.json. As a hook it asks before Edit/Write touches an untracked game
 file, and warns after a tool call, or at session start, when one was added, changed or deleted. A session start repeats
 everything not yet accepted; a tool call reports only what is new since the last warning.
-Files the client writes by itself (RUNTIME) are left out.
+Files the client or Wine writes by itself (RUNTIME) are left out.
 """
 import json, os, subprocess, sys
 
@@ -17,8 +17,8 @@ sys.dont_write_bytecode = True
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from kitpaths import setting  # noqa: E402
 
-RUNTIME = ('GLCache/', 'ScreenShot/', 'Replay/', 'memo/', 'savedata/OptionInfo.lua', 'savedata/UIInfo.lua',
-           'savedata/MiniPartyInfo.lua', 'savedata/OngoingSimpleViewList.lua')
+RUNTIME = ('wineprefix/', 'GLCache/', 'ScreenShot/', 'Replay/', 'memo/', 'savedata/OptionInfo.lua',
+           'savedata/UIInfo.lua', 'savedata/MiniPartyInfo.lua', 'savedata/OngoingSimpleViewList.lua')
 SHOWN = 15
 
 
