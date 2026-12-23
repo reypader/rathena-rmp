@@ -11067,7 +11067,7 @@ prt_cas_q,95,9,5	script	Jurgen Wigner#ep16wig	4_M_4THPRIN1,{
 		mes "[Jurgen]";
 		mes "Dear adventurer, I have learned new lessons and earned many things, thanks to you. If you need our help, we will try to help you as much as we can. I wish you luck!";
 		completequest 14487;// Please Find the Token of Memory
-		delitem 6927, countitem(6927);// Filled_With_SeaStones
+		delitem 6927,10;// Filled_With_SeaStones // metaling: was every stone carried; 10 is what the check asks for
 		delitem 748,1;// Witherless Rose
 		getitem 6919,10;// TokenOfHonor
 		getexp 1000000,500000;
@@ -12493,7 +12493,7 @@ prt_cas,322,216,5	script	Maid#ep16wig02	1_F_04,{
 		next;
 		mes "[Mary]";
 		mes "Thank you.";
-		delitem 6927, countitem(6927);// Filled_With_SeaStones
+		delitem 6927,15;// Filled_With_SeaStones // metaling: was every stone carried; 15 is what the check asks for
 		delitem 748,1;// Witherless Rose
 		erasequest 14490;// My Love Once More
 		setquest 14491;// I Have to Turn It Down Again
@@ -12558,7 +12558,7 @@ prt_cas,322,216,5	script	Maid#ep16wig02	1_F_04,{
 			next;
 			mes "[Maid]";
 			mes "Yes, please go back safely. I hope he gives up by tomorrow.";
-			delitem 6927, countitem(6927);// Filled_With_SeaStones
+			delitem 6927,15;// Filled_With_SeaStones // metaling: was every stone carried; 15 is what the check asks for
 			delitem 748,1;// Witherless Rose
 			erasequest 14493;// Today I Feel
 			setquest 14494;// I Have to Turn It Down Again
