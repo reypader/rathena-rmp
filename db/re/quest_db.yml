@@ -777,18 +777,38 @@ Body:
     Title: Guarana quest
   - Id: 2200
     Title: Guarana quest
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 1
+        Item: Guarana_Fruit
   - Id: 2201
     Title: Brasilis Water Lily
   - Id: 2202
     Title: Brasilis Water Lily
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 10
+        Item: Banana
   - Id: 2203
     Title: Brasilis Water Lily
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 10
+        Item: Banana
   - Id: 2204
     Title: Brasilis Water Lily
   - Id: 2205
     Title: Brasilis Water Lily
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 5
+        Item: Coconut
   - Id: 2206
     Title: Brasilis Water Lily
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 1
+        Item: Lotus_Flower
   - Id: 2207
     Title: Brasilis Water Lily
   - Id: 2208
@@ -1649,6 +1669,16 @@ Body:
     Title: Job Change to Hunter
   - Id: 4133
     Title: Iara
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 20
+        Item: Heart_Of_Mermaid
+      - Id: 2
+        Count: 10
+        Item: Leopard_Talon
+      - Id: 3
+        Count: 3
+        Item: Lip_Of_Ancient_Fish
   - Id: 4134
     Title: Iara
   - Id: 4135
@@ -2159,12 +2189,20 @@ Body:
     Title: Help the old man!
   - Id: 5039
     Title: Help the old man!
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 60
+        Item: Oil_Palm_F
   - Id: 5040
     Title: Help the old man!
   - Id: 5041
     Title: Help the old man!
   - Id: 5042
     Title: Help the old man!
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 30
+        Item: Palm_O
   - Id: 5043
     Title: Help the old man!
     TimeLimit: +5mn
@@ -2175,22 +2213,60 @@ Body:
     Title: Help the old man!
   - Id: 5046
     Title: Help the old man!
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 20
+        Item: Oil_Palm_F
   - Id: 5047
     Title: Help the old man!
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 10
+        Item: Palm_O
   - Id: 5048
     Title: Help the old man!
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 30
+        Item: Oil_Palm_F
   - Id: 5049
     Title: Help the old man!
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 15
+        Item: Palm_O
   - Id: 5050
     Title: Help the old man!
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 40
+        Item: Oil_Palm_F
   - Id: 5051
     Title: Help the old man!
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 20
+        Item: Palm_O
   - Id: 5052
     Title: Traditional Weapon
   - Id: 5053
     Title: Traditional Weapon
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 100
+        Item: Comodo_L
   - Id: 5054
     Title: Traditional Weapon
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 100
+        Item: Comodo_L
+      - Id: 2
+        Count: 20
+        Item: Steel
+      - Id: 3
+        Count: 10
+        Item: Oridecon
   - Id: 5055
     Title: Local Rising - Headless Horse
     Targets:
@@ -6460,6 +6536,10 @@ Body:
     Title: An errand boy from Einbroch
   - Id: 9028
     Title: Strange Hydra
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 1
+        Item: Mystic_Leaf_Cat_Ball
   - Id: 9029
     Title: "Strange Hydra : present conditions"
     TimeLimit: 4h
@@ -6502,24 +6582,44 @@ Body:
     Title: Lina's Curse
   - Id: 9155
     Title: Getting materials for the Jaty Crown
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 15
+        Item: Cendrawasih_F
   - Id: 9156
     Title: Make the Jaty Crown
   - Id: 9157
     Title: Reward from Sage, Kasyapa
   - Id: 9158
     Title: Delivery of Good News(1)
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 1
+        Item: Satay
   - Id: 9159
     Title: Back to Paiko
   - Id: 9160
     Title: Delivery of Good News(2)
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 1
+        Item: Satay
   - Id: 9161
     Title: Back to Paiko
   - Id: 9162
     Title: Delivery of Good News(3)
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 1
+        Item: Satay
   - Id: 9163
     Title: Back to Paiko
   - Id: 9164
     Title: Delivery of Good News(4)
+    Targets: # metaling: item counters
+      - Id: 1
+        Count: 1
+        Item: Satay
   - Id: 9165
     Title: Reward from Paiko for success of Jaty Crown
   - Id: 9167
