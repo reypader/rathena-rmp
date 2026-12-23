@@ -15,6 +15,7 @@ files go in `work/` (gitignored). The `guides/` files are hand-reviewed and trac
 | `gen_client.py` | Turns every guide into the client kit's `tools/metaling/client_kit/forced/OngoingQuestInfoList*.lua` (the kit's `build_all.sh` runs it). `--validate FILE` checks one guide (link targets must be near an NPC or on a walkable cell) and prints its lines as players read them. |
 | `link_fixes.tsv` | Wrong links in the client's own quest text: old target, new target, why. `gen_client.py` warns when an old link is gone. |
 | `rewrites.tsv` | New title, summary and text for client entries that describe another quest (kRO reused the ID). A title starting with `[Standby]` marks a cooldown. Guide lines are added after the text as usual. |
+| `new_quests.tsv` | Title, summary and text of our own client entries (IDs from 65000), for older quests that only use a variable. `gen_client.py` marks them `New`, and the kit's `build.lua` creates them. |
 | `navi_maps.py` | Writes `navi_maps.txt` (committed): the 690 maps the client navigation knows, from `data.grf`. Links to other maps (most instances, `ecl_in04`...) are written as plain text. Rerun when `data.grf` changes. |
 | `instructions.md` | The review agents' rules, column meanings and past mistakes. Every agent reads it first. |
 
@@ -36,6 +37,19 @@ files go in `work/` (gitignored). The `guides/` files are hand-reviewed and trac
   NPC handed out itself stay listed (a reminder not to drop them) unless that is noise. Either/or choices and items
   that are only shown, not taken, get a `note`. A reviewer who drops an item row turns it into `skip`, so `items.py`
   doesn't add it again.
+
+## A quest without a quest log (2026-12-23 on)
+Older quests keep their progress in a character variable and never call `setquest`. `F_QuestLog`
+(`npc/custom/metaling/quest_log.txt`) makes the quest window match the variable. Worked example: `eye_of_hellion`.
+1. List every value the script sets, what the player does at each, and where. Values with the same task can share an ID;
+   declined and finished states get none.
+2. Take the next free IDs from 65000 up (leave none to kRO or iRO ranges). Add them to `db/re/quest_db.yml` (title only),
+   `new_quests.tsv` and `guides/<quest>.tsv`.
+3. Add the variable's steps to `F_QuestLog` and the variable to `OnInit` below it (login catch-up).
+4. In the script, add `callfunc "F_QuestLog","<variable>";` after every change of the variable. Watch for `if` without
+   braces. Add the sparkle to invisible click objects (with `end;` before the label: some scripts fall through).
+5. Check that the script's values, the steps table, `quest_db`, `new_quests.tsv` and the guide agree; then
+   `gen_client.py --validate`, restart the map server, build, check and install as in "One region".
 
 ## Item rows for one guide (by hand, 2026-12-23 on)
 1. `tools/metaling/.venv/bin/python -I tools/metaling/questnav/items.py <guide>` and commit the draft, so the review shows

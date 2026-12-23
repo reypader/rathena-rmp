@@ -519,6 +519,25 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   (lines whose quest text links the item already are left out). Most are shops, enchants, crafting, cleanup or
   cooldown dailies; the rest are real misses. In wave 3 it listed about 40 lines per guide, 9 of them real.
 
+## Older quests without a quest log (2026-12-23, pilot)
+- **User's decision (2026-12-23):** pilot the long quests with quest window entries first, then judge the effort.
+  Still undecided: `navigateto` only, quest log entries for everything, or a mix (entries for long quests, `navigateto`
+  for short ones).
+- **Survey:** 114 files. By a script count of the values of the main progress variable: 22 long (10 or more), 18 short (3-9),
+  47 very short (0-2), 10 not guidance material (relays, Okolnir, WoE TE, shared functions, repair), 17 without dialog.
+  `quests_comodo`, `doomed_swords_quest` and `quests_yuno` share `dmdswrd_Q`: treat them together. The 22 long files
+  have about 535 progress values in all; Eye of Hellion has 35.
+- **Pilot: The Eye of Hellion** (`npc/quests/eye_of_hellion.txt`, `HELLIONQ`): 28 entries, IDs 65000-65027. How it works
+  and the steps for the next quest: `tools/metaling/questnav/README.md`, "A quest without a quest log". The six invisible
+  click objects sparkle. Map server loads cleanly (24,170 NPCs, 4,852 quests); client built and installed (only the two
+  quest files differ: 28 entries added, none changed).
+- **Not tested in game.** The open risk is whether the client shows entries with new IDs. To check: `@set HELLIONQ 36`
+  and relog: "The Eye of Hellion" should appear and point to Clanux (`prontera 269,326`). Talk to him: the entry should change
+  to the training dummy (`prontera 223,82`), which should sparkle. `@set HELLIONQ 0` and relog afterwards:
+  the entry goes away.
+- **For the user to judge:** the entry for Welshyun's question hints at the answer (Odin's silver-roofed hall) without
+  giving it.
+
 ## Step 4: next
 - The other points under "Still open from the assessment".
 - If the client data changes (`data.grf`), rerun `tools/metaling/questnav/navi_maps.py`.
@@ -528,7 +547,7 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
 
 ## Still open from the assessment
 - Quest IDs missing from `quest_db`: 14577 and 14578 were added (2026-12-22); 3465 cannot work (see "Script bug fixes").
-- `navigateto` (or a quest log) for the 115 older quest files without one.
+- `navigateto` (or a quest log) for the older quest files without one: piloted, see "Older quests without a quest log".
 - Kill and item requirements: done (2026-12-23), see "Item requirements".
 - In game: does a quest window link to a map the navigation doesn't know (an instance, `ecl_in04`) do anything? If it
   works, `gen_client.py` can link them again.
