@@ -538,7 +538,120 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
 - **For the user to judge:** the entry for Welshyun's question hints at the answer (Odin's silver-roofed hall) without
   giving it.
 
+## Item counter test: Jellopy (2026-12-23, set up, not run)
+- **Question:** can the quest window show an item counter ("Jellopy 0/5")? `Targets` count kills only, but an objective
+  written with `Id` and `MapName` instead of `Mob` is sent with Poring as the monster and `MapName` as its name
+  (`clif_quest_string()` in `src/map/clif.cpp`). Unknown: whether the client shows that name or "Poring".
+- **State:** stage 1 (display only) loads cleanly on the Mac: the quest entry, and the NPC in a throwaway map server.
+  Nobody has run it in game; the Mac has no Wine. The user continues on a machine that runs the client.
+- **The two test files are not in git and must stay out of it** (never `git add -A` while they exist). They exist on
+  the Mac only; recreate them on the other machine with the commands below. There is no source change.
+- **Expected in stage 1:** the count stays 0/5 even with Jellopy in the bag; nothing on the server raises it yet.
+
+### Set up
+From the repo root. First check that `db/import/quest_db.yml` exists and has no `Body:` yet; if it has one, add only the
+4318 entry to it by hand.
+```bash
+cat >> db/import/quest_db.yml <<'EOF'
+
+# metaling: throwaway quest window counter test. Remove from "Body:" down to undo.
+Body:
+  - Id: 4318
+    Title: Jellopy counter test
+    Targets:
+      - Id: 1
+        Count: 5
+        Location: sec_pri   # jail map without monsters, so kills never count
+        MapName: Jellopy    # sent to the client as the objective's label
+EOF
+cat > npc/custom/metaling_jellopy_test.txt <<'EOF'
+//===== rAthena Script =======================================
+//= THROWAWAY TEST, never commit: quest window item counter
+//===== Description: =========================================
+//= Gives quest 4318, whose objective is labelled "Jellopy" 0/5
+//= (db/import/quest_db.yml), and takes 5 Jellopy to finish it.
+//= Load in game: @loadnpc npc/custom/metaling_jellopy_test.txt
+//============================================================
+
+prontera,160,188,4	script	Jellopy Tester#mtl	4_BOARD3,{
+	mes "[Jellopy Tester]";
+	switch (isbegin_quest(4318)) {
+	case 0:
+		mes "Start the quest window counter test?";
+		next;
+		if (select("Start the test", "Cancel") == 2)
+			close;
+		setquest 4318;
+		mes "[Jellopy Tester]";
+		mes "Quest 4318 added. Open the quest window and look at its objective.";
+		mes "Then bring me 5 " + getitemname(909) + ".";
+		close;
+	case 1:
+		mes "You have " + countitem(909) + " of 5 " + getitemname(909) + ".";
+		next;
+		switch (select("Hand over 5 Jellopy", "Remove the quest", "Cancel")) {
+		case 1:
+			mes "[Jellopy Tester]";
+			if (countitem(909) < 5) {
+				mes "That isn't enough yet.";
+				close;
+			}
+			delitem 909,5;
+			completequest 4318;
+			mes "Quest completed. Check the quest window again.";
+			close;
+		case 2:
+			erasequest 4318;
+			mes "[Jellopy Tester]";
+			mes "Quest 4318 removed.";
+			close;
+		}
+		close;
+	case 2:
+		mes "The test quest is completed. Remove it from your quest log?";
+		next;
+		if (select("Remove it", "Keep it") == 2)
+			close;
+		erasequest 4318;
+		mes "[Jellopy Tester]";
+		mes "Quest 4318 removed. Talk to me to start over.";
+		close;
+	}
+	close;
+}
+EOF
+```
+Then `docker compose restart map` (from `tools/docker/`) and check its log for errors. Quest 4318 is used by no script;
+the client already has text for it ("Let's bring 5 Jellopy to Bains Samdoli.").
+
+### Next: run it (the user, GM character of group 99)
+1. `@loadnpc npc/custom/metaling_jellopy_test.txt` (again after every map server restart), then `@warp prontera 160 186`.
+   The NPC is a notice board, "Jellopy Tester", at `prontera 160,188`. Choose "Start the test".
+2. In the quest window, and in the small tracker if it shows the quest, note:
+   - the objective's name: Jellopy, Poring, something else, or no objective line;
+   - the count: 0/5 or not;
+   - whether the objective can be clicked and offers to navigate to a monster;
+   - errors, garbled text or a crash.
+3. Relog and look again: the login list is a different packet from the one sent when a quest is added.
+4. `@item 909 5`, "Hand over 5 Jellopy": the quest completes. Talk again, "Remove it", to repeat.
+- If the client crashes at login because of the quest, log out and run
+  `docker exec rathena-db mariadb -uragnarok -pragnarok ragnarok -e "DELETE FROM quest WHERE quest_id=4318"`.
+
+### Then decide
+- **Shows "Jellopy 0/5":** ask the user whether to do stage 2, a temporary script command that sets an objective's count
+  and sends `clif_quest_update_objective`. The NPC would set it to `countitem(909)` when talked to, which shows whether
+  the client updates the number live. Needs a rebuild (about 10 minutes). Real use would also need the count to follow
+  item pickup and loss, where nothing runs today.
+- **Shows "Poring" or nothing:** drop stage 2 as planned; the `Bring:` lines stay the way to show item requirements.
+- Record the result here and in "Item requirements" ("Items can't be counters").
+
+### Remove (on each machine that has the files, the Mac included)
+Remove the quest from every character that took it (the NPC's menu, or the database command above). Delete
+`npc/custom/metaling_jellopy_test.txt` and everything from `# metaling: throwaway` down in `db/import/quest_db.yml`, then
+restart the map server.
+
 ## Step 4: next
+- **First:** run the Jellopy counter test in game, see "Item counter test: Jellopy".
 - The other points under "Still open from the assessment".
 - If the client data changes (`data.grf`), rerun `tools/metaling/questnav/navi_maps.py`.
 - Before a wave, if `assess.py` fails because `work/files.tsv` of the proofreading is missing, rerun
