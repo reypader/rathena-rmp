@@ -544,16 +544,19 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   inventory (no rentals, like `countitem`), up and down, stopped at `Count`, and the label is the item's name. Kills and
   items mix in one quest. Code: `quest_update_items()` in `src/map/quest.cpp`, called from `pc_additem`, `pc_delitem`,
   taking or changing a quest, login and database reload. Format: `doc/quest_db.txt`.
-- **Limits:** 3 objectives per quest, kills included. `checkquest(..., HUNTING)` sees item counts too: before adding counters
-  to a quest, check that its scripts don't use it, or that they still work.
+- **Limits:** 3 objectives per quest, kills included (the client's "quest added" packet has room for 3). Item names are cut at
+  23 bytes (25 quests or so, e.g. "Delicious Handmade Cookie"). `checkquest(..., HUNTING)` ignores item counters, so scripts
+  behave as before.
 - **Headings (user):** the client cuts them after about 9 letters, so "Description" and "Monster" became "Details" and "Goals"
   for every quest (`msgstringtable_fill.tsv` in the client kit; "Objectives" was tried first and cut). Installed on the
-  Linux machine, the new words not yet seen in game.
+  Linux machine and seen in game.
 - **Rule for what gets counters (user):** up to 3 in all, count everything; more than 3 with monsters, only the monsters; more
   than 3 items without monsters, none. In `tools/metaling/questnav/README.md`.
-- **Pilot: Dewata and Brasilis, done, not yet seen in game.** 21 of the 22 quests with `Bring:` lines have counters
-  (`# metaling: item counters` in `db/re/quest_db.yml`); 5054 needs 4 items, so it has none. The `Bring:` lines stay.
-- **Next:** the user checks a pilot quest in game, then the other guides with `item` rows, in waves, by the rule.
+- **Done for every guide (2026-12-23):** 463 of the 513 quests with `item` rows have counters, 36 of them next to kill counts;
+  45 need more than 3 items (none), 5 mix more than 3 (monsters only, as they were). The counts come from the reviewed
+  rows; every counted item is named in the quest window (checked). The user checked the Dewata and Brasilis pilot in game;
+  the rest loads cleanly and is not checked in game.
+- Quests whose own text links the items have no `item` rows, so they have no counters.
 - **Other machines (the Mac):** pull, rebuild the map server, `build_all.sh`, `install.py`. If the test quest 4318 is still set up
   there, delete `npc/custom/metaling_jellopy_test.txt` and everything from `# metaling: throwaway` down in
   `db/import/quest_db.yml`. Both tests are removed on the Linux machine.
@@ -562,7 +565,7 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   there with the same configure options. The builder itself runs `make clean server`.
 
 ## Step 4: next
-- **First:** item counters: check the pilot in game, then the next guides, see "Item counters in the quest window".
+- **First:** the user spot-checks item counters outside Dewata and Brasilis, see "Item counters in the quest window".
 - The other points under "Still open from the assessment".
 - If the client data changes (`data.grf`), rerun `tools/metaling/questnav/navi_maps.py`.
 - Before a wave, if `assess.py` fails because `work/files.tsv` of the proofreading is missing, rerun
