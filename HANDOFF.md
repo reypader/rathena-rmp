@@ -549,11 +549,11 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
 - **Headings (user):** the client cuts them after about 9 letters, so "Description" and "Monster" became "Details" and "Goals"
   for every quest (`msgstringtable_fill.tsv` in the client kit; "Objectives" was tried first and cut). Installed on the
   Linux machine, the new words not yet seen in game.
-- **Pilot: Dewata and Brasilis, done, not yet seen in game.** The 22 quests with `Bring:` lines have counters
-  (`# metaling: item counters` in `db/re/quest_db.yml`). The `Bring:` lines stay: they have the item links. 5054 takes 4
-  items; its Keris Hilt (1) is only in the `Bring:` line.
-- **Next:** the user checks a pilot quest in game, then the other guides with `item` rows, in waves. Per quest: counts from
-  the reviewed `item` rows, at most 3 (leave out what the player needs one of), and the `HUNTING` check above.
+- **Rule for what gets counters (user):** up to 3 in all, count everything; more than 3 with monsters, only the monsters; more
+  than 3 items without monsters, none. In `tools/metaling/questnav/README.md`.
+- **Pilot: Dewata and Brasilis, done, not yet seen in game.** 21 of the 22 quests with `Bring:` lines have counters
+  (`# metaling: item counters` in `db/re/quest_db.yml`); 5054 needs 4 items, so it has none. The `Bring:` lines stay.
+- **Next:** the user checks a pilot quest in game, then the other guides with `item` rows, in waves, by the rule.
 - **Other machines (the Mac):** pull, rebuild the map server, `build_all.sh`, `install.py`. If the test quest 4318 is still set up
   there, delete `npc/custom/metaling_jellopy_test.txt` and everything from `# metaling: throwaway` down in
   `db/import/quest_db.yml`. Both tests are removed on the Linux machine.

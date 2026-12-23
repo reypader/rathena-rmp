@@ -2257,16 +2257,6 @@ Body:
         Item: Comodo_L
   - Id: 5054
     Title: Traditional Weapon
-    Targets: # metaling: item counters
-      - Id: 1
-        Count: 100
-        Item: Comodo_L
-      - Id: 2
-        Count: 20
-        Item: Steel
-      - Id: 3
-        Count: 10
-        Item: Oridecon
   - Id: 5055
     Title: Local Rising - Headless Horse
     Targets:

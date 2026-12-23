@@ -30,6 +30,11 @@ files go in `work/` (gitignored). The `guides/` files are hand-reviewed and trac
 - **Requirements:** add a `req` row for anything that stops a step without warning (level, party, weapon). Gates that
   the NPC explains before a quest starts don't need one, unless the quest log leads the player there (Buwaya: 130).
   `note` rows hold tips such as respawn times or random chances.
+- **Counters in the quest window** (user, 2026-12-23): `Targets` in `db/re/quest_db.yml` hold at most 3 objectives, kills and
+  items together (`Item:`, see `doc/quest_db.txt`). Up to 3 in all: count every monster and every item of the `item` rows.
+  More than 3 with monsters among them: count only the monsters. More than 3 items and no monsters: no counters. This
+  rests on the quest window naming every item anyway (`Bring:` line or the quest's own text): check that it does. Also check
+  that the quest's scripts don't use `checkquest(<ID>,HUNTING)`, which sees item counts too.
 - **Item requirements** (user, 2026-12-23): every step that takes items gets a `Bring:` line with item tooltip links
   and the counts the script takes (`Bring: 20 [Patrol Log], 10,000 zeny`), from `item` rows: `label` is
   `<item ID> <Name>` with the item DB's Name (or `zeny`), `text` the count. The quest's own text is left as it is, even
