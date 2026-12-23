@@ -427,7 +427,7 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   Picture Fragments, Lifeguard's Stone Fragments), Hibba swapping the Expedition Reports for a new set, the Token of
   Destruction 1:1 exchange, Mora 1112 (already capped at 30), the debug helper at `verus04,3,3`. Seen on the way, not
   fixed: the Reward Coordinator (`quests_15_1.txt`, about line 6211) checks the Wood count before deleting the Ropes.
-  Client rebuilt and installed (backup `out/installed_before/`, latest). Nothing tested in game.
+  Client rebuilt and installed (backup `tools/metaling/client_kit/out/installed_before/2026-12-23_105115/`). Nothing tested in game.
 - **Whole-stack takers in later waves' files** (`grep -nE "delitem[ (]*[0-9A-Za-z_.@]+ *, *countitem\(" npc`): check
   each in its wave and fix it the same way where a step needs a fixed count, e.g. `LostFarm.txt` (instances),
   `quests_15_*`, `quests_16_1`, `quests_rockridge`, `quests_malaya`, the third-class job quests.
