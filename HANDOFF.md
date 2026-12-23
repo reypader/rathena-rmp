@@ -20,7 +20,7 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   step was reviewed, and the client is installed. The user checked the Malaya links in game: they work; nothing later was
   tested in game. **The collected script bugs are fixed (2026-12-22)**, see "Script bug fixes" below. **The solo access
   wave is done (2026-12-23)**, see "Solo access wave" below; social and PvP activities stay multi-player (parked item).
-  **Item requirements: wave 1 of 8 is done (2026-12-23)**, see "Item requirements" below; next is its wave 2. The
+  **Item requirements: waves 1 and 2 of 10 are done (2026-12-23)**, see "Item requirements" below; next is wave 3. The
   other points under "Still open from the assessment" wait. The user wanted sessions kept short to manage context (2026-12-21). Step 3 (easier dialog navigation) is not
   started; the user chose step 4 first. The approach proposed for step 3: survey how the scripts handle menus, `next`
   and `close`, agree on rules, then pilot one small file. The rule in `CLAUDE.md` comes first: an early close must
@@ -387,17 +387,30 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   quest files; backup `tools/metaling/client_kit/out/installed_before/2026-12-23_092456/`). Nothing tested in game.
 - **To check in game:** a `Bring:` line's item link (Dewata 5039: `Bring: 60 [Palm Oil Fruit]`) shows the item when
   clicked or hovered, like the client's own `<ITEM>` links.
-- **Waves left**, one short session each (quests with item rows in an `items.py --dry-run`, 2026-12-23): 2: eclage 24,
-  hugel 10, louyang 7, malangdo 6, mora 2. 3: ep13 20, ep14_18 14, ep15 14. 4: ep16_1 34, ep16_2 22. 5: malaya 29,
-  lasagna 23. 6: old_towns 27, lighthalzen 12, nameless 10, rachel 6. 7: jobs_22 15, jobs_first_21 10, jobs_third 14,
-  illusion 12 (the job guides have the most `review` rows). 8: academy 7, veins 8, eden 5, rockridge 5, misc 3,
-  dicastes 2, instances 2, eden_levels 1, then the two kill steps above and item steps in quests no guide covers. That
-  is seven more waves, not the four first planned: the `erasequest` steps added about 150 quests.
-- **Could save time later:** an `items.py` mode that lists the `delitem` lines of a guide's scripts that no row's
-  evidence names (step 3 of the README workflow is done by hand now).
+- **Wave 2: Eclage, Hugel, Louyang, Malangdo, Mora, done** (935b852-f8777ef). 60 quests got a `Bring:` line. Scanner
+  fixes on the way (e74557f, ce5de7c): the walk past the ender stopped
+  only at `close`, so a branch ending in `}` gave its quest the next state's items (Eclage 11312, 11313, 11321); quests a
+  guide lists only as `skip` (most were linked in the client already) were never scanned, though their items are as
+  unwritten as anyone's. That second fix also re-scanned wave 1 (Brasilis 4134, dropped). Found by hand: Hugel 12047 (the
+  Suspicious Barrel takes the Steamed Crab Nippers with no quest change) and Louyang 11075 (Song Zhi Du takes every
+  poison material you carry, and 7 tries in 10 fail and use them up; now a note). Dropped as not requirements: Malangdo
+  7251-7256 (piece trackers erased with 7250), Mora 1112 (takes whatever clues you carry), Malangdo's Full Pail (used
+  per brushing spot), Eclage 1518 (a Dustball-to-Candle swap). Rican (Malangdo 11217) only checks the Fresh Fruit, like
+  Jasi's Bananas. Eight notes that only repeated the new line were removed. Client rebuilt and installed (backup
+  `tools/metaling/client_kit/out/installed_before/2026-12-23_095721/`). Nothing tested in game.
+- **Finding misses (step 3 of the README workflow):** list the `delitem` lines of the guide's scripts that no item row's
+  evidence names, with the nearest quest command, then look up which guide owns that quest. Most belong to other guides
+  or are crafting; the rest are real misses. A helper that does this is in the session notes folder
+  (`unclaimed_delitems.py`, run from the repo root: `tools/metaling/.venv/bin/python -I <it> GUIDE...`); worth turning
+  into an `items.py` mode.
+- **Waves left**, about 50 quests each (`items.py --dry-run`, 2026-12-23, review rows in brackets): 3: ep13 34, ep15 15
+  (1). 4: ep14_18 44 (10), misc 4. 5: ep16_1 34 (5), illusion 16. 6: ep16_2 40, dicastes 6, instances 2, eden_levels 1.
+  7: malaya 29 (2), lasagna 23 (4). 8: old_towns 28 (2), lighthalzen 12 (2), nameless 10. 9: jobs_22 16 (6),
+  jobs_first_21 13 (9), jobs_third 15 (12). 10: rockridge 12 (5), rachel 6, veins 7, academy 7 (3), eden 5 (2), then
+  the two kill steps above and item steps in quests no guide lists.
 
 ## Step 4: next
-- Item requirements, wave 2 (see "Item requirements" above).
+- Item requirements, wave 3 (see "Item requirements" above).
 - The other points under "Still open from the assessment".
 - If the client data changes (`data.grf`), rerun `tools/metaling/questnav/navi_maps.py`.
 - Before a wave, if `assess.py` fails because `work/files.tsv` of the proofreading is missing, rerun
