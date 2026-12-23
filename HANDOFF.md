@@ -2,7 +2,7 @@
 
 Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the client folder.
 
-# Where things stand (2026-12-22)
+# Where things stand (2026-12-23)
 - **Step 2 (proofreading and names) is finished** except for the user's in-game checks and the client scan, both listed
   under step 2. NPC names, quest titles, the last item names and two quest data errors were settled on 2026-12-20; the
   outcomes are under "Open" in step 2.
@@ -18,9 +18,9 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   Mac used the same container names and database volume; its containers were removed (user, 2026-12-23).
 - **Milestone step 4, quest guidance: all waves are done (2026-12-22).** 2,120 quests have guide lines, every unlinked
   step was reviewed, and the client is installed. The user checked the Malaya links in game: they work; nothing later was
-  tested in game. **The collected script bugs are fixed (2026-12-22)**, see "Script bug fixes" below. **Next: the solo
-  access wave** (user's rule, 2026-12-22: every quest, instance and access must be possible for a solo player), see
-  "Step 4: next". The user wanted sessions kept short to manage context (2026-12-21). Step 3 (easier dialog navigation) is not
+  tested in game. **The collected script bugs are fixed (2026-12-22)**, see "Script bug fixes" below. **The solo access
+  wave is done (2026-12-23)**, see "Solo access wave" below; social and PvP activities stay multi-player (parked item).
+  Next: the points under "Still open from the assessment". The user wanted sessions kept short to manage context (2026-12-21). Step 3 (easier dialog navigation) is not
   started; the user chose step 4 first. The approach proposed for step 3: survey how the scripts handle menus, `next`
   and `close`, agree on rules, then pilot one small file. The rule in `CLAUDE.md` comes first: an early close must
   never skip a variable or item change that a later step needs.
@@ -72,7 +72,13 @@ files as they were), then the changes.
 Rule, by the user (2026-12-19): every parked decision is kept in this file. Add it here when it is parked; when it
 is settled, remove it here and record the outcome with the details below.
 
-None at the moment.
+- **Rewards of social and PvP activities a solo player can't reach** (deferred by the user, 2026-12-23: think about how
+  to address them later). These stay multi-player on purpose: Okolnir (WoE guild quest, 16-20 members; Valkyrie's Gift),
+  the Izlude arena's party mode (parties of 5; arena points), Poring War (10 players; Poring Coins, figures), the
+  battlegrounds Tierra, Flavius and KvM (badges for their gear), Party Relay (tickets passed between six job classes,
+  10-14 players around Lospii; Gift Boxes, Old Blue and Violet Boxes, a chance at Sabbath, Slaughter or Quadrille, exp),
+  Guild Relay (castle-owning guild, 12 second-class jobs, parties of exactly 6, 8 or 10; Soul items, Yggdrasil items)
+  and Hugel Bingo (5 players; Prize Medals). Marriage stays two-player, with no reward question.
 
 The "Parked in wave N" lists in step 2 have the line numbers and the smaller items.
 
@@ -335,18 +341,33 @@ client was rebuilt and installed (the two quest files; backup `tools/metaling/cl
   `thana_tower` > 0); the Arcade Owner at Hugel's bingo arcade with `hg_ma1` 6; a Sky Fortress run left before the boss; the
   Swordsman tutorial's quest log.
 
+## Solo access wave (2026-12-23)
+Commits a47956c-7b6416d. The map server loads cleanly (24,169 NPCs). Client rebuilt and installed (the two quest files;
+backup `tools/metaling/client_kit/out/installed_before/2026-12-23_085429/`). Nothing was tested in game.
+- **Searched** in the loaded scripts: `$@partymembercount` comparisons, `instance_check_party` amounts, `getmapusers` and
+  `getareausers` comparisons, waiting room triggers above 1, and dialog that states a party or player count. Most
+  `getmapusers` calls only check that a room is empty (one player at a time), or are seat limits (Malaya's Jeepney).
+  "Only the leader" steps work with a party of one.
+- **Rule used:** where a party was required, a party of one now works (instances need one anyway); the guides say "a party
+  of one works".
+- **Fixed:** Orc's Memory, Endless Tower, the Sealed Shrine and Nidhoggur's Nest (2 online members -> 1); Old Glast Heim's
+  text ("more than 1 person"; its check always took one); Morocc's Continental Guard at `moc_fild20` (2 online members -> a
+  party of one; the Rift fields of 3053 and the Eden board's 13155-13159); the Nameless Island treasure chest (party of 2
+  -> 1). Louyang's revolution got a solo path (user's choice: no cart needed): a lone leader tells Sun Mao "I'll carry out
+  the mission alone" at any recruiting stage, gets all 8 sets disguised (the soldiers let them and the Gunpowder pass),
+  and Hao Chenryu makes all 8 Gunpowder at once; a recruit with no party is told to form one.
+- **Also fixed:** `old_towns.tsv` still told players that the Thanatos 3rd floor gate needs 5 players (7048-7052), after
+  871c390 opened it for one.
+- **Left multi-player** (user, 2026-12-23): Okolnir, the arena's party mode, Poring War, the battlegrounds, Party Relay,
+  Guild Relay, Hugel Bingo and marriage. Their rewards are a parked item.
+- **To check in game:** Endless Tower with a party of one (`e_tower 81,105`); the Continental Guard at `moc_fild20 354,183`
+  with a party of one (`@set rebirth_moc_edq 8` and a Continental Guard Paper, item 7826); Louyang: talk to Sun Mao
+  (`lou_in02 77,37`) as the leader of a party of one, take the solo path at Base Level 50 or more, pass the soldier into
+  the government office (`lou_in01 82,139`), make the Gunpowder with Hao Chenryu, walk out past the other soldier and
+  report back.
+
 ## Step 4: next
-- **Solo access wave** (user's rule). Surveyed 2026-12-22 (grep for party counts, `getareausers`, waiting rooms):
-  - Party Relay (`npc/quests/partyrelay.txt`): leader of a party of 6 or more, in a guild, at every step.
-  - Guild Relay (`npc/quests/guildrelay.txt:2525-2582`): parties of exactly 6, 8 or 10 members.
-  - Louyang revolution (`quests_louyang.txt:4700-4920`, `QL_REVOL`): each stage needs one more party member, up to 8.
-  - Nameless Island treasure (`quests_nameless.txt:9947`): a party of 2 or more.
-  - Hugel Bingo (`npc/other/hugel_bingo.txt:29`): the waiting room needs 5 players (8047 no longer needs it).
-  - Minigames and PvP, probably out of scope (ask): Poring War (10, or 5 a team), battlegrounds (Tierra, Flavius, KvM),
-    the arena waiting rooms (already 1).
-  - Not yet searched: instance scripts that check the party size another way, `mobcount`/`getmapusers` gates, and "only the
-    leader" steps (Sky Fortress reporting stays leader-only by the user's choice; a party of one works there).
-- Then the points under "Still open from the assessment".
+- The points under "Still open from the assessment".
 - If the client data changes (`data.grf`), rerun `tools/metaling/questnav/navi_maps.py`.
 - Before a wave, if `assess.py` fails because `work/files.tsv` of the proofreading is missing, rerun
   `tools/metaling/proofread/mkref.py`.

@@ -104,6 +104,8 @@ Work through these in order:
 ## Conventions
 - **Solo players** (user, 2026-12-22): every quest, instance and access must be possible alone. Lower multi-player
   gates (party size, players in an area, waiting rooms) to one player or add a solo path, with a `// metaling:` comment.
+  Where a party is required, a party of one is enough. Social and PvP activities stay multi-player (user, 2026-12-23):
+  Party and Guild Relay, Hugel Bingo, the arena's party mode, Poring War, battlegrounds, Okolnir, marriage.
 - NPC script reference: `doc/script_commands.txt`. Quest DB format: `doc/quest_db.txt`.
 - Verify script edits by restarting the map server and checking `docker compose logs map` for
   `[Error]` and `[Warning]` lines mentioning the changed file.
