@@ -40,7 +40,8 @@ gef_fild10,242,202,0	script	Dimensional Gorge Piece	406,{
 	set .@party_id,getcharid(1);
 	set .@md_name$,"Orc's Memory";
 
-	if (!instance_check_party(.@party_id,2,30,80)) {
+	// metaling: was 2 online members; solo players must be able to enter (a party of one)
+	if (!instance_check_party(.@party_id,1,30,80)) {
 		mes "Only users between Levels ^ff000030 ~ 80^000000 can enter this Dungeon.";
 		close;
 	}
@@ -81,7 +82,7 @@ gef_fild10,242,202,0	script	Dimensional Gorge Piece	406,{
 		erasequest 12059;
 		close;
 	}
-	mes "In order to generate a dungeon you must be the Party Leader and have at least 2 members in the party.";
+	mes "In order to generate a dungeon you must be the Party Leader of a party.";
 	close;
 L_Enter:
 	switch(instance_enter("Orc's Memory")) {

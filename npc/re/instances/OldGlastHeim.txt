@@ -87,7 +87,7 @@ glast_01,204,273,5	script	Hugin	4_M_SAGE_C,{
 
 		if (!instance_check_party(.@party_id)) {
 			mes "[Hugin]";
-			mes "Why don't you make a party with more than 1 person and talk to me again?";
+			mes "Why don't you make a party and talk to me again? A party of one will do.";	// metaling: was "with more than 1 person"; the check takes a party of one
 			close;
 		}
 		if (is_party_leader() == true)
