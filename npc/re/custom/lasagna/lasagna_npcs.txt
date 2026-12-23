@@ -6866,7 +6866,7 @@ conch_in,181,61,5	script	Boatswain#dorcon	4_M_BOSSCAT,{
 				.@count = ( countitem(25049) < 20 );
 			else
 				.@count = ( countitem(25049) < 5 || countitem(22985) < 20 );
-			if (.@count == 0) {
+			if (.@count) { // metaling: was == 0, which refused players who had the items
 				mes "[Boatswain]";
 				mes "Did you bring the amulet for today? You seem to be empty-handed. Is there anything wrong?";
 				next;

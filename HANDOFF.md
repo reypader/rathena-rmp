@@ -81,11 +81,6 @@ is settled, remove it here and record the outcome with the details below.
   Guild Relay (castle-owning guild, 12 second-class jobs, parties of exactly 6, 8 or 10; Soul items, Yggdrasil items)
   and Hugel Bingo (5 players; Prize Medals). Marriage stays two-player, with no reward question.
 
-- **The Boatswain's dailies can't be finished** (found 2026-12-23, read in the script, not tested): in
-  `npc/re/custom/lasagna/lasagna_npcs.txt`, about line 6869, `if (.@count == 0)` is the wrong way round. `.@count` is 1
-  when items are missing, so a player who has them (14560, 14561, 14562) is called empty-handed, and one who doesn't
-  reaches the `delitem`, which fails and ends the script. Proposed fix: `if (.@count)`.
-
 The "Parked in wave N" lists in step 2 have the line numbers and the smaller items.
 
 # Step 4: quest guidance
@@ -469,9 +464,11 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   (7719) checks 2 Red Herbs and takes 1. Dropped: the Boarding Pass (14545, set and completed at once). Not requirements:
   the agimat and belt crafting, the refiner and tattooist, the Pintados dyestuff donations, Doram Token shops. Client rebuilt and
   installed (backup `tools/metaling/client_kit/out/installed_before/2026-12-23_112328/`). Nothing tested in game.
+- **The Boatswain's dailies fixed** (user, 2026-12-23, `// metaling:`): 14560, 14561 and 14562 had the item check the
+  wrong way round, so players with the items were refused and players without them hit a failing `delitem`. Not tested in game.
 - **Whole-stack takers in later waves' files** (`grep -nE "delitem[ (]*[0-9A-Za-z_.@]+ *, *countitem\(" npc`): check
   each in its wave and fix it the same way where a step needs a fixed count, e.g. `LostFarm.txt` (instances),
-  `quests_15_*`, `quests_16_1`, `quests_rockridge`, `quests_malaya`, the third-class job quests.
+  `quests_15_*`, `quests_16_1`, `quests_rockridge`, the third-class job quests.
 - **Finding misses (step 3 of the README workflow):** `items.py --unclaimed GUIDE...` lists the `delitem` lines of the
   guides' scripts that no item row's evidence names, with the quest command next to each and the guides that list it
   (lines whose quest text links the item already are left out). Most are shops, enchants, crafting, cleanup or
