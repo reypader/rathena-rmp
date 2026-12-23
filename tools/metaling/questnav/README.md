@@ -11,6 +11,7 @@ files go in `work/` (gitignored). The `guides/` files are hand-reviewed and trac
 | `hidden_objects.py` | Survey of invisible quest objects ("finding" quests), and which ones sparkle when approached. |
 | `npcscan.py` | Shared scanner: NPC positions, step enders (through templates, duplicates and functions), map bounds. |
 | `draft.py` | Drafts `guides/<region>.tsv` from the scripts of a region. The column meanings are in its docstring. |
+| `items.py` | Adds `item` rows to one guide: what each step takes when it ends (`delitem`, `countitem`, Zeny), read from the scripts. `--dry-run` prints them. |
 | `gen_client.py` | Turns every guide into the client kit's `tools/metaling/client_kit/forced/OngoingQuestInfoList*.lua` (the kit's `build_all.sh` runs it). `--validate FILE` checks one guide (link targets must be near an NPC or on a walkable cell) and prints its lines as players read them. |
 | `link_fixes.tsv` | Wrong links in the client's own quest text: old target, new target, why. `gen_client.py` warns when an old link is gone. |
 | `rewrites.tsv` | New title, summary and text for client entries that describe another quest (kRO reused the ID). A title starting with `[Standby]` marks a cooldown. Guide lines are added after the text as usual. |
@@ -28,6 +29,24 @@ files go in `work/` (gitignored). The `guides/` files are hand-reviewed and trac
 - **Requirements:** add a `req` row for anything that stops a step without warning (level, party, weapon). Gates that
   the NPC explains before a quest starts don't need one, unless the quest log leads the player there (Buwaya: 130).
   `note` rows hold tips such as respawn times or random chances.
+- **Item requirements** (user, 2026-12-23): every step that takes items gets a `Bring:` line with item tooltip links
+  and the counts the script takes (`Bring: 20 [Patrol Log], 10,000 zeny`), from `item` rows: `label` is
+  `<item ID> <Name>` with the item DB's Name (or `zeny`), `text` the count. The quest's own text is left as it is, even
+  where it calls the item something else. No rows where the text already links every item with `<ITEM>`. Items the
+  NPC handed out itself stay listed (a reminder not to drop them) unless that is noise. Either/or choices and items
+  that are only shown, not taken, get a `note`. A reviewer who drops an item row turns it into `skip`, so `items.py`
+  doesn't add it again.
+
+## Item rows for one guide (by hand, 2026-12-23 on)
+1. `tools/metaling/.venv/bin/python -I tools/metaling/questnav/items.py <guide>` and commit the draft, so the review shows
+   as a diff. Rerunning adds nothing for quests that already have item rows.
+2. Check every row against its `evidence` lines; settle `review` rows (variable items or counts, counts that differ
+   between branches).
+3. Look for steps the scan can't see: list the `delitem` lines of the guide's scripts that no row's evidence names. The
+   scan misses quest IDs from tables or variables (`setarray .@i[0],20,5046,...; changequest .@i[1],...`, `callsub
+   L_Quest,12073`); add those rows by hand. `delitem` far from any quest command is usually crafting or a shop.
+4. `gen_client.py --validate guides/<guide>.tsv` and read every `Bring:` line, then build and install as in step 4 of
+   "One region".
 
 ## One wave (agents, from wave 1 on)
 1. Pick regions (script files) from `work/files.tsv` after `assess.py` (column `steps_no_link`). About 30-130 steps per
@@ -86,3 +105,6 @@ Wave 2 (2026-12-22, 8 agents): `guides/ep16_1.tsv`, `eclage`, `ep16_2`, `illusio
 Waves 3 and 4 (2026-12-22, 16 agents): `nameless`, `malangdo`, `rachel`, `veins`, `rockridge`, `ep13`, `ep15`,
 `lighthalzen`, `misc`, `instances`, `ep14_18`, `eden_levels`, `old_towns`, `jobs_first_21`, `jobs_22`, `jobs_third`. That
 covers every quest that had no link. Notes in `HANDOFF.md`.
+
+Item requirements, wave 1 (2026-12-23, by hand): `Bring:` lines for `dewata` and `brasilis`. Waves left and notes in
+`HANDOFF.md` ("Item requirements").

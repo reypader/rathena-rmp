@@ -20,7 +20,8 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   step was reviewed, and the client is installed. The user checked the Malaya links in game: they work; nothing later was
   tested in game. **The collected script bugs are fixed (2026-12-22)**, see "Script bug fixes" below. **The solo access
   wave is done (2026-12-23)**, see "Solo access wave" below; social and PvP activities stay multi-player (parked item).
-  Next: the points under "Still open from the assessment". The user wanted sessions kept short to manage context (2026-12-21). Step 3 (easier dialog navigation) is not
+  **Item requirements: wave 1 of 8 is done (2026-12-23)**, see "Item requirements" below; next is its wave 2. The
+  other points under "Still open from the assessment" wait. The user wanted sessions kept short to manage context (2026-12-21). Step 3 (easier dialog navigation) is not
   started; the user chose step 4 first. The approach proposed for step 3: survey how the scripts handle menus, `next`
   and `close`, agree on rules, then pilot one small file. The rule in `CLAUDE.md` comes first: an early close must
   never skip a variable or item change that a later step needs.
@@ -366,8 +367,38 @@ backup `tools/metaling/client_kit/out/installed_before/2026-12-23_085429/`). Not
   the government office (`lou_in01 82,139`), make the Gunpowder with Hao Chenryu, walk out past the other soldier and
   report back.
 
+## Item requirements (2026-12-23)
+The user chose this point of "Still open" first (2026-12-23), and a `Bring:` line on every step that takes items, out of
+three ways (that, only filling gaps, rewriting the quest text). Rules and workflow: `tools/metaling/questnav/README.md`
+("Rules", "Item rows for one guide").
+- **Kill counters were nearly complete:** 178 of the 192 guided hunting steps have `Targets`. The other 14 are scripted
+  fights (job-change test rooms, ambushes, monsters the script spawns and counts itself); a quest window counter would
+  count the wrong thing there, so they keep their notes. Still to look at one by one: Rockridge 9460 (ore fragments)
+  and the Devil's Tower 7569 (the injured).
+- **Items can't be counters:** rAthena's `Targets` count kills only. About half of the quest texts name every item a
+  step takes; the rest say nothing, or call it something else ("Patrol Journal" for the Patrol Log). The `Bring:` line
+  gives the item DB's name as a tooltip link and the count the script takes, and leaves the text alone.
+- **Tools:** `item` rows in `gen_client.py` (33ca6d5); `items.py` drafts them (8e286fa, 861c23d, 5ca208a).
+- **Wave 1, the pilot: Dewata and Brasilis, done.** 22 quests got a `Bring:` line (Dewata 15, Brasilis 7); drafts
+  deb468c and 0f8946d, review 0675c24. The first scan missed steps that end with `erasequest` (Dewata's Keris, 5053 and
+  5054; Brasilis' Iara potion, 4133) and the Palm Oil repeatables 5046-5051, whose quest IDs and counts come from a
+  table (added by hand). Fixed on the way: Brasilis 2202 said "Deliver to" for Jasi, who only looks at the Bananas;
+  2203's note; 9028 now says that a caught Hydra becomes a Mystic Leaf Cat Ball. Client rebuilt and installed (the two
+  quest files; backup `tools/metaling/client_kit/out/installed_before/2026-12-23_092456/`). Nothing tested in game.
+- **To check in game:** a `Bring:` line's item link (Dewata 5039: `Bring: 60 [Palm Oil Fruit]`) shows the item when
+  clicked or hovered, like the client's own `<ITEM>` links.
+- **Waves left**, one short session each (quests with item rows in an `items.py --dry-run`, 2026-12-23): 2: eclage 24,
+  hugel 10, louyang 7, malangdo 6, mora 2. 3: ep13 20, ep14_18 14, ep15 14. 4: ep16_1 34, ep16_2 22. 5: malaya 29,
+  lasagna 23. 6: old_towns 27, lighthalzen 12, nameless 10, rachel 6. 7: jobs_22 15, jobs_first_21 10, jobs_third 14,
+  illusion 12 (the job guides have the most `review` rows). 8: academy 7, veins 8, eden 5, rockridge 5, misc 3,
+  dicastes 2, instances 2, eden_levels 1, then the two kill steps above and item steps in quests no guide covers. That
+  is seven more waves, not the four first planned: the `erasequest` steps added about 150 quests.
+- **Could save time later:** an `items.py` mode that lists the `delitem` lines of a guide's scripts that no row's
+  evidence names (step 3 of the README workflow is done by hand now).
+
 ## Step 4: next
-- The points under "Still open from the assessment".
+- Item requirements, wave 2 (see "Item requirements" above).
+- The other points under "Still open from the assessment".
 - If the client data changes (`data.grf`), rerun `tools/metaling/questnav/navi_maps.py`.
 - Before a wave, if `assess.py` fails because `work/files.tsv` of the proofreading is missing, rerun
   `tools/metaling/proofread/mkref.py`.
@@ -376,7 +407,7 @@ backup `tools/metaling/client_kit/out/installed_before/2026-12-23_085429/`). Not
 ## Still open from the assessment
 - Quest IDs missing from `quest_db`: 14577 and 14578 were added (2026-12-22); 3465 cannot work (see "Script bug fixes").
 - `navigateto` (or a quest log) for the 115 older quest files without one.
-- Kill and item requirements in `Targets` (379 of 2,972 steps have them).
+- Kill and item requirements: in progress, see "Item requirements" (kill counters are done; items get `Bring:` lines).
 - In game: does a quest window link to a map the navigation doesn't know (an instance, `ecl_in04`) do anything? If it
   works, `gen_client.py` can link them again.
 
