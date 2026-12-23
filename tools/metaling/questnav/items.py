@@ -3,7 +3,8 @@
 
     tools/metaling/.venv/bin/python -I tools/metaling/questnav/items.py GUIDE [--dry-run]
 
-For every quest that guides/GUIDE.tsv guides (it has a link, req or note row there), finds each literal
+For every quest that guides/GUIDE.tsv guides (it has a link, req or note row there), or lists only as skip while no
+other guide lists it (most such quests were linked in the client already; cooldown markers are left out), finds each literal
 `changequest Q` / `completequest Q` / `erasequest Q` in the loaded scripts and reads the code around it: back to the start of its
 branch (another quest command, a `case`, a label or a header, at most 40 lines) and on to the end of the dialog
 (`close`, `end`, `return`, at most 10 lines). There it collects `delitem` and `countitem` comparisons with literal
