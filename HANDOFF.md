@@ -3,6 +3,12 @@
 Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the client folder.
 
 # Where things stand (2026-12-23)
+- **Next session starts here: the older quests without a quest log, in batches** (user, 2026-12-23). Batches, file list and
+  what the pilot taught: "Older quests without a quest log" below. How to add a quest: `tools/metaling/questnav/README.md`,
+  "A quest without a quest log".
+- **Current machine: the Linux one again (2026-12-23).** Server and client there match the repo. New since the Mac: item counters in the
+  quest window (source change), "Details" and "Goals" headings (`new.grf`), links moved to walkable cells. **The Mac needs**
+  a pull of both repos, a map server rebuild, `build_all.sh` and `install.py`.
 - **Step 2 (proofreading and names) is finished** except for the user's in-game checks and the client scan, both listed
   under step 2. NPC names, quest titles, the last item names and two quest data errors were settled on 2026-12-20; the
   outcomes are under "Open" in step 2.
@@ -11,22 +17,22 @@ Read `CLAUDE.md` first: it covers branches, where changes go, Docker, and the cl
   installed and the old `translation_kit/` is deleted (user, 2026-12-21).
 - **Moved to a Mac (2026-12-23):** the workspace is a fresh clone on macOS with Docker Desktop (arm64); the old machine
   ran Linux with Podman. Mac fixes: 2ad8263 (kit shell tools), 69bb5f2 (Python venv), ca5d00e (no machine paths),
-  06089e3 (`install.py` looked for the client in `/proc`). The server builds and loads cleanly here (24,169 NPCs, 4,824
+  06089e3 (`install.py` looked for the client in `/proc`). The server built and loaded cleanly there (24,169 NPCs, 4,824
   quests), and `install.py --check` finds the game identical to the repo build. **The old machine's gitignored work did
   not move:** the wave reports in `tools/metaling/questnav/work/reports/` and the kit's `out/installed_before/` backups
   named below exist only there. The game folder came with its `new.grf.bak*` files. An upstream rathena checkout on the
   Mac used the same container names and database volume; its containers were removed (user, 2026-12-23).
 - **Milestone step 4, quest guidance: all waves are done (2026-12-22).** 2,120 quests have guide lines, every unlinked
-  step was reviewed, and the client is installed. The user checked the Malaya links in game: they work; nothing later was
-  tested in game. **The collected script bugs are fixed (2026-12-22)**, see "Script bug fixes" below. **The solo access
+  step was reviewed, and the client is installed. In game the user checked links in Malaya and for Eye of Hellion;
+  the other regions are not checked. **The collected script bugs are fixed (2026-12-22)**, see "Script bug fixes" below. **The solo access
   wave is done (2026-12-23)**, see "Solo access wave" below; social and PvP activities stay multi-player (parked item).
   **Item requirements: all 10 waves are done (2026-12-23)**, see "Item requirements" below. The
   other points under "Still open from the assessment" wait. The user wanted sessions kept short to manage context (2026-12-21). Step 3 (easier dialog navigation) is not
   started; the user chose step 4 first. The approach proposed for step 3: survey how the scripts handle menus, `next`
   and `close`, agree on rules, then pilot one small file. The rule in `CLAUDE.md` comes first: an early close must
   never skip a variable or item change that a later step needs.
-- **Pushed:** everything up to this handoff went to `origin/metaling` on 2026-12-23 at the user's request (before that,
-  2026-12-20). Later commits stay local until the user asks again.
+- **Pushed (user, 2026-12-23):** `origin/metaling` up to 3b19486, and the game folder's private `origin/main` up to cb281c0.
+  Later commits stay local until the user asks again.
 - **Nothing from 2026-12-20 was tested in game.** The map server loads cleanly (24,169 NPCs, no script errors).
 - **Lessons from the name work:**
   - Renaming an NPC means its header, speaker tags and every quoted reference. `stringdiff.py` reports the header lines as
@@ -521,9 +527,8 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   cooldown dailies; the rest are real misses. In wave 3 it listed about 40 lines per guide, 9 of them real.
 
 ## Older quests without a quest log (2026-12-23, pilot)
-- **User's decision (2026-12-23):** pilot the long quests with quest window entries first, then judge the effort.
-  Still undecided: `navigateto` only, quest log entries for everything, or a mix (entries for long quests, `navigateto`
-  for short ones).
+- **User's decisions (2026-12-23):** the pilot worked; continue with the other quests in batches, in a new session. Still
+  undecided: whether the short and very short ones get entries too, or only `navigateto`. Ask before those batches.
 - **Survey:** 114 files. By a script count of the values of the main progress variable: 22 long (10 or more), 18 short (3-9),
   47 very short (0-2), 10 not guidance material (relays, Okolnir, WoE TE, shared functions, repair), 17 without dialog.
   `quests_comodo`, `doomed_swords_quest` and `quests_yuno` share `dmdswrd_Q`: treat them together. The 22 long files
@@ -539,6 +544,25 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   our 3,216 links had that. `gen_client.py` now links the nearest walkable cell (`npcscan.standable`). Installed on
   the Linux machine; the user checked it (2026-12-23). 40 of the client's
   own links have the same fault; not changed.
+- **The long files left** (script count of the values of the main variable; recounted 2026-12-23, so slightly different from the survey):
+  `quests_prontera` (`prt_curse`, 47), `kiel_hyre_quest` (`KielHyreQuest`, 44), `lvl4_weapon_quest` (`lv4_weapon`, 41),
+  `seals/brisingamen_seal` (`god_brising`, 26), `seals/megingard_seal` (`god_eremes`, 21), `seals/sleipnir_seal` (`god_sl_1`, 20),
+  `first_class/tu_acolyte` (`tu_acolyte01`, 26), `tu_ma_th01` (`tu_thief01` 19, `tu_magician01` 18; also in `tu_magician01` and
+  `tu_thief01`), `tu_archer` (`tu_archer01` 16, `tu_archer02` 10), `quests_comodo` (`dmdswrd_Q`, 23), `doomed_swords_quest`
+  (`dmdswrd_Q`, 11), `bard_quest` (`gef_bard_q`, 21), `newgears/2004_headgears` (`orcs_hero_hat`, 16), `obb_quest` (`thai_head`, 16),
+  `cooking_quest` (`cooking_q`, 12), `gunslinger_quests` (`gun_na` 10, `gun_gs` 5), and `skills/`: `alchemist_skills` (`bioeth` 13,
+  `ALCHE_SK` 11), `rogue_skills` (13), `crusader_skills` (10), `knight_skills` (10). All under `npc/quests/`.
+  Party Relay and Guild Relay are long too but stay out (multi-player).
+- **Proposed batches** (Claude's proposal; confirm the first with the user):
+  1. `quests_comodo`, `doomed_swords_quest`, `quests_yuno` (`dmdswrd_Q` 8, `metto_q` 9): they share `dmdswrd_Q`, so do them together.
+  2. The skill quests: alchemist, rogue, crusader, knight, and the short ones of the same kind (dancer, blacksmith, assassin,
+     monk, bard, wizard, sage, priest).
+  3. The seals: Brisingamen, Megingard, Sleipnir, and the short Mjolnir (three variables).
+  4. Kiel Hyre. 5. `quests_prontera`. 6. The level 4 weapons.
+  7. First class tutorials (acolyte, magician, thief, archer). 8. Bard, headgears, `obb_quest`, cooking, gunslinger.
+- **For each batch:** list every step (variable value, task, place) and show the user the planned entries before changing scripts.
+  Next free ID: 65028. Counters: `Item:` objectives by the rule in "Item counters in the quest window" (Eye of Hellion's
+  have them). They are not generated: add them to `quest_db.yml` by hand. In-game test: `@set <variable> <value>`, then relog.
 - **For the user to judge:** the entry for Welshyun's question hints at the answer (Odin's silver-roofed hall) without
   giving it.
 
@@ -568,16 +592,19 @@ three ways (that, only filling gaps, rewriting the quest text). Rules and workfl
   there with the same configure options. The builder itself runs `make clean server`.
 
 ## Step 4: next
-- **First:** the user spot-checks item counters outside Dewata and Brasilis, see "Item counters in the quest window".
+- **First:** batch 1 of the older quests, see "Older quests without a quest log".
+- The user spot-checks item counters outside Dewata and Brasilis (11339 mixes kills and items), see "Item counters in the
+  quest window".
 - The other points under "Still open from the assessment".
 - If the client data changes (`data.grf`), rerun `tools/metaling/questnav/navi_maps.py`.
 - Before a wave, if `assess.py` fails because `work/files.tsv` of the proofreading is missing, rerun
   `tools/metaling/proofread/mkref.py`.
-- Lines installed so far are not tested in game beyond Malaya; ask the user to spot-check a quest or two per wave.
+- Lines installed so far are not tested in game beyond Malaya and Eye of Hellion; ask the user to spot-check a quest or two per wave.
 
 ## Still open from the assessment
 - Quest IDs missing from `quest_db`: 14577 and 14578 were added (2026-12-22); 3465 cannot work (see "Script bug fixes").
-- `navigateto` (or a quest log) for the older quest files without one: piloted, see "Older quests without a quest log".
+- `navigateto` (or a quest log) for the older quest files without one: piloted, continuing in batches, see "Older
+  quests without a quest log".
 - Kill and item requirements: done (2026-12-23), see "Item requirements".
 - In game: does a quest window link to a map the navigation doesn't know (an instance, `ecl_in04`) do anything? If it
   works, `gen_client.py` can link them again.
